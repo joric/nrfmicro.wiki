@@ -1,5 +1,7 @@
 Welcome to the nrfmicro wiki!
 
+See project status on the [Status](https://github.com/joric/nrfmicro/wiki/Status) page.
+
 ## Disclaimer
 
 UNTESTED! NOT COMPATIBLE WITH ADAFRUIT FEATHER! NO WORKING SOFTWARE AVAILABLE!
