@@ -12,6 +12,8 @@ Charger via Type-C works (4.2V on the battery), voltage regulator works (3.3V on
 
 * Type-C does not work! Have to fix Type-C issue in the next revision (see [c-pro-micro](https://github.com/zgtk-guri/c-pro-micro) schematics for example)
 
+* Flashed pca10056_bootloader-0.2.10_s140_6.1.1.hex - USB UF2 updates work (use uf2conv.py), double reset works!
+
 ### Version 0.01 PCB issues
 
 * **Type-C doesn't work - swapped D+/D- (bad footprint), not powering up from C-C cables (needs 5.1K pulldowns)**
