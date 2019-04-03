@@ -1,4 +1,5 @@
-Supposed to work with a modified Adafruit bootloader. There's also QMK fork in progress.
+Supposed to work with a modified Adafruit bootloader and BlueMicro firmware.
+There's also QMK fork in progress.
 
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52 (nRF5x QMK platform)
 * https://github.com/joric/qmk_firmware/tree/nrf52 (my fork, working on it!)
