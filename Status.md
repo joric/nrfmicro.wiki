@@ -24,3 +24,4 @@ Charger via Type-C works (4.2V on the battery), voltage regulator works (3.3V on
 * Charger indication is pretty annoying (red LED flashes if there's no battery), maybe use digital pin
 * ON/OFF switch currently just disconnects the battery, maybe use digital pin to switch Bluetooth off
 * Reset button would be nice
+* Maybe add reverse polarity protection (those MCP73831's fry real fast)
