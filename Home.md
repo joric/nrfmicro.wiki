@@ -22,8 +22,6 @@ Supposed to be used with a modified Adafruit Feather nRF52840 Express bootloader
 
 ## Pictures
 
-![](https://i.imgur.com/nqUL0rZ.jpg)
-
 ![](https://i.imgur.com/TTft384.jpg)
 
 More pictures: https://imgur.com/a/zUSlpPi
