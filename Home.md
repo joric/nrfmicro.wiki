@@ -8,34 +8,7 @@ A double-layer board this size is very limiting so I had to remap GPIO pins to t
 I'm still figuring out the best layout and pin options.
 Supposed to be used with a modified Adafruit Feather nRF52840 Express bootloader.
 
-## Status
-
-* Got PCB version 0.01 from the manufacturer (OSHPark), assembled one piece, see the [pictures](https://imgur.com/a/zUSlpPi).
-Charger via Type-C works (4.2V on the battery), voltage regulator works (3.3V on VCC), module autodetection works.
-
-* Uploaded firmware after removing protection (it's either `nrfjprog --recover` from J-Link or [mass_erase](https://github.com/AndruPol/nrf52832-recover/issues/1) from BMP).
-
-* Coulnd't find 32K crystal at home so I've set all LF_SRC to 0 and Bluetooth finally worked
-(most examples use external crystal but this E73 module doesn't have one).
-
-* MicroUSB seems to work fine (still needs testing), mass storage works without external crystal.
-
-* Type-C does not work! Have to fix Type-C issue in the next revision (see [c-pro-micro](https://github.com/zgtk-guri/c-pro-micro) schematics for example)
-
-### Version 0.01 PCB issues
-
-* **Type-C doesn't work - swapped D+/D- (bad footprint), not powering up from C-C cables (needs 5.1K pulldowns)**
-* **2-pin SMD crystals this size are rare, should be either 2-pin TH or 4-pin oscillator (crystal capacitors are optional)**
-* Holes for E73 underside pads are just 0.3mm, they should be bigger for the solder to flow
-* GND hole (BAT-) is 0.75 mm instead of 0.825 (seems small for spring headers too, should've used 0.85)
-* SWC/SWD pins are swapped (SWD, SWC, GND, VCC), standard connector should be SWC, SWD, GND, VCC
-* MicroUSB footprint is a bit [misaligned](https://i.imgur.com/qf8ukQi.jpg) (sits just fine with slightly bent mounts), pads are shifted back too much
-
-#### Low priority issues
-
-* Charger indication is pretty annoying (red LED flashes if there's no battery), maybe use digital pin
-* ON/OFF switch currently just disconnects the battery, maybe use digital pin to switch Bluetooth off
-* Reset button would be nice
+## Pictures
 
 ![](https://i.imgur.com/nqUL0rZ.jpg)
 
