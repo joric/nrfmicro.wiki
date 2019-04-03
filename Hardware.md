@@ -13,7 +13,7 @@
 * [CDEBYTE E73-2G4M08S1C-nRF52840 module](https://www.aliexpress.com/item//32944356249.html) ($7.39 on Aliexpress)
 * [16-pin USB Type-C female connector, top-mount, model MC-372](https://www.aliexpress.com/item//32840308311.html) ($0.19 on Aliexpress)
 
-(see schematics)
+Most SMD components are in 0805 packages, see schematics.
 
 ## PCB manufacturers
 
