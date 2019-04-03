@@ -19,3 +19,10 @@ Most SMD components are in 0805 packages, see schematics.
 
 * https://oshpark.com ($4.70 for 3 PCBs, including shipping), recommended!
 * https://pcbs.io ($3.77 for 4 PCBs, but needs margins instead of edge cuts, and doesn't support oval drill holes)
+
+## Alternatives
+
+* Adafruit Feather (same [schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png)) - uses [MDBT50Q](https://www.raytac.com/upload/download_files/1bca545683ea4caf48e1ec796c09b9d9.pdf) nRF52840 module (10.5x15.5mm, could fit on Pro Micro footrpint as well)
+
+* [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro) by Sekigon - uses [BL654](https://www.mouser.com/Search/Refine?Keyword=bl654) module ([10x15mm](https://ru.mouser.com/datasheet/2/223/BL654_Datasheet_v1_2-1479813.pdf)), price starts from $15.97
+
