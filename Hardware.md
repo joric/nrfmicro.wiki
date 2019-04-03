@@ -23,11 +23,12 @@ Most SMD components are in 0805 packages, see schematics.
 ## Alternatives
 
 * [Adafruit Feather](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/downloads)
-([schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png)) - uses MDBT50Q module (10.5x15.5mm) could fit Pro Micro footrpints as well 
+([schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png))
+(sells for $24.95) - uses MDBT50Q module (10.5x15.5mm) could fit Pro Micro footrpints as well 
 ([mouser](https://www.mouser.com/Search/Refine?Keyword=MDBT50Q))
 ([datasheet](https://www.raytac.com/upload/download_files/1bca545683ea4caf48e1ec796c09b9d9.pdf))
 (module price starts from $16.03)
-* [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro) by Sekigon - uses BL654 module (10x15mm)
+* [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro) by Sekigon ([sells for 4000 JPY ~$36](https://nogikes.booth.pm/)) - https://nogikes.booth.pm/- uses BL654 module (10x15mm)
 ([mouser](https://www.mouser.com/Search/Refine?Keyword=bl654))
 ([datasheet](https://ru.mouser.com/datasheet/2/223/BL654_Datasheet_v1_2-1479813.pdf))
 (module price starts from $15.97)
