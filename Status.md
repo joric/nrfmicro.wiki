@@ -16,7 +16,7 @@ Charger via Type-C works (4.2V on the battery), voltage regulator works (3.3V on
 
 ### Version 0.01 PCB issues
 
-* **Type-C doesn't work - swapped D+/D- (bad footprint), not powering up from C-C cables (needs 5.1K pulldowns)**
+* **Type-C doesn't work - swapped D+/D- for A-C cables, not powering up from C-C cables (no client signature, needs 5.1K pulldowns)**
 * **2-pin SMD crystals this size are rare, should be either 2-pin TH or 4-pin oscillator (crystal capacitors are optional)**
 * Holes for E73 underside pads are just 0.3mm, they should be bigger for the solder to flow
 * GND hole (BAT-) is 0.75 mm instead of 0.825 (seems small for spring headers too, should've used 0.85)
