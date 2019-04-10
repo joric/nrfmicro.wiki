@@ -22,6 +22,7 @@ Charger via Type-C works (4.2V on the battery), voltage regulator works (3.3V on
 * fixed MicroUSB footprint (pads and lower mounting legs moved 0.25 mm up)
 * fixed Pro Micro and battery footprints (every hole is 0.85mm now)
 * swapped places for R3 and C4 to make it look a little bit nicer
+* enlarged holes for E73 underside pads from 0.3mm to 0.5mm for better flow
 
 ### Version 0.01 PCB issues
 
