@@ -18,7 +18,7 @@ Charger via Type-C works (4.2V on the battery), voltage regulator works (3.3V on
 
 ### Version 0.02 PCB (untested!)
 
-* fixed Type-C - SMD power, flipped footprint, added CC pulldowns, tested (only on the stand)
+* fixed Type-C - SMD pads, flipped footprint, added CC pulldowns, tested (only on the stand)
 * fixed MicroUSB footprint (pads and lower mounting legs moved 0.25 mm up)
 * fixed Pro Micro and battery footprints (every hole is 0.85mm now)
 * swapped places for R3 and C4 to make it look a little bit nicer
