@@ -14,6 +14,8 @@ Charger via Type-C works (4.2V on the battery), voltage regulator works (3.3V on
 
 * Flashed pca10056_bootloader-0.2.10_s140_6.1.1.hex - USB UF2 updates work (use uf2conv.py), double reset works!
 
+* Fixed Type-C issues (added CC-pulldowns, flipped footprint), see pictures [here](https://i.imgur.com/jI2B2X8.jpg) and [here](https://i.imgur.com/P91i97V.jpg). Drafted new release 0.02.
+
 ### Version 0.01 PCB issues
 
 * **Type-C doesn't work - swapped D+/D- for A-C cables, not powering up from C-C cables (no client signature, needs 5.1K pulldowns)**
