@@ -19,7 +19,7 @@ Module arrives factory-locked, you have to unlock it first to get access to it. 
 
 The magic behind it is that target 1 is protected and "mon erase_mass" is the only available command on target 2. And after erasing with "mon erase_mass" on target 2, the next scan should recognise target 1 as Nordic nRF52.
 
-## Uploading userspace firmware
+## Firmware update via USB
 
 Press reset button twice within 500ms interval to boot to the UF2 bootloader and start USB Mass Storage device.
 You have to convert standard .hex firmware to the UF2 format, using [uf2conv.py](https://github.com/Microsoft/uf2/blob/master/utils/uf2conv.py).
