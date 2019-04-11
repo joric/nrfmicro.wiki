@@ -9,7 +9,7 @@ Charger via Type-C works (4.2V on the battery), voltage regulator works (3.3V on
 * Type-C does not work! Have to fix Type-C issue in the next revision (see [c-pro-micro](https://github.com/zgtk-guri/c-pro-micro) schematics for example)
 * Flashed pca10056_bootloader-0.2.10_s140_6.1.1.hex - USB UF2 updates work (use uf2conv.py), double reset works!
 * Fixed Type-C issues (added CC-pulldowns, flipped footprint), see pictures [here](https://i.imgur.com/jI2B2X8.jpg) and [here](https://i.imgur.com/P91i97V.jpg). Drafted new release 0.02.
-* Soldered everything for the test Jian build. Crystal works (ble_hid_keyboard) (see the [picture](https://i.imgur.com/PMa9ZQh.jpg))
+* Soldered everything for the test Jian build. External crystal works (tested on SDK, see the [picture](https://i.imgur.com/PMa9ZQh.jpg))
 
 ### Version 0.02 PCB (untested!)
 
