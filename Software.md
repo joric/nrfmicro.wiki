@@ -17,7 +17,7 @@ nRF52 arrives factory-locked, you have to unlock it first to get access to it. Y
 
 `arm-none-eabi-gdb --batch -ex "target extended-remote <COM-port>" -ex "mon swdp_scan" -ex "att 2" -ex "mon erase_mass"`
 
-The magic behind it is that target 1 is protected and "mon erase_mass" is the only available command on target 2. And after erasing with "mon erase_mass" on target 2, the next scan should recognise target 1 as Nordic nRF52.
+The magic behind it is that target 1 is protected and "mon erase_mass" is the only available command on target 2. And after erasing with "mon erase_mass" on target 2, the next scan should recognize target 1 as Nordic nRF52.
 
 ## Firmware update via USB
 
