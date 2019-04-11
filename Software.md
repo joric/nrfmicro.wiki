@@ -7,7 +7,7 @@ You have to flash bootloader first, using SWD programmer before you could update
 
 ### Unlocking the module
 
-Module arrives factory-locked, you have to unlock it first to get access to it. You could use either standard J-Link and nrfjprog or [Blackmagic](https://github.com/joric/bluetosis/wiki/Uploading) programmer (Bluepill-based) and GDB 
+Module arrives factory-locked, you have to unlock it first to get access to it. You could use either standard J-Link and nrfjprog or [Blackmagic](https://github.com/joric/bluetosis/wiki/Uploading) programmer (Bluepill-based) and GDB. 
 
 #### J-Link
 
