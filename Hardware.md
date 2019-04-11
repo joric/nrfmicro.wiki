@@ -32,10 +32,10 @@ Most SMD components are in 0805 packages, see schematics.
 
 ![](https://cdn-learn.adafruit.com/guides/cropped_images/000/002/343/medium640/thumb.jpg?1546469094)
 
-* [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro) by Sekigon ([sells for 4000 JPY ~$36](https://nogikes.booth.pm/)) - uses BL654 module (10x15mm)
+* [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro) by Sekigon - uses BL654 module (10x15mm)
 ([mouser](https://www.mouser.com/Search/Refine?Keyword=bl654))
 ([datasheet](https://ru.mouser.com/datasheet/2/223/BL654_Datasheet_v1_2-1479813.pdf))
-(module price starts from $15.97)
+(module price starts from $15.97, assembled board [sells for 4000 JPY ~$36](https://nogikes.booth.pm/))
 
 ![](https://booth.pximg.net/c/620x620/9eb59d13-a644-4951-8279-08a5340df148/i/1177319/2aa406c2-97a5-445d-8579-af781a6cc70d_base_resized.jpg)
 
