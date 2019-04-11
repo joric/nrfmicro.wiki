@@ -7,7 +7,7 @@ You have to flash bootloader first, using SWD programmer before you could update
 
 ### Unlocking nRF52
 
-Modules arrive factory-locked, you have to unlock it first to get access to it. You can use either standard J-Link or Blackmagic programmer. After unlocking the module you can flash Adafruit bootloader the standard way (via SWD). You may refer to the Bluetosis [Uploading](https://github.com/joric/bluetosis/wiki/Uploading) article for example.
+Modules arrive factory-locked, you have to unlock them first. You can use either standard J-Link or Blackmagic programmer. After unlocking the module you can flash Adafruit bootloader the standard way (via SWD). You may refer to the Bluetosis [Uploading](https://github.com/joric/bluetosis/wiki/Uploading) article for example.
 
 #### J-Link
 
