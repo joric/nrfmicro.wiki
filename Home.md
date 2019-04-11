@@ -10,6 +10,10 @@ A double-layer board this size is very limiting so I had to remap GPIO pins to t
 I'm still figuring out the best layout and pin options.
 Supposed to be used with a modified Adafruit Feather nRF52840 Express bootloader.
 
+## Video
+
+[![](http://img.youtube.com/vi/KDUTHB6yIeg/0.jpg)](https://youtu.be/KDUTHB6yIeg)
+
 ## Pictures
 
 ![](https://i.imgur.com/TTft384.jpg)
