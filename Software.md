@@ -21,8 +21,7 @@ The magic behind it is that target 1 is protected and "mon erase_mass" is the on
 
 ## Firmware update via USB
 
-Press reset button twice within 500ms interval to boot to the UF2 bootloader and start USB Mass Storage device.
-You have to convert standard .hex firmware to the UF2 format, using [uf2conv.py](https://github.com/Microsoft/uf2/blob/master/utils/uf2conv.py).
+After flashing the bootloader press reset button twice within 500ms interval to boot to the UF2 bootloader and start USB Mass Storage device. You have to convert standard .hex firmware to the UF2 format, using [uf2conv.py](https://github.com/Microsoft/uf2/blob/master/utils/uf2conv.py).
 
 `uf2conv.py firmware.hex -c -f 0xADA52840`
 
