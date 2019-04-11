@@ -6,7 +6,7 @@
 * Small footprint MCP73831 (SOT23) and AP2112K-3.3-based LiPo charger and power circuit
 * Optional LIR2032 holder (BS-7) and battery ON/OFF switch (MSK-12C02)
 * Optional Crystal (2-pin, 32.768khz) and Inductor (0805 package, 10uH)
-* 0.825mm drill holes to provide [spring-loaded pin headers](https://yushakobo.jp/shop/a01mc-00/) support
+* 0.85mm drill holes to provide [spring-loaded pin headers](https://yushakobo.jp/shop/a01mc-00/) support
 
 ## Bill of materials
 
