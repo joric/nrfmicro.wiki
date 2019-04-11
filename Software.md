@@ -5,9 +5,9 @@ There's also QMK fork in progress.
 
 You have to flash bootloader first, using SWD programmer before you could update userspace firmware via USB.
 
-### Unlocking the module
+### Unlocking nRF52
 
-Module arrives factory-locked, you have to unlock it first to get access to it. You can use either standard J-Link or Blackmagic programmer. After unlocking the module you can flash Adafruit bootloader the standard way (via SWD). You may refer to the Bluetosis [Uploading](https://github.com/joric/bluetosis/wiki/Uploading) article for example.
+nRF52 arrives factory-locked, you have to unlock it first to get access to it. You can use either standard J-Link or Blackmagic programmer. After unlocking the module you can flash Adafruit bootloader the standard way (via SWD). You may refer to the Bluetosis [Uploading](https://github.com/joric/bluetosis/wiki/Uploading) article for example.
 
 #### J-Link
 
