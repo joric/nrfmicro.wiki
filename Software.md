@@ -25,7 +25,7 @@ After flashing the bootloader press reset button twice within 500ms interval to 
 
 Then just copy the resulting flash.uc2 file to the Mass Storage device. The module will automatically reboot after firmware update.
 
-## Working firmware
+## Keyboard firmware
 
 This is very early alpha but it works:
 
