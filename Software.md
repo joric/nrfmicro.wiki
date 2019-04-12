@@ -1,6 +1,3 @@
-nRFMicro supposed to work with a modified Adafruit bootloader and BlueMicro firmware.
-There's also QMK fork in progress.
-
 ## Flashing Adafruit bootloader
 
 You have to flash bootloader first, using SWD programmer before you could update userspace firmware via USB.
