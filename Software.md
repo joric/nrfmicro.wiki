@@ -5,7 +5,7 @@ I'm using [Feather nRF52840 Express Bootloader](https://github.com/adafruit/Adaf
 
 ### Unlocking nRF52
 
-Modules arrive factory-locked, you have to unlock them first. You can use either standard J-Link or Blackmagic programmer. After unlocking the module you can flash Adafruit bootloader the standard way (via SWD). You may refer to the Bluetosis [Uploading](https://github.com/joric/bluetosis/wiki/Uploading) article for example.
+Modules arrive factory-locked, you have to unlock them first. You can use either standard J-Link or Blackmagic programmer. After unlocking the module you can flash Adafruit bootloader the standard way (via SWD). See Bluetosis [Uploading](https://github.com/joric/bluetosis/wiki/Uploading) article for example.
 
 #### J-Link
 
