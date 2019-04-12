@@ -36,6 +36,25 @@ This is very early alpha but it works:
 * https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/jian_ble
 * https://youtu.be/7cxeZ5oJXlo
 
+### Building keyboard firmware
+
+I use WSL and don't symlink. I built nrf52 fork for ergo42_ble right away as so:
+
+```
+make git-submodule
+
+export NRFSDK15_ROOT=/mnt/c/SDK/nRF5_SDK_15.0.0_a53641a
+
+make ergo42_ble
+```
+
+You might need to patch the makefile tmk_core/nrf.mk beforehand:
+
+```
+-CC = arm-none-eabi-gcc
++CC = arm-none-eabi-gcc -std=c99
+```
+
 ## References
 
 * https://github.com/adafruit/Adafruit_nRF52_Bootloader
