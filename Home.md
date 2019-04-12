@@ -4,11 +4,9 @@ See project development status on the [Status](https://github.com/joric/nrfmicro
 
 ## Disclaimer
 
-UNTESTED! NOT COMPATIBLE WITH ADAFRUIT FEATHER! NO WORKING SOFTWARE AVAILABLE!
-
 A double-layer board this size is very limiting so I had to remap GPIO pins to the closest physical positions.
 I'm still figuring out the best layout and pin options.
-Supposed to be used with a modified Adafruit Feather nRF52840 Express bootloader.
+Works with and unmodified Adafruit Feather nRF52840 Express bootloader.
 
 ## Video
 
