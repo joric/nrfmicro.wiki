@@ -5,7 +5,7 @@ I'm using [Feather nRF52840 Express Bootloader](https://github.com/adafruit/Adaf
 
 ### Unlocking nRF52
 
-Modules arrive factory-locked, you have to unlock them first. You can use either standard J-Link or Blackmagic programmer (not sure if it's possible with ST-Link).
+Modules arrive factory-locked, you have to unlock them first. You can use either standard J-Link or Blackmagic programmer (not sure if it's possible with ST-Link and OpenOCD).
 
 #### J-Link
 
