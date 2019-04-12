@@ -38,7 +38,7 @@ This is very early alpha but it works:
 
 ### Building keyboard firmware
 
-I use WSL and don't symlink. I built nrf52 fork for ergo42_ble right away as so:
+You can build nrf52 QMK fork for ergo42_ble right away as so:
 
 ```
 make git-submodule
@@ -48,7 +48,7 @@ export NRFSDK15_ROOT=/mnt/c/SDK/nRF5_SDK_15.0.0_a53641a
 make ergo42_ble
 ```
 
-You might need to patch the makefile tmk_core/nrf.mk beforehand:
+You might need to patch the makefile tmk_core/nrf.mk beforehand if you're using WSL:
 
 ```
 -CC = arm-none-eabi-gcc
