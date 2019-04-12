@@ -38,7 +38,7 @@ This is very early alpha but it works:
 
 ### Building keyboard firmware
 
-You can build nrf52 QMK fork for ergo42_ble right away as so:
+You can build nrf52 QMK fork for ergo42_ble right away as so (paths are WSL-compatible):
 
 ```
 make git-submodule
