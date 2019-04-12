@@ -6,7 +6,7 @@ See project development status on the [Status](https://github.com/joric/nrfmicro
 
 A double-layer board this size is very limiting so I had to remap GPIO pins to the closest physical positions.
 I'm still figuring out the best layout and pin options.
-Works with and unmodified Adafruit Feather nRF52840 Express bootloader.
+Works with an unmodified Adafruit Feather nRF52840 Express bootloader.
 
 ## Video
 
