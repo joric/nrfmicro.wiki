@@ -19,7 +19,9 @@ The magic behind it is that target 1 is protected and "mon erase_mass" is the on
 
 #### ST-Link (untested)
 
-See https://stackoverflow.com/questions/52308978/problem-flashing-nrf52-chip-using-openocd/54372481#54372481
+```
+openocd -d2 -f interface/cmsis-dap.cfg -f target/nrf52.cfg -c "nrf52.dap apreg 1 0x04 0x01"
+```
 
 ### Flashing bootloader
 
