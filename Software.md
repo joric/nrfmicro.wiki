@@ -5,11 +5,15 @@ I'm using [Feather nRF52840 Express Bootloader](https://github.com/adafruit/Adaf
 
 ### Unlocking nRF52
 
-Modules arrive factory-locked, you have to unlock them first. You can use either standard J-Link, Blackmagic programmer or ST-Link with the latest OpenOCD (untested).
+Modules arrive factory-locked, you have to unlock them first. You can use either standard J-Link, ST-Link with the latest OpenOCD (untested) or Blackmagic programmer.
 
 #### J-Link
 
 `nrfjprog --recover`
+
+#### ST-Link
+
+`openocd -d2 -f interface/cmsis-dap.cfg -f target/nrf52.cfg -c "nrf52.dap apreg 1 0x04 0x01"`
 
 #### Blackmagic 
 
@@ -17,9 +21,6 @@ Modules arrive factory-locked, you have to unlock them first. You can use either
 
 The magic behind it is that target 1 is protected and "mon erase_mass" is the only available command on target 2. And after erasing with "mon erase_mass" on target 2, the next scan should recognize target 1 as Nordic nRF52.
 
-#### ST-Link
-
-`openocd -d2 -f interface/cmsis-dap.cfg -f target/nrf52.cfg -c "nrf52.dap apreg 1 0x04 0x01"`
 
 ### Flashing bootloader
 
