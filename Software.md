@@ -5,7 +5,7 @@ I'm using [Feather nRF52840 Express Bootloader](https://github.com/adafruit/Adaf
 
 ### Unlocking nRF52
 
-Modules arrive factory-locked, you have to unlock them first. You can use either standard J-Link or Blackmagic programmer (there's also a [topic](https://devzone.nordicsemi.com/f/nordic-q-a/20881/memory-protection-and-pinreset-configuration-with-openocd) about ST-Link and OpenOCD on the Nordic forum).
+Modules arrive factory-locked, you have to unlock them first. You can use either standard J-Link, Blackmagic programmer or ST-Link with OpenOCD.
 
 #### J-Link
 
@@ -16,6 +16,10 @@ Modules arrive factory-locked, you have to unlock them first. You can use either
 `arm-none-eabi-gdb --batch -ex "target extended-remote <COM-port>" -ex "mon swdp_scan" -ex "att 2" -ex "mon erase_mass"`
 
 The magic behind it is that target 1 is protected and "mon erase_mass" is the only available command on target 2. And after erasing with "mon erase_mass" on target 2, the next scan should recognize target 1 as Nordic nRF52.
+
+#### ST-Link (untested)
+
+See https://stackoverflow.com/questions/52308978/problem-flashing-nrf52-chip-using-openocd/54372481#54372481
 
 ### Flashing bootloader
 
