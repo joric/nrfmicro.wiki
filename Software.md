@@ -27,7 +27,7 @@ Then just copy the resulting flash.uc2 file to the Mass Storage device. The modu
 
 ## Keyboard firmware
 
-This is very early alpha but it works (flash it via USB):
+This is very early alpha but it works:
 
 * https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/jian_ble
 * https://youtu.be/7cxeZ5oJXlo
