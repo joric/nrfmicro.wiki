@@ -48,7 +48,7 @@ You can build nrf52 QMK fork as so (paths are WSL-compatible):
 ```
 make git-submodule
 export NRFSDK15_ROOT=/mnt/c/SDK/nRF5_SDK_15.0.0_a53641a
-make jian_ble
+make ergo42_ble
 ```
 
 You might need to patch the makefile tmk_core/nrf.mk beforehand if you're using WSL:
