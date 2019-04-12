@@ -17,7 +17,9 @@ Modules arrive factory-locked, you have to unlock them first. You can use either
 
 The magic behind it is that target 1 is protected and "mon erase_mass" is the only available command on target 2. And after erasing with "mon erase_mass" on target 2, the next scan should recognize target 1 as Nordic nRF52.
 
- After unlocking the module you can flash Adafruit bootloader the standard way (via SWD). See Bluetosis [Uploading](https://github.com/joric/bluetosis/wiki/Uploading) article for example.
+### Flashing bootloader
+
+After unlocking the module you can flash Adafruit bootloader the standard way (via SWD). See Bluetosis [Uploading](https://github.com/joric/bluetosis/wiki/Uploading) article for example.
 
 ## Firmware update via USB
 
