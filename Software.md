@@ -5,7 +5,7 @@ I'm using [Feather nRF52840 Express Bootloader](https://github.com/adafruit/Adaf
 
 ### Unlocking nRF52
 
-Modules arrive factory-locked, you have to unlock them first. You can use either standard J-Link or Blackmagic programmer (not sure if it's possible with ST-Link). After unlocking the module you can flash Adafruit bootloader the standard way (via SWD). See Bluetosis [Uploading](https://github.com/joric/bluetosis/wiki/Uploading) article for example.
+Modules arrive factory-locked, you have to unlock them first. You can use either standard J-Link or Blackmagic programmer (not sure if it's possible with ST-Link).
 
 #### J-Link
 
@@ -16,6 +16,8 @@ Modules arrive factory-locked, you have to unlock them first. You can use either
 `arm-none-eabi-gdb --batch -ex "target extended-remote <COM-port>" -ex "mon swdp_scan" -ex "att 2" -ex "mon erase_mass"`
 
 The magic behind it is that target 1 is protected and "mon erase_mass" is the only available command on target 2. And after erasing with "mon erase_mass" on target 2, the next scan should recognize target 1 as Nordic nRF52.
+
+ After unlocking the module you can flash Adafruit bootloader the standard way (via SWD). See Bluetosis [Uploading](https://github.com/joric/bluetosis/wiki/Uploading) article for example.
 
 ## Firmware update via USB
 
