@@ -27,9 +27,9 @@ After flashing the bootloader press reset button twice within 500ms interval to 
 
 Then just copy the resulting flash.uc2 file to the Mass Storage device. The module will automatically reboot after firmware update.]
 
-## Woring firmware
+## Working firmware
 
-This is very early alpha but it works
+This is very early alpha but it works:
 
 * https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/jian_ble
 
