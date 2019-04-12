@@ -19,7 +19,7 @@ The magic behind it is that target 1 is protected and "mon erase_mass" is the on
 
 ### Flashing bootloader
 
-After unlocking the module you can flash Adafruit bootloader the standard way (via SWD). See Bluetosis [Uploading](https://github.com/joric/bluetosis/wiki/Uploading) article for example. You don't need to flash Softdevice, it's already merged with the bootloader. You can also flash userspace firmware this way but it's easier to use USB drive.
+After unlocking the module you can flash Adafruit bootloader the standard way (via SWD). See Bluetosis [Uploading](https://github.com/joric/bluetosis/wiki/Uploading) article for example. You don't need to flash Softdevice, it's already merged with the bootloader. You can also flash userspace firmware this way but USB update is more convenient.
 
 ## Firmware update via USB
 
