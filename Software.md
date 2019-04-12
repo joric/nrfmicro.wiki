@@ -25,7 +25,13 @@ After flashing the bootloader press reset button twice within 500ms interval to 
 
 `uf2conv.py firmware.hex -c -f 0xADA52840`
 
-Then just copy the resulting flash.uc2 file to the Mass Storage device. The module will automatically reboot after firmware update.
+Then just copy the resulting flash.uc2 file to the Mass Storage device. The module will automatically reboot after firmware update.]
+
+## Woring firmware
+
+This is very early alpha but it works
+
+* https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/jian_ble
 
 ## References
 
