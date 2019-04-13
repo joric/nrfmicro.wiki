@@ -36,13 +36,10 @@ P1.6  |B5    |PIN12 |PIN13 |B6    |P1.11
 
 ### nRFMicro service pins
 
-```
-P1.10 BLUE_LED
-P0.18 RESET
-P1.00 SWO
-P1.02 DFU
-```
-
+* P1.10 - BLUE_LED
+* P0.18 - RESET
+* P1.00 - SWO
+* P1.02 - DFU
 
 ## PCB manufacturers
 
