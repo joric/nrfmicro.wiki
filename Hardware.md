@@ -17,7 +17,7 @@
 Most SMD footprints are 0805, but it's possible to use 0603 packages to reduce height.
 I recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Aliexpress store (10-100pcs SMD tapes for $1, combined shipping).
 
-## nRFMicro Pinout
+## nRFMicro pinout
 
 nRFMicro | ProMicro | Left | Right | ProMicro | nRFMicro
 :----:|:----:|:----:|:----:|:----:|:----:
