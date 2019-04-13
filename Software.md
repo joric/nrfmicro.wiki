@@ -1,6 +1,6 @@
 ## Flashing Adafruit bootloader
 
-You have to flash bootloader with an SWD programmer before you could update userspace firmware via USB.
+You have to flash bootloader using an SWD programmer before you could update userspace firmware via USB.
 I'm using [Feather nRF52840 Express Bootloader](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases).
 
 ### Unlocking nRF52
