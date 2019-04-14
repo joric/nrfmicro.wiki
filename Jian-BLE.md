@@ -64,3 +64,9 @@ Example output:
 * Backlighting (flashes on init sequence for now, 3 times - master, 2 times - slave)
 * Advanced keymap features and DIP switches
 * RGB underglow
+
+## References
+
+* https://github.com/sekigon-gonnoc/BLE-Micro-Pro (please read this)
+* https://github.com/KGOH/qmk_firmware/tree/dev_branch/keyboards/jian
+* https://github.com/joric/nrfmicro
