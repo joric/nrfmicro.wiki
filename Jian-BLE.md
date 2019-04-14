@@ -26,8 +26,7 @@ Slave half is symmetrical but unfortunately it doesn't respond to shortcuts befo
 
 Pairing is a little bit weird. **The init sequence is to turn on slave keyboard, erase all bonds on the master, run advertising without whitelist on the master, then pair master keyboard with the computer.**
 
-**To reconnect master to the computer you need to restart advertising without whitelist yet again, it doesn't connect automatically.**
-So, every time you powering on the keyboard or the computer you need to press shortcut that runs advertising.
+**To reconnect master to the computer you need to restart advertising without whitelist yet again, it doesn't connect automatically.** Each time you powering on the keyboard you need to press shortcut that runs advertising.
 **Upd.** There's a define that helps, `#define ENABLE_STARTUP_ADV_NOLIST`.
 
 **If you're having problems with the slave keyboard bonding with the master keyboard, you need to erase bonds on the slave keyboard as well.**
