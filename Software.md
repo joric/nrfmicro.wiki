@@ -59,10 +59,6 @@ You might need to patch the makefile tmk_core/nrf.mk beforehand if you're using 
 
 You have to flash Master and Slave firmwares separately, there's no unified firmware for both halves.
 
-You will also need nRFMicro pinout:
-
-* https://github.com/joric/nrfmicro/wiki/Hardware
-
 ### Pairing
 
 Pairing is a little bit weird. The init sequence is to erase all bonds first, then run advertising without whitelist.
@@ -121,6 +117,10 @@ Example output:
 * Backlighting (flashes on init sequence for now, 3 times - master, 2 times - slave)
 * Advanced keymap features and DIP switches
 * RGB underglow
+
+### nRFMicro pinout
+
+* https://github.com/joric/nrfmicro/wiki/Hardware
 
 ## References
 
