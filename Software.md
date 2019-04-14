@@ -34,6 +34,10 @@ After flashing the bootloader press reset button twice within 500ms interval to 
 
 Then just copy the resulting flash.uf2 file to the Mass Storage device. The module will automatically reboot after firmware update.
 
+You will also need nRFMicro pinout:
+
+* https://github.com/joric/nrfmicro/wiki/Hardware
+
 ## Jian BLE keyboard firmware
 
 This is very early alpha but it [works](https://youtu.be/7cxeZ5oJXlo) on nRFMicro:
