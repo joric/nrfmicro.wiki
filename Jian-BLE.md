@@ -31,7 +31,7 @@ So, every time you powering on the keyboard or the computer you need to press sh
 **Upd.** There's a define that helps, `#define ENABLE_STARTUP_ADV_NOLIST`.
 
 **If you're having problems with pairing to the slave keyboard, you need to erase bonds on the slave keyboard as well.**
-To reset bonds on the slave keyboard, press all 3 first keys on row 0 while powering on (it's modifier keys on Jian).
+To reset bonds on the slave keyboard, simultaneously press 3 first keys on row 0 while powering on (it's modifier keys on Jian).
 When halves are bonded there's no preferred order of powering them on, they will connect to each other anyway.
 
 ## Debugging
