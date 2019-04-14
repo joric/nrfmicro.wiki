@@ -2,13 +2,8 @@ This is very early alpha but it [works](https://youtu.be/7cxeZ5oJXlo) on nRFMicr
 
 * https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/jian_ble
 
-You might also need nRFMicro pinout:
-
-* https://github.com/joric/nrfmicro/wiki/Hardware
-
-Also please read software article about building and uploading the software:
-
-* https://github.com/joric/nrfmicro/wiki/Software
+You might also need [nRFMicro pinout](https://github.com/joric/nrfmicro/wiki/Hardware).
+Also please read [Software](https://github.com/joric/nrfmicro/wiki/Software) article about building and uploading the software.
 
 ## Pairing
 
