@@ -68,7 +68,9 @@ There's a huge lag on the master keyboard. Must be hardware problems (Bluetooth 
 
 ## Pictures
 
-* https://imgur.com/a/zUSlpPi
+![](https://i.imgur.com/1rkmPIp.jpg)
+
+More pictures: https://imgur.com/a/zUSlpPi
 
 ## References
 
