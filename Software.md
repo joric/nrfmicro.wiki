@@ -34,14 +34,13 @@ After flashing the bootloader press reset button twice within 500ms interval to 
 
 Then just copy the resulting flash.uf2 file to the Mass Storage device. The module will automatically reboot after firmware update.
 
-
-### Keyboard firmware
+## Jian BLE keyboard firmware
 
 This is very early alpha but it [works](https://youtu.be/7cxeZ5oJXlo) on nRFMicro:
 
 * https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/jian_ble
 
-#### Building keyboard firmware
+### Building keyboard firmware
 
 You can build nrf52 QMK fork as so (paths are WSL-compatible):
 
@@ -57,7 +56,6 @@ You might need to patch the makefile tmk_core/nrf.mk beforehand if you're using 
 -CC = arm-none-eabi-gcc
 +CC = arm-none-eabi-gcc -std=c99
 ```
-## Jian BLE
 
 You have to flash Master and Slave firmwares separately, there's no unified firmware for both halves.
 
