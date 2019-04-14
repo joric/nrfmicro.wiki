@@ -12,7 +12,9 @@ There's almost no wiggle room on a double-layer board this size so I had to rema
 
 ## Pictures
 
-* https://imgur.com/a/zUSlpPi
+![](https://i.imgur.com/PFd7AP7.jpg)
+
+More pictures: https://imgur.com/a/zUSlpPi
 
 ## References
 
