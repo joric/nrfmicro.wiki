@@ -16,7 +16,7 @@ BLE and USB are enabled by default. You would like to restart advertising first.
 
 See [Jian BLE layout](http://www.keyboard-layout-editor.com/#/gists/3a6600e58e6d2e0e38c1bfa9e30988ec) for BLE shortcuts.
 See [keymap.c](https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/jian_ble/keymaps/default/keymap.c) for reference.
-All shortcuts are subject to change in the future.
+All shortcuts are subject to change in the future. Slave half unfortunately doesn't respond to shortcuts before pairing.
 
 ![](https://kle-render.herokuapp.com/api/3a6600e58e6d2e0e38c1bfa9e30988ec?3)
 
