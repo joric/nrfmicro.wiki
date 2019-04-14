@@ -20,7 +20,7 @@ All shortcuts are subject to change in the future.
 
 ![](https://kle-render.herokuapp.com/api/3a6600e58e6d2e0e38c1bfa9e30988ec?3)
 
-Slave half unfortunately doesn't respond to shortcuts before pairing.
+Slave half is symmetrical but unfortunately it doesn't respond to shortcuts before pairing.
 
 ## Pairing
 
