@@ -6,10 +6,6 @@ See project development status on the [Status](https://github.com/joric/nrfmicro
 
 There's almost no wiggle room on a double-layer board this size so I had to remap GPIO pins to the closest physical positions. I'm still figuring out the best layout and pin options.
 
-## Video
-
-[![](http://img.youtube.com/vi/KDUTHB6yIeg/0.jpg)](https://youtu.be/KDUTHB6yIeg)
-
 ## Pictures
 
 ![](https://i.imgur.com/PFd7AP7.jpg)
@@ -24,3 +20,6 @@ More pictures: https://imgur.com/a/zUSlpPi
 * [Adafruit Feather nRF52840 Express pinout (read carefully)](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/pinouts)
 * https://github.com/jpconstantineau/BlueMicro_BLE (NRF52-Board firmware)
 * https://github.com/jpconstantineau/NRF52-Board (NRF52-Board hardware)
+* https://youtu.be/KDUTHB6yIeg
+
+
