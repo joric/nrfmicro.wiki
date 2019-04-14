@@ -60,9 +60,11 @@ You might need to patch the makefile tmk_core/nrf.mk beforehand if you're using 
 
 You have to flash Master and Slave firmwares separately, there's no unified firmware for both halves.
 
-There's also an article about working firmware for nRFMicro and Jian keyboard:
+## Jian BLE
 
-* https://github.com/joric/nrfmicro/wiki/JianBLE
+There's a separate article about working firmware for nRFMicro and Jian keyboard:
+
+* https://github.com/joric/nrfmicro/wiki/Jian-BLE
 
 ## References
 
