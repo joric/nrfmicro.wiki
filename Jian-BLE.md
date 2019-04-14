@@ -7,7 +7,7 @@ Also please read [Software](https://github.com/joric/nrfmicro/wiki/Software) art
 ## Default layout
 
 Adjust layer is activated by holding <kbd>Raise</kbd> and <kbd>Lower</kbd> simultaneously.
-See original [Jian layout](http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f).
+See the original [Jian layout](http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f).
 
 BLE and USB are enabled by default. You would like to restart advertising first.
 
