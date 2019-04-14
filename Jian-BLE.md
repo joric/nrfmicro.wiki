@@ -34,7 +34,7 @@ So, every time you powering on the keyboard or the computer you need to press sh
 To reset bonds on the slave keyboard, press all 3 first keys on row 0 while powering on (it's modifier keys on Jian).
 When halves are bonded there's no preferred order of powering them on, they will connect to each other anyway.
 
-Also there's a huge lag on the master keyboard. Must be hardware problems (Bluetooth antenna on the flipped module is really pretty much [blocked](https://i.imgur.com/5LyeVvp.jpg) from all sides). Check out my [reversible](https://github.com/joric/nrfmicro/tree/reversible/) design if your keyboard need the module flipped. You also might consider soldering pigtail antenna to the module. It does NOT depend of whether you're using an internal or external crystal.
+Also there's a huge lag on the master keyboard. Must be hardware problems (Bluetooth antenna on the flipped module is really pretty much [blocked](https://i.imgur.com/5LyeVvp.jpg) from all sides). Check out my [reversible](https://github.com/joric/nrfmicro/tree/reversible/) design if your keyboard need the module flipped. You also might consider soldering pigtail antenna to the module. It does NOT depend on whether you're using an internal or external crystal.
 
 ![](https://i.imgur.com/mrwLPWA.jpg)
 
