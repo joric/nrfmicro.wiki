@@ -4,6 +4,8 @@ Also please read [Software](https://github.com/joric/nrfmicro/wiki/Software) art
 
 * https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/jian_ble
 
+![](https://i.imgur.com/1rkmPIp.jpg)
+
 ## Default layout
 
 Adjust layer is activated by holding <kbd>Raise</kbd> and <kbd>Lower</kbd> simultaneously.
