@@ -36,6 +36,8 @@ When halves are bonded there's no preferred order of powering them on, they will
 
 Also there's a huge lag on the master keyboard. Must be hardware problems (Bluetooth antenna on the flipped module is really pretty much [blocked](https://i.imgur.com/5LyeVvp.jpg) from all sides). Check out my [reversible](https://github.com/joric/nrfmicro/tree/reversible/) design if your keyboard need the module flipped. You also might consider soldering pigtail antenna to the module.
 
+![](https://i.imgur.com/5LyeVvp.jpg)
+
 ## Debugging
 
 Every nrf52 keyboard creates two USB interfaces - USB HID and USB Serial for debugging.
