@@ -38,8 +38,7 @@ Also there's a huge lag on the master keyboard. Must be hardware problems (Bluet
 
 ## Debugging
 
-Every nrf52 keyboard creates two virtual interfaces on a single USB port - USB HID and USB Serial for debugging.
-Use terminal at 115200 baud to debug. You can debug Master and Slave simultaneously using two USB cables and two ports.
+Every nrf52 keyboard automatically creates two wired virtual interfaces on a single USB port - USB HID and USB Serial for debugging. Use terminal at 115200 baud to debug. You can debug Master and Slave simultaneously using two USB cables and two ports.
 
 Example output:
 
