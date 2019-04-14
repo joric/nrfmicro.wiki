@@ -34,11 +34,11 @@ After flashing the bootloader press reset button twice within 500ms interval to 
 
 Then just copy the resulting flash.uf2 file to the Mass Storage device. The module will automatically reboot after firmware update.
 
-## Jian BLE keyboard firmware
+## Keyboard firmware
 
-This is very early alpha but it [works](https://youtu.be/7cxeZ5oJXlo) on nRFMicro:
+Keyboard firmware is based on sekigon's nrf52 QMK Fork:
 
-* https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/jian_ble
+* https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52
 
 ### Building keyboard firmware
 
@@ -47,7 +47,8 @@ You can build nrf52 QMK fork as so (paths are WSL-compatible):
 ```
 make git-submodule
 export NRFSDK15_ROOT=/mnt/c/SDK/nRF5_SDK_15.0.0_a53641a
-make jian_ble
+make ergo42_ble/master
+make ergo42_ble/slave
 ```
 
 You might need to patch the makefile tmk_core/nrf.mk beforehand if you're using WSL:
@@ -58,6 +59,16 @@ You might need to patch the makefile tmk_core/nrf.mk beforehand if you're using 
 ```
 
 You have to flash Master and Slave firmwares separately, there's no unified firmware for both halves.
+
+### Jian BLE
+
+This is very early alpha but it [works](https://youtu.be/7cxeZ5oJXlo) on nRFMicro:
+
+* https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/jian_ble
+
+You might also need nRFMicro pinout:
+
+* https://github.com/joric/nrfmicro/wiki/Hardware
 
 ### Pairing
 
@@ -117,10 +128,6 @@ Example output:
 * Backlighting (flashes on init sequence for now, 3 times - master, 2 times - slave)
 * Advanced keymap features and DIP switches
 * RGB underglow
-
-### nRFMicro pinout
-
-* https://github.com/joric/nrfmicro/wiki/Hardware
 
 ## References
 
