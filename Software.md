@@ -109,6 +109,7 @@ Example output:
 #### Works
 
 * Master and Slave via BLE (slave bonding is still funky, needs a few tries and resets).
+* Master via USB (wired communication via i2c is yet not tested)
 
 #### TODO
 
