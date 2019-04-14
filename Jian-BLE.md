@@ -26,7 +26,7 @@ Slave half is symmetrical but unfortunately it doesn't respond to shortcuts befo
 
 Pairing is a little bit weird. The init sequence is to erase all bonds first, then run advertising without whitelist.
 
-**To reconnect master you need to run advertising without whitelist yet again, it doesn't connect automatically.**
+**To reconnect master to the computer you need to restart advertising without whitelist yet again, it doesn't connect automatically.**
 So, every time you powering on the keyboard or the computer you need to press shortcut that runs advertising.
 **Upd.** There's a define that helps, `#define ENABLE_STARTUP_ADV_NOLIST`.
 
