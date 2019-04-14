@@ -6,6 +6,10 @@ You might also need nRFMicro pinout:
 
 * https://github.com/joric/nrfmicro/wiki/Hardware
 
+Also please read software article about building and uploading the software:
+
+* https://github.com/joric/nrfmicro/wiki/Software
+
 ## Pairing
 
 Pairing is a little bit weird. The init sequence is to erase all bonds first, then run advertising without whitelist.
