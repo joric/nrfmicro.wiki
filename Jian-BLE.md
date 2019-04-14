@@ -1,6 +1,8 @@
-The [Jian BLE](https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/jian_ble) is very early alpha but it [works](https://youtu.be/7cxeZ5oJXlo) on nRFMicro.
+The Jian BLE is very early alpha but it [works](https://youtu.be/7cxeZ5oJXlo) on nRFMicro.
 You might also need [nRFMicro pinout](https://github.com/joric/nrfmicro/wiki/Hardware).
-Also please read [Software](https://github.com/joric/nrfmicro/wiki/Software) article about building and uploading the software.
+Also please read [Software](https://github.com/joric/nrfmicro/wiki/Software) article about building and uploading the software. Jian BLE repository:
+
+* https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/jian_ble
 
 ## Pairing
 
