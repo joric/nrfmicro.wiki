@@ -12,9 +12,9 @@ Charger via Type-C works (4.2V on the battery), voltage regulator works (3.3V on
 * Soldered everything for the test Jian build. External crystal [also works](https://devzone.nordicsemi.com/f/nordic-q-a/40627/zigbee-coordinator-production-configuration-missing-or-invalid/158061#158061) (tested, see the [picture](https://i.imgur.com/PMa9ZQh.jpg))
 * Managed to compile and run QMK firmware for the Jian keyboard ([fork](https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/jian_ble)) ([video](https://youtu.be/7cxeZ5oJXlo))
 
-### Version 0.02 PCB (untested!)
+### Version 0.02 PCB fixes
 
-* fixed Type-C - SMD pads, flipped footprint, added CC pulldowns, tested (only on the stand)
+* fixed Type-C - SMD pads, flipped footprint, added CC pulldowns, tested on the bench
 * fixed MicroUSB footprint (pads and lower mounting legs moved 0.25 mm up)
 * fixed Pro Micro and battery footprints (every hole is 0.85mm now)
 * swapped places for R3 and C4 to make it look a little bit nicer
