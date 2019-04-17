@@ -1,7 +1,7 @@
 ## Adafruit bootloader
 
 You have to get SWD programmer to flash bootloader before you could update userspace firmware via USB.
-I recommend [Bluepill board](https://www.aliexpress.com/item//32583160323.html) and [Feather nRF52840 Express Bootloader](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases).
+I recommend [Bluepill board](https://www.aliexpress.com/item//32583160323.html) with Blackmagic firmware (see Bluetosis [Uploading](https://github.com/joric/bluetosis/wiki/Uploading) article for details) and [Feather nRF52840 Express Bootloader](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases).
 
 ### Unlocking nRF52
 
