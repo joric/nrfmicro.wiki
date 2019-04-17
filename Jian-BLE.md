@@ -10,6 +10,10 @@ Jian BLE repository:
 
 More pictures: https://imgur.com/a/zUSlpPi
 
+## Video
+
+[![](http://img.youtube.com/vi/7cxeZ5oJXlo/0.jpg)](https://youtu.be/7cxeZ5oJXlo)
+
 ## Default layout
 
 Adjust layer is activated by holding <kbd>Raise</kbd> and <kbd>Lower</kbd> simultaneously.
