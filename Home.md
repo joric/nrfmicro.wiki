@@ -6,9 +6,9 @@ See project development status on the [[Status]] page.
 
 There's almost no wiggle room on a double-layer board this size so I had to remap GPIO pins to the closest physical positions. I'm still figuring out the best layout and pin options.
 
-Schematics is taken from Adafruit Feather almost verbatim:
+Schematic is taken from Adafruit Feather almost verbatim:
 
-* https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png
+* [Adafruit Feather schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png)
 
 ### Bluetooth reception issues
 
