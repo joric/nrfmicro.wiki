@@ -14,7 +14,7 @@ There is a huge lag on the upside-down mounted modules. Must be design and layou
 
 ### No hardware USB/BT switch
 
-There's no BT/USB switch in 0.02 but you can hook up signal pin [P0.26 to SW1 via 10K resistor](https://i.imgur.com/TUCRSRN.jpg).
+You can hook up signal pin [P0.26 to SW1 via 10K resistor](https://i.imgur.com/TUCRSRN.jpg). See [[Jian-Ble]] firmware about using it.
 
 ## Pictures
 
