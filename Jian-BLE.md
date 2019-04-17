@@ -64,6 +64,10 @@ Example output:
 * Advanced keymap features and DIP switches
 * RGB underglow
 
+### Issues
+
+* no indication if USB or Bluetooth is used, you can use P0.26 via 10K as [here](https://i.imgur.com/TUCRSRN.jpg)
+
 ## References
 
 * https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/jian_ble
