@@ -16,6 +16,10 @@ There is a huge lag on the upside-down mounted modules. Must be design and layou
 
 More pictures: https://imgur.com/a/zUSlpPi
 
+## Video
+
+[![](http://img.youtube.com/vi/KDUTHB6yIeg/0.jpg)](https://youtu.be/KDUTHB6yIeg)
+
 ## References
 
 * [Adafruit Feather nRF52840 Express module reference schematics](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/downloads)
