@@ -1,6 +1,7 @@
 Jian BLE is in very early alpha stage but it [works](https://youtu.be/7cxeZ5oJXlo) on nRFMicro.
-You might also need [nRFMicro pinout](https://github.com/joric/nrfmicro/wiki/Hardware).
-Also please read [Software](https://github.com/joric/nrfmicro/wiki/Software) article about building and uploading the software. Jian BLE repository:
+You might also need nRFMicro pinout, (see [[Hardware]]). Also please read [[Software]] article about building and uploading the software.
+
+Jian BLE repository:
 
 * https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/jian_ble
 
