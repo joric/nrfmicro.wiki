@@ -4,7 +4,7 @@ See project development status on the [[Status]] page.
 
 ## Disclaimer
 
-There's almost no wiggle room on a double-layer board this size so I had to remap GPIO pins to the closest physical positions. I'm still figuring out the best layout and pin options. The rest is taken from Adafruit Feather almost verbatim (see [[Alternatives]]), considering E73 module uses different set of GPIO pins.
+There's almost no wiggle room on a double-layer board this size so I had to remap GPIO pins to the closest physical positions. I'm still figuring out the best layout and pin options. The rest is taken from Adafruit Feather almost verbatim (see [[Alternatives]]), considering E73 module has fewer pins.
 
 ### Bluetooth reception issues
 
