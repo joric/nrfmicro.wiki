@@ -62,9 +62,7 @@ You have to flash Master and Slave firmwares separately, there's no unified firm
 
 ### Jian BLE
 
-There's a separate article about working firmware for nRFMicro and Jian keyboard:
-
-* https://github.com/joric/nrfmicro/wiki/Jian-BLE
+There's a separate article about working firmware for nRFMicro and Jian keyboard, [[Jian-BLE]].
 
 ## References
 
