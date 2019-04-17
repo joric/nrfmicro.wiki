@@ -2,7 +2,7 @@
 
 [Adafruit Feather](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/downloads)
 ([schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png))
-(sells for $24.95) - uses MDBT50Q module (10.5x15.5mm) could fit Pro Micro footrpints as well 
+(sells for $24.95) - uses [MDBT50Q](https://www.ebay.com/itm//173373877282) module (10.5x15.5mm) could fit Pro Micro footrpints as well 
 ([mouser](https://www.mouser.com/Search/Refine?Keyword=MDBT50Q))
 ([datasheet](https://www.raytac.com/upload/download_files/1bca545683ea4caf48e1ec796c09b9d9.pdf))
 (module price starts from $16.03) (the board is NOT ProMicro compatible)
