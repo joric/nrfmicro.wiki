@@ -65,8 +65,10 @@ Example output:
 
 * CapsLock and other indicator LEDs
 * Backlighting (flashes on init sequence for now, 3 times - master, 2 times - slave)
+* Hardware USB/BT switch support
 * Advanced keymap features and DIP switches
 * RGB underglow
+
 
 ## References
 
