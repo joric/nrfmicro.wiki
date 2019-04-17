@@ -65,7 +65,7 @@ Example output:
 
 * CapsLock and other indicator LEDs
 * Backlighting (flashes on init sequence for now, 3 times - master, 2 times - slave)
-* Hardware USB/BT switch support
+* Hardware USB/BT switch support (possible with [P0.26 to SW1 via 10K resistor](https://i.imgur.com/TUCRSRN.jpg))
 * Advanced keymap features and DIP switches
 * RGB underglow
 
