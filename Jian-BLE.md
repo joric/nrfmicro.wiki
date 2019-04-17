@@ -66,7 +66,7 @@ Example output:
 
 ### Issues
 
-* no indication if USB or Bluetooth is used, you can use P0.26 via 10K as [here](https://i.imgur.com/TUCRSRN.jpg)
+* no indication whether USB or Bluetooth is used, you can use P0.26 via 10K as [here](https://i.imgur.com/TUCRSRN.jpg)
 
 ## References
 
