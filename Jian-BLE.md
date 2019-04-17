@@ -66,7 +66,7 @@ Example output:
 
 ### Issues
 
-* no hardware BT/USB switch (you can hook up P0.26 to SW1 via 10K as shown [here](https://i.imgur.com/TUCRSRN.jpg))
+* no hardware BT/USB switch (you can connect P0.26 to SW1 via 10K resistor as shown [here](https://i.imgur.com/TUCRSRN.jpg))
 
 ## References
 
