@@ -8,6 +8,6 @@
 
 ### BLE-Micro-Pro
 
-[BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro) by Sekigon (assembled board sells for [4000 JPY ~$36](https://nogikes.booth.pm/)), uses [BL654](https://www.mouser.com/datasheet/2/223/BL654_Datasheet_v1_2-1479813.pdf) module (module size is 10x15mm, module price starts from [$15.97](https://www.mouser.com/Search/Refine?Keyword=bl654)).
+[BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro) by Sekigon (assembled board sells for [4000 JPY ~$36](https://nogikes.booth.pm/)), uses [BL654](https://www.mouser.com/datasheet/2/223/BL654_Datasheet_v1_2-1479813.pdf) module (module size is 10x15mm, module price starts from [$15.97](https://www.mouser.com/Search/Refine?Keyword=bl654)). There's a [schematic](https://github.com/sekigon-gonnoc/BLE-Micro-Pro/blob/master/schematic.pdf) but no gerbers available for this board.
 
 ![](https://booth.pximg.net/c/620x620/9eb59d13-a644-4951-8279-08a5340df148/i/1177319/2aa406c2-97a5-445d-8579-af781a6cc70d_base_resized.jpg)
