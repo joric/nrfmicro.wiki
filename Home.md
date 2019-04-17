@@ -28,6 +28,6 @@ More pictures: https://imgur.com/a/zUSlpPi
 * [Adafruit Feather nRF52840 Express pinout (read carefully)](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/pinouts)
 * https://github.com/jpconstantineau/BlueMicro_BLE (NRF52-Board firmware)
 * https://github.com/jpconstantineau/NRF52-Board (NRF52-Board hardware)
-* https://youtu.be/KDUTHB6yIeg
+* https://redd.it/bby5y4
 
 
