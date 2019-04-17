@@ -54,7 +54,7 @@ Example output:
 
 ### Works
 
-* Master and Slave via BLE (master and slave bonding is funky, read the Pairing section above)
+* Master and Slave via BLE (please read the Pairing section above)
 * Master via USB (slave connected with TRRS cable via i2c works flawlessly as well)
 
 ### TODO
