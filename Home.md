@@ -14,7 +14,7 @@ There is a huge lag on the upside-down mounted modules. Must be design and layou
 
 ### No hardware USB/BT switch in the latest revision
 
-You can hook up signal pin [P0.26 to SW1 via 10K resistor](https://i.imgur.com/TUCRSRN.jpg). Refer to [[Jian-BLE]] firmware about using it.
+You can hook up signal pin [P0.26 to SW1 via 10K resistor](https://i.imgur.com/TUCRSRN.jpg). See [[Jian-BLE]] firmware about using it.
 
 ## Pictures
 
