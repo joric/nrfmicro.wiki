@@ -44,7 +44,7 @@ P1.6  |B5    |PIN12 |PIN13 |B6    |P1.11
 ## PCB manufacturers
 
 * https://oshpark.com ($4.70 for 3 PCBs, including shipping), recommended!
-* https://pcbs.io ($3.77 for 4 PCBs, needs margins instead of edge cuts, and doesn't support plated slots)
+* https://pcbs.io ($3.77 for 4 PCBs, needs margins instead of edge cuts, can't do plated slots)
 
 
 
