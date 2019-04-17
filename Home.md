@@ -8,7 +8,7 @@ There's almost no wiggle room on a double-layer board this size so I had to rema
 
 ### Bluetooth reception issues
 
-There's a huge lag on the upside-down mounted module. Must be hardware problems (Bluetooth antenna on the flipped module is [really](https://i.imgur.com/dWGVXNG.jpg) pretty much [blocked](https://i.imgur.com/mrwLPWA.jpg) from all sides). Check out my [reversible](https://github.com/joric/nrfmicro/tree/reversible/) design if your keyboard needs flipped module. You also might consider [soldering](https://i.imgur.com/pX2y39k.jpg) pigtail [antenna](https://i.imgur.com/GLDwP3F.jpg) to the module (it really helps). It does NOT depend on whether you're using an internal or external crystal (see [custom_board.h](https://github.com/joric/qmk_firmware/blob/nrf52-jian/keyboards/jian_ble/board/custom_board.h)).
+There's a huge lag on the upside-down mounted modules. Must be hardware problems (Bluetooth antenna on the flipped module is [really](https://i.imgur.com/dWGVXNG.jpg) pretty much [blocked](https://i.imgur.com/mrwLPWA.jpg) from all sides). Check out my [reversible](https://github.com/joric/nrfmicro/tree/reversible/) design if your keyboard needs flipped module. You also might consider [soldering](https://i.imgur.com/pX2y39k.jpg) pigtail [antenna](https://i.imgur.com/GLDwP3F.jpg) to the module (it really helps). It does NOT depend on whether you're using an internal or external crystal (see [custom_board.h](https://github.com/joric/qmk_firmware/blob/nrf52-jian/keyboards/jian_ble/board/custom_board.h)).
 
 ## Pictures
 
