@@ -4,7 +4,7 @@ See project development status on the [[Status]] page.
 
 ## Disclaimer
 
-There's almost no wiggle room on a double-layer board this size so I had to remap GPIO pins to the closest physical positions. I'm still figuring out the best layout and pin options. The rest is taken from Adafruit Feather almost verbatim (see [[Alternatives]]), considering non-existing GPIO pins on e73.
+There's almost no wiggle room on a double-layer board this size so I had to remap GPIO pins to the closest physical positions. The rest is taken from Adafruit Feather almost verbatim (see [[Alternatives]]), considering non-existing GPIO pins on the E73-2G4M08S1C module (Adafruit Feather uses MDBT50Q).
 
 ### Bluetooth reception issues
 
