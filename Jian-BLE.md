@@ -55,7 +55,7 @@ Example output:
 ### Works
 
 * Master and Slave via BLE (slave bonding is still funky, needs a few tries and resets).
-* Master via USB (wired communication via i2c works flawlessly as well)
+* Master via USB (slave connected with TRRS cable via i2c works flawlessly as well)
 
 ### TODO
 
