@@ -1,4 +1,4 @@
-### Adafruit Feather
+### Adafruit Feather nRF52840 Express
 
 [Adafruit Feather](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/downloads)
 ([schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png))
