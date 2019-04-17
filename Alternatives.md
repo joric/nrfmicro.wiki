@@ -1,7 +1,7 @@
 ### Adafruit Feather nRF52840 Express
 
 [Adafruit Feather](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/downloads)
-(sells for [$24.95](https://www.adafruit.com/product/4062)), uses [MDBT50Q](https://www.raytac.com/upload/download_files/1bca545683ea4caf48e1ec796c09b9d9.pdf) module (module size is 10.5x15.5mm, module price starts from [$8.89](https://www.ebay.com/itm//173373877282)), the board is NOT Pro Micro compatible. The [schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png) and [layout](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/downloads) are open source.
+(sells for [$24.95](https://www.adafruit.com/product/4062)), uses [MDBT50Q](https://www.raytac.com/upload/download_files/1bca545683ea4caf48e1ec796c09b9d9.pdf) module (module size is 10.5x15.5mm, module price starts from [$8.89](https://www.ebay.com/itm//173373877282)), [schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png) and [layout](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/downloads) are open source, but the board is NOT Pro Micro compatible.
 
 ![](https://cdn-learn.adafruit.com/guides/cropped_images/000/002/343/medium640/thumb.jpg?1546469094)
 
