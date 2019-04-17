@@ -6,7 +6,7 @@ Also please read [Software](https://github.com/joric/nrfmicro/wiki/Software) art
 
 ## Pictures
 
-![](https://i.imgur.com/5LyeVvp.jpg)
+![](https://i.imgur.com/1rkmPIp.jpg)
 
 More pictures: https://imgur.com/a/zUSlpPi
 
