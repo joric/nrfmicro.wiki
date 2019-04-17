@@ -66,7 +66,7 @@ Example output:
 
 ### Issues
 
-* no indication whether USB or Bluetooth is used, you can use P0.26 via 10K as [here](https://i.imgur.com/TUCRSRN.jpg)
+* no hardware BT/USB switch, you can hook P0.26 to SW1 via 10K as shown [here](https://i.imgur.com/TUCRSRN.jpg)
 
 ## References
 
