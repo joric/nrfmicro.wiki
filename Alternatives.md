@@ -5,7 +5,7 @@
 (sells for $24.95) - uses [MDBT50Q](https://www.ebay.com/itm//173373877282) module (10.5x15.5mm) could fit Pro Micro footrpints as well 
 ([mouser](https://www.mouser.com/Search/Refine?Keyword=MDBT50Q))
 ([datasheet](https://www.raytac.com/upload/download_files/1bca545683ea4caf48e1ec796c09b9d9.pdf))
-(module price starts from $16.03) (the board is NOT ProMicro compatible)
+(module price starts from $8.89) (the board is NOT ProMicro compatible)
 
 ![](https://cdn-learn.adafruit.com/guides/cropped_images/000/002/343/medium640/thumb.jpg?1546469094)
 
