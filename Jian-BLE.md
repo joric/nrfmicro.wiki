@@ -1,4 +1,4 @@
-Jian BLE is in very early alpha stage but it works on nRFMicro. You might need nRFMicro pinout, see the [[Hardware]] article. Also please read the [[Software]] article about building and uploading the software.
+Jian BLE is in very early alpha stage but it works on nRFMicro. You might need nRFMicro pinout, see [[Hardware]] article. Also please read [[Software]] article about building and uploading the software.
 
 Jian BLE repository:
 
