@@ -68,10 +68,6 @@ Example output:
 * Advanced keymap features and DIP switches
 * RGB underglow
 
-### Issues
-
-* no hardware BT/USB switch (you can hook up signal pin [P0.26 to SW1 via 10K resistor](https://i.imgur.com/TUCRSRN.jpg))
-
 ## References
 
 * https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/jian_ble
