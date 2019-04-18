@@ -41,7 +41,7 @@ Pairing is a little bit weird. **The init sequence is to turn on slave keyboard,
 
 ## Debugging
 
-Every nrf52 keyboard automatically creates two virtual interfaces on a single USB port - USB HID and USB Serial for debugging. Use terminal at 115200 baud to debug. You can debug Master and Slave simultaneously using two USB cables and two ports.
+Every nrf52 keyboard automatically creates two virtual interfaces on a single USB port - USB HID and USB Serial for debugging. Use terminal at 115200 baud to debug. You can debug both Master and Slave using two USB cables and two ports.
 
 Example output:
 
