@@ -1,5 +1,3 @@
-## Build log
-
 * Got PCB version 0.01 from the manufacturer (OSHPark), assembled two pieces, see the [pictures](https://imgur.com/a/zUSlpPi).
 Charger via Type-C works (4.2V on the battery), voltage regulator works (3.3V on VCC), module autodetection works.
 * Uploaded firmware after removing protection (it's either `nrfjprog --recover` from J-Link or [mass_erase](https://github.com/AndruPol/nrf52832-recover/issues/1) from BMP).
@@ -12,9 +10,3 @@ Charger via Type-C works (4.2V on the battery), voltage regulator works (3.3V on
 * Soldered everything for the test Jian build. External crystal [also works](https://devzone.nordicsemi.com/f/nordic-q-a/40627/zigbee-coordinator-production-configuration-missing-or-invalid/158061#158061) (tested, see the [picture](https://i.imgur.com/PMa9ZQh.jpg))
 * Managed to compile and run QMK firmware for the Jian keyboard ([fork](https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/jian_ble)) ([video](https://youtu.be/7cxeZ5oJXlo))
 * Drafted new release 0.03 with reversible layout (untested)
-
-#### Low priority issues
-
-* Charger indication is pretty annoying (red LED flashes if no battery), maybe use digital pin
-* Tactile Reset button would be nice (but there's almost no space for that)
-* Maybe add reverse polarity protection (those MCP73831's fry real fast)
