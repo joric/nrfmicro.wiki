@@ -14,7 +14,7 @@ More pictures: https://imgur.com/a/zUSlpPi
 
 ## References
 
-* [Adafruit Feather nRF52840 Express module reference schematics](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/downloads)
+* [Adafruit Feather nRF52840 Express module reference hardware and schematics](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/downloads)
 * https://github.com/sekigon-gonnoc/BLE-Micro-Pro (everything in Japanese, but check this out!)
 * https://github.com/adafruit/Adafruit_nRF52_Bootloader
 * [Adafruit Feather nRF52840 Express pinout (read carefully)](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/pinouts)
