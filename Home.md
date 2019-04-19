@@ -12,10 +12,6 @@ There's almost no wiggle room on a double-layer board this size so I had to rema
 
 More pictures: https://imgur.com/a/zUSlpPi
 
-## Video
-
-[![](http://img.youtube.com/vi/KDUTHB6yIeg/0.jpg)](https://youtu.be/KDUTHB6yIeg)
-
 ## References
 
 * [Adafruit Feather nRF52840 Express module reference schematics](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/downloads)
