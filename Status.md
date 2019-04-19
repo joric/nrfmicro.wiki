@@ -12,23 +12,6 @@ Charger via Type-C works (4.2V on the battery), voltage regulator works (3.3V on
 * Soldered everything for the test Jian build. External crystal [also works](https://devzone.nordicsemi.com/f/nordic-q-a/40627/zigbee-coordinator-production-configuration-missing-or-invalid/158061#158061) (tested, see the [picture](https://i.imgur.com/PMa9ZQh.jpg))
 * Managed to compile and run QMK firmware for the Jian keyboard ([fork](https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/jian_ble)) ([video](https://youtu.be/7cxeZ5oJXlo))
 
-### Version 0.02 PCB changelog
-
-* fixed Type-C - SMD pads, flipped footprint, added CC pulldowns, tested on the bench
-* fixed MicroUSB footprint (pads and lower mounting legs moved 0.25 mm up)
-* fixed Pro Micro and battery footprints (every hole is 0.85mm now)
-* swapped places for R3 and C4 to make it look a little bit nicer
-* enlarged holes for E73 underside pads from 0.3mm to 0.5mm for easier soldering
-
-### Version 0.01 PCB issues
-
-* **Type-C doesn't work - swapped D+/D- for A-C cables, not powering up from C-C cables (no client signature, needs 5.1K pulldowns)**
-* **2-pin SMD crystals this size are rare, should be either 2-pin TH or 4-pin oscillator (crystal capacitors are optional)**
-* Holes for E73 underside pads are just 0.3mm, they should be bigger for the solder to flow
-* GND hole (BAT-) is 0.75 mm instead of 0.825 (seems small for spring headers too, should've used 0.85)
-* SWC/SWD pins are swapped (SWD, SWC, GND, VCC), standard connector should be SWC, SWD, GND, VCC
-* MicroUSB footprint is a bit [misaligned](https://i.imgur.com/qf8ukQi.jpg) (sits just fine with slightly bent mounts), pads are shifted back too much
-
 #### Low priority issues
 
 * Charger indication is pretty annoying (red LED flashes if no battery), maybe use digital pin
