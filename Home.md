@@ -6,16 +6,6 @@ See project development status on the [[Status]] page.
 
 There's almost no wiggle room on a double-layer board this size so I had to remap GPIO pins to the closest physical positions. The rest is taken from [Adafruit Feather schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png) almost verbatim (see [[Alternatives]]), considering E73-2G4M08S1C and MDBT50Q modules have different sets of pins.
 
-## Issues
-
-### Bluetooth reception issues
-
-There is a huge lag on the upside-down mounted modules. Must be design and layout problems, there are no keepout areas and the Bluetooth antenna on the flipped module is [really](https://i.imgur.com/dWGVXNG.jpg) pretty much [blocked](https://i.imgur.com/mrwLPWA.jpg) from all sides. Check out my [reversible](https://github.com/joric/nrfmicro/tree/reversible/) design if your keyboard needs flipped module. You also might consider [soldering](https://i.imgur.com/pX2y39k.jpg) pigtail [antenna](https://i.imgur.com/GLDwP3F.jpg) to the module (it really helps). It does NOT depend on whether you're using an external crystal or [internal oscillator](https://github.com/joric/qmk_firmware/blob/nrf52-jian/keyboards/jian_ble/board/custom_board.h).
-
-### No hardware USB/BT switch
-
-You can hook up signal pin [P0.26 to SW1 via 10K resistor](https://i.imgur.com/TUCRSRN.jpg). See [[Jian-BLE]] firmware for the details.
-
 ## Pictures
 
 ![](https://i.imgur.com/PFd7AP7.jpg)
