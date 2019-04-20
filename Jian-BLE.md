@@ -35,7 +35,7 @@ Slave half is symmetrical but unfortunately it doesn't respond to shortcuts befo
 
 Pairing is a little bit weird. **The init sequence is to turn on slave keyboard, turn on master keyboard, erase all bonds on the master, run advertising without whitelist on the master**, then pair master keyboard with the computer.
 
-**To reconnect master to the computer you need to restart advertising without whitelist yet again, it doesn't connect automatically.** Each time you powering on the keyboard you need to press shortcut that runs advertising (recent nrf52 QMK revision introduced a define that fixes that, `ENABLE_STARTUP_ADV_NOLIST`).
+**To reconnect master to the computer you have to restart advertising without whitelist yet again, it does not connect automatically.** Recent nrf52 QMK revision introduced a define that fixes that, `ENABLE_STARTUP_ADV_NOLIST`.
 
 **If you're having problems with the slave keyboard bonding with the master keyboard, you need to erase bonds on the slave keyboard as well.** Press 3 first keys on row 0 on the slave keyboard simultaneosly while powering it on (it's thumb keys on Jian). When halves are bonded there's no preferred order of powering them on, they will connect to each other anyway.
 
