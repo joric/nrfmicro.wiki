@@ -8,12 +8,15 @@ I recommend [Bluepill](https://www.aliexpress.com/item//32583160323.html) board 
 Modules arrive factory-locked, you have to unlock them first. You can use either standard J-Link, ST-Link with the latest OpenOCD (untested) or Blackmagic programmer.
 
 #### J-Link
-
-`nrfjprog --recover`
+```
+nrfjprog --recover --log
+```
 
 #### ST-Link
 
-`openocd -d2 -f interface/cmsis-dap.cfg -f target/nrf52.cfg -c "nrf52.dap apreg 1 0x04 0x01"`
+```
+openocd -d2 -f interface/cmsis-dap.cfg -f target/nrf52.cfg -c "nrf52.dap apreg 1 0x04 0x01"
+```
 
 #### Blackmagic 
 
@@ -24,7 +27,6 @@ arm-none-eabi-gdb --batch -ex "target extended-remote \\.\COM5" -ex "mon swdp_sc
 ```
 
 (Target 1 is protected and "mon erase_mass" is the only available command on target 2, after erasing with "mon erase_mass" on target 2, the next scan should recognize target 1 as Nordic nRF52.)
-
 
 ### Flashing bootloader
 
