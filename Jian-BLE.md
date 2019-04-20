@@ -37,7 +37,7 @@ Pairing is a little bit weird. **The init sequence is to turn on slave keyboard,
 
 **To reconnect master to the computer you have to restart advertising without whitelist yet again, it does not connect automatically.** Recent nrf52 QMK revision introduced a define that fixes that, `ENABLE_STARTUP_ADV_NOLIST`.
 
-**If you're having problems with the slave keyboard, you need to erase bonds on the slave keyboard as well.** Press 3 first keys on row 0 on the slave keyboard simultaneosly while powering it on (it's thumb keys on Jian). When halves are bonded there's no preferred order of powering them on.
+**If you're having problems with the slave keyboard, you need to erase bonds on the slave keyboard as well.** Press 3 first keys on row 0 on the slave keyboard simultaneosly while powering it on (it's thumb keys on Jian). When halves are bonded there's no preferred order of turning them on.
 
 ## Debugging
 
