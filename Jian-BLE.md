@@ -74,4 +74,3 @@ Example output:
 * https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/jian_ble
 * https://github.com/sekigon-gonnoc/BLE-Micro-Pro (please read this)
 * https://github.com/KGOH/qmk_firmware/tree/dev_branch/keyboards/jian
-* https://github.com/joric/nrfmicro
