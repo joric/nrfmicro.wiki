@@ -16,11 +16,12 @@ Uses MDBT50Q module (10.5x15.5mm, sells for $8.89)
 
 ### Particle.io Xenon
 
-Closed source, nRF52840-based, assembled board sells for about $15
+Open source, nRF52840-based, assembled board sells for about $15
  
 * https://docs.particle.io/xenon
 * https://store.particle.io/products/xenon
 * https://docs.particle.io/datasheets/mesh/xenon-datasheet
+* https://github.com/particle-iot/xenon
 
 No particular module is used, nRF52840 is apparently soldered on board
 
