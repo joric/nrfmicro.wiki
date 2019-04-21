@@ -3,9 +3,9 @@
 Schematic and PCB are open source
 
 * https://www.adafruit.com/product/4062 (sells for $24.95)
-* https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/downloads
-* https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png
 * https://github.com/adafruit/Adafruit-nRF52-Bluefruit-Feather-PCB
+* [Downloads](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/downloads)
+* [Schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png)
 
 Uses MDBT50Q module (10.5x15.5mm, sells for $8.89)
 
