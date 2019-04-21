@@ -9,7 +9,7 @@ Schematic and PCB are open source
 
 Uses MDBT50Q module (10.5x15.5mm, sells for $8.89)
 
-* https://www.ebay.com/itm//173373877282U
+* https://www.ebay.com/itm//173373877282
 * https://www.raytac.com/upload/download_files/1bca545683ea4caf48e1ec796c09b9d9.pdf
 
 ![](https://cdn-learn.adafruit.com/guides/cropped_images/000/002/343/medium640/thumb.jpg?1546469094)
