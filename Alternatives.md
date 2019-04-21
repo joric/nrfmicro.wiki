@@ -22,7 +22,7 @@ Nordic nRF52840-based, MCU soldered on board, sells for about $15
 * https://store.particle.io/products/xenon
 * https://docs.particle.io/datasheets/mesh/xenon-datasheet
 
-![](https://docs.particle.io/datasheets/mesh/xenon-datasheet/)
+![](https://cdn.shopify.com/s/files/1/0925/6626/products/xenon_top.jpg?v=1542762789)
 
 ### BLE-Micro-Pro
 
