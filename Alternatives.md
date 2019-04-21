@@ -40,4 +40,8 @@ Uses BL654 module (module size is 10x15mm, sells for $15.97)
 * https://www.mouser.com/datasheet/2/223/BL654_Datasheet_v1_2-1479813.pdf
 * https://www.mouser.com/Search/Refine?Keyword=bl654
 
+Uses QMK firmware
+
+* https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52
+
 ![](https://booth.pximg.net/c/620x620/9eb59d13-a644-4951-8279-08a5340df148/i/1177319/2aa406c2-97a5-445d-8579-af781a6cc70d_base_resized.jpg)
