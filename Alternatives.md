@@ -21,9 +21,10 @@ Open source, nRF52840-based, assembled board sells for about $15
 * https://docs.particle.io/xenon
 * https://store.particle.io/products/xenon
 * https://docs.particle.io/datasheets/mesh/xenon-datasheet
-* https://github.com/particle-iot/xenon
 
 No module is used, nRF52840 soldered on board. Meets the Adafruit Feather [specification](https://learn.adafruit.com/adafruit-feather/feather-specification) in dimensions and pinout.
+
+* https://github.com/particle-iot/xenon
 
 ![](https://cdn.shopify.com/s/files/1/0925/6626/products/xenon_top.jpg?v=1542762789)
 
