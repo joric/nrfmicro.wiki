@@ -33,9 +33,9 @@ nRF52840-based, 18x13.5x1.6mm, sells for $10.11
 
 ### Adafruit Feather nRF52840 Express
 
-Uses MDBT50Q module. Schematic and PCB are open source.
+Uses MDBT50Q module. Schematic and PCB are open source. Sells for $24.95.
 
-* https://www.adafruit.com/product/4062 (sells for $24.95)
+* https://www.adafruit.com/product/4062
 * https://github.com/adafruit/Adafruit-nRF52-Bluefruit-Feather-PCB
 * [Adafruit Feather nRF52840 Express Downloads](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/downloads)
 * [Adafruit Feather nRF52840 Express Schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png)
@@ -44,14 +44,11 @@ Uses MDBT50Q module. Schematic and PCB are open source.
 
 ### Particle.io Xenon
 
-Open source, nRF52840-based, assembled board sells for about $15
+Open source, nRF52840-based, assembled board sells for about $15. No module is used, nRF52840 soldered on board. Meets the Adafruit Feather [specification](https://learn.adafruit.com/adafruit-feather/feather-specification) in dimensions and pinout.
  
 * https://docs.particle.io/xenon
 * https://store.particle.io/products/xenon
 * https://docs.particle.io/datasheets/mesh/xenon-datasheet
-
-No module is used, nRF52840 soldered on board. Meets the Adafruit Feather [specification](https://learn.adafruit.com/adafruit-feather/feather-specification) in dimensions and pinout.
-
 * https://github.com/particle-iot/xenon
 
 ![](https://cdn.shopify.com/s/files/1/0925/6626/products/xenon_top.jpg?v=1542762789)
