@@ -35,7 +35,7 @@ nRF52840-based, 18x13.5x1.6mm, sells for $10.11
 
 ### Adafruit Feather nRF52840 Express
 
-Uses MDBT50Q module. Schematic and PCB are open source. Sells for $24.95.
+NOT Pro-Micro compatible. Uses MDBT50Q module. Schematic and PCB are open source. Sells for $24.95.
 
 * https://www.adafruit.com/product/4062
 * https://github.com/adafruit/Adafruit-nRF52-Bluefruit-Feather-PCB
@@ -46,7 +46,7 @@ Uses MDBT50Q module. Schematic and PCB are open source. Sells for $24.95.
 
 ### Particle.io Xenon
 
-Open source, nRF52840-based, assembled board sells for about $15. No module is used, nRF52840 soldered on board. Meets the Adafruit Feather [specification](https://learn.adafruit.com/adafruit-feather/feather-specification) in dimensions and pinout.
+NOT Pro-Micro compatible. Open source, nRF52840-based, assembled board sells for about $15. No module is used, nRF52840 soldered on board. Meets the Adafruit Feather [specification](https://learn.adafruit.com/adafruit-feather/feather-specification) in dimensions and pinout.
  
 * https://docs.particle.io/xenon
 * https://store.particle.io/products/xenon
@@ -57,7 +57,7 @@ Open source, nRF52840-based, assembled board sells for about $15. No module is u
 
 ### BLE-Micro-Pro
 
-Uses BL654 module and QMK firmware, assembled board sells for about $36. Schematic is open, but no PCB gerbers available for this board.
+Pro-Micro compatible. Uses BL654 module and QMK firmware, assembled board sells for about $36. Schematic is open, but no PCB gerbers available for this board.
 
 * Shop: https://nogikes.booth.pm
 * https://github.com/sekigon-gonnoc/BLE-Micro-Pro
