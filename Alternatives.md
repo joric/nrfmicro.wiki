@@ -1,4 +1,4 @@
-Hardware listed below is NOT compatible with nRFMicro, it's just to consider possibilites.
+Hardware listed below is NOT compatible with nRFMicro, it's just to consider possibilities.
 
 ## Modules
 
