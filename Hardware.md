@@ -54,3 +54,4 @@ I could not get oval holes on PCBS.io, it needs a few drill holes along the axis
 * enable "Use Protel filename extensions"
 * disable "Edge.Cuts" layer, enable "Margin" layer (make sure it matches Edge.Cuts)
 * drill file - enable "PTH and NPTH in a single file"
+* (IMPORTANT) manually replace all oval pads with a few round pads in series
