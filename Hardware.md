@@ -48,3 +48,68 @@ P1.6  |B5    |PIN12 |PIN13 |B6    |P1.11
 
 
 
+## Modules
+
+### Raytac MDBT50Q
+
+nRF52840-based, 10.5x15.5mm, sells for $8.89
+
+* https://www.ebay.com/itm//173373877282
+* https://www.raytac.com/upload/download_files/1bca545683ea4caf48e1ec796c09b9d9.pdf
+
+![](https://i.imgur.com/545gZUj.png)
+
+### Lairdtech BL654
+
+nRF52840-based, 10x15mm, sells for $15.97
+
+* https://fccid.io/SQGBL654/User-Manual/Users-Manual-3905952.pdf
+* https://www.lairdconnect.com/bl654-ble-modules-and-development-kits
+* https://www.mouser.com/datasheet/2/223/BL654_Datasheet_v1_2-1479813.pdf
+* https://www.mouser.com/Search/Refine?Keyword=bl654
+
+![](https://i.imgur.com/IB5wYVI.jpg)
+
+### Holyot YJ-18010
+
+nRF52840-based, 18x13.5x1.6mm, sells for $10.11
+
+* Footprint: [Holyiot_YJ-18010-nRF52840.kicad_mod](https://raw.githubusercontent.com/joric/nrfmicro/master/hardware/nrfmicro.pretty/Holyiot_YJ-18010-nRF52840.kicad_mod)
+* Aliexpress: https://www.aliexpress.com/item//32868365660.html ($10.11 for 1 pcs, ~$7 in bulks)
+
+![](https://i.imgur.com/UtDb5IB.jpg)
+
+## Assembled boards
+
+### Adafruit Feather nRF52840 Express
+
+Uses MDBT50Q module. Schematic and PCB are open source. Sells for $24.95.
+
+* https://www.adafruit.com/product/4062
+* https://github.com/adafruit/Adafruit-nRF52-Bluefruit-Feather-PCB
+* [Adafruit Feather nRF52840 Express Downloads](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/downloads)
+* [Adafruit Feather nRF52840 Express Schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png)
+
+![](https://cdn-learn.adafruit.com/guides/cropped_images/000/002/343/medium640/thumb.jpg?1546469094)
+
+### Particle.io Xenon
+
+Open source, nRF52840-based, assembled board sells for about $15. No module is used, nRF52840 soldered on board. Meets the Adafruit Feather [specification](https://learn.adafruit.com/adafruit-feather/feather-specification) in dimensions and pinout.
+ 
+* https://docs.particle.io/xenon
+* https://store.particle.io/products/xenon
+* https://docs.particle.io/datasheets/mesh/xenon-datasheet
+* https://github.com/particle-iot/xenon
+
+![](https://cdn.shopify.com/s/files/1/0925/6626/products/xenon_top.jpg?v=1542762789)
+
+### BLE-Micro-Pro
+
+Uses BL654 module and QMK firmware, assembled board sells for about $36. Schematic is open, but no PCB gerbers available for this board.
+
+* Shop: https://nogikes.booth.pm
+* https://github.com/sekigon-gonnoc/BLE-Micro-Pro
+* https://github.com/sekigon-gonnoc/BLE-Micro-Pro/blob/master/schematic.pdf
+* https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52
+
+![](https://booth.pximg.net/c/620x620/9eb59d13-a644-4951-8279-08a5340df148/i/1177319/2aa406c2-97a5-445d-8579-af781a6cc70d_base_resized.jpg)
