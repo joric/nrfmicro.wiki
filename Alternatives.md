@@ -1,3 +1,5 @@
+## Assembled boards
+
 ### Adafruit Feather nRF52840 Express
 
 Schematic and PCB are open source
@@ -46,3 +48,12 @@ Uses QMK firmware
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52
 
 ![](https://booth.pximg.net/c/620x620/9eb59d13-a644-4951-8279-08a5340df148/i/1177319/2aa406c2-97a5-445d-8579-af781a6cc70d_base_resized.jpg)
+
+## Modules
+
+### Holyot YJ-18010-nRF52840
+
+Dimensions: 18x14x1.6mm (appears to be a little bit larger than ideal but fits)
+
+* Footprint: [Holyiot_YJ-18010-nRF52840.kicad_mod](https://github.com/joric/nrfmicro/blob/master/hardware/nrfmicro.pretty/)
+* Aliexpress: https://www.aliexpress.com/item//32868365660.html ($10.11 for 1 pcs, ~$7 in bulks)
