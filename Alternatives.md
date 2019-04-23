@@ -5,11 +5,15 @@
 * https://www.ebay.com/itm//173373877282
 * https://www.raytac.com/upload/download_files/1bca545683ea4caf48e1ec796c09b9d9.pdf
 
+![](https://i.imgur.com/545gZUj.png)
+
 ### Lairdtech BL654 (module size is 10x15mm, sells for $15.97)
 
 * https://www.lairdconnect.com/bl654-ble-modules-and-development-kits
 * https://www.mouser.com/datasheet/2/223/BL654_Datasheet_v1_2-1479813.pdf
 * https://www.mouser.com/Search/Refine?Keyword=bl654
+
+![](https://i.imgur.com/IB5wYVI.jpg)
 
 ### Holyot YJ-18010-nRF52840 (18x13.5x1.6mm, sells for $10.11)
 
