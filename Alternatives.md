@@ -1,3 +1,5 @@
+Hardware listed below is NOT compatible with nRFMicro, it's just to consider possibilites.
+
 ## Modules
 
 ### Raytac MDBT50Q
