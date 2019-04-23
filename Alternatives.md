@@ -2,7 +2,7 @@
 
 ### Holyot YJ-18010-nRF52840
 
-Dimensions: 18x14x1.6mm (appears to be a little bit large but fits)
+Dimensions: 18x13.5x1.6mm
 
 * Footprint: [Holyiot_YJ-18010-nRF52840.kicad_mod](https://raw.githubusercontent.com/joric/nrfmicro/master/hardware/nrfmicro.pretty/Holyiot_YJ-18010-nRF52840.kicad_mod)
 * Aliexpress: https://www.aliexpress.com/item//32868365660.html ($10.11 for 1 pcs, ~$7 in bulks)
