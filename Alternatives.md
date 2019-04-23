@@ -55,11 +55,11 @@ Open source, nRF52840-based, assembled board sells for about $15. No module is u
 
 ### BLE-Micro-Pro
 
-Uses BL654 module and QMK firmware. Schematic is open but no PCB gerbers available for this board.
+Uses BL654 module and QMK firmware. Schematic is open but no PCB gerbers available for this board. Sells for about $36.
 
+* Shop: https://nogikes.booth.pm
 * https://github.com/sekigon-gonnoc/BLE-Micro-Pro
 * https://github.com/sekigon-gonnoc/BLE-Micro-Pro/blob/master/schematic.pdf
-* https://nogikes.booth.pm (assembled board sells for about $36)
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52
 
 ![](https://booth.pximg.net/c/620x620/9eb59d13-a644-4951-8279-08a5340df148/i/1177319/2aa406c2-97a5-445d-8579-af781a6cc70d_base_resized.jpg)
