@@ -1,13 +1,17 @@
 ## Modules
 
-### Raytac MDBT50Q (nRF52840-based, 10.5x15.5mm, sells for $8.89)
+### Raytac MDBT50Q
+
+nRF52840-based, 10.5x15.5mm, sells for $8.89
 
 * https://www.ebay.com/itm//173373877282
 * https://www.raytac.com/upload/download_files/1bca545683ea4caf48e1ec796c09b9d9.pdf
 
 ![](https://i.imgur.com/545gZUj.png)
 
-### Lairdtech BL654 (nRF52840-based, 10x15mm, sells for $15.97)
+### Lairdtech BL654
+
+nRF52840-based, 10x15mm, sells for $15.97
 
 * https://fccid.io/SQGBL654/User-Manual/Users-Manual-3905952.pdf
 * https://www.lairdconnect.com/bl654-ble-modules-and-development-kits
@@ -16,7 +20,9 @@
 
 ![](https://i.imgur.com/IB5wYVI.jpg)
 
-### Holyot YJ-18010 (nRF52840-based, 18x13.5x1.6mm, sells for $10.11)
+### Holyot YJ-18010
+
+nRF52840-based, 18x13.5x1.6mm, sells for $10.11
 
 * Footprint: [Holyiot_YJ-18010-nRF52840.kicad_mod](https://raw.githubusercontent.com/joric/nrfmicro/master/hardware/nrfmicro.pretty/Holyiot_YJ-18010-nRF52840.kicad_mod)
 * Aliexpress: https://www.aliexpress.com/item//32868365660.html ($10.11 for 1 pcs, ~$7 in bulks)
