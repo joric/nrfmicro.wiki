@@ -4,7 +4,7 @@
 
 Dimensions: 18x14x1.6mm (appears to be a little bit larger than ideal but fits)
 
-* Footprint: [Holyiot_YJ-18010-nRF52840.kicad_mod](https://github.com/joric/nrfmicro/blob/master/hardware/nrfmicro.pretty/Holyiot_YJ-18010-nRF52840.kicad_mod)
+* Footprint: [Holyiot_YJ-18010-nRF52840.kicad_mod](https://github.com/joric/nrfmicro/blob/master/hardware/nrfmicro.pretty/Holyiot_YJ-18010-nRF52840.kicad_mod?raw)
 * Aliexpress: https://www.aliexpress.com/item//32868365660.html ($10.11 for 1 pcs, ~$7 in bulks)
 
 ![](http://ae01.alicdn.com/kf/HTB17bcuhyMnBKNjSZFCq6x0KFXa6.jpg)
