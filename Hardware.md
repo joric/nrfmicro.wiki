@@ -47,6 +47,10 @@ P1.6  |B5    |PIN12 |PIN13 |B6    |P1.11
 * https://pcbs.io ($3.77 for 4 PCBs, needs margins instead of edge cuts, can't do plated slots)
 
 ### PCBS.io plot options
+
+I could not get oval holes on PCBS.io, probably needs a few drill holes placed by hand.
+
 * enable "Exclude PCB Edge layer from other layers"
 * enable "Use Protel filename extensions"
 * disable "Edge.Cuts" layer, enable "Margin" layer (make sure it matches Edge.Cuts)
+* drill file - enable "PTH and NPTH in a single file", Oval Holes options do not seem to help.
