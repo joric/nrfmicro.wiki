@@ -52,6 +52,6 @@ PCBS.io needs a few round drill holes instead of slots. Oval Holes options do no
 
 * enable "Exclude PCB Edge layer from other layers"
 * enable "Use Protel filename extensions"
-* disable "Edge.Cuts" layer, enable "Margin" layer (make sure it matches Edge.Cuts)
+* disable "Edge.Cuts" layer, enable "Margin" layer (make sure it matches Edge.Cuts and it's the only Margin layer)
 * drill file - enable "PTH and NPTH in a single file"
 * (IMPORTANT) manually replace all oval pads with a few round pads in series
