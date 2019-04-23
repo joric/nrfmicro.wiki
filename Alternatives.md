@@ -1,8 +1,17 @@
 ## Modules
 
-### Holyot YJ-18010-nRF52840
+### Raytac MDBT50Q (10.5x15.5mm, sells for $8.89)
 
-Dimensions: 18x13.5x1.6mm
+* https://www.ebay.com/itm//173373877282
+* https://www.raytac.com/upload/download_files/1bca545683ea4caf48e1ec796c09b9d9.pdf
+
+### Lairdtech BL654 (module size is 10x15mm, sells for $15.97)
+
+* https://www.lairdconnect.com/bl654-ble-modules-and-development-kits
+* https://www.mouser.com/datasheet/2/223/BL654_Datasheet_v1_2-1479813.pdf
+* https://www.mouser.com/Search/Refine?Keyword=bl654
+
+### Holyot YJ-18010-nRF52840 (18x13.5x1.6mm, sells for $10.11)
 
 * Footprint: [Holyiot_YJ-18010-nRF52840.kicad_mod](https://raw.githubusercontent.com/joric/nrfmicro/master/hardware/nrfmicro.pretty/Holyiot_YJ-18010-nRF52840.kicad_mod)
 * Aliexpress: https://www.aliexpress.com/item//32868365660.html ($10.11 for 1 pcs, ~$7 in bulks)
@@ -13,17 +22,12 @@ Dimensions: 18x13.5x1.6mm
 
 ### Adafruit Feather nRF52840 Express
 
-Schematic and PCB are open source
+Uses MDBT50Q module. Schematic and PCB are open source.
 
 * https://www.adafruit.com/product/4062 (sells for $24.95)
 * https://github.com/adafruit/Adafruit-nRF52-Bluefruit-Feather-PCB
 * [Adafruit Feather nRF52840 Express Downloads](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/downloads)
 * [Adafruit Feather nRF52840 Express Schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png)
-
-Uses MDBT50Q module (10.5x15.5mm, sells for $8.89)
-
-* https://www.ebay.com/itm//173373877282
-* https://www.raytac.com/upload/download_files/1bca545683ea4caf48e1ec796c09b9d9.pdf
 
 ![](https://cdn-learn.adafruit.com/guides/cropped_images/000/002/343/medium640/thumb.jpg?1546469094)
 
@@ -43,16 +47,11 @@ No module is used, nRF52840 soldered on board. Meets the Adafruit Feather [speci
 
 ### BLE-Micro-Pro
 
-Schematic is open but no PCB gerbers available for this board
+Uses BL654 module. Schematic is open but no PCB gerbers available for this board.
 
 * https://github.com/sekigon-gonnoc/BLE-Micro-Pro
 * https://github.com/sekigon-gonnoc/BLE-Micro-Pro/blob/master/schematic.pdf
 * https://nogikes.booth.pm (assembled board sells for about $36)
-
-Uses BL654 module (module size is 10x15mm, sells for $15.97)
-
-* https://www.mouser.com/datasheet/2/223/BL654_Datasheet_v1_2-1479813.pdf
-* https://www.mouser.com/Search/Refine?Keyword=bl654
 
 Uses QMK firmware
 
