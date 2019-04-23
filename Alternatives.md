@@ -9,6 +9,7 @@
 
 ### Lairdtech BL654 (nRF52840-based, 10x15mm, sells for $15.97)
 
+* https://fccid.io/SQGBL654/User-Manual/Users-Manual-3905952.pdf
 * https://www.lairdconnect.com/bl654-ble-modules-and-development-kits
 * https://www.mouser.com/datasheet/2/223/BL654_Datasheet_v1_2-1479813.pdf
 * https://www.mouser.com/Search/Refine?Keyword=bl654
