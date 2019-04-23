@@ -15,7 +15,7 @@
 * [Micro USB Type-B female connector, 5-pin, 4 Legs, 90 Degree](https://www.aliexpress.com/item/10-Pcs-Silver-Tone-Micro-USB-Type-B-5-Pin-Female-Socket-Connector-SMD-4-Legs/32884015517.html) (optional, $0.03 on Aliexpress)
 
 Most SMD packages originaly were 0805, but eventually became 0603 to reduce height.
-I recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Aliexpress store (10-100pcs SMD tapes for $1, combined shipping).
+I recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Aliexpress store (10-100pcs SMD tapes for $1, combined shipping). See schematic pdf in the [releases section](https://github.com/joric/nrfmicro/releases).
 
 ## nRFMicro pinout
 
