@@ -30,6 +30,12 @@ nRF52840-based, 18x13.5x1.6mm, sells for $10.11
 
 ![](https://i.imgur.com/UtDb5IB.jpg)
 
+### Other modules
+
+Mind that anything that's wider than about 13.5mm won't fit on a Pro Micro footprint
+
+* [SKYLAB SKB501](https://www.aliexpress.com/item/SKYLAB-Long-Distance-ARM-M4-Core-bluetooth-dongle-5-0-bluetooth-5-0-dongle-nRF52-nrf52840/32982453902.html) ought to be 13.7x17.4mm and it fits just fine, and it's about the cheapest on Aliexpress ($8.53 total). BUT. There is **NO USB** on this SKYLAB-SKB501 module, no USB pins in the pinout albeit it's nRF52840.
+
 ## Assembled boards
 
 ### Adafruit Feather nRF52840 Express
