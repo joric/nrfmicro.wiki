@@ -4,7 +4,7 @@ Hardware listed below is NOT compatible with nRFMicro (yet)
 
 #### Raytac MDBT50Q
 
-nRF52840-based, 10.5x15.5mm, sells for $8.89
+Used in Adafruit Feather nRF52840 Express, nRF52840-based, 10.5x15.5mm, sells for $8.89
 
 * https://www.ebay.com/itm//173373877282
 * https://www.raytac.com/upload/download_files/1bca545683ea4caf48e1ec796c09b9d9.pdf
@@ -13,7 +13,7 @@ nRF52840-based, 10.5x15.5mm, sells for $8.89
 
 #### Lairdtech BL654
 
-nRF52840-based, 10x15mm, sells for $15.97
+Used in BLE-Pro-Micro, nRF52840-based, 10x15mm, sells for $15.97
 
 * https://fccid.io/SQGBL654/User-Manual/Users-Manual-3905952.pdf
 * https://www.lairdconnect.com/bl654-ble-modules-and-development-kits
