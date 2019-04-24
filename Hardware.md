@@ -58,7 +58,7 @@ It needs round drill holes instead of slots. Oval Holes options do not seem to h
 
 ## Other hardware
 
-Hardware listed below is NOT compatible with nRFMicro, it's added just in case.
+Hardware listed below is NOT compatible with nRFMicro (yet)
 
 ### Modules
 
