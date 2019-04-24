@@ -48,7 +48,7 @@ P1.6  |B5    |PIN12 |PIN13 |B6    |P1.11
 
 ### PCBS.io plot options
 
-PCBS.io needs round holes instead of the slots on the drill layer. Kicad can't do it automatically.
+PCBS.io needs round holes on the drill layer. Kicad can't convert oval holes automatically.
 
 * enable "Exclude PCB Edge layer from other layers"
 * enable "Use Protel filename extensions"
