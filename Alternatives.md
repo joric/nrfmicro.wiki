@@ -64,7 +64,7 @@ NOT Pro-Micro compatible. Open source, nRF52840-based, assembled board sells for
 
 Pro-Micro compatible. Uses BL654 module and QMK firmware, assembled board sells for about $36. Schematic is open, but no PCB gerbers available for this board.
 
-* Shop: https://nogikes.booth.pm
+* https://nogikes.booth.pm (Online shop)
 * https://github.com/sekigon-gonnoc/BLE-Micro-Pro
 * https://github.com/sekigon-gonnoc/BLE-Micro-Pro/blob/master/schematic.pdf
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52
