@@ -26,7 +26,6 @@ nRF52840-based, 10x15mm, sells for $15.97
 
 nRF52840-based, 18x13.5x1.6mm, sells for $10.11
 
-* Footprint: [Holyiot_YJ-18010-nRF52840.kicad_mod](https://raw.githubusercontent.com/joric/nrfmicro/master/hardware/nrfmicro.pretty/Holyiot_YJ-18010-nRF52840.kicad_mod)
 * Aliexpress: https://www.aliexpress.com/item//32868365660.html ($10.11 for 1 pcs, ~$7 in bulks)
 
 ![](https://i.imgur.com/UtDb5IB.jpg)
