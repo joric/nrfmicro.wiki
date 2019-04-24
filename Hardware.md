@@ -51,7 +51,7 @@ P1.6  |B5    |PIN12 |PIN13 |B6    |P1.11
 PCBS.io needs round holes on the drill layer. Kicad can't convert oval holes automatically.
 
 * (IMPORTANT) manually replace all oval pads with 4-5 round pads
+* disable "Edge.Cuts" layer, enable "Margin" layer (make sure it matches Edge.Cuts)
 * enable "Exclude PCB Edge layer from other layers"
 * enable "Use Protel filename extensions"
-* disable "Edge.Cuts" layer, enable "Margin" layer (make sure it matches Edge.Cuts)
 * (drill file) enable "PTH and NPTH in a single file"
