@@ -54,7 +54,7 @@ PCBS.io needs round holes on the drill layer. Kicad can't convert oval holes aut
 * enable "Use Protel filename extensions"
 * disable "Edge.Cuts" layer, enable "Margin" layer (make sure it matches Edge.Cuts)
 * drill file - enable "PTH and NPTH in a single file"
-* (IMPORTANT) manually replace all oval pads with a few round pads in series
+* (IMPORTANT) manually replace all oval pads with a few round pads next to each other
 
 ## Other hardware
 
