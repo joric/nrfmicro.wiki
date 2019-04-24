@@ -1,4 +1,4 @@
-## Features
+## nRFMicro Features
 
 * Hardware USB support with E73-2G4M08S1C (nRF52840), both Micro-USB and USB-C
 * Drop-in replacement for a regular Pro Micro board (PCB size 18.034mm x 33.274mm)
