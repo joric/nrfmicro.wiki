@@ -55,3 +55,5 @@ PCBS.io needs round holes on the drill layer. Kicad can't convert oval holes aut
 * enable "Exclude PCB Edge layer from other layers"
 * enable "Use Protel filename extensions"
 * (drill file) enable "PTH and NPTH in a single file"
+
+(There's a production-ready pcbs.io-compatible gerber files in the [releases section](https://github.com/joric/nrfmicro/releases).)
