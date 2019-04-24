@@ -1,4 +1,6 @@
-Hardware listed below is NOT compatible with nRFMicro (yet)
+Hardware listed below is NOT compatible with nRFMicro (yet). Also see Nordic pre-approved modules:
+
+* https://www.nordicsemi.com/Software-and-Tools/3rd-Party/3rd-party-modules
 
 ### Modules
 
