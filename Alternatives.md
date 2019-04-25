@@ -32,7 +32,7 @@ nRF52840-based, 18x13.5x1.6mm, sells for $10.11
 
 #### SKYLAB SKB501
 
-nRF52840-based, 13.7x14.7mm, sells for $5
+nRF52840-based, 13.7x14.7mm, sells for $8.53 ($6 in bulks)
 
 * https://www.aliexpress.com/item//32984570877.html
 * https://www.aliexpress.com/item//32982453902.html
