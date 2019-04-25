@@ -19,7 +19,7 @@
 ### Small SMD components
 
 Most SMD components are in 0603 packages to reduce height.
-I recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Aliexpress store (10-100pcs SMD tapes for $1, and you can **ship them all at once** with trackable shipping for $1 extra). The 32.768 kHz external crystal is optional (QMK firmware does not use it).
+I recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Aliexpress store (10-100pcs SMD tapes for $1, and you can **ship them all at once** with trackable shipping for extra $1). The 32.768 kHz external crystal is optional (QMK firmware does not use it).
 
 * [Various SMD resistors, 1K, 5.1K, 10K, 100K (0603 package)](https://www.aliexpress.com/item/100pcs-0603-SMD-1-8W-chip-resistor-resistors-0-ohm-10M-0R-1K-4-7K-4K7/32847135098.html) (you can replace 4.7K with 5.1K)
 * [MCP73831 Charger (SOT-23 package)](https://www.aliexpress.com/item/10PCS-MCP73831T-2ACI-OT-SOT23-5-MCP73831T-2ACI-SOT-MCP73831T-MCP73831-SMD-free-shipping/32714249253.html)
