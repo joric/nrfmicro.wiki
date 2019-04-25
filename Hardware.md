@@ -14,7 +14,7 @@
 * [16-pin USB Type-C female connector, top-mount, model MC-372](https://www.aliexpress.com/item//32840308311.html) ($0.19 on Aliexpress)
 * [Micro USB Type-B female connector, 5-pin, 4 Legs, 90 Degree](https://www.aliexpress.com/item/10-Pcs-Silver-Tone-Micro-USB-Type-B-5-Pin-Female-Socket-Connector-SMD-4-Legs/32884015517.html) (optional, $0.03 on Aliexpress)
 
-Most SMD packages originaly were 0805, but eventually became 0603 to reduce height.
+Most SMD packages became 0603 to reduce height.
 I recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Aliexpress store (10-100pcs SMD tapes for $1, and for an extra $1 you can ship them all at once with trackable shipping). The 32.768 kHz external crystal is optional. See [schematic](https://github.com/joric/nrfmicro/releases) for reference.
 
 * [Various SMD resistors, 1K, 5.1K, 10K, 100K (0603 package)](https://www.aliexpress.com/item/100pcs-0603-SMD-1-8W-chip-resistor-resistors-0-ohm-10M-0R-1K-4-7K-4K7/32847135098.html) (you can replace 4.7K with 5.1K)
