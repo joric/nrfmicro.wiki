@@ -10,7 +10,7 @@
 
 ## Bill of materials
 
-### Connectors and switches
+### Modules, connectors and switches
 
 * [CDEBYTE E73-2G4M08S1C-nRF52840 module](https://www.aliexpress.com/item//32944356249.html) (18x13mm, [$7.39](https://www.aliexpress.com/item//32944356249.html) or [$7.99](https://www.aliexpress.com/item//32906661666.html) Aliexpress, [$6](https://www.aliexpress.com/item//32956825918.html) in bulks)
 * [16-pin USB Type-C female connector, top-mount, model MC-372](https://www.aliexpress.com/item//32840308311.html) ($0.19 on Aliexpress)
