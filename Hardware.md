@@ -38,7 +38,7 @@ I recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Aliexpress st
 ### PCBS.io plot options
 
 PCBS.io needs round holes on the drill layer. Kicad can't convert oval holes automatically.
-There are production-ready [pcbs.io](https://pcbs.io/) compatible gerber files in the [releases section](https://github.com/joric/nrfmicro/releases). In case you need to modify and export the board, use the following steps:
+There are production-ready [pcbs.io](https://pcbs.io/) compatible gerber files in the [releases section](https://github.com/joric/nrfmicro/releases). In case you need to modify and plot the board yourself, use the following steps:
 
 * (IMPORTANT) manually replace all oval pads with 4-5 round pads
 * disable "Edge.Cuts" layer, enable "Margin" layer (make sure it matches Edge.Cuts)
