@@ -17,6 +17,14 @@
 Most SMD packages originaly were 0805, but eventually became 0603 to reduce height.
 I recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Aliexpress store (10-100pcs SMD tapes for $1, combined shipping). See schematic pdf in the [releases section](https://github.com/joric/nrfmicro/releases). The 32.768 kHz external crystal is optional.
 
+* [MCP73831 Charger](https://www.aliexpress.com/item/10PCS-MCP73831T-2ACI-OT-SOT23-5-MCP73831T-2ACI-SOT-MCP73831T-MCP73831-SMD-free-shipping/32714249253.html) (SOT-23 package)
+* [AO3407 P-Mosfet](https://www.aliexpress.com/item/50pcs-free-shipping-AO3407-3407-SOT23-3-MOSFET-MOSFT-P-Ch-30V-3-6A-64mOhm-new/32491247912.html)(SOT-23 package)
+* [1N5819 Schottky diode](https://www.aliexpress.com/item/100pcs-SMD-diode-0805-SOD-123-1N5819-1N4007-1N4148-SOD123-SOD-323-1206-1N4148WS-1N5819WS-B5819WS/32849879904.html) (SOD-123 package)
+* [AP2112K 3.3V voltage regulator](https://www.aliexpress.com/item/10PCS-AP2112K-3-3-SOT23-5-AP2112K-3-3TRG1-3-3V-0-6A-SOT25-2112-AP2112/32884059737.html) (SOT-23 package)
+* [10uF ceramic capacitors](https://www.aliexpress.com/item/100pcs-10uF-X5R-Error-20-6-3V-0603-SMD-Thick-Film-Chip-Multilayer-Ceramic-Capacitor/32810080463.html) (0603 package)
+* [Various color SMD LEDs](https://www.aliexpress.com/item/0603-SMD-LED-Kits-Red-Yellow-Blue-Green-White-5-colors-each-20pcs-electronic-diy-kit/32798686869.html) (0603 package)
+* [Various SMD resistors, 1K, 5.1K, 10K, 100K](https://www.aliexpress.com/item/100pcs-0603-SMD-1-8W-chip-resistor-resistors-0-ohm-10M-0R-1K-4-7K-4K7/32847135098.html) (0603 package, you can replace 4.7K with 5.1K)
+
 ## nRFMicro pinout
 
 nRFMicro | ProMicro | Left | Right | ProMicro | nRFMicro
