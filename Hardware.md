@@ -48,9 +48,7 @@ In case you need to modify and plot the board yourself:
 * enable "Use Protel filename extensions"
 * (drill file) enable "PTH and NPTH in a single file"
 
-Gerbers are now published on PCBS.io, so you don't even need to download anything:
-
-* https://pcbs.io/share/rEVPb
+nRFMicro gerbers are now [published on PCBS.io](https://pcbs.io/share/rEVPb), so you don't even need to download anything.
 
 ## nRFMicro pinout
 
