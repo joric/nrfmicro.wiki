@@ -8,23 +8,6 @@
 * Optional Crystal (2-pin, 32.768khz) and Inductor (0805 package, 10uH)
 * 0.85mm drill holes to provide [spring-loaded pin headers](https://yushakobo.jp/shop/a01mc-00/) support
 
-## PCB manufacturers
-
-* https://oshpark.com ($4.70 for 3 PCBs, including shipping), recommended!
-* https://pcbs.io ($3.77 for 4 PCBs, needs margins instead of edge cuts, can't do plated slots)
-
-### PCBS.io plot options
-
-PCBS.io needs round holes on the drill layer. Kicad can't convert oval holes automatically.
-
-* (IMPORTANT) manually replace all oval pads with 4-5 round pads
-* disable "Edge.Cuts" layer, enable "Margin" layer (make sure it matches Edge.Cuts)
-* enable "Exclude PCB Edge layer from other layers"
-* enable "Use Protel filename extensions"
-* (drill file) enable "PTH and NPTH in a single file"
-
-(There are production-ready pcbs.io-compatible gerber files in the [releases section](https://github.com/joric/nrfmicro/releases).)
-
 ## Bill of materials
 
 * [CDEBYTE E73-2G4M08S1C-nRF52840 module](https://www.aliexpress.com/item//32944356249.html) (18x13mm, [$7.39](https://www.aliexpress.com/item//32944356249.html) or [$7.99](https://www.aliexpress.com/item//32906661666.html) Aliexpress, [$6](https://www.aliexpress.com/item//32956825918.html) in bulks)
@@ -41,6 +24,23 @@ I recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Aliexpress st
 * [AP2112K 3.3V voltage regulator (SOT-23 package)](https://www.aliexpress.com/item/10PCS-AP2112K-3-3-SOT23-5-AP2112K-3-3TRG1-3-3V-0-6A-SOT25-2112-AP2112/32884059737.html)
 * [10uF ceramic capacitors (0603 package)](https://www.aliexpress.com/item/100pcs-10uF-X5R-Error-20-6-3V-0603-SMD-Thick-Film-Chip-Multilayer-Ceramic-Capacitor/32810080463.html)
 * [Various SMD LEDs (0603 package)](https://www.aliexpress.com/item/0603-SMD-LED-Kits-Red-Yellow-Blue-Green-White-5-colors-each-20pcs-electronic-diy-kit/32798686869.html)
+
+## PCB manufacturers
+
+* https://oshpark.com ($4.70 for 3 PCBs, including shipping), recommended!
+* https://pcbs.io ($3.77 for 4 PCBs, needs margins instead of edge cuts, can't do plated slots)
+
+### PCBS.io plot options
+
+PCBS.io needs round holes on the drill layer. Kicad can't convert oval holes automatically.
+
+* (IMPORTANT) manually replace all oval pads with 4-5 round pads
+* disable "Edge.Cuts" layer, enable "Margin" layer (make sure it matches Edge.Cuts)
+* enable "Exclude PCB Edge layer from other layers"
+* enable "Use Protel filename extensions"
+* (drill file) enable "PTH and NPTH in a single file"
+
+(There are production-ready pcbs.io-compatible gerber files in the [releases section](https://github.com/joric/nrfmicro/releases).)
 
 ## nRFMicro pinout
 
