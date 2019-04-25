@@ -1,6 +1,6 @@
 Welcome to the nrfmicro wiki!
 
-See project development status on the [[Status]] page.
+See project development status on the [[Status]] page. Also please use navigation sidebar.
 
 ## Disclaimer
 
