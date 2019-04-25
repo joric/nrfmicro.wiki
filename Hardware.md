@@ -10,12 +10,11 @@
 
 ## Bill of materials
 
-Most SMD packages became 0603 to reduce height.
-I recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Aliexpress store (10-100pcs SMD tapes for $1, and for an extra $1 you can ship them all at once with trackable shipping). The 32.768 kHz external crystal is optional. See [schematic](https://github.com/joric/nrfmicro/releases) for reference.
-
 * [CDEBYTE E73-2G4M08S1C-nRF52840 module](https://www.aliexpress.com/item//32944356249.html) (18x13mm, [$7.39](https://www.aliexpress.com/item//32944356249.html) or [$7.99](https://www.aliexpress.com/item//32906661666.html) Aliexpress, [$6](https://www.aliexpress.com/item//32956825918.html) in bulks)
 * [16-pin USB Type-C female connector, top-mount, model MC-372](https://www.aliexpress.com/item//32840308311.html) ($0.19 on Aliexpress)
 * [Micro USB Type-B female connector, 5-pin, 4 Legs, 90 Degree](https://www.aliexpress.com/item/10-Pcs-Silver-Tone-Micro-USB-Type-B-5-Pin-Female-Socket-Connector-SMD-4-Legs/32884015517.html) (optional, $0.03 on Aliexpress)
+
+
 * [Various SMD resistors, 1K, 5.1K, 10K, 100K (0603 package)](https://www.aliexpress.com/item/100pcs-0603-SMD-1-8W-chip-resistor-resistors-0-ohm-10M-0R-1K-4-7K-4K7/32847135098.html) (you can replace 4.7K with 5.1K)
 * [MCP73831 Charger (SOT-23 package)](https://www.aliexpress.com/item/10PCS-MCP73831T-2ACI-OT-SOT23-5-MCP73831T-2ACI-SOT-MCP73831T-MCP73831-SMD-free-shipping/32714249253.html)
 * [AO3407 P-Mosfet (SOT-23 package)](https://www.aliexpress.com/item/50pcs-free-shipping-AO3407-3407-SOT23-3-MOSFET-MOSFT-P-Ch-30V-3-6A-64mOhm-new/32491247912.html)
