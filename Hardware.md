@@ -39,7 +39,7 @@ See schematic pdf in the [releases section](https://github.com/joric/nrfmicro/re
 ### PCBS.io plot options
 
 PCBS.io needs round holes on the drill layer. Kicad can't convert oval holes automatically.
-There are production-ready [pcbs.io](https://pcbs.io/) compatible gerber files in the [releases section](https://github.com/joric/nrfmicro/releases) (also shared here: https://pcbs.io/share/rEVPb).
+There are production-ready [pcbs.io](https://pcbs.io/) compatible gerber files in the [releases section](https://github.com/joric/nrfmicro/releases).
 In case you need to modify and plot the board yourself:
 
 * (IMPORTANT) manually replace all oval pads with 4-5 round pads
@@ -47,6 +47,8 @@ In case you need to modify and plot the board yourself:
 * enable "Exclude PCB Edge layer from other layers"
 * enable "Use Protel filename extensions"
 * (drill file) enable "PTH and NPTH in a single file"
+
+PCBS.io gerbers also shared here: https://pcbs.io/share/rEVPb, so you don't really need to download anything.
 
 ## nRFMicro pinout
 
