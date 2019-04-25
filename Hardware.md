@@ -10,9 +10,12 @@
 
 ## Bill of materials
 
+Various connectors and switches:
+
 * [CDEBYTE E73-2G4M08S1C-nRF52840 module](https://www.aliexpress.com/item//32944356249.html) (18x13mm, [$7.39](https://www.aliexpress.com/item//32944356249.html) or [$7.99](https://www.aliexpress.com/item//32906661666.html) Aliexpress, [$6](https://www.aliexpress.com/item//32956825918.html) in bulks)
 * [16-pin USB Type-C female connector, top-mount, model MC-372](https://www.aliexpress.com/item//32840308311.html) ($0.19 on Aliexpress)
 * [Micro USB Type-B female connector, 5-pin, 4 Legs, 90 Degree](https://www.aliexpress.com/item/10-Pcs-Silver-Tone-Micro-USB-Type-B-5-Pin-Female-Socket-Connector-SMD-4-Legs/32884015517.html) (optional, $0.03 on Aliexpress)
+* [MSK-12C02 SMD micro-switch](https://www.aliexpress.com/item/50Pcs-Mini-7-Pin-On-Off-1P2T-SPDT-MSK-12C02-SMD-Toggle-Slide-Switch-For-MP3/32856542440.html)
 
 Most SMD packages became 0603 to reduce height.
 I recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Aliexpress store (10-100pcs SMD tapes for $1, and for an extra $1 you can ship them all at once with trackable shipping). The 32.768 kHz external crystal is optional. See [schematic](https://github.com/joric/nrfmicro/releases) for reference.
