@@ -20,7 +20,7 @@
 ### Small SMD components
 
 Most SMD components are in 0603 packages to reduce height.
-I recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Aliexpress store (10-100pcs SMD tapes for $1, and for an extra $1 you can **ship them all at once** with trackable shipping). The 32.768 kHz external crystal is optional (QMK firmware does not use it). See [schematic](https://github.com/joric/nrfmicro/releases) for reference.
+I recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Aliexpress store (10-100pcs SMD tapes for $1, and for an extra $1 you can **ship them all at once** with trackable shipping). The 32.768 kHz external crystal is optional (QMK firmware does not use it).
 
 * [Various SMD resistors, 1K, 5.1K, 10K, 100K (0603 package)](https://www.aliexpress.com/item/100pcs-0603-SMD-1-8W-chip-resistor-resistors-0-ohm-10M-0R-1K-4-7K-4K7/32847135098.html) (you can replace 4.7K with 5.1K)
 * [MCP73831 Charger (SOT-23 package)](https://www.aliexpress.com/item/10PCS-MCP73831T-2ACI-OT-SOT23-5-MCP73831T-2ACI-SOT-MCP73831T-MCP73831-SMD-free-shipping/32714249253.html)
@@ -29,6 +29,8 @@ I recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Aliexpress st
 * [AP2112K 3.3V voltage regulator (SOT-23 package)](https://www.aliexpress.com/item/10PCS-AP2112K-3-3-SOT23-5-AP2112K-3-3TRG1-3-3V-0-6A-SOT25-2112-AP2112/32884059737.html)
 * [10uF ceramic capacitors (0603 package)](https://www.aliexpress.com/item/100pcs-10uF-X5R-Error-20-6-3V-0603-SMD-Thick-Film-Chip-Multilayer-Ceramic-Capacitor/32810080463.html)
 * [Various SMD LEDs (0603 package)](https://www.aliexpress.com/item/0603-SMD-LED-Kits-Red-Yellow-Blue-Green-White-5-colors-each-20pcs-electronic-diy-kit/32798686869.html)
+
+See schematic pdf in the [releases section](https://github.com/joric/nrfmicro/releases) for reference.
 
 ## PCB manufacturers
 
