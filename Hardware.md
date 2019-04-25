@@ -8,6 +8,23 @@
 * Optional Crystal (2-pin, 32.768khz) and Inductor (0805 package, 10uH)
 * 0.85mm drill holes to provide [spring-loaded pin headers](https://yushakobo.jp/shop/a01mc-00/) support
 
+## PCB manufacturers
+
+* https://oshpark.com ($4.70 for 3 PCBs, including shipping), recommended!
+* https://pcbs.io ($3.77 for 4 PCBs, needs margins instead of edge cuts, can't do plated slots)
+
+### PCBS.io plot options
+
+PCBS.io needs round holes on the drill layer. Kicad can't convert oval holes automatically.
+
+* (IMPORTANT) manually replace all oval pads with 4-5 round pads
+* disable "Edge.Cuts" layer, enable "Margin" layer (make sure it matches Edge.Cuts)
+* enable "Exclude PCB Edge layer from other layers"
+* enable "Use Protel filename extensions"
+* (drill file) enable "PTH and NPTH in a single file"
+
+(There are production-ready pcbs.io-compatible gerber files in the [releases section](https://github.com/joric/nrfmicro/releases).)
+
 ## Bill of materials
 
 * [CDEBYTE E73-2G4M08S1C-nRF52840 module](https://www.aliexpress.com/item//32944356249.html) (18x13mm, [$7.39](https://www.aliexpress.com/item//32944356249.html) or [$7.99](https://www.aliexpress.com/item//32906661666.html) Aliexpress, [$6](https://www.aliexpress.com/item//32956825918.html) in bulks)
@@ -48,20 +65,3 @@ P1.6  |B5    |PIN12 |PIN13 |B6    |P1.11
 * P0.18 - RESET
 * P1.00 - SWO
 * P1.02 - DFU
-
-## PCB manufacturers
-
-* https://oshpark.com ($4.70 for 3 PCBs, including shipping), recommended!
-* https://pcbs.io ($3.77 for 4 PCBs, needs margins instead of edge cuts, can't do plated slots)
-
-### PCBS.io plot options
-
-PCBS.io needs round holes on the drill layer. Kicad can't convert oval holes automatically.
-
-* (IMPORTANT) manually replace all oval pads with 4-5 round pads
-* disable "Edge.Cuts" layer, enable "Margin" layer (make sure it matches Edge.Cuts)
-* enable "Exclude PCB Edge layer from other layers"
-* enable "Use Protel filename extensions"
-* (drill file) enable "PTH and NPTH in a single file"
-
-(There are production-ready pcbs.io-compatible gerber files in the [releases section](https://github.com/joric/nrfmicro/releases).)
