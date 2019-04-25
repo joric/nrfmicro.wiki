@@ -17,7 +17,7 @@
 * [Micro USB Type-B female connector, 5-pin, 4 Legs, 90 Degree](https://www.aliexpress.com/item/10-Pcs-Silver-Tone-Micro-USB-Type-B-5-Pin-Female-Socket-Connector-SMD-4-Legs/32884015517.html) (optional, $0.03 on Aliexpress)
 * [MSK-12C02 SMD micro-switches](https://www.aliexpress.com/item/50Pcs-Mini-7-Pin-On-Off-1P2T-SPDT-MSK-12C02-SMD-Toggle-Slide-Switch-For-MP3/32856542440.html) ($1.39 for 50 pcs)
 
-### SMD components
+### Small SMD components
 
 Most SMD components are in 0603 packages to reduce height.
 I recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Aliexpress store (10-100pcs SMD tapes for $1, and for an extra $1 you can ship them all at once with trackable shipping). The 32.768 kHz external crystal is optional. See [schematic](https://github.com/joric/nrfmicro/releases) for reference.
