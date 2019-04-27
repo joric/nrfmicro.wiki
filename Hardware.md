@@ -21,7 +21,7 @@
 Most SMD components are in 0603 packages to reduce height.
 I recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Aliexpress store (10-100pcs SMD tapes for $1, and you can **ship them all at once** with trackable shipping for extra $1). The 32.768 kHz external crystal is optional (QMK firmware does not use it).
 
-* [Various SMD resistors (0603 package)](https://www.aliexpress.com/item/100pcs-0603-SMD-1-8W-chip-resistor-resistors-0-ohm-10M-0R-1K-4-7K-4K7/32847135098.html) (use 1K, 5.1K, 10K, 100K, 5.1K can replace 4.7K)
+* [Various SMD resistors (0603 package)](https://www.aliexpress.com/item/100pcs-0603-SMD-1-8W-chip-resistor-resistors-0-ohm-10M-0R-1K-4-7K-4K7/32847135098.html) (need 1K, 5.1K, 10K, 100K, 5.1K can replace 4.7K)
 * [MCP73831 Li-Po charge controller (SOT-23 package)](https://www.aliexpress.com/item/10PCS-MCP73831T-2ACI-OT-SOT23-5-MCP73831T-2ACI-SOT-MCP73831T-MCP73831-SMD-free-shipping/32714249253.html)
 * [AO3407 P-Mosfet (SOT-23 package)](https://www.aliexpress.com/item/50pcs-free-shipping-AO3407-3407-SOT23-3-MOSFET-MOSFT-P-Ch-30V-3-6A-64mOhm-new/32491247912.html)
 * [1N5819 Schottky diode (SOD-123 package)](https://www.aliexpress.com/item/100pcs-SMD-diode-0805-SOD-123-1N5819-1N4007-1N4148-SOD123-SOD-323-1206-1N4148WS-1N5819WS-B5819WS/32849879904.html)
