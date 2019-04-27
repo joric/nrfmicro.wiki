@@ -26,7 +26,7 @@ I recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Aliexpress st
 * [AO3407 P-Mosfet (SOT-23 package)](https://www.aliexpress.com/item/50pcs-free-shipping-AO3407-3407-SOT23-3-MOSFET-MOSFT-P-Ch-30V-3-6A-64mOhm-new/32491247912.html)
 * [1N5819 Schottky diode (SOD-123 package)](https://www.aliexpress.com/item/100pcs-SMD-diode-0805-SOD-123-1N5819-1N4007-1N4148-SOD123-SOD-323-1206-1N4148WS-1N5819WS-B5819WS/32849879904.html)
 * [AP2112K 3.3V voltage regulator (SOT-23 package)](https://www.aliexpress.com/item/10PCS-AP2112K-3-3-SOT23-5-AP2112K-3-3TRG1-3-3V-0-6A-SOT25-2112-AP2112/32884059737.html)
-* [10uF ceramic capacitors (0603 package)](https://www.aliexpress.com/item/100pcs-10uF-X5R-Error-20-6-3V-0603-SMD-Thick-Film-Chip-Multilayer-Ceramic-Capacitor/32810080463.html)
+* [10uF ceramic capacitors, 3 pcs (0603 package)](https://www.aliexpress.com/item/100pcs-10uF-X5R-Error-20-6-3V-0603-SMD-Thick-Film-Chip-Multilayer-Ceramic-Capacitor/32810080463.html)
 * [Various SMD LEDs (0603 package)](https://www.aliexpress.com/item/0603-SMD-LED-Kits-Red-Yellow-Blue-Green-White-5-colors-each-20pcs-electronic-diy-kit/32798686869.html)
 
 See schematic pdf in the [releases section](https://github.com/joric/nrfmicro/releases) for reference.
