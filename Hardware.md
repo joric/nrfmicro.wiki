@@ -34,7 +34,7 @@ See schematic pdf in the [releases section](https://github.com/joric/nrfmicro/re
 ## PCB manufacturers
 
 * https://oshpark.com ($4.70 for 3 PCBs, including shipping), recommended!
-* https://pcbs.io ($3.77 for 4 PCBs, needs margins instead of edge cuts, can't do plated slots)
+* https://pcbs.io ($3.77 for 4 PCBs, margins as edge cuts, no plated slots, untested)
 
 ### PCBS.io plot options
 
