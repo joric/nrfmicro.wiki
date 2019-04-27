@@ -40,9 +40,8 @@ See schematic pdf in the [releases section](https://github.com/joric/nrfmicro/re
 
 PCBS.io needs round holes on the drill layer. Kicad can't convert oval holes automatically.
 There are production-ready [pcbs.io](https://pcbs.io/) compatible gerber files in the [releases section](https://github.com/joric/nrfmicro/releases). nRFMicro gerbers are now [published on PCBS.io](https://pcbs.io/share/rEVPb), so you don't even need to download anything.
-In case you need to modify and plot the board yourself:
+In case you need to modify and plot the board yourself, manually replace all oval pads with 4-5 round pads, then use the following plot settings:
 
-* (IMPORTANT) manually replace all oval pads with 4-5 round pads
 * disable "Edge.Cuts" layer, enable "Margin" layer (make sure it matches Edge.Cuts)
 * enable "Exclude PCB Edge layer from other layers"
 * enable "Use Protel filename extensions"
