@@ -7,6 +7,30 @@
 * Optional Crystal (2-pin, 32.768khz) and battery ON/OFF switch (MSK-12C02)
 * 0.85mm drill holes to provide [spring-loaded pin headers](https://yushakobo.jp/shop/a01mc-00/) support
 
+## nRFMicro pinout
+
+nRFMicro | ProMicro | Left | Right | ProMicro | nRFMicro
+:----:|:----:|:----:|:----:|:----:|:----:
+P0.6  |D3    |PIN1  |PIN24 |RAW   |RAW
+P0.8  |D2    |PIN2  |PIN23 |GND   |GND
+GND   |GND   |PIN3  |PIN22 |RST   |P0.18
+GND   |GND   |PIN4  |PIN21 |VCC   |VCC
+P0.15 |D1    |PIN5  |PIN20 |F4    |P0.30
+P0.17 |D0    |PIN6  |PIN19 |F5    |P0.31
+P0.20 |D4    |PIN7  |PIN18 |F6    |P0.29
+P0.13 |C6    |PIN8  |PIN17 |F7    |P0.2
+P0.24 |D7    |PIN9  |PIN16 |B1    |P1.13
+P0.9  |E6    |PIN10 |PIN15 |B3    |P0.3
+P0.10 |B4    |PIN11 |PIN14 |B2    |P0.28
+P1.6  |B5    |PIN12 |PIN13 |B6    |P1.11
+
+### nRFMicro service pins
+
+* P1.10 - BLUE_LED
+* P0.18 - RESET
+* P1.00 - SWO
+* P1.02 - DFU
+
 ## Bill of materials
 
 ### Modules, connectors and switches
@@ -45,27 +69,3 @@ In case you need to modify and plot the board yourself, manually replace all ova
 * enable "Exclude PCB Edge layer from other layers"
 * enable "Use Protel filename extensions"
 * (drill file) enable "PTH and NPTH in a single file"
-
-## nRFMicro pinout
-
-nRFMicro | ProMicro | Left | Right | ProMicro | nRFMicro
-:----:|:----:|:----:|:----:|:----:|:----:
-P0.6  |D3    |PIN1  |PIN24 |RAW   |RAW
-P0.8  |D2    |PIN2  |PIN23 |GND   |GND
-GND   |GND   |PIN3  |PIN22 |RST   |P0.18
-GND   |GND   |PIN4  |PIN21 |VCC   |VCC
-P0.15 |D1    |PIN5  |PIN20 |F4    |P0.30
-P0.17 |D0    |PIN6  |PIN19 |F5    |P0.31
-P0.20 |D4    |PIN7  |PIN18 |F6    |P0.29
-P0.13 |C6    |PIN8  |PIN17 |F7    |P0.2
-P0.24 |D7    |PIN9  |PIN16 |B1    |P1.13
-P0.9  |E6    |PIN10 |PIN15 |B3    |P0.3
-P0.10 |B4    |PIN11 |PIN14 |B2    |P0.28
-P1.6  |B5    |PIN12 |PIN13 |B6    |P1.11
-
-### nRFMicro service pins
-
-* P1.10 - BLUE_LED
-* P0.18 - RESET
-* P1.00 - SWO
-* P1.02 - DFU
