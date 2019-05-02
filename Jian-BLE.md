@@ -33,7 +33,7 @@ Slave half is symmetrical but unfortunately it doesn't respond to shortcuts befo
 
 ## Pairing
 
-**The init sequence is to turn on slave keyboard, turn on master keyboard, erase all bonds on the master, run advertising without whitelist on the master**, then pair master keyboard with the computer.
+**The init sequence is to turn on slave keyboard, turn on master keyboard, erase all bonds on the master, run advertising without whitelist on the master**, pair master with the computer.
 
 **To reconnect master to the computer you have to restart advertising without whitelist yet again, it does not connect automatically** (there is a define that fixes that, `ENABLE_STARTUP_ADV_NOLIST`).
 
