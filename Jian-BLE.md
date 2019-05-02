@@ -37,7 +37,7 @@ Slave half is symmetrical but unfortunately it doesn't respond to shortcuts befo
 
 **To reconnect master to the computer you have to restart advertising without whitelist yet again, it does not connect automatically** (there is a define that fixes that, `ENABLE_STARTUP_ADV_NOLIST`).
 
-**If you're having problems with the slave keyboard, you need to erase bonds too. Hold 3 first keys on row 0 on the slave keyboard while powering on** (it's thumb keys on Jian).
+**If you're having problems with the slave keyboard, you need to erase bonds there. Hold 3 first keys on row 0 on the slave keyboard while powering on** (it's thumb keys on Jian).
 
 ## Debugging
 
