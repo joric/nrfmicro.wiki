@@ -46,6 +46,8 @@ In case you need to modify and plot the board yourself, manually replace all ova
 * enable "Use Protel filename extensions"
 * (drill file) enable "PTH and NPTH in a single file"
 
+PCBS.io takes about 9 days for fabrication, costs $3.77 total (black mask) and ships with international USPS tracking number, could be the best PCB manufacturer yet.
+
 ## nRFMicro pinout
 
 nRFMicro | ProMicro | Left | Right | ProMicro | nRFMicro
