@@ -38,15 +38,14 @@ See schematic pdf in the [releases section](https://github.com/joric/nrfmicro/re
 
 ### PCBS.io plot options
 
-PCBS.io gerbers are now [published on PCBS.io](https://pcbs.io/share/rEVPb), so you don't even need to download anything.
+PCBS.io gerbers are now [published on PCBS.io](https://pcbs.io/share/rEVPb), so you don't even need to download anything. PCBS.io takes about 9 days for fabrication, costs $3.77 total (black mask) and ships with international USPS tracking number, could be the best PCB manufacturer yet.
+
 In case you need to modify and plot the board yourself, manually replace all oval pads with 4-5 round pads (PCBS.io needs round holes on the drill layer, KiCad can't convert oval holes automatically), then use the following plot settings:
 
 * disable "Edge.Cuts" layer, enable "Margin" layer (make sure it matches Edge.Cuts)
 * enable "Exclude PCB Edge layer from other layers"
 * enable "Use Protel filename extensions"
 * (drill file) enable "PTH and NPTH in a single file"
-
-PCBS.io takes about 9 days for fabrication, costs $3.77 total (black mask) and ships with international USPS tracking number, could be the best PCB manufacturer yet.
 
 ## nRFMicro pinout
 
