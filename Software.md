@@ -5,7 +5,7 @@ I recommend [Bluepill](https://www.aliexpress.com/item//32583160323.html) board 
 
 ### Unlocking nRF52
 
-Modules arrive factory-locked, you have to unlock them first. You can use either standard J-Link, ST-Link with the latest OpenOCD (untested) or Blackmagic programmer.
+Modules arrive factory-locked, you have to unlock them first. You can use either standard J-Link, ST-Link with the latest OpenOCD (untested) or Blackmagic programmer (recommended).
 
 #### J-Link
 
