@@ -12,7 +12,7 @@
 ### Modules, connectors and switches
 
 * [CDEBYTE E73-2G4M08S1C-nRF52840 module](https://www.aliexpress.com/item//32944356249.html) (18x13x3mm, 
-[$7.39](https://www.aliexpress.com/item//32944356249.html) or [$7.59](https://www.aliexpress.com/item//32906661666.html) a piece, [$58.61](https://www.aliexpress.com/item//32956825918.html) for 10 pcs)
+[$7.39](https://www.aliexpress.com/item//32944356249.html) or [$7.59](https://www.aliexpress.com/item//32906661666.html) a piece, [$6](https://www.aliexpress.com/item//32956825918.html) in bulks)
 * [16-pin USB Type-C female connector, top-mount, model MC-372](https://www.aliexpress.com/item//32840308311.html) ($0.19 a piece)
 * [Micro USB Type-B female connector, 5-pin, 4 Legs](https://www.aliexpress.com/item/10-Pcs-Silver-Tone-Micro-USB-Type-B-5-Pin-Female-Socket-Connector-SMD-4-Legs/32884015517.html) (optional, $0.4 for 10 pcs)
 * [MSK-12C02 SMD micro-switches](https://www.aliexpress.com/item/50Pcs-Mini-7-Pin-On-Off-1P2T-SPDT-MSK-12C02-SMD-Toggle-Slide-Switch-For-MP3/32856542440.html) ($1.39 for 50 pcs)
