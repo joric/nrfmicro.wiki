@@ -6,7 +6,7 @@ Jian BLE repository:
 
 ## Uploading
 
-Double press the reset button within 500ms, wait till USB Mass Storage drive pops up and drag firmware file there.
+Plug in USB cable, double press the reset button within 500ms, wait till USB Mass Storage drive pops up and drag firmware file there.
 
 ## Pictures
 
