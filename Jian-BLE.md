@@ -4,6 +4,10 @@ Jian BLE repository:
 
 * https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/jian_ble
 
+## Uploading
+
+Double press the reset button within 500ms, wait till USB Mass Storage drive pops up and drag firmware file there.
+
 ## Pictures
 
 ![](https://i.imgur.com/1rkmPIp.jpg)
