@@ -6,7 +6,7 @@ Jian BLE repository:
 
 ## Uploading
 
-Plug in USB cable, double press the reset button, wait till USB Mass Storage drive pops up and drag firmware file there. The keyboard will reboot automatically after the fimware update.
+Plug in USB cable, double press the reset button, wait till USB Mass Storage drive arrives and drag firmware file there. The keyboard will reboot automatically after the fimware update.
 
 ## Pictures
 
