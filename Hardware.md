@@ -50,7 +50,7 @@ In case you need to modify and plot the board yourself, manually replace all ova
 
 ## Shipping Estimate
 
-Item | Pcs | Cost | Paid | Shipped | Received | Days
+Item | Pcs | Total | Paid | Shipped | Received | Days
 :--|--:|--:|:-:|:-:|:-:|--:
 [2G4M08S1C Modules](https://www.aliexpress.com/item//32944356249.html) | 2 | $14.78 | 2019-02-18 | 2019-02-19 | 2019-03-06 | 16
 [OSHPark PCBs 0.01](https://oshpark.com) | 3 | $4.70 | 2019-02-23 | 2019-03-06 | 2019-03-23 | 28
