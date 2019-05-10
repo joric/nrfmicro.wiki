@@ -13,3 +13,4 @@ Charger via Type-C works (4.2V on the battery), voltage regulator works (3.3V on
 * Managed to compile and run QMK firmware for the Jian keyboard ([fork](https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/jian_ble)) ([video](https://youtu.be/7cxeZ5oJXlo))
 * Drafted new release 0.03 with reversible layout (untested)
 * Got [SMD components](https://i.imgur.com/uyw9knM.jpg), waiting for [0.03 PCBs](https://pcbs.io/share/rEVPb) from PCBS.io (shipped in 9 days)
+* Added shipping estimate table to the [[Hardware]] page, check it out!
