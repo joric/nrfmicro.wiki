@@ -48,6 +48,14 @@ In case you need to modify and plot the board yourself, manually replace all ova
 * enable "Use Protel filename extensions"
 * (drill file) enable "PTH and NPTH in a single file"
 
+## Shipping Estimate
+
+Item | Paid | Shipped | Received
+---|:-:|:-:|:-:
+[E73-2G4M08S1C Module from CDEBYTE](https://www.aliexpress.com/item//32944356249.html) | 2019-02-18 | 2019-02-19 | 2019-03-06
+[SMD parts from Vanxy](https://vanxy888.aliexpress.com/store/1911309) | 2019-04-23 | 2019-04-27 | 2019-05-06
+[PCBs from PCBS.io](https://pcbs.io/share/rEVPb) | 2019-04-23 | 2019-05-02 | -
+
 ## nRFMicro pinout
 
 nRFMicro | ProMicro | Left | Right | ProMicro | nRFMicro
