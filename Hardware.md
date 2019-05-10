@@ -52,7 +52,7 @@ In case you need to modify and plot the board yourself, manually replace all ova
 
 Item | Paid | Shipped | Received
 ---|:-:|:-:|:-:
-[2 E73-2G4M08S1C Modules from CDEBYTE](https://www.aliexpress.com/item//32944356249.html) ($14.78) | 2019-02-18 | 2019-02-19 | 2019-03-06
+[2 2G4M08S1C Modules from CDEBYTE](https://www.aliexpress.com/item//32944356249.html) ($14.78) | 2019-02-18 | 2019-02-19 | 2019-03-06
 [3 PCBs 0.01 from OSHPark](https://oshpark.com) ($4.70) | 2019-02-23 | 2019-03-06 | 2019-03-23
 [SMD parts from Vanxy](https://vanxy888.aliexpress.com/store/1911309) ($11.38) | 2019-04-23 | 2019-04-27 | 2019-05-06
 [4 PCBs 0.03 from PCBS.io](https://pcbs.io/share/rEVPb) ($3.77)| 2019-04-23 | 2019-05-02 | -
