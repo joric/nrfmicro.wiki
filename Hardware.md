@@ -55,7 +55,7 @@ Item | Pcs | Cost | Paid | Shipped | Received
 [2G4M08S1C Modules](https://www.aliexpress.com/item//32944356249.html) | 2 | $14.78 | 2019-02-18 | 2019-02-19 | 2019-03-06
 [PCBs v0.01 from OSHPark](https://oshpark.com) | 3 | $4.70 | 2019-02-23 | 2019-03-06 | 2019-03-23
 [SMD parts from Vanxy](https://vanxy888.aliexpress.com/store/1911309) | 10 | $11.38 | 2019-04-23 | 2019-04-27 | 2019-05-06
-[PCBs from PCBS.io](https://pcbs.io/share/rEVPb) | 4 | $3.77 | 2019-04-23 | 2019-05-02 | -
+[PCBs v0.03 from PCBS.io](https://pcbs.io/share/rEVPb) | 4 | $3.77 | 2019-04-23 | 2019-05-02 | -
 
 ## nRFMicro pinout
 
