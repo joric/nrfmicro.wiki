@@ -6,6 +6,10 @@ See project development status on the [[Status]] page. See other pages in the na
 
 There's almost no wiggle room on a double-layer board this size so I had to remap GPIO pins to the closest physical positions. The rest is taken from the [Adafruit Feather schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png) almost verbatim (see [[Alternatives]]), considering E73-2G4M08S1C and MDBT50Q modules have different sets of pins.
 
+## Issues
+
+Probably should use another mosfet to completely switch off VCC line (for power saving). Maybe in the next revision.
+
 ## Video
 
 [![](http://img.youtube.com/vi/KDUTHB6yIeg/0.jpg)](https://youtu.be/KDUTHB6yIeg)
