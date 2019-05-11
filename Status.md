@@ -14,3 +14,4 @@ Charger via Type-C works (4.2V on the battery), voltage regulator works (3.3V on
 * Drafted new release 0.03 with reversible layout (untested)
 * Got [SMD components](https://i.imgur.com/uyw9knM.jpg), waiting for [0.03 PCBs](https://pcbs.io/share/rEVPb) from PCBS.io (shipped in 9 days)
 * Added shipping estimate table to the [[Hardware]] page, check it out!
+* Tried to [implement HHKB Pro 2 controller](https://geekhack.org/index.php?topic=57008.msg2464033#msg2464033) and realized I need a mosfet to switch off VCC line. Maybe next revision.
