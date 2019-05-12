@@ -36,6 +36,8 @@ Pro 2 |Hasu  | Pro Micro | Comment
 
 ![](https://i.imgur.com/yXyeiRJ.jpg)
 
+![](https://i.imgur.com/8zpIblY.jpg)
+
 ```
 controller (top view)
 (VCC) 1 [ ... ] 13 (GND)
