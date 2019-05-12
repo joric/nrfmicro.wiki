@@ -55,10 +55,15 @@ make ergo42_ble/slave
 ```
 
 You might need to patch the makefile tmk_core/nrf.mk beforehand if you're using WSL:
-
 ```
 -CC = arm-none-eabi-gcc
 +CC = arm-none-eabi-gcc -std=c99
+```
+
+And get rid of wchar_t size warnings:
+```
+ LDFLAGS += --specs=nano.specs -lc -lnosys
++LDFLAGS += -Wl,--no-wchar-size-warning
 ```
 
 You have to flash Master and Slave firmwares separately, there's no unified firmware for both halves.
