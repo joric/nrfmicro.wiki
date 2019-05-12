@@ -62,7 +62,6 @@ You might need to patch the makefile tmk_core/nrf.mk beforehand if you're using 
 
 And get rid of wchar_t size warnings:
 ```
-  LDFLAGS += --specs=nano.specs -lc -lnosys
 #  LDFLAGS += -L. $(NRFLIB)
 + LDFLAGS += -Wl,--no-wchar-size-warning
 ```
