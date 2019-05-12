@@ -40,6 +40,8 @@ switchboard
 
 ![](https://i.imgur.com/DrgcnEi.jpg)
 
+![](https://i.imgur.com/IlqgSbM.jpg)
+
 ![](https://i.imgur.com/b36l943.jpg)
 
 ![](https://i.imgur.com/yXyeiRJ.jpg)
