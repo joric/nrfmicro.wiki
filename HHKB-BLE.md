@@ -1,13 +1,13 @@
 ## Disclaimer
 
-HHKB-BLE firmware is still in progress. I managed to run 5V Pro Micro, nRFMicro 0.01 (and 0.03) will need an extra mosfet for power saving (to cut off the HHKB switchboard).
+HHKB-BLE firmware is still in progress. I managed to run 5V Pro Micro, nRFMicro 0.01 (and 0.03) will need an extra mosfet for power saving (to turn off the HHKB switchboard). Apparently HHKB Pro 2 switchboard [can work from 3.3V](https://geekhack.org/index.php?topic=100285.0) without step-up 5V booster (HHKB JP will need a capacitor to handle the initial power spike).
 
 ## Firmware
 
 * https://github.com/joric/qmk_firmware/tree/joric-hhkb-promicro/keyboards/hhkb
 * https://github.com/joric/qmk_firmware/tree/nrf52-hhkb/keyboards/hhkb_ble
 
-## HHKB Connector pinout
+## HHKB Pro 2 Connector and Pro Micro pinout
 
 Pro 2 |Hasu  | Pro Micro | Comment
 :----:|:----:|:--------:|:-------
