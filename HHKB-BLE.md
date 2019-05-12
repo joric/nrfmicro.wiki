@@ -1,6 +1,6 @@
 ## Disclaimer
 
-HHKB-BLE firmware is still in progress. I've managed to run 5V Pro Micro, nRFMicro 0.01 (and 0.03) will need an extra mosfet for power saving (to turn off HHKB switchboard). Apparently HHKB Pro 2 switchboard [can work from 3.3V](https://geekhack.org/index.php?topic=100285.0) (HHKB JP still needs capacitors to handle startup power spike).
+HHKB-BLE firmware is still in progress. I've managed to run 5V Pro Micro, nRFMicro 0.01 (and 0.03) will need an extra mosfet for power saving (to turn off HHKB switchboard). Apparently HHKB Pro 2 switchboard [can work from 3.3V](https://geekhack.org/index.php?topic=100285.0) (HHKB JP still needs capacitors to handle power spike on startup).
 
 ## Firmware
 
