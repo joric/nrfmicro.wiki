@@ -28,6 +28,12 @@ JST 13  |Hasu Alt | Pro Micro | Usage
 * PB7 is not supported on Pro Micro
 * PB0 is occupied by Pro Micro RX LED
 
+```
+controller (top view)
+(VCC) 1 [ ... ] 13 (GND)
+switchboard
+```
+
 ## Pictures
 
 ![](https://i.imgur.com/DrgcnEi.jpg)
@@ -37,12 +43,6 @@ JST 13  |Hasu Alt | Pro Micro | Usage
 ![](https://i.imgur.com/yXyeiRJ.jpg)
 
 ![](https://i.imgur.com/8zpIblY.jpg)
-
-```
-controller (top view)
-(VCC) 1 [ ... ] 13 (GND)
-switchboard
-```
 
 Also see [teensy](https://i.imgur.com/NH6cq2m.jpg) pinout for [reference](https://i.imgur.com/oFnWWRB.png).
 
