@@ -9,7 +9,7 @@ HHKB-BLE firmware is still in progress. I've managed to run 5V Pro Micro, nRFMic
 
 ## HHKB Pro 2 - Pro Micro wiring and JST connector pinout
 
-I am using a [specific pinout by Hbar from Geekhack](https://geekhack.org/index.php?topic=57008.msg2464033#msg2464033) (Hbar pinout for short). I decided to use it because it's tidy and allows soldering JST connector [directly to the side](https://i.imgur.com/IlqgSbM.jpg) of the Pro Micro board.
+I am using a [specific pinout](https://geekhack.org/index.php?topic=57008.msg2464033#msg2464033) coined by Hbar from Geekhack (Hbar pinout for short). I decided to use it because it's tidy and allows soldering JST connector [directly to the Pro Micro](https://i.imgur.com/IlqgSbM.jpg) board.
 
 JST 13  |Hasu | Hbar | Usage
 :----:|:----:|:--------:|:-------
