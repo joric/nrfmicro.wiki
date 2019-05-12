@@ -14,8 +14,8 @@ HHKB  |Hasu Alt | Pro Micro | Usage
 1     |5V    |5V        |5V
 2     |5V    |5V        |5V
 3     |PD7   |B2        |KEY
-4     |PB7*  |B3        |HYS
-5     |PB0*  |D7        |ROW_BIT0
+4     |PB7*  |B3*       |HYS
+5     |PB0*  |D7*       |ROW_BIT0
 6     |PB1   |B1        |ROW_BIT1
 7     |PB2   |C6        |ROW_BIT2
 8     |PB3   |F7        |COL_BIT0
