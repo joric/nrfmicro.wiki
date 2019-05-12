@@ -9,7 +9,7 @@ HHKB-BLE firmware is still in progress. I've managed to run 5V Pro Micro, nRFMic
 
 ## HHKB Pro 2 Connector and Pro Micro pinout
 
-Pro 2 |Hasu  | Pro Micro | Comment
+Pro 2 |Hasu  | Pro Micro | Usage
 :----:|:----:|:--------:|:-------
 1     |5V    |5V        |5V
 2     |5V    |5V        |5V
