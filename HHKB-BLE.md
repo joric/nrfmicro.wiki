@@ -39,16 +39,11 @@ switchboard
 ## Pictures
 
 ![](https://i.imgur.com/DrgcnEi.jpg)
-
 ![](https://i.imgur.com/IlqgSbM.jpg)
-
-![](https://i.imgur.com/b36l943.jpg)
-
-![](https://i.imgur.com/8zpIblY.jpg)
-
 ![](https://i.imgur.com/EBCDrxN.jpg)
-
 ![](https://i.imgur.com/YZFpNpL.jpg)
+![](https://i.imgur.com/b36l943.jpg)
+![](https://i.imgur.com/8zpIblY.jpg)
 
 ```
 HHKB connector lines:
