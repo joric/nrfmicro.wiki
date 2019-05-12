@@ -1,8 +1,8 @@
 ## Disclaimer
 
-HHKB-BLE firmware is still in progress
+HHKB-BLE firmware is still in progress. I managed to run 5V Pro Micro, nRFMicro 0.01 (and 0.03) will need an extra mosfet for power saving (to cut off the HHKB switchboard).
 
-## Links
+## Firmware
 
 * https://github.com/joric/qmk_firmware/tree/joric-hhkb-promicro/keyboards/hhkb
 * https://github.com/joric/qmk_firmware/tree/nrf52-hhkb/keyboards/hhkb_ble
