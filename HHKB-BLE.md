@@ -9,6 +9,8 @@ HHKB-BLE firmware is still in progress. I've managed to run 5V Pro Micro, nRFMic
 
 ## HHKB Pro 2 - Pro Micro wiring and JST connector pinout
 
+I am using a specific pinout made by [Hbar from Geekhack](https://geekhack.org/index.php?topic=57008.msg2464033#msg2464033). I decided to go with it because it's not too convoluted and allows soldering JST connector directly to the side of Pro Micro.
+
 JST 13  |Hasu Alt | Pro Micro | Usage
 :----:|:----:|:--------:|:-------
 1     |5V    |5V        |5V
@@ -35,6 +37,8 @@ switchboard
 ```
 
 ## Pictures
+
+![](https://i.imgur.com/IlqgSbM.jpg)
 
 ![](https://i.imgur.com/DrgcnEi.jpg)
 
@@ -78,7 +82,7 @@ See https://github.com/tmk/tmk_keyboard/blob/master/keyboard/hhkb/doc/HHKB.txt
 
 ## References
 
-* [Teensy HHKB controller (Geekhack, check the last pages)](https://geekhack.org/index.php?topic=57008.msg1292217#msg1292217)
+* [Teensy HHKB controller (Geekhack)](https://geekhack.org/index.php?topic=57008.msg1292217#msg1292217)
 * [Teensy HHKB controller (Deskthority)](https://deskthority.net/viewtopic.php?f=7&t=3415&start=)
 * [Modding the Happy Hacking Keyboard (nathankot.com)](http://nathankot.com/blog/2013/09/05/modding-the-happy-hacking-keyboard/)
 * [Hasu Alt HHKB controller (Geekhack)](https://geekhack.org/index.php?topic=12047.0)
