@@ -44,7 +44,7 @@ switchboard
 
 ![](https://i.imgur.com/8zpIblY.jpg)
 
-Also see [teensy](https://i.imgur.com/NH6cq2m.jpg) pinout for [reference](https://i.imgur.com/oFnWWRB.png).
+See [teensy](https://i.imgur.com/NH6cq2m.jpg) pinout for [reference](https://i.imgur.com/oFnWWRB.png).
 
 ```
 HHKB connector lines:
@@ -67,8 +67,14 @@ Pro2   Function    Description                               TMK pin usage
        GND
        HC4051(Z2)  ~Enable of Z2   row0-7                    PC6
        HC4051(Z3)  ~Enable of Z3   row8-15                   PC7
+
+    NOTE: Probably HYS changes threshold for upstroke and makes hysteresis in the result.
+    NOTE: HYS should be given High(1) when previous KEY state is Low(0).
+    NOTE: 1KOhm didn't work as pullup resistor on KEY. AVR internal pullup or 10KOhm resistor was OK.
+    NOTE: JP has two HC4051(Z2,Z3) and line 5, 6 and 7 are connected to both of them.
 ```
 
+See https://github.com/tmk/tmk_keyboard/blob/master/keyboard/hhkb/doc/HHKB.txt
 
 ## References
 
