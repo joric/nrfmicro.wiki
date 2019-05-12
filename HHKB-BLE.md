@@ -13,15 +13,15 @@ Pro 2 |Hasu  | Pro Micro | Comment
 :----:|:----:|:--------:|:-------
 1     |5V    |5V        |5V
 2     |5V    |5V        |5V
-3     |PD7   |B2        |low on keypress
-4     |PB7   |B3        |high on keypress *
-5     |PB0   |D7        |row bit 0 *
-6     |PB1   |B1        |row bit 1
-7     |PB2   |C6        |row bit 2
-8     |PB3   |F7        |col bit 0
-9     |PB4   |D4        |col bit 1
-10    |PB5   |F6        |col bit 2
-11    |PB6   |F5        |low on selected column
+3     |PD7   |B2        |KEY
+4     |PB7*  |B3        |HYS
+5     |PB0*  |D7        |ROW_BIT0
+6     |PB1   |B1        |ROW_BIT1
+7     |PB2   |C6        |ROW_BIT2
+8     |PB3   |F7        |COL_BIT0
+9     |PB4   |D4        |COL_BIT1
+10    |PB5   |F6        |COL_BIT2
+11    |PB6   |F5        |COL_SELECT
 12    |GND   |GND       |GND
 13    |GND   |GND       |GND
 
