@@ -48,6 +48,10 @@ switchboard
 
 ![](https://i.imgur.com/8zpIblY.jpg)
 
+![](https://i.imgur.com/EBCDrxN.jpg)
+
+![](https://i.imgur.com/YZFpNpL.jpg)
+
 ```
 HHKB connector lines:
 Pro2   Function    Description                               TMK pin usage
