@@ -83,4 +83,4 @@ See https://github.com/tmk/tmk_keyboard/blob/master/keyboard/hhkb/doc/HHKB.txt
 * [Modding the Happy Hacking Keyboard (nathankot.com)](http://nathankot.com/blog/2013/09/05/modding-the-happy-hacking-keyboard/)
 * [Hasu Alt HHKB controller (Geekhack)](https://geekhack.org/index.php?topic=12047.0)
 * [HHKB and Pro Micro (Reddit)](https://www.reddit.com/r/MechanicalKeyboards/comments/ahpisg/my_new_hhkb_pro_2/)
-* [HHKB BLE Controller by yangdigi (Reddit)](https://www.reddit.com/r/MechanicalKeyboards/comments/be71vx/hhkb_bleusb_mod_no_big_ass_nice_look_as_original)
+* [HHKB USB/BLE Controller with USB HUB by yangdigi (Reddit)](https://www.reddit.com/r/MechanicalKeyboards/comments/be71vx/hhkb_bleusb_mod_no_big_ass_nice_look_as_original)
