@@ -72,10 +72,9 @@ Pro2   Function    Description                               TMK pin usage
 
 ## References
 
-* https://geekhack.org/index.php?topic=57008.msg1292217#msg1292217 (Teensy HHKB controller)
-* https://deskthority.net/viewtopic.php?f=7&t=3415&start= (Hardware Dvorak HHKB, Teensy)
-* http://nathankot.com/blog/2013/09/05/modding-the-happy-hacking-keyboard/
-* https://geekhack.org/index.php?topic=12047.0 (hasu controller, links to DIY)
-* https://www.reddit.com/r/MechanicalKeyboards/comments/ahpisg/my_new_hhkb_pro_2/ (about Pro Micro)
-* https://geekhack.org/index.php?topic=57008.msg2464033#msg2464033 wiring JST to Pro Micro
-* https://www.reddit.com/r/MechanicalKeyboards/comments/be71vx/hhkb_bleusb_mod_no_big_ass_nice_look_as_original/
+* [Teensy HHKB controller (Geekhack, check the last pages)](https://geekhack.org/index.php?topic=57008.msg1292217#msg1292217)
+* [Teensy HHKB controller (Deskthority)](https://deskthority.net/viewtopic.php?f=7&t=3415&start=)
+* [Modding the Happy Hacking Keyboard (nathankot.com)](http://nathankot.com/blog/2013/09/05/modding-the-happy-hacking-keyboard/)
+* [Hasu Alt HHKB controller (Geekhack)](https://geekhack.org/index.php?topic=12047.0)
+* [HHKB and Pro Micro (Reddit)](https://www.reddit.com/r/MechanicalKeyboards/comments/ahpisg/my_new_hhkb_pro_2/)
+* [HHKB BLE Controller by yangdigi (Reddit)](https://www.reddit.com/r/MechanicalKeyboards/comments/be71vx/hhkb_bleusb_mod_no_big_ass_nice_look_as_original)
