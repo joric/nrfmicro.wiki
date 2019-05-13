@@ -12,7 +12,7 @@ nRFMicro firmware (does not work yet):
 
 ## HHKB Pro 2 - Pro Micro wiring and JST connector
 
-I am using a [specific pinout](https://geekhack.org/index.php?topic=57008.msg2464033#msg2464033) coined by Hbar from Geekhack (Hbar pinout for short). I've decided to use it because it's tidy and allows soldering JST connector [directly to the Pro Micro](https://i.imgur.com/IlqgSbM.jpg) board.
+I am using a [specific pinout](https://geekhack.org/index.php?topic=57008.msg2464033#msg2464033) coined by Hbar from Geekhack (Hbar pinout for short). I've decided to use it because it's tidy and allows soldering JST connector [directly to the side](https://i.imgur.com/IlqgSbM.jpg) of Pro Micro.
 
 JST 13  |Hasu | Hbar | Usage
 :----:|:----:|:--------:|:-------
