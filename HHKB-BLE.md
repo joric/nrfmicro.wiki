@@ -10,7 +10,7 @@ Pro-Micro firmware:
 nRFMicro firmware (does not work yet):
 * https://github.com/joric/qmk_firmware/tree/nrf52-hhkb/keyboards/hhkb_ble
 
-## HHKB Pro 2 - Pro Micro wiring and JST connector pinout
+## HHKB Pro 2 - Pro Micro wiring and JST connector
 
 I am using a [specific pinout](https://geekhack.org/index.php?topic=57008.msg2464033#msg2464033) coined by Hbar from Geekhack (Hbar pinout for short). I decided to use it because it's tidy and allows soldering JST connector [directly to the Pro Micro](https://i.imgur.com/IlqgSbM.jpg) board.
 
