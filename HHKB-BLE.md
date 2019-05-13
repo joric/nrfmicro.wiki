@@ -1,6 +1,6 @@
 ## Disclaimer
 
-HHKB-BLE firmware is still in progress. I need to prove that HHKB Pro 2 switchboard [works with 3.3V](https://geekhack.org/index.php?topic=100285.0) (HHKB JP needs a capacitor to handle the [inrush current](https://en.wikipedia.org/wiki/Inrush_current)). Also nRFMicro revision 0.03 lacks an extra mosfet for power saving (to cut HHKB switchboard completely off the power source).
+HHKB-BLE firmware is still in progress. I need to prove that HHKB Pro 2 switchboard [works with 3.3V](https://geekhack.org/index.php?topic=100285.0) (HHKB JP apparently needs a capacitor for the [inrush current](https://en.wikipedia.org/wiki/Inrush_current)). Also nRFMicro revision 0.03 lacks an extra mosfet for power saving (to cut HHKB switchboard completely off the power source).
 
 ## Firmware
 
