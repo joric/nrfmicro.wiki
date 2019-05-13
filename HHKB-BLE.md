@@ -48,7 +48,7 @@ switchboard
 ![](https://i.imgur.com/b36l943.jpg)
 ![](https://i.imgur.com/8zpIblY.jpg)
 
-## HHKB Specs
+## HHKB Pinout
 
 ```
 HHKB connector lines:
