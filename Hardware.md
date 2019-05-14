@@ -20,7 +20,7 @@ Item | Pcs | Total | Paid | Shipped | Received | Days
 
 ### SWD Programmer
 
-You **will** need an SWD programmer to flash bootloader (see [[Software]]). The cheapest option is to buy a Bluepill board and UART adapter to flash Blackmagic firmware to the Bluepill board.
+You **will** need an SWD programmer to flash nRF52840 bootloader (see [[Software]]). The cheapest option is to buy a Bluepill board and UART adapter to flash Blackmagic firmware to the Bluepill board.
 
 * [Bluepill - STM32F103C8T6 ARM STM32 Minimum System Development Board](https://www.aliexpress.com/item/32583160323.html) ($1.77)
 * [CP2102-based Micro USB to UART TTL Module](https://www.aliexpress.com/item/32650897782.html) ($0.98)
