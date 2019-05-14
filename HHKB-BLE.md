@@ -82,9 +82,7 @@ See https://github.com/tmk/tmk_keyboard/blob/master/keyboard/hhkb/doc/HHKB.txt
 
 ## Power control
 
-I've created a hhkb-ble branch with an extra mosfet to switch off the HHKB power, maybe it will be eventually merged to the master branch. Don't really count on it because it doesn't seem possible with a 2-layer PCB yet.
-
-* https://github.com/joric/nrfmicro/tree/hhkb-ble
+I've created a [hhkb-ble branch](https://github.com/joric/nrfmicro/tree/hhkb-ble) with an extra mosfet to switch off the HHKB power, maybe it will be eventually merged to the master branch. Don't really count on it because it doesn't seem possible with a 2-layer PCB yet. You can try soldering your own NFET to the GND line (see [schematic](https://github.com/joric/nrfmicro/blob/hhkb-ble/hardware/nrfmicro.sch)).
 
 ## References
 
