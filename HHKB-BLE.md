@@ -80,7 +80,7 @@ NOTE: JP has two HC4051(Z2,Z3) and line 5, 6 and 7 are connected to both of them
 
 See https://github.com/tmk/tmk_keyboard/blob/master/keyboard/hhkb/doc/HHKB.txt
 
-## HHKB-BLE branch
+## Power pin
 
 I've created a hhkb-ble branch with an extra mosfet to switch off the power, maybe it will be eventually merged to the master branch. Don't really count on it because it doesn't seem possible with a 2-layer PCB yet.
 
