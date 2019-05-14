@@ -80,6 +80,12 @@ NOTE: JP has two HC4051(Z2,Z3) and line 5, 6 and 7 are connected to both of them
 
 See https://github.com/tmk/tmk_keyboard/blob/master/keyboard/hhkb/doc/HHKB.txt
 
+## HHKB-BLE branch
+
+I've created a hhkb-ble branch with an extra mosfet to switch off the power, maybe it will be eventually merged to the master branch. Don't really count on it because it doesn't seem possible with a 2-layer PCB yet.
+
+* https://github.com/joric/nrfmicro/tree/hhkb-ble
+
 ## References
 
 * [Teensy HHKB Controller (Write up) (Geekhack)](https://geekhack.org/index.php?topic=57008.msg1292217#msg1292217)
