@@ -8,7 +8,7 @@ There's almost no wiggle room on a double-layer board this size so I had to rema
 
 ## Video
 
-[![](http://img.youtube.com/vi/KDUTHB6yIeg/0.jpg)](https://youtu.be/KDUTHB6yIeg)
+[![](http://img.youtube.com/vi/zy3RVpzz0n8/0.jpg)](https://youtu.be/zy3RVpzz0n8)
 
 Pictures: https://imgur.com/a/zUSlpPi
 
