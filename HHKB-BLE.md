@@ -4,10 +4,10 @@ HHKB-BLE firmware is still in progress. I still need to prove that HHKB Pro 2 sw
 
 ## Firmware
 
-Pro-Micro firmware:
+Pro-Micro HHKB firmware:
 * https://github.com/joric/qmk_firmware/tree/joric-hhkb-promicro/keyboards/hhkb
 
-nRFMicro firmware (does not work yet):
+nRFMicro HHKB firmware (does not work yet):
 * https://github.com/joric/qmk_firmware/tree/nrf52-hhkb/keyboards/hhkb_ble
 
 ## HHKB Pro 2 - Pro Micro wiring and JST connector
