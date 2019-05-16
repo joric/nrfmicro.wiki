@@ -82,7 +82,7 @@ See https://github.com/tmk/tmk_keyboard/blob/master/keyboard/hhkb/doc/HHKB.txt
 
 ## Power control
 
-I've created a [hhkb-ble branch](https://github.com/joric/nrfmicro/tree/hhkb-ble) with an extra mosfet to switch off HHKB power, it will be eventually merged to the master branch. You can try soldering your own mosfet to the GND line.
+I'm working on a hhkb-ble branch with an extra mosfet to switch off HHKB power, it will be eventually merged to the master branch. You can try soldering your own mosfet to the GND line.
 
 ## References
 
