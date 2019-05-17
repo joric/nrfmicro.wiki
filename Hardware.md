@@ -76,14 +76,14 @@ I recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Aliexpress st
 
 See schematic pdf in the [releases section](https://github.com/joric/nrfmicro/releases) for reference.
 
-## PCB manufacturers
+### PCB manufacturers
 
 PCBS.io gerbers are now [published on PCBS.io](https://pcbs.io/share/rEVPb), so you don't even need to download anything. Takes about 9 days for the fabrication (black mask), ships with international USPS tracking number and costs $3.77 total, might be the best PCB manufacturer yet.
 
 * https://oshpark.com ($4.70 for 3 PCBs, including shipping), tested and recommended!
 * https://pcbs.io ($3.77 for 4 PCBs, margins as edge cuts, no plated slots, untested)
 
-### PCBS.io plot options
+#### PCBS.io plot options
 
 In case you need to modify and plot the board yourself, manually replace all oval pads with 4-5 round pads (PCBS.io needs round holes on the drill layer, KiCad can't convert oval holes automatically), then use the following plot settings:
 
@@ -92,11 +92,7 @@ In case you need to modify and plot the board yourself, manually replace all ova
 * enable "Use Protel filename extensions"
 * (drill file) enable "PTH and NPTH in a single file"
 
-## Bonus video
-
-[![](http://img.youtube.com/vi/zy3RVpzz0n8/0.jpg)](https://youtu.be/zy3RVpzz0n8)
-
-## Shipping Estimate
+### Shipping Estimate
 
 Item | Pcs | Total | Paid | Shipped | Received | Days
 :--|--:|--:|:-:|:-:|:-:|:-:
@@ -105,3 +101,7 @@ Item | Pcs | Total | Paid | Shipped | Received | Days
 [SMDs from Vanxy](https://vanxy888.aliexpress.com/store/1911309) | 10 | $11.38 | 2019-04-23 | 2019-04-27 | 2019-05-06 | 13
 [PCBS.io PCBs 0.03](https://pcbs.io/share/rEVPb) | 4 | $3.77 | 2019-04-23 | 2019-05-02 | 2019-05-14 | 21
 [2G4M08S1C Modules](https://www.aliexpress.com/item//32944356249.html) | 2 | $14.78 | 2019-04-23 | 2019-05-05 | 2019-05-17 | 24
+
+### Bonus video
+
+[![](http://img.youtube.com/vi/zy3RVpzz0n8/0.jpg)](https://youtu.be/zy3RVpzz0n8)
