@@ -17,7 +17,7 @@
 
 * Fully reversible design with solder jumpers, doesn't matter which side is up
 * Hardware Bluetooth/USB modes switch support with a dedicated mode pin
-* Better LEDs placement (on the front edge of the board)
+* Convenient LEDs placement (on the front edge of the board)
 * Keepout area for better antenna reception
 
 ## Bill of materials
