@@ -7,6 +7,12 @@
 * Optional Crystal (2-pin, 32.768khz) and battery ON/OFF switch (MSK-12C02)
 * 0.85mm drill holes to provide [spring-loaded pin headers](https://yushakobo.jp/shop/a01mc-00/) support
 
+### 0.03
+
+* Fully reversible design with solder jumpers, doesn't matter which side is up
+* Hardware Bluetooth/USB modes switch support with a dedicated signal pin
+* Keepout area for better antenna reception
+
 ## Shipping Estimate
 
 Item | Pcs | Total | Paid | Shipped | Received | Days
