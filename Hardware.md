@@ -68,16 +68,6 @@ In case you need to modify and plot the board yourself, manually replace all ova
 * enable "Use Protel filename extensions"
 * (drill file) enable "PTH and NPTH in a single file"
 
-## Shipping Estimate
-
-Item | Pcs | Total | Paid | Shipped | Received | Days
-:--|--:|--:|:-:|:-:|:-:|:-:
-[2G4M08S1C Modules](https://www.aliexpress.com/item//32944356249.html) | 2 | $14.78 | 2019-02-18 | 2019-02-19 | 2019-03-06 | 16
-[OSHPark PCBs 0.01](https://oshpark.com) | 3 | $4.70 | 2019-02-23 | 2019-03-06 | 2019-03-23 | 28
-[SMDs from Vanxy](https://vanxy888.aliexpress.com/store/1911309) | 10 | $11.38 | 2019-04-23 | 2019-04-27 | 2019-05-06 | 13
-[PCBS.io PCBs 0.03](https://pcbs.io/share/rEVPb) | 4 | $3.77 | 2019-04-23 | 2019-05-02 | 2019-05-14 | 21
-[2G4M08S1C Modules](https://www.aliexpress.com/item//32944356249.html) | 2 | $14.78 | 2019-04-23 | 2019-05-05 | 2019-05-17 | 24
-
 ## nRFMicro pinout
 
 nRFMicro | ProMicro | Left | Right | ProMicro | nRFMicro
@@ -105,3 +95,13 @@ P1.6  |B5    |PIN12 |PIN13 |B6    |P1.11
 ## Bonus video
 
 [![](http://img.youtube.com/vi/zy3RVpzz0n8/0.jpg)](https://youtu.be/zy3RVpzz0n8)
+
+## Shipping Estimate
+
+Item | Pcs | Total | Paid | Shipped | Received | Days
+:--|--:|--:|:-:|:-:|:-:|:-:
+[2G4M08S1C Modules](https://www.aliexpress.com/item//32944356249.html) | 2 | $14.78 | 2019-02-18 | 2019-02-19 | 2019-03-06 | 16
+[OSHPark PCBs 0.01](https://oshpark.com) | 3 | $4.70 | 2019-02-23 | 2019-03-06 | 2019-03-23 | 28
+[SMDs from Vanxy](https://vanxy888.aliexpress.com/store/1911309) | 10 | $11.38 | 2019-04-23 | 2019-04-27 | 2019-05-06 | 13
+[PCBS.io PCBs 0.03](https://pcbs.io/share/rEVPb) | 4 | $3.77 | 2019-04-23 | 2019-05-02 | 2019-05-14 | 21
+[2G4M08S1C Modules](https://www.aliexpress.com/item//32944356249.html) | 2 | $14.78 | 2019-04-23 | 2019-05-05 | 2019-05-17 | 24
