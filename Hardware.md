@@ -92,7 +92,7 @@ In case you need to modify and plot the board yourself, manually replace all ova
 * enable "Use Protel filename extensions"
 * (drill file) enable "PTH and NPTH in a single file"
 
-### Shipping Estimate
+### Shipping log
 
 #### 0.01
 
