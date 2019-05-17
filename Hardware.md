@@ -10,7 +10,7 @@
 
 ### 0.02
 
-* Full Type-C support including both PD and QC cables
+* Full Type-C support including both PD and QC cables (also supports optional MicroUSB)
 * 0.85mm drill holes to provide [spring-loaded pin headers](https://yushakobo.jp/shop/a01mc-00/) support
 
 ### 0.03
