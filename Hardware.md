@@ -16,7 +16,7 @@
 ### 0.03
 
 * Fully reversible design with solder jumpers, doesn't matter which side is up
-* Hardware Bluetooth/USB modes switch support with a dedicated mode pin
+* Hardware Bluetooth/USB modes switch support with a dedicated pin
 * Keepout area for better antenna reception
 
 ## Shipping Estimate
