@@ -18,7 +18,7 @@
 * Fully reversible design with solder jumpers, doesn't matter which side is up
 * Hardware Bluetooth/USB modes switch support with a dedicated mode pin
 * Better status LEDs placement (on the front edge of the board)
-* Keepout area for better antenna reception
+* Keepout area for the better antenna reception
 
 ## nRFMicro pinout
 
