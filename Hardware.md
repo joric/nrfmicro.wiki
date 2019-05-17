@@ -40,7 +40,7 @@ You will need an SWD programmer to flash new bootloader (see [[Software]]). The 
 ### Small SMD components
 
 Most SMD components are in 0603 packages to reduce height.
-I recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Aliexpress store. Most components sell as 10-100pcs SMD tapes for about $1, and theres a possibility to [ship them all at once](https://i.imgur.com/uyw9knM.jpg) with AliExpress Standard Shipping for extra $1.47 (takes about 1-2 weeks). The 32.768 kHz external crystal is optional (QMK firmware does not use it). 
+I recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Aliexpress store. Most components sell as 10-100pcs SMD tapes for about $1, and theres a possibility to ship them all at once with AliExpress Standard Shipping for extra $1.47 (takes about 1-2 weeks). The 32.768 kHz external crystal is optional (QMK firmware does not use it). 
 
 * [Various SMD resistors (0603 package)](https://www.aliexpress.com/item/100pcs-0603-SMD-1-8W-chip-resistor-resistors-0-ohm-10M-0R-1K-4-7K-4K7/32847135098.html) need 1K, 5.1K, 10K, 100K (4.7K is replaceable with 5.1K)
 * [MCP73831 Li-Po charge controller (SOT-23 package)](https://www.aliexpress.com/item/10PCS-MCP73831T-2ACI-OT-SOT23-5-MCP73831T-2ACI-SOT-MCP73831T-MCP73831-SMD-free-shipping/32714249253.html)
