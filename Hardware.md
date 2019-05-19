@@ -42,8 +42,8 @@ P1.6  |B5    |PIN12 |PIN13 |B6    |P1.11
 * P0.18 - RESET
 * P0.26 - BT_MODE
 * P1.00 - SWO
-* P1.10 - BLUE_LED
 * P1.02 - DFU
+* P1.10 - BLUE_LED
 
 
 ## Bill of materials
