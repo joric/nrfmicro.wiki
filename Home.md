@@ -1,6 +1,6 @@
 Welcome to the nrfmicro wiki!
 
-See project development status on the [[Status]] page. Bill of materials on the [[Hardware]] pages. See other pages in the navigation sidebar.
+See project development status on the [[Status]] page. See other pages in the navigation sidebar.
 
 ## nRFMicro Features
 
