@@ -1,5 +1,7 @@
 ## Bill of materials
 
+All components are for the latest version (currently 0.03), unless stated otherwise.
+
 ### SWD Programmer
 
 You will need an SWD programmer to flash new bootloader (see [[Software]]). The best option is to get a Bluepill board (you will also need UART adapter [to program it](https://github.com/joric/bluetosis/wiki/Uploading#blackmagic-preferred), if you don't have one).
