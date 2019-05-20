@@ -10,6 +10,10 @@ There's almost no wiggle room on a double-layer board this size so I had to rema
 
 https://imgur.com/a/zUSlpPi
 
+## Videos
+
+https://www.youtube.com/watch?v=nwgjzHr5T8w&list=PLkwgzJXGwD08D4fKSHfFtrMSzYIeeoUSM
+
 ## nRFMicro Features
 
 ### 0.01
