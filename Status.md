@@ -1,3 +1,25 @@
+## nRFMicro Features
+
+### 0.01
+
+* Hardware USB support with E73-2G4M08S1C (nRF52840), both Micro-USB and USB-C
+* Drop-in replacement for a regular Pro Micro board (PCB size 18.034mm x 33.274mm)
+* Built in KiCad and fully autorouted with [Freerouting](https://freerouting.org) (shouldn't be a problem to modify)
+* Small size MCP73831 (SOT23) and AP2112K-3.3-based LiPo charger and power circuit
+* Optional Crystal (2-pin, 32.768khz) and battery ON/OFF switch (MSK-12C02)
+
+### 0.02
+
+* Full Type-C support including both PD and QC cables (also supports optional MicroUSB)
+* 0.85mm drill holes to provide [spring-loaded pin headers](https://yushakobo.jp/shop/a01mc-00/) support
+
+### 0.03
+
+* Fully reversible design with solder jumpers, doesn't matter which side is up
+* Hardware Bluetooth/USB modes switch support with a dedicated mode pin
+* Better status LEDs placement (on the front edge of the board)
+* Keepout area for the better antenna reception
+
 (Latest events are in end of the list)
 
 * Got PCB version 0.01 from the manufacturer (OSHPark), assembled two pieces, see the [pictures](https://imgur.com/a/zUSlpPi).
