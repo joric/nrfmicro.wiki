@@ -6,14 +6,6 @@ See project development status on the [[Status]] page. See other pages in the na
 
 There's almost no wiggle room on a double-layer board this size so I had to remap GPIO pins to the closest physical positions. The rest is taken from the [Adafruit Feather schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png) almost verbatim (see [[Alternatives]]), considering E73-2G4M08S1C and MDBT50Q modules have different sets of pins.
 
-## Pictures
-
-* https://imgur.com/a/zUSlpPi
-
-## Videos
-
-* [nRFMicro playlist on YouTube](https://www.youtube.com/watch?v=nwgjzHr5T8w&list=PLkwgzJXGwD08D4fKSHfFtrMSzYIeeoUSM)
-
 ## nRFMicro Features
 
 ### 0.01
@@ -35,6 +27,14 @@ There's almost no wiggle room on a double-layer board this size so I had to rema
 * Hardware Bluetooth/USB modes switch support with a dedicated mode pin
 * Better status LEDs placement (on the front edge of the board)
 * Keepout area for the better antenna reception
+
+## Pictures
+
+* https://imgur.com/a/zUSlpPi
+
+## Videos
+
+* [nRFMicro playlist on YouTube](https://www.youtube.com/watch?v=nwgjzHr5T8w&list=PLkwgzJXGwD08D4fKSHfFtrMSzYIeeoUSM)
 
 ## References
 
