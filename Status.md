@@ -16,4 +16,3 @@ Charger via Type-C works (4.2V on the battery), voltage regulator works (3.3V on
 * Added shipping estimate table to the [[Hardware]] page, check it out!
 * Tried to [implement HHKB Pro 2 controller](https://geekhack.org/index.php?topic=57008.msg2464033#msg2464033) and realized I need a mosfet to switch off VCC line.
 * Got PCBs 0.03, USB footprints are OK, maybe fix plastic stems. Silk is mostly fine, needs adjusting. Plated slots look fine (maybe add a common shielding net). [Video](https://youtu.be/zy3RVpzz0n8).
-* **Looks like 0.03 PCBs have swapped D+/D- on Type-C connector yet again. Please restrain from ordering 0.03 PCBs until further notice.**
