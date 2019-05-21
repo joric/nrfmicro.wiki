@@ -35,8 +35,8 @@ See schematic pdf in the [releases section](https://github.com/joric/nrfmicro/re
 
 PCBS.io gerbers are now [published on PCBS.io](https://pcbs.io/share/rEVPb), so you don't even need to download anything. Takes about 9 days for the fabrication (black mask), ships with international USPS tracking number and costs $3.77 total, might be the best PCB manufacturer yet.
 
-* https://pcbs.io/share/rEVPb - $3.77 for 4 PCBs, margins as edge cuts, no plated slots, tested
-* https://oshpark.com - $4.70 for 3 PCBs including shipping (takes a month), tested
+* https://pcbs.io/share/rEVPb - $3.77 for 4 PCBs with shipping, margins as edge cuts, no slots, tested
+* https://oshpark.com - $4.70 for 3 PCBs with shipping (shipping takes a month), tested
 
 #### PCBS.io plot options
 
