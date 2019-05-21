@@ -89,7 +89,7 @@ P1.6  |B5    |PIN12 |PIN13 |B6    |P1.11
 * P1.02 - DFU
 * P1.10 - BLUE_LED
 
-## Soldering guide (nRFMicro 0.03)
+## Assembly guide (nRFMicro 0.03)
 
 Li-Po battery uses RAW and GND pins (check for 4.2V charging voltage after assembly).
 
