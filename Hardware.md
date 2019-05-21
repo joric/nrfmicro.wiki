@@ -1,7 +1,3 @@
-## Soldering guide (nRFMicro 0.03)
-
-![](https://i.imgur.com/7GCRMsv.jpg)
-
 ## Bill of materials
 
 All components are for the latest version (currently 0.03), unless stated otherwise.
@@ -92,3 +88,7 @@ P1.6  |B5    |PIN12 |PIN13 |B6    |P1.11
 * P1.00 - SWO
 * P1.02 - DFU
 * P1.10 - BLUE_LED
+
+## Soldering guide (nRFMicro 0.03)
+
+![](https://i.imgur.com/7GCRMsv.jpg)
