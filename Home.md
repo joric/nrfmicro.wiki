@@ -31,9 +31,6 @@ There's almost no wiggle room on a double-layer board this size so I had to rema
 ## Pictures
 
 ![](https://i.imgur.com/3TgEapY.jpg)
-![](https://i.imgur.com/IXXtpkC.jpg)
-![](https://i.imgur.com/GczgdSk.jpg)
-![](https://i.imgur.com/2obCFew.jpg)
 
 More pictures: https://imgur.com/a/zUSlpPi
 
