@@ -1,6 +1,6 @@
 Welcome to the nrfmicro wiki!
 
-See project development status on the [[Status]] page. See other pages in the navigation sidebar.
+See project development status on the [[Status]] page. See [[Hardware]] page for BOM.
 
 ## nRFMicro Features
 
