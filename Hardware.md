@@ -88,3 +88,7 @@ P1.6  |B5    |PIN12 |PIN13 |B6    |P1.11
 * P1.00 - SWO
 * P1.02 - DFU
 * P1.10 - BLUE_LED
+
+## Soldering guide
+
+![](https://i.imgur.com/iRjaSzp.jpg)
