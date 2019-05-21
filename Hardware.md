@@ -91,4 +91,4 @@ P1.6  |B5    |PIN12 |PIN13 |B6    |P1.11
 
 ## Soldering guide
 
-![](https://i.imgur.com/iRjaSzp.jpg)
+![](https://i.imgur.com/7GCRMsv.jpg)
