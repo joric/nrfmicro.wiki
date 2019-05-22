@@ -4,7 +4,7 @@ See project development status on the [[Status]] page. See [[Hardware]] page for
 
 ## Warning
 
-**Bluetooth is still pretty laggy with QMK. Please restrain from ordering until further notice. Buy [this](https://nogikes.booth.pm/items/1177319) instead.**
+**Bluetooth is still pretty laggy on 0.03 boards. Please restrain from ordering until further notice. Buy [this](https://nogikes.booth.pm/items/1177319) instead.**
 
 ## nRFMicro Features
 
