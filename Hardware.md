@@ -1,3 +1,7 @@
+## Warning
+
+**Bluetooth is still pretty laggy on 0.03 boards. Please restrain from ordering until further notice. Buy this instead (it uses the same firmware and the same nRF52840 chip).**
+
 ## Bill of materials
 
 All components are for the latest version (currently 0.03), unless stated otherwise.
