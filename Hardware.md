@@ -1,6 +1,6 @@
 ## Warning
 
-**Bluetooth is still pretty laggy on 0.03 boards. Please restrain from ordering until further notice. Buy this https://github.com/sekigon-gonnoc/BLE-Micro-Pro instead (it uses the same firmware and the same nRF52840 chip).**
+**Bluetooth is still pretty laggy on 0.03 boards. Please restrain from ordering until further notice. Buy this https://github.com/sekigon-gonnoc/BLE-Micro-Pro instead (it uses the same firmware and the same nRF52840 chip). Also follow the reddit discussion here https://www.reddit.com/r/MechanicalKeyboards/comments/brcxha/nrfmicro_003_quick_assembly_unlocking_and/eoeh1pk/**
 
 ## Bill of materials
 
