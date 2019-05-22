@@ -2,6 +2,10 @@ Welcome to the nrfmicro wiki!
 
 See project development status on the [[Status]] page. See [[Hardware]] page for BOM.
 
+## Warning
+
+** Bluetooth is still pretty laggy with QMK. Please restrain from ordering until further notice. Buy [this](https://nogikes.booth.pm/items/1177319) instead.**
+
 ## nRFMicro Features
 
 ### 0.01
