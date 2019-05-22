@@ -1,6 +1,6 @@
 ## Warning
 
-**Bluetooth is still pretty laggy on 0.03 boards. Please restrain from ordering until further notice. Buy [BLE-Micro-Pro](https://nogikes.booth.pm/items/1177319) instead (it uses the same firmware and the same nRF52840 chip, see [GitHub](https://github.com/sekigon-gonnoc/BLE-Micro-Pro instead)). Also follow the reddit discussion here: https://redd.it/brcxha.**
+**Bluetooth is still pretty laggy on 0.03 boards. Please restrain from ordering until further notice. Buy [BLE-Micro-Pro](https://nogikes.booth.pm/items/1177319) instead (it uses the same firmware and the same nRF52840 chip, see [GitHub](https://github.com/sekigon-gonnoc/BLE-Micro-Pro)). Also follow the reddit discussion here: https://redd.it/brcxha.**
 
 ## Bill of materials
 
