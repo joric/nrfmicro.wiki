@@ -4,7 +4,7 @@ Jian BLE repository (works with nRF52840-based boards):
 
 * https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/jian_ble
 
-Jian nRF52832 repository (works with Bluemicro V2.0c boards):
+Jian nRF52832 repository (works with [Bluemicro V2.0c](https://github.com/jpconstantineau/NRF52-Board) boards):
 
 * https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/jian_nrf52832
 
