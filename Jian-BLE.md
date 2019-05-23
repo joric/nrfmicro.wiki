@@ -4,6 +4,10 @@ Jian BLE repository:
 
 * https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/jian_ble
 
+Jian nRF52832 repository (works with Bluemicro V2.0c boards):
+
+* https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/jian_nrf52832
+
 ## Uploading
 
 Plug in USB cable, double press the reset button, wait till USB Mass Storage drive arrives, drag and drop firmware file there. The keyboard will reboot automatically after the fimware update.
