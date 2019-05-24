@@ -68,10 +68,6 @@ Item | Pcs | Total | Paid | Shipped | Received | Days
 [PCBS.io PCBs 0.03](https://pcbs.io/share/rEVPb) | 4 | $3.77 | 2019-04-23 | 2019-05-02 | 2019-05-14 | 21
 [2G4M08S1C Modules](https://www.aliexpress.com/item//32944356249.html) | 2 | $14.78 | 2019-04-23 | 2019-05-05 | 2019-05-17 | 24
 
-## Video
-
-[![](http://img.youtube.com/vi/zy3RVpzz0n8/0.jpg)](https://youtu.be/zy3RVpzz0n8)
-
 ## nRFMicro pinout
 
 nRFMicro | ProMicro | Left | Right | ProMicro | nRFMicro
@@ -102,3 +98,9 @@ P1.6  |B5    |PIN12 |PIN13 |B6    |P1.11
 ![](https://i.imgur.com/7GCRMsv.jpg)
 
 Li-Po battery uses RAW and GND pins (check for 4.2V charging voltage after assembly).
+
+## Videos
+
+[![](http://img.youtube.com/vi/zy3RVpzz0n8/0.jpg)](https://youtu.be/zy3RVpzz0n8)
+
+[![](http://img.youtube.com/vi/hTTLyR1nII0/0.jpg)](https://youtu.be/hTTLyR1nII0)
