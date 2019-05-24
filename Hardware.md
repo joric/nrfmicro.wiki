@@ -99,8 +99,6 @@ P1.6  |B5    |PIN12 |PIN13 |B6    |P1.11
 
 Li-Po battery uses RAW and GND pins (check for 4.2V charging voltage after assembly).
 
-## Videos
-
-[![](http://img.youtube.com/vi/zy3RVpzz0n8/0.jpg)](https://youtu.be/zy3RVpzz0n8)
+## Video
 
 [![](http://img.youtube.com/vi/hTTLyR1nII0/0.jpg)](https://youtu.be/hTTLyR1nII0)
