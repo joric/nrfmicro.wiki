@@ -1,6 +1,6 @@
 ## Warning
 
-**Bluetooth is still pretty laggy on 0.03 boards (probably firmware problem, because [BlueMicro V2.0c](https://github.com/jpconstantineau/NRF52-Board) behaves just as badly. Follow the reddit discussion here: https://redd.it/brcxha.**
+**Bluetooth is still pretty laggy on 0.03 boards (probably firmware problem, because [BlueMicro V2.0c](https://github.com/jpconstantineau/NRF52-Board) behaves just as badly). Follow the reddit discussion here: https://redd.it/brcxha.**
 
 ## Bill of materials
 
