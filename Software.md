@@ -35,7 +35,7 @@ After flashing the bootloader press reset button twice within 500ms interval to 
 
 `uf2conv.py firmware.hex -c -f 0xADA52840`
 
-Then just copy the resulting flash.uf2 file to the Mass Storage device (split keyboards require either master or slave firmware file accordingly, not both). The module will automatically reboot after firmware update. 
+Then just copy the resulting flash.uf2 file to the Mass Storage device (split keyboards require either master or slave firmware file accordingly). The module will automatically reboot after firmware update. 
 
 ## Keyboard firmware
 
