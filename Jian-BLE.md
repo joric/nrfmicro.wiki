@@ -10,7 +10,7 @@ Jian nRF52832 repository (works with [Bluemicro V2.0c](https://github.com/jpcons
 
 ## Uploading
 
-Plug in USB cable, double press the reset button, wait till USB Mass Storage drive arrives, drag and drop firmware file there. The keyboard will reboot automatically after the fimware update.
+Plug in USB cable, double press the reset button, wait till USB Mass Storage drive arrives, drag and drop uc2-converted firmware file there (either master or slave, not both). The keyboard will reboot automatically after the fimware update.
 
 ## Pictures
 
