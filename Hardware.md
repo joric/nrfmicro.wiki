@@ -33,7 +33,7 @@ I recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Aliexpress st
 * [10uF ceramic capacitors (0603 package)](https://www.aliexpress.com/item/100pcs-10uF-X5R-Error-20-6-3V-0603-SMD-Thick-Film-Chip-Multilayer-Ceramic-Capacitor/32810080463.html)
 * [Various SMD LEDs (0603 package)](https://www.aliexpress.com/item/0603-SMD-LED-Kits-Red-Yellow-Blue-Green-White-5-colors-each-20pcs-electronic-diy-kit/32798686869.html)
 
-See schematic pdf in the [releases section](https://github.com/joric/nrfmicro/releases) for reference. The 32.768 kHz external crystal is optional (QMK firmware does not use it). $10 worth of components is enough to build 10 boards.
+See schematic pdf in the [releases section](https://github.com/joric/nrfmicro/releases) for reference. The 32.768 kHz external crystal is optional (QMK firmware does not use it). $10 worth of components would be enough to build 10 boards.
 
 ### PCB manufacturers
 
