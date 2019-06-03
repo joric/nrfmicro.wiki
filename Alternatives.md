@@ -13,7 +13,7 @@ Used in Adafruit Feather nRF52840 Express, nRF52840-based, 10.5x15.5mm, sells fo
 
 #### Lairdtech BL654
 
-Used in BLE-Pro-Micro, nRF52840-based, 10x15mm, sells for $15.97
+Used in [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro), nRF52840-based, 10x15mm, sells for $15.97
 
 * https://fccid.io/SQGBL654/User-Manual/Users-Manual-3905952.pdf
 * https://www.lairdconnect.com/bl654-ble-modules-and-development-kits
