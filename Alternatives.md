@@ -41,6 +41,8 @@ Mind that anything that's wider than about 14mm won't fit on a Pro Micro footpri
 
 ![](https://i.imgur.com/stSzbJL.jpg)
 
+![](https://i.imgur.com/Z9lMZPe.jpg)
+
 **Please note that there is NO USB on this module, and no USB pins in the pinout albeit it's nRF52840, so I would very much NOT recommend it for anything.**
 
 ### Assembled boards
