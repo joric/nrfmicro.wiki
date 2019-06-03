@@ -1,6 +1,6 @@
 ## Warning
 
-**Bluetooth is still pretty laggy on 0.03 boards (probably QMK firmware problem, because [BlueMicro V2.0c](https://github.com/jpconstantineau/NRF52-Board) behaves just as badly with QMK). Follow the reddit discussion here: https://redd.it/brcxha.**
+**Bluetooth is still pretty laggy on 0.03 boards (probably QMK firmware problem, because QMK [BlueMicro V2.0c](https://github.com/jpconstantineau/NRF52-Board) behaves just as badly). Follow the reddit discussion here: https://redd.it/brcxha.**
 
 **Please know that nRFMicro indeed WORKS with USB (both MicroUSB, USB-C and I2C extender cables) as a wired keyboard, and it does NOT need a receiver or any wires for the wireless mode.**
 
