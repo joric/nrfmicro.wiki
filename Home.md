@@ -2,6 +2,8 @@ Welcome to the nrfmicro wiki!
 
 See project development status on the [[Status]] page. See [[Hardware]] page for BOM.
 
+**Have to clarify that nRFMicro indeed WORKS with USB (both MicroUSB, USB-C and I2C extender cable) as a wired keyboard, and does NOT need receivers or wires for the split wireless mode.**
+
 ## nRFMicro Features
 
 ### 0.01
