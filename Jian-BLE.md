@@ -8,6 +8,19 @@ Jian nRF52832 repository (works with [Bluemicro V2.0c](https://github.com/jpcons
 
 * https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/jian_nrf52832
 
+## Latency
+
+Stock QMK nrf52 is pretty laggy. Use these settings from [let's split BLE config.h](https://github.com/sekigon-gonnoc/qmk_firmware/blob/nrf52/keyboards/lets_split_ble/config.h) to make it better.
+
+```
+#define BLE_NUS_MIN_INTERVAL 30 // default 60
+#define BLE_NUS_MAX_INTERVAL 60 // default 75
+#define BLE_HID_MAX_INTERVAL 80 // default 90
+#define BLE_HID_SLAVE_LATENCY 10 // default 4
+```
+It's all usually the smaller the faster, and bigger values save the battery life (e.g. use smaller `BLE_HID_SLAVE_LATENCY` if master-slave link lags). More info here https://github.com/sekigon-gonnoc/BLE-Micro-Pro (in Japanese).
+
+
 ## Uploading
 
 Plug in USB cable, double press the reset button, wait till USB Mass Storage drive arrives, drag and drop uf2-converted firmware file there (either master or slave, not both). The keyboard will reboot automatically after the fimware update.
