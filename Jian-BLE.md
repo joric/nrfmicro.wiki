@@ -8,6 +8,10 @@ Jian nRF52832 repository (works with [Bluemicro V2.0c](https://github.com/jpcons
 
 * https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/jian_nrf52832
 
+Wired Jian repository (original Pro Micros, just in case)
+
+* https://github.com/joric/qmk_firmware/tree/joric-jian/keyboards/jian
+
 ## Latency
 
 Stock QMK nrf52 is pretty laggy. Use these settings from [let's split BLE config.h](https://github.com/sekigon-gonnoc/qmk_firmware/blob/nrf52/keyboards/lets_split_ble/config.h) to make it better.
