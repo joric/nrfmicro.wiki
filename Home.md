@@ -15,7 +15,7 @@ nRFMicro is the **same** size as Pro Micro, it **works** with USB (both MicroUSB
 * Better status LEDs placement (on the front edge of the board)
 * Keepout area for the better antenna reception
 
-#### 0.02 (never tested)
+#### 0.02
 
 * Full Type-C support including both PD and QC cables (also supports optional MicroUSB)
 * 0.85mm drill holes to provide [spring-loaded pin headers](https://yushakobo.jp/shop/a01mc-00/) support
