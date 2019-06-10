@@ -5,19 +5,22 @@ See project development status on the [[Status]] page. See [[Hardware]] page for
 ## nRFMicro Features
 
 nRFMicro is the **same** size as Pro Micro, it **works** with USB (both MicroUSB, USB-C and I2C extender cable) as a wired keyboard, and does **not** need receivers or wires for the split wireless mode.
-### 0.03
+
+### Versions
+
+#### 0.03
 
 * Fully reversible design with solder jumpers, doesn't matter which side is up
 * Hardware Bluetooth/USB modes switch support with a dedicated mode pin
 * Better status LEDs placement (on the front edge of the board)
 * Keepout area for the better antenna reception
 
-### 0.02 (never tested)
+#### 0.02 (never tested)
 
 * Full Type-C support including both PD and QC cables (also supports optional MicroUSB)
 * 0.85mm drill holes to provide [spring-loaded pin headers](https://yushakobo.jp/shop/a01mc-00/) support
 
-### 0.01
+#### 0.01
 
 * Hardware USB support with E73-2G4M08S1C (nRF52840), both Micro-USB and USB-C
 * Drop-in replacement for a regular Pro Micro board (PCB size 18.034mm x 33.274mm)
