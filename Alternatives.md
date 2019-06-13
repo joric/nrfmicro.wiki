@@ -45,6 +45,15 @@ Mind that anything that's wider than about 14mm won't fit on a Pro Micro footpri
 
 **Please note that there is NO USB on this SKYLAB SKB501 module, and no USB pins in the pinout albeit it's nRF52840, so I would very much NOT recommend it for anything.**
 
+#### NINA-B3
+
+Used in Arduino Nano-33 BLE. Module size is either 10.0x11.0mm for B3x1 10.0x15.0mm for B3x2 (either way, it's 10mm on the narrower side).
+
+* https://store.arduino.cc/usa/nano-33-ble
+* https://www.u-blox.com/sites/default/files/NINA-B3_DataSheet_%28UBX-17052099%29.pdf
+
+![](https://i.imgur.com/8cWgtxR.jpg)
+
 ### Assembled boards
 
 #### Adafruit Feather nRF52840 Express
