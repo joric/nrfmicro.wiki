@@ -47,7 +47,7 @@ Mind that anything that's wider than about 14mm won't fit on a Pro Micro footpri
 
 #### NINA-B3
 
-nRF52840-based, Module size is either 10.0 x 11.6 mm for B3x1 10.0 x 15.0 mm for B3x2 (either way, it's not larger than 10 mm on the narrower side). Lots of underside pins. Used in Arduino Nano-33 BLE.
+nRF52840-based, either 10.0 x 11.6 mm for B3x1 10.0 x 15.0 mm for B3x2 (either way, it's not larger than 10 mm on the narrower side). Lots of underside pins. Used in Arduino Nano-33 BLE.
 
 * https://store.arduino.cc/usa/nano-33-ble
 * https://www.u-blox.com/sites/default/files/NINA-B3_DataSheet_%28UBX-17052099%29.pdf
