@@ -91,12 +91,10 @@ Pro-Micro compatible. Uses BL654 module and QMK firmware, assembled board sells 
 
 #### Arduino Nano 33 BLE
 
-NOT Pro-Micro compatible (rather, Nano-compatible), doesn't even have a Li-Po charger on board. Sells for [$19 on arduino.cc](https://store.arduino.cc/usa/nano-33-ble). Uses [NINA B306](https://www.u-blox.com/sites/default/files/NINA-B3_DataSheet_%28UBX-17052099%29.pdf) module (nRF52840-based).
+NOT Pro-Micro compatible (rather, Nano-compatible), does NOT have a Li-Po charger on board. Sells for [$19 on arduino.cc](https://store.arduino.cc/usa/nano-33-ble). Uses [NINA B306](https://www.u-blox.com/sites/default/files/NINA-B3_DataSheet_%28UBX-17052099%29.pdf) module (nRF52840-based). It's much longer than Pro Micro and power pins are on the other edge of the board from the MicroUSB connector, also power pins are a little bit scrambled, note RST, GND and VCC locations.
 
 * https://store.arduino.cc/usa/nano-33-ble
 * https://www.u-blox.com/sites/default/files/NINA-B3_DataSheet_%28UBX-17052099%29.pdf
 
 ![](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/500x375/f8876a31b63532bbba4e781c30024a0a/a/b/abx00030-front.jpg)
 ![](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/500x375/f8876a31b63532bbba4e781c30024a0a/a/b/abx00030-back.jpg)
-
-(It's much longer than Pro Micro and power pins are on the other edge of the board from the MicroUSB connector, also power pins are a little bit scrambled, note RST, GND and VCC locations.)
