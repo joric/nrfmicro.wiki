@@ -10,7 +10,7 @@ Pro Micro HHKB firmware (works with Pro Micro pinout described below):
 nRFMicro HHKB firmware (**just a sketch, does not work yet, please contribute**):
 * https://github.com/joric/qmk_firmware/tree/nrf52-hhkb/keyboards/hhkb_ble
 
-## Power pin
+## Power disable pin
 
 I'm working on a [hhkb-ble branch](https://github.com/joric/nrfmicro/tree/hhkb-ble) with an extra mosfet to switch off HHKB power, it may be eventually merged to the master branch. You can try soldering your own mosfet to the GND line for now (see [Hasu Alt controller](https://github.com/tmk/HHKB_controller) schematic).
 
