@@ -10,6 +10,10 @@ Pro Micro HHKB firmware (works with Pro Micro pinout described below):
 nRFMicro HHKB firmware (**initial sketch, does not work yet, please contribute**):
 * https://github.com/joric/qmk_firmware/tree/nrf52-hhkb/keyboards/hhkb_ble
 
+## Power pin
+
+I'm working on a [hhkb-ble branch](https://github.com/joric/nrfmicro/tree/hhkb-ble) with an extra mosfet to switch off HHKB power, it may be eventually merged to the master branch. You can try soldering your own mosfet to the GND line for now (see [Hasu Alt controller](https://github.com/tmk/HHKB_controller) schematic).
+
 ## HHKB Pro 2 - Pro Micro wiring and JST connector
 
 I am using a [specific pinout](https://geekhack.org/index.php?topic=57008.msg2464033#msg2464033) coined by Hbar from Geekhack (Hbar pinout for short). I've decided to use it because it's tidy and allows soldering JST connector [directly to the side](https://i.imgur.com/IlqgSbM.jpg) of Pro Micro.
@@ -79,10 +83,6 @@ NOTE: JP has two HC4051(Z2,Z3) and line 5, 6 and 7 are connected to both of them
 ```
 
 See https://github.com/tmk/tmk_keyboard/blob/master/keyboard/hhkb/doc/HHKB.txt
-
-## Power control
-
-I'm working on a [hhkb-ble branch](https://github.com/joric/nrfmicro/tree/hhkb-ble) with an extra mosfet to switch off HHKB power, it may be eventually merged to the master branch. You can try soldering your own mosfet to the GND line for now (see [Hasu Alt controller](https://github.com/tmk/HHKB_controller) schematic).
 
 ## References
 
