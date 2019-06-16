@@ -7,7 +7,7 @@ See project development status on the [[Status]] page. See [[Hardware]] page for
 * nRFMicro is the **same** size as Pro Micro (33x18 mm), supports both USB-C and MicroUSB
 * runs full-featured **QMK** software ([nrf52 fork](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52)), uses USB drive for the firmware update
 * does **not** need receivers or wires for the split wireless mode
-* also **works** with USB (both MicroUSB, USB-C and I2C cables) as a wired keyboard
+* also **works** with USB (both MicroUSB, USB-C and I2C TRRS cables) as a wired keyboard
 
 ### Versions
 
