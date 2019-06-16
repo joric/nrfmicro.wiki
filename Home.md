@@ -8,6 +8,7 @@ See project development status on the [[Status]] page. See [[Hardware]] page for
 * runs full-featured **QMK** software ([nrf52 fork](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52))
 * does **not** need receivers or wires for the split wireless mode
 * also **works** with USB (both MicroUSB, USB-C and I2C cables) as a wired keyboard
+* uses USB Mass Storage device for firmware update, no software needed
 
 ### Versions
 
