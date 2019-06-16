@@ -4,7 +4,10 @@ See project development status on the [[Status]] page. See [[Hardware]] page for
 
 ## nRFMicro Features
 
-nRFMicro is the **same** size as Pro Micro, it **works** with USB (both MicroUSB, USB-C and I2C extender cable) as a wired keyboard, and does **not** need receivers or wires for the split wireless mode.
+* nRFMicro is the **same** size as Pro Micro
+* it **runs** full-featured QMK software
+* it **works** with USB (both MicroUSB, USB-C and I2C extender cable) as a wired keyboard
+* does **not** need receivers or wires for the split wireless mode.
 
 ### Versions
 
