@@ -29,16 +29,6 @@ It's all usually the smaller the faster, and bigger values save the battery life
 
 Plug in USB cable, double press the reset button, wait till USB Mass Storage drive arrives, drag and drop uf2-converted firmware file there (either master or slave, not both). The keyboard will reboot automatically after the fimware update.
 
-## Pictures
-
-![](https://i.imgur.com/1rkmPIp.jpg)
-
-More pictures: https://imgur.com/a/zUSlpPi
-
-## Video
-
-[![](http://img.youtube.com/vi/7cxeZ5oJXlo/0.jpg)](https://youtu.be/7cxeZ5oJXlo)
-
 ## Default layout
 
 Adjust layer is activated by holding <kbd>Raise</kbd> and <kbd>Lower</kbd> simultaneously.
@@ -93,6 +83,15 @@ Example output:
 * Advanced keymap features and DIP switches
 * RGB underglow
 
+## Pictures
+
+![](https://i.imgur.com/1rkmPIp.jpg)
+
+More pictures: https://imgur.com/a/zUSlpPi
+
+## Video
+
+[![](http://img.youtube.com/vi/7cxeZ5oJXlo/0.jpg)](https://youtu.be/7cxeZ5oJXlo)
 
 ## References
 
