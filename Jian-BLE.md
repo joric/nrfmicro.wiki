@@ -1,10 +1,14 @@
 Jian BLE is in very early alpha stage but it works with nRFMicro and the original Jian hardware. You might need nRFMicro pinout, see [[Hardware]] article. Also please read [[Software]] article about building the firmware.
 
-Jian BLE repository (works with nRF52840-based nRFMicro boards):
+## Jian BLE repository
+
+(Works with nRFMicro boards, and generally all nRF52840-based boards)
 
 * https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/jian_ble
 
-Jian nRF52832 repository (works with [Bluemicro V2.0c](https://github.com/jpconstantineau/NRF52-Board) boards):
+### Related repositories
+
+Jian nRF52832 repository (works with [Bluemicro V2.0c](https://github.com/jpconstantineau/NRF52-Board) boards)
 
 * https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/jian_nrf52832
 
