@@ -39,13 +39,13 @@ Slave half is symmetrical but unfortunately it doesn't respond to shortcuts befo
 
 ## Pairing
 
-* <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>R (Delete Bonds)</kbd> reset bonds on Master (reboots automatically)
-
-* <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift (between Raise and Lower)</kbd> reset bonds on Slave (hold on power on)
-
 The init sequence is to turn on slave keyboard, turn on master keyboard, erase all bonds on the master, run advertising without whitelist on the master, pair master with the computer.
 
 If you're having problems with the slave keyboard, you need to erase bonds there. Hold 3 first keys on row 0 on the slave keyboard while powering on (it's thumb keys on Jian).
+
+* <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>R (Delete Bonds)</kbd> (reboots automatically) - reset bonds on Master
+
+* <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift (between Raise and Lower)</kbd> (hold on power on) - reset bonds on Slave 
 
 ## Issues
 
