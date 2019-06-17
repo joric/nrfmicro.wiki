@@ -41,11 +41,9 @@ Slave half is symmetrical but unfortunately it doesn't respond to shortcuts befo
 
 The init sequence is to turn on slave keyboard, turn on master keyboard, erase all bonds on the master, run advertising without whitelist on the master, pair master with the computer.
 
-To reconnect master to the computer you have to restart advertising without whitelist yet again, it does not connect automatically (there is a define that fixes that, `ENABLE_STARTUP_ADV_NOLIST`).
-
 If you're having problems with the slave keyboard, you need to erase bonds there. Hold 3 first keys on row 0 on the slave keyboard while powering on (it's thumb keys on Jian).
 
-## Latency
+## Issues
 
 Stock QMK nrf52 is pretty laggy. Use these settings from [let's split BLE config.h](https://github.com/sekigon-gonnoc/qmk_firmware/blob/nrf52/keyboards/lets_split_ble/config.h) to make it better.
 
@@ -56,6 +54,8 @@ Stock QMK nrf52 is pretty laggy. Use these settings from [let's split BLE config
 #define BLE_HID_SLAVE_LATENCY 10 // default 4
 ```
 It's all usually the smaller the faster, and bigger values save the battery life (e.g. use smaller `BLE_HID_SLAVE_LATENCY` if master-slave link lags). More info here https://github.com/sekigon-gonnoc/BLE-Micro-Pro (in Japanese). Also this guy talks about lags on QMK nrf52 (in Japanese): https://log.brdr.jp/post/395. Also follow this reddit thread: https://redd.it/brcxha. 
+
+Note that in the old version to reconnect master to the computer you had to restart advertising without whitelist yet again, it did not connect automatically (now there is a define that fixes that, `ENABLE_STARTUP_ADV_NOLIST`).
 
 ## Debugging
 
