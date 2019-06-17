@@ -48,7 +48,7 @@ Slave half is symmetrical but unfortunately it doesn't respond to shortcuts befo
 
 ## Pairing
 
-* <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>R</kbd> reset bonds on Master (reboots automatically, R key is "Delete Bonds" on the picture above)
+* <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>R</kbd> reset bonds on Master (reboots automatically, R key is "Delete Bonds")
 
 * <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> reset bonds on slave (hold on power, Shift between Raise and Lower)
 
