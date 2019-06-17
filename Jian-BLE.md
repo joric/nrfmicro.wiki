@@ -50,7 +50,7 @@ Slave half is symmetrical but unfortunately it doesn't respond to shortcuts befo
 
 * <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>R (Delete Bonds)</kbd> reset bonds on Master (reboots automatically)
 
-* <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift (between Raise and Lower)</kbd> reset bonds on slave (hold on power on)
+* <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift (between Raise and Lower)</kbd> reset bonds on Slave (hold on power on)
 
 
 The init sequence is to turn on slave keyboard, turn on master keyboard, erase all bonds on the master, run advertising without whitelist on the master, pair master with the computer.
