@@ -48,6 +48,11 @@ Slave half is symmetrical but unfortunately it doesn't respond to shortcuts befo
 
 ## Pairing
 
+* <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>R</kbd> reset bonds on Master (reboots automatically)
+
+* <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> reset bonds on slave (hold on power on)
+
+
 The init sequence is to turn on slave keyboard, turn on master keyboard, erase all bonds on the master, run advertising without whitelist on the master, pair master with the computer.
 
 To reconnect master to the computer you have to restart advertising without whitelist yet again, it does not connect automatically (there is a define that fixes that, `ENABLE_STARTUP_ADV_NOLIST`).
