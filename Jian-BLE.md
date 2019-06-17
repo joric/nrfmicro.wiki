@@ -12,7 +12,7 @@ Jian nRF52832 repository (works with [Bluemicro V2.0c](https://github.com/jpcons
 
 * https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/jian_nrf52832
 
-Wired Jian repository (original Pro Micros, just in case)
+Wired Jian repository (just in case - precompiled binaries, n-mosfet support)
 
 * https://github.com/joric/qmk_firmware/tree/joric-jian/keyboards/jian
 
