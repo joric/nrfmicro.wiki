@@ -43,9 +43,9 @@ The init sequence is to turn on slave keyboard, turn on master keyboard, erase a
 
 If you're having problems with the slave keyboard, you need to erase bonds there. Hold 3 first keys on row 0 on the slave keyboard while powering on (it's thumb keys on Jian).
 
-* Master, reset bonds: <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>R (Delete Bonds)</kbd> (reboots automatically)
+* Master, reset bonds: <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>R</kbd> (R is "Delete Bonds", reboots automatically)
 
-* Slave, reset bonds: <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift (between Raise and Lower)</kbd> (hold on power on)
+* Slave, reset bonds: <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> (3 bottom keys, hold on power on)
 
 ## Issues
 
