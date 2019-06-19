@@ -8,7 +8,7 @@ There's an [LCSC.com](https://lcsc.com/bom.html) compatible BOM in the [releases
 
 * Direct link to LCSC-compatible BOM: [nrfmicro_0_03_BOM.xlsx](https://github.com/joric/nrfmicro/releases/download/0.03/nrfmicro_0_03_BOM.xlsx)
 
-I really recommend ordering everything at Aliexpress though (see below), it seems cheaper.
+I really recommend ordering everything at [Aliexpress](https://vanxy888.aliexpress.com/store/1911309) though (see below), it seems much cheaper.
 
 ### SWD Programmer
 
