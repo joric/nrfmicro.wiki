@@ -6,7 +6,7 @@ There's an [LCSC.com](https://lcsc.com/bom.html) compatible BOM in the [releases
 
 * Direct link to LCSC-compatible BOM: [nrfmicro_0_03_BOM.xlsx](https://github.com/joric/nrfmicro/releases/download/0.03/nrfmicro_0_03_BOM.xlsx)
 
-I really recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Aliexpress store. Most components sell for about $1, and theres a possibility to ship them all at once with AliExpress Standard Shipping for extra $1.47 (takes about 1-2 weeks), it's much cheaper and faster than LCSC.
+I'd really recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Aliexpress store instead of LCSC. Most components sell for about $1, and theres a possibility to ship them all at once with AliExpress Standard Shipping for extra $1.47 (takes about 1-2 weeks).
 
 Name | LCSC PN | Pcs | Package | Value | Description | Aliexpress
 ---|---|---|---|---|---|---
