@@ -8,7 +8,7 @@ There's an [LCSC.com](https://lcsc.com/bom.html) compatible BOM in the [releases
 
 I really recommend ordering everything at [Aliexpress](https://vanxy888.aliexpress.com/store/1911309) though (see below), it seems much cheaper.
 
-Name | LCSC PN | Q. | Package | Value | Description | Aliexpress
+Name | LCSC PN | Pcs | Package | Value | Description | Aliexpress
 ---|---|---|---|---|---|---
 U1      | C331405 | 1 | SMD | 2G4M08S1C | E73-2G4M08S1C |[$5.59](https://www.aliexpress.com/item//32906661666.html), [$7.30](https://www.aliexpress.com/item//32944356249.html)
 J2      | C136423 | 1 | SMD | USB-C | USB-C 16 pin      |[$0.19 / 1](https://www.aliexpress.com/item//32840308311.html)
