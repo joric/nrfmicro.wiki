@@ -4,9 +4,9 @@ All components are for the latest version (currently 0.03), unless stated otherw
 
 ### Download
 
-* Direct link: [nrfmicro_0_03_BOM.xlsx](https://github.com/joric/nrfmicro/releases/download/0.03/nrfmicro_0_03_BOM.xlsx)
-
 There's an [LCSC.com](https://lcsc.com/bom.html) compatible BOM in the [releases section](https://github.com/joric/nrfmicro/releases). Mind that if you're ordering at LCSC, you might have to order [E73-2G4M08S1C](https://www.aliexpress.com/item//32906661666.html) modules and [MSK-12C02](https://www.aliexpress.com/item//32856542440.html) switches separately.
+
+* Direct link to LCSC-compatible BOM: [nrfmicro_0_03_BOM.xlsx](https://github.com/joric/nrfmicro/releases/download/0.03/nrfmicro_0_03_BOM.xlsx)
 
 ### SWD Programmer
 
