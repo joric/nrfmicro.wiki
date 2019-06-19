@@ -28,13 +28,12 @@ Y1   |C13712 |1|2x6mm | 32.768KHz | Crystal     |[$0.34 / 10](https://www.aliexp
 J1   |C40943 |1|5P | B |MicroUSB 4 legs         |[$0.46 / 10](https://www.aliexpress.com/item/32868434389.html)
 SW1  |C16168 |1|SMD | MSK-12C02 | SPDT Switch   |[$1.31 / 10](https://www.aliexpress.com/item//32856542440.html)
 
-* Optional, you don't need to buy it
+`*` Optional, you don't really need to buy it
 
-$10 worth of components would be enough to build 10 boards.
-
-See schematic pdf in the [releases section](https://github.com/joric/nrfmicro/releases) for reference.
-The 4.7K resistor is optional (can be replaced with 5.1K).
-The 32.768 kHz external crystal is optional (QMK firmware does not use it).
+* See schematic pdf in the [releases section](https://github.com/joric/nrfmicro/releases) for reference.
+* The 4.7K resistor is optional (can be replaced with 5.1K).
+* The 32.768 kHz external crystal is optional (QMK firmware does not use it).
+* $10 worth of components would be enough to build 10 boards.
 
 ### SWD Programmer
 
