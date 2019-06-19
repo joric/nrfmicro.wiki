@@ -20,7 +20,7 @@ You will need an SWD programmer to flash new bootloader (see [[Software]]). The 
 ### Modules, connectors and switches
 
 * [CDEBYTE E73-2G4M08S1C-nRF52840 module](https://www.aliexpress.com/item//32906661666.html) (18x13x3mm, also
-[here](https://www.aliexpress.com/item//32944356249.html), [here](https://www.aliexpress.com/item//32906661666.html) or [here](https://www.aliexpress.com/item//32956825918.html) in bulks, prices vary so click them all)
+[here](https://www.aliexpress.com/item//32944356249.html), [here](https://www.aliexpress.com/item//32906661666.html) or [here](https://www.aliexpress.com/item//32956825918.html) in bulks)
 * [16-pin USB Type-C female connector, top-mount, model MC-372](https://www.aliexpress.com/item//32840308311.html) ($0.19 a piece)
 * [Micro USB Type-B female connector, 5-pin, 4 Legs](https://www.aliexpress.com/item/32868434389.html) (optional, $0.4 for 10 pcs)
 * [MSK-12C02 SMD micro-switches](https://www.aliexpress.com/item/50Pcs-Mini-7-Pin-On-Off-1P2T-SPDT-MSK-12C02-SMD-Toggle-Slide-Switch-For-MP3/32856542440.html) ($1.39 for 50 pcs)
