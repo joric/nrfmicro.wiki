@@ -12,14 +12,14 @@ Name | LCSC PN | Pcs | Package | Value | Description | Aliexpress
 ---|---|---|---|---|---|---
 U1   |C331405|1|SMD|2G4M08S1C|E73 nRF52840|[$5.59](https://www.aliexpress.com/item//32906661666.html), [$7.30](https://www.aliexpress.com/item//32944356249.html)
 J2   |C136423|1|SMD|MC-372| USB-C 16-pin     |[$0.19 / 1](https://www.aliexpress.com/item//32840308311.html)
-R2,R3|C14675 |2|603|100K | SMD Resistor       |[$0.61 / 100](https://www.aliexpress.com/item//32847135098.html)
-R8   |C98220 |1|603|10K | SMD Resistor        |[$0.61 / 100](https://www.aliexpress.com/item//32847135098.html)
-R4,R5|C105580|2|603|5.1K | SMD Resistor       |[$0.61 / 100](https://www.aliexpress.com/item//32847135098.html)
-R1   |C99782 |1|603|4.7K | SMD Resistor       |[$0.61 / 100 ](https://www.aliexpress.com/item//32847135098.html) [1]
-R6,R7|C22548 |2|603|1K | SMD Resistor         |[$0.61 / 100](https://www.aliexpress.com/item//32847135098.html)
-D3   |C84263 |1|603|Red LED | Red LED         |[$0.87 / 100](https://www.aliexpress.com/item//32798686869.html)
-D2   |C84266 |1|603|Blue LED | Blue LED        |[$0.87 / 100](https://www.aliexpress.com/item//32798686869.html) [2]
-C1-C3|C1691  |3|603|10uF | SMD Capacitor      |[$1.69 / 100](https://www.aliexpress.com/item//32810080463.html)
+R2,R3|C14675 |2|0603|100K | SMD Resistor       |[$0.61 / 100](https://www.aliexpress.com/item//32847135098.html)
+R8   |C98220 |1|0603|10K | SMD Resistor        |[$0.61 / 100](https://www.aliexpress.com/item//32847135098.html)
+R4,R5|C105580|2|0603|5.1K | SMD Resistor       |[$0.61 / 100](https://www.aliexpress.com/item//32847135098.html)
+R1   |C99782 |1|0603|4.7K | SMD Resistor       |[$0.61 / 100 ](https://www.aliexpress.com/item//32847135098.html) [1]
+R6,R7|C22548 |2|0603|1K | SMD Resistor         |[$0.61 / 100](https://www.aliexpress.com/item//32847135098.html)
+D3   |C84263 |1|0603|Red LED | Red LED         |[$0.87 / 100](https://www.aliexpress.com/item//32798686869.html)
+D2   |C84266 |1|0603|Blue LED | Blue LED        |[$0.87 / 100](https://www.aliexpress.com/item//32798686869.html) [2]
+C1-C3|C1691  |3|0603|10uF | SMD Capacitor      |[$1.69 / 100](https://www.aliexpress.com/item//32810080463.html)
 Q1   |C351408|1|SOT-23-3 | AO3407 | P-MOSFET    |[$0.95 / 50](https://www.aliexpress.com/item//32491247912.html)
 D1   |C82544 |1|SOD-123 |1N5819| Schottky Diode |[$0.84 / 100](https://www.aliexpress.com/item//32849879904.html)
 U3   |C51118 |1|SOT-23-5|AP2112K-3.3|VCC Regulator|[$0.81 / 10](https://www.aliexpress.com/item//32884059737.html)
