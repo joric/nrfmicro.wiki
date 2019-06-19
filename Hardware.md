@@ -25,7 +25,7 @@ D1   |C82544 |1|SOD-123 |1N5819| Schottky Diode |[$0.84 / 100](https://www.aliex
 U3   |C51118 |1|SOT-25|AP2112K-3.3|VCC Regulator|[$0.81 / 10](https://www.aliexpress.com/item//32884059737.html)
 U4   |C14879 |1|SOT-23-5|MCP73831|Li-Po Charger |[$1.02 / 10](https://www.aliexpress.com/item//32714249253.html)
 Y1   |C13712 |1|2x6mm | 32.768KHz | Crystal     |[$0.34 / 10](https://www.aliexpress.com/item//33009232571.html) [3]
-J1   |C40943 |1|5P | B |MicroUSB 4 legs         |[$0.46 / 10](https://www.aliexpress.com/item/32868434389.html) [4]
+J1   |C40943 |1|5P |Micro-B|MicroUSB 4 legs         |[$0.46 / 10](https://www.aliexpress.com/item/32868434389.html) [4]
 SW1  |C16168 |1|SMD | MSK-12C02 | SPDT Switch   |[$1.31 / 10](https://www.aliexpress.com/item//32856542440.html)
 
 [1] The 4.7K resistor is optional (can be replaced with 5.1K)
