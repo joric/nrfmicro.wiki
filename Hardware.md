@@ -6,7 +6,7 @@ There's an [LCSC.com](https://lcsc.com/bom.html) compatible BOM in the [releases
 
 * Direct link to LCSC-compatible BOM: [nrfmicro_0_03_BOM.xlsx](https://github.com/joric/nrfmicro/releases/download/0.03/nrfmicro_0_03_BOM.xlsx)
 
-I really recommend ordering everything at [Aliexpress](https://vanxy888.aliexpress.com/store/1911309) though (see below), it seems much cheaper.
+I really recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Aliexpress store. Most components sell for about $1, and theres a possibility to ship them all at once with AliExpress Standard Shipping for extra $1.47 (takes about 1-2 weeks), it's much cheaper and faster than LCSC.
 
 Name | LCSC PN | Pcs | Package | Value | Description | Aliexpress
 ---|---|---|---|---|---|---
@@ -28,12 +28,13 @@ Y1   |C13712 |1|2x6mm | 32.768KHz | Crystal     |[$0.34 / 10](https://www.aliexp
 J1   |C40943 |1|5P | B |MicroUSB 4 legs         |[$0.46 / 10](https://www.aliexpress.com/item/32868434389.html) *
 SW1  |C16168 |1|SMD | MSK-12C02 | SPDT Switch   |[$1.31 / 10](https://www.aliexpress.com/item//32856542440.html)
 
-`*` Optional, you don't really need to buy it
-
-* See schematic pdf in the [releases section](https://github.com/joric/nrfmicro/releases) for reference.
+* Optional, you don't really need to buy it
 * The 4.7K resistor is optional (can be replaced with 5.1K).
 * The 32.768 kHz external crystal is optional (QMK firmware does not use it).
-* $10 worth of components would be enough to build 10 boards.
+
+$10 worth of components would be enough to build 10 boards. See schematic pdf in the [releases section](https://github.com/joric/nrfmicro/releases) for reference.
+
+Most components are 
 
 ### SWD Programmer
 
