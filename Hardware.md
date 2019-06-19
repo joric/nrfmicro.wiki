@@ -28,13 +28,10 @@ Y1   |C13712 |1|2x6mm | 32.768KHz | Crystal     |[$0.34 / 10](https://www.aliexp
 J1   |C40943 |1|5P |Micro-B|MicroUSB 4 legs         |[$0.46 / 10](https://www.aliexpress.com/item/32868434389.html) [4]
 SW1  |C16168 |1|SMD | MSK-12C02 | SPDT Switch   |[$1.31 / 10](https://www.aliexpress.com/item//32856542440.html)
 
-[1] The 4.7K resistor is optional (can be replaced with 5.1K)
-
-[2] The Blue LED is covered by the previous position
-
-[3] The 32.768 kHz external crystal is optional (QMK firmware does not use it)
-
-[4] You don't need to buy Micro USB if you're planning to use USB-C only
+* [1] The 4.7K resistor is optional (can be replaced with 5.1K)
+* [2] The Blue LED is covered by the previous position
+* [3] The 32.768 kHz external crystal is optional (QMK firmware does not use it)
+* [4] You don't need to buy Micro USB if you're planning to use USB-C only
 
 ### SWD Programmer
 
