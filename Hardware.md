@@ -4,7 +4,11 @@ All components are for the latest version (currently 0.03), unless stated otherw
 
 ### Download
 
+There's an lcsc.com compatible BOM in the releases section. 
+
 * [nrfmicro_0_03_BOM.xlsx](https://github.com/joric/nrfmicro/releases/download/0.03/nrfmicro_0_03_BOM.xlsx)
+
+Mind that you might have to order E73-2G4M08S1C module and MSK-12C02 switch separately.
 
 ### SWD Programmer
 
