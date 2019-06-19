@@ -6,7 +6,7 @@ There's an [LCSC.com](https://lcsc.com/bom.html) compatible BOM in the [releases
 
 * Direct link to LCSC-compatible BOM: [nrfmicro_0_03_BOM.xlsx](https://github.com/joric/nrfmicro/releases/download/0.03/nrfmicro_0_03_BOM.xlsx)
 
-I'd really recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Aliexpress store instead of LCSC. Most components sell for about $1, and theres a possibility to ship them all at once with AliExpress Standard Shipping for extra $1.47 (takes about 1-2 weeks).
+I'd really recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Aliexpress store instead of LCSC. Most components sell for about $1, and theres a possibility to ship them all at once with AliExpress Standard Shipping for extra $1.47 (takes about 1-2 weeks). $10 worth of components would be enough to build 10 boards.
 
 Name | LCSC PN | Pcs | Package | Value | Description | Aliexpress
 ---|---|---|---|---|---|---
@@ -35,10 +35,6 @@ SW1  |C16168 |1|SMD | MSK-12C02 | SPDT Switch   |[$1.31 / 10](https://www.aliexp
 [3] The 32.768 kHz external crystal is optional (QMK firmware does not use it)
 
 [4] You don't need to buy Micro USB if you're planning to use USB-C only
-
-$10 worth of components would be enough to build 10 boards. See schematic pdf in the [releases section](https://github.com/joric/nrfmicro/releases) for reference.
-
-Most components are 
 
 ### SWD Programmer
 
