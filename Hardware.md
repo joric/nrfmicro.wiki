@@ -8,6 +8,8 @@ There's an [LCSC.com](https://lcsc.com/bom.html) compatible BOM in the [releases
 
 * Direct link to LCSC-compatible BOM: [nrfmicro_0_03_BOM.xlsx](https://github.com/joric/nrfmicro/releases/download/0.03/nrfmicro_0_03_BOM.xlsx)
 
+I really recommend ordering everything at Aliexpress though, it seems much cheaper.
+
 ### SWD Programmer
 
 You will need an SWD programmer to flash new bootloader (see [[Software]]). The best option is to get a Bluepill board (you will also need UART adapter [to program it](https://github.com/joric/bluetosis/wiki/Uploading#blackmagic-preferred), if you don't have one).
