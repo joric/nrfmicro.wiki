@@ -15,17 +15,17 @@ J2   |C136423|1|SMD|USB-C | USB-C 16 pin      |[$0.19 / 1](https://www.aliexpres
 R2,R3|C14675 |2|603|100K | SMD Resistor       |[$0.61 / 100](https://www.aliexpress.com/item//32847135098.html)
 R8   |C98220 |1|603|10K | SMD Resistor        |[$0.61 / 100](https://www.aliexpress.com/item//32847135098.html)
 R4,R5|C105580|2|603|5.1K | SMD Resistor       |[$0.61 / 100](https://www.aliexpress.com/item//32847135098.html)
-R1   |C99782 |1|603|4.7K | SMD Resistor       |[$0.61 / 100 ](https://www.aliexpress.com/item//32847135098.html)
+R1   |C99782 |1|603|4.7K | SMD Resistor       |[$0.61 / 100 ](https://www.aliexpress.com/item//32847135098.html)*
 R6,R7|C22548 |2|603|1K | SMD Resistor         |[$0.61 / 100](https://www.aliexpress.com/item//32847135098.html)
 D3   |C84263 |1|603|Red LED | Red LED         |[$0.87 / 100](https://www.aliexpress.com/item//32798686869.html)
-D2   |C84266 |1|603|Blue LED | Red LED        |[$0.87 / 100](https://www.aliexpress.com/item//32798686869.html) 
+D2   |C84266 |1|603|Blue LED | Red LED        |[$0.87 / 100](https://www.aliexpress.com/item//32798686869.html)* 
 C1-C3|C1691  |3|603|10uF | SMD Capacitor      |[$1.69 / 100](https://www.aliexpress.com/item//32810080463.html)
 Q1   |C351408|1|SOT-23-3 | AO3407 | P-MOSFET    |[$0.95 / 50](https://www.aliexpress.com/item//32491247912.html)
 D1   |C82544 |1|SOD-123 |1N5819| Schottky Diode |[$0.84 / 100](https://www.aliexpress.com/item//32849879904.html)
 U3   |C51118 |1|SOT-25|AP2112K-3.3|VCC Regulator|[$0.81 / 10](https://www.aliexpress.com/item//32884059737.html)
 U4   |C14879 |1|SOT-23-5|MCP73831|Li-Po Charger |[$1.02 / 10](https://www.aliexpress.com/item//32714249253.html)
-Y1   |C13712 |1|2x6mm | 32.768KHz | Crystal     |[$0.34 / 10](https://www.aliexpress.com/item//33009232571.html)
-J1   |C40943 |1|5P | B |MicroUSB 4 legs         |[$0.46 / 10](https://www.aliexpress.com/item/32868434389.html)
+Y1   |C13712 |1|2x6mm | 32.768KHz | Crystal     |[$0.34 / 10](https://www.aliexpress.com/item//33009232571.html)*
+J1   |C40943 |1|5P | B |MicroUSB 4 legs         |[$0.46 / 10](https://www.aliexpress.com/item/32868434389.html)*
 SW1  |C16168 |1|SMD | MSK-12C02 | SPDT Switch   |[$1.31 / 10](https://www.aliexpress.com/item//32856542440.html)
 
 `*` Optional, you don't really need to buy it
