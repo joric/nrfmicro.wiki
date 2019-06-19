@@ -10,35 +10,7 @@ There's an [LCSC.com](https://lcsc.com/bom.html) compatible BOM in the [releases
 
 I really recommend ordering everything at [Aliexpress](https://vanxy888.aliexpress.com/store/1911309) though (see below), it seems much cheaper.
 
-### SWD Programmer
-
-You will need an SWD programmer to flash new bootloader (see [[Software]]). The best option is to get a Bluepill board (you will also need UART adapter [to program it](https://github.com/joric/bluetosis/wiki/Uploading#blackmagic-preferred), if you don't have one).
-
-* [Bluepill - STM32F103C8T6 ARM STM32 Minimum System Development Board](https://www.aliexpress.com/item/32583160323.html) ($1.77)
-* [CP2102-based Micro USB to UART TTL Module](https://www.aliexpress.com/item/32650897782.html) ($0.98)
-
-### Modules, connectors and switches
-
-* [CDEBYTE E73-2G4M08S1C-nRF52840 module](https://www.aliexpress.com/item//32944356249.html) (18x13x3mm, [$5.59 - $7.59](https://www.aliexpress.com/item//32906661666.html), [~$6](https://www.aliexpress.com/item//32956825918.html) in bulks)
-* [16-pin USB Type-C female connector, top-mount, model MC-372](https://www.aliexpress.com/item//32840308311.html) ($0.19 a piece)
-* [Micro USB Type-B female connector, 5-pin, 4 Legs](https://www.aliexpress.com/item/32868434389.html) (optional, $0.4 for 10 pcs)
-* [MSK-12C02 SMD micro-switches](https://www.aliexpress.com/item/50Pcs-Mini-7-Pin-On-Off-1P2T-SPDT-MSK-12C02-SMD-Toggle-Slide-Switch-For-MP3/32856542440.html) ($1.39 for 50 pcs)
-
-### Small SMD components
-
-I recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Aliexpress store. Most components sell for about $1, and theres a possibility to ship them all at once with AliExpress Standard Shipping for extra $1.47 (takes about 1-2 weeks).
-
-* [Various SMD resistors (0603 package)](https://www.aliexpress.com/item/100pcs-0603-SMD-1-8W-chip-resistor-resistors-0-ohm-10M-0R-1K-4-7K-4K7/32847135098.html) need 1K, 5.1K, 10K, 100K (4.7K is replaceable with 5.1K)
-* [MCP73831 Li-Po charge controller (SOT-23 package)](https://www.aliexpress.com/item/10PCS-MCP73831T-2ACI-OT-SOT23-5-MCP73831T-2ACI-SOT-MCP73831T-MCP73831-SMD-free-shipping/32714249253.html)
-* [AO3407 P-Mosfet (SOT-23 package)](https://www.aliexpress.com/item/50pcs-free-shipping-AO3407-3407-SOT23-3-MOSFET-MOSFT-P-Ch-30V-3-6A-64mOhm-new/32491247912.html)
-* [1N5819 Schottky diode (SOD-123 package)](https://www.aliexpress.com/item/100pcs-SMD-diode-0805-SOD-123-1N5819-1N4007-1N4148-SOD123-SOD-323-1206-1N4148WS-1N5819WS-B5819WS/32849879904.html) (buy smaller SOD-323 to cover future releases)
-* [AP2112K 3.3V voltage regulator (SOT-23 package)](https://www.aliexpress.com/item/10PCS-AP2112K-3-3-SOT23-5-AP2112K-3-3TRG1-3-3V-0-6A-SOT25-2112-AP2112/32884059737.html)
-* [10uF ceramic capacitors (0603 package)](https://www.aliexpress.com/item/100pcs-10uF-X5R-Error-20-6-3V-0603-SMD-Thick-Film-Chip-Multilayer-Ceramic-Capacitor/32810080463.html)
-* [Various SMD LEDs (0603 package)](https://www.aliexpress.com/item/0603-SMD-LED-Kits-Red-Yellow-Blue-Green-White-5-colors-each-20pcs-electronic-diy-kit/32798686869.html)
-
-See schematic pdf in the [releases section](https://github.com/joric/nrfmicro/releases) for reference. The 32.768 kHz external crystal is optional (QMK firmware does not use it). $10 worth of components would be enough to build 10 boards.
-
-### Table
+### BOM
 
 Name | LCSC PN | Q. | Package | Value | Description | Aliexpress
 ---|---|---|---|---|---|---
@@ -59,6 +31,15 @@ U4      | C14879  | 1 | SOT-23-5|MCP73831|Li-Po Charger |[$1.02 / 10](https://ww
 Y1      | C13712  | 1 | 2x6mm | 32.768KHz | Crystal     |[$0.34 / 10](https://www.aliexpress.com/item//33009232571.html)
 J1      | C40943  | 1 | 5P | B |MicroUSB 4 legs         |[$0.46 / 10](https://www.aliexpress.com/item/32868434389.html)
 SW1     | C16168  | 1 | SMD | MSK-12C02 | SPDT Switch   |[$1.31 / 10](https://www.aliexpress.com/item//32856542440.html)
+
+### SWD Programmer
+
+You will need an SWD programmer to flash new bootloader (see [[Software]]). The best option is to get a Bluepill board (you will also need UART adapter [to program it](https://github.com/joric/bluetosis/wiki/Uploading#blackmagic-preferred), if you don't have one).
+
+* [Bluepill - STM32F103C8T6 ARM STM32 Minimum System Development Board](https://www.aliexpress.com/item/32583160323.html) ($1.77)
+* [CP2102-based Micro USB to UART TTL Module](https://www.aliexpress.com/item/32650897782.html) ($0.98)
+
+See schematic pdf in the [releases section](https://github.com/joric/nrfmicro/releases) for reference. The 32.768 kHz external crystal is optional (QMK firmware does not use it). $10 worth of components would be enough to build 10 boards.
 
 ### PCB manufacturers
 
