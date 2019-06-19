@@ -28,14 +28,18 @@ Y1      | C13712  | 1 | 2x6mm | 32.768KHz | Crystal     |[$0.34 / 10](https://ww
 J1      | C40943  | 1 | 5P | B |MicroUSB 4 legs         |[$0.46 / 10](https://www.aliexpress.com/item/32868434389.html)
 SW1     | C16168  | 1 | SMD | MSK-12C02 | SPDT Switch   |[$1.31 / 10](https://www.aliexpress.com/item//32856542440.html)
 
+
+See schematic pdf in the [releases section](https://github.com/joric/nrfmicro/releases) for reference.
+$10 worth of components would be enough to build 10 boards.
+The 32.768 kHz external crystal is optional (QMK firmware does not use it).
+The 4.7K resistor is optional (can be replaced with 5.1K).
+
 ### SWD Programmer
 
 You will need an SWD programmer to flash new bootloader (see [[Software]]). The best option is to get a Bluepill board (you will also need UART adapter [to program it](https://github.com/joric/bluetosis/wiki/Uploading#blackmagic-preferred), if you don't have one).
 
 * [Bluepill - STM32F103C8T6 ARM STM32 Minimum System Development Board](https://www.aliexpress.com/item/32583160323.html) ($1.77)
 * [CP2102-based Micro USB to UART TTL Module](https://www.aliexpress.com/item/32650897782.html) ($0.98)
-
-See schematic pdf in the [releases section](https://github.com/joric/nrfmicro/releases) for reference. The 32.768 kHz external crystal is optional (QMK firmware does not use it). $10 worth of components would be enough to build 10 boards.
 
 ### PCB manufacturers
 
