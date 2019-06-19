@@ -4,7 +4,7 @@ All components are for the latest version (currently 0.03), unless stated otherw
 
 ### Download
 
-There's an lcsc.com compatible BOM in the releases section. 
+There's an [LCSC.com BOM tool](https://lcsc.com/bom.html)-compatible BOM in the releases section. 
 
 * [nrfmicro_0_03_BOM.xlsx](https://github.com/joric/nrfmicro/releases/download/0.03/nrfmicro_0_03_BOM.xlsx)
 
