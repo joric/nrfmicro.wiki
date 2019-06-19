@@ -11,7 +11,7 @@ I'd really recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Alie
 Name | LCSC PN | Pcs | Package | Value | Description | Aliexpress
 ---|---|---|---|---|---|---
 U1   |C331405|1|SMD|2G4M08S1C|E73 nRF52840|[$5.59](https://www.aliexpress.com/item//32906661666.html), [$7.30](https://www.aliexpress.com/item//32944356249.html)
-J2   |C136423|1|SMD|MC 372| USB-C 16-pin     |[$0.19 / 1](https://www.aliexpress.com/item//32840308311.html)
+J2   |C136423|1|SMD|MC-372| USB-C 16-pin     |[$0.19 / 1](https://www.aliexpress.com/item//32840308311.html)
 R2,R3|C14675 |2|603|100K | SMD Resistor       |[$0.61 / 100](https://www.aliexpress.com/item//32847135098.html)
 R8   |C98220 |1|603|10K | SMD Resistor        |[$0.61 / 100](https://www.aliexpress.com/item//32847135098.html)
 R4,R5|C105580|2|603|5.1K | SMD Resistor       |[$0.61 / 100](https://www.aliexpress.com/item//32847135098.html)
