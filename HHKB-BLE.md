@@ -2,7 +2,7 @@
 
 HHKB-BLE firmware is still in progress. I still need to prove that HHKB Pro 2 switchboard [works with 3.3V](https://geekhack.org/index.php?topic=100285.0) (HHKB JP apparently needs a capacitor for the [inrush current](https://en.wikipedia.org/wiki/Inrush_current)). 
 
-Also nRFMicro revision 0.03 lacks an extra mosfet for power saving (to cut HHKB switchboard off the power source on demand). I'm working on a [hhkb-ble branch](https://github.com/joric/nrfmicro/tree/hhkb-ble) with an extra mosfet to switch off HHKB power, it may be eventually merged to the master branch. You can try soldering your own mosfet to the GND line for now (see [Hasu Alt controller](https://github.com/tmk/HHKB_controller) schematic, it uses PD4 and N-FET to disconnect external GND).
+Also nRFMicro revision 0.03 lacks an extra mosfet for power saving (to cut HHKB switchboard off the power source on demand). I'm working on a [hhkb-ble branch](https://github.com/joric/nrfmicro/tree/hhkb-ble) with an extra mosfet to switch off HHKB power, it may be eventually merged to the master branch. You can try soldering your own mosfet to the GND line for now (see [Hasu Alt controller](https://github.com/tmk/HHKB_controller) schematic, it uses PD4 connected to N-MOSFET to disconnect external GND).
 
 ## Firmware
 
