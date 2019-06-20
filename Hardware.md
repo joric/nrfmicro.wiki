@@ -18,7 +18,7 @@ R4,R5|C105580|2|0603|5.1K | SMD Resistor       |[$0.61 / 100](https://www.aliexp
 R1   |C99782 |1|0603|4.7K | SMD Resistor (opt.)|[$0.61 / 100 ](https://www.aliexpress.com/item//32847135098.html)
 R6,R7|C22548 |2|0603|1K | SMD Resistor         |[$0.61 / 100](https://www.aliexpress.com/item//32847135098.html)
 D3   |C84263 |1|0603|Red | SMD LED         |[$0.87 / 20*5](https://www.aliexpress.com/item//32798686869.html)
-D2   |C84266 |1|0603|Blue | SMD LED (opt.)|[$0.87 / 20*5](https://www.aliexpress.com/item//32798686869.html)
+D2   |C84266 |1|0603|Blue | SMD LED |[$0.87 / 20*5](https://www.aliexpress.com/item//32798686869.html)
 C1-C3|C1691  |3|0603|10uF | SMD Capacitor      |[$1.69 / 100](https://www.aliexpress.com/item//32810080463.html)
 Q1   |C351408|1|SOT-23-3 | AO3407 | P-MOSFET    |[$0.95 / 50](https://www.aliexpress.com/item//32491247912.html)
 D1   |C82544 |1|SOD-123 |1N5819| Schottky Diode |[$0.84 / 100](https://www.aliexpress.com/item//32849879904.html)
