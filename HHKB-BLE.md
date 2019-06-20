@@ -4,11 +4,11 @@ HHKB-BLE firmware is still in progress. I still need to prove that HHKB Pro 2 sw
 
 ## Firmware
 
-Pro Micro HHKB firmware (works with Pro Micro pinout described below):
-* https://github.com/joric/qmk_firmware/tree/joric-hhkb-promicro/keyboards/hhkb
-
-nRFMicro HHKB firmware (**just a sketch, does not work yet, please contribute**):
+Wireless HHKB firmware (supposed to work with nRFMicro, **does not work yet!!!**):
 * https://github.com/joric/qmk_firmware/tree/nrf52-hhkb/keyboards/hhkb_ble
+
+Wired HHKB firmware (works with regular Pro Micro and pinout described below):
+* https://github.com/joric/qmk_firmware/tree/joric-hhkb-promicro/keyboards/hhkb
 
 ## Power control pin
 
