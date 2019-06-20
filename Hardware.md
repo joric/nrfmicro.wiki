@@ -10,12 +10,12 @@ I'd really recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Alie
 
 Name | LCSC PN | Pcs | Package | Value | Description | Aliexpress
 ---|---|---|---|---|---|---
-U1   |C331405|1|SMD|2G4M08S1C|E73 nRF52840|[$5.59](https://www.aliexpress.com/item//32906661666.html), [$7.30](https://www.aliexpress.com/item//32944356249.html)
+U1   |C331405|1|SMD|E73-2G4M08S1C|E73 nRF52840|[$5.59](https://www.aliexpress.com/item//32906661666.html), [$7.30](https://www.aliexpress.com/item//32944356249.html)
 J2   |C136423|1|SMD|MC-372| USB-C 16-pin     |[$0.19 / 1](https://www.aliexpress.com/item//32840308311.html)
 R2,R3|C14675 |2|0603|100K | SMD resistor       |[$0.61 / 100](https://www.aliexpress.com/item//32847135098.html)
 R8   |C98220 |1|0603|10K | SMD resistor        |[$0.61 / 100](https://www.aliexpress.com/item//32847135098.html)
 R4,R5|C105580|2|0603|5.1K | SMD resistor       |[$0.61 / 100](https://www.aliexpress.com/item//32847135098.html)
-R1   |C99782 |1|0603|4.7K | SMD resistor (opt.)|[$0.61 / 100 ](https://www.aliexpress.com/item//32847135098.html)
+R1   |C99782 |1|0603|4.7K | SMD res. (opt.)|[$0.61 / 100 ](https://www.aliexpress.com/item//32847135098.html)
 R6,R7|C22548 |2|0603|1K | SMD resistor         |[$0.61 / 100](https://www.aliexpress.com/item//32847135098.html)
 D3   |C84263 |1|0603|Red | Red LED         |[$0.87 / 100](https://www.aliexpress.com/item//32798686869.html)
 D2   |C84266 |1|0603|Blue | Blue LED (opt.)|[$0.87 / 100](https://www.aliexpress.com/item//32798686869.html)
@@ -25,7 +25,7 @@ D1   |C82544 |1|SOD-123 |1N5819| Schottky Diode |[$0.84 / 100](https://www.aliex
 U3   |C51118 |1|SOT-23-5|AP2112K-3.3|VCC Regulator|[$0.81 / 10](https://www.aliexpress.com/item//32884059737.html)
 U4   |C14879 |1|SOT-23-5|MCP73831|Li-Po Charger |[$1.02 / 10](https://www.aliexpress.com/item//32714249253.html)
 Y1   |C13712 |1|2x6mm | 32.768KHz | Crystal (opt.)|[$0.87 / 10](https://www.aliexpress.com/item//32833684573.html)
-J1   |C40943 |1|5P|Micro-B 4L|USB-B (opt.)|[$0.46 / 10](https://www.aliexpress.com/item//32868434389.html)
+J1   |C40943 |1|5P|Micro-USB 4L|USB-B (opt.)|[$0.46 / 10](https://www.aliexpress.com/item//32868434389.html)
 SW1  |C16168 |1|SMD | MSK-12C02 | SPDT Switch   |[$1.31 / 10](https://www.aliexpress.com/item//32856542440.html)
 
 * The 4.7K resistor is optional (can be replaced with 5.1K)
