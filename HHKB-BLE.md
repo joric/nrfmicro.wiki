@@ -4,7 +4,7 @@ HHKB-BLE firmware is still in progress. I still need to prove that HHKB Pro 2 sw
 
 ## Firmware
 
-Wireless HHKB firmware (supposed to work with nRFMicro, **does not work yet!!!**):
+Wireless HHKB firmware (nRFMicro-compatible alpha version **does not work yet!!!**):
 * https://github.com/joric/qmk_firmware/tree/nrf52-hhkb/keyboards/hhkb_ble
 
 Wired HHKB firmware (works with regular Pro Micro and pinout described below):
