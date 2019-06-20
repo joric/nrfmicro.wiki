@@ -52,8 +52,7 @@ PCBS.io gerbers are now [published on PCBS.io](https://pcbs.io/share/rEVPb), so 
 In case you need to modify and plot the board yourself, manually replace all oval pads with 4-5 round pads (PCBS.io needs round holes on the drill layer, KiCad can't convert oval holes automatically), then use the following plot settings:
 
 * disable "Edge.Cuts" layer, enable "Margin" layer (make sure it matches Edge.Cuts)
-* enable "Exclude PCB Edge layer from other layers"
-* enable "Use Protel filename extensions"
+* enable "Exclude PCB Edge layer from other layers", "Use Protel filename extensions"
 * (drill file) enable "PTH and NPTH in a single file"
 
 ### Shipping log
