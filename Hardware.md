@@ -29,7 +29,7 @@ J1   |C40943 |1|5P |5P 4L|MicroUSB|[$0.46 / 10](https://www.aliexpress.com/item/
 SW1  |C16168 |1|SMD | MSK-12C02 | SPDT Switch   |[$1.31 / 10](https://www.aliexpress.com/item//32856542440.html)
 
 * [1] The 4.7K resistor is optional (can be replaced with 5.1K)
-* [2] Blue LED comes with Red LED (Vanxy sells 5 colors 20 pcs each)
+* [2] Blue LED comes with Red LED (5 colors 20 pcs each, you can also use other colors)
 * [3] The 32.768 kHz external crystal is optional (QMK firmware does not use it)
 * [4] MicroUSB is optional if you're not using USB-C (you can't solder both)
 
