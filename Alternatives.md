@@ -2,6 +2,15 @@ Listed below is NOT compatible with nRFMicro, it's reference-only.
 
 ### Modules
 
+#### E73-2G4M08S1C
+
+Used in nRFMicro, nRF52840-based, 13x18mm (13 mm is borderline usable), sells for $5-$7.
+
+* https://www.aliexpress.com/item//32906661666.html
+* https://www.aliexpress.com/item//32944356249.html
+
+![](https://i.imgur.com/sP3oQI6.png)
+
 #### Raytac MDBT50Q
 
 Used in Adafruit Feather nRF52840 Express, nRF52840-based, 10.5x15.5mm, sells for $8.89
