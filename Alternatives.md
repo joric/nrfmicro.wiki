@@ -1,5 +1,3 @@
-Listed below is NOT compatible with nRFMicro, it's reference-only.
-
 ### Modules
 
 #### E73-2G4M08S1C
