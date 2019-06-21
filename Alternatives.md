@@ -2,7 +2,7 @@
 
 #### E73-2G4M08S1C
 
-Used in nRFMicro, nRF52840-based, 13x18mm (13 mm is a borderline for Pro Micro), sells for $5-$7.
+Used in nRFMicro, nRF52840-based, 13x18mm (13mm is a borderline for Pro Micro), sells for $5-$7.
 
 * https://www.aliexpress.com/item//32906661666.html
 * https://www.aliexpress.com/item//32944356249.html
