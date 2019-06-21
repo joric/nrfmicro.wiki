@@ -6,7 +6,7 @@ Mind that nRFMicro revision 0.03 lacks an extra mosfet for power saving. I'm wor
 
 ## Firmware
 
-Wireless HHKB firmware (nRFMicro-compatible alpha version, **does not work yet!!!**):
+Wireless HHKB firmware (nRFMicro-compatible alpha version, **does not work yet**):
 * https://github.com/joric/qmk_firmware/tree/nrf52-hhkb/keyboards/hhkb_ble
 
 Wired HHKB firmware (works with regular Pro Micro and pinout described below):
