@@ -5,9 +5,9 @@ See project development status on the [[Status]] page. See [[Hardware]] page for
 ## nRFMicro Features
 
 * Built in KiCad and fully autorouted with [Freerouting](https://freerouting.org) (shouldn't be a problem to modify)
-* **Same** size as Pro Micro (18x33mm), has USB Type-C, MicroUSB, Li-Po charger and BT 5.0
-* Runs full-featured **QMK** software ([nrf52 fork](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52)), uses internal USB drive for firmware updates
-* Supports wireless multipart split keyboards, does **not** need receivers or any **wires** at all
+* Same size as Pro Micro (18x33mm), has USB Type-C, MicroUSB, Li-Po charger and BT 5.0
+* Runs full-featured QMK software ([nrf52 fork](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52)), uses internal USB drive for firmware updates
+* Supports wireless multipart split keyboards, does not need receivers or any*wires at all
 * Also **works** with USB and I2C/Serial TRRS extension cables as a wired keyboard, if needed
 
 ### Versions
