@@ -31,7 +31,7 @@ SW1  |C16168 |1|SMD | MSK-12C02 | SPDT Switch   |[$1.31 / 10](https://www.aliexp
 * The 4.7K resistor can be replaced with 5.1K (if you want to save money)
 * Blue LED comes with Red LED (5 colors 20 pcs each, so you also get other colors)
 * The 32.768 kHz external crystal is optional (QMK firmware does not use it)
-* MicroUSB is an option if you don't want USB Type-C (you can solder either of those)
+* MicroUSB is an option to replace USB-C (you can solder either of those)
 
 ### SWD Programmer
 
