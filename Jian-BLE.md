@@ -37,7 +37,7 @@ Slave half is symmetrical but unfortunately it doesn't respond to shortcuts befo
 
 ## Pairing
 
-The init sequence is to turn on slave keyboard, turn on master keyboard, pair master with the computer. Optionally (e.g. in case of "Driver error") - delete all bonds on the master before pairing. If you're having problems with the slave keyboard, you need to erase bonds there as well. Hold 3 first keys on row 0 on the slave keyboard while powering on (it's thumb keys on Jian).
+The init sequence is to turn on slave keyboard, turn on master keyboard, pair master with the computer (slave is paired automatically). Optionally (e.g. in case of "Driver error") - delete all bonds on the master before pairing. If you're having problems with the slave keyboard, you need to erase bonds there as well. Hold 3 first keys on row 0 on the slave keyboard while powering on (it's thumb keys on Jian).
 
 * <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>R</kbd> - Master, delete bonds (R is "Delete Bonds", reboots automatically)
 
