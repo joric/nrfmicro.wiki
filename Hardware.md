@@ -33,12 +33,6 @@ SW1  |C16168 |1|SMD | MSK-12C02 | SPDT Switch   |[$1.31 / 10](https://www.aliexp
 * The 32.768 kHz external crystal is optional (QMK firmware does not use it)
 * MicroUSB is an option to replace USB-C (you can solder either of those)
 
-## Assembly guide (nRFMicro 0.03)
-
-![](https://i.imgur.com/7GCRMsv.jpg)
-
-Li-Po battery uses RAW and GND pins (check for 4.2V charging voltage after assembly).
-
 ### SWD Programmer
 
 You will need an SWD programmer to flash new bootloader (see [[Software]]). The best option is to get a Bluepill board (you will also need UART adapter [to program it](https://github.com/joric/bluetosis/wiki/Uploading#blackmagic-preferred), if you don't have one).
@@ -102,6 +96,12 @@ P1.6  |B5    |PIN12 |PIN13 |B6    |P1.11
 * P1.00 - SWO
 * P1.02 - DFU
 * P1.10 - BLUE_LED
+
+## Assembly guide (nRFMicro 0.03)
+
+![](https://i.imgur.com/7GCRMsv.jpg)
+
+Li-Po battery uses RAW and GND pins (check for 4.2V charging voltage after assembly).
 
 ## Video
 
