@@ -15,7 +15,7 @@ J2   |C136423|1|SMD|MC-372| USB-C 16-pin     |[$0.19 / 1](https://www.aliexpress
 R2,R3|C14675 |2|0603|100K | SMD Resistor       |[$0.61 / 100](https://www.aliexpress.com/item//32847135098.html)
 R8   |C98220 |1|0603|10K | SMD Resistor        |[$0.61 / 100](https://www.aliexpress.com/item//32847135098.html)
 R4,R5|C105580|2|0603|5.1K | SMD Resistor       |[$0.61 / 100](https://www.aliexpress.com/item//32847135098.html)
-R1   |C99782 |1|0603|4.7K | SMD Resistor (opt.)|[$0.61 / 100 ](https://www.aliexpress.com/item//32847135098.html)
+R1   |C99782 |1|0603|4.7K | SMD Resistor       |[$0.61 / 100 ](https://www.aliexpress.com/item//32847135098.html)
 R6,R7|C22548 |2|0603|1K | SMD Resistor         |[$0.61 / 100](https://www.aliexpress.com/item//32847135098.html)
 D3   |C84263 |1|0603|Red | SMD LED         |[$0.87 / 20*5](https://www.aliexpress.com/item//32798686869.html)
 D2   |C84266 |1|0603|Blue | SMD LED |[$0.87 / 20*5](https://www.aliexpress.com/item//32798686869.html)
