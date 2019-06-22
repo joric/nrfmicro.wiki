@@ -7,7 +7,7 @@ See project development status on the [[Status]] page. See [[Hardware]] page for
 * Built in KiCad and fully autorouted with [Freerouting](https://freerouting.org) (shouldn't be a problem to modify)
 * Same size as Pro Micro, supports both MicroUSB and Type-C, has Li-Po charger and BT 5.0
 * Runs full-featured QMK software ([nrf52 fork](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52)), uses USB Mass Storage for firmware updates
-* Supports wired split keyboards with USB-C, MicroUSB and I2C/Serial TRRS extension cables
+* Supports wired split keyboards via USB-C, MicroUSB and I2C/Serial TRRS extension cables
 * Supports fully wireless split keyboards over Bluetooth, does not need dedicated receivers
 
 ### Versions
