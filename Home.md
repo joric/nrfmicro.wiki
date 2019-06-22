@@ -27,10 +27,8 @@ See project development status on the [[Status]] page. See [[Hardware]] page for
 #### 0.01
 
 * Hardware USB support with E73-2G4M08S1C (nRF52840), both Micro-USB and USB-C
-* Drop-in replacement for a regular Pro Micro board (PCB size 18.034mm x 33.274mm)
 * Small size MCP73831 (SOT23) and AP2112K-3.3-based LiPo charger and power circuit
 * Optional Crystal (2-pin, 32.768khz) and battery ON/OFF switch (MSK-12C02)
-
 
 ## Disclaimer
 
