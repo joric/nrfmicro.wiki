@@ -16,7 +16,7 @@ See project development status on the [[Status]] page. See [[Hardware]] page for
 
 * Fully reversible design with solder jumpers, doesn't matter which side is up
 * Hardware Bluetooth/USB modes switch support with a dedicated mode pin
-* Better status LEDs placement (on the front edge of the board)
+* Convenient status LEDs placement (on the front edge of the board)
 * Keepout area for the better antenna reception
 
 #### 0.02
