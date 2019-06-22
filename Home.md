@@ -8,7 +8,7 @@ See project development status on the [[Status]] page. See [[Hardware]] page for
 * Same size as Pro Micro, supports both MicroUSB and Type-C, has Li-Po charger and BT 5.0
 * Runs full-featured QMK software ([nrf52 fork](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52)), uses USB Mass Storage for firmware updates
 * Supports fully wireless split keyboards over Bluetooth, does not need dedicated receivers
-* Supports wired split keyboards, USB-C, MicroUSB and I2C/Serial TRRS extension cables
+* Supports wired split keyboards with USB-C, MicroUSB and I2C/Serial TRRS extension cables
 
 ### Versions
 
