@@ -41,36 +41,6 @@ controller (top view)
 switchboard
 ```
 
-## HHKB Pinout
-
-```
-HHKB connector lines:
-Pro2   Function    Description                               TMK pin usage
--------------------------------------------------------------------------------
-       Vcc(5V)                                               5V
- 1     Vcc(5V)                                               5V
- 2     Vcc(5V)                                               5V
- 3     TP1684      ~KEY: Low(0) when key is pressed          PD7 input(with pullup)
- 4     TP1684      HYS: High(1) when key is pressed          PB7 output
- 5     HC4051      A(bit0)\                                  PB0 output
- 6     HC4051      B(bit1) > select row 0-7                  PB1 output
- 7     HC4051      C(bit2)/                                  PB2 output
- 8     LS145       A(bit0)\                                  PB3 output
- 9     LS145       B(bit1) > select column 0-7               PB4 output
-10     LS145       C(bit2)/                                  PB5 output
-11     LS145       ~D(enable) Low(0) enables selected column PB6 output
-12     GND                                                   GND
-13     GND                                                   GND
-       GND
-       HC4051(Z2)  ~Enable of Z2   row0-7                    PC6
-       HC4051(Z3)  ~Enable of Z3   row8-15                   PC7
-
-NOTE: Probably HYS changes threshold for upstroke and makes hysteresis in the result.
-NOTE: HYS should be given High(1) when previous KEY state is Low(0).
-NOTE: 1KOhm didn't work as pullup resistor on KEY. AVR internal pullup or 10KOhm is OK.
-NOTE: JP has two HC4051(Z2,Z3) and line 5, 6 and 7 are connected to both of them.
-```
-
 See https://github.com/tmk/tmk_keyboard/blob/master/keyboard/hhkb/doc/HHKB.txt
 
 ## Pictures
