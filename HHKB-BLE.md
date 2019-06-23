@@ -41,14 +41,6 @@ controller (top view)
 switchboard
 ```
 
-## Pictures
-
-![](https://i.imgur.com/DrgcnEi.jpg)
-![](https://i.imgur.com/IlqgSbM.jpg)
-![](https://i.imgur.com/IWQ8Uqp.png)
-![](https://i.imgur.com/Itralrb.png)
-![](https://i.imgur.com/8zpIblY.jpg)
-
 ## HHKB Pinout
 
 ```
@@ -80,6 +72,14 @@ NOTE: JP has two HC4051(Z2,Z3) and line 5, 6 and 7 are connected to both of them
 ```
 
 See https://github.com/tmk/tmk_keyboard/blob/master/keyboard/hhkb/doc/HHKB.txt
+
+## Pictures
+
+![](https://i.imgur.com/DrgcnEi.jpg)
+![](https://i.imgur.com/IlqgSbM.jpg)
+![](https://i.imgur.com/IWQ8Uqp.png)
+![](https://i.imgur.com/Itralrb.png)
+![](https://i.imgur.com/8zpIblY.jpg)
 
 ## References
 
