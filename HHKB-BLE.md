@@ -16,11 +16,11 @@ Wired HHKB firmware (works with regular Pro Micro and pinout described below):
 
 I've ported Hasu code that heavily used bitmasks to a list of pins:
 
-* `#define HHKB_PINS_HBAR { B2, B3, D7, B1, C6, F7, D4, F6, F5 }`).
-
-Pro Micro Wired version works but BLE version still needs porting of some timer stuff (`TIMER_DIFF_RAW` and `TIMER_RAW`) from Pro Micro to nRF5x. Files of interest:
-
 * https://github.com/joric/qmk_firmware/blob/joric-hhkb-promicro/keyboards/hhkb/hhkb_avr.h
+* `#define HHKB_PINS_HBAR { B2, B3, D7, B1, C6, F7, D4, F6, F5 }`
+
+Pro Micro Wired version works but BLE version still needs porting of some timer stuff (TIMER_DIFF_RAW and TIMER_RAW) from Pro Micro to nRF5x. Files in question:
+
 * https://github.com/joric/qmk_firmware/blob/joric-hhkb-promicro/keyboards/hhkb/matrix.c
 * https://github.com/joric/qmk_firmware/blob/nrf52-hhkb/keyboards/hhkb_ble/rev1/matrix.c
 
