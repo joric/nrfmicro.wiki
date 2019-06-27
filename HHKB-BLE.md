@@ -14,7 +14,7 @@ Wired HHKB firmware (works with regular Pro Micro and pinout described below):
 
 ### HHKB BLE Status
 
-I've ported Hasu pin handling code from bitmasks and AVR registers to an [arbitrary pinout](* https://github.com/joric/qmk_firmware/blob/joric-hhkb-promicro/keyboards/hhkb/hhkb_avr.h#L37) ("HBAR"):
+I've ported Hasu pin handling code from bitmasks and AVR registers to an [arbitrary pinout](https://github.com/joric/qmk_firmware/blob/joric-hhkb-promicro/keyboards/hhkb/hhkb_avr.h#L37) ("HBAR"):
 
 * `#define HHKB_PINS_HBAR { B2, B3, D7, B1, C6, F7, D4, F6, F5 }`
 
