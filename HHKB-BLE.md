@@ -14,12 +14,12 @@ Wired HHKB firmware (works with regular Pro Micro and pinout described below):
 
 ### HHKB BLE Status
 
-I've ported Hasu code that heavily depended on bitmasks and AVR registers to a list of pins, so Pro Micro version works just fine with an arbitrary pinout, namely "HBAR" pinout in this case:
+I've ported Hasu pin handling code from bitmasks and AVR registers to an arbitrary pinout ("HBAR"):
 
 * `#define HHKB_PINS_HBAR { B2, B3, D7, B1, C6, F7, D4, F6, F5 }`
 * https://github.com/joric/qmk_firmware/blob/joric-hhkb-promicro/keyboards/hhkb/hhkb_avr.h
 
-BLE version still needs some timer stuff (TIMER_DIFF_RAW and TIMER_RAW) from Pro Micro:
+Pro Micro code works fine. BLE version still needs some timer stuff (TIMER_DIFF_RAW and TIMER_RAW):
 
 * https://github.com/joric/qmk_firmware/blob/joric-hhkb-promicro/keyboards/hhkb/matrix.c
 * https://github.com/joric/qmk_firmware/blob/nrf52-hhkb/keyboards/hhkb_ble/rev1/matrix.c
