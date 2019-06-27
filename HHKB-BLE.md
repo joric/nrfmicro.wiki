@@ -24,7 +24,7 @@ Pro Micro code works fine. BLE version lacks timer stuff (TIMER_DIFF_RAW and TIM
 * https://github.com/joric/qmk_firmware/blob/joric-hhkb-promicro/keyboards/hhkb/matrix.c
 * https://github.com/joric/qmk_firmware/blob/nrf52-hhkb/keyboards/hhkb_ble/rev1/matrix.c
 
-You need to compare those two files and port the former to the latter.
+You need to compare those two files and port the former to the latter to make matrix work.
 
 ## HHKB Pro 2 - Pro Micro wiring and JST connector
 
