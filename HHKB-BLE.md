@@ -12,7 +12,7 @@ Wireless HHKB firmware (nRFMicro-compatible alpha version, **does not work yet**
 Wired HHKB firmware (works with regular Pro Micro and pinout described below):
 * https://github.com/joric/qmk_firmware/tree/joric-hhkb-promicro/keyboards/hhkb
 
-You essentially have to port AVR [matrix.c](https://github.com/joric/qmk_firmware/blob/joric-hhkb-promicro/keyboards/hhkb/matrix.c) timings from the second repository to the nRF [matrix.c](https://github.com/joric/qmk_firmware/blob/nrf52-hhkb/keyboards/hhkb_ble/rev1/matrix.c) from the first repository, compare them and make it work.
+You essentially have to port AVR [matrix.c](https://github.com/joric/qmk_firmware/blob/joric-hhkb-promicro/keyboards/hhkb/matrix.c) timer stuff (`TIMER_DIFF_RAW` and `TIMER_RAW') from the second repository to the nRF [matrix.c](https://github.com/joric/qmk_firmware/blob/nrf52-hhkb/keyboards/hhkb_ble/rev1/matrix.c) from the first repository, compare them and make it work.
 
 ## HHKB Pro 2 - Pro Micro wiring and JST connector
 
