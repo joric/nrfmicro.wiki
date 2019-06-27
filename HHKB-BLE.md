@@ -19,12 +19,12 @@ I've ported Hasu pin handling code from bitmasks and AVR registers to an arbitra
 * `#define HHKB_PINS_HBAR { B2, B3, D7, B1, C6, F7, D4, F6, F5 }`
 * https://github.com/joric/qmk_firmware/blob/joric-hhkb-promicro/keyboards/hhkb/hhkb_avr.h
 
-Pro Micro code works fine. BLE version lacks timer stuff (TIMER_DIFF_RAW and TIMER_RAW):
+Pro Micro code works fine. BLE matrix lacks timer stuff (TIMER_DIFF_RAW and TIMER_RAW):
 
 * https://github.com/joric/qmk_firmware/blob/joric-hhkb-promicro/keyboards/hhkb/matrix.c
 * https://github.com/joric/qmk_firmware/blob/nrf52-hhkb/keyboards/hhkb_ble/rev1/matrix.c
 
-You need to compare those two files and port the former to the latter to make matrix work.
+You need to compare those two files and port the former to the latter to make it work.
 
 ## HHKB Pro 2 - Pro Micro wiring and JST connector
 
