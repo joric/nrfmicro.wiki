@@ -8,7 +8,7 @@ I recommend [Bluepill](https://www.aliexpress.com/item//32583160323.html) board 
 
 ## Jian BLE
 
-There's a separate [[Jian-BLE]] article about QMK nRF52 firmware for Jian keyboard.
+There's a separate [[Jian-BLE]] article about QMK nRF52 firmware for [Jian keyboard](https://geekhack.org/index.php?topic=99392.0).
 
 ### Unlocking nRF52
 
