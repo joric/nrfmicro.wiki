@@ -3,7 +3,7 @@
 You have to get SWD programmer to flash bootloader before you could update userspace firmware via USB.
 I recommend [Bluepill](https://www.aliexpress.com/item//32583160323.html) board with [Blackmagic](https://github.com/blacksphere/blackmagic) software and [Feather nRF52840 Express Bootloader](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases), namely. Bootloaders I used:
 
-* nRF52840 boards ([nRFMicro 0.03](http://github.com/joric/nrfmicro)): `pca10056_bootloader-0.2.10_s140_6.1.1.hex`.
+* nRF52840 boards ([nRFMicro 0.03](http://github.com/joric/nrfmicro)): `pca10056_bootloader-0.2.10_s140_6.1.1.hex`
 * nRF52832 boards ([BlueMicro 2.0c](https://github.com/jpconstantineau/NRF52-Board)): `feather_nrf52832_bootloader-0.2.6_s132_6.1.1.hex`
 
 ### Unlocking nRF52
