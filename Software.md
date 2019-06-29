@@ -6,6 +6,10 @@ I recommend [Bluepill](https://www.aliexpress.com/item//32583160323.html) board 
 * [pca10056_bootloader-0.2.10_s140_6.1.1.hex](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.2.11/pca10056_bootloader-0.2.11_s140_6.1.1.hex) for nRFMicro 0.03 (nRF52840-based boards)
 * [feather_nrf52832_bootloader-0.2.6_s132_6.1.1.hex](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.2.11/feather_nrf52832_bootloader-0.2.11_s132_6.1.1.hex) for [BlueMicro 2.0c](https://github.com/jpconstantineau/NRF52-Board) (nRF52832 boards)
 
+## Jian BLE
+
+There's a separate [[Jian-BLE]] article about working firmware for nRFMicro and Jian keyboard.
+
 ### Unlocking nRF52
 
 Modules arrive factory-locked, you have to unlock them first. You can use either standard J-Link, ST-Link with the latest OpenOCD (untested) or Blackmagic programmer (recommended).
@@ -70,10 +74,6 @@ And get rid of wchar_t size warnings:
 ```
 
 You have to flash Master and Slave firmwares separately, there's no unified firmware for both halves.
-
-### Jian BLE
-
-There's a separate [[Jian-BLE]] article about working firmware for nRFMicro and Jian keyboard.
 
 ## References
 
