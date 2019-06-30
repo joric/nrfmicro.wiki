@@ -6,7 +6,7 @@ There's an [LCSC.com](https://lcsc.com/bom.html) compatible BOM file in the [rel
 
 ### Aliexpress
 
-I'd really recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Aliexpress store instead of LCSC. Most components sell for about $1, and you can ship them all at once with AliExpress Standard Shipping for extra $1.47 (takes about 1-2 weeks). $10 worth of small SMD components would be enough for 10 boards.
+I'd really recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Aliexpress store instead of LCSC. Most components sell for about $1, and you can ship them all at once with trackable shipping for extra $1.47.
 
 Name | LCSC PN | Q | Package | Value | Description | Aliexpress
 ---|---|---|---|---|---|---
