@@ -6,7 +6,7 @@ There's an [LCSC.com](https://lcsc.com/bom.html) compatible BOM file in the [rel
 
 ### Aliexpress
 
-I'd really recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Aliexpress store instead of LCSC. Most components sell for about $1, and you can ship them all at once with trackable shipping for extra $1.
+I'd really recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Aliexpress store instead of LCSC. Most components sell for about $1, and you can ship them with trackable shipping for extra $1 all at once.
 
 Name | LCSC PN | Q | Package | Value | Description | Aliexpress
 ---|---|---|---|---|---|---
