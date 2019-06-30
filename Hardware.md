@@ -6,6 +6,8 @@ There's an [LCSC.com](https://lcsc.com/bom.html) compatible BOM file in the [rel
 
 Mind that if you're ordering at LCSC, you might have to order [E73-2G4M08S1C](https://www.aliexpress.com/item//32906661666.html) modules and [MSK-12C02](https://www.aliexpress.com/item//32856542440.html) switches separately. I'd really recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Aliexpress store instead of LCSC. Most components sell for about $1, and there's a possibility to ship them all at once with AliExpress Standard Shipping for extra $1.47 (takes about 1-2 weeks). $10 worth of small SMD components would be enough for 10 boards.
 
+All components are for the latest version (0.03) unless stated otherwise.
+
 Name | LCSC PN | Q | Package | Value | Description | Aliexpress
 ---|---|---|---|---|---|---
 U1   |C331405|1|SMD|2G4M08S1C|E73 nRF52840|[$5-$7 / 1](https://www.aliexpress.com/wholesale?catId=0&SearchText=E73%202G4M08S1C)
