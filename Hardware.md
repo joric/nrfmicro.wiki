@@ -1,6 +1,6 @@
 ## Bill of materials
 
-All components are for the latest version (currently 0.03), unless stated otherwise. There's also an [LCSC.com](https://lcsc.com/bom.html) compatible BOM file in the [releases section](https://github.com/joric/nrfmicro/releases): 
+There's an [LCSC.com](https://lcsc.com/bom.html) compatible BOM file in the [releases section](https://github.com/joric/nrfmicro/releases): 
 
 * [nrfmicro_0_03_BOM.xlsx](https://github.com/joric/nrfmicro/releases/download/0.03/nrfmicro_0_03_BOM.xlsx)
 
