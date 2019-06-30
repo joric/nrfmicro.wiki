@@ -1,10 +1,16 @@
 ## Bill of materials
 
+### LCSC
+
 There's an [LCSC.com](https://lcsc.com/bom.html) compatible BOM file in the [releases section](https://github.com/joric/nrfmicro/releases): 
 
 * [nrfmicro_0_03_BOM.xlsx](https://github.com/joric/nrfmicro/releases/download/0.03/nrfmicro_0_03_BOM.xlsx)
 
-Mind that if you're ordering at LCSC, you might have to order [E73-2G4M08S1C](https://www.aliexpress.com/item//32906661666.html) modules and [MSK-12C02](https://www.aliexpress.com/item//32856542440.html) switches separately. I'd really recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Aliexpress store instead of LCSC. Most components sell for about $1, and there's a possibility to ship them all at once with AliExpress Standard Shipping for extra $1.47 (takes about 1-2 weeks). $10 worth of small SMD components would be enough for 10 boards. See the table below (all components are for the latest 0.03 version, unless stated otherwise).
+Mind that if you're ordering at LCSC, you might have to order [E73-2G4M08S1C](https://www.aliexpress.com/item//32906661666.html) modules and [MSK-12C02](https://www.aliexpress.com/item//32856542440.html) switches separately.
+
+### Aliexpress
+
+I'd really recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Aliexpress store instead of LCSC. Most components sell for about $1, and there's a possibility to ship them all at once with AliExpress Standard Shipping for extra $1.47 (takes about 1-2 weeks). $10 worth of small SMD components would be enough for 10 boards.
 
 Name | LCSC PN | Q | Package | Value | Description | Aliexpress
 ---|---|---|---|---|---|---
