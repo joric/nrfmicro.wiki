@@ -33,6 +33,23 @@ SW1  |C16168 |1|SMD | MSK-12C02 | SPDT Switch   |[$1.31 / 10](https://www.aliexp
 * The 32.768 kHz external crystal is optional (QMK firmware does not use it)
 * MicroUSB is an option to replace USB-C (you can solder either of those)
 
+### Shipping log
+
+#### 0.01
+
+Item | Pcs | Total | Paid | Shipped | Received | Days
+:--|--:|--:|:-:|:-:|:-:|:-:
+[2G4M08S1C Modules](https://www.aliexpress.com/item//32944356249.html) | 2 | $14.78 | 2019-02-18 | 2019-02-19 | 2019-03-06 | 16
+[OSHPark PCBs 0.01](https://oshpark.com) | 3 | $4.70 | 2019-02-23 | 2019-03-06 | 2019-03-23 | 28
+
+#### 0.03
+
+Item | Pcs | Total | Paid | Shipped | Received | Days
+:--|--:|--:|:-:|:-:|:-:|:-:
+[SMDs from Vanxy](https://vanxy888.aliexpress.com/store/1911309) | 10 | $11.38 | 2019-04-23 | 2019-04-27 | 2019-05-06 | 13
+[PCBS.io PCBs 0.03](https://pcbs.io/share/rEVPb) | 4 | $3.77 | 2019-04-23 | 2019-05-02 | 2019-05-14 | 21
+[2G4M08S1C Modules](https://www.aliexpress.com/item//32944356249.html) | 2 | $14.78 | 2019-04-23 | 2019-05-05 | 2019-05-17 | 24
+
 ### SWD Programmer
 
 You will need an SWD programmer to flash new bootloader (see [[Software]]). The best option is to get a Bluepill board (you will also need UART adapter [to program it](https://github.com/joric/bluetosis/wiki/Uploading#blackmagic-preferred), if you don't have one).
@@ -54,23 +71,6 @@ If you need to modify the board, manually replace all oval pads with 4-5 round p
 * disable "Edge.Cuts" layer, enable "Margin" layer (make sure it matches Edge.Cuts)
 * enable "Exclude PCB Edge layer from other layers", "Use Protel filename extensions"
 * (drill file) enable "PTH and NPTH in a single file"
-
-### Shipping log
-
-#### 0.01
-
-Item | Pcs | Total | Paid | Shipped | Received | Days
-:--|--:|--:|:-:|:-:|:-:|:-:
-[2G4M08S1C Modules](https://www.aliexpress.com/item//32944356249.html) | 2 | $14.78 | 2019-02-18 | 2019-02-19 | 2019-03-06 | 16
-[OSHPark PCBs 0.01](https://oshpark.com) | 3 | $4.70 | 2019-02-23 | 2019-03-06 | 2019-03-23 | 28
-
-#### 0.03
-
-Item | Pcs | Total | Paid | Shipped | Received | Days
-:--|--:|--:|:-:|:-:|:-:|:-:
-[SMDs from Vanxy](https://vanxy888.aliexpress.com/store/1911309) | 10 | $11.38 | 2019-04-23 | 2019-04-27 | 2019-05-06 | 13
-[PCBS.io PCBs 0.03](https://pcbs.io/share/rEVPb) | 4 | $3.77 | 2019-04-23 | 2019-05-02 | 2019-05-14 | 21
-[2G4M08S1C Modules](https://www.aliexpress.com/item//32944356249.html) | 2 | $14.78 | 2019-04-23 | 2019-05-05 | 2019-05-17 | 24
 
 ## nRFMicro pinout
 
