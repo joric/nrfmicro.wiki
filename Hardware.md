@@ -42,7 +42,7 @@ You will need an SWD programmer to flash new bootloader (see [[Software]]). The 
 
 ### PCB manufacturers
 
-PCBS.io gerbers are now published on PCBS.io, so you don't even need to download anything. Takes about 9 days for the fabrication (black mask), ships with international USPS tracking number and costs $3.77 total, might be the best PCB manufacturer yet (for the small boards).
+PCBS.io gerbers are now [published on PCBS.io](https://pcbs.io/share/rEVPb), so you don't even need to download anything. Takes about 9 days for the fabrication (black mask), ships with international USPS tracking number and costs $3.77 total, might be the best PCB manufacturer yet (for the small boards).
 
 * https://pcbs.io/share/rEVPb - $3.77 for 4x with shipping (no edge cuts, no slots, but works)
 * https://oshpark.com - $4.70 for 3x with shipping (shipping is longer, takes a month)
