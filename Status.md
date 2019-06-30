@@ -16,7 +16,7 @@
 * 2019-04-03 - Assembled two pieces, see the [pictures](https://imgur.com/a/zUSlpPi).Charger via Type-C works (4.2V on the battery), voltage regulator works (3.3V on VCC), module autodetection works.
 * 2019-03-23 - Got PCB version 0.01 from the manufacturer (OSHPark)
 
-Archive
+### Archive
 
 #### Shipping log for 0.01
 
