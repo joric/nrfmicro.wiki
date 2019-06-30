@@ -18,6 +18,8 @@ Charger via Type-C works (4.2V on the battery), voltage regulator works (3.3V on
 * 2019-05-17 - Got [2G4M08S1C Modules](https://www.aliexpress.com/item//32944356249.html) from mail.
 * 2019-05-20 - PCB 0.03 built and tested, everything works fine. [Video](https://youtu.be/ivS6rnsvafo).
 
+Archive
+
 #### Shipping log for 0.01
 
 Item | Pcs | Total | Paid | Shipped | Received | Days
