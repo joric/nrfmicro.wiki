@@ -2,7 +2,7 @@
 
 ### LCSC
 
-There's an [LCSC.com](https://lcsc.com/bom.html) compatible BOM file in the [releases section](https://github.com/joric/nrfmicro/releases). If you're ordering at LCSC, you still might have to order [E73-2G4M08S1C](https://www.aliexpress.com/item//32906661666.html) modules and [MSK-12C02](https://www.aliexpress.com/item//32856542440.html) switches on Aliexpress.
+There's an [LCSC.com](https://lcsc.com/bom.html) compatible BOM file in the [releases section](https://github.com/joric/nrfmicro/releases). You still might have to order [E73-2G4M08S1C](https://www.aliexpress.com/item//32906661666.html) modules and [MSK-12C02](https://www.aliexpress.com/item//32856542440.html) switches on Aliexpress because LCSC usually don't have those.
 
 ### Aliexpress
 
