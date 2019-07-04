@@ -23,7 +23,7 @@ Pro Micro version works. BLE version still needs TIMER_RAW to be ported to nRF5x
 * https://github.com/joric/qmk_firmware/blob/joric-hhkb-promicro/keyboards/hhkb/matrix.c
 * https://github.com/joric/qmk_firmware/blob/nrf52-hhkb/keyboards/hhkb_ble/rev1/matrix.c
 
-The only thing left is matrix timing code, everything else should work right away.
+The only thing left to do is a matrix timing code, everything else should work right away.
 
 ## HHKB Pro 2 - Pro Micro wiring and JST connector
 
