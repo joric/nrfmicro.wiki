@@ -19,9 +19,7 @@ Got [Jorne](https://github.com/joric/crkbd/tree/jorne) (Corne with an extra key)
 
 ## Pictures
 
-![](https://i.imgur.com/nqrRMun.jpg)
-
-More pictures: https://imgur.com/a/T2GXaLw
+* https://imgur.com/a/T2GXaLw
 
 ## References
 
