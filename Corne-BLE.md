@@ -11,7 +11,7 @@ Got [Jorne](https://github.com/joric/crkbd/tree/jorne) (Corne with an extra key)
 ### TODO
 
 * Underglow (Raise + Lower + BL enable, Raise + Lower + BL mode only works on master)
-* OLED
+* OLED (see https://github.com/sekigon-gonnoc/qmk_firmware/pull/13)
 
 ## Video
 
