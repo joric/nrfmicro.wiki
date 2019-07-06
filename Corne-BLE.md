@@ -2,16 +2,16 @@
 
 Got [Jorne](https://github.com/joric/crkbd/tree/jorne) (Corne with an extra key) PCBs from JLCPCB, assembled wired version, everything seems to work fine. BLE firmware (compatible with original Corne) in progress:
 
-* https://github.com/joric/qmk_firmware/tree/nrf52-crkbd/keyboards/crkbd_ble
+* https://github.com/joric/qmk_firmware/tree/nrf52-jorne/keyboards/jorne_ble
 
 ### Works
 
 * Bluetooth master/slave, pairing, resetting bonds (hold 3 thumb keys on power on)
+* OLED (see https://github.com/sekigon-gonnoc/qmk_firmware/pull/13)
 
 ### TODO
 
-* Underglow (Raise + Lower + BL enable, Raise + Lower + BL mode only works on master)
-* OLED (see https://github.com/sekigon-gonnoc/qmk_firmware/pull/13)
+* Underglow (only works on master and no eeprom, press LRST and then LSMOD for RGB modes)
 
 ## Debugging
 
