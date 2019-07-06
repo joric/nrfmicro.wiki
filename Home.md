@@ -38,10 +38,6 @@ There's almost no wiggle room on a double-layer board this size so I had to rema
 
 * https://imgur.com/a/zUSlpPi
 
-## Videos
-
-* [nRFMicro playlist on YouTube](https://www.youtube.com/playlist?list=PLkwgzJXGwD08D4fKSHfFtrMSzYIeeoUSM)
-
 ## References
 
 * [Adafruit Feather nRF52840 Express module reference hardware and schematics](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/downloads)
