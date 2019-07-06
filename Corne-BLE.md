@@ -23,5 +23,5 @@ Got [Jorne](https://github.com/joric/crkbd/tree/jorne) (Corne with an extra key)
 
 ## References
 
-* https://github.com/joric/crkbd/tree/jorne 
-* https://github.com/foostan/crkbd
+* https://github.com/joric/crkbd/tree/jorne (purely experimental - no firmware, no plates, no ceases)
+* https://github.com/foostan/crkbd (original Corne keyboard)
