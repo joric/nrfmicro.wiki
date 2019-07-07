@@ -17,6 +17,15 @@ Got [Jorne](https://github.com/joric/crkbd/tree/jorne) (Corne with an extra key)
 
 You can use QMK nRF52 virtual serial port for debugging nRFMicros. It runs when you plug in the USB cable (see device manager for the list of COM ports), prints debug commands, runs interactive microshell and generally makes your life easier. Send "dfu\n" to reboot into a bootloader mode and upload new firmware (you may override `bootloader_jump()` with `sd_power_gpregret_set(0, DFU_MAGIC_UF2_RESET)` to run UF2 drive). Send "help\n" for the list of available commands.
 
+```
+reset   Reset system
+adv     Start advertising
+dfu     Jump to bootloader
+show    Show bonded devices
+del     Delete bond information
+help    Show this message
+```
+
 ## Video
 
 [![](http://img.youtube.com/vi/JKPftgYVeUQ/0.jpg)](https://youtu.be/JKPftgYVeUQ)
