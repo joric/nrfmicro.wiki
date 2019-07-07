@@ -1,17 +1,13 @@
 ## Status
 
-Got [Jorne](https://github.com/joric/crkbd/tree/jorne) (Corne with an extra key) PCBs from JLCPCB, assembled wired version, everything seems to work fine. BLE firmware (compatible with original Corne) in progress:
+Got [Jorne](https://github.com/joric/crkbd/tree/jorne) (Corne with an extra key) PCBs from JLCPCB, assembled wired version, everything seems to work fine. BLE firmware (compatible with original Corne) in progress.
 
 * https://github.com/joric/qmk_firmware/tree/nrf52-jorne/keyboards/jorne_ble
-
-I've also spent about 20 minutes to make a Crkbd logo changer script, can be useful:
-
-* https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/lib/crkbd_logo_converter.py
 
 ### Works
 
 * Bluetooth master/slave, pairing, resetting bonds (hold 3 thumb keys on power on)
-* OLED (see https://github.com/sekigon-gonnoc/qmk_firmware/pull/13)
+* OLED (see https://github.com/sekigon-gonnoc/qmk_firmware/pull/13), check out [crkbd_logo_converter](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/lib/crkbd_logo_converter.py)
 
 ### TODO
 
