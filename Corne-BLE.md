@@ -11,7 +11,7 @@ Got [Jorne](https://github.com/joric/crkbd/tree/jorne) (Corne with an extra key)
 
 ### TODO
 
-* Underglow (only works on master and no eeprom, press LRST and then LSMOD for RGB modes)
+* Underglow (only works on master, Raise + Lower + LRST and then LSMOD for RGB modes)
 
 There are numerous EEPROM problems in current QMK nrf52. First of all, `quantum/rgblight.c` doesn't support eeprom other than AVR and even with patched `rgblight.c` eeprom doesn't get written and doesn't restore saved state after reset. Maybe wrong chip or wrong bootloader, I'm investigating. Anyway, `rgblight.c` still needs those `#ifdef __AVR__` removed to even start interacting with eeprom.
 
