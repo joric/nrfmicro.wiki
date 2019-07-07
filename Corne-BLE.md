@@ -4,6 +4,10 @@ Got [Jorne](https://github.com/joric/crkbd/tree/jorne) (Corne with an extra key)
 
 * https://github.com/joric/qmk_firmware/tree/nrf52-jorne/keyboards/jorne_ble
 
+I've also spent about 20 minutes to make a Crkbd logo changer script, can be useful:
+
+* https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/lib/crkbd_logo_converter.py
+
 ### Works
 
 * Bluetooth master/slave, pairing, resetting bonds (hold 3 thumb keys on power on)
