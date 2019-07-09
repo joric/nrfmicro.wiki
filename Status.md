@@ -1,4 +1,4 @@
-* 2019-07-08 - Build Jorne keyboard ([Video](https://youtu.be/MHdYclGr3EE)).
+* 2019-07-08 - Built Jorne keyboard ([Video](https://youtu.be/MHdYclGr3EE)).
 * 2019-05-20 - PCB 0.03 built and tested, everything works fine. [Video](https://youtu.be/ivS6rnsvafo).
 * 2019-05-17 - Got [2G4M08S1C Modules](https://www.aliexpress.com/item//32944356249.html) from mail.
 * 2019-05-15 - Got [PCBs 0.03](https://pcbs.io/share/rEVPb) from the manufacturer, USB footprints are OK, maybe fix plastic stems. Silk is mostly fine, needs adjusting. Plated slots look fine (maybe add a common shielding net). [Video](https://youtu.be/zy3RVpzz0n8).
