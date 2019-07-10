@@ -2,6 +2,8 @@ Welcome to the nrfmicro wiki!
 
 See project development status on the [[Status]] page. See [[Hardware]] page for BOM.
 
+There are also [minimal](https://github.com/joric/nrfmicro/tree/minimal) and [hhkb-ble](https://github.com/joric/nrfmicro/tree/hhkb-ble) branches that are yet untested.
+
 ## nRFMicro Features
 
 * Built in KiCad and fully autorouted with [Freerouting](https://freerouting.org) (shouldn't be a problem to modify)
