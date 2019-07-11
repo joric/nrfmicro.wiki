@@ -94,6 +94,14 @@ P1.6  |B5    |PIN12 |PIN13 |B6    |P1.11
 
 Li-Po battery uses RAW and GND pins (check for 4.2V charging voltage after assembly).
 
+## Testing
+
+Testing firmware for nRFMicro 0.03 (upload this file with USB bootloader):
+
+* [blink.uf2](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/precompiled/blink.uf2)
+
+Use connect any LED + to VCC and test all the pins consequently via 1K resistor. LED should blink on all GPIO pins. If it doesn't blink, it's mostly bad soldering on the underside pins (maybe you forgot to pre-tin them), add more solder to the pads for the underside pins and heat them well for the solder to flow down through the holes and fill the gaps.
+
 ## Video
 
 [![](http://img.youtube.com/vi/hTTLyR1nII0/0.jpg)](https://youtu.be/hTTLyR1nII0)
