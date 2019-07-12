@@ -2,7 +2,8 @@
 
 Got [Jorne](https://github.com/joric/crkbd/tree/jorne) (Corne with an extra key) PCBs from JLCPCB, assembled wired version, everything seems to work fine. BLE firmware (compatible with original Corne) in progress.
 
-* https://github.com/joric/qmk_firmware/tree/nrf52-jorne/keyboards/jorne_ble
+* https://github.com/joric/crkbd/tree/jorne (Hardware)
+* https://github.com/joric/qmk_firmware/tree/nrf52-jorne/keyboards/jorne_ble (Software)
 
 ### Works
 
