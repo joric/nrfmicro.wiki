@@ -9,7 +9,7 @@ Got [Jorne](https://github.com/joric/crkbd/tree/jorne) (Corne with an extra key)
 
 * Bluetooth master/slave, pairing, resetting bonds (hold 3 thumb keys on power on)
 * OLED screen (see https://github.com/sekigon-gonnoc/qmk_firmware/pull/13)
-* A helidox / corne logo changer script, made in 15 minutes ([crkbd_logo_converter.py](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/lib/crkbd_logo_converter.py))
+* Helidox / Corne logo changer script, made in 15 minutes ([crkbd_logo_converter.py](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/lib/crkbd_logo_converter.py))
 
 ### TODO
 
