@@ -1,6 +1,6 @@
-### Assembled boards
+## Assembled boards
 
-#### BLE-Micro-Pro
+### BLE-Micro-Pro
 
 Pro-Micro compatible. Uses BL654 module and QMK firmware, assembled board sells for about $36. Schematic is open, but no PCB gerbers available for this board.
 
@@ -11,7 +11,7 @@ Pro-Micro compatible. Uses BL654 module and QMK firmware, assembled board sells 
 
 ![](https://booth.pximg.net/c/620x620/9eb59d13-a644-4951-8279-08a5340df148/i/1177319/2aa406c2-97a5-445d-8579-af781a6cc70d_base_resized.jpg)
 
-#### Adafruit Feather nRF52840 Express
+### Adafruit Feather nRF52840 Express
 
 NOT Pro-Micro compatible. Uses MDBT50Q module. Schematic and PCB are open source. Sells for $24.95.
 
@@ -22,7 +22,7 @@ NOT Pro-Micro compatible. Uses MDBT50Q module. Schematic and PCB are open source
 
 ![](https://cdn-learn.adafruit.com/guides/cropped_images/000/002/343/medium640/thumb.jpg?1546469094)
 
-#### Particle.io Xenon
+### Particle.io Xenon
 
 NOT Pro-Micro compatible. Open source, nRF52840-based, assembled board sells for about $15. No module is used, nRF52840 soldered on board. Meets the Adafruit Feather [specification](https://learn.adafruit.com/adafruit-feather/feather-specification) in dimensions and pinout.
  
@@ -34,7 +34,7 @@ NOT Pro-Micro compatible. Open source, nRF52840-based, assembled board sells for
 ![](https://cdn.shopify.com/s/files/1/0925/6626/products/xenon_top.jpg?v=1542762789)
 
 
-#### Arduino Nano 33 BLE
+### Arduino Nano 33 BLE
 
 NOT Pro-Micro compatible (rather, Nano-compatible), does NOT have a Li-Po charger on board. Sells for [$19 on arduino.cc](https://store.arduino.cc/usa/nano-33-ble). Uses [NINA B306](https://www.u-blox.com/sites/default/files/NINA-B3_DataSheet_%28UBX-17052099%29.pdf) module (nRF52840-based). It's much longer than Pro Micro and power pins are on the other edge of the board from the MicroUSB connector, also power pins are a little bit scrambled, note RST, GND and VCC locations.
 
@@ -45,9 +45,9 @@ NOT Pro-Micro compatible (rather, Nano-compatible), does NOT have a Li-Po charge
 ![](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/500x375/f8876a31b63532bbba4e781c30024a0a/a/b/abx00030-back.jpg)
 
 
-### Modules
+## Modules
 
-#### E73-2G4M08S1C
+### E73-2G4M08S1C
 
 Used in nRFMicro, nRF52840-based, 13x18mm (13mm is a borderline for Pro Micro), sells for $5-$7.
 
@@ -56,7 +56,7 @@ Used in nRFMicro, nRF52840-based, 13x18mm (13mm is a borderline for Pro Micro), 
 
 ![](https://i.imgur.com/sP3oQI6.png)
 
-#### Raytac MDBT50Q
+### Raytac MDBT50Q
 
 Used in Adafruit Feather nRF52840 Express, nRF52840-based, 10.5x15.5mm, sells for $8.89
 
@@ -65,7 +65,7 @@ Used in Adafruit Feather nRF52840 Express, nRF52840-based, 10.5x15.5mm, sells fo
 
 ![](https://i.imgur.com/545gZUj.png)
 
-#### Lairdtech BL654
+### Lairdtech BL654
 
 Used in [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro), nRF52840-based, 10x15mm, sells for $15.97
 
@@ -76,7 +76,7 @@ Used in [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro), nRF528
 
 ![](https://i.imgur.com/IB5wYVI.jpg)
 
-#### Holyot YJ-18010
+### Holyot YJ-18010
 
 nRF52840-based, 18x13.5x1.6mm, sells for $10.11
 
@@ -84,7 +84,7 @@ nRF52840-based, 18x13.5x1.6mm, sells for $10.11
 
 ![](https://i.imgur.com/UtDb5IB.jpg)
 
-#### SKYLAB SKB501
+### SKYLAB SKB501
 
 nRF52840-based, 13.7x14.7mm, sells for $8.53 ($6 in bulks)
 
@@ -99,7 +99,7 @@ Mind that anything that's wider than about 14mm won't fit on a Pro Micro footpri
 
 **Please note that there is NO USB on this SKYLAB SKB501 module, and no USB pins in the pinout albeit it's nRF52840, so I would very much NOT recommend it for anything.**
 
-#### NINA-B3
+### NINA-B3
 
 nRF52840-based, either 10.0 x 11.6 mm for B3x1 10.0 x 15.0 mm for B3x2 (either way, it's not larger than 10 mm on the narrower side). Lots of underside pins. Used in Arduino Nano-33 BLE.
 
