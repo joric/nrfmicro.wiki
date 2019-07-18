@@ -94,7 +94,7 @@ P1.6  |B5    |PIN12 |PIN13 |B6    |P1.11
 
 Li-Po battery uses RAW and GND pins (check for 4.2V charging voltage after assembly).
 
-Do not reverse polarity the battery! If you did, replace 1N5819 or MCP73831, they usually fry first.
+Avoid reverse polarity on the battery! If you didn't, replace 1N5819 or MCP73831, they usually fry first.
 
 ## Testing
 
