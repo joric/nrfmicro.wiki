@@ -1,3 +1,50 @@
+### Assembled boards
+
+#### BLE-Micro-Pro
+
+Pro-Micro compatible. Uses BL654 module and QMK firmware, assembled board sells for about $36. Schematic is open, but no PCB gerbers available for this board.
+
+* https://nogikes.booth.pm (Online shop)
+* https://github.com/sekigon-gonnoc/BLE-Micro-Pro
+* https://github.com/sekigon-gonnoc/BLE-Micro-Pro/blob/master/schematic.pdf
+* https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52
+
+![](https://booth.pximg.net/c/620x620/9eb59d13-a644-4951-8279-08a5340df148/i/1177319/2aa406c2-97a5-445d-8579-af781a6cc70d_base_resized.jpg)
+
+#### Adafruit Feather nRF52840 Express
+
+NOT Pro-Micro compatible. Uses MDBT50Q module. Schematic and PCB are open source. Sells for $24.95.
+
+* https://www.adafruit.com/product/4062
+* https://github.com/adafruit/Adafruit-nRF52-Bluefruit-Feather-PCB
+* [Adafruit Feather nRF52840 Express Downloads](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/downloads)
+* [Adafruit Feather nRF52840 Express Schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png)
+
+![](https://cdn-learn.adafruit.com/guides/cropped_images/000/002/343/medium640/thumb.jpg?1546469094)
+
+#### Particle.io Xenon
+
+NOT Pro-Micro compatible. Open source, nRF52840-based, assembled board sells for about $15. No module is used, nRF52840 soldered on board. Meets the Adafruit Feather [specification](https://learn.adafruit.com/adafruit-feather/feather-specification) in dimensions and pinout.
+ 
+* https://docs.particle.io/xenon
+* https://store.particle.io/products/xenon
+* https://docs.particle.io/datasheets/mesh/xenon-datasheet
+* https://github.com/particle-iot/xenon
+
+![](https://cdn.shopify.com/s/files/1/0925/6626/products/xenon_top.jpg?v=1542762789)
+
+
+#### Arduino Nano 33 BLE
+
+NOT Pro-Micro compatible (rather, Nano-compatible), does NOT have a Li-Po charger on board. Sells for [$19 on arduino.cc](https://store.arduino.cc/usa/nano-33-ble). Uses [NINA B306](https://www.u-blox.com/sites/default/files/NINA-B3_DataSheet_%28UBX-17052099%29.pdf) module (nRF52840-based). It's much longer than Pro Micro and power pins are on the other edge of the board from the MicroUSB connector, also power pins are a little bit scrambled, note RST, GND and VCC locations.
+
+* https://store.arduino.cc/usa/nano-33-ble
+* https://www.u-blox.com/sites/default/files/NINA-B3_DataSheet_%28UBX-17052099%29.pdf
+
+![](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/500x375/f8876a31b63532bbba4e781c30024a0a/a/b/abx00030-front.jpg)
+![](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/500x375/f8876a31b63532bbba4e781c30024a0a/a/b/abx00030-back.jpg)
+
+
 ### Modules
 
 #### E73-2G4M08S1C
@@ -61,47 +108,3 @@ nRF52840-based, either 10.0 x 11.6 mm for B3x1 10.0 x 15.0 mm for B3x2 (either w
 
 ![](https://i.imgur.com/8cWgtxR.jpg)
 
-### Assembled boards
-
-#### Adafruit Feather nRF52840 Express
-
-NOT Pro-Micro compatible. Uses MDBT50Q module. Schematic and PCB are open source. Sells for $24.95.
-
-* https://www.adafruit.com/product/4062
-* https://github.com/adafruit/Adafruit-nRF52-Bluefruit-Feather-PCB
-* [Adafruit Feather nRF52840 Express Downloads](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/downloads)
-* [Adafruit Feather nRF52840 Express Schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png)
-
-![](https://cdn-learn.adafruit.com/guides/cropped_images/000/002/343/medium640/thumb.jpg?1546469094)
-
-#### Particle.io Xenon
-
-NOT Pro-Micro compatible. Open source, nRF52840-based, assembled board sells for about $15. No module is used, nRF52840 soldered on board. Meets the Adafruit Feather [specification](https://learn.adafruit.com/adafruit-feather/feather-specification) in dimensions and pinout.
- 
-* https://docs.particle.io/xenon
-* https://store.particle.io/products/xenon
-* https://docs.particle.io/datasheets/mesh/xenon-datasheet
-* https://github.com/particle-iot/xenon
-
-![](https://cdn.shopify.com/s/files/1/0925/6626/products/xenon_top.jpg?v=1542762789)
-
-#### BLE-Micro-Pro
-
-Pro-Micro compatible. Uses BL654 module and QMK firmware, assembled board sells for about $36. Schematic is open, but no PCB gerbers available for this board.
-
-* https://nogikes.booth.pm (Online shop)
-* https://github.com/sekigon-gonnoc/BLE-Micro-Pro
-* https://github.com/sekigon-gonnoc/BLE-Micro-Pro/blob/master/schematic.pdf
-* https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52
-
-![](https://booth.pximg.net/c/620x620/9eb59d13-a644-4951-8279-08a5340df148/i/1177319/2aa406c2-97a5-445d-8579-af781a6cc70d_base_resized.jpg)
-
-#### Arduino Nano 33 BLE
-
-NOT Pro-Micro compatible (rather, Nano-compatible), does NOT have a Li-Po charger on board. Sells for [$19 on arduino.cc](https://store.arduino.cc/usa/nano-33-ble). Uses [NINA B306](https://www.u-blox.com/sites/default/files/NINA-B3_DataSheet_%28UBX-17052099%29.pdf) module (nRF52840-based). It's much longer than Pro Micro and power pins are on the other edge of the board from the MicroUSB connector, also power pins are a little bit scrambled, note RST, GND and VCC locations.
-
-* https://store.arduino.cc/usa/nano-33-ble
-* https://www.u-blox.com/sites/default/files/NINA-B3_DataSheet_%28UBX-17052099%29.pdf
-
-![](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/500x375/f8876a31b63532bbba4e781c30024a0a/a/b/abx00030-front.jpg)
-![](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/500x375/f8876a31b63532bbba4e781c30024a0a/a/b/abx00030-back.jpg)
