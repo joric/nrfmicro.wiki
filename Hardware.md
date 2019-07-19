@@ -9,7 +9,7 @@ There's an [LCSC.com compatible](https://lcsc.com/bom.html) BOM file in the [rel
 I'd really recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Aliexpress store instead of LCSC. Most components cost about $1, and for **extra $1.47** they ship **all in a single package** with a trackable **Aliexpress Standard Shipping**.
 
 Name | LCSC PN | Qty | Package | Value | Description | Aliexpress
----|---|---|---|---|---|---
+---|---|:-:|---|---|---|---
 U1   |C331405|1|SMD|2G4M08S1C|E73 nRF52840|[$5-$7 / 1](https://www.aliexpress.com/wholesale?catId=0&SearchText=E73%202G4M08S1C)
 J2   |C165948|1|SMD|MC-372| USB-C 16-pin     |[$0.19 / 1](https://www.aliexpress.com/item//32840308311.html)
 R2,R3|C14675 |2|0603|100K | SMD Resistor       |[$0.61 / 100](https://www.aliexpress.com/item//32847135098.html)
