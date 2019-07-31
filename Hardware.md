@@ -90,7 +90,7 @@ P1.6  |B5    |PIN12 |PIN13 |B6    |P1.11
 
 ## Assembly guide (nRFMicro 0.03)
 
-![](https://i.imgur.com/7GCRMsv.jpg)
+![](https://i.imgur.com/rv2ljz0.jpg)
 
 Li-Po battery uses RAW and GND pins (check for 4.2V charging voltage after assembly).
 
