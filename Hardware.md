@@ -47,14 +47,6 @@ PCBS.io gerbers are now [published on PCBS.io](https://pcbs.io/share/rEVPb), so 
 * https://pcbs.io/share/rEVPb - $3.77 for 4x with shipping (no edge cuts, no slots, but works)
 * https://oshpark.com - $4.70 for 3x with shipping (shipping is longer, takes a month)
 
-#### PCBS.io plot options
-
-If you need to modify the board, manually replace all oval pads with 4-5 round pads (PCBS.io needs round holes on the drill layer), and use the following plot settings:
-
-* disable "Edge.Cuts" layer, enable "Margin" layer (make sure it matches Edge.Cuts)
-* enable "Exclude PCB Edge layer from other layers", "Use Protel filename extensions"
-* (drill file) enable "PTH and NPTH in a single file"
-
 ### Shipping log
 
 Item | Pcs | Total | Paid | Shipped | Received | Days
