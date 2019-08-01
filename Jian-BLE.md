@@ -25,7 +25,7 @@ See the original [Jian layout](http://www.keyboard-layout-editor.com/#/gists/4b6
 
 BLE and USB are enabled by default. You would like to restart advertising first.
 
-* <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>AdvAll</kbd> restart advertising without whitelist.
+* <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Adv. w/o whitelist</kbd> restart advertising without whitelist.
 * <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>UF2</kbd> open USB drive for firmware update
 
 ![](https://kle-render.herokuapp.com/api/3a6600e58e6d2e0e38c1bfa9e30988ec?7)
