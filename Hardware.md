@@ -1,6 +1,6 @@
 ## Bill of materials
 
-You can order either on Aliexpress OR on LCSC (along with the JLCPCB boards). Last time I checked LCSC didn't have [E73-2G4M08S1C](https://www.aliexpress.com/wholesale?catId=0&SearchText=E73%202G4M08S1C) modules and [MSK-12C02](https://www.aliexpress.com/wholesale?catId=0&SearchText=MSK%2012C02) switches in stock.
+You can order either on Aliexpress or on LCSC (along with the JLCPCB boards). Last time I checked LCSC didn't have [E73-2G4M08S1C](https://www.aliexpress.com/wholesale?catId=0&SearchText=E73%202G4M08S1C) modules and [MSK-12C02](https://www.aliexpress.com/wholesale?catId=0&SearchText=MSK%2012C02) switches in stock.
 
 ### LCSC
 
