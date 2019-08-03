@@ -1,4 +1,18 @@
+## Nyquist wired
+
+Had to add backlighting shortcuts, see BL_INC/BL_DEC bidings here:
+
+* https://github.com/joric/qmk_firmware/tree/joric-nyquist/keyboards/keebio/nyquist/keymaps/joric
+
+## Nyquist wireless
+
+### NrfMicro
+
 Still in progress, only tested with BlueMicro v2.0c and BlueMicro firmware.
+
+* https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/nyquist_nrf52832
+
+### BlueMicro v2.0c
 
 * https://github.com/joric/BlueMicro_BLE/tree/master/firmware/keyboards/nyquist
 
