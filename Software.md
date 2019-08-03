@@ -78,6 +78,8 @@ And get rid of wchar_t size warnings:
 + LDFLAGS += -Wl,--no-wchar-size-warning
 ```
 
+Also make sure that arm-gcc --version is at least 5.4.0 (I'm using WSL on Windows 10 with Ubuntu 18.04).
+
 You have to flash Master and Slave firmwares separately, there's no unified firmware for both halves.
 
 ## References
