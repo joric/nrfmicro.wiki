@@ -1,10 +1,8 @@
-## Wired version (Pro Micro)
+## Pro Micro
 
 Had to add backlighting shortcuts for white LEDs, see BL_INC/BL_DEC bidings here:
 
 * https://github.com/joric/qmk_firmware/tree/joric-nyquist/keyboards/keebio/nyquist/keymaps/joric
-
-## Wireless version (BlueMicro)
 
 ### NrfMicro
 
