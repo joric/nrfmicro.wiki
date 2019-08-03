@@ -62,6 +62,11 @@ make ergo42_ble/slave
 ```
 
 You might need to patch the makefile tmk_core/nrf.mk beforehand if you're using WSL:
+
+```
+error: 'for' loop initial declarations are only allowed in C99 or C11 mode
+```
+
 ```
 -CC = arm-none-eabi-gcc
 +CC = arm-none-eabi-gcc -std=c99
