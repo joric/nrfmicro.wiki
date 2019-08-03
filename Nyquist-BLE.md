@@ -17,6 +17,10 @@ Still in progress, only tested with BlueMicro v2.0c and BlueMicro firmware.
 
 * https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/nyquist_nrf52832
 
+## Video
+
+[![](http://img.youtube.com/vi/35nr770rzKE/0.jpg)](https://youtu.be/35nr770rzKE)
+
 ## Pictures
 
 ![](https://i.imgur.com/3zVeviB.jpg)
