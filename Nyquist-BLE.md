@@ -21,7 +21,7 @@ Does not work, still in progress, only tested with BlueMicro v2.0c and BlueMicro
 
 ![](https://i.imgur.com/3zVeviB.jpg)
 
-![](https://i.imgur.com/rNmEYr4.jpg)
+![](https://i.imgur.com/a1YCT20.jpg)
 
 More pictures: https://imgur.com/a/vaXiclC
 
