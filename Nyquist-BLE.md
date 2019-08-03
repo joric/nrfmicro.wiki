@@ -17,6 +17,8 @@ Tested and working (no backlighting support yet).
 
 * https://github.com/joric/BlueMicro_BLE/tree/master/firmware/keyboards/nyquist
 
-Pictures: https://imgur.com/a/vaXiclC
+## Pictures
 
 ![](https://i.imgur.com/rNmEYr4.jpg)
+
+More pictures: https://imgur.com/a/vaXiclC
