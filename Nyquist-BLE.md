@@ -22,3 +22,9 @@ Still in progress, only tested with BlueMicro v2.0c and BlueMicro firmware. Does
 ![](https://i.imgur.com/rNmEYr4.jpg)
 
 More pictures: https://imgur.com/a/vaXiclC
+
+## References
+
+* https://keeb.io/products/nyquist-keyboard
+* https://github.com/jpconstantineau/BlueMicro_BLE
+* https://github.com/jpconstantineau/NRF52-Board
