@@ -1,9 +1,3 @@
-### NrfMicro
-
-Still in progress, only tested with BlueMicro v2.0c and BlueMicro firmware. Does not advertise.
-
-* https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/nyquist_nrf52832
-
 ## Pro Micro
 
 Tested and working.
@@ -16,6 +10,12 @@ Had to add backlighting shortcuts for white LEDs, see BL_INC/BL_DEC bidings here
 Tested and working (no backlighting support yet).
 
 * https://github.com/joric/BlueMicro_BLE/tree/master/firmware/keyboards/nyquist
+
+### NrfMicro
+
+Still in progress, only tested with BlueMicro v2.0c and BlueMicro firmware. Does not advertise.
+
+* https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/nyquist_nrf52832
 
 ## Pictures
 
