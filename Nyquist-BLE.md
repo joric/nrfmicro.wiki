@@ -1,6 +1,6 @@
 ## Nyquist wired
 
-Had to add backlighting shortcuts, see BL_INC/BL_DEC bidings here:
+Had to add backlighting shortcuts for white LEDs, see BL_INC/BL_DEC bidings here:
 
 * https://github.com/joric/qmk_firmware/tree/joric-nyquist/keyboards/keebio/nyquist/keymaps/joric
 
