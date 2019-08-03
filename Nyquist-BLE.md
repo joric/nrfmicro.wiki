@@ -11,7 +11,7 @@ Tested and working (no backlighting support yet).
 
 * https://github.com/joric/BlueMicro_BLE/tree/master/firmware/keyboards/nyquist
 
-### NrfMicro
+### nRFMicro
 
 Still in progress, only tested with BlueMicro v2.0c and BlueMicro firmware. Does not advertise.
 
