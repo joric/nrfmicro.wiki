@@ -9,7 +9,7 @@ Had to add backlighting shortcuts for white LEDs, see BL_INC/BL_DEC bidings here
 
 Tested and working (no backlighting support yet).
 
-* https://github.com/joric/BlueMicro_BLE/tree/master/firmware/keyboards/nyquist
+* https://github.com/joric/BlueMicro_BLE/tree/joric-nyquist/firmware/keyboards/nyquist
 
 ### nRFMicro
 
