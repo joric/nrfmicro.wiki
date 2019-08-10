@@ -1,6 +1,6 @@
 ## Pro Micro
 
-Tested and working. Had to add backlighting shortcuts for white LEDs:
+Tested and working. Had to add backlighting shortcuts (BL_INC/BL_DEC) for white LEDs:
 
 * https://github.com/joric/qmk_firmware/tree/joric-nyquist/keyboards/keebio/nyquist/keymaps/joric
 
