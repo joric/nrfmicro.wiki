@@ -13,7 +13,7 @@ Keymap:
 
 ![](https://kle-render.herokuapp.com/api/bbb779865634b93ee74e4f055eecc6de?2)
 
-* Layout in KLE: http://www.keyboard-layout-editor.com/#/gists/bbb779865634b93ee74e4f055eecc6de
+* KLE: http://www.keyboard-layout-editor.com/#/gists/bbb779865634b93ee74e4f055eecc6de
 
 ### BlueMicro v2.0c
 
