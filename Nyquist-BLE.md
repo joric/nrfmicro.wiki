@@ -8,13 +8,12 @@ Use `make keebio/nyquist:joric` to build and upload `keebio_nyquist_rev2_joric.h
 
 Keymap:
 
-* http://www.keyboard-layout-editor.com/#/gists/bbb779865634b93ee74e4f055eecc6de
-
 * Press <kbd>Lower</kbd> + <kbd>Raise</kbd> + <kbd>led+</kbd> or <kbd>led-</kbd> to adjust LED brightness
 * Press <kbd>Lower</kbd> + <kbd>Raise</kbd> + <kbd>rgbmod</kbd> to switch RGB ambient mode 
 
 ![](https://kle-render.herokuapp.com/api/bbb779865634b93ee74e4f055eecc6de?2)
 
+* Layout in KLE: http://www.keyboard-layout-editor.com/#/gists/bbb779865634b93ee74e4f055eecc6de
 
 ### BlueMicro v2.0c
 
