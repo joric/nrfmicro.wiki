@@ -21,9 +21,13 @@ BlueMicro BLE firmware, tested and working (no backlighting support yet):
 
 * https://github.com/joric/BlueMicro_BLE/tree/joric-nyquist/firmware/keyboards/nyquist
 
-Wireless OMK for BlueMicro v2.0c is still in progress, here's a starting point:
+Wireless QMK nrf52 for BlueMicro v2.0c is still in progress, here's a starting point:
 
 * https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/nyquist_nrf52832
+
+### nRFMicro
+
+Haven't tried yet, maybe you?
 
 ## Video
 
