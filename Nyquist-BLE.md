@@ -5,6 +5,8 @@ Had to add backlighting shortcuts for white LEDs, see BL_INC/BL_DEC bidings here
 
 * https://github.com/joric/qmk_firmware/tree/joric-nyquist/keyboards/keebio/nyquist/keymaps/joric
 
+Use `make keebio/nyquist:joric` to build and upload `keebio_nyquist_rev2_joric.hex`.
+
 Keymap:
 
 * http://www.keyboard-layout-editor.com/#/gists/bbb779865634b93ee74e4f055eecc6de
