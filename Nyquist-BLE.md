@@ -17,13 +17,11 @@ Keymap:
 
 ### BlueMicro v2.0c
 
-Tested and working (no backlighting support yet).
+BlueMicro BLE firmware, tested and working (no backlighting support yet):
 
 * https://github.com/joric/BlueMicro_BLE/tree/joric-nyquist/firmware/keyboards/nyquist
 
-### nRFMicro
-
-Still in progress, only tested with BlueMicro v2.0c and BlueMicro firmware.
+Wireless OMK for BlueMicro v2.0c is still in progress, here's a starting point:
 
 * https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/nyquist_nrf52832
 
