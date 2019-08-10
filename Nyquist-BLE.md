@@ -9,8 +9,8 @@ Keymap:
 
 * http://www.keyboard-layout-editor.com/#/gists/bbb779865634b93ee74e4f055eecc6de
 
-* Press <kbd>Lower</kdb>+<kbd>Raise</kdb> + <kbd>led+</kbd> or <kbd>led-</kbd> to adjust LED brightness
-* Press <kbd>Lower</kdb>+<kbd>Raise</kdb> + <kbd>rgbmod</kbd> to switch RGB ambient mode
+* Press <kbd>Lower</kbd> + <kbd>Raise</kbd> + <kbd>led</kbd> or <kbd>led</kbd> to adjust LED brightness
+* Press <kbd>Lower</kbd> + <kbd>Raise</kbd> + <kbd>rgbmod</kbd> to switch RGB ambient mode 
 
 ![](https://kle-render.herokuapp.com/api/bbb779865634b93ee74e4f055eecc6de?6)
 
