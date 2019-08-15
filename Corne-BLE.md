@@ -8,6 +8,10 @@ Tested and working. Original Corne firmware. You would need to add extra key sup
 
 Use `make crkbd:joric` to build my layout (currently it's just Corne with 28 leds).
 
+You may use portions of original Jian firmware to transfer Jian layout to the Jorne:
+
+* https://github.com/joric/qmk_firmware/tree/joric-jian/keyboards/jian
+
 ### nRFMicro
 
 * https://github.com/joric/qmk_firmware/tree/nrf52-jorne/keyboards/jorne_ble
