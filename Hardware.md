@@ -1,7 +1,3 @@
-## Video
-
-[![](http://img.youtube.com/vi/hTTLyR1nII0/0.jpg)](https://youtu.be/hTTLyR1nII0)
-
 ## Assembly guide (nRFMicro 0.03)
 
 ![](https://i.imgur.com/rv2ljz0.jpg)
@@ -9,6 +5,10 @@
 Li-Po battery uses RAW and GND pins (check for 4.2V charging voltage after assembly).
 
 Avoid reverse polarity on the battery! If it happened, replace 1N5819 or MCP73831, they fry first.
+
+## Video
+
+[![](http://img.youtube.com/vi/hTTLyR1nII0/0.jpg)](https://youtu.be/hTTLyR1nII0)
 
 ## Testing
 
