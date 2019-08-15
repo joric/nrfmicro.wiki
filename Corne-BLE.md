@@ -2,9 +2,11 @@ Got [Jorne](https://github.com/joric/crkbd/tree/jorne) (Corne with an extra key)
 
 ### Pro Micro
 
-Tested and working. UNMODIFIED Corne firmware. You would need to add extra key support.
+Tested and working. Original Corne firmware. You would need to add extra key support.
 
-* https://github.com/joric/qmk_firmware/tree/master/keyboards/crkbd
+* https://github.com/joric/qmk_firmware/tree/joric-crkbd/keyboards/crkbd
+
+Use `make crkbd:joric` to build my layout (currently it's just Corne with 28 leds).
 
 ### nRFMicro
 
