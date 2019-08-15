@@ -17,6 +17,8 @@ Make sure Master (left) half is reversed (solder jumpers on the bottom side). Us
 * https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/build.cmd
 * https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/build_slave.cmd
 
+The `echo dfu| plink.exe -serial com26` line is to reset into dfu bootloader, you may just press reset twice.
+
 ## Status
 ### Works
 
