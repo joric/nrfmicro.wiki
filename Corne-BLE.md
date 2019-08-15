@@ -2,8 +2,6 @@
 
 Got [Jorne](https://github.com/joric/crkbd/tree/jorne) (Corne with an extra key) PCBs from JLCPCB, assembled wired version, everything seems to work fine. BLE firmware (compatible with original Corne) in progress.
 
-* https://github.com/joric/crkbd/tree/jorne
-
 ### Pro Micro
 
 Tested and working. UNMODIFIED Corne firmware. You would need to add extra key support.
