@@ -1,3 +1,23 @@
+## Video
+
+[![](http://img.youtube.com/vi/hTTLyR1nII0/0.jpg)](https://youtu.be/hTTLyR1nII0)
+
+## Assembly guide (nRFMicro 0.03)
+
+![](https://i.imgur.com/rv2ljz0.jpg)
+
+Li-Po battery uses RAW and GND pins (check for 4.2V charging voltage after assembly).
+
+Avoid reverse polarity on the battery! If it happened, replace 1N5819 or MCP73831, they fry first.
+
+## Testing
+
+Testing firmware for nRFMicro 0.03 (upload this file with USB bootloader):
+
+* [blink.uf2](https://github.com/joric/qmk_firmware/raw/nrf52-jorne/keyboards/jorne_ble/precompiled/blink.uf2) (precompiled binary from [blink.c](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/slave/blink.c) source code)
+
+Connect any LED+ to VCC pin and test all the pins consequently via 1K resistor. LED should blink on all GPIO pins. If it doesn't blink, it's mostly bad soldering on the underside pins (maybe you forgot to pre-tin them), add more solder to the pads on the other side and heat them well to fill the gaps.
+
 ## Bill of materials
 
 You can use either Aliexpress or [LCSC](https://lcsc.com/) (along with the [JLCPCB](https://jlcpcb.com/) boards in the same box). Mind that LCSC doesn't usually have [E73-2G4M08S1C](https://www.aliexpress.com/wholesale?catId=0&SearchText=E73%202G4M08S1C) modules and [MSK-12C02](https://www.aliexpress.com/wholesale?catId=0&SearchText=MSK%2012C02) switches in stock.
@@ -89,23 +109,3 @@ P1.6  |B5    |PIN12 |PIN13 |B6    |P1.11
 * P1.00 - SWO
 * P1.02 - DFU
 * P1.10 - BLUE_LED
-
-## Assembly guide (nRFMicro 0.03)
-
-![](https://i.imgur.com/rv2ljz0.jpg)
-
-Li-Po battery uses RAW and GND pins (check for 4.2V charging voltage after assembly).
-
-Avoid reverse polarity on the battery! If it happened, replace 1N5819 or MCP73831, they fry first.
-
-## Testing
-
-Testing firmware for nRFMicro 0.03 (upload this file with USB bootloader):
-
-* [blink.uf2](https://github.com/joric/qmk_firmware/raw/nrf52-jorne/keyboards/jorne_ble/precompiled/blink.uf2) (precompiled binary from [blink.c](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/slave/blink.c) source code)
-
-Connect any LED+ to VCC pin and test all the pins consequently via 1K resistor. LED should blink on all GPIO pins. If it doesn't blink, it's mostly bad soldering on the underside pins (maybe you forgot to pre-tin them), add more solder to the pads on the other side and heat them well to fill the gaps.
-
-## Video
-
-[![](http://img.youtube.com/vi/hTTLyR1nII0/0.jpg)](https://youtu.be/hTTLyR1nII0)
