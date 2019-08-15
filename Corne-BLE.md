@@ -12,7 +12,10 @@ Use `make crkbd:joric` to build my layout (currently it's just Corne with 28 led
 
 * https://github.com/joric/qmk_firmware/tree/nrf52-jorne/keyboards/jorne_ble
 
-Make sure Master (left) half is reversed (solder jumpers on the bottom side). Use provided build scripts to build and upload it:
+Make sure Master (left) half is reversed (solder jumpers on the bottom side). CAREFULLY check the wiring, make
+sure VCC and GND match. Never reverse the battery, or you will fry the board.
+
+Use provided build scripts to build and upload it:
 
 * https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/build.cmd
 * https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/build_slave.cmd
