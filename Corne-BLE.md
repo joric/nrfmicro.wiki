@@ -3,9 +3,18 @@
 Got [Jorne](https://github.com/joric/crkbd/tree/jorne) (Corne with an extra key) PCBs from JLCPCB, assembled wired version, everything seems to work fine. BLE firmware (compatible with original Corne) in progress.
 
 * https://github.com/joric/crkbd/tree/jorne (Hardware)
+
+### Pro Micro
+
+Tested and working. UNMODIFIED Corne firmware. You would need to add extra key support.
+
+* https://github.com/joric/qmk_firmware/tree/master/keyboards/crkbd (Software)
+
+### nRFMicro
+
 * https://github.com/joric/qmk_firmware/tree/nrf52-jorne/keyboards/jorne_ble (Software)
 
-### Works
+#### Works
 
 * Bluetooth master/slave, pairing, resetting bonds (hold 3 thumb keys on power on)
 * OLED screen (merged from https://github.com/sekigon-gonnoc/qmk_firmware/pull/13)
