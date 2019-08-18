@@ -3,26 +3,26 @@ Welcome to the nrfmicro wiki!
 # Main pages
 From here you can browse the most important pages in this wiki:
 
-## [[Hardware]]
+# [[Hardware]]
 Where you can find bill of materials and board assembly guide
 
-## [[Software]]
+# [[Software]]
 Where you can read about building and uploading board software
 
-## [[Alternatives]]
+# [[Alternatives]]
 Where you can read about various modules and boards already available on market
 
-## [[Status]]
+# [[Status]]
 A brief glance into the project development history
 
 ## Keyboards
 
 There are also articles about keyboards more or less supported by this board:
 
-### [[Jian BLE]]
-### [[Corne BLE]]
-### [[HHKB BLE]]
-### [[Nyquist BLE]]
+## [[Jian BLE]]
+## [[Corne BLE]]
+## [[HHKB BLE]]
+## [[Nyquist BLE]]
 
 ## nRFMicro Features
 
