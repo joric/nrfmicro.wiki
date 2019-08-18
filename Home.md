@@ -1,8 +1,29 @@
 Welcome to the nrfmicro wiki!
 
-See project development status on the [[Status]] page. See [[Hardware]] page for BOM.
+# Main pages
+From here you can browse the most important pages in this wiki:
 
-There are also [minimal](https://github.com/joric/nrfmicro/tree/minimal) and [hhkb-ble](https://github.com/joric/nrfmicro/tree/hhkb-ble) branches that are yet untested.
+## [[Hardware]]
+Where you can read about assembling the board and bill of materials
+
+## [[Software]]
+Where you can read about building and uploading board software
+
+## [[Status]]
+Project development history
+
+## [[Alternatives]]
+
+Where you can read about alternative modules and boards already available on market.
+
+## Keyboards
+
+There are also articles about keyboards more or less supported by this board:
+
+### [[Jian BLE]]
+### [[Corne BLE]]
+### [[HHKB BLE]]
+### [[Nyquist BLE]]
 
 ## nRFMicro Features
 
@@ -13,6 +34,8 @@ There are also [minimal](https://github.com/joric/nrfmicro/tree/minimal) and [hh
 * Supports fully wireless split keyboards over Bluetooth, does not need dedicated receivers
 
 ### Versions
+
+Mind that there are also [minimal](https://github.com/joric/nrfmicro/tree/minimal) and [hhkb-ble](https://github.com/joric/nrfmicro/tree/hhkb-ble) branches that are yet untested.
 
 #### 0.03
 
