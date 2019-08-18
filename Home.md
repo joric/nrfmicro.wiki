@@ -10,7 +10,7 @@ Where you can find bill of materials and board assembly guide
 Where you can read about building and uploading board software
 
 ## [[Status]]
-Project development history
+A brief glance into the project development history
 
 ## [[Alternatives]]
 
