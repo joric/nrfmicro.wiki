@@ -23,6 +23,8 @@ Prebuilt binaries:
 * [master.uf2](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/precompiled/master.uf2)
 * [slave.uf2](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/precompiled/slave.uf2)
 
+Hold 3 thumb keys on power on to reset bonds and enter pairing mode.
+
 Make sure Master (left) half is reversed (solder jumpers on the bottom side). CAREFULLY check the wiring, make
 sure VCC and GND match. Never reverse the battery, or you will fry the board!
 
