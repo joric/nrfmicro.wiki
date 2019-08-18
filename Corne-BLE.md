@@ -28,6 +28,11 @@ Use provided build scripts to build and upload it:
 
 The `echo dfu| plink.exe -serial com26` line is to reset into dfu bootloader, you may just press reset twice.
 
+Prebuilt binaries:
+
+* [master.uf2](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/precompiled/master.uf2)
+* [slave.uf2](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/precompiled/slave.uf2)
+
 ## Status
 ### Works
 
