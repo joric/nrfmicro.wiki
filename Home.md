@@ -4,7 +4,7 @@ Welcome to the nrfmicro wiki!
 From here you can browse the most important pages in this wiki:
 
 ## [[Hardware]]
-Where you can read about assembling the board and bill of materials
+Where you can find bill of materials and board assembly guide
 
 ## [[Software]]
 Where you can read about building and uploading board software
