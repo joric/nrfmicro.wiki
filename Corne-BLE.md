@@ -26,7 +26,7 @@ Prebuilt binaries:
 Make sure Master (left) half is reversed (solder jumpers on the bottom side). CAREFULLY check the wiring, make
 sure VCC and GND match. Never reverse the battery, or you will fry the board!
 
-Use provided build scripts to build and upload it:
+Use provided build scripts to build uf2 binaries:
 
 * https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/build.cmd
 * https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/build_slave.cmd
