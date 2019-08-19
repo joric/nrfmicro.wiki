@@ -18,27 +18,6 @@
 * 2019-04-03 - Assembled two pieces, see the [pictures](https://imgur.com/a/zUSlpPi).Charger via Type-C works (4.2V on the battery), voltage regulator works (3.3V on VCC), module autodetection works.
 * 2019-03-23 - Got PCB version 0.01 from the manufacturer (OSHPark)
 
-### Versions
-
-Mind that there are also [minimal](https://github.com/joric/nrfmicro/tree/minimal) and [hhkb-ble](https://github.com/joric/nrfmicro/tree/hhkb-ble) branches that are yet untested.
-
-#### 0.03
-
-* Fully reversible design with solder jumpers, doesn't matter which side is up
-* Hardware Bluetooth/USB modes switch support with a dedicated mode pin
-* Convenient status LEDs placement (on the front edge of the board)
-* Keepout area for the better antenna reception
-
-#### 0.02
-
-* Full Type-C support including both PD and QC cables (also supports optional MicroUSB)
-* 0.85mm drill holes to provide [spring-loaded pin headers](https://yushakobo.jp/shop/a01mc-00/) support
-
-#### 0.01
-
-* Hardware USB support with E73-2G4M08S1C (nRF52840), both Micro-USB and USB-C
-* Small size MCP73831 (SOT23) and AP2112K-3.3-based LiPo charger and power circuit
-* Optional Crystal (2-pin, 32.768khz) and battery ON/OFF switch (MSK-12C02)
 
 ### Archive
 
