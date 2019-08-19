@@ -1,31 +1,3 @@
-## nRFMicro Features
-
-* Built in KiCad and fully autorouted with [Freerouting](https://freerouting.org) (shouldn't be a problem to modify)
-* Same size as Pro Micro (18x33mm), has both MicroUSB and Type-C, Li-Po charger and BT 5.0
-* Runs full-featured QMK software ([nrf52 fork](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52)), uses USB Mass Storage for firmware updates
-* Supports wired split keyboards via USB-C, MicroUSB and I2C/Serial TRRS extension cables
-* Supports fully wireless split keyboards over Bluetooth, does not need dedicated receivers
-
-## Disclaimer
-
-There's almost no wiggle room on a double-layer board this size so I had to remap GPIO pins to the closest physical positions. The rest is taken from the [Adafruit Feather schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png) almost verbatim (see [[Alternatives]]), considering E73-2G4M08S1C and MDBT50Q modules have different sets of pins.
-
-## Assembly guide (nRFMicro 0.03)
-
-![](https://i.imgur.com/rv2ljz0.jpg)
-
-Li-Po battery uses RAW and GND pins (check for 4.2V charging voltage after assembly).
-
-Avoid reverse polarity! If controller appears dead, replace 1N5819 or MCP73831, they fry first.
-
-## Testing
-
-Testing firmware for nRFMicro 0.03 (upload this file with USB bootloader):
-
-* [blink.uf2](https://github.com/joric/qmk_firmware/raw/nrf52-jorne/keyboards/jorne_ble/precompiled/blink.uf2) (precompiled binary from [blink.c](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/slave/blink.c) source code)
-
-Connect any LED+ to VCC pin and test all the pins consequently via 1K resistor. LED should blink on all GPIO pins. If it doesn't blink, it's mostly bad soldering on the underside pins (maybe you forgot to pre-tin them), add more solder to the pads on the other side and heat them well to fill the gaps.
-
 ## Bill of materials
 
 You can use either Aliexpress or [LCSC](https://lcsc.com/) (along with the [JLCPCB](https://jlcpcb.com/) boards in the same box). Mind that LCSC doesn't usually have [E73-2G4M08S1C](https://www.aliexpress.com/wholesale?catId=0&SearchText=E73%202G4M08S1C) modules and [MSK-12C02](https://www.aliexpress.com/wholesale?catId=0&SearchText=MSK%2012C02) switches in stock.
@@ -118,21 +90,22 @@ P1.6  |B5    |PIN12 |PIN13 |B6    |P1.11
 * P1.02 - DFU
 * P1.10 - BLUE_LED
 
+## Assembly guide (nRFMicro 0.03)
+
+![](https://i.imgur.com/rv2ljz0.jpg)
+
+Li-Po battery uses RAW and GND pins (check for 4.2V charging voltage after assembly).
+
+Avoid reverse polarity! If controller appears dead, replace 1N5819 or MCP73831, they fry first.
+
+## Testing
+
+Testing firmware for nRFMicro 0.03 (upload this file with USB bootloader):
+
+* [blink.uf2](https://github.com/joric/qmk_firmware/raw/nrf52-jorne/keyboards/jorne_ble/precompiled/blink.uf2) (precompiled binary from [blink.c](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/slave/blink.c) source code)
+
+Connect any LED+ to VCC pin and test all the pins consequently via 1K resistor. LED should blink on all GPIO pins. If it doesn't blink, it's mostly bad soldering on the underside pins (maybe you forgot to pre-tin them), add more solder to the pads on the other side and heat them well to fill the gaps.
+
 ## Video
 
 [![](http://img.youtube.com/vi/hTTLyR1nII0/0.jpg)](https://youtu.be/hTTLyR1nII0)
-
-## Pictures
-
-* https://imgur.com/a/zUSlpPi
-
-## References
-
-* [Adafruit Feather nRF52840 Express module reference hardware and schematics](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/downloads)
-* https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52
-* https://github.com/sekigon-gonnoc/BLE-Micro-Pro (everything in Japanese, but check this out!)
-* https://github.com/adafruit/Adafruit_nRF52_Bootloader
-* [Adafruit Feather nRF52840 Express pinout (read carefully)](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/pinouts)
-* https://github.com/jpconstantineau/BlueMicro_BLE (NRF52-Board firmware)
-* https://github.com/jpconstantineau/NRF52-Board (NRF52-Board hardware)
-* https://redd.it/bby5y4 (Reddit post about nRFMicro)
