@@ -6,6 +6,10 @@
 * Supports wired split keyboards via USB-C, MicroUSB and I2C/Serial TRRS extension cables
 * Supports fully wireless split keyboards over Bluetooth, does not need dedicated receivers
 
+## Disclaimer
+
+There's almost no wiggle room on a double-layer board this size so I had to remap GPIO pins to the closest physical positions. The rest is taken from the [Adafruit Feather schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png) almost verbatim (see [[Alternatives]]), considering E73-2G4M08S1C and MDBT50Q modules have different sets of pins.
+
 ## Assembly guide (nRFMicro 0.03)
 
 ![](https://i.imgur.com/rv2ljz0.jpg)
@@ -117,10 +121,6 @@ P1.6  |B5    |PIN12 |PIN13 |B6    |P1.11
 ## Video
 
 [![](http://img.youtube.com/vi/hTTLyR1nII0/0.jpg)](https://youtu.be/hTTLyR1nII0)
-
-## Disclaimer
-
-There's almost no wiggle room on a double-layer board this size so I had to remap GPIO pins to the closest physical positions. The rest is taken from the [Adafruit Feather schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png) almost verbatim (see [[Alternatives]]), considering E73-2G4M08S1C and MDBT50Q modules have different sets of pins.
 
 ## Pictures
 
