@@ -23,14 +23,6 @@ There are also articles about keyboards more or less supported by this board:
 ## [[HHKB BLE]]
 ## [[Nyquist BLE]]
 
-## nRFMicro Features
-
-* Built in KiCad and fully autorouted with [Freerouting](https://freerouting.org) (shouldn't be a problem to modify)
-* Same size as Pro Micro (18x33mm), has both MicroUSB and Type-C, Li-Po charger and BT 5.0
-* Runs full-featured QMK software ([nrf52 fork](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52)), uses USB Mass Storage for firmware updates
-* Supports wired split keyboards via USB-C, MicroUSB and I2C/Serial TRRS extension cables
-* Supports fully wireless split keyboards over Bluetooth, does not need dedicated receivers
-
 ### Versions
 
 Mind that there are also [minimal](https://github.com/joric/nrfmicro/tree/minimal) and [hhkb-ble](https://github.com/joric/nrfmicro/tree/hhkb-ble) branches that are yet untested.
