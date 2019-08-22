@@ -6,11 +6,15 @@ Mind that nRFMicro revision 0.03 (and HHKB-BLE firmware) lacks power saving mosf
 
 ## Firmware
 
-Wireless HHKB firmware (nRFMicro-compatible alpha version, **does not work yet**):
-* https://github.com/joric/qmk_firmware/tree/nrf52-hhkb/keyboards/hhkb_ble
+### Pro Micro
 
 Wired HHKB firmware (works with regular Pro Micro and pinout described below):
 * https://github.com/joric/qmk_firmware/tree/joric-hhkb-promicro/keyboards/hhkb
+
+### nRFMicro
+
+Wireless HHKB firmware (nRFMicro-compatible alpha version, **does not work yet**):
+* https://github.com/joric/qmk_firmware/tree/nrf52-hhkb/keyboards/hhkb_ble
 
 ### HHKB BLE Status
 
