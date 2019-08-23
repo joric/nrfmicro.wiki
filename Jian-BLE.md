@@ -2,17 +2,23 @@ Jian BLE is in very early alpha stage but it works with nRFMicro and the origina
 
 ## Firmware
 
-Jian-BLE (works with nRFMicro boards, and generally all nRF52840-based boards):
+### Pro Micro
 
-* https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/jian_ble
+Wired Jian (regular QMK and Pro Micro with n-mosfet support and precompiled binaries):
+
+* https://github.com/joric/qmk_firmware/tree/joric-jian/keyboards/jian
+
+### BlueMicro v2.0c
 
 Jian-nRF52832 (works with [Bluemicro V2.0c](https://github.com/jpconstantineau/NRF52-Board) and other nRF52832-based boards):
 
 * https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/jian_nrf52832
 
-Wired Jian (regular QMK and Pro Micro with n-mosfet support and precompiled binaries):
+### nRFMicro
 
-* https://github.com/joric/qmk_firmware/tree/joric-jian/keyboards/jian
+Jian-BLE (works with nRFMicro boards, and generally all nRF52840-based boards):
+
+* https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/jian_ble
 
 ## Uploading
 
