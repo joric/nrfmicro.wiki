@@ -48,6 +48,10 @@ The `echo dfu| plink.exe -serial com26` line is to reset into dfu bootloader, yo
 * OLED screen (merged from https://github.com/sekigon-gonnoc/qmk_firmware/pull/13)
 * Helidox/Corne logo changer script, made in a few minutes ([crkbd_logo_converter.py](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/lib/crkbd_logo_converter.py))
 
+There's also an online Helix font editor, as figures: https://helixfonteditor.netlify.com/
+
+![](https://i.imgur.com/oUk4fyJ.png)
+
 ### TODO
 
 * Underglow (only works on master, Raise + Lower + LRST and then LSMOD for RGB modes)
