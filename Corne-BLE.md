@@ -1,4 +1,10 @@
+## Hardware
+
 Got [Jorne](https://github.com/joric/crkbd/tree/jorne) (Corne with an extra key) PCBs from JLCPCB, assembled wired version, everything seems to work fine. BLE firmware (compatible with original Corne) in progress.
+
+Hardware repository:
+
+* https://github.com/joric/crkbd/tree/jorne
 
 ### Pro Micro
 
