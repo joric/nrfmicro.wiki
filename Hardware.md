@@ -108,7 +108,7 @@ Testing firmware for nRFMicro 0.03 (upload this file with USB bootloader):
 
 Connect any LED+ to VCC pin and test all the pins consequently via 1K resistor. LED should blink on all GPIO pins. If it doesn't blink, it's mostly bad soldering on the underside pins (maybe you forgot to pre-tin them), add more solder to the pads on the other side and heat them well to fill the gaps.
 
-Red LED should blink if battery is not connected or it's not pulled down to the digital pin, it's normal (it's wired directly to the charger).
+Red LED should blink if battery is not connected or the power switch is off, it's normal (it's wired directly to the charger).
 
 ## Video
 
