@@ -18,7 +18,7 @@ You may use portions of the original Jian firmware to transfer Jian layout to th
 
 * https://github.com/joric/qmk_firmware/tree/joric-jian/keyboards/jian
 
-You just need to update the matrix layout to include an extra key.
+You just need to update the matrix layout to include an extra key (ROW3/COL0).
 
 ### nRFMicro
 
