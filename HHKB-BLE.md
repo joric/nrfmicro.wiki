@@ -31,7 +31,9 @@ The only thing left to do is a matrix timing code, everything else should work r
 
 ## HHKB Pro 2 - Pro Micro wiring and JST connector
 
-I am using a [specific pinout](https://geekhack.org/index.php?topic=57008.msg2464033#msg2464033) coined by Hbar from Geekhack (Hbar pinout for short). I've decided to use it because it's tidy and allows soldering JST connector [directly to the side](https://i.imgur.com/IlqgSbM.jpg) of Pro Micro.
+I am using a [specific pinout](https://geekhack.org/index.php?topic=57008.msg2464033#msg2464033) coined by Hbar from Geekhack (Hbar pinout for short). I've decided to use it because it's tidy and allows soldering JST connector directly to the side of Pro Micro.
+
+![](https://i.imgur.com/IlqgSbM.jpg)
 
 JST 13  |Hasu | Hbar | Usage
 :----:|:----:|:--------:|:-------
@@ -63,7 +65,6 @@ See https://github.com/tmk/tmk_keyboard/blob/master/keyboard/hhkb/doc/HHKB.txt
 ## Pictures
 
 ![](https://i.imgur.com/DrgcnEi.jpg)
-![](https://i.imgur.com/IlqgSbM.jpg)
 ![](https://i.imgur.com/IWQ8Uqp.png)
 ![](https://i.imgur.com/Itralrb.png)
 ![](https://i.imgur.com/8zpIblY.jpg)
