@@ -35,6 +35,8 @@ I am using a [specific pinout](https://geekhack.org/index.php?topic=57008.msg246
 
 ![](https://i.imgur.com/IlqgSbM.jpg)
 
+![](https://i.imgur.com/DrgcnEi.jpg)
+
 JST 13  |Hasu | Hbar | Usage
 :----:|:----:|:--------:|:-------
 1     |5V    |5V        |5V
@@ -64,7 +66,6 @@ See https://github.com/tmk/tmk_keyboard/blob/master/keyboard/hhkb/doc/HHKB.txt
 
 ## Pictures
 
-![](https://i.imgur.com/DrgcnEi.jpg)
 ![](https://i.imgur.com/IWQ8Uqp.png)
 ![](https://i.imgur.com/Itralrb.png)
 ![](https://i.imgur.com/8zpIblY.jpg)
