@@ -91,5 +91,5 @@ Red LED should blink if battery is not connected or the power switch is off, it'
 
 ## PnP assembly
 
-Elecrow provides pick and place assembly services, see example here: https://github.com/ai03-2725/Unified-Daughterboard
-I haven't tried it yet, but it could be fun.
+Elecrow provides pick and place PCB assembly services, I haven't tried it yet, but it could be fun. See the example here (fully prepped Elecrow pcba spec in the repo): https://github.com/ai03-2725/Unified-Daughterboard
+
