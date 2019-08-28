@@ -35,7 +35,7 @@ I've commented out the microsecond timer code in [matrix.c](https://github.com/j
 //}
 ```
 
-The only thing left to do is a matrix timing code, everything else should work right away.
+The only thing left to do is a matrix timing code, everything else should work right away. Probably there should be a clock register on Nordic but I'm not entirely sure how to get it.
 
 ### Video
 
