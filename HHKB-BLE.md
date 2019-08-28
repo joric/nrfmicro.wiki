@@ -41,6 +41,7 @@ The timing is so tight I don't really know where to look. It's almost working bu
 
 Related posts:
 
+* https://geekhack.org/index.php?topic=71517.msg2804348#msg2804348 (talk with Hasu)
 * https://devzone.nordicsemi.com/f/nordic-q-a/16766/how-can-get-current-time-in-microsecond-same-as-micros-function-arduino
 * https://devzone.nordicsemi.com/f/nordic-q-a/14982/rtc0-nrf-52-read-counter-value
 * https://devzone.nordicsemi.com/f/nordic-q-a/25856/measuring-elapsed-microseconds-between-12-successive-rising-edges-on-12-gpios-on-nrf52832-dk
@@ -91,7 +92,6 @@ See https://github.com/tmk/tmk_keyboard/blob/master/keyboard/hhkb/doc/HHKB.txt
 ![](https://i.imgur.com/8zpIblY.jpg)
 
 ## References
-* [Geekhack post about HHKB BLE to discuss it with Hasu](https://geekhack.org/index.php?topic=71517.msg2804348#msg2804348)
 * [Teensy HHKB Controller (Write up) (Geekhack)](https://geekhack.org/index.php?topic=57008.msg1292217#msg1292217)
 * [Hardware dvorak HHKB (Deskthority)](https://deskthority.net/viewtopic.php?f=7&t=3415&start=)
 * [Modding the Happy Hacking Keyboard (nathankot.com)](http://nathankot.com/blog/2013/09/05/modding-the-happy-hacking-keyboard/)
