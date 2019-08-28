@@ -20,8 +20,6 @@ I've ported Hasu pin handling code from bitmasks and AVR registers to an arbitra
 
 ### nRFMicro
 
-* Geekhack thread with Hasu: https://geekhack.org/index.php?topic=71517.msg2804348#msg2804348
-
 Wireless HHKB firmware (nRFMicro-compatible alpha version, **in progress**).
 
 * https://github.com/joric/qmk_firmware/tree/nrf52-hhkb/keyboards/hhkb_ble
