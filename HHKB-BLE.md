@@ -37,7 +37,25 @@ I've commented out the microsecond timer code in [matrix.c](https://github.com/j
 
 The only thing left to do is a matrix timing code, everything else should work right away. Probably there should be a clock register on Nordic but I'm not entirely sure how to get it. Might be either `NRF_RTC0->COUNTER` or `nrf_drv_rtc_counter_get`.
 
-The timing is so tight I don't really know where to look. It's almost working but there's a trailing 222 after each key, like you press q and it types q222 (number of 2's depends of how long you're holding a key). It's not bluetooth-related because I'm using wired USB connection for debug, it's just timings (bluetooth works, and behaves the same way). Tried `uint32_t last = NRF_RTC0->COUNTER`, `if (NRF_RTC0->COUNTER > last) matrix[row] = matrix_prev[row];` but it just got worse (`NRF_RTC0->COUNTER` resolution is 32khz so every tick is about 30 us). Running microsecond timer instead of RTC might also be a problem for power saving.
+The timing is so tight I don't really know where to look. It's almost working but there's a trailing 222 after each key, like you press q and it types q222 (number of 2's depends of how long you're holding a key). It's not bluetooth-related because I'm using wired USB connection for debug, it's just timings (bluetooth works, and behaves the same way). Tried `uint32_t last = NRF_RTC0->COUNTER`, `if (NRF_RTC0->COUNTER > last) matrix[row] = matrix_prev[row];` but it just got worse (`NRF_RTC0->COUNTER` resolution is 32khz so every tick is about 30 us). 
+
+The '2' key appears to be COL0/ROW0 but when I try to reset it it just repeats the nearest key (qqq, wwww and so on).
+
+```
+    Pro/Pro2(8x8):
+      COL 0     1       2       3       4       5       6       7
+    ROW ---------------------------------------------------------------
+      0|  2     q       w       s       a       z       x       c
+      1|  3     4       r       e       d       f       v       b
+      2|  5     6       y       t       g       h       n       _NONE_
+      3|  1     Esc     Tab     Control LShift  LAlt    LMeta   Space
+      4|  7     8       u       i       k       j       m       _NONE_
+      5|  \     `       Delete  Return  Fn      RShift  RAlt    RMeta
+      6|  9     0       o       p       ;       l       ,       _NONE_
+      7|  -     +       ]       [       '       /       .       _NONE_
+```
+
+Running microsecond timer instead of RTC might also be a problem for power saving.
 
 Related posts:
 
