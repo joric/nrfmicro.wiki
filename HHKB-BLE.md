@@ -35,7 +35,7 @@ I've commented out the microsecond timer code in [matrix.c](https://github.com/j
 //}
 ```
 
-The only thing left to do is a matrix timing code, everything else should work right away. Probably there should be a clock register on Nordic but I'm not entirely sure how to get it.
+The only thing left to do is a matrix timing code, everything else should work right away. Probably there should be a clock register on Nordic but I'm not entirely sure how to get it. Might be either `NRF_RTC0->COUNTER` or `nrf_drv_rtc_counter_get` (e.g. see [this](https://devzone.nordicsemi.com/f/nordic-q-a/14982/rtc0-nrf-52-read-counter-value) post).
 
 ### Video
 
