@@ -35,9 +35,14 @@ I've commented out the microsecond timer code in [matrix.c](https://github.com/j
 //}
 ```
 
-The only thing left to do is a matrix timing code, everything else should work right away. Probably there should be a clock register on Nordic but I'm not entirely sure how to get it. Might be either `NRF_RTC0->COUNTER` or `nrf_drv_rtc_counter_get` (e.g. see [this](https://devzone.nordicsemi.com/f/nordic-q-a/14982/rtc0-nrf-52-read-counter-value) post).
+The only thing left to do is a matrix timing code, everything else should work right away. Probably there should be a clock register on Nordic but I'm not entirely sure how to get it. Might be either `NRF_RTC0->COUNTER` or `nrf_drv_rtc_counter_get`.
 
-The timing is so tight I don't really know where to look. It's almost working but there's a trailing 222 after each key, like you press q and it types q222 (number of 2's depends of how long you're holding a key). It's not bluetooth-related because I'm using wired USB connection for debug, it's just timings (bluetooth works, and behaves the same way). Tried `uint32_t last = NRF_RTC0->COUNTER`, `if (NRF_RTC0->COUNTER > last) matrix[row] = matrix_prev[row];` but it just got worse (`NRF_RTC0->COUNTER` resolution is 32khz so every tick is about 30 us).
+The timing is so tight I don't really know where to look. It's almost working but there's a trailing 222 after each key, like you press q and it types q222 (number of 2's depends of how long you're holding a key). It's not bluetooth-related because I'm using wired USB connection for debug, it's just timings (bluetooth works, and behaves the same way). Tried `uint32_t last = NRF_RTC0->COUNTER`, `if (NRF_RTC0->COUNTER > last) matrix[row] = matrix_prev[row];` but it just got worse (`NRF_RTC0->COUNTER` resolution is 32khz so every tick is about 30 us). Running microsecond timer instead of RTC might also be a problem for power saving.
+
+Related posts:
+
+* https://devzone.nordicsemi.com/f/nordic-q-a/16766/how-can-get-current-time-in-microsecond-same-as-micros-function-arduino
+* https://devzone.nordicsemi.com/f/nordic-q-a/14982/rtc0-nrf-52-read-counter-value
 
 ### Video
 
