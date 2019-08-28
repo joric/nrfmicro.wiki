@@ -8,30 +8,40 @@ Mind that nRFMicro revision 0.03 (and HHKB-BLE firmware) lacks power saving mosf
 
 ### Pro Micro
 
-Wired HHKB firmware (works with regular Pro Micro and pinout described below):
-* https://github.com/joric/qmk_firmware/tree/joric-hhkb-promicro/keyboards/hhkb
+Pro Micro version works just great.
 
-Precompiled firmware:
-
-* [hhkb_default.hex](https://raw.githubusercontent.com/joric/qmk_firmware/joric-hhkb-promicro/keyboards/hhkb/precompiled/hhkb_default.hex)
-
-### nRFMicro
-
-Wireless HHKB firmware (nRFMicro-compatible alpha version, **does not work yet**):
-* https://github.com/joric/qmk_firmware/tree/nrf52-hhkb/keyboards/hhkb_ble
-
-### HHKB BLE Status
+* https://github.com/joric/qmk_firmware/tree/joric-hhkb-promicro/keyboards/hhkb (repository)
 
 I've ported Hasu pin handling code from bitmasks and AVR registers to an arbitrary pinout ([Hbar](https://geekhack.org/index.php?topic=57008.msg2464033#msg2464033)):
 
-* `#define HHKB_PINS_HBAR { B2, B3, D7, B1, C6, F7, D4, F6, F5 }` (see [hhkb_avr.h](https://github.com/joric/qmk_firmware/blob/joric-hhkb-promicro/keyboards/hhkb/hhkb_avr.h#L32))
+`#define HHKB_PINS_HBAR { B2, B3, D7, B1, C6, F7, D4, F6, F5 }` (see [hhkb_avr.h](https://github.com/joric/qmk_firmware/blob/joric-hhkb-promicro/keyboards/hhkb/hhkb_avr.h#L32))
 
-Pro Micro version works. BLE version still needs TIMER_RAW to be ported to nRF5x (the latter file):
+* [hhkb_default.hex](https://raw.githubusercontent.com/joric/qmk_firmware/joric-hhkb-promicro/keyboards/hhkb/precompiled/hhkb_default.hex) (precompiled firmware)
 
-* https://github.com/joric/qmk_firmware/blob/joric-hhkb-promicro/keyboards/hhkb/matrix.c
-* https://github.com/joric/qmk_firmware/blob/nrf52-hhkb/keyboards/hhkb_ble/rev1/matrix.c
+### nRFMicro
+
+Wireless HHKB firmware (nRFMicro-compatible alpha version, **in progress**):
+
+* https://github.com/joric/qmk_firmware/tree/nrf52-hhkb/keyboards/hhkb_ble
+
+Uses the same Hbar pinout. BLE version still needs TIMER_RAW to be ported to nRF5x (the latter file):
+
+I've commented out the timer fixing code in [matrix.c](https://github.com/joric/qmk_firmware/blob/nrf52-hhkb/keyboards/hhkb_ble/rev1/matrix.c#L148) and it (almost) works, see the video below.
+
+```
+// needs microsecond timer here! // joric
+//if (TIMER_DIFF_RAW(TIMER_RAW, last) > 20/(1000000/TIMER_RAW_FREQ)) {
+//    matrix[row] = matrix_prev[row];
+//}
+```
 
 The only thing left to do is a matrix timing code, everything else should work right away.
+
+PLEASE somebody implement the microsecond timer, I'm a little busy. Layout works but key 222 appears stuck.
+
+### Video
+
+[![](http://img.youtube.com/vi/mvXOPrpNdA0/0.jpg)](https://youtu.be/mvXOPrpNdA0)
 
 ## HHKB Pro 2 - Pro Micro wiring and JST connector
 
