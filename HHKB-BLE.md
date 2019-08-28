@@ -28,6 +28,11 @@ Uses the same Hbar pinout. BLE version still needs TIMER_RAW to be ported to nRF
 
 I've commented out the microsecond timer code in [matrix.c](https://github.com/joric/qmk_firmware/blob/nrf52-hhkb/keyboards/hhkb_ble/rev1/matrix.c#L148) and it (almost) works (there are series of trailing 22222 after each key), see the video below.
 
+### Video
+
+[![](http://img.youtube.com/vi/mvXOPrpNdA0/0.jpg)](https://youtu.be/mvXOPrpNdA0)
+
+
 ```cpp
 // needs microsecond timer here! // joric
 //if (TIMER_DIFF_RAW(TIMER_RAW, last) > 20/(1000000/TIMER_RAW_FREQ)) {
@@ -63,10 +68,6 @@ Related posts:
 * https://devzone.nordicsemi.com/f/nordic-q-a/16766/how-can-get-current-time-in-microsecond-same-as-micros-function-arduino
 * https://devzone.nordicsemi.com/f/nordic-q-a/14982/rtc0-nrf-52-read-counter-value
 * https://devzone.nordicsemi.com/f/nordic-q-a/25856/measuring-elapsed-microseconds-between-12-successive-rising-edges-on-12-gpios-on-nrf52832-dk
-
-### Video
-
-[![](http://img.youtube.com/vi/mvXOPrpNdA0/0.jpg)](https://youtu.be/mvXOPrpNdA0)
 
 ## HHKB Pro 2 - Pro Micro wiring and JST connector
 
