@@ -84,6 +84,7 @@ You have to flash Master and Slave firmwares separately, there's no unified firm
 
 ## References
 
+* https://github.com/AndruPol/nrf52832-recover/issues/1 nRF52 unlocking
 * https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/jian_ble
 * https://github.com/adafruit/Adafruit_nRF52_Bootloader
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52 (nRF5x QMK platform)
