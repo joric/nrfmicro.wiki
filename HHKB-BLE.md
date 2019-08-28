@@ -37,7 +37,7 @@ I've commented out the microsecond timer code in [matrix.c](https://github.com/j
 
 The only thing left to do is a matrix timing code, everything else should work right away. Probably there should be a clock register on Nordic but I'm not entirely sure how to get it. Might be either `NRF_RTC0->COUNTER` or `nrf_drv_rtc_counter_get` (e.g. see [this](https://devzone.nordicsemi.com/f/nordic-q-a/14982/rtc0-nrf-52-read-counter-value) post).
 
-The timing is so tight I don't really know where to look. It's almost working but there's a trailing 222 after each key, like you press q and it types q222. It's not bluetooth related because I'm using wired usb connection for now, it's timings. Tried last = NRF_RTC0->COUNTER, if (NRF_RTC0->COUNTER > last) matrix[row] = matrix_prev[row] but it just got worse (NRF_RTC0->COUNTER resolution is 32khz so every tick is about 30 us).
+The timing is so tight I don't really know where to look. It's almost working but there's a trailing 222 after each key, like you press q and it types q222. It's not bluetooth related because I'm using wired usb connection for now, it's timings. Tried `uint32_t last = NRF_RTC0->COUNTER`, `if (NRF_RTC0->COUNTER > last) matrix[row] = matrix_prev[row];` but it just got worse (`NRF_RTC0->COUNTER` resolution is 32khz so every tick is about 30 us).
 
 ### Video
 
