@@ -22,7 +22,7 @@ I've ported Hasu pin handling code from bitmasks and AVR registers to an arbitra
 
 Wireless HHKB firmware (nRFMicro-compatible alpha version, **in progress**).
 
-* https://github.com/joric/qmk_firmware/tree/nrf52-hhkb/keyboards/hhkb_ble
+* https://github.com/joric/qmk_firmware/tree/nrf52-hhkb/keyboards/hhkb_ble (repository)
 
 Uses the same Hbar pinout. BLE version still needs TIMER_RAW to be ported to nRF5x.
 
