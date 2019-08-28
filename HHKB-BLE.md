@@ -20,7 +20,9 @@ I've ported Hasu pin handling code from bitmasks and AVR registers to an arbitra
 
 ### nRFMicro
 
-Wireless HHKB firmware (nRFMicro-compatible alpha version, **in progress**):
+* Geekhack thread with Hasu: https://geekhack.org/index.php?topic=71517.msg2804348#msg2804348
+
+Wireless HHKB firmware (nRFMicro-compatible alpha version, **in progress**).
 
 * https://github.com/joric/qmk_firmware/tree/nrf52-hhkb/keyboards/hhkb_ble
 
@@ -35,9 +37,7 @@ I've commented out the timer fixing code in [matrix.c](https://github.com/joric/
 //}
 ```
 
-The only thing left to do is a matrix timing code, everything else should work right away.
-
-PLEASE somebody implement the microsecond timer, I'm a little busy. Layout works but key 222 appears stuck.
+The only thing left to do is a matrix timing code and microsecond timer, everything else should work right away.
 
 ### Video
 
