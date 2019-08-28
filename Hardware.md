@@ -88,3 +88,8 @@ Red LED should blink if battery is not connected or the power switch is off, it'
 ## Video
 
 [![](http://img.youtube.com/vi/hTTLyR1nII0/0.jpg)](https://youtu.be/hTTLyR1nII0)
+
+## PnP assembly
+
+Elecrow provides pick and place assembly services, see example here: https://github.com/ai03-2725/Unified-Daughterboard
+I haven't tried it yet, but it could be fun.
