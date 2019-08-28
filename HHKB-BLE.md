@@ -28,7 +28,7 @@ Uses the same Hbar pinout. BLE version still needs TIMER_RAW to be ported to nRF
 
 I've commented out the microsecond timer code in [matrix.c](https://github.com/joric/qmk_firmware/blob/nrf52-hhkb/keyboards/hhkb_ble/rev1/matrix.c#L148) and it (almost) works, see the video below.
 
-```
+```cpp
 // needs microsecond timer here! // joric
 //if (TIMER_DIFF_RAW(TIMER_RAW, last) > 20/(1000000/TIMER_RAW_FREQ)) {
 //    matrix[row] = matrix_prev[row];
