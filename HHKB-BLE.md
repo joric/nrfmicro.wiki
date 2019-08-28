@@ -8,7 +8,7 @@ Mind that nRFMicro revision 0.03 (and HHKB-BLE firmware) lacks power saving mosf
 
 ### Pro Micro
 
-Pro Micro version works just great.
+Regular Pro Micro wired version works just great.
 
 * https://github.com/joric/qmk_firmware/tree/joric-hhkb-promicro/keyboards/hhkb (repository)
 
