@@ -26,6 +26,8 @@ Wireless HHKB firmware (nRFMicro-compatible alpha version, **in progress**).
 
 Uses the same Hbar pinout. BLE version still needs TIMER_RAW to be ported to nRF5x.
 
+* [flash.uf2](https://github.com/joric/qmk_firmware/raw/nrf52-hhkb/keyboards/hhkb_ble/precompiled/flash.uf2) (precompiled firmware)
+
 I've commented out the microsecond timer code in [matrix.c](https://github.com/joric/qmk_firmware/blob/nrf52-hhkb/keyboards/hhkb_ble/rev1/matrix.c#L148) and it (almost) works (there are series of trailing 22222 after each key), see the video below.
 
 ### Video
