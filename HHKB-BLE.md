@@ -43,9 +43,15 @@ And it (almost) works, but there are series of trailing 22222 after each key, e.
 
 [![](http://img.youtube.com/vi/mvXOPrpNdA0/0.jpg)](https://youtu.be/mvXOPrpNdA0)
 
-The only thing left to do is a matrix timing code, everything else should work right away. Probably there should be a clock register on Nordic but I'm not entirely sure how to get it. Might be either `NRF_RTC0->COUNTER` or `nrf_drv_rtc_counter_get`.
+It's not bluetooth-related because I'm using wired USB connection for debug, it's just timings (bluetooth works, and behaves the same way). Tried this:
 
-It's not bluetooth-related because I'm using wired USB connection for debug, it's just timings (bluetooth works, and behaves the same way). Tried `uint32_t last = NRF_RTC0->COUNTER`, `if (NRF_RTC0->COUNTER > last) matrix[row] = matrix_prev[row];` but it just got worse (`NRF_RTC0->COUNTER` resolution is 32khz so every tick is about 30 us). 
+```
+uint32_t last = NRF_RTC0->COUNTER; // or nrf_drv_rtc_counter_get()
+if (NRF_RTC0->COUNTER > last) { // RTC timer resolution is about 30us (32768 ticks a second)
+    matrix[row] = matrix_prev[row];
+}
+```
+But it just got worse. Running microsecond timer instead of RTC might also be a problem for power saving. I think I don't really need a microsecrond timer, 20us per key is just 60*20=1200us=1.2ms for the whole matrix, I can scan it in a critical section so there will be no interrupts. It still doesn't work though, probably buggy nrf52 code but I can't locate the issue.
 
 The '2' key appears to be COL0/ROW0 but when I try to reset it it just repeats the nearest key (qqq, wwww and so on).
 
@@ -62,9 +68,6 @@ The '2' key appears to be COL0/ROW0 but when I try to reset it it just repeats t
       6|  9     0       o       p       ;       l       ,       _NONE_
       7|  -     +       ]       [       '       /       .       _NONE_
 ```
-
-Running microsecond timer instead of RTC might also be a problem for power saving. I think I don't really need a microsecrond timer, 20us per key is just 60*20=1200us=1.2ms for the whole matrix, I can scan it in a critical section
-so there will be no interrupts. It still doesn't work though, probably buggy nrf52 code but I can't locate the issue.
 
 ### Related posts
 
