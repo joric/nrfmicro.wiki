@@ -31,7 +31,7 @@ Uses the same Hbar pinout. BLE version still needs TIMER_RAW to be ported to nRF
 I've commented out the microsecond timer code in [matrix.c](https://github.com/joric/qmk_firmware/blob/nrf52-hhkb/keyboards/hhkb_ble/rev1/matrix.c#L148):
 
 ```cpp
-// needs microsecond timer here! // joric
+// needs 20us timer here! // joric
 //if (TIMER_DIFF_RAW(TIMER_RAW, last) > 20/(1000000/TIMER_RAW_FREQ)) {
 //    matrix[row] = matrix_prev[row];
 //}
@@ -47,6 +47,7 @@ It's not bluetooth-related because I'm using wired USB connection for debug, it'
 
 ```
 uint32_t last = NRF_RTC0->COUNTER; // or nrf_drv_rtc_counter_get()
+// ... key reading code ...
 if (NRF_RTC0->COUNTER > last) { // RTC timer resolution is about 30us (32kHz)
     matrix[row] = matrix_prev[row];
 }
