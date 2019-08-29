@@ -47,7 +47,7 @@ It's not bluetooth-related because I'm using wired USB connection for debug, it'
 
 ```
 uint32_t last = NRF_RTC0->COUNTER; // or nrf_drv_rtc_counter_get()
-if (NRF_RTC0->COUNTER > last) { // RTC timer resolution is about 30us (32768 ticks a second)
+if (NRF_RTC0->COUNTER > last) { // RTC timer resolution is about 30us (32kHz)
     matrix[row] = matrix_prev[row];
 }
 ```
