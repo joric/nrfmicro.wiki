@@ -28,12 +28,7 @@ Uses the same Hbar pinout. BLE version still needs TIMER_RAW to be ported to nRF
 
 * [flash.uf2](https://github.com/joric/qmk_firmware/raw/nrf52-hhkb/keyboards/hhkb_ble/precompiled/flash.uf2) (precompiled firmware)
 
-I've commented out the microsecond timer code in [matrix.c](https://github.com/joric/qmk_firmware/blob/nrf52-hhkb/keyboards/hhkb_ble/rev1/matrix.c#L148) and it (almost) works (there are series of trailing 22222 after each key, e.g. when I type qwerty I get something like q222w222e22r2222t222y222222), see the video below.
-
-### Video
-
-[![](http://img.youtube.com/vi/mvXOPrpNdA0/0.jpg)](https://youtu.be/mvXOPrpNdA0)
-
+I've commented out the microsecond timer code in [matrix.c](https://github.com/joric/qmk_firmware/blob/nrf52-hhkb/keyboards/hhkb_ble/rev1/matrix.c#L148):
 
 ```cpp
 // needs microsecond timer here! // joric
@@ -41,6 +36,12 @@ I've commented out the microsecond timer code in [matrix.c](https://github.com/j
 //    matrix[row] = matrix_prev[row];
 //}
 ```
+
+And it (almost) works, but there are series of trailing 22222 after each key, e.g. when I type qwerty I get something like q222w222e22r2222t222y222222), see the video below.
+
+### Video
+
+[![](http://img.youtube.com/vi/mvXOPrpNdA0/0.jpg)](https://youtu.be/mvXOPrpNdA0)
 
 The only thing left to do is a matrix timing code, everything else should work right away. Probably there should be a clock register on Nordic but I'm not entirely sure how to get it. Might be either `NRF_RTC0->COUNTER` or `nrf_drv_rtc_counter_get`.
 
