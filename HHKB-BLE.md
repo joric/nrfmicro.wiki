@@ -66,7 +66,7 @@ Running microsecond timer instead of RTC might also be a problem for power savin
 
 Related posts:
 
-* https://geekhack.org/index.php?topic=12047.600 (Hasu!)
+* https://geekhack.org/index.php?topic=12047.msg2804819#msg2804819 (Hasu!)
 * https://devzone.nordicsemi.com/f/nordic-q-a/16766/how-can-get-current-time-in-microsecond-same-as-micros-function-arduino
 * https://devzone.nordicsemi.com/f/nordic-q-a/14982/rtc0-nrf-52-read-counter-value
 * https://devzone.nordicsemi.com/f/nordic-q-a/25856/measuring-elapsed-microseconds-between-12-successive-rising-edges-on-12-gpios-on-nrf52832-dk
