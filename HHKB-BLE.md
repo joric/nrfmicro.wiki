@@ -62,7 +62,8 @@ The '2' key appears to be COL0/ROW0 but when I try to reset it it just repeats t
       7|  -     +       ]       [       '       /       .       _NONE_
 ```
 
-Running microsecond timer instead of RTC might also be a problem for power saving.
+Running microsecond timer instead of RTC might also be a problem for power saving. I think I don't really need a microsecrond timer, 20us per key is just 60*20=1200us=1.2ms for the whole matrix, I can scan it in a critical section
+so there will be no interrupts. It still doesn't work though, probably buggy nrf52 code but I can't locate the issue.
 
 Related posts:
 
