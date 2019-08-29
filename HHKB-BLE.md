@@ -65,9 +65,12 @@ The '2' key appears to be COL0/ROW0 but when I try to reset it it just repeats t
 Running microsecond timer instead of RTC might also be a problem for power saving. I think I don't really need a microsecrond timer, 20us per key is just 60*20=1200us=1.2ms for the whole matrix, I can scan it in a critical section
 so there will be no interrupts. It still doesn't work though, probably buggy nrf52 code but I can't locate the issue.
 
-Related posts:
+### Related posts
 
+#### Geekhack
 * https://geekhack.org/index.php?topic=12047.msg2804819#msg2804819 (Hasu!)
+
+#### Microsecond timer
 * https://devzone.nordicsemi.com/f/nordic-q-a/16766/how-can-get-current-time-in-microsecond-same-as-micros-function-arduino
 * https://devzone.nordicsemi.com/f/nordic-q-a/14982/rtc0-nrf-52-read-counter-value
 * https://devzone.nordicsemi.com/f/nordic-q-a/25856/measuring-elapsed-microseconds-between-12-successive-rising-edges-on-12-gpios-on-nrf52832-dk
