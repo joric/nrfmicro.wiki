@@ -45,7 +45,7 @@ And it (almost) works, but there are series of trailing 22222 after each key, e.
 
 The only thing left to do is a matrix timing code, everything else should work right away. Probably there should be a clock register on Nordic but I'm not entirely sure how to get it. Might be either `NRF_RTC0->COUNTER` or `nrf_drv_rtc_counter_get`.
 
-The timing is so tight I don't really know where to look. It's almost working but there's a trailing 222 after each key, like you press q and it types q222 (number of 2's depends of how long you're holding a key). It's not bluetooth-related because I'm using wired USB connection for debug, it's just timings (bluetooth works, and behaves the same way). Tried `uint32_t last = NRF_RTC0->COUNTER`, `if (NRF_RTC0->COUNTER > last) matrix[row] = matrix_prev[row];` but it just got worse (`NRF_RTC0->COUNTER` resolution is 32khz so every tick is about 30 us). 
+It's not bluetooth-related because I'm using wired USB connection for debug, it's just timings (bluetooth works, and behaves the same way). Tried `uint32_t last = NRF_RTC0->COUNTER`, `if (NRF_RTC0->COUNTER > last) matrix[row] = matrix_prev[row];` but it just got worse (`NRF_RTC0->COUNTER` resolution is 32khz so every tick is about 30 us). 
 
 The '2' key appears to be COL0/ROW0 but when I try to reset it it just repeats the nearest key (qqq, wwww and so on).
 
