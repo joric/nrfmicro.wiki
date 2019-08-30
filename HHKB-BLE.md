@@ -26,7 +26,7 @@ Wireless HHKB firmware (nRFMicro-compatible alpha version, **in progress**).
 
 Note that matrix_scan_impl is declared as a weak symbol, so it can be overriden in your implementation without editing the global makefile.
 
-I've commented out the microsecond timer code in [matrix.c](https://github.com/joric/qmk_firmware/blob/nrf52-hhkb/keyboards/hhkb_ble/rev1/matrix.c#L148):
+The rest is copied from AVR version almost verbatim. I've commented out the microsecond timer code in [matrix.c](https://github.com/joric/qmk_firmware/blob/nrf52-hhkb/keyboards/hhkb_ble/rev1/matrix.c#L148):
 
 ```cpp
 // needs 20us timer here! // joric
