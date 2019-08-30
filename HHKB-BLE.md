@@ -48,7 +48,7 @@ if (NRF_RTC0->COUNTER > last) { // RTC timer resolution is about 30us (32kHz)
     matrix[row] = matrix_prev[row];
 }
 ```
-But it just got worse. Running microsecond timer instead of RTC might also be a problem for power saving. I think I don't really need a microsecrond timer, 20us per key is just 60*20=1200us=1.2ms for the whole matrix, I can scan it in a critical section so there will be no interrupts. It still doesn't work though, probably nrf52 fork-specific but I can't locate the issue. Note that matrix_scan_impl is declared as a weak symbol, so it can be overriden in your implementation.
+But it just got worse. Running microsecond timer instead of RTC might also be a problem for power saving. I think I don't really need a microsecrond timer, 20us per key is just 60*20=1200us=1.2ms for the whole matrix, I can scan it in a critical section so there will be no interrupts. It still doesn't work though, probably nrf52 fork-specific but I can't locate the issue.
 
 The '2' key appears to be COL0/ROW0 but when I try to reset it it just repeats the nearest key (qqq, wwww and so on).
 
@@ -65,6 +65,8 @@ The '2' key appears to be COL0/ROW0 but when I try to reset it it just repeats t
       6|  9     0       o       p       ;       l       ,       _NONE_
       7|  -     +       ]       [       '       /       .       _NONE_
 ```
+
+Note that matrix_scan_impl is declared as a weak symbol, so it can be overriden in your implementation without editing the global makefile.
 
 ### Related posts
 
