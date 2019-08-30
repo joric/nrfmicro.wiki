@@ -24,6 +24,8 @@ Wireless HHKB firmware (nRFMicro-compatible alpha version, **in progress**).
 * https://github.com/joric/qmk_firmware/tree/nrf52-hhkb/keyboards/hhkb_ble (repository)
 * [flash.uf2](https://github.com/joric/qmk_firmware/raw/nrf52-hhkb/keyboards/hhkb_ble/precompiled/flash.uf2) (precompiled firmware)
 
+Note that matrix_scan_impl is declared as a weak symbol, so it can be overriden in your implementation without editing the global makefile.
+
 I've commented out the microsecond timer code in [matrix.c](https://github.com/joric/qmk_firmware/blob/nrf52-hhkb/keyboards/hhkb_ble/rev1/matrix.c#L148):
 
 ```cpp
@@ -65,8 +67,6 @@ The '2' key appears to be COL0/ROW0 but when I try to reset it it just repeats t
       6|  9     0       o       p       ;       l       ,       _NONE_
       7|  -     +       ]       [       '       /       .       _NONE_
 ```
-
-Note that matrix_scan_impl is declared as a weak symbol, so it can be overriden in your implementation without editing the global makefile.
 
 ### Related posts
 
