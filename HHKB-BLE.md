@@ -70,6 +70,8 @@ The '2' key appears to be COL0/ROW0 but when I try to reset it it just repeats t
       7|  -     +       ]       [       '       /       .       _NONE_
 ```
 
+Also it appears there were need to use CUSTOM_CUSTOM_MATRIX, because matrix_scan_impl is decleared as a weak symbol, so you can override it.
+
 ### Related posts
 
 #### Geekhack
