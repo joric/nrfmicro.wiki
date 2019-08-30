@@ -24,8 +24,6 @@ Wireless HHKB firmware (nRFMicro-compatible alpha version, **in progress**).
 * https://github.com/joric/qmk_firmware/tree/nrf52-hhkb/keyboards/hhkb_ble (repository)
 * [flash.uf2](https://github.com/joric/qmk_firmware/raw/nrf52-hhkb/keyboards/hhkb_ble/precompiled/flash.uf2) (precompiled firmware)
 
-Uses the same Hbar pinout. BLE version still needs TIMER_RAW to be ported to nRF5x.
-
 I've commented out the microsecond timer code in [matrix.c](https://github.com/joric/qmk_firmware/blob/nrf52-hhkb/keyboards/hhkb_ble/rev1/matrix.c#L148):
 
 ```cpp
@@ -35,7 +33,7 @@ I've commented out the microsecond timer code in [matrix.c](https://github.com/j
 //}
 ```
 
-And it (almost) works, but there are series of trailing 22222 after each key, e.g. when I type qwerty I get something like q222w222e22r2222t222y222222), see the video below.
+It (almost) works, but there are series of trailing 22222 after each key, e.g. when I type qwerty I get something like q222w222e22r2222t222y222222), see the video below.
 
 ### Video
 
