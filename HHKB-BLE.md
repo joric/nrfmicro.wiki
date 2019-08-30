@@ -11,22 +11,20 @@ Mind that nRFMicro revision 0.03 (and HHKB-BLE firmware) lacks power saving mosf
 Regular Pro Micro wired version works just great.
 
 * https://github.com/joric/qmk_firmware/tree/joric-hhkb-promicro/keyboards/hhkb (repository)
+* [hhkb_default.hex](https://raw.githubusercontent.com/joric/qmk_firmware/joric-hhkb-promicro/keyboards/hhkb/precompiled/hhkb_default.hex) (precompiled firmware)
 
 I've ported Hasu pin handling code from bitmasks and AVR registers to an arbitrary pinout ([Hbar](https://geekhack.org/index.php?topic=57008.msg2464033#msg2464033)):
 
 `#define HHKB_PINS_HBAR { B2, B3, D7, B1, C6, F7, D4, F6, F5 }` (see [hhkb_avr.h](https://github.com/joric/qmk_firmware/blob/joric-hhkb-promicro/keyboards/hhkb/hhkb_avr.h#L32))
-
-* [hhkb_default.hex](https://raw.githubusercontent.com/joric/qmk_firmware/joric-hhkb-promicro/keyboards/hhkb/precompiled/hhkb_default.hex) (precompiled firmware)
 
 ### nRFMicro
 
 Wireless HHKB firmware (nRFMicro-compatible alpha version, **in progress**).
 
 * https://github.com/joric/qmk_firmware/tree/nrf52-hhkb/keyboards/hhkb_ble (repository)
+* [flash.uf2](https://github.com/joric/qmk_firmware/raw/nrf52-hhkb/keyboards/hhkb_ble/precompiled/flash.uf2) (precompiled firmware)
 
 Uses the same Hbar pinout. BLE version still needs TIMER_RAW to be ported to nRF5x.
-
-* [flash.uf2](https://github.com/joric/qmk_firmware/raw/nrf52-hhkb/keyboards/hhkb_ble/precompiled/flash.uf2) (precompiled firmware)
 
 I've commented out the microsecond timer code in [matrix.c](https://github.com/joric/qmk_firmware/blob/nrf52-hhkb/keyboards/hhkb_ble/rev1/matrix.c#L148):
 
