@@ -1,3 +1,8 @@
+## Future plans
+
+* Use [Type-C midmount](https://www.digikey.sg/-/media/Images/Article%20Library/TechZone%20Articles/2018/December/USB%20Type-C%20USB%20PD%20USB%2031%20Gen%202%20New%20Standards/article-2018december-usb-type-c-fig2.jpg) for the next generation, e.g. from here: [$1.15 for 10 pcs](https://www.aliexpress.com/item/32998900371.html). USB-C is way taller than the BT module even with the shield on (BT module without the shield is just about 1mm tall).
+
+## Build log
 * 2019-07-11 - soldered 2 more boards ([pic](https://i.imgur.com/tvgS765.jpg)), added testing guide to the [[Hardware]] section.
 * 2019-07-08 - Built Jorne keyboard ([Video](https://youtu.be/MHdYclGr3EE)).
 * 2019-05-20 - PCB 0.03 built and tested, everything works fine. [Video](https://youtu.be/ivS6rnsvafo).
