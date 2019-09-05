@@ -5,7 +5,7 @@ HHKB-BLE firmware is still in progress. The work is based on the discovery by [/
 Related links:
 
 * https://github.com/yangdigi/tmk_keyboard/tree/master/keyboard/hhkb_ble (yangdigi's fork)
-* https://geekhack.org/index.php?topic=12047.msg2804819#msg2804819 (geekhack thread about this software)
+* https://geekhack.org/index.php?topic=12047.msg2804819#msg2804819 (the "2" problem)
 * https://discord.gg/mxwVZM (SELF MADE KEYBOARDS IN JAPAN server, where @_gonnok lives)
 
 Mind that nRFMicro revision 0.03 (and HHKB-BLE firmware) lacks power saving mosfet (see [hhkb-ble](https://github.com/joric/nrfmicro/tree/hhkb-ble) branch). You can solder your own mosfet to the GND line for now (see [Hasu Alt controller](https://github.com/tmk/HHKB_controller) schematic, it uses pin D4 and N-mosfet to disconnect external GND). Current firmware does not use it.
