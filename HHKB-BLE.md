@@ -5,10 +5,9 @@ HHKB-BLE firmware is still in progress. The work is based on the discovery by [/
 ### Related links
 
 * [HHKB BLE/USB Mod. No big ass. Nice look as original](https://www.reddit.com/r/MechanicalKeyboards/comments/be71vx/hhkb_bleusb_mod_no_big_ass_nice_look_as_original/) (Reddit)
-* [HHKB BLE MOD (Bluetooth 4.0 - YANG Module from KBDFAN)]
+* [HHKB BLE MOD (Bluetooth 4.0 - YANG Module from KBDFAN)](https://www.reddit.com/r/MechanicalKeyboards/comments/ct7h0w/hhkb_ble_mod_bluetooth_40_yang_module_from_kbdfan/) (Reddit)
 * https://github.com/yangdigi/tmk_keyboard/tree/master/keyboard/hhkb_ble
 * https://github.com/yangdigi/tmk_keyboard/tree/master/tmk_core/protocol/ble51
-(https://www.reddit.com/r/MechanicalKeyboards/comments/ct7h0w/hhkb_ble_mod_bluetooth_40_yang_module_from_kbdfan/) (Reddit)
 * https://geekhack.org/index.php?topic=12047.msg2804819#msg2804819 (the "2" problem)
 * https://discord.gg/mxwVZM (SELF MADE KEYBOARDS IN JAPAN server, where @_gonnok lives)
 
