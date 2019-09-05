@@ -2,6 +2,12 @@
 
 HHKB-BLE firmware is still in progress. The work is based on the discovery by [/u/yangdigi](https://www.reddit.com/user/yangdigi) ([geekhack](https://geekhack.org/index.php?action=profile;u=52578)) ("[I found it could work with 3.3v while the working current 18ma](https://geekhack.org/index.php?topic=100285.0)"). HHKB JP still needs a capacitor to handle [inrush current](https://en.wikipedia.org/wiki/Inrush_current). Apparently, no 5V step-up regulators (boost converters) needed.
 
+Related links:
+
+* https://github.com/yangdigi/tmk_keyboard/tree/master/keyboard/hhkb_ble (yangdigi's fork)
+* https://geekhack.org/index.php?topic=12047.msg2804819#msg2804819 (geekhack thread about this software)
+* https://discord.gg/mxwVZM (SELF MADE KEYBOARDS IN JAPAN server, where @_gonnok lives)
+
 Mind that nRFMicro revision 0.03 (and HHKB-BLE firmware) lacks power saving mosfet (see [hhkb-ble](https://github.com/joric/nrfmicro/tree/hhkb-ble) branch). You can solder your own mosfet to the GND line for now (see [Hasu Alt controller](https://github.com/tmk/HHKB_controller) schematic, it uses pin D4 and N-mosfet to disconnect external GND). Current firmware does not use it.
 
 ## Firmware
@@ -69,13 +75,6 @@ The '2' key appears to be COL0/ROW0 but when I try to reset it it just repeats t
 ```
 
 ### Related links
-
-#### Geekhack
-* https://geekhack.org/index.php?topic=12047.msg2804819#msg2804819 (Hasu!)
-
-#### Discord
-
-* https://discord.gg/mxwVZM "SELF MADE KEYBOARDS IN JAPAN" server (Sekigon!)
 
 #### Microsecond timer
 * https://devzone.nordicsemi.com/f/nordic-q-a/16766/how-can-get-current-time-in-microsecond-same-as-micros-function-arduino
