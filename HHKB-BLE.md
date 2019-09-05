@@ -6,6 +6,9 @@ HHKB-BLE firmware is still in progress. The work is based on the discovery by [/
 * https://github.com/yangdigi/tmk_keyboard/tree/master/tmk_core/protocol/ble51
 * [HHKB BLE/USB Mod. No big ass. Nice look as original](https://www.reddit.com/r/MechanicalKeyboards/comments/be71vx/hhkb_bleusb_mod_no_big_ass_nice_look_as_original/) (Reddit)
 * [HHKB BLE MOD (Bluetooth 4.0 - YANG Module from KBDFAN)](https://www.reddit.com/r/MechanicalKeyboards/comments/ct7h0w/hhkb_ble_mod_bluetooth_40_yang_module_from_kbdfan/) (Reddit)
+### Related links
+* https://geekhack.org/index.php?topic=12047.msg2804819#msg2804819 (the "2" problem)
+* https://discord.gg/mxwVZM (SELF MADE KEYBOARDS IN JAPAN server, where @_gonnok lives)
 
 Mind that nRFMicro revision 0.03 (and HHKB-BLE firmware) lacks power saving mosfet (see [hhkb-ble](https://github.com/joric/nrfmicro/tree/hhkb-ble) branch). You can solder your own mosfet to the GND line for now (see [Hasu Alt controller](https://github.com/tmk/HHKB_controller) schematic, it uses pin D4 and N-mosfet to disconnect external GND). Current firmware does not use it.
 
