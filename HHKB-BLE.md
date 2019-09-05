@@ -2,8 +2,8 @@
 
 HHKB-BLE firmware is still in progress. The work is based on the discovery by [/u/yangdigi](https://www.reddit.com/user/yangdigi) ([geekhack](https://geekhack.org/index.php?action=profile;u=52578)) ("[I found it could work with 3.3v while the working current 18ma](https://geekhack.org/index.php?topic=100285.0)"). HHKB JP still needs a capacitor to handle [inrush current](https://en.wikipedia.org/wiki/Inrush_current). Apparently, no 5V step-up regulators (boost converters) needed. Bluetooth he used is nrf518822, mdbt40 with Adafruit Bluefruit LE UART Friend firmware.
 
-* https://github.com/yangdigi/tmk_keyboard/tree/master/keyboard/hhkb_ble (yangdidi's fork)
-* https://github.com/yangdigi/tmk_keyboard/tree/master/tmk_core/protocol/ble51 (yangdidi's fork)
+* https://github.com/yangdigi/tmk_keyboard/tree/master/keyboard/hhkb_ble
+* https://github.com/yangdigi/tmk_keyboard/tree/master/tmk_core/protocol/ble51
 * [HHKB BLE/USB Mod. No big ass. Nice look as original](https://www.reddit.com/r/MechanicalKeyboards/comments/be71vx/hhkb_bleusb_mod_no_big_ass_nice_look_as_original/) (Reddit)
 * [HHKB BLE MOD (Bluetooth 4.0 - YANG Module from KBDFAN)](https://www.reddit.com/r/MechanicalKeyboards/comments/ct7h0w/hhkb_ble_mod_bluetooth_40_yang_module_from_kbdfan/) (Reddit)
 
