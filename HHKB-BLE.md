@@ -77,9 +77,7 @@ The '2' key appears to be COL0/ROW0 but when I try to reset it it just repeats t
       7|  -     +       ]       [       '       /       .       _NONE_
 ```
 
-Microsecond timer setup, just in case:
-
-#### Microsecond timer
+#### Microsecond timer setup
 * https://devzone.nordicsemi.com/f/nordic-q-a/16766/how-can-get-current-time-in-microsecond-same-as-micros-function-arduino
 * https://devzone.nordicsemi.com/f/nordic-q-a/14982/rtc0-nrf-52-read-counter-value
 * https://devzone.nordicsemi.com/f/nordic-q-a/25856/measuring-elapsed-microseconds-between-12-successive-rising-edges-on-12-gpios-on-nrf52832-dk
