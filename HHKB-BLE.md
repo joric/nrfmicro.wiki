@@ -73,10 +73,7 @@ The '2' key appears to be COL0/ROW0 but when I try to reset it it just repeats t
       7|  -     +       ]       [       '       /       .       _NONE_
 ```
 
-### Related links
-
-* https://geekhack.org/index.php?topic=12047.msg2804819#msg2804819 (the "2" problem)
-* https://discord.gg/mxwVZM (SELF MADE KEYBOARDS IN JAPAN server, where @_gonnok lives)
+Microsecond timer setup, just in case:
 
 #### Microsecond timer
 * https://devzone.nordicsemi.com/f/nordic-q-a/16766/how-can-get-current-time-in-microsecond-same-as-micros-function-arduino
