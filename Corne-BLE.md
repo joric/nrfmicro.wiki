@@ -34,7 +34,7 @@ Hold 3 thumb keys on power on to reset bonds and enter pairing mode.
 Make sure Master (left) half is reversed (solder jumpers on the bottom side). CAREFULLY check the wiring, make
 sure VCC and GND match. Never reverse the battery, or you will fry the board!
 
-Master is reversed for old split designs, like iris, nyquist, etc. just to keep the antenna up on both sides.
+Master is reversed for legacy split designs, like Iris, Nyquist, etc. just to keep the antenna up on both sides.
 If you have both nRFMicros reversed or none of them are reversed, add or comment out `CFLAGS += -DFLIPPED_NRFMICRO` in rules.mk.
 
 Use provided build scripts to build uf2 binaries:
