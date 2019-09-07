@@ -35,7 +35,7 @@ Make sure Master (left) half is reversed (solder jumpers on the bottom side). CA
 sure VCC and GND match. Never reverse the battery, or you will fry the board!
 
 Master is reversed for legacy split designs, like Iris, Nyquist, etc. just to keep the antenna up on both sides.
-For identical master/slave add or remove `CFLAGS += -DFLIPPED_NRFMICRO` appropriately (rules.mk).
+For identical boards add or remove `CFLAGS += -DFLIPPED_NRFMICRO` appropriately (rules.mk).
 
 Use provided build scripts to build uf2 binaries:
 
