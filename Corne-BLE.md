@@ -32,7 +32,7 @@ Prebuilt binaries:
 Hold 3 thumb keys on power on to reset bonds and enter pairing mode.
 
 Make sure Master (left) half is reversed (solder jumpers on the bottom side). CAREFULLY check the wiring, make
-sure VCC and GND match. Never reverse the battery, or you will fry the board!
+sure VCC and GND match. Also carefully check battery polarity.
 
 Master is reversed for legacy split designs, like Iris, Nyquist, etc. just to keep the antenna up on both sides.
 For identical boards add or remove `CFLAGS += -DFLIPPED_NRFMICRO` appropriately (rules.mk).
