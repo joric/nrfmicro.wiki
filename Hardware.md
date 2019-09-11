@@ -97,6 +97,10 @@ Red LED should blink if battery is not connected or the power switch is off, it'
 
 [![](http://img.youtube.com/vi/hTTLyR1nII0/0.jpg)](https://youtu.be/hTTLyR1nII0)
 
+## Disclaimer
+
+There's almost no wiggle room on a double-layer board this size so I had to remap GPIO pins to the closest physical positions. The rest is taken from the [Adafruit Feather schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png) almost verbatim (see [[Alternatives]]), considering E73-2G4M08S1C and MDBT50Q modules have different sets of pins.
+
 ## PnP assembly
 
 [Elecrow](https://elecrow.com) provides pick and place PCB assembly services for mass production. I haven't tried it yet, but it could be fun. See the example here (fully prepped Elecrow pcba spec in the repo):
