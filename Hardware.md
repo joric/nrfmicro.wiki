@@ -67,14 +67,6 @@ Manually replace all oval pads with 4-5 round pads (PCBS.io needs round holes on
 * enable "Exclude PCB Edge layer from other layers", "Use Protel filename extensions"
 * (drill file) enable "PTH and NPTH in a single file"
 
-### Shipping log
-
-Item | Pcs | Total | Paid | Shipped | Received | Days
-:--|--:|--:|:-:|:-:|:-:|:-:
-[SMDs from Vanxy](https://vanxy888.aliexpress.com/store/1911309) | 10 | $11.38 | 2019-04-23 | 2019-04-27 | 2019-05-06 | 13
-[PCBS.io PCBs 0.03](https://pcbs.io/share/rEVPb) | 4 | $3.77 | 2019-04-23 | 2019-05-02 | 2019-05-14 | 21
-[2G4M08S1C Modules](https://www.aliexpress.com/item//32944356249.html) | 2 | $14.78 | 2019-04-23 | 2019-05-05 | 2019-05-17 | 24
-
 ## Assembly guide (nRFMicro 0.03)
 
 ![](https://i.imgur.com/rv2ljz0.jpg)
@@ -102,3 +94,10 @@ Red LED should blink if battery is not connected or the power switch is off, it'
 [Elecrow](https://elecrow.com) provides pick and place PCB assembly services for mass production. I haven't tried it yet, but it could be fun. See the example here (fully prepped Elecrow pcba spec in the repo):
 * https://github.com/ai03-2725/Unified-Daughterboard
 
+### Shipping log
+
+Item | Pcs | Total | Paid | Shipped | Received | Days
+:--|--:|--:|:-:|:-:|:-:|:-:
+[SMDs from Vanxy](https://vanxy888.aliexpress.com/store/1911309) | 10 | $11.38 | 2019-04-23 | 2019-04-27 | 2019-05-06 | 13
+[PCBS.io PCBs 0.03](https://pcbs.io/share/rEVPb) | 4 | $3.77 | 2019-04-23 | 2019-05-02 | 2019-05-14 | 21
+[2G4M08S1C Modules](https://www.aliexpress.com/item//32944356249.html) | 2 | $14.78 | 2019-04-23 | 2019-05-05 | 2019-05-17 | 24
