@@ -108,3 +108,15 @@ nRF52840-based, either 10.0 x 11.6 mm for B3x1 10.0 x 15.0 mm for B3x2 (either w
 
 ![](https://i.imgur.com/8cWgtxR.jpg)
 
+### STM55WB
+
+Not a module, but rather an STM32 microcontroller with onboard Bluetooth 5 connectiviy (RF-system on the chip).
+
+Supports BLE/ZigBee/Thread/802.15.4.
+
+Two cores: Cortex-M4 (64 Mhz) and Cortex-M0+ (radio, 32 Mhz), USB, 1M Flash, 256Kb RAM.
+
+* https://www.st.com/en/microcontrollers-microprocessors/stm32wb-series.html
+* https://www.aliexpress.com/item/32989918160.html ($62 for P-NUCLEO-WB55 SDK).
+
+Still not widely available but have a chance to merged into QMK (less licensing issues than with Nordic).
