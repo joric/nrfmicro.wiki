@@ -110,9 +110,7 @@ nRF52840-based, either 10.0 x 11.6 mm for B3x1 10.0 x 15.0 mm for B3x2 (either w
 
 ### STM55WB
 
-Not a module, but rather an STM32 microcontroller with onboard Bluetooth 5 connectiviy (RF-system on the chip).
-
-Supports BLE/ZigBee/Thread/802.15.4.
+Not a module, but rather an STM32 microcontroller with BLE/ZigBee/Thread/802.15.4 support.
 
 Two cores: Cortex-M4 (64 Mhz) and Cortex-M0+ (radio, 32 Mhz), USB, 1M Flash, 256Kb RAM.
 
