@@ -121,4 +121,4 @@ Two cores: Cortex-M4 (64 Mhz) and Cortex-M0+ (radio, 32 Mhz), USB, 1M Flash, 256
 
 Still not widely available but have a chance to merged into QMK (less licensing issues than with Nordic).
 
-![](https://uk.farnell.com/productimages/large/en_GB/2989052-40.jpg)
+![](https://media.digikey.com/Photos/STMicro%20Photos/MFG_P-NUCLEO-WB55.jpg)
