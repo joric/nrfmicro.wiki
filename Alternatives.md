@@ -117,6 +117,6 @@ Two cores: Cortex-M4 (64 Mhz) and Cortex-M0+ (radio, 32 Mhz), USB, 1M Flash, 256
 * https://www.st.com/en/microcontrollers-microprocessors/stm32wb-series.html
 * https://www.aliexpress.com/item/32989918160.html ($62 for P-NUCLEO-WB55 SDK).
 
-Still not widely available but have a chance to merged into QMK (less licensing issues than with Nordic).
+Not widely available but have a higher chance to be merged into QMK (fewer issues than Nordic).
 
 ![](https://media.digikey.com/Photos/STMicro%20Photos/MFG_P-NUCLEO-WB55.jpg)
