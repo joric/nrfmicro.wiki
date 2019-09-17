@@ -31,7 +31,7 @@ NOT Pro-Micro compatible. Open source, nRF52840-based, assembled board sells for
 * https://docs.particle.io/datasheets/mesh/xenon-datasheet
 * https://github.com/particle-iot/xenon
 
-![](https://cdn.shopify.com/s/files/1/0925/6626/products/xenon_top.jpg?v=1542762789)
+![](https://docs.particle.io/assets/images/xenon-breadboard-05.png)
 
 
 ### Arduino Nano 33 BLE
