@@ -71,6 +71,9 @@ Manually replace all oval pads with 4-5 round pads (PCBS.io needs round holes on
 
 ![](https://i.imgur.com/rv2ljz0.jpg)
 
+I pre-tin underside pads because boards are usually too oxidized to do that just with flux without rubbing the pads.
+No hot air gun is intended you simply heat them from the other side and pour more solder to the underside pin via those underside pin holes, if needed.
+
 Li-Po battery uses RAW and GND pins (check for 4.2V charging voltage after assembly).
 
 Avoid reverse polarity! If controller appears dead, replace 1N5819 or MCP73831, they fry first.
