@@ -43,7 +43,7 @@ It's been considered (hhkb-ble branch with an extra mosfet, etc.) but it's still
 
 #### Add a power switching circuit to the keyboard
 
-It could be problematic but possible to cut through the VCC line for LEDs and to add a digital switch.
+It could be problematic but possible to cut through the VCC line for the LEDs on the keyboard and to add a digital switch.
 
 Circuitjs simulation for the power switch: http://tinyurl.com/y4zxoq2r
 
