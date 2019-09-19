@@ -41,7 +41,7 @@ You need to desolder ALL of them because they're all wired to the power bus in p
 
 It's been considered (hhkb-ble branch with an extra mosfet, etc.) but it's still not very power effective because it would also turn on all the LEDs.
 
-#### Add a power switching circuit to the keyboard
+#### Add a power switching circuit to the LEDs
 
 It could be problematic but possible to cut through the VCC line for the LEDs on the keyboard and to add a digital switch.
 
