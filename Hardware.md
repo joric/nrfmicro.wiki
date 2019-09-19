@@ -71,7 +71,7 @@ Manually replace all oval pads with 4-5 round pads (PCBS.io needs round holes on
 
 ![](https://i.imgur.com/rv2ljz0.jpg)
 
-I pre-tin underside pads to make a layer of solder, it should be as thin as possible to level the module. Air gun is not needed you simply heat pads from the other side and pour more solder to the underside pin via holes.
+I pre-tin underside pads to make a layer of solder, it should be as thin as possible to level the module. Then you simply heat pads from the other side with the soldering iron and pour more solder to the underside pin via holes, if needed.
 
 Li-Po battery uses RAW and GND pins (check for 4.2V charging voltage after assembly). Avoid reverse polarity! If controller appears dead, replace 1N5819 or MCP73831, they fry first.
 
