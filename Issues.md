@@ -21,7 +21,6 @@ Note that in the old version to reconnect master to the computer you had to rest
 #### nrf52832-related issues
 
 Bootloader I used for nRF52832 is `feather_nrf52832_bootloader-0.2.6_s132_6.1.1.hex`.
-
 If there's no radio, try flashing `app_valid_setting_apply_nRF52832.hex`:
 ```
 :020000040007F3
