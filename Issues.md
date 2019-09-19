@@ -33,9 +33,9 @@ All RGB Keyboards are affected (Corne, Helidox, etc.). According to specs, ws281
 
 Possible solutions would be desoldering ALL LEDs OR cutting VCC line on the Corne/Helidox boards (and maybe adding a switch).
 
-#### Desolder all LEDs
+#### Desolder ALL the LEDs
 
-You could desolder LEDs so the keyboard won't draw more than the original Mitosis keyboard.
+You need to desolder ALL of them because they're all wired to the power bus in parallel.
 
 #### Add a power switching circuit to the nRFMicro
 
