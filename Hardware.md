@@ -71,7 +71,7 @@ Manually replace all oval pads with 4-5 round pads (PCBS.io needs round holes on
 
 ![](https://i.imgur.com/rv2ljz0.jpg)
 
-I pre-tin underside pads, the layer of solder should be as thin as possible to level the module. No hot air gun is intended you simply heat them from the other side and pour more solder to the underside pin via those underside pin holes.
+I pre-tin underside pads to make a layer of solder, it should be as thin as possible to level the module. Air gun unintended you simply heat pads from the other side and pour more solder to the underside pin via holes.
 
 Li-Po battery uses RAW and GND pins (check for 4.2V charging voltage after assembly).
 
