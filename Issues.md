@@ -37,7 +37,11 @@ Possible solutions would be desoldering ALL LEDs OR cutting VCC line on the Corn
 
 You could desolder LEDs so the keyboard won't draw more than the original Mitosis keyboard.
 
-#### Add a power switching circuit
+#### Add a power switching circuit to the nRFMicro
+
+It's been considered (hhkb-ble branch with an extra mosfet, etc.) but it's still not very power effective because it would also turn on all the LEDs.
+
+#### Add a power switching circuit to the keyboard
 
 It could be problematic but possible to cut through the VCC line for LEDs and to add a digital switch.
 
