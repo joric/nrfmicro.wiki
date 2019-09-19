@@ -12,6 +12,7 @@ It's all usually the smaller the faster, and bigger values save the battery life
 
 ### Pairing
 
+Pairing shortcut on the slave keyboard could be hard to find. Check out the code, it's usually first 3 keys on the row0.
 Note that in the old version to reconnect master to the computer you had to restart advertising without whitelist yet again, it did not connect automatically (now there is a define that fixes that, `ENABLE_STARTUP_ADV_NOLIST`).
 
 ### nrf52832-related issues
