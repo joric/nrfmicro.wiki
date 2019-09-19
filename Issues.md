@@ -26,7 +26,7 @@ All RGB Keyboards are affected (Corne, Helidox, etc.). According to specs, all s
 * https://cdn-shop.adafruit.com/product-files/1138/SK6812+LED+datasheet+.pdf
 * https://www.pjrc.com/how-much-current-do-ws2812-neopixel-leds-really-use/
 
-Possible solutions would be desoldering ALL LEDs OR cutting VCC line on the Corne/Helidox boards (and maybe adding a switch).
+Possible solutions would be desoldering ALL LEDs OR cutting VCC line on the Corne/Helidox boards (and maybe adding a software-controlled switch).
 
 #### Desolder ALL the LEDs
 
