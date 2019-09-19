@@ -73,9 +73,7 @@ Manually replace all oval pads with 4-5 round pads (PCBS.io needs round holes on
 
 I pre-tin underside pads to make a layer of solder, it should be as thin as possible to level the module. Air gun unintended you simply heat pads from the other side and pour more solder to the underside pin via holes.
 
-Li-Po battery uses RAW and GND pins (check for 4.2V charging voltage after assembly).
-
-Avoid reverse polarity! If controller appears dead, replace 1N5819 or MCP73831, they fry first.
+Li-Po battery uses RAW and GND pins (check for 4.2V charging voltage after assembly). Avoid reverse polarity! If controller appears dead, replace 1N5819 or MCP73831, they fry first.
 
 ## Testing
 
