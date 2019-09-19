@@ -34,7 +34,7 @@ You need to desolder ALL of them because they're all wired to the power bus in p
 
 #### Add power switching circuit to the nRFMicro
 
-It's been considered (hhkb-ble branch with an extra mosfet, etc.) but it's still not very power effective because it would also turn on all the LEDs.
+It's been considered (hhkb-ble branch with an extra mosfet, etc.) but it's still not very power effective because it would also turn on all the LEDs while scanning the matrix.
 
 #### Add power switching circuit to the keyboard LEDs
 
