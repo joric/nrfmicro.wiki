@@ -18,7 +18,7 @@ Hardware shortcut that resets bonds on the slave keyboard could be hard to find.
 #### Master to the computer
 Note that in the old version to reconnect master to the computer you had to restart advertising without whitelist yet again, it did not connect automatically (now there is a define that fixes that, `ENABLE_STARTUP_ADV_NOLIST`).
 
-#### nrf52832-related issues
+#### nrf52832-related issues (BlueMicro)
 
 Bootloader I used for nRF52832 is `feather_nrf52832_bootloader-0.2.6_s132_6.1.1.hex`.
 If there's no radio, try flashing `app_valid_setting_apply_nRF52832.hex`:
