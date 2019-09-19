@@ -82,6 +82,16 @@ Also make sure that arm-gcc --version is at least 5.4.0 (I'm using WSL on Window
 
 You have to flash Master and Slave firmwares separately, there's no unified firmware for both halves.
 
+### nrf52832-related issues (BlueMicro)
+
+Bootloader I used for nRF52832 is `feather_nrf52832_bootloader-0.2.6_s132_6.1.1.hex`.
+If there's no radio, try flashing `app_valid_setting_apply_nRF52832.hex`:
+```
+:020000040007F3
+:10F000000100000000000000FE000000FFFFFFFF05
+:00000001FF
+```
+
 ## References
 
 * https://github.com/AndruPol/nrf52832-recover/issues/1 (nRF52 unlocking)
