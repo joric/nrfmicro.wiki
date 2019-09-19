@@ -21,7 +21,7 @@ Note that in the old version to reconnect master to the computer you had to rest
 ### Battery leak
 
 It's been recently discovered that battery could leak from LEDs (apparently there's still current when LEDs are off).
-All RGB Keyboards are affected (Corne, Helidox, etc.). According to specs, ws2812 LEDs draw 1mA of current when off:
+All RGB Keyboards are affected (Corne, Helidox, etc.). According to specs, all sk6812 or ws2812 LEDs draw 1mA of current when off:
 
 * https://cdn-shop.adafruit.com/product-files/1138/SK6812+LED+datasheet+.pdf
 * https://www.pjrc.com/how-much-current-do-ws2812-neopixel-leds-really-use/
