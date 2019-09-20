@@ -14,7 +14,7 @@ Tested and working. Original Corne firmware. You would need to add extra key sup
 
 * https://github.com/joric/qmk_firmware/tree/jorne/keyboards/crkbd/keymaps/jorne (new one)
 
-Use `make crkbd:joric` to build my layout (currently it's just Corne with 28 leds).
+Use `make crkbd:joric` or `make crkbd:jorne` to build my layout.
 
 You may use portions of the original Jian firmware to transfer Jian layout to the Jorne:
 
