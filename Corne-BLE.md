@@ -10,7 +10,9 @@ Hardware repository:
 
 Tested and working. Original Corne firmware. You would need to add extra key support.
 
-* https://github.com/joric/qmk_firmware/tree/joric-crkbd/keyboards/crkbd
+* https://github.com/joric/qmk_firmware/tree/joric-crkbd/keyboards/crkbd (deprecated)
+
+* https://github.com/joric/qmk_firmware/tree/jorne/keyboards/crkbd/keymaps/jorne (new one)
 
 Use `make crkbd:joric` to build my layout (currently it's just Corne with 28 leds).
 
