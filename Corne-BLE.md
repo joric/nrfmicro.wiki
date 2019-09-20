@@ -8,7 +8,7 @@ Hardware repository:
 
 ### Pro Micro
 
-Tested and working. Original Corne firmware. You would need to add extra key support.
+Tested and working.
 
 * https://github.com/joric/qmk_firmware/tree/joric-crkbd/keyboards/crkbd (deprecated)
 
