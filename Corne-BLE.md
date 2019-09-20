@@ -20,6 +20,12 @@ You may use portions of the original Jian firmware to transfer Jian layout to th
 
 You just need to update the matrix layout to include an extra key (ROW3/COL0).
 
+### Pro Mini
+
+Trying to use Pro Mini for the slave half. Currently does not work (wrong pinout?)
+
+* https://github.com/joric/qmk_firmware/tree/jorne-pro-mini/keyboards/crkbd
+
 ### nRFMicro
 
 * https://github.com/joric/qmk_firmware/tree/nrf52-jorne/keyboards/jorne_ble
