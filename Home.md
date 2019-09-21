@@ -16,28 +16,6 @@ If your keyboard firmware page does not exist anymore, check QMK wiki, maybe it'
 
 There's almost no wiggle room on a double-layer board this size so I had to remap GPIO pins to the closest physical positions. The rest is taken from the [Adafruit Feather schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png) almost verbatim (see [[Alternatives]]), considering E73-2G4M08S1C and MDBT50Q modules have different sets of pins.
 
-### Versions
-
-Mind that there are also [minimal](https://github.com/joric/nrfmicro/tree/minimal) and [hhkb-ble](https://github.com/joric/nrfmicro/tree/hhkb-ble) branches that are yet untested.
-
-#### 0.03
-
-* Fully reversible design with solder jumpers, doesn't matter which side is up
-* Hardware Bluetooth/USB modes switch support with a dedicated mode pin
-* Convenient status LEDs placement (on the front edge of the board)
-* Keepout area for the better antenna reception
-
-#### 0.02
-
-* Full Type-C support including both PD and QC cables (also supports optional MicroUSB)
-* 0.85mm drill holes to provide [spring-loaded pin headers](https://yushakobo.jp/shop/a01mc-00/) support
-
-#### 0.01
-
-* Hardware USB support with E73-2G4M08S1C (nRF52840), both Micro-USB and USB-C
-* Small size MCP73831 (SOT23) and AP2112K-3.3-based LiPo charger and power circuit
-* Optional Crystal (2-pin, 32.768khz) and battery ON/OFF switch (MSK-12C02)
-
 ## Pictures
 
 * https://imgur.com/a/zUSlpPi
