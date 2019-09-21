@@ -2,6 +2,8 @@
 
 If you're looking for QMK firmware for the specific keyboard please refer to my QMK wiki:
 
+* https://github.com/joric/qmk_firmware/wiki
+
 ## Adafruit bootloader
 
 You have to get SWD programmer to flash bootloader before you could update userspace firmware via USB.
@@ -9,8 +11,6 @@ I recommend [Bluepill](https://www.aliexpress.com/item//32583160323.html) board 
 
 * [pca10056_bootloader-0.2.10_s140_6.1.1.hex](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.2.11/pca10056_bootloader-0.2.11_s140_6.1.1.hex) for nRFMicro 0.03 (nRF52840-based boards)
 * [feather_nrf52832_bootloader-0.2.6_s132_6.1.1.hex](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.2.11/feather_nrf52832_bootloader-0.2.11_s132_6.1.1.hex) for [BlueMicro 2.0c](https://github.com/jpconstantineau/NRF52-Board) (nRF52832 boards)
-
-* https://github.com/joric/qmk_firmware/wiki/
 
 ### Unlocking nRF52
 
