@@ -1,9 +1,3 @@
-## QMK Firmware
-
-If you're looking for QMK firmware for the specific keyboard please refer to my QMK wiki:
-
-* https://github.com/joric/qmk_firmware/wiki
-
 ## Adafruit bootloader
 
 You have to get SWD programmer to flash bootloader before you could update userspace firmware via USB.
@@ -51,6 +45,10 @@ Then just copy the resulting flash.uf2 file to the UF2 USB drive (split keyboard
 Keyboard firmware is based on sekigon's nrf52 QMK Fork:
 
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52
+
+If you're looking for QMK firmware for the specific keyboard please refer to my QMK wiki:
+
+* https://github.com/joric/qmk_firmware/wiki
 
 ### Building keyboard firmware
 
@@ -103,5 +101,6 @@ If there's no radio, try flashing `app_valid_setting_apply_nRF52832.hex`:
 * https://github.com/joric/qmk_firmware/tree/nrf52 (my fork, working on it!)
 * https://developer.nordicsemi.com/nRF5_SDK/nRF5_SDK_v15.x.x/
 * https://github.com/jpconstantineau/BlueMicro_BLE (NRF52-Board firmware)
+* https://github.com/joric/qmk_firmware/wiki (Keyboard firmware, please check this out)
 
 
