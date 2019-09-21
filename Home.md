@@ -2,7 +2,7 @@ Welcome to the nrfmicro wiki!
 
 Please choose the page from the sidebar, I recommend reading [[Hardware]] first.
 
-If your keyboard firmware page does not exist, check out my QMK wiki, maybe it's there:
+If your keyboard firmware page does not exist anymore, check out my QMK wiki, maybe it's there:
 
 * https://github.com/joric/qmk_firmware/wiki
 
