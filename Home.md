@@ -52,3 +52,4 @@ Mind that there are also [minimal](https://github.com/joric/nrfmicro/tree/minima
 * https://github.com/jpconstantineau/BlueMicro_BLE (NRF52-Board firmware)
 * https://github.com/jpconstantineau/NRF52-Board (NRF52-Board hardware)
 * https://redd.it/bby5y4 (Reddit post about nRFMicro)
+* https://github.com/joric/qmk_firmware/wiki (keyboard firmware that uses nRFMicro)
