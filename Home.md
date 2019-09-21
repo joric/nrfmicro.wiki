@@ -6,6 +6,14 @@ If your keyboard firmware page does not exist, check out my QMK wiki, maybe it's
 
 * https://github.com/joric/qmk_firmware/wiki
 
+## nRFMicro Features
+
+* Built in KiCad and fully autorouted with [Freerouting](https://freerouting.org) (shouldn't be a problem to modify)
+* Same size as Pro Micro (18x33mm), has both MicroUSB and Type-C, Li-Po charger and BT 5.0
+* Runs full-featured QMK software ([nrf52 fork](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52)), uses USB Mass Storage for firmware updates
+* Supports wired split keyboards via USB-C, MicroUSB and I2C/Serial TRRS extension cables
+* Supports fully wireless split keyboards over Bluetooth, does not need dedicated receivers
+
 ## Disclaimer
 
 There's almost no wiggle room on a double-layer board this size so I had to remap GPIO pins to the closest physical positions. The rest is taken from the [Adafruit Feather schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png) almost verbatim (see [[Alternatives]]), considering E73-2G4M08S1C and MDBT50Q modules have different sets of pins.
