@@ -40,9 +40,9 @@ A global power switch has been considered for the nRFMicro to cut the switchboar
 
 It could be problematic but possible to cut through the VCC line for the LEDs on the keyboard and to add a digital switch.
 
-Circuitjs simulation for the power switch: http://tinyurl.com/y5ftqmv5
+Circuitjs simulation for the power switch: http://tinyurl.com/y4haxmmq
 
-![](https://i.imgur.com/nWth0AQ.jpg)
+![](https://i.imgur.com/FYKFFRW.jpg)
 
 Possible 2-FET solution (LVCC is LED VCC line, digital POWER_PIN turns LVCC on with the logical 1):
 
