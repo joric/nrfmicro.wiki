@@ -40,13 +40,9 @@ A global power switch has been considered for the nRFMicro to cut the switchboar
 
 It could be problematic but possible to cut through the VCC line for the LEDs on the keyboard and to add a digital switch.
 
-Circuitjs simulation for the power switch: http://tinyurl.com/y4zxoq2r
+Circuitjs simulation for the power switch: http://tinyurl.com/y5ftqmv5
 
-![](https://i.imgur.com/UdTRv5C.jpg)
-
-1. Single N-MOSFET (Si2036) disconnects GND, there's no room for the second GND net. FAIL.
-2. Single P-MOSFET (AO3047) disconnects VCC at logical 1, interferes with deep sleep. FAIL.
-3. The solution is **high-side switch with active-high enable pin**, as in two mosfets and a resistor.
+![](https://i.imgur.com/nWth0AQ.jpg)
 
 Possible 2-FET solution (LVCC is LED VCC line, digital POWER_PIN turns LVCC on with the logical 1):
 
