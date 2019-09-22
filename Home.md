@@ -1,6 +1,6 @@
 Welcome to the nrfmicro wiki!
 
-If your keyboard firmware page has been moved, check QMK wiki, maybe it's there:
+Keyboard firmware is here:
 
 * https://github.com/joric/qmk_firmware/wiki
 
