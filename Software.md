@@ -91,6 +91,6 @@ You have to flash Master and Slave firmwares separately, there's no unified firm
 * https://github.com/joric/qmk_firmware/tree/nrf52 (my fork, working on it!)
 * https://developer.nordicsemi.com/nRF5_SDK/nRF5_SDK_v15.x.x/
 * https://github.com/jpconstantineau/BlueMicro_BLE (NRF52-Board firmware)
-* https://github.com/joric/qmk_firmware/wiki (nRFMicro firmware for different keyboards)
+* https://github.com/joric/qmk_firmware/wiki (my nRF52 firmware for different keyboards)
 
 
