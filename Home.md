@@ -1,6 +1,6 @@
 Welcome to the nrfmicro wiki!
 
-Keyboard firmware moved here: https://github.com/joric/qmk_firmware/wiki
+Firmware for Jian and other keyboards moved here: https://github.com/joric/qmk_firmware/wiki
 
 ## nRFMicro Features
 
