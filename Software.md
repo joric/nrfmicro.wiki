@@ -1,4 +1,4 @@
-Keyboard firmware for the specific keyboards moved here: https://github.com/joric/qmk_firmware/wiki
+Keyboard firmware moved here: https://github.com/joric/qmk_firmware/wiki
 
 ## Adafruit bootloader
 
