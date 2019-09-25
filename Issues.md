@@ -40,6 +40,8 @@ A global power switch has been considered for the nRFMicro to cut the switchboar
 
 It could be problematic but possible to cut through the VCC line for the LEDs on the keyboard and to add a digital switch.
 
+##### Circuitjs
+
 Circuitjs simulation for the power switch: http://tinyurl.com/y4haxmmq
 
 ![](https://i.imgur.com/FYKFFRW.jpg)
