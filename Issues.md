@@ -28,7 +28,7 @@ All RGB Keyboards are affected (Corne, Helidox, etc.). According to specs, all s
 
 Possible solutions would be desoldering ALL LEDs OR cutting VCC line on the Corne/Helidox boards (and maybe adding a software-controllable switch).
 
-#### Desolder ALL the LEDs
+#### Remove LEDs
 
 You need to desolder ALL of them because they're all wired to the power bus in parallel.
 
