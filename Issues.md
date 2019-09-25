@@ -32,15 +32,13 @@ Possible solutions would be desoldering ALL LEDs OR cutting VCC line on the Corn
 
 You need to desolder ALL of them because they're all wired to the power bus in parallel.
 
-#### Add power switching circuit to the nRFMicro
+#### Add power switching circuit to the module
 
 A global power switch has been considered for the nRFMicro to cut the switchboard off power in a power saving mode (hhkb-ble branch with an extra mosfet, etc.) but it still won't be very power effective because it would also turn on all the LEDs while scanning the matrix.
 
-#### Add power switching circuit to the keyboard LEDs
+#### Add power switching circuit to the host
 
 It could be problematic but possible to cut through the VCC line for the LEDs on the keyboard and to add a digital switch.
-
-##### Circuitjs
 
 Circuitjs simulation for the power switch: http://tinyurl.com/y4haxmmq
 
