@@ -3,6 +3,7 @@
 * Use [Type-C midmount](https://www.digikey.sg/-/media/Images/Article%20Library/TechZone%20Articles/2018/December/USB%20Type-C%20USB%20PD%20USB%2031%20Gen%202%20New%20Standards/article-2018december-usb-type-c-fig2.jpg) for the next generation, e.g. from here: [$1.15 for 10 pcs](https://www.aliexpress.com/item/32998900371.html) (USB-C is way taller than everything else on the board, even the shielded module, let alone unshielded).
 * Add power control mosfet to disconnect power-hungry switchboards such as HHKB Pro 2
 * Use single-sided design for the flatter profile (probably saves on PCB assembly as well)
+* PCBA setup, either on Elecrow ([example setup](https://github.com/ai03-2725/Unified-Daughterboard)) or JLCPCB (they [started assembling](https://mysku.ru/blog/china-stores/75773.html) just recently)
 
 ## Build log
 * 2019-07-11 - soldered 2 more boards ([pic](https://i.imgur.com/tvgS765.jpg)), added testing guide to the [[Hardware]] section.
