@@ -8,7 +8,7 @@ Firmware for Jian and other keyboards moved here: https://github.com/joric/qmk_f
 * Same size as Pro Micro (18x33mm), has both MicroUSB and Type-C, Li-Po charger and BT 5.0
 * Runs full-featured QMK software ([nrf52 fork](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52)), uses USB Mass Storage for firmware updates
 * Supports fully wireless split keyboards over Bluetooth, does not need ANY wires or receivers
-* Supports wired split keyboards via USB-C, MicroUSB and I2C/Serial TRRS extension cables
+* Also supports fully wired split keyboards via USB-C, MicroUSB and I2C/Serial extension cables
 
 ## Disclaimer
 
