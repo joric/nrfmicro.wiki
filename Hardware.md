@@ -69,7 +69,7 @@ Li-Po battery uses RAW and GND pins (check for 4.2V charging voltage after assem
 
 ## Testing
 
-Testing firmware for nRFMicro 0.03 (upload this file with USB bootloader):
+Testing firmware for nRFMicro 0.03 (copy this file to the USB Mass Storage device):
 
 * [blink.uf2](https://github.com/joric/qmk_firmware/raw/nrf52-jorne/keyboards/jorne_ble/precompiled/blink.uf2) (precompiled binary from [blink.c](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/slave/blink.c) source code)
 
