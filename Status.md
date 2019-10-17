@@ -6,6 +6,7 @@
 * PCBA setup, either on Elecrow ([example setup](https://github.com/ai03-2725/Unified-Daughterboard)) or JLCPCB (recently [started](https://mysku.ru/blog/china-stores/75773.html) selling PCBA)
 
 ## Build log
+* 2019-10-17 - layouted and ordered [nrfmicro-1.0](https://github.com/joric/nrfmicro/tree/nrfmicro-1.0) with an extra mosfet
 * 2019-07-11 - soldered 2 more boards ([pic](https://i.imgur.com/tvgS765.jpg)), added testing guide to the [[Hardware]] section.
 * 2019-07-08 - Built Jorne keyboard ([Video](https://youtu.be/MHdYclGr3EE)).
 * 2019-05-20 - PCB 0.03 built and tested, everything works fine. [Video](https://youtu.be/ivS6rnsvafo).
