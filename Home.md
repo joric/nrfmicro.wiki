@@ -1,4 +1,4 @@
-Welcome to the nrfmicro wiki!
+Welcome to the nRFMicro hardware wiki!
 
 Bluetooth firmware for the keyboards moved here: https://github.com/joric/qmk_firmware/wiki
 
