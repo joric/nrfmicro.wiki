@@ -1,6 +1,6 @@
 Welcome to the nrfmicro wiki!
 
-Bluetooth firmware for specific keyboards moved here: https://github.com/joric/qmk_firmware/wiki
+Bluetooth firmware for nRFMicro keyboards moved here: https://github.com/joric/qmk_firmware/wiki
 
 ## nRFMicro Features
 
