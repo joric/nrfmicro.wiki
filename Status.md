@@ -11,7 +11,7 @@ There's a new firmware that reads text file layouts from the USB drive (not port
 * Add power control mosfet to disconnect power-hungry switchboards such as HHKB Pro 2
 * Use single-sided design for the flatter profile (probably saves on PCB assembly as well)
 * PCBA setup, either on Elecrow ([example setup](https://github.com/ai03-2725/Unified-Daughterboard)) or JLCPCB (recently [started](https://mysku.ru/blog/china-stores/75773.html) selling PCBA)
-* High voltage supply option for nRF52840 (needs an inductor between VCC and DCCH), could be the best power efficiency (enable the DCDCEN0 register that activates the internal DC/DC converter, DCDCEN1 is by default).
+* High voltage supply option for nRF52840 (needs an inductor between VCC and DCCH), better power efficiency (enable DCDCEN0 register to activate the internal DC/DC converter, default is DCDCEN1).
 
 ## Build log
 * 2019-10-17 - layouted and ordered [nrfmicro-1.0](https://github.com/joric/nrfmicro/tree/nrfmicro-1.0) with an extra mosfet
