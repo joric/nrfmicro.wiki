@@ -8,13 +8,6 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 
 There's almost no wiggle room on a double-layer board this size so I had to remap GPIO pins to the closest physical positions. The rest is taken from the [Adafruit Feather schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png) almost verbatim (see [[Alternatives]]), considering E73-2G4M08S1C (used in nRFMicro) and MDBT50Q module (used in BLE-Micro-Pro) have different sets of pins.
 
-## New!
-
-There's a new configurable firmware (not quite ported yet), related links:
-
-* https://github.com/sekigon-gonnoc/BLE-Micro-Pro/tree/master/AboutDefaultFirmware
-* https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro
-
 ## nRFMicro Features
 
 * Built in KiCad and fully autorouted with [Freerouting](https://freerouting.org) (shouldn't be a problem to modify)
