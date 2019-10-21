@@ -2,6 +2,13 @@ Welcome to the nRFMicro hardware wiki!
 
 Bluetooth firmware for the keyboards moved here: https://github.com/joric/qmk_firmware/wiki
 
+## New!
+
+There's a new configurable firmware (not quite ported yet), related links:
+
+* https://github.com/sekigon-gonnoc/BLE-Micro-Pro/tree/master/AboutDefaultFirmware
+* https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro
+
 ## nRFMicro Features
 
 * Built in KiCad and fully autorouted with [Freerouting](https://freerouting.org) (shouldn't be a problem to modify)
