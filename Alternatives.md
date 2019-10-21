@@ -13,7 +13,7 @@ Pro-Micro compatible. Uses BL654 module and QMK firmware, assembled board sells 
 
 ### BlueMicro
 
-Does NOT have wired connection (uses nRF52832-based E73-2G4M04S1B module, so no hardware USB) but has Li-Po charger on board (USB is used only for charging). Runs its own firmware but it's possible to run full QMK (nrf52 branch) on it, see [Jian nRF52832](https://github.com/joric/qmk_firmware/wiki/jian_nrf52832). Much longer than a regular Pro Micro so it's not really suited for the small keyboards such as Crkbd and Jian.
+Does NOT have wired connection (uses nRF52832-based E73-2G4M04S1B module, so no hardware USB) but has Li-Po charger on board (USB is used only for charging). Runs its own firmware but it's possible to run full QMK (nrf52 branch) on it, see [Jian nRF52832](https://github.com/joric/qmk_firmware/wiki/jian_nrf52832). Much longer than a regular Pro Micro so it's not really suited for the small keyboards such as Crkbd and Jian (works with Iris and Ergotravel).
 
 * https://github.com/jpconstantineau/NRF52-Board (hardware)
 * https://github.com/jpconstantineau/BlueMicro_BLE (firmware)
