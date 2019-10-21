@@ -2,7 +2,7 @@
 
 ### BLE-Micro-Pro
 
-Pro-Micro compatible. Uses BL654 module and QMK firmware, assembled board sells for about $36. Schematic is open, but no PCB gerbers available for this board.
+Pro-Micro compatible. Uses [Lairdtech BL654](https://www.lairdconnect.com/bl654-ble-modules-and-development-kits) module and QMK firmware, assembled board sells for about $36. Schematic is open, but no PCB gerbers available for this board.
 
 * https://nogikes.booth.pm (Online shop)
 * https://github.com/sekigon-gonnoc/BLE-Micro-Pro
