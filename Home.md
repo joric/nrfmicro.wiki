@@ -14,7 +14,7 @@ There's almost no wiggle room on a double-layer board this size so I had to rema
 * Same size as Pro Micro (18x33mm), has both MicroUSB and Type-C, Li-Po charger and BT 5.0
 * Runs full-featured QMK software ([nrf52 fork](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52)), uses USB Mass Storage for firmware updates
 * Supports fully wired split keyboards via USB-C, MicroUSB and I2C/Serial TRRS extension cables
-* Supports fully wireless split keyboards over Bluetooth, does NOT need TRRS cables or receivers
+* Runs fully wireless split keyboards over Bluetooth, does NOT need TRRS cables or receivers
 
 ## Pictures
 
