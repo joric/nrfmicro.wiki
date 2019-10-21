@@ -46,7 +46,7 @@ NOT Pro-Micro compatible (rather, Nano-compatible), does NOT have a Li-Po charge
 
 ### BlueMicro
 
-Does NOT have wired connection (it's nRF52832-based so, no hardware USB) but has Li-Po charger on board (USB is used only for charging). Runs its own firmware but it's possible to run nrf52 branch on it, see [Jian nRF52832](https://github.com/joric/qmk_firmware/wiki/jian_nrf52832).
+Does NOT have wired connection (it's nRF52832-based, so no hardware USB) but has Li-Po charger on board (USB is used only for charging). Runs its own firmware but it's possible to run nrf52 branch on it, see [Jian nRF52832](https://github.com/joric/qmk_firmware/wiki/jian_nrf52832).
 
 * https://github.com/jpconstantineau/NRF52-Board (hardware)
 * https://github.com/jpconstantineau/BlueMicro_BLE (firmware)
