@@ -34,7 +34,5 @@ There's a new configurable firmware (not quite ported yet), related links:
 * https://github.com/sekigon-gonnoc/BLE-Micro-Pro (everything in Japanese, but check this out!)
 * https://github.com/adafruit/Adafruit_nRF52_Bootloader
 * [Adafruit Feather nRF52840 Express pinout (read carefully)](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/pinouts)
-* https://github.com/jpconstantineau/BlueMicro_BLE (NRF52-Board firmware)
-* https://github.com/jpconstantineau/NRF52-Board (NRF52-Board hardware)
 * https://redd.it/bby5y4 (Reddit post about nRFMicro)
 * https://github.com/joric/qmk_firmware/wiki (keyboard firmware that uses nRFMicro)
