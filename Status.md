@@ -1,6 +1,6 @@
 ## New!
 
-There's a new USB Mass Storage-configurable firmware (not quite ported yet), related links:
+There's a new firmware with text file layouts on the USB drive (not ported yet), related links:
 
 * https://github.com/sekigon-gonnoc/BLE-Micro-Pro/tree/master/AboutDefaultFirmware
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro
