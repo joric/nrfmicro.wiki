@@ -1,4 +1,4 @@
-## Assembled boards
+## Complete boards
 
 ### BLE-Micro-Pro
 
@@ -44,6 +44,15 @@ NOT Pro-Micro compatible (rather, Nano-compatible), does NOT have a Li-Po charge
 ![](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/500x375/f8876a31b63532bbba4e781c30024a0a/a/b/abx00030-front.jpg)
 ![](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/500x375/f8876a31b63532bbba4e781c30024a0a/a/b/abx00030-back.jpg)
 
+### BlueMicro
+
+Does NOT have wired connection (it's nRF52832-based so, no hardware USB) but has Li-Po charger on board (USB is used only for charging). Runs its own firmware but it's possible to run nrf52 branch on it, see [Jian nRF52832](https://github.com/joric/qmk_firmware/wiki/jian_nrf52832).
+
+* https://github.com/jpconstantineau/NRF52-Board (hardware)
+* https://github.com/jpconstantineau/BlueMicro_BLE (firmware)
+* https://github.com/joric/qmk_firmware/wiki/jian_nrf52832 (alternative firmware)
+
+![](https://camo.githubusercontent.com/9dab92878a5bdbd6b2f1f2adf880345b7c08265e/68747470733a2f2f692e696d6775722e636f6d2f30534a706e6f412e6a7067)
 
 ## Modules
 
