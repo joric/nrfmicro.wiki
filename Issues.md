@@ -26,7 +26,7 @@ All RGB Keyboards are affected (Corne, Helidox, etc.). According to specs, all s
 * https://cdn-shop.adafruit.com/product-files/1138/SK6812+LED+datasheet+.pdf
 * https://www.pjrc.com/how-much-current-do-ws2812-neopixel-leds-really-use/
 
-Possible solutions would be desoldering ALL LEDs OR cutting VCC line on the Corne/Helidox boards (and maybe adding a software-controllable switch). Mind that OLED standby consumption may affect the battery life as well so it's better to disconnect the OLED screen as well.
+Possible solutions would be desoldering ALL LEDs OR cutting VCC line on the Corne/Helidox boards (and maybe adding a software-controllable switch). Mind that OLED static power consumption may affect the battery life too so it's better to disconnect the OLED screen as well.
 
 #### Remove LEDs
 
