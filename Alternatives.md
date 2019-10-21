@@ -54,6 +54,19 @@ NOT Pro-Micro compatible (rather, Nano-compatible), does NOT have a Li-Po charge
 ![](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/500x375/f8876a31b63532bbba4e781c30024a0a/a/b/abx00030-front.jpg)
 ![](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/500x375/f8876a31b63532bbba4e781c30024a0a/a/b/abx00030-back.jpg)
 
+### STM32WB55
+
+Not a board, but rather an STM32 microcontroller with BLE/ZigBee/Thread/802.15.4 support.
+
+Two cores: Cortex-M4 (64 Mhz) and Cortex-M0+ (radio, 32 Mhz), USB, 1M Flash, 256Kb RAM.
+
+* https://www.st.com/en/microcontrollers-microprocessors/stm32wb-series.html
+* https://www.aliexpress.com/item/32989918160.html ($62 for P-NUCLEO-WB55 SDK).
+
+Not widely available but have a higher chance to be merged into QMK (better licence than Nordic).
+
+![](https://media.digikey.com/Photos/STMicro%20Photos/MFG_P-NUCLEO-WB55.jpg)
+
 ## Modules
 
 ### E73-2G4M08S1C
@@ -116,16 +129,3 @@ nRF52840-based, either 10.0 x 11.6 mm for B3x1 10.0 x 15.0 mm for B3x2 (either w
 * https://www.u-blox.com/sites/default/files/NINA-B3_DataSheet_%28UBX-17052099%29.pdf
 
 ![](https://i.imgur.com/8cWgtxR.jpg)
-
-### STM32WB55
-
-Not a module, but rather an STM32 microcontroller with BLE/ZigBee/Thread/802.15.4 support.
-
-Two cores: Cortex-M4 (64 Mhz) and Cortex-M0+ (radio, 32 Mhz), USB, 1M Flash, 256Kb RAM.
-
-* https://www.st.com/en/microcontrollers-microprocessors/stm32wb-series.html
-* https://www.aliexpress.com/item/32989918160.html ($62 for P-NUCLEO-WB55 SDK).
-
-Not widely available but have a higher chance to be merged into QMK (better licence than Nordic).
-
-![](https://media.digikey.com/Photos/STMicro%20Photos/MFG_P-NUCLEO-WB55.jpg)
