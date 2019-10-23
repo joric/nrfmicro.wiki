@@ -48,7 +48,7 @@ You will need an SWD programmer to flash new bootloader (see [[Software]]). The 
 
 Main article: https://github.com/joric/bluetosis/wiki/Uploading
 
-You can also use ST-LINK/V2, you don't need UART adapter then but you will need to use OpenOCD software:
+You can also use ST-LINK/V2 and OpenOCD (you don't need UART adapter then, but debug is worse):
 
 * [ST-LINK/V2 on Aliexpress](https://www.aliexpress.com/wholesale?catId=0&SearchText=ST-LINK%20V2) ($1.50)
 
