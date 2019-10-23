@@ -13,6 +13,8 @@ There's a new firmware that reads text file layouts from the USB drive (not port
 * PCBA setup, either on Elecrow ([example setup](https://github.com/ai03-2725/Unified-Daughterboard)) or JLCPCB (recently [started](https://mysku.ru/blog/china-stores/75773.html) selling PCBA)
 * High voltage supply option for nRF52840 (needs an inductor between VCC and DCCH and enabled DCDCEN0 register to activate the internal DC/DC converter, default is DCDCEN1).
 
+(Note JLCPCB PCBA is yet limited to single side, green mask PCBs only, min. size is 20x20mm, so don't know.)
+
 ## Build log
 * 2019-10-17 - layouted and ordered [nrfmicro-1.0](https://github.com/joric/nrfmicro/tree/nrfmicro-1.0) with an extra mosfet
 * 2019-07-11 - soldered 2 more boards ([pic](https://i.imgur.com/tvgS765.jpg)), added testing guide to the [[Hardware]] section.
