@@ -26,7 +26,7 @@ All RGB Keyboards are affected (Corne, Helidox, etc.). According to specs, all s
 * https://cdn-shop.adafruit.com/product-files/1138/SK6812+LED+datasheet+.pdf
 * https://www.pjrc.com/how-much-current-do-ws2812-neopixel-leds-really-use/
 
-Possible solutions would be desoldering ALL LEDs OR cutting VCC line on the Corne/Helidox boards (and maybe adding a software-controllable switch). Mind that OLED static power consumption may affect the battery life too so it's better to disconnect the OLED screen as well.
+Possible solutions would be desoldering ALL LEDs OR cutting VCC line on the Corne/Helidox boards (and maybe adding a software-controllable switch).
 
 #### Remove LEDs
 
@@ -38,7 +38,7 @@ A global power switch has been considered for the nRFMicro to cut the switchboar
 
 #### Add power switching circuit to the board
 
-It could be problematic but possible to cut through the VCC line for the LEDs on the keyboard and to add a digital switch.
+It could be problematic but possible to cut through the VCC line for the LEDs on the keyboard and to add a digital switch. Don't forget to cut off the OLED screen as well.
 
 Circuitjs simulation for the power switch: http://tinyurl.com/y4haxmmq
 
