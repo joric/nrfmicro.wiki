@@ -1,6 +1,6 @@
 Welcome to the nRFMicro hardware wiki! See [[Status]] article for the recent updates.
 
-Google refers here if you search for Jorne so here's a direct link to Jorne Keyboard wiki: 
+Google refers here if you search for Jorne Keyboard so here's a direct link (also other keyboards): 
 * http://github.com/joric/qmk_firmware/wiki/jorne
 
 ## Disclaimer
