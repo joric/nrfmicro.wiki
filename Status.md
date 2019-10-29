@@ -1,3 +1,7 @@
+Google refers here if you search for Jorne Keyboard so here's a direct link:
+
+* https://github.com/joric/qmk_firmware/wiki/jorne
+
 ## New!
 
 There's a new firmware that reads json layouts from the USB drive (not ported yet), related links:
