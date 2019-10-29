@@ -1,5 +1,5 @@
 For some reason Google refers here if you search for the [Jorne Keyboard](https://github.com/joric/qmk_firmware/wiki/jorne
-) so I there's a direct link.
+) so I had to link it.
 
 ## New!
 
