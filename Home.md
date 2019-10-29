@@ -1,6 +1,6 @@
 Welcome to the nRFMicro hardware wiki! See [[Status]] article for the recent updates.
 
-Firmware wiki for Jorne and other keyboards moved here: http://github.com/joric/qmk_firmware/wiki
+Wiki for Jorne and other keyboards moved here: http://github.com/joric/qmk_firmware/wiki
 
 ## Disclaimer
 
