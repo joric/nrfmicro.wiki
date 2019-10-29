@@ -1,4 +1,4 @@
-Google refers here if you search for [Jorne Keyboard](https://github.com/joric/qmk_firmware/wiki/jorne
+For some reason Google refers here if you search for [Jorne Keyboard](https://github.com/joric/qmk_firmware/wiki/jorne
 ) so here's a direct link.
 
 ## New!
