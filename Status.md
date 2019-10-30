@@ -16,7 +16,7 @@ There's a new firmware that reads json layouts from the USB drive (not ported ye
 * High voltage supply option for nRF52840 (needs an inductor between VCC and DCCH and enabled DCDCEN0 register to activate the internal DC/DC converter, default is DCDCEN1).
 
 ## Build log
-* 2019-10-17 - layouted and ordered [nrfmicro-1.0](https://github.com/joric/nrfmicro/tree/nrfmicro-1.0) with an extra mosfet (got [$12 credit](https://i.imgur.com/lZRT0hS.jpg) on pcbs.io, thank you, guys!)
+* 2019-10-17 - layouted and ordered [nrfmicro-1.0](https://github.com/joric/nrfmicro/tree/nrfmicro-1.0) with an extra mosfet (got [$12 credit](https://i.imgur.com/lZRT0hS.jpg) on [pcbs.io](https://pcbs.io), thank you, guys!)
 * 2019-07-11 - soldered 2 more boards ([pic](https://i.imgur.com/tvgS765.jpg)), added testing guide to the [[Hardware]] section.
 * 2019-07-08 - Built [Jorne](https://github.com/joric/qmk_firmware/wiki/jorne) keyboard ([Video](https://youtu.be/MHdYclGr3EE)).
 * 2019-05-20 - PCB 0.03 built and tested, everything works fine. [Video](https://youtu.be/ivS6rnsvafo).
