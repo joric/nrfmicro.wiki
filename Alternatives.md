@@ -130,3 +130,10 @@ nRF52840-based, either 10.0 x 11.6 mm for B3x1 10.0 x 15.0 mm for B3x2 (either w
 * https://www.u-blox.com/sites/default/files/NINA-B3_DataSheet_%28UBX-17052099%29.pdf
 
 ![](https://i.imgur.com/8cWgtxR.jpg)
+
+### Sparkfun Artemis Module
+
+No hardware USB? 
+
+* https://www.sparkfun.com/news/3082
+
