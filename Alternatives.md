@@ -131,7 +131,7 @@ nRF52840-based, either 10.0 x 11.6 mm for B3x1 10.0 x 15.0 mm for B3x2 (either w
 
 ![](https://i.imgur.com/8cWgtxR.jpg)
 
-### Sparkfun Artemis
+### SparkFun Artemis Module
 
 No hardware USB (?)
 
