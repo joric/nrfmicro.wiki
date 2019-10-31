@@ -72,7 +72,7 @@ Not widely available but have a higher chance to be merged into QMK (better lice
 
 ### E73-2G4M08S1C
 
-Used in nRFMicro, nRF52840-based, 13x18mm (13mm is a borderline for Pro Micro), sells for $5-$7.
+Used in nRFMicro, nRF52840-based, 13x18mm (13mm is a borderline for Pro Micro), sells for $5-$7 (sometimes can be found for $3.50).
 
 * https://www.aliexpress.com/item//32906661666.html
 * https://www.aliexpress.com/item//32944356249.html
@@ -133,7 +133,11 @@ nRF52840-based, either 10.0 x 11.6 mm for B3x1 10.0 x 15.0 mm for B3x2 (either w
 
 ### Sparkfun Artemis Module
 
-No hardware USB? 
+No hardware USB (?)
 
 * https://www.sparkfun.com/news/3082
+* https://github.com/sparkfun/SparkFun_Artemis
+* https://cdn.sparkfun.com/assets/5/c/b/3/c/SparkFun_Artemis.pdf
+* https://learn.sparkfun.com/tutorials/designing-with-the-sparkfun-artemis/all
 
+![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/9/0/9/Artemis-Footprint.jpg)
