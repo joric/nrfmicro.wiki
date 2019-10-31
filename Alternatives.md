@@ -133,7 +133,7 @@ nRF52840-based, either 10.0 x 11.6 mm for B3x1 10.0 x 15.0 mm for B3x2 (either w
 
 ### SparkFun Artemis Module
 
-No hardware USB (?) All breakout boards are UART-only.
+No hardware USB (?) All breakout boards are UART/CH340-only.
 
 * https://www.sparkfun.com/news/3082
 * https://github.com/sparkfun/SparkFun_Artemis
