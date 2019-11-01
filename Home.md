@@ -1,6 +1,6 @@
-Welcome to the nRFMicro hardware wiki! See [[Status]] article for the recent updates.
+Welcome to the nRFMicro hardware wiki!
 
-See the [[Hardware]] article for BOM and build guide.
+See [[Status]] article for the recent updates. See [[Hardware]] article for BOM and build guide.
 
 Wiki for nRFMicro-based keyboards moved here: http://github.com/joric/qmk_firmware/wiki
 
