@@ -25,4 +25,4 @@ P1.6  |B5    |PIN12 |PIN13 |B6    |P1.11
 
 ### E73-2G4M08S1C
 
-![](https://ae01.alicdn.com/kf/HTB1txW0mRjTBKNjSZFwq6AG4XXao/nRF52840-Bluetooth-5-0-240MHz-RF-Transceiver-CDSENET-E73-2G4M08S1C-8dbm-Ceramic-Antenna-BLE-4-2.jpg_q50.jpg)
+![](https://i.imgur.com/GCmDOfN.png)
