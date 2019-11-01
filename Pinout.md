@@ -22,3 +22,7 @@ P1.6  |B5    |PIN12 |PIN13 |B6    |P1.11
 * P1.00 - SWO
 * P1.02 - DFU
 * P1.10 - BLUE_LED
+
+### E73-2G4M08S1C
+
+![](http://www.ebyte.com/Uploadfiles/Picture/2018-8-1/201881100475769.jpg)
