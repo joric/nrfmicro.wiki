@@ -14,7 +14,7 @@ There's a new firmware that reads json layouts from the USB drive (not ported ye
 * Add power control mosfet to disconnect power-hungry switchboards such as HHKB Pro 2
 * PCBA setup, either on Elecrow ([example setup](https://github.com/ai03-2725/Unified-Daughterboard)) or JLCPCB (recently [started](https://mysku.ru/blog/china-stores/75773.html) selling PCBA). Use single-sided design for the flatter profile (probably saves on PCB assembly, also note [JLCPCB PCBA](https://jlcpcb.com/smt-assembly) is yet limited to single side, green mask PCBs only, and minimum size is 20x20mm).
 * High voltage supply option for nRF52840 (needs an inductor between VCC and DCCH and enabled DCDCEN0 register to activate the internal DC/DC converter, default is DCDCEN1).
-* Maybe remap pins the way it would not need to solder underside pins at all? Still would have 19 GPIO and all the VCC/GND/D+/D- without soldering underside pads (see [[Pinout]]). One pin left (?)
+* Maybe remap pins the way it would not need to solder underside pins at all? Still would have 19 GPIO and all the VCC/GND/D+/D- without soldering underside pads (see [[Pinout]]).
 
 ## Build log
 * 2019-10-17 - layouted and ordered dev version of [nrfmicro-1.0](https://github.com/joric/nrfmicro/tree/nrfmicro-1.0) with an extra mosfet (got [$12 credit](https://i.imgur.com/lZRT0hS.jpg) on [pcbs.io](https://pcbs.io/share/rEVPb), thank you, guys!)
