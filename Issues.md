@@ -36,6 +36,8 @@ You need to desolder ALL of them because they're all wired to the power bus in p
 
 A global power switch has been considered for the nRFMicro to cut the switchboard off power in a power saving mode (hhkb-ble branch with an extra mosfet, etc.) but it still won't be very power effective because it would also turn on all the LEDs while scanning the matrix.
 
+* https://github.com/joric/nrfmicro/tree/nrfmicro-1.0 (in progress)
+
 #### Add power switching circuit to the board
 
 It could be problematic but possible to cut through the VCC line for the LEDs on the keyboard and to add a digital switch. Don't forget to cut off the OLED screen as well.
