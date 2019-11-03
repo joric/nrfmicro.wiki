@@ -25,6 +25,6 @@ P1.6  |B5    |PIN12 |PIN13 |B6    |P1.11
 
 ### E73-2G4M08S1C Pinout
 
-![](https://i.imgur.com/9RoxQDx.jpg)
+![](https://i.imgur.com/7SEmLWO.jpg)
 
 ![](https://i.imgur.com/GCmDOfN.png)
