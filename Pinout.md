@@ -23,8 +23,6 @@ P1.6  |B5    |PIN12 |PIN13 |B6    |P1.11
 * P1.02 - DFU
 * P1.10 - BLUE_LED
 
-### E73-2G4M08S1C Pinout
+![E73-2G4M08S1C Pinout](https://i.imgur.com/tjV8LZY.jpg)
 
-![](https://i.imgur.com/7SEmLWO.jpg)
-
-![](https://i.imgur.com/GCmDOfN.png)
+![E73-2G4M08S1C Photo](https://i.imgur.com/GCmDOfN.png)
