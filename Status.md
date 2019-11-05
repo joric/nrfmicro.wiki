@@ -17,6 +17,7 @@ There's a new firmware that reads json layouts from the USB drive (not ported ye
 * Maybe remap pins the way it would not need to solder underside pins at all? There would be 18 GPIOs on the outer edge if we reuse XL1/XL2 and P0.18 (RESET) pins (see [[Pinout]]). Reusing RESET might be impossible though. See [minimal-outer-pins](https://github.com/joric/nrfmicro/tree/minimal-outer-pins) branch.
 
 ## Build log
+* 2019-11-05 - nRFMicro 1.0 PCBs shipped from pcbs.io, tracking number created
 * 2019-10-17 - layouted and ordered dev version of [nrfmicro-1.0](https://github.com/joric/nrfmicro/tree/nrfmicro-1.0) with an extra mosfet (got [$12 credit](https://i.imgur.com/lZRT0hS.jpg) on [pcbs.io](https://pcbs.io/share/rEVPb), thank you, guys!)
 * 2019-07-11 - soldered 2 more boards ([pic](https://i.imgur.com/tvgS765.jpg)), added testing guide to the [[Hardware]] section.
 * 2019-07-08 - Built [Jorne](https://github.com/joric/qmk_firmware/wiki/jorne) keyboard ([Video](https://youtu.be/MHdYclGr3EE)).
