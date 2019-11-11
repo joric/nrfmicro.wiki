@@ -44,7 +44,7 @@ You will need an SWD programmer only ONCE to flash new bootloader (see [[Softwar
 The most advanced option is to get a Bluepill board (you will also need UART adapter [to program it](https://github.com/joric/bluetosis/wiki/Uploading#blackmagic-preferred), if you don't have one).
 
 * **Cons**: needs Blackmagic firmware and external UART to program the programmer :)
-* **Pros**: two debugging com-ports on a single USB, doesn't need software (e.g. OpenOCD)
+* **Pros**: two debugging COM ports on a single USB, doesn't need software (e.g. OpenOCD)
 * [Bluepill - STM32F103C8T6 ARM STM32 Minimum System Development Board](https://www.aliexpress.com/item/32583160323.html) ($1.56)
 * [CP2102-based Micro USB to UART TTL Module](https://www.aliexpress.com/item//32650897782.html) ($0.98)
 
