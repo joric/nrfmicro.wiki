@@ -41,6 +41,8 @@ SW1  |C16168 |1|SMD | MSK-12C02 | SPDT Switch   |[$1.31 / 10](https://www.aliexp
 
 You will need an SWD programmer to flash new bootloader (see [[Software]]). The best option is to get a Bluepill board (you will also need UART adapter [to program it](https://github.com/joric/bluetosis/wiki/Uploading#blackmagic-preferred), if you don't have one).
 
+### Bluepill
+
 * [Bluepill - STM32F103C8T6 ARM STM32 Minimum System Development Board](https://www.aliexpress.com/item/32583160323.html) ($1.56)
 * [CP2102-based Micro USB to UART TTL Module](https://www.aliexpress.com/item//32650897782.html) ($0.98)
 
@@ -48,9 +50,13 @@ You will need an SWD programmer to flash new bootloader (see [[Software]]). The 
 
 Main article: https://github.com/joric/bluetosis/wiki/Uploading
 
-You can also use ST-LINK/V2 and OpenOCD software (you won't need UART adapter then):
+### Alternative SWD Programmer (ST-LINK/V2)
+
+You can also use ST-LINK/V2 and OpenOCD software (it's cheaper, and you won't need UART adapter then):
 
 * [ST-LINK/V2 on Aliexpress](https://www.aliexpress.com/wholesale?catId=0&SearchText=ST-LINK%20V2) ($1.50)
+
+![](https://i.imgur.com/TQ6tYbL.jpg)
 
 ### PCB manufacturers
 
