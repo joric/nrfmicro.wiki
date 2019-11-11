@@ -56,7 +56,7 @@ Main article: https://github.com/joric/bluetosis/wiki/Uploading
 
 You can also use ST-LINK/V2 and OpenOCD software (it's cheaper, and you won't need UART adapter then).
 
-* **Pros**: cheaper, easier to use (you need the programmer only for the bootloader anyway)
+* **Pros**: cheaper, easier to use (you need the programmer only once anyway)
 * [ST-LINK/V2 on Aliexpress](https://www.aliexpress.com/wholesale?catId=0&SearchText=ST-LINK%20V2) ($1.50)
 
 ![](https://i.imgur.com/WUCKbaS.png)
