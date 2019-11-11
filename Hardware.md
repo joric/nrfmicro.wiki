@@ -50,7 +50,7 @@ You will need an SWD programmer to flash new bootloader (see [[Software]]). The 
 
 Main article: https://github.com/joric/bluetosis/wiki/Uploading
 
-### Alternative SWD Programmer (ST-LINK/V2)
+### ST-LINK/V2 (Alternative SWD Programmer)
 
 You can also use ST-LINK/V2 and OpenOCD software (it's cheaper, and you won't need UART adapter then):
 
