@@ -65,6 +65,14 @@ Mind that there are also [minimal](https://github.com/joric/nrfmicro/tree/minima
 
 ### Archive
 
+#### PCBS.io plot options (ONLY if you need to modify and reexport the board!)
+
+Manually replace all oval pads with 4-5 round pads (PCBS.io needs round holes on the drill layer), and use the following plot settings:
+
+* disable "Edge.Cuts" layer, enable "Margin" layer (make sure it matches Edge.Cuts)
+* enable "Exclude PCB Edge layer from other layers", "Use Protel filename extensions"
+* (drill file) enable "PTH and NPTH in a single file"
+
 #### Shipping log for 0.01
 
 Item | Pcs | Total | Paid | Shipped | Received | Days
