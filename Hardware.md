@@ -56,7 +56,7 @@ You can also use ST-LINK/V2 and OpenOCD software (it's cheaper, and you won't ne
 
 * [ST-LINK/V2 on Aliexpress](https://www.aliexpress.com/wholesale?catId=0&SearchText=ST-LINK%20V2) ($1.50)
 
-![](https://i.imgur.com/TQ6tYbL.jpg)
+![](https://i.imgur.com/WUCKbaS.png)
 
 ### PCB manufacturers
 
