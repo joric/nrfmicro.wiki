@@ -1,4 +1,4 @@
-Welcome to the nRFMicro hardware wiki! Wiki for keyboard firmware moved here: http://github.com/joric/qmk/wiki
+Welcome to the nRFMicro hardware wiki!
 
 nRFMicro is Pro Micro-sized breakout board for E73-2G4M08S1C (nRF52840) modules
 
@@ -11,6 +11,8 @@ nRFMicro is Pro Micro-sized breakout board for E73-2G4M08S1C (nRF52840) modules
 * Runs fully wireless split keyboards over Bluetooth, does NOT need TRRS cables or receivers
 
 See [[Status]] article for the recent updates. See [[Hardware]] article for BOM and build guide.
+
+Wiki for keyboard firmware moved here: http://github.com/joric/qmk/wiki
 
 ## Disclaimer
 
