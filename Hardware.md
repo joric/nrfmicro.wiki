@@ -42,7 +42,7 @@ The most advanced option is to get a Bluepill board (you will also need UART ada
 * **Cons**: needs Blackmagic firmware and external UART to program the programmer :)
 * **Pros**: two debugging COM ports on a single USB, doesn't need software (e.g. OpenOCD)
 
-Main article: https://github.com/joric/bluetosis/wiki/Uploading
+Read more about this programmer here: https://github.com/joric/bluetosis/wiki/Uploading
 
 ### Alternative SWD Programmer (ST-LINK/V2)
 
