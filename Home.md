@@ -1,6 +1,7 @@
 Welcome to the nRFMicro hardware wiki!
 
-* nRFMicro is Pro Micro drop-in replacement that uses nRF52840 MCU and runs full QMK.
+nRFMicro is Pro Micro drop-in replacement that uses nRF52840 MCU and runs full QMK.
+
 * See [[Status]] article for the recent updates. See [[Hardware]] article for BOM and build guide.
 * Articles about nRFMicro-based keyboards moved here: http://github.com/joric/qmk/wiki
 
