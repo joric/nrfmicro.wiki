@@ -33,7 +33,7 @@ SW1  |C16168 |1|SMD | MSK-12C02 | SPDT Switch   |[$1.31 / 10](https://www.aliexp
 
 ### SWD Programmer (Bluepill)
 
-You will need an SWD programmer only ONCE to flash new bootloader (see [[Software]]).
+You will need an SWD programmer (only ONCE, to flash the new bootloader).
 
 The most advanced option is to get a Bluepill board (you will also need UART adapter [to program it](https://github.com/joric/bluetosis/wiki/Uploading#blackmagic-preferred), if you don't have one).
 
