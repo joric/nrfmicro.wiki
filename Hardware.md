@@ -1,5 +1,3 @@
-The board schematic is available in the [Releases](https://github.com/joric/nrfmicro/releases) section.
-
 ## Bill of materials
 
 You can use either Aliexpress or [LCSC](https://lcsc.com/) (the latter ships [JLCPCB](https://jlcpcb.com/) boards in the same box). Mind that LCSC doesn't usually have [E73-2G4M08S1C](https://www.aliexpress.com/wholesale?catId=0&SearchText=E73%202G4M08S1C) modules and [MSK-12C02](https://www.aliexpress.com/wholesale?catId=0&SearchText=MSK%2012C02) switches in stock.
@@ -36,6 +34,8 @@ SW1  |C16168 |1|SMD | MSK-12C02 | SPDT Switch   |[$1.31 / 10](https://www.aliexp
 * Blue LED comes with Red LED (5 colors 20 pcs each, you also get other colors)
 * The 32.768 kHz external crystal is optional (QMK firmware does not use it)
 * MicroUSB is an option to replace USB-C (you can solder either of those)
+
+The board schematic is available in the [Releases](https://github.com/joric/nrfmicro/releases) section.
 
 ### SWD Programmer (Bluepill)
 
