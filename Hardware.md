@@ -33,8 +33,6 @@ SW1  |C16168 |1|SMD | MSK-12C02 | SPDT Switch   |[$1.31 / 10](https://www.aliexp
 * The 32.768 kHz external crystal is optional (QMK firmware does not use it)
 * MicroUSB is an option to replace USB-C (you can solder either of those)
 
-The board schematic is available in the [Releases](https://github.com/joric/nrfmicro/releases) section.
-
 ### SWD Programmer (Bluepill)
 
 You will need an SWD programmer only ONCE to flash new bootloader (see [[Software]]).
