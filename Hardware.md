@@ -31,7 +31,7 @@ SW1  |C16168 |1|SMD | MSK-12C02 | SPDT Switch   |[$1.31 / 10](https://www.aliexp
 
 ### SWD Programmer (Bluepill)
 
-You will also need an SWD programmer (but only once, to flash the new bootloader).
+You will also need an SWD programmer (but only once, to flash the new bootloader, as written in the [[Software]] article).
 The most advanced option is to get a Bluepill board (you will also need UART adapter to program it, if you don't have one).
 
 * [Bluepill - STM32F103C8T6 ARM STM32 Minimum System Development Board](https://www.aliexpress.com/item/32583160323.html) ($1.56)
