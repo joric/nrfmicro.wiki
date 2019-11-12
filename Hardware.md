@@ -58,8 +58,8 @@ You can also use ST-LINK/V2 and OpenOCD software (it's cheaper, and you won't ne
 
 PCBS.io gerbers are now published on PCBS.io, so you don't need to download the gerbers (PCBS.io needed special plot options, see [[Status]]). Takes about 9 days for the fabrication (black mask), ships with international USPS tracking number and costs $3.77 total.
 
-* https://pcbs.io/share/rEVPb - $3.77 for 4x with shipping (best manufacturer for small PCBs)
-* https://oshpark.com - $4.70 for 3x with shipping (shipping is longer, takes a month)
+* https://pcbs.io/share/rEVPb - $3.77 for 4 pcs with shipping (best manufacturer for small PCBs)
+* https://oshpark.com - $4.70 for 3 pcs with shipping (shipping is longer, takes a month)
 
 ## Assembly guide (nRFMicro 0.03)
 
