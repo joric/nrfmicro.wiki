@@ -1,5 +1,3 @@
-Specific keyboard firmware moved here: https://github.com/joric/qmk/wiki
-
 ## Adafruit bootloader
 
 You have to get SWD programmer to flash bootloader before you could update userspace firmware via USB.
