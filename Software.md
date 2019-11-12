@@ -86,12 +86,11 @@ You have to flash Master and Slave firmwares separately, there's no unified firm
 
 * https://github.com/AndruPol/nrf52832-recover/issues/1 (nRF52 unlocking)
 * https://github.com/blacksphere/blackmagic/issues/230 (unlocking with BMP)
-* https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/jian_ble
-* https://github.com/adafruit/Adafruit_nRF52_Bootloader
+* https://github.com/adafruit/Adafruit_nRF52_Bootloader (Adafruit bootloader)
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52 (nRF5x QMK platform)
 * https://github.com/joric/qmk_firmware/tree/nrf52 (my fork, working on it!)
 * https://developer.nordicsemi.com/nRF5_SDK/nRF5_SDK_v15.x.x/
 * https://github.com/jpconstantineau/BlueMicro_BLE (NRF52-Board firmware)
-* https://github.com/joric/qmk_firmware/wiki (my nRF52 firmware for different keyboards)
+* https://github.com/joric/qmk/wiki (my nRF52 firmware for different keyboards)
 
 
