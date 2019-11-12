@@ -1,6 +1,6 @@
 Welcome to the nRFMicro hardware wiki!
 
-nRFMicro is an Pro Micro drop-in replacement using E73-2G4M08S1C (nRF52840) modules.
+nRFMicro is an Pro Micro drop-in replacement that uses E73-2G4M08S1C (nRF52840) modules.
 
 See [[Status]] article for the recent updates. See [[Hardware]] article for BOM and build guide.
 
