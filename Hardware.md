@@ -39,7 +39,7 @@ The most advanced option is to get a Bluepill board (you will also need UART ada
 
 ![](https://camo.githubusercontent.com/5b513664718d80012c9f38c0043b6482b2549053/68747470733a2f2f692e696d6775722e636f6d2f734c79594d32372e6a7067)
 
-* **Cons**: needs Blackmagic firmware and external UART to program the programmer :)
+* **Cons**: needs Blackmagic firmware and external UART (to program the programmer's firmware)
 * **Pros**: two debugging COM ports on a single USB, doesn't need software (e.g. OpenOCD)
 
 Read more about this programmer here: https://github.com/joric/bluetosis/wiki/Uploading
