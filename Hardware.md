@@ -2,9 +2,7 @@
 
 You can use either Aliexpress or [LCSC](https://lcsc.com/) (the latter ships [JLCPCB](https://jlcpcb.com/) boards in the same box). Mind that LCSC doesn't usually have [E73-2G4M08S1C](https://www.aliexpress.com/wholesale?catId=0&SearchText=E73%202G4M08S1C) modules and [MSK-12C02](https://www.aliexpress.com/wholesale?catId=0&SearchText=MSK%2012C02) switches in stock.
 
-### LCSC
-
-There's an [LCSC.com compatible](https://lcsc.com/bom.html) BOM file in the [Releases](https://github.com/joric/nrfmicro/releases) section.
+There's an [LCSC.com compatible](https://lcsc.com/bom.html) BOM file and schematic .pdf file in the [Releases](https://github.com/joric/nrfmicro/releases) section.
 
 ### Aliexpress
 
