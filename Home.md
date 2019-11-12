@@ -12,7 +12,7 @@ nRFMicro is Pro Micro-sized breakout board for E73-2G4M08S1C (nRF52840) modules
 
 See [[Status]] article for the recent updates. See [[Hardware]] article for BOM and build guide.
 
-Wiki for nRFMicro-based keyboards moved here: http://github.com/joric/qmk/wiki
+Articles about nRFMicro-based keyboards moved here: http://github.com/joric/qmk/wiki
 
 ## Disclaimer
 
