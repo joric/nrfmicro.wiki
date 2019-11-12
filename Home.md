@@ -1,6 +1,8 @@
 Welcome to the nRFMicro hardware wiki!
 
-nRFMicro is Pro Micro-sized breakout board for E73-2G4M08S1C (nRF52840) modules
+nRFMicro is Pro Micro-sized breakout board for E73-2G4M08S1C (nRF52840) modules.
+
+See [[Status]] article for the recent updates. See [[Hardware]] article for BOM and build guide.
 
 ## nRFMicro Features
 
@@ -9,8 +11,6 @@ nRFMicro is Pro Micro-sized breakout board for E73-2G4M08S1C (nRF52840) modules
 * Runs full-featured QMK software ([nrf52 fork](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52)), uses USB Mass Storage for firmware updates
 * Supports fully wired split keyboards via USB-C, MicroUSB and I2C/Serial extension cables
 * Runs fully wireless split keyboards over Bluetooth, does NOT need TRRS cables or receivers
-
-See [[Status]] article for the recent updates. See [[Hardware]] article for BOM and build guide.
 
 Articles about nRFMicro-based keyboards moved here: http://github.com/joric/qmk/wiki
 
