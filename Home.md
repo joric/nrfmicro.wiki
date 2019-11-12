@@ -1,6 +1,6 @@
 Welcome to the nRFMicro hardware wiki!
 
-nRFMicro is an Pro Micro drop-in bluetooth replacement that uses nRF52840 modules and runs full QMK.
+Pro Micro drop-in bluetooth replacement that uses nRF52840 modules and runs full QMK.
 
 Articles about nRFMicro-based keyboards moved here: http://github.com/joric/qmk/wiki
 
