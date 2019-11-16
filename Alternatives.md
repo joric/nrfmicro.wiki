@@ -19,7 +19,7 @@ Does NOT support wired connection (uses nRF52832-based E73-2G4M04S1B module, so 
 * https://github.com/jpconstantineau/BlueMicro_BLE (firmware)
 * https://github.com/joric/qmk_firmware/wiki/jian_bm (alternative firmware)
 
-![](https://camo.githubusercontent.com/9dab92878a5bdbd6b2f1f2adf880345b7c08265e/68747470733a2f2f692e696d6775722e636f6d2f30534a706e6f412e6a7067)
+![](https://i.imgur.com/rNmEYr4.jpg)
 
 ### Adafruit Feather nRF52840 Express
 
