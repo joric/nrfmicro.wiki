@@ -13,11 +13,11 @@ Pro-Micro compatible. Uses [Lairdtech BL654](https://www.lairdconnect.com/bl654-
 
 ### BlueMicro
 
-Does NOT support wired connection (uses nRF52832-based E73-2G4M04S1B module, so no hardware USB) but has Li-Po charger on board (USB is used only for charging). Runs its own firmware but it's possible to run full QMK (nrf52 branch) on it, see [Jian nRF52832](https://github.com/joric/qmk_firmware/wiki/jian_nrf52832). The board is much longer than a regular Pro Micro so it's not really suited for the small keyboards such as Corne and Jian (Iris is fine). No indicator LEDs.
+Does NOT support wired connection (uses nRF52832-based E73-2G4M04S1B module, so no hardware USB) but has Li-Po charger on board (USB is used only for charging). Runs its own firmware but it's possible to run full QMK (nrf52 branch) on it, see [Jian nRF52832](https://github.com/joric/qmk_firmware/wiki/jian_bm). The board is much longer than a regular Pro Micro so it's not really suited for the small keyboards such as Corne and Jian (Iris is fine). No indicator LEDs.
 
 * https://github.com/jpconstantineau/NRF52-Board (hardware)
 * https://github.com/jpconstantineau/BlueMicro_BLE (firmware)
-* https://github.com/joric/qmk_firmware/wiki/jian_nrf52832 (alternative firmware)
+* https://github.com/joric/qmk_firmware/wiki/jian_bm (alternative firmware)
 
 ![](https://camo.githubusercontent.com/9dab92878a5bdbd6b2f1f2adf880345b7c08265e/68747470733a2f2f692e696d6775722e636f6d2f30534a706e6f412e6a7067)
 
