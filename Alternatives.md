@@ -79,6 +79,8 @@ Used in nRFMicro, nRF52840-based, 13x18mm (13mm is a borderline for Pro Micro), 
 
 ![](https://i.imgur.com/sP3oQI6.png)
 
+![E73-2G4M08S1C Pinout](https://i.imgur.com/E21XkfW.jpg)
+
 ### Raytac MDBT50Q
 
 Used in Adafruit Feather nRF52840 Express, nRF52840-based, 10.5x15.5mm, sells for $8.89
