@@ -9,7 +9,7 @@ Articles about nRFMicro-based keyboards moved here: http://github.com/joric/qmk/
 * Same size as Pro Micro (18x33mm), has both MicroUSB and Type-C, Li-Po charger and BT 5.0
 * Runs full-featured QMK software ([nrf52 fork](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52)), uses USB Mass Storage for firmware updates
 * Runs fully wireless split keyboards over Bluetooth, does NOT need TRRS cables or receivers
-* Supports fully wired split keyboards via USB-C, MicroUSB and I2C/Serial extension cables
+* Supports wired split keyboards via USB-C, MicroUSB and I2C/Serial extension cables
 
 ## Disclaimer
 
