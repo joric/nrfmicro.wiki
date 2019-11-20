@@ -22,7 +22,7 @@ Hardware shortcut that resets bonds on the slave keyboard could be hard to find.
 #### Master to computer
 Note that in the old version to reconnect master to the computer you had to restart advertising without whitelist yet again, it did not connect automatically (new define `ENABLE_STARTUP_ADV_NOLIST` fixes that issue).
 
-### Battery leak
+### Battery leak on RGB keyboards
 
 It's been discovered that battery could leak from LEDs (apparently there's still current when LEDs are off).
 All RGB Keyboards are affected (Corne, Helidox, etc.). According to specs, all sk6812 or ws2812 LEDs draw 1mA of current when off (see "Static power consumption" in the pdf):
