@@ -1,6 +1,6 @@
 ### USB-C
 
-Earlier revisions had flipped USB-C and needed 5.1K pulldown resistors on CC pins to for C-C cables so they supported MicroUSB only. Fixed since revision 0.03.
+Earlier revisions had flipped USB-C and needed 5.1K pulldown resistors on CC pins to for C-C cables so they've really supported only MicroUSB connectors and cables. Fixed since revision 0.03.
 
 ### Lags
 
@@ -16,7 +16,7 @@ It's all usually the smaller the faster, and bigger values save the battery life
 
 ### Bluetooth pairing
 
-One could experience problems with bluetooth pairing between the halves or to the computer.
+One could experience problems with Bluetooth pairing between the halves or to the computer.
 
 #### Slave to Master
 Hardware shortcut that resets bonds on the slave keyboard could be hard to find. Check out the code, it's usually first 3 keys on the row0 (hold while powering on).
