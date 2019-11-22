@@ -1,6 +1,6 @@
 ### USB-C
 
-Earlier revisions had flipped USB-C and needed 5.1K pulldown resistors on CC pins to for C-C cables so they've really supported only MicroUSB connectors and cables. Fixed since revision 0.03.
+Earlier revisions had flipped USB-C and needed 5.1K pulldown resistors on CC pins to for C-C cables so they've really supported only MicroUSB connectors and cables. Fixed in revision 0.03.
 
 ### Lags
 
