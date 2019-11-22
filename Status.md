@@ -18,6 +18,8 @@ There's a new firmware that reads json layouts from the USB drive (not ported ye
 
 ## More about high voltage supply
 
+(defined as when the supply voltage is only connected to the VDDH pin and the VDD pin is not connected to any voltage supply)
+
 * https://devzone.nordicsemi.com/f/nordic-q-a/30851/nrf52840-high-voltage-mode---external-circuitry-supply
 
 ## Build log
