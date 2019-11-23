@@ -1,38 +1,6 @@
 For some reason Google refers here if you search for the [Jorne Keyboard](https://github.com/joric/jorne/wiki
 ) so I linked it explicitly.
 
-## New!
-
-There's a new firmware that reads json layouts from the USB drive (not ported yet), related links:
-
-* https://github.com/sekigon-gonnoc/BLE-Micro-Pro/tree/master/AboutDefaultFirmware
-* https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro
-
-## Long term future plans (no TBD)
-
-* Use [Goldfish](https://github.com/Dr-Derivative/Goldfish)-style [Type-C midmount](https://www.digikey.sg/-/media/Images/Article%20Library/TechZone%20Articles/2018/December/USB%20Type-C%20USB%20PD%20USB%2031%20Gen%202%20New%20Standards/article-2018december-usb-type-c-fig2.jpg) for the next generation, e.g. from [Aliexpress, $1.15 for 10 pcs](https://www.aliexpress.com/item/32998900371.html) (USB-C is way taller than everything else on the board, even the shielded module).
-* Add power control mosfet to disconnect power-hungry switchboards such as HHKB Pro 2
-* PCBA setup, either on Elecrow ([example setup](https://github.com/ai03-2725/Unified-Daughterboard)) or JLCPCB (recently [started](https://mysku.ru/blog/china-stores/75773.html) selling PCBA). Use single-sided design for the flatter profile (probably saves on PCB assembly, also note [JLCPCB PCBA](https://jlcpcb.com/smt-assembly) is yet limited to single side, green mask PCBs only, and minimum size is 20x20mm).
-* High voltage supply option for nRF52840 (needs an inductor between VCC and DCCH and enabled DCDCEN0 register to activate the internal DC/DC converter, default is DCDCEN1).
-* Maybe remap pins the way it would not need to solder underside pins at all? There would be 18 GPIOs on the outer edge if we reuse XL1/XL2 and P0.18 (RESET) pins (see [[Pinout]]). Reusing RESET might be impossible though. See [minimal-outer-pins](https://github.com/joric/nrfmicro/tree/minimal-outer-pins) branch.
-
-## More about high voltage supply
-
-* Normal voltage mode - Powers the device through the VDD pin
-* High voltage mode - Powers the device through the VDDH pin
-
-Related topics:
-
-* https://devzone.nordicsemi.com/f/nordic-q-a/30851/nrf52840-high-voltage-mode---external-circuitry-supply
-* https://devzone.nordicsemi.com/f/nordic-q-a/19527/shall-i-leave-the-lc-filter-attached-to-dcch-pin-alone
-
-The nRF52840 has two voltage regulators, one for high voltage (2.5-5.5V) and one for low voltage (1.7-3.6V). These two regulators have to operation modes: LDO or DCDC. With the DCDC mode you need to add an external inductor. If your input voltage is lower than 3.6V you can skip regulator 0 and connect VDDH and VDD together (see figure 2).
-
-* http://infocenter.nordicsemi.com/topic/com.nordic.infocenter.nrf52840.ps/power.html?cp=2_1_0_15#concept
-
-The reference layouts will also show you the different configurations. We strongly recommend that you follow the reference layout as much as possible.
-
-* http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip
 
 ## Build log
 * 2019-11-05 - nRFMicro 1.0 PCBs shipped from pcbs.io, tracking number created
@@ -97,3 +65,36 @@ Item | Pcs | Total | Paid | Shipped | Received | Days
 :--|--:|--:|:-:|:-:|:-:|:-:
 [2G4M08S1C Modules](https://www.aliexpress.com/item//32944356249.html) | 2 | $14.78 | 2019-02-18 | 2019-02-19 | 2019-03-06 | 16
 [OSHPark PCBs 0.01](https://oshpark.com) | 3 | $4.70 | 2019-02-23 | 2019-03-06 | 2019-03-23 | 28
+
+## New!
+
+There's a new firmware that reads json layouts from the USB drive (not ported yet), related links:
+
+* https://github.com/sekigon-gonnoc/BLE-Micro-Pro/tree/master/AboutDefaultFirmware
+* https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro
+
+## Long term future plans (no TBD)
+
+* Use [Goldfish](https://github.com/Dr-Derivative/Goldfish)-style [Type-C midmount](https://www.digikey.sg/-/media/Images/Article%20Library/TechZone%20Articles/2018/December/USB%20Type-C%20USB%20PD%20USB%2031%20Gen%202%20New%20Standards/article-2018december-usb-type-c-fig2.jpg) for the next generation, e.g. from [Aliexpress, $1.15 for 10 pcs](https://www.aliexpress.com/item/32998900371.html) (USB-C is way taller than everything else on the board, even the shielded module).
+* Add power control mosfet to disconnect power-hungry switchboards such as HHKB Pro 2
+* PCBA setup, either on Elecrow ([example setup](https://github.com/ai03-2725/Unified-Daughterboard)) or JLCPCB (recently [started](https://mysku.ru/blog/china-stores/75773.html) selling PCBA). Use single-sided design for the flatter profile (probably saves on PCB assembly, also note [JLCPCB PCBA](https://jlcpcb.com/smt-assembly) is yet limited to single side, green mask PCBs only, and minimum size is 20x20mm).
+* High voltage supply option for nRF52840 (needs an inductor between VCC and DCCH and enabled DCDCEN0 register to activate the internal DC/DC converter, default is DCDCEN1).
+* Maybe remap pins the way it would not need to solder underside pins at all? There would be 18 GPIOs on the outer edge if we reuse XL1/XL2 and P0.18 (RESET) pins (see [[Pinout]]). Reusing RESET might be impossible though. See [minimal-outer-pins](https://github.com/joric/nrfmicro/tree/minimal-outer-pins) branch.
+
+## More about high voltage supply
+
+* Normal voltage mode - Powers the device through the VDD pin
+* High voltage mode - Powers the device through the VDDH pin
+
+Related topics:
+
+* https://devzone.nordicsemi.com/f/nordic-q-a/30851/nrf52840-high-voltage-mode---external-circuitry-supply
+* https://devzone.nordicsemi.com/f/nordic-q-a/19527/shall-i-leave-the-lc-filter-attached-to-dcch-pin-alone
+
+The nRF52840 has two voltage regulators, one for high voltage (2.5-5.5V) and one for low voltage (1.7-3.6V). These two regulators have to operation modes: LDO or DCDC. With the DCDC mode you need to add an external inductor. If your input voltage is lower than 3.6V you can skip regulator 0 and connect VDDH and VDD together (see figure 2).
+
+* http://infocenter.nordicsemi.com/topic/com.nordic.infocenter.nrf52840.ps/power.html?cp=2_1_0_15#concept
+
+The reference layouts will also show you the different configurations. We strongly recommend that you follow the reference layout as much as possible.
+
+* http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip
