@@ -4,7 +4,7 @@
 * 2019-10-17 - layouted and ordered [devel](https://github.com/joric/nrfmicro/tree/devel) branch (nrfmicro-1.0, with an extra mosfet, Si2036) for free (got [$12 credit](https://i.imgur.com/lZRT0hS.jpg) from referrals on [pcbs.io](https://pcbs.io/share/rEVPb), thank you guys!).
 * 2019-07-11 - soldered 2 more boards ([pic](https://i.imgur.com/tvgS765.jpg)), added testing guide to the [[Hardware]] section.
 * 2019-07-08 - Built [Jorne Keyboard](https://github.com/joric/jorne/wiki
-), uploaded a ([Video](https://youtu.be/MHdYclGr3EE)).
+), uploaded a [video](https://youtu.be/MHdYclGr3EE).
 * 2019-05-20 - PCB 0.03 built and tested, everything works fine. [Video](https://youtu.be/ivS6rnsvafo).
 * 2019-05-17 - Got [2G4M08S1C Modules](https://www.aliexpress.com/item//32944356249.html) from mail.
 * 2019-05-15 - Got [PCBs 0.03](https://pcbs.io/share/rEVPb) from the manufacturer, USB footprints are OK, maybe fix plastic stems. Silk is mostly fine, needs adjusting. Plated slots look fine (maybe add a common shielding net). [Video](https://youtu.be/zy3RVpzz0n8).
