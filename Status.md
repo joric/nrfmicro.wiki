@@ -24,6 +24,15 @@ There's a new firmware that reads json layouts from the USB drive (not ported ye
 Related topics:
 
 * https://devzone.nordicsemi.com/f/nordic-q-a/30851/nrf52840-high-voltage-mode---external-circuitry-supply
+* https://devzone.nordicsemi.com/f/nordic-q-a/19527/shall-i-leave-the-lc-filter-attached-to-dcch-pin-alone
+
+The nRF52840 has two voltage regulators, one for high voltage (2.5-5.5V) and one for low voltage (1.7-3.6V). These two regulators have to operation modes: LDO or DCDC. With the DCDC mode you need to add an external inductor. If your input voltage is lower than 3.6V you can skip regulator 0 and connect VDDH and VDD together (see figure 2).
+
+* http://infocenter.nordicsemi.com/topic/com.nordic.infocenter.nrf52840.ps/power.html?cp=2_1_0_15#concept
+
+The reference layouts will also show you the different configurations. We strongly recommend that you follow the reference layout as much as possible.
+
+* http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip
 
 ## Build log
 * 2019-11-05 - nRFMicro 1.0 PCBs shipped from pcbs.io, tracking number created
