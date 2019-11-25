@@ -35,10 +35,12 @@ SW1  |C16168 |1|SMD | MSK-12C02 | SPDT Switch   |[$1.31 / 10](https://www.aliexp
 * The 32.768 kHz external crystal is optional (QMK firmware does not use it)
 * MicroUSB is an option to replace USB-C (you can solder either of those)
 
-### SWD Programmer (Bluepill)
+### SWD Programmer
 
 You will also need an SWD programmer (but only once, to flash the new bootloader, see [[Software]]).
-The most advanced option is to get a Bluepill board (you will also need UART adapter to program it, if you don't have one).
+The most advanced option is to get a Bluepill board (you will also need UART adapter to program it, if you don't have one). Or you can use ST-LINK/V2 (cheaper).
+
+#### Bluepill
 
 * [Bluepill - STM32F103C8T6 ARM STM32 Minimum System Development Board](https://www.aliexpress.com/item/32583160323.html) ($1.56)
 * [CP2102-based Micro USB to UART TTL Module](https://www.aliexpress.com/item//32650897782.html) ($0.98)
@@ -50,7 +52,7 @@ The most advanced option is to get a Bluepill board (you will also need UART ada
 
 Read more about this programmer here: https://github.com/joric/bluetosis/wiki/Uploading
 
-### Alternative SWD Programmer (ST-LINK/V2)
+#### Alternative SWD Programmer (ST-LINK/V2)
 
 You can also use ST-LINK/V2 and OpenOCD software (it's cheaper, and you won't need UART adapter then).
 
