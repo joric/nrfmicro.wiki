@@ -21,6 +21,10 @@ There's almost no wiggle room on this board so I had to remap GPIO pins to the c
 
 * https://imgur.com/a/zUSlpPi
 
+## Successfull builds
+
+* https://www.reddit.com/r/ErgoMechKeyboards/comments/e2tokc/stretching_a_single_sculpted_set_to_two_keyboards/
+
 ## References
 
 * [Adafruit Feather nRF52840 Express module reference hardware and schematics](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/downloads)
