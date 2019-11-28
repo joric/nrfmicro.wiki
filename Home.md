@@ -23,7 +23,9 @@ There's almost no wiggle room on this board so I had to remap GPIO pins to the c
 
 ## Successfull builds
 
-* https://www.reddit.com/r/ErgoMechKeyboards/comments/e2tokc/stretching_a_single_sculpted_set_to_two_keyboards/
+* https://github.com/joric/qmk/wiki/crkbd_ble
+* https://github.com/joric/qmk/wiki/jian_ble
+* [Stretching a single sculpted set to two keyboards, not a problem](https://www.reddit.com/r/ErgoMechKeyboards/comments/e2tokc/stretching_a_single_sculpted_set_to_two_keyboards/) (reddit)
 
 ## References
 
