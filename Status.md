@@ -80,6 +80,8 @@ There's a new firmware that reads json layouts from the USB drive (not ported ye
 
 ## More about high voltage supply
 
+It's not implemented yet neither in 0.03 nor in the upcoming 1.0 but it's possible to get rid of external voltage regulator altogether and use internal regulator built in nRF52840.
+
 * Normal voltage mode - Powers the device through the VDD pin
 * High voltage mode - Powers the device through the VDDH pin
 
