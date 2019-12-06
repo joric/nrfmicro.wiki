@@ -83,9 +83,9 @@ Testing firmware for nRFMicro 0.03 (copy this file to the USB Mass Storage devic
 
 * [blink.uf2](https://github.com/joric/qmk_firmware/raw/nrf52-jorne/keyboards/jorne_ble/precompiled/blink.uf2) (precompiled binary from [blink.c](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/slave/blink.c) source code)
 
-Use any 3-5V thru-hole LED for testing. Connect LED+ to VCC pin and test all the pins consequently via 1K resistor. LED should blink on all GPIO pins. If it doesn't blink, it's mostly bad soldering on the underside pins (maybe you forgot to pre-tin them), add more solder to the pads on the other side and heat them well to fill the gaps.
+Use any spare through-hole LED for testing. Connect LED+ to VCC pin and test all the pins consequently via 1K resistor. LED should blink on all GPIO pins. If it doesn't blink, it's mostly bad soldering on the underside pins (maybe you forgot to pre-tin them), add more solder to the pads on the other side and heat them well to fill the gaps.
 
-Red LED should blink if battery is not connected or the power switch is off, it's normal (it's wired directly to the charger).
+Onboard Red LED should blink if battery is not connected or the power switch is off, it's normal (it's wired directly to the charger).
 
 ## Video
 
