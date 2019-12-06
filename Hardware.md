@@ -64,7 +64,7 @@ You can also use ST-LINK/V2 and OpenOCD software (it's cheaper, and you won't ne
 
 ### PCB manufacturers
 
-PCBS.io gerbers are now [published on PCBS.io](https://pcbs.io/share/rEVPb), so you don't really need to download anything. Takes about 9 days for the fabrication (black mask), ships with international USPS tracking number and costs $3.77 total.
+PCBS.io gerbers are now published on PCBS.io, so you don't really need to download anything. Takes about 9 days for the fabrication (black mask), ships with international USPS tracking number and costs $3.77 total.
 
 * https://pcbs.io/share/rEVPb - $3.77 for 4 pcs with shipping (best manufacturer for small PCBs)
 * https://oshpark.com - $4.70 for 3 pcs with shipping (shipping is longer, takes a month)
