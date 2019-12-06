@@ -45,7 +45,7 @@ The most advanced option is to get a Bluepill board (you will also need UART ada
 * [Bluepill - STM32F103C8T6 ARM STM32 Minimum System Development Board](https://www.aliexpress.com/item/32583160323.html) ($1.56)
 * [CP2102-based Micro USB to UART TTL Module](https://www.aliexpress.com/item//32650897782.html) ($0.98)
 
-![](https://camo.githubusercontent.com/5b513664718d80012c9f38c0043b6482b2549053/68747470733a2f2f692e696d6775722e636f6d2f734c79594d32372e6a7067)
+![](https://i.imgur.com/m8Dytmh.jpg)
 
 * **Cons**: needs Blackmagic firmware and external UART to program the Blackmagic firmware
 * **Pros**: two debugging COM ports on a single USB, doesn't need OpenOCD software
