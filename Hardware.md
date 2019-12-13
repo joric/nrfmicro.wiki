@@ -34,7 +34,7 @@ SW1  |C16168 |1|SMD | MSK-12C02 | SPDT Switch   |[$1.31 / 10](https://www.aliexp
 ### SWD Programmer
 
 You will also need an SWD programmer (only once, to flash the new bootloader, see [[Software]]).
-The most advanced option is to get a Bluepill board (you will also need UART adapter to program it, if you don't have one). Or you can use ST-LINK/V2 (cheaper). Read more about SWD programmers here: https://github.com/joric/bluetosis/wiki/Uploading
+The most advanced option is to get a Bluepill board (you will also need UART adapter to program it, if you don't have one). Or you can use ST-LINK/V2 (cheaper and easier). Read more about SWD programmers here: https://github.com/joric/bluetosis/wiki/Uploading
 
 #### ST-LINK/V2
 
