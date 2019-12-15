@@ -33,7 +33,7 @@ SW1  |C16168 |1|SMD | MSK-12C02 | SPDT Switch   |[$1.31 / 10](https://www.aliexp
 
 ### SWD Programmer
 
-You will also need an SWD programmer to flash the bootloader (see [[Software]]). The most advanced option is to get a Bluepill board (you will also need UART adapter to program it, if you don't have one). Or you can use ST-LINK/V2 (cheaper and easier). Read more about SWD programmers here: https://github.com/joric/bluetosis/wiki/Uploading
+You will also need an SWD programmer to flash the bootloader (see [[Software]]). The most advanced option is to get a Bluepill board (you will also need UART adapter to program it, if you don't have one). Or you can use ST-LINK/V2 (cheaper and easier).
 
 #### ST-LINK/V2
 
@@ -54,6 +54,8 @@ You can use ST-LINK/V2 and OpenOCD software (you won't need UART adapter then).
 
 * **Cons**: needs Blackmagic firmware and external UART to program the Blackmagic firmware
 * **Pros**: two debugging COM ports on a single USB, doesn't need OpenOCD software
+
+Read more about SWD programmers here: https://github.com/joric/bluetosis/wiki/Uploading
 
 ### PCB manufacturers
 
