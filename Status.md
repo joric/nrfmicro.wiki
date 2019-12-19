@@ -85,6 +85,10 @@ It's not implemented yet neither in 0.03 nor in the upcoming 1.0 but it's possib
 * Normal voltage mode - Powers the device through the VDD pin
 * High voltage mode - Powers the device through the VDDH pin
 
+## Reference layouts
+
+* http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip
+
 Related topics:
 
 * https://devzone.nordicsemi.com/f/nordic-q-a/30851/nrf52840-high-voltage-mode---external-circuitry-supply
