@@ -64,7 +64,7 @@ PCBS.io gerbers are now published on PCBS.io, so you don't really need to downlo
 * https://pcbs.io/share/rEVPb - $3.77 for 4 pcs with shipping (best manufacturer for small PCBs)
 * https://oshpark.com - $4.70 for 3 pcs with shipping (shipping is longer, takes a month)
 
-## Assembly guide (nRFMicro 0.03)
+## Assembly guide
 
 ![](https://i.imgur.com/rv2ljz0.jpg)
 
