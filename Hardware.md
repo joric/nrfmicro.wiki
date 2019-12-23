@@ -66,6 +66,8 @@ PCBS.io gerbers are now published on PCBS.io, so you don't really need to downlo
 
 ## Soldering
 
+Current revision: 0.03
+
 ![](https://i.imgur.com/rv2ljz0.jpg)
 
 It's better to pre-tin underside pads to make a layer of solder, it should be as thin as possible to level the module. Then heat the pads from the other side with the soldering iron and pour more solder to the underside pins via holes, if needed.
