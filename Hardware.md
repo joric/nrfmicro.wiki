@@ -33,7 +33,7 @@ SW1  |C16168 |1|SMD | MSK-12C02 | SPDT Switch   |[$1.31 / 10](https://www.aliexp
 
 ### SWD Programmer
 
-You will also need an SWD programmer (but only once, to unlock nRF52 and flash the bootloader as in [[Software]]). The most advanced option is to get a Bluepill board (you will also need UART adapter to program it, if you don't have one). Or you can use ST-LINK/V2 (cheaper and easier).
+You will also need an SWD programmer (only once, to unlock nRF52 and flash the bootloader as in [[Software]], then it's all USB updates). The most advanced option is to get a Bluepill board (you will also need UART adapter to program it, if you don't have one). Or you can use ST-LINK/V2 (cheaper and easier).
 
 #### ST-LINK/V2
 
