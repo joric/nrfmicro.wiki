@@ -76,7 +76,7 @@ Li-Po battery uses RAW and GND pins (check for 4.2V charging voltage after assem
 
 ### Jumpers
 
-Pro Micros on Corne are usually flipped, if you got Corne with hotswap sockets you can use those jumpers to keep antenna up. top 4 rows of pins can be flipped by those jumpers, bottom 8 rows of pins could be just remapped, see [custom_board.h](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/board/custom_board.h) (build with "CFLAGS +=-DFLIPPED_NRFMICRO").
+Pro Micros on Corne are usually flipped, if you got Corne with hotswap sockets you can use those jumpers to keep antenna up. top 4 rows of pins can be flipped by those jumpers, bottom 8 rows of pins could be just remapped, see [custom_board.h](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/board/custom_board.h) (build with `CFLAGS +=-DFLIPPED_NRFMICRO`).
 
 * regular nRFMicro - jumpers on the USB connector side
 * flipped nRFMicro - jumpers on the on/off switch side
