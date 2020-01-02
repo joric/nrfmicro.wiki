@@ -74,6 +74,10 @@ It's better to pre-tin underside pads to make a layer of solder, it should be as
 
 Li-Po battery uses RAW and GND pins (check for 4.2V charging voltage after assembly). Avoid reverse polarity! If charging circuit appears dead, replace 1N5819 or MCP73831, they fry first.
 
+### Jumpers
+
+Pro Micros on Corne are usually flipped, if you got Corne with hotswap sockets you can use those jumpers to keep antenna up. top 4 rows of pins can be flipped by those jumpers, bottom 8 rows of pins could be just remapped, as [here](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/board/custom_board.h) (build with CFLAGS += -DFLIPPED_NRFMICRO).
+
 ## Testing
 
 Testing firmware for nRFMicro 0.03 (copy this file to the USB Mass Storage device):
