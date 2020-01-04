@@ -78,7 +78,7 @@ There's a new firmware that reads json layouts from the USB drive (not ported ye
 * High voltage supply option for nRF52840 (needs an inductor between VCC and DCCH and enabled DCDCEN0 register to activate the internal DC/DC converter, default is DCDCEN1).
 * Maybe remap pins the way it would not need to solder underside pins at all? There would be 18 GPIOs on the outer edge if we reuse XL1/XL2 and P0.18 (RESET) pins (see [[Pinout]]). Reusing RESET might be impossible though. See [minimal-outer-pins](https://github.com/joric/nrfmicro/tree/minimal-outer-pins) branch.
 
-## More about high voltage supply
+## High voltage mode
 
 It's not implemented yet neither in 0.03 nor in the upcoming 1.0 but it's possible to get rid of external voltage regulator altogether and use internal regulator built in nRF52840.
 
