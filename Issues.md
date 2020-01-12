@@ -50,7 +50,7 @@ It could be problematic but possible to cut through the VCC line for the LEDs on
 
 Circuitjs simulation for the power switch: http://tinyurl.com/y4haxmmq
 
-![](https://i.imgur.com/FYKFFRW.jpg)
+[![](https://i.imgur.com/FYKFFRW.jpg)](http://tinyurl.com/y4haxmmq)
 
 1. Single N-MOSFET (Si2036) disconnects GND, there's no room for the second GND net. FAIL.
 2. Single P-MOSFET (AO3047) disconnects VCC at logical 1, interferes with deep sleep. FAIL.
