@@ -1,4 +1,4 @@
-Please note that most of the work is done by [sekigon-gonnoc](https://github.com/sekigon-gonnoc). He writes and maintans the actual QMK nrf52 upstream I use, so please base all your forks off his firmware:
+Please note that most of the work is done by [sekigon-gonnoc](https://github.com/sekigon-gonnoc). He writes and maintans the actual QMK nrf52 upstream I use, so please base all your forks off his software:
 
 * https://github.com/sekigon-gonnoc/qmk_firmware
 
