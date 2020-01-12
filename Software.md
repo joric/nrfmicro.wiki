@@ -1,4 +1,6 @@
-Please note that most of the work is done here: https://github.com/sekigon-gonnoc/qmk_firmware this is the actual QMK nrf52 upstream so please use it as a base for all your forks.
+Please note that most of the work is done by [sekigon-gonnoc](https://github.com/sekigon-gonnoc). He writes and maintans the actual QMK nrf52 upstream I use, so please base all your forks off his firmware:
+
+* https://github.com/sekigon-gonnoc/qmk_firmware
 
 Specific keyboard firmware moved to a separate wiki: https://github.com/joric/qmk/wiki
 
