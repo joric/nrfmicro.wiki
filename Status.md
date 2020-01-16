@@ -1,5 +1,5 @@
 ## Build log
-* 2020-16-01 - pcbs.io seems lost, ordered 6 [nRFMicro 1.0 on OSHPark](https://oshpark.com/shared_projects/qKXfBu0d) (see [devel branch](https://github.com/joric/nrfmicro/tree/devel))
+* 2020-16-01 - pcbs.io seems lost, reordered [nRFMicro 1.0 boards on OSHPark](https://oshpark.com/shared_projects/qKXfBu0d) (see [devel branch](https://github.com/joric/nrfmicro/tree/devel))
 * 2019-11-05 - nRFMicro 1.0 PCBs shipped from pcbs.io, tracking number created
 * 2019-11-02 - tried to remove inner pads ([minimal-outer-pins](https://github.com/joric/nrfmicro/tree/minimal-outer-pins) branch), but it lacks reset pin
 * 2019-10-17 - layouted and ordered [devel](https://github.com/joric/nrfmicro/tree/devel) branch (nrfmicro-1.0, with an extra mosfet, Si2036) for free (got [$12 credit](https://i.imgur.com/lZRT0hS.jpg) from referrals on [pcbs.io](https://pcbs.io/share/rEVPb), thank you guys!).
