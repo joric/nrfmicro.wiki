@@ -81,7 +81,9 @@ Pro Micros on Corne are usually flipped, if you got Corne with hotswap sockets y
 
 ### Battery
 
-Li-Po battery uses RAW and GND pins (check for 4.2V charging voltage after assembly). Avoid reverse polarity! If charging circuit appears dead, replace 1N5819 or MCP73831, they fry first.
+Li-Po battery uses RAW and GND pins (check for 4.2V charging voltage after assembly). Avoid reverse polarity! If charging circuit appears dead, replace 1N5819 or MCP73831, they fry first. I got those batteries:
+* https://www.aliexpress.com/item/32973664026.html 
+501230 means 50x12x3.0 mm, they [fit](https://i.imgur.com/O1yX529.jpg) under ProMicros but it's enough place for larger ones, I'd rather go for 14 mm wide and 2.5mm tall, you could search for 501425 for example.
 
 ## Testing
 
