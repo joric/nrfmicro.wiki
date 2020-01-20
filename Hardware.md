@@ -87,7 +87,7 @@ Li-Po battery uses RAW and GND pins (check for 4.2V charging voltage after assem
 
 They [fit](https://i.imgur.com/O1yX529.jpg) under Pro Micros and there's enough place for larger ones, so I'd rather go for 14 mm wide and 2.5mm tall, you could search for 501425 lipo for example.
 
-### Battery life
+#### Battery life
 
 Author of https://github.com/sekigon-gonnoc/BLE-Micro-Pro commented on battery life [here](https://twitter.com/_gonnoc/status/1108306431579553794):
 
