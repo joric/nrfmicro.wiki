@@ -87,6 +87,12 @@ Li-Po battery uses RAW and GND pins (check for 4.2V charging voltage after assem
 
 They [fit](https://i.imgur.com/O1yX529.jpg) under Pro Micros and there's enough place for larger ones, so I'd rather go for 14 mm wide and 2.5mm tall, you could search for 501425 lipo for example.
 
+### Battery life
+
+Author of https://github.com/sekigon-gonnoc/BLE-Micro-Pro commented on battery life [here](https://twitter.com/_gonnoc/status/1108306431579553794):
+
+_It higly depends on configuration and connection parameters which determine delay. With default parameters in master-slave configuration, current is 300uA while typing, <100uA in stanby (keyboard is connecting but you don't type), and <1uA in deep-sleep mode (no connection)._
+
 ## Testing
 
 Testing firmware for nRFMicro 0.03 (copy this file to the USB Mass Storage device):
