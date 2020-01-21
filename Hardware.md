@@ -84,7 +84,7 @@ Li-Po battery uses RAW and GND pins (check for 4.2V charging voltage after assem
 #### Compatible batteries
 
 Literally every 3.7V Li-Po is fine (501230 [fits under Pro Micros](https://i.imgur.com/O1yX529.jpg)
-and leaves space, you can try 501425):
+just fine, you can also try 501425):
 
 * https://www.aliexpress.com/item/32973664026.html ($4.73 for 4 pcs, 501230 is 50x12x3.0mm)
 
