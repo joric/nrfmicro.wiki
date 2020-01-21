@@ -94,7 +94,7 @@ Author of https://github.com/sekigon-gonnoc/BLE-Micro-Pro commented on battery l
 
 _It higly depends on configuration and connection parameters which determine delay. With default parameters in master-slave configuration, current is 300uA while typing, <100uA in stanby (keyboard is connecting but you don't type), and <1uA in deep-sleep mode (no connection)._
 
-So at 0.2mA average it will eat through a 130 mAh battery in about 130/0.2 = 650 hours (27 days).
+So at 0.2mA average it discharges a 130 mAh battery in about 130/0.2 = 650 hours (27 days).
 
 ## Testing
 
