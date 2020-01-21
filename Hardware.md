@@ -33,7 +33,7 @@ SW1  |C16168 |1|SMD | MSK-12C02 | SPDT Switch   |[$1.31 / 10](https://www.aliexp
 
 ### SWD Programmer
 
-You will also need an SWD programmer (only once, to unlock nRF52 and flash the bootloader as in [[Software]], then it's all USB). The most advanced option is to get a Bluepill board (you will also need UART adapter to program it, if you don't have one). Or you can use ST-LINK/V2 (cheaper and easier).
+You will also need an SWD programmer (only once, to unlock nRF52 and flash the bootloader as in [[Software]], then it's all USB). The most advanced option is to get a Bluepill board (you will also need UART adapter to program it, if you don't have one). Or you can use ST-LINK/V2 (easier).
 
 #### ST-LINK/V2
 
@@ -43,21 +43,17 @@ You can use ST-LINK/V2 and OpenOCD software (you won't need UART adapter then).
 
 ![](https://i.imgur.com/WUCKbaS.png)
 
-* **Pros**: cheaper, easier to use (you need the programmer only once anyway)
-
 #### Bluepill
+
+Bluepill needs Blackmagic firmware and external UART to program the Blackmagic firmware, but it provides two debugging COM ports on a single USB, and doesn't need the OpenOCD software.
 
 * [Bluepill - STM32F103C8T6 ARM STM32 Minimum System Development Board](https://www.aliexpress.com/item/32583160323.html) ($1.56)
 * [CP2102-based Micro USB to UART TTL Module](https://www.aliexpress.com/item//32650897782.html) ($0.98)
 
 ![](https://i.imgur.com/ds9N8w1.jpg)
 
-* **Cons**: needs Blackmagic firmware and external UART to program the Blackmagic firmware
-* **Pros**: two debugging COM ports on a single USB, doesn't need OpenOCD software
-
-Read more about SWD programmers here: https://github.com/joric/bluetosis/wiki/Uploading
-
-Read about unblocking and flashing the nRFMicro bootloader in the [[Software]] article.
+* Read more about SWD programmers here: https://github.com/joric/bluetosis/wiki/Uploading
+* Read about unblocking and flashing the nRFMicro bootloader in the [[Software]] article
 
 ### PCB manufacturers
 
