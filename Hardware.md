@@ -57,6 +57,8 @@ You can use ST-LINK/V2 and OpenOCD software (you won't need UART adapter then).
 
 Read more about SWD programmers here: https://github.com/joric/bluetosis/wiki/Uploading
 
+Read about unblocking and flashing the nRFMicro bootloader here: [[Software]].
+
 ### PCB manufacturers
 
 PCBS.io gerbers are now published on PCBS.io, so you don't really need to download anything. Takes about 9 days for the fabrication (black mask), ships with international USPS tracking number and costs $3.77 total for 4 PCBs.
