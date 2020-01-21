@@ -57,7 +57,7 @@ You can use ST-LINK/V2 and OpenOCD software (you won't need UART adapter then).
 
 Read more about SWD programmers here: https://github.com/joric/bluetosis/wiki/Uploading
 
-Read about unblocking and flashing the nRFMicro bootloader here: [[Software]].
+Read about unblocking and flashing the nRFMicro bootloader in the [[Software]] article.
 
 ### PCB manufacturers
 
