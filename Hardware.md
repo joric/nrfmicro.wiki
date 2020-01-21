@@ -45,7 +45,7 @@ You can use ST-LINK/V2 and OpenOCD software (you won't need UART adapter then).
 
 #### Bluepill
 
-Bluepill needs Blackmagic firmware and external UART to program the Blackmagic firmware, but it provides an additional debugging virtual COM port on the same USB, and doesn't need the OpenOCD software.
+Bluepill needs Blackmagic firmware and external UART to program the Blackmagic firmware, but it provides an additional virtual COM port for debugging, and doesn't need the OpenOCD software.
 
 * [Bluepill - STM32F103C8T6 ARM STM32 Minimum System Development Board](https://www.aliexpress.com/item/32583160323.html) ($1.56)
 * [CP2102-based Micro USB to UART TTL Module](https://www.aliexpress.com/item//32650897782.html) ($0.98)
