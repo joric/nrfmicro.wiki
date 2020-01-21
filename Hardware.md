@@ -81,14 +81,10 @@ Pro Micros on Corne are usually flipped, if you got Corne with hotswap sockets y
 
 Li-Po battery uses RAW and GND pins (check for 4.2V charging voltage after assembly). Avoid reverse polarity! If charging circuit appears dead, replace 1N5819 or MCP73831, they fry first.
 
-#### Compatible batteries
-
 Literally every 3.7V Li-Po works (501230 [fits under Pro Micros](https://i.imgur.com/O1yX529.jpg)
 just fine, you can also try 501425):
 
 * https://www.aliexpress.com/item/32973664026.html ($4.73 for 4 pcs, connector is JST-2P GH)
-
-#### Battery life
 
 Author of https://github.com/sekigon-gonnoc/BLE-Micro-Pro commented on battery life [here](https://twitter.com/_gonnoc/status/1108306431579553794):
 
