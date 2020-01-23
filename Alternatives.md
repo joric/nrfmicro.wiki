@@ -74,8 +74,8 @@ Not widely available but have a higher chance to be merged into QMK (better lice
 
 Used in nRFMicro, nRF52840-based, 13x18mm (13mm is a borderline for Pro Micro), sells for $5-$7 (sometimes can be found for $3.50).
 
-* https://www.aliexpress.com/item//32906661666.html
-* https://www.aliexpress.com/item//32944356249.html
+* https://www.aliexpress.com/item/32906661666.html
+* https://www.aliexpress.com/item/32944356249.html
 
 ![](https://i.imgur.com/sP3oQI6.png)
 
@@ -105,7 +105,7 @@ Used in [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro), nRF528
 
 nRF52840-based, 18x13.5x1.6mm, sells for $10.11
 
-* Aliexpress: https://www.aliexpress.com/item//32868365660.html ($10.11 for 1 pcs, ~$7 in bulks)
+* Aliexpress: https://www.aliexpress.com/item/32868365660.html ($10.11 for 1 pcs, ~$7 in bulks)
 
 ![](https://i.imgur.com/UtDb5IB.jpg)
 
@@ -113,8 +113,8 @@ nRF52840-based, 18x13.5x1.6mm, sells for $10.11
 
 nRF52840-based, 13.7x14.7mm, sells for $8.53 ($6 in bulks)
 
-* https://www.aliexpress.com/item//32984570877.html ($8.53)
-* https://www.aliexpress.com/item//32982453902.html ($59.27 for 10 pcs)
+* https://www.aliexpress.com/item/32984570877.html ($8.53)
+* https://www.aliexpress.com/item/32982453902.html ($59.27 for 10 pcs)
 
 Mind that anything that's wider than about 14mm won't fit on a Pro Micro footprint. This one ought to be 13.7x17.4mm and it fits just fine, and it's about the cheapest on Aliexpress ($8.53 total) but there's **NO USB**.
 
