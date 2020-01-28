@@ -70,7 +70,7 @@ Not widely available but have a higher chance to be merged into QMK (better lice
 
 ### BlueDuino Rev2
 
-Probably fully Pro Micro compatible (slightly larger so you can't use it on Corne, it obstructs OLED display). Does not have HID capabilities per se but probably can be flashed with CC254x HID firmware to be fully compatible with the current QMK codebase (atmega32u4 + HID via AT commands). Not tested. Costs $14 at seeedstudio. Does not have a charger on board. Schematic is open. The CC254x module (RL254x?) communicates with ATMega32U4 through the HardwareSerial Serial1 (RX1, TX0).
+Probably fully Pro Micro compatible (slightly larger so you can't use it on Corne, it obstructs OLED display). Does not have HID capabilities per se but probably can be flashed with CC254x HID firmware to be fully compatible with the current QMK codebase (atmega32u4 + HID via AT commands). Not tested. Costs $14 at seeedstudio. Does not have a charger on board. Schematic is open. The CC254x module ([ILT254](https://fccid.io/2AAXH-ILT254/User-Manual/User-manual-2126527)) communicates with ATMega32U4 through the HardwareSerial Serial1 (RX1, TX0).
 
 * https://wiki.aprbrother.com/en/BlueDuino_rev2.html
 * https://www.aliexpress.com/i/32382255292.html
