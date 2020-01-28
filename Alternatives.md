@@ -70,11 +70,11 @@ Not widely available but have a higher chance to be merged into QMK (better lice
 
 ### BlueDuino
 
+Does not have HID capabilities per se but probably can be flashed with CC254x HID firmware to be fully compatible with the current QMK codebase (atmega32u4 + HID via AT commands). Not tested. Costs $14 at seeedstudio. Does not have a charger on board.
+
 * https://wiki.aprbrother.com/en/BlueDuino_rev2.html
 * https://www.aliexpress.com/i/32382255292.html
 * https://www.seeedstudio.com/Blueduino-Rev2-Arduino-compatible-pius-BLE-CC2540-p-2550.html
-
-Does not have HID capabilities per se but probably can be flashed with CC254x HID firmware to be fully compatible with the current QMK codebase (atmega32u4 + HID via AT commands). Not tested. Costs $14 at seeedstudio. Does not have a charger on board.
 
 ![](https://i.imgur.com/YvAHaor.jpg)
 
