@@ -4,6 +4,8 @@ See [[Hardware]] article for BOM and build guide. See [[Status]] article for the
 
 Articles about nRFMicro-based keyboards moved here: http://github.com/joric/qmk/wiki
 
+Join BLE-Micro-Pro discord on the Japanese server here: https://discord.gg/MqufYtS
+
 ## nRFMicro Features
 * Built in KiCad and fully autorouted with [Freerouting](https://freerouting.org) (shouldn't be a problem to modify)
 * Same size as Pro Micro (18x33mm), has both MicroUSB and Type-C, Li-Po charger and BT 5.0
