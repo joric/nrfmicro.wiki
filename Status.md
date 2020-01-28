@@ -1,4 +1,5 @@
 ## Build log
+* 2020-29-01 - OSHPark shipped 6 nRFMicro PCBs (After Dark, clear mask on black substrate)
 * 2020-16-01 - pcbs.io seems lost, reordered [nRFMicro 1.0 boards on OSHPark](https://oshpark.com/shared_projects/qKXfBu0d) (see [devel branch](https://github.com/joric/nrfmicro/tree/devel))
 * 2019-11-05 - nRFMicro 1.0 PCBs shipped from pcbs.io, tracking number created
 * 2019-11-02 - tried to remove inner pads ([minimal-outer-pins](https://github.com/joric/nrfmicro/tree/minimal-outer-pins) branch), but it lacks reset pin
