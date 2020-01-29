@@ -43,6 +43,7 @@ NOT Pro-Micro compatible. Open source, nRF52840-based, assembled board sells for
 
 ![](https://docs.particle.io/assets/images/xenon-breadboard-05.png)
 
+There also new BlueNano boards in the repository but they still don't support USB connectivity (nRF52832-based).
 
 ### Arduino Nano 33 BLE
 
