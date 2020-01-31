@@ -71,7 +71,7 @@ It's better to pre-tin underside pads to make a layer of solder, it should be as
 
 Pro Micros on Corne are usually flipped, if you got Corne with hotswap sockets you can use those jumpers to keep antenna side up. top 4 rows of pins can be flipped by those jumpers, bottom 8 rows of pins could be just remapped, see [custom_board.h](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/board/custom_board.h) (build with `CFLAGS +=-DFLIPPED_NRFMICRO`).
 
-* regular Pro Micro - solder jumpers on the antenna side
+* regular Pro Micro - solder jumpers on the antenna side (bluetooth module side)
 * flipped Pro Micro - solder jumpers on the on/off switch side (keeps antenna side up) 
 
 ### Battery
