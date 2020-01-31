@@ -33,7 +33,7 @@ SW1  |C16168 |1|SMD | MSK-12C02 | SPDT Switch   |[$1.31 / 10](https://www.aliexp
 
 ### SWD Programmer
 
-You will also need an SWD programmer (only once, to unlock nRF52 and flash the bootloader as in [[Software]], then it's all USB). The most advanced option is to get a Bluepill board (you will also need UART adapter to program it, if you don't have one). Or you can use ST-LINK/V2 (easier).
+You will also need an SWD programmer (only once, to unlock nRF52 and flash the bootloader as in [[Software]], then it's all USB). The most advanced option is to get a Bluepill board (you will also need UART adapter to program it, if you don't have one). Or you can use ST-LINK/V2 (easier). Read more about unblocking and flashing the nRFMicro bootloader in the [[Software]] article.
 
 #### ST-LINK/V2
 
@@ -45,7 +45,7 @@ You can use ST-LINK/V2 and OpenOCD software (you won't need UART adapter then).
 
 #### Bluepill
 
-Bluepill needs Blackmagic firmware and external UART to program the Blackmagic firmware, but it provides an additional virtual COM port for debugging, and doesn't need the OpenOCD software. Read about unblocking and flashing the nRFMicro bootloader in the [[Software]] article, read more about flashing the Bluepill here: https://github.com/joric/bluetosis/wiki/Uploading.
+Bluepill needs Blackmagic firmware and external UART to program the Blackmagic firmware, but it provides an additional virtual COM port for debugging, and doesn't need the OpenOCD software. Read more about flashing the Bluepill here: https://github.com/joric/bluetosis/wiki/Uploading.
 
 * [Bluepill - STM32F103C8T6 ARM STM32 Minimum System Development Board](https://www.aliexpress.com/item/32583160323.html) ($1.56)
 * [CP2102-based Micro USB to UART TTL Module](https://www.aliexpress.com/item//32650897782.html) ($0.98)
