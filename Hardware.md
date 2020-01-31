@@ -52,7 +52,7 @@ Bluepill needs Blackmagic firmware and external UART to program the Blackmagic f
 
 ![](https://i.imgur.com/ds9N8w1.jpg)
 
-* Read more about SWD programmers here: https://github.com/joric/bluetosis/wiki/Uploading
+* Read more about flashing the Bluepill here: https://github.com/joric/bluetosis/wiki/Uploading
 * Read about unblocking and flashing the nRFMicro bootloader in the [[Software]] article
 
 ### PCB manufacturers
