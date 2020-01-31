@@ -73,13 +73,13 @@ You might need to patch the makefile tmk_core/nrf.mk beforehand if you're using 
 error: 'for' loop initial declarations are only allowed in C99 or C11 mode
 ```
 
-```
+```diff
 -CC = arm-none-eabi-gcc
 +CC = arm-none-eabi-gcc -std=c99
 ```
 
 And get rid of wchar_t size warnings:
-```
+```diff
 #  LDFLAGS += -L. $(NRFLIB)
 + LDFLAGS += -Wl,--no-wchar-size-warning
 ```
