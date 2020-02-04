@@ -4,7 +4,7 @@ See [[Hardware]] article for BOM and build guide. See [[Status]] article for the
 
 * Articles about nRFMicro-based keyboards moved here: http://github.com/joric/qmk/wiki
 * Join BLE-Micro-Pro channel on the Japanese discord here: https://discord.gg/MqufYtS
-* Read about alternative and prebuilt boards and modules here: [[Alternatives]].
+* Read about alternative and prebuilt boards and modules in the [[Alternatives]] article
 
 ## nRFMicro Features
 * Built in KiCad and fully autorouted with [Freerouting](https://freerouting.org) (shouldn't be a problem to modify)
