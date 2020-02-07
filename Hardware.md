@@ -106,7 +106,7 @@ Pin 0.26 detects battery presence (whether the battery switch is on or off). Use
     }
 ```
 
-I was under impression 0.26 can be configured as an analog pin. You can probably bridge 0.26 to the analog pin e.g. 0.05 on the backside to read actual battery voltage. Should be fixed in the next release.
+I was under impression 0.26 could be configured as an analog pin to read actual battery voltage but it couldn't. You can probably bridge 0.26 to the analog pin e.g. 0.05 on the backside.
 
 ### Indicator LEDs
 
