@@ -76,7 +76,7 @@ There's a new firmware that reads json layouts from the USB drive (not ported ye
 
 * Move battery signal from 0.26 to 0.02-0.05 or 0.28-0.31 (analog pins) to actually read voltage (you can probably bridge 0.26 to the analog pin e.g. 0.05 on the backside).
 
-## Long term future plans (no TBD)
+### Long term future plans (no TBD)
 
 * Use [Goldfish](https://github.com/Dr-Derivative/Goldfish)-style [Type-C midmount](https://www.digikey.sg/-/media/Images/Article%20Library/TechZone%20Articles/2018/December/USB%20Type-C%20USB%20PD%20USB%2031%20Gen%202%20New%20Standards/article-2018december-usb-type-c-fig2.jpg) for the next generation, e.g. from [Aliexpress, $1.15 for 10 pcs](https://www.aliexpress.com/item/32998900371.html) (USB-C is way taller than everything else on the board, even the shielded module).
 * Add power control mosfet to disconnect power-hungry switchboards such as HHKB Pro 2
