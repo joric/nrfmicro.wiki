@@ -111,6 +111,12 @@ I was under impression 0.26 could be configured as an analog pin but it only det
 
 Onboard Red LED should blink if battery is not connected or the power switch is off, it's normal (it's wired directly to the charger). Onboard Blue LED is internally connected to the unused pin (P1.10) and controlled from firmware.
 
+### External Crystal
+
+The 32.768 kHz external crystal is optional (QMK firmware does not use it). I'm going to get rid of it altogether. If anything you can solder it directly to the module, as [here](https://devzone.nordicsemi.com/f/nordic-q-a/40627/zigbee-coordinator-production-configuration-missing-or-invalid/158061#158061):
+
+![](https://i.imgur.com/OZ08wIdm.jpg)
+
 ## Testing
 
 Testing firmware for nRFMicro 0.03 (copy this file to the USB Mass Storage device):
