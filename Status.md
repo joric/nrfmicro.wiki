@@ -72,6 +72,10 @@ There's a new firmware that reads json layouts from the USB drive (not ported ye
 * https://github.com/sekigon-gonnoc/BLE-Micro-Pro/tree/master/AboutDefaultFirmware
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro
 
+## TODO
+
+* Move battery voltage reader from p0.26 to P00..P06 (analog pins) to actually read voltage
+
 ## Long term future plans (no TBD)
 
 * Use [Goldfish](https://github.com/Dr-Derivative/Goldfish)-style [Type-C midmount](https://www.digikey.sg/-/media/Images/Article%20Library/TechZone%20Articles/2018/December/USB%20Type-C%20USB%20PD%20USB%2031%20Gen%202%20New%20Standards/article-2018december-usb-type-c-fig2.jpg) for the next generation, e.g. from [Aliexpress, $1.15 for 10 pcs](https://www.aliexpress.com/item/32998900371.html) (USB-C is way taller than everything else on the board, even the shielded module).
