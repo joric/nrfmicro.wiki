@@ -74,7 +74,7 @@ There's a new firmware that reads json layouts from the USB drive (not ported ye
 
 ## TODO
 
-* Move battery signal from 0.26 to 0.02-0.05 or 0.28-0.31 (analog pins) to actually read voltage (you can probably bridge 0.26 to the analog pin e.g. 0.05 on the backside).
+* Move battery signal from 0.26 to 0.02-0.05 or 0.28-0.31 (analog pins) to actually read voltage (you can probably bridge 0.26 to the analog pin on the backside).
 
 ### Long term future plans (no TBD)
 
