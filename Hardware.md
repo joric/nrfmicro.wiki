@@ -89,7 +89,7 @@ _It higly depends on configuration and connection parameters which determine del
 
 So at 0.2mA average it discharges a 130 mAh battery in about 130/0.2 = 650 hours (27 days).
 
-### Battery Pin
+### Switch Pin
 
 Pin 0.26 detects whether the battery switch ON or OFF (in wired mode). Used as BT mode switcher in [Jian BLE](https://github.com/joric/qmk/blob/nrf52-jian/keyboards/jian_ble/master/master.c#L37) with an internal (software) pulldown:
 
