@@ -89,6 +89,25 @@ _It higly depends on configuration and connection parameters which determine del
 
 So at 0.2mA average it discharges a 130 mAh battery in about 130/0.2 = 650 hours (27 days).
 
+### Battery Pin
+
+Pin 0.26 detects battery presence (whether the battery switch is on or off). Used as BT mode switcher in [Jian BLE](https://github.com/joric/qmk/blob/nrf52-jian/keyboards/jian_ble/master/master.c#L37) with an internal pulldown:
+
+```
+#define SWITCH_PIN GPIO(0,26)
+...
+    nrf_gpio_cfg_input(SWITCH_PIN, NRF_GPIO_PIN_PULLDOWN);
+...
+    if (nrf_gpio_pin_read(SWITCH_PIN)) {
+        // battery switch is ON
+    } else {
+        nrf_gpio_pin_clear(LED_PIN);
+        // battery switch is OFF
+    }
+```
+
+I was under impression 0.26 can be configured as an analog pin but analog pins on nRF52 are fixed. You can probably bridge 0.26 to the analog pin e.g. 0.05 on the backside.
+
 ### Indicator LEDs
 
 Onboard Red LED should blink if battery is not connected or the power switch is off, it's normal (it's wired directly to the charger). Onboard Blue LED is internally connected to the unused pin (P1.10) and controlled from firmware.
