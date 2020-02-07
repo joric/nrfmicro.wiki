@@ -106,7 +106,7 @@ Pin 0.26 detects battery presence (whether the battery switch is on or off). Use
     }
 ```
 
-I was under impression 0.26 can be configured as an analog pin but analog pins on nRF52 are fixed. You can probably bridge 0.26 to the analog pin e.g. 0.05 on the backside to read actual battery voltage.
+I was under impression 0.26 can be configured as an analog pin. You can probably bridge 0.26 to the analog pin e.g. 0.05 on the backside to read actual battery voltage. Should be fixed in next releases.
 
 ### Indicator LEDs
 
