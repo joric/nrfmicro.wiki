@@ -105,7 +105,7 @@ if (nrf_gpio_pin_read(SWITCH_PIN)) {
 }
 ```
 
-I was under impression 0.26 could be configured as an analog pin to read actual battery voltage but it couldn't. You can probably bridge 0.26 to the analog pin e.g. 0.05 on the backside.
+I was under impression 0.26 could be configured as an analog pin to read actual battery voltage but it couldn't and only detects the switch position for now. You can try to bridge 0.26 to the analog pin e.g. 0.05 on the backside.
 
 ### Indicator LEDs
 
