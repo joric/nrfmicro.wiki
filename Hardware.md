@@ -107,7 +107,7 @@ if (nrf_gpio_pin_read(SWITCH_PIN)) {
 }
 ```
 
-I was under impression 0.26 could be configured as an analog pin but it only detects two logic levels. You can try to bridge 0.26 to analog pins (0.02-0.05 or 0.28-0.31) e.g. 0.04 on the backside to read the actual battery voltage. If you use the internal pull down of 13kOhms and then bridge that 0.26 to analog pin, you'll get a useable range of 2.37V (at 4.2V) to 1.36 (at 2.4V).
+I was under impression 0.26 could be configured as an analog pin but it only detects two logic levels. You can try to bridge 0.26 to analog pins (0.02-0.05 or 0.28-0.31) e.g. 0.04/AIN2 on the backside to read the actual battery voltage. If you use the internal pull down of 13kOhms and then bridge that 0.26 to analog pin, you'll get a useable range of 2.37V (at 4.2V) to 1.36 (at 2.4V).
 
 ### Indicator LEDs
 
