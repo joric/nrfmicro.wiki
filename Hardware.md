@@ -93,7 +93,7 @@ So at 0.2mA average it discharges a 130 mAh battery in about 130/0.2 = 650 hours
 
 ### Switch Pin
 
-Pin 0.26 detects whether the battery switch (SW1) is ON or OFF in wired mode (it disconnects battery from the BT module while keeping it connected to the charger). Used as wireless/wired mode switcher in [Jian BLE](https://github.com/joric/qmk/blob/nrf52-jian/keyboards/jian_ble/master/master.c#L37) with an internal (software) pulldown:
+Pin 0.26 detects whether the battery switch (SW1) is ON or OFF in wired mode (the switch disconnects battery from the BT module while keeping it connected to the charger). Used as wireless/wired mode switcher in [Jian BLE](https://github.com/joric/qmk/blob/nrf52-jian/keyboards/jian_ble/master/master.c#L37) with an internal (software) pulldown:
 
 ```cpp
 #define SWITCH_PIN GPIO(0,26)
