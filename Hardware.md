@@ -83,6 +83,8 @@ just fine, you can also try 501425):
 
 * https://www.aliexpress.com/item/32973664026.html ($4.73 for 4 pcs, connector is JST-2P GH)
 
+#### Battery Life
+
 Author of https://github.com/sekigon-gonnoc/BLE-Micro-Pro commented on battery life [here](https://twitter.com/_gonnoc/status/1108306431579553794):
 
 _It higly depends on configuration and connection parameters which determine delay. With default parameters in master-slave configuration, current is 300uA while typing, <100uA in stanby (keyboard is connecting but you don't type), and <1uA in deep-sleep mode (no connection)._
