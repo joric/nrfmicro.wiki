@@ -19,6 +19,8 @@ Does NOT support wired connection (uses nRF52832-based E73-2G4M04S1B module, so 
 * https://github.com/jpconstantineau/BlueMicro_BLE (firmware)
 * https://github.com/joric/qmk_firmware/wiki/jian_bm (alternative firmware)
 
+There also new BlueNano boards in the repository but they still don't support USB connectivity (nRF52832-based).
+
 ![](https://i.imgur.com/rNmEYr4.jpg)
 
 ### Adafruit Feather nRF52840 Express
@@ -42,8 +44,6 @@ NOT Pro-Micro compatible. Open source, nRF52840-based, assembled board sells for
 * https://github.com/particle-iot/xenon
 
 ![](https://docs.particle.io/assets/images/xenon-breadboard-05.png)
-
-There also new BlueNano boards in the repository but they still don't support USB connectivity (nRF52832-based).
 
 ### Arduino Nano 33 BLE
 
