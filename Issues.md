@@ -2,7 +2,7 @@
 
 Earlier revisions had flipped USB-C and needed 5.1K pulldown resistors on CC pins to for C-C cables so they've really supported only MicroUSB connectors and cables. Fixed in revision 0.03.
 
-### Lags
+### Reception
 
 Stock QMK nrf52 is pretty laggy. Use these settings from [let's split BLE config.h](https://github.com/sekigon-gonnoc/qmk_firmware/blob/nrf52/keyboards/lets_split_ble/config.h) to make it better.
 
