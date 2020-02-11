@@ -3,7 +3,7 @@ Supposed to be assembled by LCSC. Currently in the midmount branch.
 ## TODO
 
 * ~~Import reference nRF52840 layout with high voltage mode (var4) into Kicad~~
-* Port Li-Po charging circuit and power switch
+* Implement Li-Po charging circuit and power switch
 
 ## Components
 
