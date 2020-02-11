@@ -6,7 +6,7 @@ Supposed to be assembled by LCSC. Currently in the midmount branch.
 
 ## Components
 
-Supposed to use LCSC components only. All prices are for 10+ units. Small SMDs are in 0201 packages.
+Supposed to use LCSC components only. All prices are for 10+ units. Most SMDs are 0201 package.
 
 Name | LCSC PN | Price | Qty | Package |Description
 ---|---|--:|:-:|---|---
