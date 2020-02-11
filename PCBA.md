@@ -8,7 +8,7 @@ Supposed to be assembled by LCSC. Currently in the midmount branch.
 
 Supposed to use LCSC components only. All prices are for 10+ units. Most SMDs are 0201.
 
-ID| LCSC PN | Price | N | Mfr.Part | Package |Description
+ID| LCSC PN | Price | # | Mfr.Part | Package |Description
 ---|---|--:|:-:|---|---|---
 U1   |[C190794](https://lcsc.com/product-detail/Others_Nordic-Semicon_NRF52840-QIAA-R_Nordic-Semicon-NRF52840-QIAA-R_C190794.html)|$4.41|1|NRF52840-QIAA-R|AQFN-73|nRF52840
 J1   |[C168688](https://lcsc.com/product-detail/USB-Connectors_Jing-Extension-of-the-Electronic-Co-C168688_C168688.html)|$0.31|1|C168688|SMD|Midmount USB-C
