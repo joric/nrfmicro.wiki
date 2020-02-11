@@ -1,4 +1,4 @@
-Supposed to be assembled by LCSC. Currently in the midmount branch.
+Supposed to be assembled by LCSC. Currently in the [midmount](https://github.com/joric/nrfmicro/tree/midmount) branch.
 
 ## TODO
 
