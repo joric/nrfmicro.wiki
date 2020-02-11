@@ -1,8 +1,8 @@
-Supposed to be assembled by LCSC. Currently in the midmount branch.
+Supposed to be assembled by LCSC. Currently in the midmount branch. Low profile, no external modules.
 
 ## TODO
 
-* Import reference nRF52840 layout with high power mode into Kicad
+* Import reference nRF52840 layout with high voltage mode into Kicad
 
 ## Components
 
