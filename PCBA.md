@@ -8,5 +8,8 @@ Supposed to be assembled by LCSC. Currently in the midmount branch.
 
 Supposed to use LCSC components only. All prices are for 10+ units.
 
-* [C190794](https://lcsc.com/product-detail/Others_Nordic-Semicon_NRF52840-QIAA-R_Nordic-Semicon-NRF52840-QIAA-R_C190794.html) - nRF52840 in AQFN-73 package, $4.415
-* [C168688](https://lcsc.com/product-detail/USB-Connectors_Jing-Extension-of-the-Electronic-Co-C168688_C168688.html) - Midmount USB-C, $0.31
+
+Name | LCSC PN | Price | Qty | Package | Value | Description
+---|---|:-:|---|---|---|---
+U1   |[C190794](https://lcsc.com/product-detail/Others_Nordic-Semicon_NRF52840-QIAA-R_Nordic-Semicon-NRF52840-QIAA-R_C190794.html)|1|$4.415|AQFN-73|nRF52840
+J1   |[C168688](https://lcsc.com/product-detail/USB-Connectors_Jing-Extension-of-the-Electronic-Co-C168688_C168688.html)|1|SMD|MC-372| USB-C 16-pin 
