@@ -1,4 +1,4 @@
-Supposed to be assembled by LCSC. Currently in the midmount branch. Low profile, no external modules.
+Supposed to be assembled by LCSC. Currently in the midmount branch.
 
 ## TODO
 
