@@ -1,6 +1,6 @@
 Supposed to be assembled by LCSC. Currently in the midmount branch.
 
-##TODO
+## TODO
 
 * Import reference nRF52840 layout with high power mode into Kicad
 
