@@ -1,5 +1,7 @@
 Supposed to be assembled by JLCPCB. Currently [midmount](https://github.com/joric/nrfmicro/tree/midmount) branch (in progress).
 
+Schematics is mostly taken from the [reference layouts](http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip) (ver 4 with high voltage mode, with the internal voltage regulator).
+
 ## Components
 
 Supposed to use LCSC components only. All prices are for 10+ units. Most SMDs are 0201.
