@@ -1,4 +1,4 @@
-Supposed to be assembled by JLCPCB with LCSC components. Currently [midmount](https://github.com/joric/nrfmicro/tree/midmount) branch (in progress).
+Supposed to be assembled by JLCPCB. Currently [midmount](https://github.com/joric/nrfmicro/tree/midmount) branch (in progress).
 
 ## Components
 
