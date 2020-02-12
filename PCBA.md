@@ -1,9 +1,4 @@
-Supposed to be assembled by JLCPCB with LCSC components. Currently in the [midmount](https://github.com/joric/nrfmicro/tree/midmount) branch.
-
-## TODO
-
-* ~~Import reference nRF52840 layout with high voltage mode (var4) into Kicad~~
-* Implement Li-Po charging circuit and power switch
+Supposed to be assembled by JLCPCB with LCSC components. Currently [midmount](https://github.com/joric/nrfmicro/tree/midmount) branch (in progress).
 
 ## Components
 
