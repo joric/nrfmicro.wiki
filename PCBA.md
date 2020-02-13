@@ -1,6 +1,6 @@
-Automated PCBA (Printed Circuit Board Assembly), is required for mass production. The goal is to get a Pro Micro-sized, cheap, single-sided low profile nRF52840 board with Li-Po charger and USB-C. See [midmount](https://github.com/joric/nrfmicro/tree/midmount) branch (in progress). I'm currently trying to use LCSC components only, so no prebuilt BT modules.
+Automated PCBA (Printed Circuit Board Assembly), is required for mass production. The goal is to get a Pro Micro-sized, cheap, single-sided low profile nRF52840 board with Li-Po charger and USB-C. See [midmount](https://github.com/joric/nrfmicro/tree/midmount) branch (in progress).
 
-Schematics is mostly taken from the [reference layouts](http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip) (ver 4 with high voltage mode, with the internal voltage regulator). 
+Schematics is mostly taken from the [reference layouts](http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip) (ver 4 with high voltage mode, with the internal voltage regulator). I'm trying to use LCSC components only, so no prebuilt BT modules.
 
 PCBA can be done by either Elecrow ([example setup](https://github.com/ai03-2725/Unified-Daughterboard)), PCBWay, or JLCPCB (recently [started](https://mysku.ru/blog/china-stores/75773.html) selling PCBA). Uses single-sided design for the flatter profile (probably saves on PCB assembly, also note [JLCPCB PCBA](https://jlcpcb.com/smt-assembly) is yet limited to single side, green mask PCBs only, and minimum size is 20x20mm).
 
