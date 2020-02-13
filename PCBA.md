@@ -2,8 +2,6 @@ Automated PCBA (Printed Circuit Board Assembly), is required for mass production
 
 PCBA can be done by either Elecrow ([example setup](https://github.com/ai03-2725/Unified-Daughterboard)), AllPCB, or JLCPCB (recently [started](https://mysku.ru/blog/china-stores/75773.html) selling PCBA). Uses single-sided design for the flatter profile (probably saves on PCB assembly, also note [JLCPCB PCBA](https://jlcpcb.com/smt-assembly) is yet limited to single side, green mask PCBs only, and minimum size is 20x20mm).
 
-Schematics is mostly taken from the [reference layouts](http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip) (ver 4 with high voltage mode, with the internal voltage regulator). I'm trying to use LCSC components only, so no prebuilt BT modules.
-
 A quick overview of some PCB fabs by ai03 (from [here](https://discordapp.com/channels/546284306482462731/620457733979897857/672197712447537152)):
 
 * JLCPCB: Extremely cheap, extremely fast. Can do assembly of SMT parts within their inventory of less than 100 units in green mask only for dirt cheap. Very good choice for prototyping. Occasionally shoddy quality, so not the first pick for production runs.
@@ -15,6 +13,12 @@ A quick overview of some PCB fabs by ai03 (from [here](https://discordapp.com/ch
 ![](https://github.com/joric/nrfmicro/raw/midmount/hardware/front.png)
 
 ![](https://github.com/joric/nrfmicro/raw/midmount/hardware/back.png)
+
+## Schematic
+
+Schematics is mostly taken from the [reference layouts](http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip) (ver 4 with high voltage mode, with the internal voltage regulator). I'm trying to use LCSC components only, so no prebuilt BT modules.
+
+PCB antenna is taken from [nRF52840-Dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle) Altium source files (probably will reuse more tracerouting from there in the future).
 
 ## Components
 
