@@ -35,3 +35,4 @@ X2|[C99009](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Seiko-Epson-F
 * https://github.com/ai03-2725/Unified-Daughterboard
 * https://github.com/jpconstantineau/NRF52-Board/
 * http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip
+* https://devzone.nordicsemi.com/f/nordic-q-a/44409/spec-of-the-nrf52840-dongle-pcb-antenna
