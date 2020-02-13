@@ -12,7 +12,7 @@ Schematics is mostly taken from the [reference layouts](http://infocenter.nordic
 
 ## Components
 
-Currently limited to LCSC components only. All prices are for 10+ units. Most SMDs are 0201.
+LCSC components only. Prices are for 10+ units. Most SMDs are 0201, large capacitors are 0402.
 
 ID| LCSC PN | Price | Qt | Mfr.Part | Package |Description
 ---|---|--:|:-:|---|---|---
