@@ -4,7 +4,7 @@ PCBA can be done by either Elecrow ([example setup](https://github.com/ai03-2725
 
 Schematics is mostly taken from the [reference layouts](http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip) (ver 4 with high voltage mode, with the internal voltage regulator). I'm trying to use LCSC components only, so no prebuilt BT modules.
 
-A quick overview of PCBA services by Ai03 (from [here](https://discordapp.com/channels/546284306482462731/620457733979897857/672197712447537152)):
+A quick overview of some PCB fabs by ai03 (from [here](https://discordapp.com/channels/546284306482462731/620457733979897857/672197712447537152)):
 
 * JLCPCB: Extremely cheap, extremely fast. Can do assembly of SMT parts within their inventory of less than 100 units in green mask only for dirt cheap. Very good choice for prototyping. Occasionally shoddy quality, so not the first pick for production runs.
 * AllPCB: Pretty good as well for speed and price. Single sided alu is cheap if you want to make cheap case parts for sandwich boards, although the edge cuts on them can be a tad rough. Can be used for production runs as well, especially for unassembled boards.
