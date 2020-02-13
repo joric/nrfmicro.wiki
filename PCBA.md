@@ -2,6 +2,12 @@ Supposed to be assembled by JLCPCB. Currently [midmount](https://github.com/jori
 
 Schematics is mostly taken from the [reference layouts](http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip) (ver 4 with high voltage mode, with the internal voltage regulator). The goal is to make a Pro Micro-sized, cheap, mass production friendly, single-sided low profile nRF52840 board with Li-Po charger and USB-C.
 
+## Images
+
+![](https://github.com/joric/nrfmicro/raw/midmount/hardware/front.png)
+
+![](https://github.com/joric/nrfmicro/raw/midmount/hardware/back.png)
+
 ## Components
 
 Supposed to use LCSC components only. All prices are for 10+ units. Most SMDs are 0201.
