@@ -12,7 +12,7 @@ PCBA can be done by either Elecrow ([example setup](https://github.com/ai03-2725
 
 ## Components
 
-Supposed to use LCSC components only. All prices are for 10+ units. Most SMDs are 0201.
+Currently limited to LCSC components only. All prices are for 10+ units. Most SMDs are 0201.
 
 ID| LCSC PN | Price | Qt | Mfr.Part | Package |Description
 ---|---|--:|:-:|---|---|---
