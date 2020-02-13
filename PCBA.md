@@ -1,4 +1,4 @@
-Supposed to be assembled by JLCPCB. Currently [midmount](https://github.com/joric/nrfmicro/tree/midmount) branch (in progress).
+PCB Assembly, the project currently uses [midmount](https://github.com/joric/nrfmicro/tree/midmount) branch (in progress).
 
 Schematics is mostly taken from the [reference layouts](http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip) (ver 4 with high voltage mode, with the internal voltage regulator). The goal is to make a Pro Micro-sized, cheap, mass production friendly, single-sided low profile nRF52840 board with Li-Po charger and USB-C.
 
