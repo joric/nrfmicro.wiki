@@ -28,9 +28,10 @@ NOT Pro-Micro compatible. Uses MDBT50Q module. Schematic and PCB are open source
 * https://learn.adafruit.com/adafruit-itsybitsy-nrf52840-express
 * https://www.reddit.com/r/MechanicalKeyboards/comments/f3uod6/made_a_bluetoothwired_split_ergo_keyboard/
 
-Slightly smaller than Adafruit Feather nRF52840 Express, sells for $17.95. NOT Pro Micro compatible.
+Smaller than Adafruit Feather nRF52840 Express, same size as Pro Micro, 1.4" long by 0.7" wide (36x18mm), has 6 power pins, 21 digital GPIO pins (6 of which can be analog in), sells for $17.95. Pinout is NOT Pro Micro compatible. Still uses MicroUSB instead of USB-C. Double sided, so no low profile either.
 
-![](https://cdn-shop.adafruit.com/1200x900/4481-00.jpg)
+![](https://cdn-learn.adafruit.com/assets/assets/000/086/932/medium800/adafruit_products_ItsynRF_Top.jpg?1579130852)
+![](https://cdn-learn.adafruit.com/assets/assets/000/086/933/medium800/adafruit_products_ItsynRF_Back.jpg?1579130863)
 
 ### Particle.io Xenon
 
