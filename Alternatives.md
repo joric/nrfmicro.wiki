@@ -11,18 +11,6 @@ Pro-Micro compatible. Uses [Lairdtech BL654](https://www.lairdconnect.com/bl654-
 
 ![](https://booth.pximg.net/c/620x620/9eb59d13-a644-4951-8279-08a5340df148/i/1177319/2aa406c2-97a5-445d-8579-af781a6cc70d_base_resized.jpg)
 
-### BlueMicro
-
-Does NOT support wired connection (uses nRF52832-based E73-2G4M04S1B module, so no hardware USB) but has Li-Po charger on board (USB is used only for charging). Runs its own firmware but it's possible to run full QMK (nrf52 branch) on it, see [jian_bm](https://github.com/joric/qmk_firmware/wiki/jian_bm). The board is much longer than a regular Pro Micro so it's not really suited for the small keyboards such as Corne and Jian (Iris is fine). No indicator LEDs.
-
-* https://github.com/jpconstantineau/NRF52-Board (hardware)
-* https://github.com/jpconstantineau/BlueMicro_BLE (firmware)
-* https://github.com/joric/qmk_firmware/wiki/jian_bm (alternative firmware)
-
-There also new BlueNano boards in the repository but they still don't support USB connectivity (nRF52832-based).
-
-![](https://i.imgur.com/rNmEYr4.jpg)
-
 ### Adafruit Feather nRF52840 Express
 
 NOT Pro-Micro compatible. Uses MDBT50Q module. Schematic and PCB are open source. Sells for $24.95. No QMK firmware available.
@@ -97,6 +85,19 @@ Probably fully Pro Micro compatible (slightly larger so you can't use it on Corn
 No specs and no QMK available. Looks like a regular Pro Micro with 2.4G NRF24L01 (non-bluetooth) radio on board.
 
 ![](https://ae01.alicdn.com/kf/Hea2053ebe0b2458fa1c792e625c9964ej/TENSTAR-ROBOT-Pro-Micro-With-the-bootloader-Black-Blue-ATmega32U4-5V-16MHz-Module-controller-Mega32U4-leonardo.jpg_640x640.jpg)
+
+### BlueMicro
+
+Does NOT support wired connection (uses nRF52832-based E73-2G4M04S1B module, so no hardware USB) but has Li-Po charger on board (USB is used only for charging). Runs its own firmware but it's possible to run full QMK (nrf52 branch) on it, see [jian_bm](https://github.com/joric/qmk_firmware/wiki/jian_bm). The board is much longer than a regular Pro Micro so it's not really suited for the small keyboards such as Corne and Jian (Iris is fine). No indicator LEDs.
+
+* https://github.com/jpconstantineau/NRF52-Board (hardware)
+* https://github.com/jpconstantineau/BlueMicro_BLE (firmware)
+* https://github.com/joric/qmk_firmware/wiki/jian_bm (alternative firmware)
+
+There also new BlueNano boards in the repository but they still don't support USB connectivity (nRF52832-based).
+
+![](https://i.imgur.com/rNmEYr4.jpg)
+
 
 ## Modules
 
