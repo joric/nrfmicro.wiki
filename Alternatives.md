@@ -34,6 +34,16 @@ NOT Pro-Micro compatible. Uses MDBT50Q module. Schematic and PCB are open source
 
 ![](https://cdn-learn.adafruit.com/guides/cropped_images/000/002/343/medium640/thumb.jpg?1546469094)
 
+### Adafruit ItsyBitsy nRF52840 Express
+
+* https://www.adafruit.com/product/4481
+* https://learn.adafruit.com/adafruit-itsybitsy-nrf52840-express
+* https://www.reddit.com/r/MechanicalKeyboards/comments/f3uod6/made_a_bluetoothwired_split_ergo_keyboard/
+
+Slightly smaller than Adafruit Feather nRF52840 Express, sells for $17.95.
+
+![](https://cdn-shop.adafruit.com/1200x900/4481-00.jpg)
+
 ### Particle.io Xenon
 
 NOT Pro-Micro compatible. Open source, nRF52840-based, assembled board sells for about $15. No module is used, nRF52840 soldered on board. Meets the Adafruit Feather [specification](https://learn.adafruit.com/adafruit-feather/feather-specification) in dimensions and pinout. No QMK firmware available.
