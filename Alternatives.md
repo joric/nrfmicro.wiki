@@ -84,7 +84,7 @@ Probably fully Pro Micro compatible (slightly larger so you can't use it on Corn
 
 * https://www.aliexpress.com/item/32849563958.html
 
-No specs and no QMK available. Looks like a regular Pro Micro with 2.4G ZigBee-compatible (non-bluetooth) radio on board.
+No specs and no QMK available. Looks like a regular Pro Micro with 2.4G NRF24L01 (non-bluetooth) radio on board.
 
 ![](https://ae01.alicdn.com/kf/Hea2053ebe0b2458fa1c792e625c9964ej/TENSTAR-ROBOT-Pro-Micro-With-the-bootloader-Black-Blue-ATmega32U4-5V-16MHz-Module-controller-Mega32U4-leonardo.jpg_640x640.jpg)
 
