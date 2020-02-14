@@ -28,7 +28,7 @@ NOT Pro-Micro compatible. Uses MDBT50Q module. Schematic and PCB are open source
 * https://learn.adafruit.com/adafruit-itsybitsy-nrf52840-express
 * https://www.reddit.com/r/MechanicalKeyboards/comments/f3uod6/made_a_bluetoothwired_split_ergo_keyboard/
 
-Slightly smaller than Adafruit Feather nRF52840 Express, sells for $17.95.
+Slightly smaller than Adafruit Feather nRF52840 Express, sells for $17.95. NOT Pro Micro compatible.
 
 ![](https://cdn-shop.adafruit.com/1200x900/4481-00.jpg)
 
