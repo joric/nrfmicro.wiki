@@ -26,6 +26,7 @@ NOT Pro-Micro compatible. Uses MDBT50Q module. Schematic and PCB are open source
 
 * https://www.adafruit.com/product/4481
 * https://learn.adafruit.com/adafruit-itsybitsy-nrf52840-express
+* https://cdn-learn.adafruit.com/downloads/pdf/adafruit-itsybitsy-nrf52840-express.pdf
 * https://www.reddit.com/r/MechanicalKeyboards/comments/f3uod6/made_a_bluetoothwired_split_ergo_keyboard/
 
 NOT Pro Micro compatible. Does NOT have Li-Po charger on board. Sells for $17.95. Smaller than Adafruit Feather nRF52840 Express (36x18mm), 3mm longer and 1 mm taller than Pro Micro (14 pins in a row instead of 12-13, with SMD components on both sides). Has 6 power pins, 21 digital GPIO pins (6 of which can be analog in). Uses MicroUSB connector. [Confirmed](https://www.reddit.com/r/MechanicalKeyboards/comments/f3uod6/made_a_bluetoothwired_split_ergo_keyboard/fhlc0km/) to work with QMK (nRF52 branch).
