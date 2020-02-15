@@ -11,17 +11,6 @@ Pro-Micro compatible. Uses [Lairdtech BL654](https://www.lairdconnect.com/bl654-
 
 ![](https://booth.pximg.net/c/620x620/9eb59d13-a644-4951-8279-08a5340df148/i/1177319/2aa406c2-97a5-445d-8579-af781a6cc70d_base_resized.jpg)
 
-### Adafruit Feather nRF52840 Express
-
-NOT Pro-Micro compatible. Uses MDBT50Q module. Schematic and PCB are open source. Sells for $24.95. No QMK firmware available.
-
-* https://www.adafruit.com/product/4062
-* https://github.com/adafruit/Adafruit-nRF52-Bluefruit-Feather-PCB
-* [Adafruit Feather nRF52840 Express Downloads](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/downloads)
-* [Adafruit Feather nRF52840 Express Schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png)
-
-![](https://cdn-learn.adafruit.com/guides/cropped_images/000/002/343/medium640/thumb.jpg?1546469094)
-
 ### Adafruit ItsyBitsy nRF52840 Express
 
 * https://www.adafruit.com/product/4481
@@ -33,6 +22,17 @@ Sells for $17.95. NOT Pro Micro compatible. Does NOT have Li-Po charger on board
 
 ![](https://cdn-learn.adafruit.com/assets/assets/000/086/932/medium800/adafruit_products_ItsynRF_Top.jpg?1579130852)
 ![](https://cdn-learn.adafruit.com/assets/assets/000/086/933/medium800/adafruit_products_ItsynRF_Back.jpg?1579130863)
+
+### Adafruit Feather nRF52840 Express
+
+NOT Pro-Micro compatible. Uses MDBT50Q module. Schematic and PCB are open source. Sells for $24.95. No QMK firmware available.
+
+* https://www.adafruit.com/product/4062
+* https://github.com/adafruit/Adafruit-nRF52-Bluefruit-Feather-PCB
+* [Adafruit Feather nRF52840 Express Downloads](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/downloads)
+* [Adafruit Feather nRF52840 Express Schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png)
+
+![](https://cdn-learn.adafruit.com/guides/cropped_images/000/002/343/medium640/thumb.jpg?1546469094)
 
 ### Particle.io Xenon
 
