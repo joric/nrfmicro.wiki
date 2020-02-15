@@ -33,7 +33,7 @@ SW1  |C16168 |1|SMD | MSK-12C02 | SPDT Switch   |[$1.31 / 10](https://www.aliexp
 
 ### SWD Programmer
 
-You will need either ST-LINK/V2 OR the Bluepill board (only once to flash the bootloader, then it's all USB). If you prefer the Bluepill board mind that it also needs an UART adapter. Read more about unblocking and flashing the nRFMicro bootloader in the [[Software]] article.
+You will need either ST-LINK/V2 OR the Bluepill board (only once to flash the bootloader, then it's all USB). Read more about unblocking and flashing the nRFMicro bootloader in the [[Software]] article.
 
 #### ST-LINK/V2
 
