@@ -116,7 +116,7 @@ Onboard Red LED should blink if battery is not connected or the power switch is 
 
 ### External Crystal
 
-The 32.768 kHz external crystal (Y1) is optional (QMK firmware does not use it). I'm going to get rid of its footprint altogether. If anything you can solder it directly to the module, as shown [here](https://devzone.nordicsemi.com/f/nordic-q-a/40627/zigbee-coordinator-production-configuration-missing-or-invalid/158061#158061) (just 2 pins, no caps, no gnd):
+The 32.768 kHz external crystal (Y1) is optional (QMK firmware does not use it). I'm going to get rid of its footprint altogether. You can solder it directly as shown [here](https://devzone.nordicsemi.com/f/nordic-q-a/40627/zigbee-coordinator-production-configuration-missing-or-invalid/158061#158061) (just 2 pins, no caps, no gnd):
 
 ![](https://i.imgur.com/OZ08wIdm.jpg)
 
