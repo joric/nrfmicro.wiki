@@ -81,7 +81,7 @@ Li-Po battery uses RAW and GND pins (check for 4.2V charging voltage after assem
 Literally every 3.7V Li-Po works (501230 [fits under Pro Micros](https://i.imgur.com/O1yX529.jpg)
 just fine, but 501225 (50x12x2.5 mm) could be better (you don't really need a connector):
 
-* https://www.aliexpress.com/item/32973664026.html (501230, $4.73 for 4 pcs, connector JST-2P GH)
+* https://www.aliexpress.com/item/32973664026.html (501230, $4.73 for 4 pcs with JST-2P GH)
 * https://www.aliexpress.com/item/32816548004.html (501225, $10.00 for 5 pcs)
 
 #### Battery Life
