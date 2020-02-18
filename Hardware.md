@@ -120,6 +120,8 @@ The 32.768 kHz external crystal (Y1) is optional (QMK firmware does not use it).
 
 ![](https://i.imgur.com/SCDTL1j.jpg)
 
+You can enable external crystal by setting source to `NRF_CLOCK_LF_SRC_XTAL` in `custom_board.h`.
+
 ## Testing
 
 Testing firmware for nRFMicro 0.03 (copy this file to the USB Mass Storage device):
