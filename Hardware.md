@@ -120,7 +120,7 @@ The 32.768 kHz external crystal (Y1) is optional (QMK firmware does not use it).
 
 ![](https://i.imgur.com/SCDTL1j.jpg)
 
-You can enable external crystal by setting source to `NRF_CLOCK_LF_SRC_XTAL` in `custom_board.h`.
+The external crystal could theoretically reduce power consumption, and some 3-rd party precompiled firmware can depend on it a well. You can switch to the external crystal by setting source to `NRF_CLOCK_LF_SRC_XTAL` in `custom_board.h`.
 
 ## Testing
 
