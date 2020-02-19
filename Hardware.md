@@ -130,9 +130,12 @@ Testing firmware for nRFMicro 0.03 (copy this file to the USB Mass Storage devic
 
 Use any spare through-hole LED for testing. Connect LED+ to VCC pin and test all the Pro Micro GPIO pins consequently with LED- via 1K resistor. LED should blink on all GPIO pins. If it doesn't blink, it's mostly bad soldering on the underside pins (maybe you forgot to pre-tin them), add more solder to the pads on the other side and heat them well to fill the gaps.
 
-## Video
+## Videos
+
+[![](http://img.youtube.com/vi/ivS6rnsvafo/0.jpg)](https://youtu.be/ivS6rnsvafo)
 
 [![](http://img.youtube.com/vi/hTTLyR1nII0/0.jpg)](https://youtu.be/hTTLyR1nII0)
+
 
 ### Shipping log
 
