@@ -1,4 +1,5 @@
 ## Build log
+* 2020-02-20 - Got nRFMicros 1.0 PCBs from mail. Now up to soldering and some testing.
 * 2020-01-29 - OSHPark shipped 6 nRFMicro PCBs (After Dark, clear mask on black substrate, [pic](https://i.imgur.com/2aMzi6k.jpg))
 * 2020-01-16 - pcbs.io seems lost, reordered [nRFMicro 1.0 boards on OSHPark](https://oshpark.com/shared_projects/qKXfBu0d) (see [devel branch](https://github.com/joric/nrfmicro/tree/devel))
 * 2019-11-05 - nRFMicro 1.0 PCBs shipped from pcbs.io, tracking number created
