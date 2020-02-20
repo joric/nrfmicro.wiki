@@ -116,8 +116,7 @@ Onboard Red LED should blink if battery is not connected or the power switch is 
 
 ### External Crystal
 
-The 32.768 kHz external crystal (Y1) is optional (QMK firmware does not use it). I'm going to get rid of its footprint altogether. You can also solder it directly to the module as written [here](https://devzone.nordicsemi.com/f/nordic-q-a/40627/zigbee-coordinator-production-configuration-missing-or-invalid/158061#158061) (just two pins, no caps, no gnd).
-The external crystal could improve battery life and help running precompiled 3-rd party firmware. You can switch to the external crystal by setting source to `NRF_CLOCK_LF_SRC_XTAL` in `custom_board.h`.
+The 32.768 kHz external crystal could improve battery life and help running precompiled 3-rd party firmware. You can switch to the external crystal by setting source to `NRF_CLOCK_LF_SRC_XTAL` in `custom_board.h` (default QMK firmware does not use it). You can also solder it directly to the module as written [here](https://devzone.nordicsemi.com/f/nordic-q-a/40627/zigbee-coordinator-production-configuration-missing-or-invalid/158061#158061) (just two pins, no caps, no gnd).
 
 ## Testing
 
