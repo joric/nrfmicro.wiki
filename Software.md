@@ -86,6 +86,20 @@ Also make sure that arm-gcc --version is at least 5.4.0 (I'm using WSL on Window
 
 You have to flash Master and Slave firmwares separately, there's no unified firmware for both halves.
 
+## Debugging
+
+Every nrf52 keyboard automatically creates two virtual interfaces on a single USB port - USB HID and USB Serial for debugging. Use terminal at 115200 baud to debug. You can debug both Master and Slave using two USB cables and two ports.
+
+Example output:
+
+```
+<info> app: Erase all bonds!
+<info> app: Fast advertising.
+<info> app: Slave keyboard is disconnected
+<info> app: Scanning slave keyboard...
+<info> app: Connected to the slave keyboard
+```
+
 ## References
 
 * https://github.com/AndruPol/nrf52832-recover/issues/1 (nRF52 unlocking)
