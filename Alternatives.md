@@ -8,7 +8,7 @@ Pro-Micro compatible. Uses [Lairdtech BL654](https://www.lairdconnect.com/bl654-
 * https://github.com/sekigon-gonnoc/BLE-Micro-Pro
 * https://github.com/sekigon-gonnoc/BLE-Micro-Pro/blob/master/schematic.pdf
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52
-* https://discord.gg/MqufYtS (Ble-Micro-Pro channel on Discord, ask @_gonnoc)
+* https://discord.gg/MqufYtS (Ble-Micro-Pro channel on Japanese discord)
 
 ![](https://booth.pximg.net/c/620x620/9eb59d13-a644-4951-8279-08a5340df148/i/1177319/2aa406c2-97a5-445d-8579-af781a6cc70d_base_resized.jpg)
 
