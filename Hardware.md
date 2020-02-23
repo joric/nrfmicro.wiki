@@ -79,7 +79,7 @@ Many split keyboards use upside down mounted Pro Micros. You can use solder jump
 Li-Po battery uses RAW and GND pins (check for 4.2V charging voltage after assembly). Avoid reverse polarity! If charging circuit appears dead, replace 1N5819 or MCP73831, they fry first.
 
 Literally every 3.7V Li-Po works, I got 501230 (5.0x12x30mm, it [fits under Pro Micros](https://i.imgur.com/O1yX529.jpg)
-just fine with longer pins, but 301430 (3.0x14x30 mm) could be better and lower profile. Sizes may vary, ~33x14 mm max.
+just fine with longer pins, but 301430 (3.0x14x30 mm) could be better. Sizes may vary, ~33x14 mm max.
 
 * https://www.aliexpress.com/item/32973664026.html (501230, $4.73 for 4 pcs with JST-2P GH)
 * https://www.aliexpress.com/item/4000088367041.html (301430, $15.95 for 5 pcs)
