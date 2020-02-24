@@ -2,7 +2,9 @@ Please note that most of the work is done by [sekigon-gonnoc](https://github.com
 
 * https://github.com/sekigon-gonnoc/qmk_firmware
 
-Specific keyboard firmware moved to a separate wiki: https://github.com/joric/qmk/wiki
+My specific keyboard firmware moved to a separate wiki:
+
+* https://github.com/joric/qmk/wiki
 
 ## Adafruit bootloader
 
