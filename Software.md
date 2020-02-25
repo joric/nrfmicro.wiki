@@ -107,7 +107,7 @@ There's a new firmware that reads json layouts from the USB drive (not ported ye
 * https://github.com/sekigon-gonnoc/BLE-Micro-Pro/releases
 
 It looks like an attempt to get around licensing issues (are there any really?) by creating an API layer. Basically everything nRF52-related went into a "bootloader" that exposes a set of wireless API functions at address 0xFDE00 (see [apidef.h](https://github.com/sekigon-gonnoc/qmk_firmware/blob/4d087223b43653d2557e59f4afbc356201e9d2b9/tmk_core/protocol/nrf/sdk15/apidef.h#L379-L398). 
-Unfortunately it was closed source last time I checked and it's impossible to proxy because it only exposes a fixed set of BMP pins, so it's either waiting for the source code or writing everything from scratch.
+Unfortunately it was closed source last time I checked and it's impossible to proxy because it only exposes a fixed set of BMP pins, so the only option here is rewriting everything from scratch.
 
 ## References
 
