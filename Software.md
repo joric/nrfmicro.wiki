@@ -102,7 +102,7 @@ Example output:
 <info> app: Connected to the slave keyboard
 ```
 
-## BLE-Micro-Pro Default Firmware
+## BLE-Micro-Pro "Default Firmware"
 
 There's a new firmware that reads json layouts from the USB drive (not ported yet), related links:
 
