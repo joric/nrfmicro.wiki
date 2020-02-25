@@ -1,6 +1,6 @@
 * Specific keyboard firmware moved to a separate wiki: https://github.com/joric/qmk/wiki
 
-Please note that most of the work is done by [sekigon-gonnoc](https://github.com/sekigon-gonnoc). He maintans the actual QMK nrf52 upstream (mine is always a little bit outdated), so please base all your forks off [his software](https://github.com/sekigon-gonnoc/qmk_firmware).
+Please note that most of the work is done by [sekigon-gonnoc](https://github.com/sekigon-gonnoc). He maintans the actual QMK nrf52 upstream (mine is always a little bit outdated), so please base all your forks off [his software](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52).
 
 ## Adafruit bootloader
 
