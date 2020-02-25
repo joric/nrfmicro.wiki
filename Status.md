@@ -1,4 +1,5 @@
 ## Build log
+* 2020-02-24 - nRFMicro 1.0 works, power mosfet works ([video](https://www.youtube.com/watch?v=IeS5fJtMFu4)), LEDs still don't work in BT mode
 * 2020-02-20 - Got nRFMicros 1.0 PCBs from mail. Now up to soldering and some testing.
 * 2020-01-29 - OSHPark shipped 6 nRFMicro PCBs (After Dark, clear mask on black substrate, [pic](https://i.imgur.com/2aMzi6k.jpg))
 * 2020-01-16 - pcbs.io seems lost, reordered [nRFMicro 1.0 boards on OSHPark](https://oshpark.com/shared_projects/qKXfBu0d) (see [devel branch](https://github.com/joric/nrfmicro/tree/devel))
@@ -65,13 +66,6 @@ Item | Pcs | Total | Paid | Shipped | Received | Days
 :--|--:|--:|:-:|:-:|:-:|:-:
 [2G4M08S1C Modules](https://www.aliexpress.com/item//32944356249.html) | 2 | $14.78 | 2019-02-18 | 2019-02-19 | 2019-03-06 | 16
 [OSHPark PCBs 0.01](https://oshpark.com) | 3 | $4.70 | 2019-02-23 | 2019-03-06 | 2019-03-23 | 28
-
-## New!
-
-There's a new firmware that reads json layouts from the USB drive (not ported yet), related links:
-
-* https://github.com/sekigon-gonnoc/BLE-Micro-Pro/tree/master/AboutDefaultFirmware
-* https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro
 
 ## TODO
 
