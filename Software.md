@@ -2,7 +2,7 @@ Specific keyboard firmware moved to a separate wiki:
 
 * https://github.com/joric/qmk/wiki
 
-Please note that most of the work is done by [sekigon-gonnoc](https://github.com/sekigon-gonnoc). He writes and maintans the actual QMK nrf52 upstream I use (just a little bit diverged), so please base all your forks off his software:
+Please note that most of the work is done by [sekigon-gonnoc](https://github.com/sekigon-gonnoc). He maintans the actual QMK nrf52 upstream (mine is a little bit outdated), so please base all your forks off his software:
 
 * https://github.com/sekigon-gonnoc/qmk_firmware
 
