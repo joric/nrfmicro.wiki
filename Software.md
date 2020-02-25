@@ -102,6 +102,17 @@ Example output:
 <info> app: Connected to the slave keyboard
 ```
 
+## BLE-Micro-Pro Default Firmware
+
+There's a new firmware that reads json layouts from the USB drive (not ported yet), related links:
+
+* https://github.com/sekigon-gonnoc/BLE-Micro-Pro/tree/master/AboutDefaultFirmware
+* https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro
+* https://github.com/sekigon-gonnoc/BLE-Micro-Pro/releases
+
+It looks like an attempt to get around licensing issues (are there any really?) by creating another software layer. Basically everything nRF52-related went into a "bootloader" that exposes a set of API functions at address 0xFDE00 (see [apidef.h](https://github.com/sekigon-gonnoc/qmk_firmware/blob/4d087223b43653d2557e59f4afbc356201e9d2b9/tmk_core/protocol/nrf/sdk15/apidef.h#L379-L398). 
+Unfortunately it's closed source last time I checked so it's pretty tiresome to rewrite everything from scratch (it's almost impossible to proxy because it's only exposes a fixed set of BMP pins that doesn't match nRFMicro, so it's either waiting for the source code or writing everything from scratch.
+
 ## References
 
 * https://github.com/AndruPol/nrf52832-recover/issues/1 (nRF52 unlocking)
