@@ -128,7 +128,6 @@ void adc_start() {
 }
 
 uint16_t get_vcc() {
-  // NB! joric
   // we're using pin AIN2 with 10K/13K pulldown so we have to adjust the voltage a little bit
   // charged shows 2371mV so we scale that up to 4.2 and we get about 1.77 or 453/256
   // 2.37V (at 4.2V) to 1.36 (at 2.4V).
