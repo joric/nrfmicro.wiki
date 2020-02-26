@@ -69,6 +69,8 @@ Current revision: 1.00
 
 It's better to pre-tin underside pads to make a layer of solder, it should be as thin as possible to level the module. Then heat the pads from the other side with the soldering iron and pour more solder to the underside pins via holes, if needed.
 
+Short pin 0.26 to pin 0.04 on the back side with a piece of wire to read the battery voltage from the analog pin AIN2 (affected versions 0.03 and 1.0, should be fixed in 1.1).
+
 ### Solder Jumpers
 
 Many split keyboards use upside down mounted Pro Micros. You can use solder jumpers to keep the antenna side up. top 4 rows of pins can be flipped by those jumpers, bottom 8 rows of pins could be just remapped, see [custom_board.h](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/board/custom_board.h) (build with `CFLAGS +=-DFLIPPED_NRFMICRO`).
