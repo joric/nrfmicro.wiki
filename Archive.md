@@ -25,7 +25,7 @@ Mind that there are also [minimal](https://github.com/joric/nrfmicro/tree/minima
 
 ### Version 0.03
 
-![](https://i.imgur.com/7GCRMsv.png)
+![](https://i.imgur.com/rv2ljz0.jpg)
 
 ## Misc
 
