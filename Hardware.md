@@ -63,7 +63,7 @@ PCBS.io gerbers for version 1.0 are now published on OSHPark:
 
 ## Soldering
 
-Current revision: 1.00
+Current revision: 1.00. Previous versions moved to [[Archive]].
 
 ![](https://i.imgur.com/HtM6YrU.jpg)
 
