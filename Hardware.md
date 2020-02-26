@@ -10,10 +10,10 @@ Name | LCSC PN | Qty | Package | Value | Description | Aliexpress
 ---|---|:-:|---|---|---|---
 U1   |C331405|1|SMD|2G4M08S1C|E73 nRF52840|[$3-$5 / 1](https://www.aliexpress.com/wholesale?catId=0&SearchText=E73%202G4M08S1C)
 J2   |C165948|1|SMD|MC-372| USB-C 16-pin     |[$0.19 / 1](https://www.aliexpress.com/item//32840308311.html)
-R2,R3|C14675 |2|0603|100K | SMD Resistor       |[$0.61 / 100](https://www.aliexpress.com/item//32847135098.html)
+R1,R3|C14675 |2|0603|100K | SMD Resistor       |[$0.61 / 100](https://www.aliexpress.com/item//32847135098.html)
 R8   |C98220 |1|0603|10K | SMD Resistor        |[$0.61 / 100](https://www.aliexpress.com/item//32847135098.html)
 R4,R5|C105580|2|0603|5.1K | SMD Resistor       |[$0.61 / 100](https://www.aliexpress.com/item//32847135098.html)
-R1   |C99782 |1|0603|4.7K | SMD Resistor       |[$0.61 / 100 ](https://www.aliexpress.com/item//32847135098.html)
+R2   |C99782 |1|0603|4.7K | SMD Resistor       |[$0.61 / 100 ](https://www.aliexpress.com/item//32847135098.html)
 R6,R7|C22548 |2|0603|1K | SMD Resistor         |[$0.61 / 100](https://www.aliexpress.com/item//32847135098.html)
 D3   |C84263 |1|0603|Red | SMD LED             |[$0.87 / 100](https://www.aliexpress.com/item//32798686869.html)
 D2   |C84266 |1|0603|Blue | SMD LED            |[$0.87 / 100](https://www.aliexpress.com/item//32798686869.html)
@@ -54,14 +54,13 @@ Bluepill needs Blackmagic firmware and external UART to program the Blackmagic f
 
 ### PCB manufacturers
 
-PCBS.io gerbers are now published on PCBS.io, so you don't really need to download anything. Takes about 9 days for the fabrication (black mask), ships with international USPS tracking number and costs $3.77 total for 4 PCBs.
+PCBS.io gerbers for version 1.0 are now published on OSHPark: 
 
-* https://pcbs.io/share/rEVPb - $3.77 for 4 pcs with shipping (best manufacturer for small PCBs)
-* https://oshpark.com - $4.70 for 3 pcs with shipping (shipping is longer, takes a month)
+* https://oshpark.com/shared_projects/qKXfBu0d - $4.70 for 3 pcs with shipping
 
 ## Soldering
 
-Current revision: 0.03
+Current revision: 1.00
 
 ![](https://i.imgur.com/rv2ljz0.jpg)
 
@@ -120,7 +119,7 @@ The 32.768 kHz external crystal could improve battery life and help running prec
 
 ## Testing
 
-Testing firmware for nRFMicro 0.03 (copy this file to the USB Mass Storage device):
+Testing firmware for nRFMicro (copy this file to the USB Mass Storage device):
 
 * [blink.uf2](https://github.com/joric/qmk_firmware/raw/nrf52-jorne/keyboards/jorne_ble/precompiled/blink.uf2) (precompiled binary from [blink.c](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/slave/blink.c) source code)
 
@@ -130,11 +129,3 @@ Use any spare through-hole LED for testing. Connect LED+ to VCC pin and test all
 
 [![](http://img.youtube.com/vi/hTTLyR1nII0/0.jpg)](https://youtu.be/hTTLyR1nII0)
 
-
-### Shipping log
-
-Item | Pcs | Total | Paid | Shipped | Received | Days
-:--|--:|--:|:-:|:-:|:-:|:-:
-[SMDs from Vanxy](https://vanxy888.aliexpress.com/store/1911309) | 10 | $11.38 | 2019-04-23 | 2019-04-27 | 2019-05-06 | 13
-[PCBS.io PCBs 0.03](https://pcbs.io/share/rEVPb) | 4 | $3.77 | 2019-04-23 | 2019-05-02 | 2019-05-14 | 21
-[2G4M08S1C Modules](https://www.aliexpress.com/item//32944356249.html) | 2 | $14.78 | 2019-04-23 | 2019-05-05 | 2019-05-17 | 24
