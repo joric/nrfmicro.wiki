@@ -116,6 +116,25 @@ I was under impression 0.26 could be configured as an analog pin but it only det
 
 TL;DR short pin 0.26 to pin 0.04 on the back side with a piece of wire to read the battery voltage from the analog pin AIN2 (affected versions 0.03 and 1.0, should be fixed in 1.1).
 
+Code in question ([adc.c](https://github.com/joric/qmk/blob/nrf52-jorne/tmk_core/protocol/nrf/nrf52/adc.c#L50)):
+
+```cpp
+void adc_start() {
+  nrf_saadc_channel_config_t pincfg = NRF_DRV_SAADC_DEFAULT_CHANNEL_CONFIG_SE(NRF_SAADC_INPUT_AIN2); // was NRF_SAADC_INPUT_VDD
+  nrf_drv_saadc_channel_init(0, &pincfg);
+  nrf_drv_saadc_buffer_convert(adc_buffer, 1);
+  nrf_drv_saadc_sample();
+}
+
+uint16_t get_vcc() {
+  // NB! joric
+  // we're using pin AIN2 with 10K/13K pulldown so we have to adjust the voltage a little bit
+  // charged shows 2371mV so we scale that up to 4.2 and we get about 1.77 or 453/256
+  // 2.37V (at 4.2V) to 1.36 (at 2.4V).
+  return ((uint32_t)adc_buffer[0]*6*600/255) * 453/256;
+}
+```
+
 ### Indicator LEDs
 
 Onboard Red LED should blink if battery is not connected or the power switch is off, it's normal (it's wired directly to the charger). Onboard Blue LED is internally connected to the unused pin (P1.10) and controlled from firmware.
