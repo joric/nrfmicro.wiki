@@ -55,12 +55,14 @@ Bluepill needs Blackmagic firmware and external UART to program the Blackmagic f
 
 ![](https://i.imgur.com/ds9N8w1.jpg)
 
-## Soldering
+## PCB Manufacturers
 
 PCB gerbers for version 1.1 are now published on PCBS.io. I tried "After Dark" option (clear mask on a black PCB substrate) but black mask on PCBS.io seems more practical. Download or order them here:
 
 * https://pcbs.io/share/46enW ($3.77 for 4 pcs total, now supporting oval drill holes and edge cuts)
 * https://oshpark.com/shared_projects/qKXfBu0d ($4.70 for 3 pcs, including shipping)
+
+## Soldering
 
 The soldering scheme for 1.1 is the same as for 1.0. Schematic and gerbers are available in the [releases](https://github.com/joric/nrfmicro/releases) section. Previous versions moved to [[Archive]].
 
