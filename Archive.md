@@ -2,6 +2,10 @@
 
 Mind that there are also [minimal](https://github.com/joric/nrfmicro/tree/minimal) and [hhkb-ble](https://github.com/joric/nrfmicro/tree/hhkb-ble) branches that are yet untested.
 
+#### 0.01
+
+* Bridge pin 0.26 to pin 0.04/AIN2 using a piece of wire to read the battery voltage from the analog pin (affected versions 0.03 and 1.0, fixed in the [upcoming](https://oshpark.com/shared_projects/4ov7EnoB) [1.1](https://PCBs.io/share/46enW)).
+
 #### 0.03
 
 * Fully reversible design with solder jumpers, doesn't matter which side is up
