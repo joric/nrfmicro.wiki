@@ -69,7 +69,7 @@ I used "After Dark" option (clear mask on a black PCB substrate).
 
 * It's better to pre-tin underside pads to make a layer of solder, it should be as thin as possible to level the module. Then heat the pads from the other side with the soldering iron and pour more solder to the underside pins via holes, if needed.
 
-* You might want to cover MicroUSB contacts with a piece of tape before sodering the USB-C connector, they normally won't short because there's a small gap between the USB-C and the PCB but I usually tape them over just to be sure.
+* You might want to cover MicroUSB contacts with a piece of tape before soldering the USB-C connector, they normally won't short because there's a small gap between the USB-C and the PCB but I usually tape them over just to be sure.
 
 * Short pin 0.26 to pin 0.04/AIN2 on the back side with a piece of wire to read the battery voltage from the analog pin (affected versions 0.03 and 1.0, should be fixed in 1.1).
 
