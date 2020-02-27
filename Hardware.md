@@ -88,7 +88,7 @@ Literally every 3.7V Li-Po works, I got 501230 (5.0x12x30mm, it [fits under Pro 
 just fine with longer pins, but lower profile battery could be better (e.g 301235 could be fine too). 
 
 * https://www.aliexpress.com/item/32973664026.html (501230, $4.73 for 4 pcs with JST-2P GH)
-* https://www.aliexpress.com/item/32734407522.html (301235, $2.50 for 2 pcs)
+* https://www.aliexpress.com/item/32734407522.html (301235, $2.50 for 2 pcs + $4.85 shipping)
 
 The battery width could not exceed 13 mm because it's the actual distance between the pin headers, height should be about 33-35mm to fit under the Pro Micro. Mind that there's a [limited set of sizes](https://www.batterylipo.com/lithium-polymer-battery-list-by-capacity/).
 
