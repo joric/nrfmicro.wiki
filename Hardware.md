@@ -156,7 +156,7 @@ nrf_gpio_pin_set(POWER_PIN); // set power on
 nrf_gpio_pin_clear(POWER_PIN); // set power off
 ```
 
-The "Hasu scheme" (input pin when off) is not related to the power mosfet (PORTD), it's related to the matrix output (PORTB). See [hhkb_avr.h](https://github.com/tmk/tmk_keyboard/blob/master/keyboard/hhkb/hhkb_avr.h#L51):
+The "Hasu scheme" (input pin when off, see his [hhkb_avr.h](https://github.com/tmk/tmk_keyboard/blob/master/keyboard/hhkb/hhkb_avr.h#L51) for AVR-based controllers) is not related to the power mosfet (PORTD), it's related to the matrix output (PORTB):
 
 ```cpp
 static inline void KEY_POWER_OFF(void) {
