@@ -146,7 +146,7 @@ The 32.768 kHz external crystal could improve battery life and help running prec
 
 ## Power mosfet
 
-Power mosfet (pin 1.09, since version 1.0) disconnects external GND to improve battery life for power hungry switchboards such as HHKB and SK6812 RGB LED stripes (each LED consumes ~1mA of current when OFF). Code example:
+Power mosfet (pin 1.09, since version 1.0) disconnects external GND to improve battery life for power hungry switchboards such as HHKB and SK6812 RGB LED stripes (each LED consumes ~1mA of current when OFF). Keyboard matrix still works no matter what, because matrix connects to GND internally via MCU. Code example:
 
 ```cpp
 nrf_gpio_cfg_output(POWER_PIN);
@@ -155,8 +155,6 @@ nrf_gpio_pin_set(POWER_PIN); // set power on
 ...
 nrf_gpio_pin_clear(POWER_PIN); // set power off
 ```
-
-Keyboard matrix still works no matter what, because matrix connects to GND internally via MCU. 
 
 ## Testing
 
