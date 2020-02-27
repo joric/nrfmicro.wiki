@@ -4,7 +4,7 @@ Mind that there are also [minimal](https://github.com/joric/nrfmicro/tree/minima
 
 #### 0.01
 
-* Bridge pin 0.26 to pin 0.04/AIN2 using a piece of wire to read the battery voltage from the analog pin (affected versions 0.03 and 1.0, fixed in the [upcoming](https://oshpark.com/shared_projects/4ov7EnoB) [1.1](https://PCBs.io/share/46enW)).
+* Bridge pin 0.26 to pin 0.04/AIN2 using a piece of wire to read the battery voltage from the analog pin (affected versions 0.03 and 1.0, fixed in the upcoming 1.1 version.
 
 #### 0.03
 
