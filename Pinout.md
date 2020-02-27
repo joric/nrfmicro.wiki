@@ -1,4 +1,4 @@
-## nRFMicro 0.03 pinout
+## nRFMicro pinout
 
 nRFMicro | ProMicro | Left | Right | ProMicro | nRFMicro
 :----:|:----:|:----:|:----:|:----:|:----:
