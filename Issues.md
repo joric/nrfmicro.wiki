@@ -52,15 +52,7 @@ Circuitjs simulation for the power switch: http://tinyurl.com/y4haxmmq
 
 [![](https://i.imgur.com/FYKFFRW.jpg)](http://tinyurl.com/y4haxmmq)
 
-1. Single N-MOSFET (Si2036) disconnects GND, there's no room for the second GND net. FAIL.
-2. Single P-MOSFET (AO3047) disconnects VCC at logical 1, interferes with deep sleep. FAIL.
-3. The solution is **high-side switch with active-high enable pin**, as in two mosfets and a resistor.
-
-Possible 2-FET solution (LVCC is LED VCC line, digital POWER_PIN turns LVCC on with the logical 1):
-
-![](https://i.imgur.com/fe5iJWG.jpg)
-
-The "Hasu scheme" (input pin when off) is not related to the power mosfet (PORTD), it's related to the matrix output (PORTB). See [hhkb_avr.h](https://github.com/tmk/tmk_keyboard/blob/master/keyboard/hhkb/hhkb_avr.h#L51):
+The "Hasu scheme" (input pin when off) is not related to the power mosfet (PORTD), it's related to the matrix output (PORTB). See [hhkb_avr.h](https://github.com/tmk/tmk_keyboard/blob/master/keyboard/hhkb/hhkb_avr.h#L51). We just set this pin to High for ON and set it Low for OFF.
 
 ```cpp
 static inline void KEY_POWER_OFF(void) {
@@ -69,7 +61,14 @@ static inline void KEY_POWER_OFF(void) {
     DDRD |= (1<<4); PORTD &= ~(1<<4);   // MOS FET switch off
 }
 
-So you just have to set this pin to High for ON and set it Low for OFF.
+1. Single N-MOSFET (Si2036) disconnects GND, there's no room for the second GND net. FAIL.
+2. Single P-MOSFET (AO3047) disconnects VCC at logical 1, interferes with deep sleep. FAIL.
+3. The solution is **high-side switch with active-high enable pin**, as in two mosfets and a resistor.
+
+Possible 2-FET solution (LVCC is LED VCC line, digital POWER_PIN turns LVCC on with the logical 1):
+
+![](https://i.imgur.com/fe5iJWG.jpg)
+
 
 ```
 
