@@ -158,18 +158,6 @@ nrf_gpio_pin_clear(POWER_PIN); // set power off
 
 Keyboard matrix still works no matter what, because matrix connects to GND internally via MCU. 
 
-The "Hasu scheme" (input pin when off), see his [hhkb_avr.h](https://github.com/tmk/tmk_keyboard/blob/master/keyboard/hhkb/hhkb_avr.h#L51) for AVR-based controllers, is not related to the power mosfet (PORTD), it's related to the matrix output (PORTB) in deep sleep mode:
-
-```cpp
-static inline void KEY_POWER_OFF(void) {
-    /* input with pull-up consumes less than without it when pin is open. */
-    DDRB = 0x00; PORTB = 0xFF;          // change pins input with pull-up
-    DDRD |= (1<<4); PORTD &= ~(1<<4);   // MOS FET switch off
-}
-```
-
-You can try implementing it but it's not necessary.
-
 ## Testing
 
 Testing firmware for nRFMicro (copy this file to the USB Mass Storage device):
