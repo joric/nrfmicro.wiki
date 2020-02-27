@@ -25,6 +25,8 @@ Mind that there are also [minimal](https://github.com/joric/nrfmicro/tree/minima
 
 ### Version 0.03
 
+* https://pcbs.io/share/rEVPb ($3.77 for 4 pcs)
+
 ![](https://i.imgur.com/rv2ljz0.jpg)
 
 ## Misc
