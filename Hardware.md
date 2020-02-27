@@ -146,12 +146,14 @@ The 32.768 kHz external crystal could improve battery life and help running prec
 
 ## Power mosfet
 
-Power mosfet (since version 1.0) disconnects (pin 1.09) external GND to improve battery life for power hungry switchboards such as HHKB and SK6812 RGB LED stripes (each LED consumes ~1mA of current when OFF). Keyboard matrix still works no matter what, because switches connect to the GND bus internally via MCU. It's as easy as:
+Power mosfet (since version 1.0) disconnects (pin 1.09) external GND to improve battery life for power hungry switchboards such as HHKB and SK6812 RGB LED stripes (each LED consumes ~1mA of current when OFF). Keyboard matrix still works no matter what, because switches connect to the GND bus internally via MCU. Code example:
 
 ```cpp
 nrf_gpio_cfg_output(POWER_PIN);
-nrf_gpio_pin_set(POWER_PIN); // power on
-nrf_gpio_pin_clear(POWER_PIN); // power off
+...
+nrf_gpio_pin_set(POWER_PIN); // set power on
+...
+nrf_gpio_pin_clear(POWER_PIN); // set power off
 ```
 
 The "Hasu scheme" (input pin when off) is not related to the power mosfet (PORTD), it's related to the matrix output (PORTB). See [hhkb_avr.h](https://github.com/tmk/tmk_keyboard/blob/master/keyboard/hhkb/hhkb_avr.h#L51):
