@@ -39,6 +39,10 @@ Mind that there are also [minimal](https://github.com/joric/nrfmicro/tree/minima
 * enable "Exclude PCB Edge layer from other layers", "Use Protel filename extensions"
 * (drill file) enable "PTH and NPTH in a single file"
 
+#### Update
+
+As of 2020-02-27 PCBS.io supports edge cuts and oval drill holes so you can use OSHpark gerbers.
+
 ### Shipping log for 0.01
 
 Item | Pcs | Total | Paid | Shipped | Received | Days
