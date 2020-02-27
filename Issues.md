@@ -99,3 +99,6 @@ SiP4610
 AAT4614
 R5523N
 SC1301A/B.
+
+I don't think this is very actual for the nRFMicro 1.0 because it already implements global power mosfet and the matrix is handled separately. Might be critical for other implementation, especially that use direct connection to the pins instead of the switch matrix.
+
