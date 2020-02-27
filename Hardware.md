@@ -61,9 +61,9 @@ Current revision: 1.0. Previous versions moved to [[Archive]].
 
 PCBS.io gerbers for version 1.0 are now published on OSHPark, download or order them there:
 
-* https://oshpark.com/shared_projects/qKXfBu0d
+* https://oshpark.com/shared_projects/qKXfBu0d ($4.70 for 3 pcs with shipping, total)
 
-They cost $4.70 for 3 pcs with shipping (total). I used "After Dark" option (clear mask on a black PCB substrate).
+I used "After Dark" option (clear mask on a black PCB substrate).
 
 ![](https://i.imgur.com/yiNclo1.jpg)
 
