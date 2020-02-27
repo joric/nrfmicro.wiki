@@ -59,19 +59,16 @@ Bluepill needs Blackmagic firmware and external UART to program the Blackmagic f
 
 ## Soldering
 
-PCBS.io gerbers for version 1.0 are now published on OSHPark. I used "After Dark" option (clear mask on a black PCB substrate). Download or order them there:
+PCB gerbers for version 1.1 are now published on PCBS.io. I tried "After Dark" option (clear mask on a black PCB substrate) but black mask on PCBS.io seems more practical. Download or order them there.
 
 * https://oshpark.com/shared_projects/qKXfBu0d ($4.70 for 3 pcs with shipping, total)
-
-You can also try [PCBS.io](https://pcbs.io), same gerbers ($3.77 for 4 pcs, now supporting oval drill holes and edge cuts).
+* https://pcbs.io/share/46enW ($3.77 for 4 pcs, total, now supporting oval drill holes and edge cuts)
 
 ![](https://i.imgur.com/yiNclo1.jpg)
 
 * It's better to pre-tin underside pads to make a layer of solder, it should be as thin as possible to level the module. Then heat the pads from the other side with the soldering iron and pour more solder to the underside pins via holes, if needed.
 
 * You might want to cover MicroUSB contacts with a piece of tape before soldering the USB-C connector, they normally won't short because there's a small gap between the USB-C and the PCB but I usually tape them over just to be sure.
-
-* Bridge pin 0.26 to pin 0.04/AIN2 using a piece of wire to read the battery voltage from the analog pin (affected versions 0.03 and 1.0, should be fixed in the [upcoming](https://oshpark.com/shared_projects/4ov7EnoB) [1.1](https://PCBs.io/share/46enW)).
 
 ### Solder Jumpers
 
