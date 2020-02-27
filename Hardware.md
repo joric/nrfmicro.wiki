@@ -59,11 +59,11 @@ Bluepill needs Blackmagic firmware and external UART to program the Blackmagic f
 
 ## Soldering
 
-PCBS.io gerbers for version 1.0 are now published on OSHPark, download or order them there:
+PCBS.io gerbers for version 1.0 are now published on OSHPark. I used "After Dark" option (clear mask on a black PCB substrate). Download or order them there:
 
 * https://oshpark.com/shared_projects/qKXfBu0d ($4.70 for 3 pcs with shipping, total)
 
-I used "After Dark" option (clear mask on a black PCB substrate).
+You can also use [PCBS.io](pcbs.io), same gerbers ($3.77 for 4 pcs, supports oval drill holes and edge cuts now).
 
 ![](https://i.imgur.com/yiNclo1.jpg)
 
