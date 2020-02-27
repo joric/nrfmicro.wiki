@@ -90,7 +90,7 @@ just fine with longer pins, but lower profile battery could be better (e.g 30123
 * https://www.aliexpress.com/item/32973664026.html (501230, $4.73 for 4 pcs with JST-2P GH)
 * https://www.aliexpress.com/item/32734407522.html (301235, $2.50 for 2 pcs)
 
-The battery width could not exceed 13 mm because it's the actual distance between the pin headers, height should be about 33mm to fit under the Pro Micro. Mind that there's a [limited set of sizes](https://www.batterylipo.com/lithium-polymer-battery-list-by-capacity/).
+The battery width could not exceed 13 mm because it's the actual distance between the pin headers, height should be about 33-35mm to fit under the Pro Micro. Mind that there's a [limited set of sizes](https://www.batterylipo.com/lithium-polymer-battery-list-by-capacity/).
 
 ### Battery Life
 
