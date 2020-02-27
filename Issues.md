@@ -32,6 +32,8 @@ All RGB Keyboards are affected (Corne, Helidox, etc.). According to specs, all s
 * https://cdn-shop.adafruit.com/product-files/1138/SK6812+LED+datasheet+.pdf
 * https://www.pjrc.com/how-much-current-do-ws2812-neopixel-leds-really-use/
 
+I don't think this is very actual for the nRFMicro 1.0 because it already implements global power mosfet and the matrix is handled separately. Might be critical for version 0.03 and other implementations, especially that use direct connection to the pins instead of the switch matrix.
+
 Possible solutions would be desoldering ALL LEDs OR cutting VCC line on the Corne/Helidox boards (and maybe adding a software-controllable switch).
 
 #### Remove LEDs
@@ -100,5 +102,4 @@ AAT4614
 R5523N
 SC1301A/B.
 
-I don't think this is very actual for the nRFMicro 1.0 because it already implements global power mosfet and the matrix is handled separately. Might be critical for other implementation, especially that use direct connection to the pins instead of the switch matrix.
 
