@@ -71,7 +71,7 @@ I used "After Dark" option (clear mask on a black PCB substrate).
 
 * You might want to cover MicroUSB contacts with a piece of tape before soldering the USB-C connector, they normally won't short because there's a small gap between the USB-C and the PCB but I usually tape them over just to be sure.
 
-* Bridge pin 0.26 to pin 0.04/AIN2 using a piece of wire to read the battery voltage from the analog pin (affected versions 0.03 and 1.0, should be fixed in 1.1).
+* Bridge pin 0.26 to pin 0.04/AIN2 using a piece of wire to read the battery voltage from the analog pin (affected versions 0.03 and 1.0, should be fixed in [1.1](https://github.com/joric/nrfmicro/tree/devel)).
 
 ### Solder Jumpers
 
