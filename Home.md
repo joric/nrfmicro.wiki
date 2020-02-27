@@ -1,10 +1,12 @@
 Welcome to the nRFMicro hardware wiki!
 
-See [[Hardware]] article for BOM and build guide. See [[Status]] article for the recent updates. Read about alternative and prebuilt boards and modules in the [[Alternatives]] article.
+See [[Hardware]] article for BOM and build guide. See [[Status]] article for the recent updates. 
 
 * nrf52 QMK fork is here: https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52
 * Articles about nRFMicro-based keyboards moved here: http://github.com/joric/qmk/wiki
 * Join BLE-Micro-Pro channel on the Japanese discord here: https://discord.gg/MqufYtS
+
+Read about alternative and prebuilt boards and modules in the [[Alternatives]] article.
 
 ## nRFMicro Features
 * Built in KiCad and fully autorouted with [Freerouting](https://freerouting.org) (shouldn't be a problem to modify)
