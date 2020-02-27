@@ -7,7 +7,7 @@ Please note that most of the work is done by [sekigon-gonnoc](https://github.com
 You have to get SWD programmer to flash bootloader before you could update userspace firmware via USB.
 I recommend [Bluepill](https://www.aliexpress.com/item//32583160323.html) board with [Blackmagic](https://github.com/blacksphere/blackmagic) software and [Adafruit nRF52 Bootloader](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases).
 
-* [pca10056_bootloader-0.2.10_s140_6.1.1.hex](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.2.11/pca10056_bootloader-0.2.11_s140_6.1.1.hex) for nRFMicro 0.03 (nRF52840-based boards)
+* [pca10056_bootloader-0.2.10_s140_6.1.1.hex](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.2.11/pca10056_bootloader-0.2.11_s140_6.1.1.hex) for nRFMicro 0.03+ (nRF52840-based boards)
 * [feather_nrf52832_bootloader-0.2.6_s132_6.1.1.hex](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.2.11/feather_nrf52832_bootloader-0.2.11_s132_6.1.1.hex) for [BlueMicro 2.0c](https://github.com/jpconstantineau/NRF52-Board) (nRF52832 boards)
 
 ### Unlocking nRF52
