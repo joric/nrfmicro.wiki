@@ -57,7 +57,7 @@ Bluepill needs Blackmagic firmware and external UART to program the Blackmagic f
 
 ## Soldering
 
-Current revision: 1.0. Previous versions moved to [[Archive]].
+Current revision: 1.0. Previous versions moved to [[Archive]]. Schematic is available in the [releases](https://github.com/joric/nrfmicro/releases) section.
 
 PCBS.io gerbers for version 1.0 are now published on OSHPark, download or order them there:
 
