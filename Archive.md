@@ -25,7 +25,7 @@ Mind that there are also [minimal](https://github.com/joric/nrfmicro/tree/minima
 
 ### Version 0.03
 
-* https://pcbs.io/share/rEVPb ($3.77 for 4 pcs)
+* PCBs are published on PCBS.io: https://pcbs.io/share/rEVPb ($3.77 for 4 pcs with shipping, total)
 
 ![](https://i.imgur.com/rv2ljz0.jpg)
 
