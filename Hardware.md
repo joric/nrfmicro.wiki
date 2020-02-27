@@ -59,7 +59,7 @@ Bluepill needs Blackmagic firmware and external UART to program the Blackmagic f
 
 Current revision: 1.00. Previous versions moved to [[Archive]].
 
-PCBS.io gerbers for version 1.0 are now published on OSHPark, get them there:
+PCBS.io gerbers for version 1.0 are now published on OSHPark, download or order them there:
 
 * https://oshpark.com/shared_projects/qKXfBu0d
 
