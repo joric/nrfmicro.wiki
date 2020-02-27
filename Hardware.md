@@ -156,7 +156,7 @@ nrf_gpio_pin_set(POWER_PIN); // set power on
 nrf_gpio_pin_clear(POWER_PIN); // set power off
 ```
 
-Keyboard matrix still works no matter what, because matrix connects to the GND bus internally via MCU. 
+Keyboard matrix still works no matter what, because matrix connects to GND internally via MCU. 
 
 The "Hasu scheme" (input pin when off), see his [hhkb_avr.h](https://github.com/tmk/tmk_keyboard/blob/master/keyboard/hhkb/hhkb_avr.h#L51) for AVR-based controllers, is not related to the power mosfet (PORTD), it's related to the matrix output (PORTB) in deep sleep mode:
 
