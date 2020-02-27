@@ -69,7 +69,7 @@ I used "After Dark" option (clear mask on a black PCB substrate).
 
 It's better to pre-tin underside pads to make a layer of solder, it should be as thin as possible to level the module. Then heat the pads from the other side with the soldering iron and pour more solder to the underside pins via holes, if needed.
 
-Short pin 0.26 to pin 0.04 on the back side with a piece of wire to read the battery voltage from the analog pin AIN2 (affected versions 0.03 and 1.0, should be fixed in 1.1).
+Short pin 0.26 to pin 0.04/AIN2 on the back side with a piece of wire to read the battery voltage from the analog pin (affected versions 0.03 and 1.0, should be fixed in 1.1).
 
 ### Solder Jumpers
 
