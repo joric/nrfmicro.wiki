@@ -1,5 +1,3 @@
-Current revision: 1.0. Previous versions moved to [[Archive]]. Schematic is available in the [releases](https://github.com/joric/nrfmicro/releases) section.
-
 ## Bill of materials
 
 You can use either Aliexpress or [LCSC](https://lcsc.com/) (the latter ships [JLCPCB](https://jlcpcb.com/) boards in the same box). Mind that LCSC doesn't usually have [E73-2G4M08S1C](https://www.aliexpress.com/wholesale?catId=0&SearchText=E73%202G4M08S1C) modules and [MSK-12C02](https://www.aliexpress.com/wholesale?catId=0&SearchText=MSK%2012C02) switches in stock.
@@ -64,7 +62,7 @@ PCB gerbers for version 1.1 are now published on PCBS.io. I tried "After Dark" o
 * https://oshpark.com/shared_projects/qKXfBu0d ($4.70 for 3 pcs with shipping, total)
 * https://pcbs.io/share/46enW ($3.77 for 4 pcs, total, now supporting oval drill holes and edge cuts)
 
-The soldering scheme for 1.1 is the same as for 1.0:
+The soldering scheme for 1.1 is the same as for 1.0. Schematic is available in the [releases](https://github.com/joric/nrfmicro/releases) section. Previous versions moved to [[Archive]].
 
 ![](https://i.imgur.com/DMGHiUm.jpg)
 
