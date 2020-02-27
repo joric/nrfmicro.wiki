@@ -64,7 +64,9 @@ PCB gerbers for version 1.1 are now published on PCBS.io. I tried "After Dark" o
 * https://oshpark.com/shared_projects/qKXfBu0d ($4.70 for 3 pcs with shipping, total)
 * https://pcbs.io/share/46enW ($3.77 for 4 pcs, total, now supporting oval drill holes and edge cuts)
 
-![](https://i.imgur.com/haFNtpj.jpg)
+The soldering scheme for 1.1 is the same as for 1.0:
+
+![](https://i.imgur.com/DMGHiUm.jpg)
 
 * It's better to pre-tin underside pads to make a layer of solder, it should be as thin as possible to level the module. Then heat the pads from the other side with the soldering iron and pour more solder to the underside pins via holes, if needed.
 
