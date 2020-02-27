@@ -1,9 +1,8 @@
-Welcome to the nRFMicro hardware wiki!
+Welcome to the nRFMicro hardware wiki! 
+
+nRFMicro-based keyboards moved here: http://github.com/joric/qmk/wiki
 
 See [[Hardware]] article for BOM and build guide. See [[Status]] article for the recent updates. 
-
-* nRFMicro-based keyboards moved here: http://github.com/joric/qmk/wiki
-* Join BLE-Micro-Pro channel on the Japanese discord here: https://discord.gg/MqufYtS
 
 Read about alternative and prebuilt boards and modules in the [[Alternatives]] article.
 
