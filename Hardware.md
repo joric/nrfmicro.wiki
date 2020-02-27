@@ -63,7 +63,7 @@ PCBS.io gerbers for version 1.0 are now published on OSHPark. I used "After Dark
 
 * https://oshpark.com/shared_projects/qKXfBu0d ($4.70 for 3 pcs with shipping, total)
 
-You can also try [PCBS.io](pcbs.io), same gerbers ($3.77 for 4 pcs, supports oval drill holes and edge cuts now).
+You can also try [PCBS.io](https://pcbs.io), same gerbers ($3.77 for 4 pcs, supports oval drill holes and edge cuts now).
 
 ![](https://i.imgur.com/yiNclo1.jpg)
 
