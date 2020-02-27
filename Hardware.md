@@ -89,7 +89,7 @@ just fine with longer pins, but lower profile could be better (e.g 301235, 3.0x1
 
 * https://www.aliexpress.com/item/32973664026.html (501230, $4.73 for 4 pcs with JST-2P GH)
 
-The battery width could not exceed 13 mm to fit between the pin headers, length is limited by the keyboard, (e.g. 35mm on Corne). Mind that there's a [limited set of sizes](https://www.batterylipo.com/lithium-polymer-battery-list-by-capacity/).
+The battery width could not exceed 13 mm to fit between the pin headers, length is limited by the keyboard, (e.g. 33-35mm on Corne). Mind that there's a [limited set of sizes](https://www.batterylipo.com/lithium-polymer-battery-list-by-capacity/).
 
 ### Battery Life
 
