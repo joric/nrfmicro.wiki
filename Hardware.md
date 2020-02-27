@@ -88,7 +88,7 @@ just fine with longer pins, but 301430 (3.0x14x30 mm) could be better. Sizes may
 * https://www.aliexpress.com/item/32973664026.html (501230, $4.73 for 4 pcs with JST-2P GH)
 * https://www.aliexpress.com/item/4000088367041.html (301430, $15.95 for 5 pcs)
 
-#### Battery Life
+### Battery Life
 
 Author of https://github.com/sekigon-gonnoc/BLE-Micro-Pro commented on battery life [here](https://twitter.com/_gonnoc/status/1108306431579553794):
 
