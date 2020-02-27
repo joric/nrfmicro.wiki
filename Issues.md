@@ -50,16 +50,6 @@ It could be problematic but possible to cut through the VCC line for the LEDs on
 
 Circuitjs simulation for the power switch: http://tinyurl.com/y4haxmmq
 
-The "Hasu scheme" (input pin when off) is not related to the power mosfet (PORTD), it's related to the matrix output (PORTB). See [hhkb_avr.h](https://github.com/tmk/tmk_keyboard/blob/master/keyboard/hhkb/hhkb_avr.h#L51):
-
-```cpp
-static inline void KEY_POWER_OFF(void) {
-    /* input with pull-up consumes less than without it when pin is open. */
-    DDRB = 0x00; PORTB = 0xFF;          // change pins input with pull-up
-    DDRD |= (1<<4); PORTD &= ~(1<<4);   // MOS FET switch off
-}
-```
-
 [![](https://i.imgur.com/FYKFFRW.jpg)](http://tinyurl.com/y4haxmmq)
 
 1. Single N-MOSFET (Si2036) disconnects GND, there's no room for the second GND net. FAIL.
@@ -69,6 +59,16 @@ static inline void KEY_POWER_OFF(void) {
 Possible 2-FET solution (LVCC is LED VCC line, digital POWER_PIN turns LVCC on with the logical 1):
 
 ![](https://i.imgur.com/fe5iJWG.jpg)
+
+The "Hasu scheme" (input pin when off) is not related to the power mosfet (PORTD), it's related to the matrix output (PORTB). See [hhkb_avr.h](https://github.com/tmk/tmk_keyboard/blob/master/keyboard/hhkb/hhkb_avr.h#L51):
+
+```cpp
+static inline void KEY_POWER_OFF(void) {
+    /* input with pull-up consumes less than without it when pin is open. */
+    DDRB = 0x00; PORTB = 0xFF;          // change pins input with pull-up
+    DDRD |= (1<<4); PORTD &= ~(1<<4);   // MOS FET switch off
+}
+```
 
 Possible single SOT-23 package solution: [G5243A](https://www.aliexpress.com/item/32906275427.html) ([Vanxy store](https://vanxy888.aliexpress.com/store/1911309), recommended).
 
