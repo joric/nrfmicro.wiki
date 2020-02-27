@@ -168,6 +168,8 @@ static inline void KEY_POWER_OFF(void) {
 }
 ```
 
+You can try implementing it but it's not necessary.
+
 ## Testing
 
 Testing firmware for nRFMicro (copy this file to the USB Mass Storage device):
