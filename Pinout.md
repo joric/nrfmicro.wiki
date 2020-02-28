@@ -20,9 +20,9 @@ P1.6  |B5    |PIN12 |PIN13 |B6    |P1.11
 ### nRFMicro service pins
 
 * P0.18 - RESET
+* P1.10 - BLUE_LED
 * P0.26 - SWITCH_PIN
 * P1.09 - POWER_PIN
-* P1.10 - BLUE_LED
 * P0.02 - BATTERY_VCC
 
 ### E73-2G4M08S1C Pinout
