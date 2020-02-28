@@ -52,7 +52,7 @@ Circuitjs simulation for the power switch: http://tinyurl.com/y4haxmmq
 
 [![](https://i.imgur.com/FYKFFRW.jpg)](http://tinyurl.com/y4haxmmq)
 
-The "Hasu scheme" (input pin when off) is not related to the power mosfet (PORTD), it's related to the matrix output (PORTB). See [hhkb_avr.h](https://github.com/tmk/tmk_keyboard/blob/master/keyboard/hhkb/hhkb_avr.h#L51). We just set this pin to High for ON and set it Low for OFF.
+The "[Hasu scheme](https://github.com/tmk/HHKB_controller/blob/master/schematic/HHKB_controller_revG.pdf)" (input pin when off) is not related to the power mosfet (PORTD), it's related to the matrix output (PORTB). See [hhkb_avr.h](https://github.com/tmk/tmk_keyboard/blob/master/keyboard/hhkb/hhkb_avr.h#L51). We just set this pin to High for ON and set it Low for OFF.
 
 ```cpp
 static inline void KEY_POWER_OFF(void) {
