@@ -68,7 +68,7 @@ The soldering scheme for 1.1 is the same as for 1.0. Schematic and gerbers are a
 
 ![](https://i.imgur.com/DMGHiUm.jpg)
 
-* Pre-tin underside pads (important). The layer of solder should be as thin as possible to level the module. Heat the pads from the other side with the soldering iron and add more solder if needed.
+* Pre-tin underside pads (important). The layer of solder must be as thin as possible to level the module. Heat the pads from the other side with the soldering iron and add more solder if needed.
 
 * Put some tape over MicroUSB pads over before soldering the USB-C connector. There's a small gap between the USB-C and the PCB surface but I usually do that just to be sure.
 
