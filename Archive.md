@@ -4,11 +4,15 @@ Mind that there are also [minimal](https://github.com/joric/nrfmicro/tree/minima
 
 #### 1.0
 
+https://oshpark.com/shared_projects/qKXfBu0d
+
 * Added power mosfet
 * Added battery pins
 * Bridge pin 0.26 to pin 0.04/AIN2 using a piece of wire to read the battery voltage from the analog pin (affected versions 0.03 and 1.0, fixed in the upcoming 1.1.)
 
 #### 0.03
+
+https://pcbs.io/share/rEVPb
 
 * Fully reversible design with solder jumpers, doesn't matter which side is up
 * Hardware Bluetooth/USB modes switch support with a dedicated mode pin
@@ -21,6 +25,8 @@ Mind that there are also [minimal](https://github.com/joric/nrfmicro/tree/minima
 * 0.85mm drill holes to provide [spring-loaded pin headers](https://yushakobo.jp/shop/a01mc-00/) support
 
 #### 0.01
+
+https://oshpark.com/shared_projects/Oe5Xs77v
 
 * Hardware USB support with E73-2G4M08S1C (nRF52840), both Micro-USB and USB-C
 * Small size MCP73831 (SOT23) and AP2112K-3.3-based LiPo charger and power circuit
