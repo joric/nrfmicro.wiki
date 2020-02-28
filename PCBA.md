@@ -1,4 +1,4 @@
-Currently in the [midmount](https://github.com/joric/nrfmicro/tree/midmount) branch (in progress, doesn't work yet).
+Currently in the [PCBA](https://github.com/joric/nrfmicro/tree/PCBA) branch (in progress, doesn't work yet).
 
 ## PCBA overview
 
