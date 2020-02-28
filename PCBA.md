@@ -14,9 +14,9 @@ A quick overview of some PCB fabs by ai03 (from [discord](https://discordapp.com
 
 ## Images
 
-![](https://github.com/joric/nrfmicro/raw/midmount/hardware/front.png)
+![](https://github.com/joric/nrfmicro/raw/PCBA/hardware/front.png)
 
-![](https://github.com/joric/nrfmicro/raw/midmount/hardware/back.png)
+![](https://github.com/joric/nrfmicro/raw/PCBA/hardware/back.png)
 
 ## Schematic
 
