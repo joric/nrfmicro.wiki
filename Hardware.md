@@ -87,7 +87,7 @@ Literally every 3.7V Li-Po works, I got 501230 (5.0x12x30mm, it [fits under Pro 
 just fine with longer pins, but lower profile could be better, e.g 301230 (untested). 
 
 * https://www.aliexpress.com/item/32973664026.html (501230, $4.73 for 4 pcs with JST-2P GH)
-* https://www.aliexpress.com/item/32831998939.html (301230, $8.81 for 10 pcs, low profile)
+* https://www.aliexpress.com/item/32831998939.html (301230, $8.81 for 10 pcs, 3mm profile)
 
 The battery width could not exceed 13 mm to fit between the pin headers, length is limited by the keyboard, (e.g. 33-35mm on Corne). Mind that there's a [limited set of sizes](https://www.batterylipo.com/lithium-polymer-battery-list-by-capacity/).
 
