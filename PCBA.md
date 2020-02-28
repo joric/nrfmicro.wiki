@@ -37,6 +37,8 @@ Q2|[C443826](https://lcsc.com/product-detail/MOSFET_Diodes-Incorporated-DMN3110L
 X1|[C341819](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Murata-Electronics-XRCGB32M000F2P10R0_C341819.html)|$0.14|1|XRCGB32M000|SMD-2016_4P|32MHz Resonator
 X2|[C99009](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Seiko-Epson-FC-12M32-768KHZ7PF20PPM_C99009.html)|$0.15|1|7PF20PPM|SMD-2012_2P|32.768KHz Crystal
 
+**Apparently JLCPC doesn't assembly nRF52840, it's not in their [catalog](https://jlcpcb.com/client/index.html#/parts/componentSearch?searchTxt=nrf). Have to check Elecrow.**
+
 ## References
 
 * https://jlcpcb.com/smt-assembly
