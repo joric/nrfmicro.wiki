@@ -6,6 +6,8 @@ Automated PCBA (Printed Circuit Board Assembly), is required for mass production
 
 PCBA can be done by either Elecrow ([example setup](https://github.com/ai03-2725/Unified-Daughterboard)), AllPCB, or JLCPCB (recently [started](https://mysku.ru/blog/china-stores/75773.html) selling PCBA). Uses single-sided design for the flatter profile (probably saves on PCB assembly, also note [JLCPCB PCBA](https://jlcpcb.com/smt-assembly) is yet limited to single side, green mask PCBs only, and minimum size is 20x20mm).
 
+**Upd: apparently JLCPC doesn't assembly nRF52840, it's not in their [catalog](https://jlcpcb.com/client/index.html#/parts/componentSearch?searchTxt=nrf). Have to check Elecrow, AllPCB and PCBWay.**
+
 A quick overview of some PCB fabs by ai03 (from [discord](https://discordapp.com/channels/546284306482462731/620457733979897857/672197712447537152)):
 
 * JLCPCB: Extremely cheap, extremely fast. Can do assembly of SMT parts within their inventory of less than 100 units in green mask only for dirt cheap. Very good choice for prototyping. Occasionally shoddy quality, so not the first pick for production runs.
@@ -36,8 +38,6 @@ Q1|[C461063](https://lcsc.com/product-detail/MOSFET_Diodes-Incorporated-DMP2088L
 Q2|[C443826](https://lcsc.com/product-detail/MOSFET_Diodes-Incorporated-DMN3110LCP3-7_C443826.html)|$0.14|1|DMN3110LCP3-7|X2-DSN1006-3|N Channel MOSFET
 X1|[C341819](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Murata-Electronics-XRCGB32M000F2P10R0_C341819.html)|$0.14|1|XRCGB32M000|SMD-2016_4P|32MHz Resonator
 X2|[C99009](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Seiko-Epson-FC-12M32-768KHZ7PF20PPM_C99009.html)|$0.15|1|7PF20PPM|SMD-2012_2P|32.768KHz Crystal
-
-**Apparently JLCPC doesn't assembly nRF52840, it's not in their [catalog](https://jlcpcb.com/client/index.html#/parts/componentSearch?searchTxt=nrf). Have to check Elecrow.**
 
 ## References
 
