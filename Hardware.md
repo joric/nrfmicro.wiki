@@ -62,7 +62,7 @@ PCB gerbers for version 1.1 are now published on PCBS.io. I tried OSHPark's "Aft
 * https://oshpark.com/shared_projects/4ov7EnoB ($4.70 for 3 pcs, including shipping)
 * https://pcbs.io/share/46enW ($3.77 for 4 pcs, including shipping)
 
-If you want use custom gerbers mind that PCBS.io doesn't currently supports oval slots, they need to be properly pre-drilled.
+Mind that custom gerbers for PCBS.io must have properly pre-drilled oval slots.
 
 ## Soldering
 
