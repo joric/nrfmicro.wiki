@@ -4,7 +4,12 @@ Currently in the [PCBA](https://github.com/joric/nrfmicro/tree/PCBA) branch (in 
 
 Automated PCBA (Printed Circuit Board Assembly), is required for mass production. The goal is to get a Pro Micro-sized, cheap, single-sided low profile nRF52840 board with Li-Po charger and USB-C. 
 
-PCBA can be done by either Elecrow ([example setup](https://github.com/ai03-2725/Unified-Daughterboard)), AllPCB, or JLCPCB (recently [started](https://mysku.ru/blog/china-stores/75773.html) selling PCBA). Uses single-sided design for the flatter profile (probably saves on PCB assembly, also note [JLCPCB PCBA](https://jlcpcb.com/smt-assembly) is yet limited to single side, green mask PCBs only, and minimum size is 20x20mm). Video: https://youtu.be/GpR87cdEdZc
+PCBA can be done by either Elecrow, AllPCB, or JLCPCB (recently started selling PCBA). Uses single-sided design for the flatter profile (probably saves on PCB assembly, also note JLCPCB PCBA is yet limited to single side, green mask PCBs only, and minimum size is 20x20mm).
+
+* https://jlcpcb.com/smt-assembly (JLCPCB SMT Assembly)
+* https://github.com/ai03-2725/Unified-Daughterboard (Elecrow example setup)
+* https://mysku.ru/blog/china-stores/75773.html (JLCPBCB example setup)
+* https://youtu.be/GpR87cdEdZc (video about JLCPCB PCBA)
 
 **Upd: apparently JLCPC doesn't assembly nRF52840, it's not in their [catalog](https://jlcpcb.com/client/index.html#/parts/componentSearch?searchTxt=nrf). Have to check Elecrow, AllPCB and PCBWay.**
 
