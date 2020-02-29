@@ -12,14 +12,16 @@ https://oshpark.com/shared_projects/qKXfBu0d
 
 #### 0.03
 
-https://pcbs.io/share/rEVPb
-https://github.com/joric/nrfmicro/releases/download/0.03/nrfmicro-0.03-gerbers-oshpark.zip
-https://github.com/joric/nrfmicro/releases/download/0.03/nrfmicro-0.03-gerbers-pcbs-io.zip
-
 * Fully reversible design with solder jumpers, doesn't matter which side is up
 * Hardware Bluetooth/USB modes switch support with a dedicated mode pin
 * Convenient status LEDs placement (on the front edge of the board)
 * Keepout area for the better antenna reception
+
+##### Downloads
+
+* https://pcbs.io/share/rEVPb
+* https://github.com/joric/nrfmicro/releases/download/0.03/nrfmicro-0.03-gerbers-oshpark.zip
+* https://github.com/joric/nrfmicro/releases/download/0.03/nrfmicro-0.03-gerbers-pcbs-io.zip
 
 #### 0.02
 
