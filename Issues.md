@@ -42,7 +42,7 @@ You need to desolder ALL of them because they're all wired to the power bus in p
 
 #### Add power switching circuit to the module
 
-A global power switch has been considered for the nRFMicro to cut the switchboard off power in a power saving mode (hhkb-ble branch with an extra mosfet, etc.). Implemented in the version 1.0.
+A global power switch has been considered for the nRFMicro to cut the switchboard off power in a power saving mode (hhkb-ble branch with an extra mosfet, etc.). Implemented in the version 1.0. Power saving should be okay, you can keep LEDs turned completely off indefinitely and matrix is connected to it's own GND through the MCU.
 
 #### Add power switching circuit to the board
 
