@@ -26,8 +26,6 @@ Note that in the old version to reconnect master to the computer you had to rest
 
 ### Battery leak on RGB keyboards
 
-Fixed in nRFMicro 1.0 with the global power mosfet on a GND pin (the matrix is handled separately via MCU). Might be critical for version 0.03 and other implementations, especially that use direct connection to the pins instead of the switch matrix.
-
 It's been discovered that battery could leak from LEDs (apparently there's still current when LEDs are off).
 All RGB Keyboards are affected (Corne, Helidox, etc.). According to specs, all sk6812 or ws2812 LEDs draw 1mA of current when off (see "Static power consumption" in the pdf):
 
@@ -42,7 +40,7 @@ You need to desolder ALL of them because they're all wired to the power bus in p
 
 #### Add power switching circuit to the module
 
-A global power switch has been considered for the nRFMicro to cut the switchboard off power in a power saving mode (hhkb-ble branch with an extra mosfet, etc.). Implemented in the version 1.0. Power saving should be okay, you can keep LEDs turned completely off indefinitely and matrix is connected to it's own GND through the MCU.
+Implementend since nRFMicro 1.0 with the global power mosfet on a GND pin (the matrix is handled separately via MCU).  Power saving should be fine, because you can keep LEDs turned off indefinitely and matrix is connected to it's own GND through the MCU.
 
 #### Add power switching circuit to the board
 
