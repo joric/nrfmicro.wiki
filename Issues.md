@@ -26,6 +26,8 @@ Note that in the old version to reconnect master to the computer you had to rest
 
 ### Battery leak on RGB keyboards
 
+(This is fixed since nRFMicro 1.0)
+
 It's been discovered that battery could leak from LEDs (apparently there's still current when LEDs are off).
 All RGB Keyboards are affected (Corne, Helidox, etc.). According to specs, all sk6812 or ws2812 LEDs draw 1mA of current when off (see "Static power consumption" in the pdf):
 
