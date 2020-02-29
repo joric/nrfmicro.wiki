@@ -59,7 +59,7 @@ As an option you can buy a Bluepill board. Bluepill needs Blackmagic firmware an
 
 PCB gerbers for version 1.1 are now published on PCBS.io. I tried OSHPark's "After Dark" option (clear mask, black substrate) but the black mask on PCBS.io seems more practical. Download or order here:
 
-* https://oshpark.com/shared_projects/qKXfBu0d ($4.70 for 3 pcs, including shipping)
+* https://oshpark.com/shared_projects/4ov7EnoB ($4.70 for 3 pcs, including shipping)
 * https://pcbs.io/share/46enW ($3.77 for 4 pcs, including shipping)
 
 If you want use custom gerbers mind that PCBS.io doesn't currently supports oval slots, but if you download gerbers from OSHPark and reupload them to PCBS.io, they would be properly pre-drilled.
