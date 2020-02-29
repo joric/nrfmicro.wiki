@@ -50,8 +50,7 @@ Mind that there are also [minimal](https://github.com/joric/nrfmicro/tree/minima
 * enable "Exclude PCB Edge layer from other layers", "Use Protel filename extensions"
 * (drill file) enable "PTH and NPTH in a single file"
 
-As of 2020-02-27 PCBS.io supports edge cuts and oval drill holes so you can use OSHpark gerbers.
-Upd: or not. I'm still not getting proper oval slots. Figures if you download gerbers from OSHPark and upload them to PCBS.io, then (and only then) they would be properly pre-drilled.
+As of 2020-02-27 PCBS.io supports edge cuts but I'm still not getting proper oval slots, they must be properly pre-drilled.
 
 ### Shipping log for 0.01
 
