@@ -8,7 +8,6 @@ PCBA can be done by either Elecrow, AllPCB, or JLCPCB (recently started selling 
 
 * https://jlcpcb.com/smt-assembly (JLCPCB SMT Assembly)
 * https://github.com/ai03-2725/Unified-Daughterboard (Elecrow example setup)
-* https://mysku.ru/blog/china-stores/75773.html (JLCPBCB example setup)
 * https://youtu.be/GpR87cdEdZc (video about JLCPCB PCBA)
 
 **Upd: apparently JLCPC doesn't assembly nRF52840, it's not in their [catalog](https://jlcpcb.com/client/index.html#/parts/componentSearch?searchTxt=nrf). Have to check Elecrow, AllPCB and PCBWay.**
