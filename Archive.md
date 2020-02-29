@@ -5,7 +5,7 @@ Mind that there are also [minimal](https://github.com/joric/nrfmicro/tree/minima
 #### 1.0
 
 * https://oshpark.com/shared_projects/qKXfBu0d
-* Added power mosfet
+* Added power mosfetfup
 * Added battery pins
 * Bridge pin 0.26 to pin 0.04/AIN2 using a piece of wire to read the battery voltage from the analog pin (affected versions 0.03 and 1.0, fixed in the upcoming 1.1.)
 
@@ -49,8 +49,6 @@ Mind that there are also [minimal](https://github.com/joric/nrfmicro/tree/minima
 * disable "Edge.Cuts" layer, enable "Margin" layer (make sure it matches Edge.Cuts)
 * enable "Exclude PCB Edge layer from other layers", "Use Protel filename extensions"
 * (drill file) enable "PTH and NPTH in a single file"
-
-#### Update
 
 As of 2020-02-27 PCBS.io supports edge cuts and oval drill holes so you can use OSHpark gerbers.
 Upd: or not. I'm still not getting proper oval slots.
