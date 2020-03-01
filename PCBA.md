@@ -78,8 +78,6 @@ They don't have USB connectors at JLC assembly. It's for prototypes not producti
 
 * https://github.com/ai03-2725/Unified-Daughterboard (Elecrow example setup)
 
-## PCBWay
-
 ## References
 
 * https://jlcpcb.com/smt-assembly
