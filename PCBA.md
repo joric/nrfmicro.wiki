@@ -53,7 +53,7 @@ X2|[C99009](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Seiko-Epson-F
 * Chargers are sot23-5 only, TP4054 is basic (not sure if suitable), mcp73871 is extended
 * No nRF52840 (even nRF52832 that I cannot use is in extended catalog and out of stock)
 
-Extended parts (everything extended doubles the total price of the SMT assembly):
+Extended parts (EVERY extended part adds $3 to the total price of the SMT assembly):
 
 * 4M resistor only in Extended, 4.7M is basic and 0603 only, 5.1M is extended, all 0402
 * 820pF is only extended, 1nF is basic, 12pF is 0402 only, no 0.8pF, only 1pF.
