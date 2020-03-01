@@ -49,10 +49,14 @@ X2|[C99009](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Seiko-Epson-F
 * They need "tooling holes" (managed to locate them outside of the board extended up to 20x20)
 * No 0201 components at all, neither in Basic nor in Extended catalog, everything should be 0402+
 * Mosfets are SOT23-5 only, no smaller ones
-* 4M resistor only in Extended, 4.7M is basic and 0603 only, 5.1M is extended, all 0402
-* 820pF is only extended, 1nF is basic, 12pF is 0402 only, no 0.8pF, only 1pF.
 * Chargers are sot23-5 only, TP4054 is basic (not sure if suitable), mcp73871 is extended
 * No nRF52840 (even nRF52832 that I cannot use is in extended catalog and out of stock)
+
+Extended parts (everything extended doubles the total price of the SMT assembly):
+
+* 4M resistor only in Extended, 4.7M is basic and 0603 only, 5.1M is extended, all 0402
+* 820pF is only extended, 1nF is basic, 12pF is 0402 only, no 0.8pF, only 1pF.
+* 0.5 pf is extended (1pF is basic), 32Mhz resonator is extended ONLY
 
 Screenshot (pricing is for 5 assembled boards total):
 
