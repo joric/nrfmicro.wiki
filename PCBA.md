@@ -11,7 +11,7 @@ PCBA can be done by either Elecrow, AllPCB, or JLCPCB (recently started selling 
 * https://youtu.be/GpR87cdEdZc (video about JLCPCB PCBA)
 * https://jlcpcb.com/client/index.html#/parts (JLCPCB parts catalog, different from LCSC)
 
-**Upd: apparently JLCPC doesn't assembly nRF52840, it's not in their [catalog](https://jlcpcb.com/client/index.html#/parts/componentSearch?searchTxt=nrf). Have to check Elecrow, AllPCB and PCBWay.**
+**Upd: apparently JLCPC doesn't assembly nRF52840, it's not in their [catalog](https://jlcpcb.com/client/index.html#/parts/componentSearch?searchTxt=nrf). Even their "extended" catalog is like 5% of LCSC. Have to check Elecrow, AllPCB and PCBWay.**
 
 A quick overview of some PCB fabs by ai03 (from [discord](https://discordapp.com/channels/546284306482462731/620457733979897857/672197712447537152)):
 
