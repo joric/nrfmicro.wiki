@@ -6,18 +6,6 @@ Automated PCBA (Printed Circuit Board Assembly), is required for mass production
 
 PCBA can be done by either Elecrow, AllPCB, or JLCPCB (recently started selling PCBA). Uses single-sided design for the flatter profile (probably saves on PCB assembly, also note JLCPCB PCBA is yet limited to single side, green mask PCBs only, and minimum size is 20x20mm).
 
-### Links
-
-#### JLCPCB
-
-* https://jlcpcb.com/smt-assembly (JLCPCB SMT Assembly)
-* https://youtu.be/GpR87cdEdZc (video about JLCPCB PCBA)
-* https://jlcpcb.com/client/index.html#/parts (JLCPCB parts catalog, different from LCSC)
-
-#### Elecrow
-
-* https://github.com/ai03-2725/Unified-Daughterboard (Elecrow example setup)
-
 A quick overview of some PCB fabs by ai03 (from [discord](https://discordapp.com/channels/546284306482462731/620457733979897857/672197712447537152)):
 
 * JLCPCB: Extremely cheap, extremely fast. Can do assembly of SMT parts within their inventory of less than 100 units in green mask only for dirt cheap. Very good choice for prototyping. Occasionally shoddy quality, so not the first pick for production runs.
@@ -53,6 +41,14 @@ X2|[C99009](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Seiko-Epson-F
 
 ## JLCPCB
 
+### Links
+
+* https://jlcpcb.com/smt-assembly (JLCPCB SMT Assembly)
+* https://youtu.be/GpR87cdEdZc (video about JLCPCB PCBA)
+* https://jlcpcb.com/client/index.html#/parts (JLCPCB parts catalog, different from LCSC)
+
+### Test build
+
 * Green mask only (yuck), min size 20x20, Pro Micro is 33x18, had to add pieces on the sides
 * They need "tooling holes" (managed to locate them outside of the board extended up to 20x20)
 * No 0201 components at all, neither in Basic nor in Extended catalog, everything should be 0402+
@@ -73,6 +69,10 @@ Screenshot (pricing is for 5 assembled boards total):
 ![](https://i.imgur.com/lkJr1Gl.jpg)
 
 **Apparently JLCPC doesn't assembly nRF52840, it's not in their [catalog](https://jlcpcb.com/client/index.html#/parts/componentSearch?searchTxt=nrf). Even their "extended" catalog is like 5% of LCSC. Have to check Elecrow, AllPCB and PCBWay.**
+
+## Elecrow
+
+* https://github.com/ai03-2725/Unified-Daughterboard (Elecrow example setup)
 
 ## References
 
