@@ -24,7 +24,17 @@ Schematic is mostly taken from the [reference layouts](http://infocenter.nordics
 
 PCB antenna is taken from [nRF52840-Dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle) Altium HW files (still considering ceramic antenna). Probably will reuse tracerouting from there as well.
 
-## Components
+## JLCPCB
+
+### Links
+
+* https://jlcpcb.com/smt-assembly (JLCPCB SMT Assembly)
+* https://youtu.be/GpR87cdEdZc (video about JLCPCB PCBA)
+* https://jlcpcb.com/client/index.html#/parts (JLCPCB parts catalog, different from LCSC)
+
+### Test build
+
+#### Components
 
 LCSC components only. Prices are for 10+ units. Most SMDs are 0201, large capacitors are 0402.
 
@@ -39,15 +49,6 @@ X2|[C99009](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Seiko-Epson-F
 
 * Upd: this table is worthless, because JLCPCB only sources a tiny part of the LCSC catalog.
 
-## JLCPCB
-
-### Links
-
-* https://jlcpcb.com/smt-assembly (JLCPCB SMT Assembly)
-* https://youtu.be/GpR87cdEdZc (video about JLCPCB PCBA)
-* https://jlcpcb.com/client/index.html#/parts (JLCPCB parts catalog, different from LCSC)
-
-### Test build
 
 * Green mask only (yuck), min size 20x20, Pro Micro is 33x18, had to add pieces on the sides
 * They need "tooling holes" (managed to locate them outside of the board extended up to 20x20)
