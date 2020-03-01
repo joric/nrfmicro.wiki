@@ -9,6 +9,7 @@ PCBA can be done by either Elecrow, AllPCB, or JLCPCB (recently started selling 
 * https://jlcpcb.com/smt-assembly (JLCPCB SMT Assembly)
 * https://github.com/ai03-2725/Unified-Daughterboard (Elecrow example setup)
 * https://youtu.be/GpR87cdEdZc (video about JLCPCB PCBA)
+* https://jlcpcb.com/client/index.html#/parts (JLCPCB parts catalog, different from LCSC)
 
 **Upd: apparently JLCPC doesn't assembly nRF52840, it's not in their [catalog](https://jlcpcb.com/client/index.html#/parts/componentSearch?searchTxt=nrf). Have to check Elecrow, AllPCB and PCBWay.**
 
@@ -57,6 +58,8 @@ Extended parts (everything extended doubles the total price of the SMT assembly)
 * 4M resistor only in Extended, 4.7M is basic and 0603 only, 5.1M is extended, all 0402
 * 820pF is only extended, 1nF is basic, 12pF is 0402 only, no 0.8pF, only 1pF.
 * 0.5 pf is extended (1pF is basic), 32Mhz resonator is extended ONLY
+
+You can check parts in their catalog: https://jlcpcb.com/client/index.html#/parts
 
 Screenshot (pricing is for 5 assembled boards total):
 
