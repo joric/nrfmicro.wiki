@@ -45,8 +45,8 @@ X2|[C99009](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Seiko-Epson-F
 
 ## JLCPCB
 
-* Green mask only, board should not be smaller than 20x20, Pro Micro is 33x18, had to add pieces on the sides
-* They need "tooling holes" (I managed to locate them outside the board when extending it up to 20x20mm)
+* Green mask only (yuck), min size 20x20, Pro Micro is 33x18, had to add pieces on the sides
+* They need "tooling holes" (managed to locate them outside of the board extended up to 20x20)
 * No 0201 components at all, neither in Basic nor in Extended catalog, everything should be 0402+
 * Mosfets are SOT23-5 only, no smaller ones
 * 4M resistor only in Extended, 4.7M is extended and 0603 only, 5.1M is basic, 0402
