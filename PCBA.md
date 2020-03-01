@@ -62,8 +62,6 @@ Extended parts (EVERY extended part adds $3 to the total price of the SMT assemb
 * 820pF is only extended, 1nF is basic, 12pF is 0402 only, no 0.8pF, only 1pF.
 * 0.5 pf is extended (1pF is basic), 32Mhz resonator is extended ONLY
 
-You can check parts in their catalog: https://jlcpcb.com/client/index.html#/parts
-
 Screenshot (pricing is for 5 assembled boards total):
 
 ![](https://i.imgur.com/lkJr1Gl.jpg)
