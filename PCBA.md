@@ -54,6 +54,8 @@ X2|[C99009](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Seiko-Epson-F
 * Chargers are sot23-5 only, TP4054 is basic (not sure if suitable), mcp73871 is extended
 * No nRF52840 (even nRF52832 that I cannot use is in extended catalog and out of stock)
 
+Screenshot (pricing is for 5 assembled boards total):
+
 ![](https://i.imgur.com/lkJr1Gl.jpg)
 
 ## References
