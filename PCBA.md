@@ -6,10 +6,17 @@ Automated PCBA (Printed Circuit Board Assembly), is required for mass production
 
 PCBA can be done by either Elecrow, AllPCB, or JLCPCB (recently started selling PCBA). Uses single-sided design for the flatter profile (probably saves on PCB assembly, also note JLCPCB PCBA is yet limited to single side, green mask PCBs only, and minimum size is 20x20mm).
 
+### Links
+
+#### JLCPCB
+
 * https://jlcpcb.com/smt-assembly (JLCPCB SMT Assembly)
-* https://github.com/ai03-2725/Unified-Daughterboard (Elecrow example setup)
 * https://youtu.be/GpR87cdEdZc (video about JLCPCB PCBA)
 * https://jlcpcb.com/client/index.html#/parts (JLCPCB parts catalog, different from LCSC)
+
+#### Elecrow
+
+* https://github.com/ai03-2725/Unified-Daughterboard (Elecrow example setup)
 
 **Upd: apparently JLCPC doesn't assembly nRF52840, it's not in their [catalog](https://jlcpcb.com/client/index.html#/parts/componentSearch?searchTxt=nrf). Even their "extended" catalog is like 5% of LCSC. Have to check Elecrow, AllPCB and PCBWay.**
 
