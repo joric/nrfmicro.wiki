@@ -18,8 +18,6 @@ PCBA can be done by either Elecrow, AllPCB, or JLCPCB (recently started selling 
 
 * https://github.com/ai03-2725/Unified-Daughterboard (Elecrow example setup)
 
-**Upd: apparently JLCPC doesn't assembly nRF52840, it's not in their [catalog](https://jlcpcb.com/client/index.html#/parts/componentSearch?searchTxt=nrf). Even their "extended" catalog is like 5% of LCSC. Have to check Elecrow, AllPCB and PCBWay.**
-
 A quick overview of some PCB fabs by ai03 (from [discord](https://discordapp.com/channels/546284306482462731/620457733979897857/672197712447537152)):
 
 * JLCPCB: Extremely cheap, extremely fast. Can do assembly of SMT parts within their inventory of less than 100 units in green mask only for dirt cheap. Very good choice for prototyping. Occasionally shoddy quality, so not the first pick for production runs.
@@ -73,6 +71,8 @@ You can check parts in their catalog: https://jlcpcb.com/client/index.html#/part
 Screenshot (pricing is for 5 assembled boards total):
 
 ![](https://i.imgur.com/lkJr1Gl.jpg)
+
+**Apparently JLCPC doesn't assembly nRF52840, it's not in their [catalog](https://jlcpcb.com/client/index.html#/parts/componentSearch?searchTxt=nrf). Even their "extended" catalog is like 5% of LCSC. Have to check Elecrow, AllPCB and PCBWay.**
 
 ## References
 
