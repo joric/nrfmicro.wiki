@@ -43,6 +43,18 @@ Q2|[C443826](https://lcsc.com/product-detail/MOSFET_Diodes-Incorporated-DMN3110L
 X1|[C341819](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Murata-Electronics-XRCGB32M000F2P10R0_C341819.html)|$0.14|1|XRCGB32M000|SMD-2016_4P|32MHz Resonator
 X2|[C99009](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Seiko-Epson-FC-12M32-768KHZ7PF20PPM_C99009.html)|$0.15|1|7PF20PPM|SMD-2012_2P|32.768KHz Crystal
 
+## JLCPCB
+
+* Green mask only, board should not be smaller than 20x20, Pro Micro is 33x18, had to add pieces on the sides
+* They need "tooling holes" (I managed to locate them outside the board when extending it up to 20x20mm)
+* No 0201 components at all, neither in Basic nor in Extended catalog, everything should be 0402+
+* Mosfets are SOT23-5 only, no smaller ones
+* 4M resistor only in Extended, 4.7M is extended and 0603 only, 5.1M is basic, 0402
+* Chargers are sot23-5 only, TP4054 is basic (not sure if suitable), mcp73871 is extended
+* No nRF52840 (even nRF52832 that I cannot use is in extended catalog and out of stock)
+
+![](https://i.imgur.com/lkJr1Gl.jpg)
+
 ## References
 
 * https://jlcpcb.com/smt-assembly
