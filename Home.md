@@ -4,11 +4,11 @@ nRFMicro-based keyboards moved here: http://github.com/joric/qmk/wiki
 
 Read about alternative and prebuilt boards and modules in the [[Alternatives]] article.
 
+See [[Status]] article for the recent updates.
+
 ## How to Build
 
-Current version is 1.1.
-
-See [[Hardware]] article for BOM and build guide. See [[Status]] article for the recent updates.
+Current version is 1.1. See [[Hardware]] article for BOM and build guide.
 
 ## nRFMicro Features
 * Built in KiCad and fully autorouted with [Freerouting](https://freerouting.org) (shouldn't be a problem to modify)
