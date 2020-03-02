@@ -10,10 +10,8 @@ They don't even have any USB connectors at JLC assembly. It's for prototypes not
 
 Response from JLC about missing parts:
 
-```
-For the components that not in JLCPCB library, I am sorry that we don't support to assemble them.
-Maybe you can find replaceable parts in library, if there is no replaceable parts, eithter, then you only can make SMT order without the parts.
-```
+__For the components that not in [JLCPCB library](https://jlcpcb.com/client/index.html#/parts/), I am sorry that we don't support to assemble them.
+Maybe you can find replaceable parts in library, if there is no replaceable parts, eithter, then you only can make SMT order without the parts.__
 
 ## PCBA overview
 
@@ -89,6 +87,7 @@ Screenshot (pricing is for 5 assembled boards total):
 ## References
 
 * https://jlcpcb.com/smt-assembly
+* https://jlcpcb.com/client/index.html#/parts/
 * https://github.com/ai03-2725/Unified-Daughterboard
 * https://github.com/jpconstantineau/NRF52-Board/
 * http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip
