@@ -8,6 +8,12 @@ JLCPCB only does surface mount parts within a tiny (less than 5% apparently) sub
 
 They don't even have any USB connectors at JLC assembly. It's for prototypes not production so you're expected to solder on missing parts. Benefit is dirt cheap assembly if you optimize for it (e.g. <$7 for 66% keyboard boards at QTY 5 pcs).
 
+Response from JLC about missing parts:
+
+```
+For the components that not in JLCPCB library, I am sorry that we don't support to assemble them.
+Maybe you can find replaceable parts in library, if there is no replaceable parts, eithter, then you only can make SMT order without the parts.
+```
 
 ## PCBA overview
 
