@@ -1,5 +1,14 @@
 Currently in the [PCBA](https://github.com/joric/nrfmicro/tree/PCBA) branch (in progress, doesn't work yet).
 
+### TL;DR
+
+**Apparently JLCPC doesn't assembly nRF52840, it's not in their [catalog](https://jlcpcb.com/client/index.html#/parts/componentSearch?searchTxt=nrf). Even their "extended" catalog is like 5% of LCSC. Have to check Elecrow, AllPCB and PCBWay.**
+
+JLCPCB only does surface mount parts within a tiny (less than 5% apparently) subset of their LCSC inventory. Only common and in-demand parts. JLC manages to hold a lightning-fast turnaround and dirt cheap price by limiting the parts subset and fully automating.
+
+They don't have USB connectors at JLC assembly. It's for prototypes not production so you're expected to solder on missing parts. Benefit is dirt cheap assembly if you optimize for it (e.g. <$7 for 66% keyboard boards at QTY 5 pcs).
+
+
 ## PCBA overview
 
 Automated PCBA (Printed Circuit Board Assembly), is required for mass production. The goal is to get a Pro Micro-sized, cheap, single-sided low profile nRF52840 board with Li-Po charger and USB-C. 
@@ -66,14 +75,6 @@ Extended parts (EVERY extended part adds $3 to the total price of the SMT assemb
 Screenshot (pricing is for 5 assembled boards total):
 
 ![](https://i.imgur.com/lkJr1Gl.jpg)
-
-### TL;DR
-
-**Apparently JLCPC doesn't assembly nRF52840, it's not in their [catalog](https://jlcpcb.com/client/index.html#/parts/componentSearch?searchTxt=nrf). Even their "extended" catalog is like 5% of LCSC. Have to check Elecrow, AllPCB and PCBWay.**
-
-JLCPCB only does surface mount parts within a tiny (less than 5% apparently) subset of their LCSC inventory. Only common and in-demand parts. JLC manages to hold a lightning-fast turnaround and dirt cheap price by limiting the parts subset and fully automating.
-
-They don't have USB connectors at JLC assembly. It's for prototypes not production so you're expected to solder on missing parts. Benefit is dirt cheap assembly if you optimize for it (e.g. <$7 for 66% keyboard boards at QTY 5 pcs).
 
 ## Elecrow
 
