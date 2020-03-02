@@ -10,8 +10,8 @@ They don't even have any USB connectors at JLC assembly. It's for prototypes not
 
 Response from JLC about missing parts:
 
-__For the components that not in [JLCPCB library](https://jlcpcb.com/client/index.html#/parts/), I am sorry that we don't support to assemble them.
-Maybe you can find replaceable parts in library, if there is no replaceable parts, eithter, then you only can make SMT order without the parts.__
+_For the components that not in [JLCPCB library](https://jlcpcb.com/client/index.html#/parts/), I am sorry that we don't support to assemble them.
+Maybe you can find replaceable parts in library, if there is no replaceable parts, eithter, then you only can make SMT order without the parts._
 
 ## PCBA overview
 
