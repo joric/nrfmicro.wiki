@@ -6,7 +6,7 @@ Currently in the [PCBA](https://github.com/joric/nrfmicro/tree/PCBA) branch (in 
 
 JLCPCB only does surface mount parts within a tiny (less than 5% apparently) subset of their LCSC inventory. Only common and in-demand parts. JLC manages to hold a lightning-fast turnaround and dirt cheap price by limiting the parts subset and fully automating.
 
-They don't have USB connectors at JLC assembly. It's for prototypes not production so you're expected to solder on missing parts. Benefit is dirt cheap assembly if you optimize for it (e.g. <$7 for 66% keyboard boards at QTY 5 pcs).
+They don't even have any USB connectors at JLC assembly. It's for prototypes not production so you're expected to solder on missing parts. Benefit is dirt cheap assembly if you optimize for it (e.g. <$7 for 66% keyboard boards at QTY 5 pcs).
 
 
 ## PCBA overview
