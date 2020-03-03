@@ -1,6 +1,8 @@
 ## Current issues
 
-### Battery leak through voltage measuring circuit
+### Battery leak
+
+#### Voltage measuring circuit
 
 Currently I'm worried about the battery leak through the 10K/13K (external pull up/internal pull-down) pair. That'd give us about 4.2 V / 26 K = 0.16 mA, however it can be controlled from firimware (internal pull down can be turned off). Also the battery can be disconnected through the physical on/off switch.
 
@@ -18,27 +20,7 @@ There are two other versions of the battery voltage measuring circuit pointed ou
 
 But that would require at least one external resistor and possibly a capacitor, I'm running out of space.
 
-### Reception
-
-Stock QMK nrf52 is pretty laggy. Use these settings from [let's split BLE config.h](https://github.com/sekigon-gonnoc/qmk_firmware/blob/nrf52/keyboards/lets_split_ble/config.h) to make it better.
-
-```
-#define BLE_NUS_MIN_INTERVAL 30 // default 60
-#define BLE_NUS_MAX_INTERVAL 60 // default 75
-#define BLE_HID_MAX_INTERVAL 80 // default 90
-#define BLE_HID_SLAVE_LATENCY 10 // default 4
-```
-It's all usually the smaller the faster, and bigger values save the battery life (e.g. use smaller `BLE_HID_SLAVE_LATENCY` if master-slave link lags). More info here https://github.com/sekigon-gonnoc/BLE-Micro-Pro (in Japanese). Also this guy talks about lags on QMK nrf52 (in Japanese): https://log.brdr.jp/post/395. Also follow this reddit thread: https://redd.it/brcxha. 
-
-### Bluetooth pairing
-
-One could experience problems with Bluetooth pairing between the halves or to the computer.
-
-#### Slave to Master
-Hardware shortcut that resets bonds on the slave keyboard could be hard to find. Check out the code, it's usually first 3 keys on the row0 (hold while powering on).
-
-#### Master to computer
-Note that in the old version to reconnect master to the computer you had to restart advertising without whitelist yet again, it did not connect automatically (new define `ENABLE_STARTUP_ADV_NOLIST` fixes that issue).
+#### Global power mosfet
 
 ### Battery leak on RGB keyboards
 
@@ -117,5 +99,29 @@ SiP4610
 AAT4614
 R5523N
 SC1301A/B.
+
+### Reception
+
+Stock QMK nrf52 is pretty laggy. Use these settings from [let's split BLE config.h](https://github.com/sekigon-gonnoc/qmk_firmware/blob/nrf52/keyboards/lets_split_ble/config.h) to make it better.
+
+```
+#define BLE_NUS_MIN_INTERVAL 30 // default 60
+#define BLE_NUS_MAX_INTERVAL 60 // default 75
+#define BLE_HID_MAX_INTERVAL 80 // default 90
+#define BLE_HID_SLAVE_LATENCY 10 // default 4
+```
+It's all usually the smaller the faster, and bigger values save the battery life (e.g. use smaller `BLE_HID_SLAVE_LATENCY` if master-slave link lags). More info here https://github.com/sekigon-gonnoc/BLE-Micro-Pro (in Japanese). Also this guy talks about lags on QMK nrf52 (in Japanese): https://log.brdr.jp/post/395. Also follow this reddit thread: https://redd.it/brcxha. 
+
+### Bluetooth pairing
+
+One could experience problems with Bluetooth pairing between the halves or to the computer.
+
+#### Slave to Master
+Hardware shortcut that resets bonds on the slave keyboard could be hard to find. Check out the code, it's usually first 3 keys on the row0 (hold while powering on).
+
+#### Master to computer
+Note that in the old version to reconnect master to the computer you had to restart advertising without whitelist yet again, it did not connect automatically (new define `ENABLE_STARTUP_ADV_NOLIST` fixes that issue).
+
+
 
 
