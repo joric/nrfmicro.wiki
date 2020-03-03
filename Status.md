@@ -1,5 +1,5 @@
 ## Build log
-* 2020-03-03 - added JP's [BlueMicro nRF52840][https://github.com/joric/nrfmicro/wiki/Alternatives#bluemicro-nrf52840] to the [[Alternatives]] article, check it out!
+* 2020-03-03 - added JP's [BlueMicro nRF52840](https://github.com/joric/nrfmicro/wiki/Alternatives#bluemicro-nrf52840) to the [[Alternatives]] article, check it out!
 * 2020-02-27 - version 1.1 pushed to master (added connection between 0.26 and 0.04)
 * 2020-02-26 - version 1.0 pushed to master
 * 2020-02-24 - power mosfet works ([video](https://www.youtube.com/watch?v=IeS5fJtMFu4)), LEDs need USB ([video](https://youtu.be/H9Vw5rEFeG4)), battery voltage works with 0.26 shorted to 0.04/AIN2 ([adc.c](https://github.com/joric/qmk/blob/nrf52-jorne/tmk_core/protocol/nrf/nrf52/adc.c#L50))
