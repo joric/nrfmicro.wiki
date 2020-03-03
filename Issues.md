@@ -32,7 +32,7 @@ I've added a global power mosfet since version 1.0. However the scheme is somewh
 
 ![](https://i.imgur.com/iUnn78r.jpg)
 
-Power saving should be fine, because you can keep LEDs turned off indefinitely and the matrix still works (it gets connected to it's own GND bus through the MCU).
+Power saving should be fine, because you can keep LEDs turned off indefinitely and the matrix still works (it's connected to it's own GND bus through the MCU).
 
 #### Keyboard mods (for the new keyboards with an old controllers)
 
