@@ -116,7 +116,7 @@ _I tested it with Adafruit's Arduino library and bootloader and it works.  Flash
 * Power source selector mosfet: LP0404N3T5G (SOT-883)
 * Power source selector diode: B140WS-7 (SOD-323)
 * Battery management IC: TP4054ST (SOT-23-5)
-* Battery voltage divider resistors 800K/2M (0402)
+* Battery voltage divider: 800K/2M (0402)
 
 ![](https://i.imgur.com/Z1mztTU.jpg)
 
