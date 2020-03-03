@@ -113,8 +113,8 @@ _I took Joric's first design of the nrfMicro and made my own adjustments to incl
 _I tested it with Adafruit's Arduino library and bootloader and it works.  Flashing to it once a program has been uploaded it tricky and best done by re-flashing the bootloader._
 
 * Voltage regulator: AP2112K-3.3V (SOT-23-5)
-* Source selector mosfet: LP0404N3T5G (SOT-883)
-* Source selector diode: B140WS-7 (SOD-323)
+* Power source selector mosfet: LP0404N3T5G (SOT-883)
+* Power source selector diode: B140WS-7 (SOD-323)
 * Battery management IC: TP4054ST (SOT-23-5)
 * Battery divider resistors 800K/2M (0402)
 
