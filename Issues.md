@@ -37,7 +37,7 @@ I've added a global power mosfet since version 1.0. However the scheme is somewh
 
 It turns off GND pin (the matrix is handled separately via MCU).  Power saving should be fine, because you can keep LEDs turned off indefinitely and matrix is connected to it's own GND through the MCU.
 
-#### Add power switching circuit to the board
+#### Add power switching circuit to the keyboard
 
 It could be problematic but possible to cut through the VCC line for the LEDs on the keyboard and to add a digital switch. Don't forget to cut off the OLED screen as well.
 
