@@ -101,6 +101,14 @@ There also new BlueNano boards in the repository but they still don't support US
 
 ![](https://i.imgur.com/rNmEYr4.jpg)
 
+## BlueMicro with E73-nRF52840
+
+* [Live Build: a nRF52840 with the form factor of a Pro Micro!](https://www.youtube.com/watch?v=ZUOJoJSWu-E) (Youtube)
+
+_I took Joric's first design of the nrfMicro and made my own adjustments to include the features of the BlueMicro.  I used 0402 components and a super tiny mosfet. It includes an on-board LiPo charger.  This is a simple two-sided board.  My next iteration for this board will replace the mosfet by a slightly larger one and all 0603 components and will probably use a 4 layer board.
+
+I tested it with Adafruit's Arduino library and bootloader and it works.  Flashing to it once a program has been uploaded it tricky and best done by re-flashing the bootloader._
+
 
 ## Modules
 
