@@ -28,11 +28,11 @@ Possible solutions would be desoldering ALL LEDs OR cutting VCC line on the Corn
 
 #### Global power mosfet
 
-I've added a global power mosfet since version 1.0. However the scheme is somewhat questionnable (taken from Hasu Alt controller), maybe it needs an extra 1K current limiting resistor between the power pin and the base (also it can leak if the pin is not in the Hi-Z state):
+I've added a global power mosfet since version 1.0. However the scheme is somewhat questionnable (taken from Hasu Alt controller), maybe it needs an extra 1K current limiting resistor between the power pin and the base (also it can leak if the pin is not in the Hi-Z state). It turns off external GND.
 
 ![](https://i.imgur.com/iUnn78r.jpg)
 
-It turns off GND pin (the matrix is handled separately via MCU).  Power saving should be fine, because you can keep LEDs turned off indefinitely and matrix is connected to it's own GND through the MCU.
+The matrix is handled separately via MCU.  Power saving should be fine, because you can keep LEDs turned off indefinitely and matrix is connected to it's own GND through the MCU.
 
 #### Keyboard mods (for the new keyboards with an old controllers)
 
