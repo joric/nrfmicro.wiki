@@ -25,8 +25,6 @@ There's almost no wiggle room on a board this size so I had to remap GPIO pins t
 
 ## Pictures
 
-![](https://i.imgur.com/KDo1SnH.jpg)
-
 * https://imgur.com/a/zUSlpPi
 
 ## Testimonials
