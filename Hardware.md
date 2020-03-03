@@ -4,7 +4,7 @@ You can use either Aliexpress or [LCSC](https://lcsc.com/) (the latter ships [JL
 
 ### Aliexpress
 
-I'd really recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Aliexpress store instead of LCSC. Components enough to build 10 boards cost about $10, and for extra $2 you can ship them all in a single package with a trackable shipping.
+I'd really recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Aliexpress store instead of LCSC. Components to build 10 boards cost about $10, and for extra $2 you can ship them all in a single package with a trackable shipping.
 
 Name | LCSC PN | Qty | Package | Value | Description | Aliexpress
 ---|---|:-:|---|---|---|---
