@@ -101,7 +101,7 @@ There also new BlueNano boards in the repository but they still don't support US
 
 ![](https://i.imgur.com/rNmEYr4.jpg)
 
-## BlueMicro nRF52840
+## nrfMicro V2
 
 Forked from nRFMicro design by [jpconstantineau](https://github.com/jpconstantineau/). Adds a separate battery measuring circuit. Same set of pins. Same voltage regulator (no high voltage mode). Has 32kHz crystal on board. MicroUSB-only. Non-reversible.
 
