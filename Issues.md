@@ -1,5 +1,7 @@
 ## Current issues
 
+### Battery leak
+
 Currently I'm worried about the battery leak through the 10K/13K (external pull up/internal pull-down) pair. That'd give us about 4.2 V / 26 K = 0.16 mA
 
 There are two other versions of the battery voltage measuring circuit pointed out here:
