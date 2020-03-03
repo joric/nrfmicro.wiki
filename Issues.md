@@ -1,8 +1,20 @@
-### USB-C
+## Current issues
 
-(Fixed in revision 0.03)
+Currently I'm worried about the battery leak through the 10K/13K (external pull up/internal pull-down) pair. That'd give us about 4.2 V / 26 K = 0.16 mA
 
-Earlier revisions had flipped USB-C and needed 5.1K pulldown resistors on CC pins to for C-C cables so they've really supported only MicroUSB connectors and cables.
+There are two other versions of the battery voltage measuring circuit pointed out here:
+
+* https://devzone.nordicsemi.com/nordic/nordic-blog/b/blog/posts/measuring-lithium-battery-voltage-with-nrf52
+
+![](https://devzone.nordicsemi.com/cfs-file/__key/communityserver-blogs-components-weblogfiles/00-00-00-00-04-DZ-943/5086.schemeit_2D00_project-_2800_7_2900_.png)
+
+(Leakage current 4.2 V / 2.8 MΩ = 1.5 uA)
+
+![](https://devzone.nordicsemi.com/cfs-file/__key/communityserver-blogs-components-weblogfiles/00-00-00-00-04-DZ-943/0172.schemeit_2D00_project-_2800_8_2900_.png)
+
+(Leakage current 4.2V / (10MOhm + 4MOhm) = 300nA)
+
+But that would require at least one external resistor and possibly a capacitor, I'm running out of space.
 
 ### Reception
 
