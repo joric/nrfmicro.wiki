@@ -1,6 +1,6 @@
 ### Battery leak via voltage measuring circuit
 
-Currently I'm worried about the battery leak through the 10K/13K (external pull up/internal pull-down) pair. That'd give us about 4.2 V / 26 K = 0.16 mA, however it can be controlled from firimware (internal pull down can be turned off). Also the battery can be disconnected through the physical on/off switch.
+Currently I'm worried about the battery leak through the 10K/13K (external pull up/internal pull-down) pair. That'd give us about 4.2 V / 26 K = 0.16 mA, however it can be controlled from firmware (internal pull down can be turned off). Also the battery can be disconnected through the physical on/off switch.
 
 There are two other versions of the battery voltage measuring circuit pointed out here:
 
