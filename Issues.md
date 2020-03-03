@@ -37,7 +37,7 @@ It turns off GND pin (the matrix is handled separately via MCU).  Power saving s
 
 #### Keyboard mods (for the new keyboards with an old controllers)
 
-You can also try adding power switching circuit to the keyboard. It could be problematic but possible to cut through the VCC line for the LEDs on the keyboard and to add a digital switch. Don't forget to cut off the OLED screen as well.
+You can also try adding power switching circuit to the keyboard. It could be problematic but possible to cut through the VCC line for the LEDs on the keyboard and to add a digital switch. You can cut off the OLED screen as well.
 
 Circuitjs simulation for the power switch: https://tinyurl.com/t9ayker
 
