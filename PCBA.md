@@ -25,17 +25,17 @@ A quick overview of some PCB fabs by [ai03](https://discordapp.com/channels/5462
 * AllPCB: Pretty good as well for speed and price. Single sided alu is cheap if you want to make cheap case parts for sandwich boards, although the edge cuts on them can be a tad rough. Can be used for production runs as well, especially for unassembled boards.
 * Elecrow: The go-to for assembled PCBs and production runs. Can source parts from just about anywhere, and also can do through-hole parts. Price is on the higher side, but scales well with volume. Nearly double the price of JLC for lower quantities, so not good for prototyping.
 
-## Images
-
-![](https://github.com/joric/nrfmicro/raw/PCBA/hardware/front.png)
-
-![](https://github.com/joric/nrfmicro/raw/PCBA/hardware/back.png)
-
 ## Schematic
 
 Schematic (see [PCBA](https://github.com/joric/nrfmicro/tree/PCBA) branch) is mostly taken from the [reference layouts](http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip) (ver 4 with high voltage mode, with the internal voltage regulator). I'm trying to use LCSC components only, so no prebuilt BT modules.
 
 PCB antenna is taken from [nRF52840-Dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle) Altium HW files (still considering ceramic antenna). Probably will reuse tracerouting from there as well.
+
+## Images
+
+![](https://github.com/joric/nrfmicro/raw/PCBA/hardware/front.png)
+
+![](https://github.com/joric/nrfmicro/raw/PCBA/hardware/back.png)
 
 ## Components
 
