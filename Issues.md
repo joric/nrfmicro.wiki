@@ -1,8 +1,6 @@
 ## Current issues
 
-### Battery leak
-
-#### Voltage measuring circuit
+### Battery leak via voltage measuring circuit
 
 Currently I'm worried about the battery leak through the 10K/13K (external pull up/internal pull-down) pair. That'd give us about 4.2 V / 26 K = 0.16 mA, however it can be controlled from firimware (internal pull down can be turned off). Also the battery can be disconnected through the physical on/off switch.
 
@@ -20,11 +18,8 @@ There are two other versions of the battery voltage measuring circuit pointed ou
 
 But that would require at least one external resistor and possibly a capacitor, I'm running out of space.
 
-#### Global power mosfet
+### Battery leak via RGB LEDs
 
-### Battery leak on RGB keyboards
-
-(This is fixed since nRFMicro 1.0)
 
 It's been discovered that battery could leak from LEDs (apparently there's still current when LEDs are off).
 All RGB Keyboards are affected (Corne, Helidox, etc.). According to specs, all sk6812 or ws2812 LEDs draw 1mA of current when off (see "Static power consumption" in the pdf):
@@ -40,7 +35,11 @@ You need to desolder ALL of them because they're all wired to the power bus in p
 
 #### Add power switching circuit to the module
 
-Implementend since nRFMicro 1.0 with the global power mosfet on a GND pin (the matrix is handled separately via MCU).  Power saving should be fine, because you can keep LEDs turned off indefinitely and matrix is connected to it's own GND through the MCU.
+I've added a global power mosfet since version 1.0. However the scheme is somewhat questionnable (taken from Hasu Alt controller), maybe it needs an extra resistor between the power pin and the base (also it can leak if the pin is not in the Hi-Z state):
+
+![](https://i.imgur.com/iUnn78r.jpg)
+
+It turns off GND pin (the matrix is handled separately via MCU).  Power saving should be fine, because you can keep LEDs turned off indefinitely and matrix is connected to it's own GND through the MCU.
 
 #### Add power switching circuit to the board
 
