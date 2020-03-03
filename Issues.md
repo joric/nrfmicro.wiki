@@ -29,7 +29,7 @@ Possible solutions would be desoldering ALL LEDs OR cutting VCC line on the Corn
 
 #### Global power mosfet
 
-I've added a global power mosfet since version 1.0. However the scheme is somewhat questionnable (taken from Hasu Alt controller), maybe it needs an extra resistor between the power pin and the base (also it can leak if the pin is not in the Hi-Z state):
+I've added a global power mosfet since version 1.0. However the scheme is somewhat questionnable (taken from Hasu Alt controller), maybe it needs an extra 1K current limiting resistor between the power pin and the base (also it can leak if the pin is not in the Hi-Z state):
 
 ![](https://i.imgur.com/iUnn78r.jpg)
 
