@@ -16,8 +16,7 @@ There are two other versions of the battery voltage measuring circuit pointed ou
 
 But that would require at least one external resistor and possibly a capacitor, I'm running out of space.
 
-### Battery leak via RGB LEDs
-
+### Battery leak on RGB keyboards
 
 It's been discovered that battery could leak from LEDs (apparently there's still current when LEDs are off).
 All RGB Keyboards are affected (Corne, Helidox, etc.). According to specs, all sk6812 or ws2812 LEDs draw 1mA of current when off (see "Static power consumption" in the pdf):
