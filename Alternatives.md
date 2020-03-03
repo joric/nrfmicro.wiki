@@ -124,7 +124,7 @@ _I tested it with Adafruit's Arduino library and bootloader and it works.  Flash
 
 ![](https://i.imgur.com/W4JH1WF.jpg)
 
-[![](http://img.youtube.com/vi/ZUOJoJSWu-E/0.jpg)](https://youtu.be/ZUOJoJSWu-E)
+[![](http://img.youtube.com/vi/ZUOJoJSWu-E/maxresdefault.jpg)](https://youtu.be/ZUOJoJSWu-E)
 
 
 ## Modules
