@@ -29,11 +29,7 @@ All RGB Keyboards are affected (Corne, Helidox, etc.). According to specs, all s
 
 Possible solutions would be desoldering ALL LEDs OR cutting VCC line on the Corne/Helidox boards (and maybe adding a software-controllable switch).
 
-#### Remove LEDs
-
-You need to desolder ALL of them because they're all wired to the power bus in parallel.
-
-#### Add power switching circuit to the module
+#### Global power mosfet
 
 I've added a global power mosfet since version 1.0. However the scheme is somewhat questionnable (taken from Hasu Alt controller), maybe it needs an extra resistor between the power pin and the base (also it can leak if the pin is not in the Hi-Z state):
 
