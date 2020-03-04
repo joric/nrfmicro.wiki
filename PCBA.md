@@ -72,11 +72,6 @@ Screenshot (pricing is for 5 assembled boards total, no shipping included):
 
 LCSC components only. Prices are for 10+ units. Most SMDs are 0201, large capacitors are 0402.
 
-* Note that JLCPCB SMT only sources small part of LCSC and all the below is unavailable.
-* You can however use JCSC to source components for PCBWay or Elecrow.
-* The cheapest nRF5840 probably sells at [Winsource](https://www.win-source.net/search?q=nrf52840) ($3.30 for 90+).
-* Also check for nRF52840 at [Symmetry Electronics](https://www.semiconductorstore.com/) (starting from $3.49).
-
 ID| LCSC PN | Price | Qt | Mfr.Part | Package |Description
 ---|---|--:|:-:|---|---|---
 U1   |[C190794](https://lcsc.com/product-detail/Others_Nordic-Semicon_NRF52840-QIAA-R_Nordic-Semicon-NRF52840-QIAA-R_C190794.html)|$4.41|1|NRF52840-QIAA-R|AQFN-73|nRF52840
@@ -85,6 +80,11 @@ Q1|[C461063](https://lcsc.com/product-detail/MOSFET_Diodes-Incorporated-DMP2088L
 Q2|[C443826](https://lcsc.com/product-detail/MOSFET_Diodes-Incorporated-DMN3110LCP3-7_C443826.html)|$0.14|1|DMN3110LCP3-7|X2-DSN1006-3|N Channel MOSFET
 X1|[C341819](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Murata-Electronics-XRCGB32M000F2P10R0_C341819.html)|$0.14|1|XRCGB32M000|SMD-2016_4P|32MHz Resonator
 X2|[C99009](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Seiko-Epson-FC-12M32-768KHZ7PF20PPM_C99009.html)|$0.15|1|7PF20PPM|SMD-2012_2P|32.768KHz Crystal
+
+* Note that JLCPCB SMT only sources small part of LCSC and all the above is unavailable.
+* You can however use JCSC to source components for PCBWay or Elecrow.
+* The cheapest nRF5840 probably sells at [Winsource](https://www.win-source.net/search?q=nrf52840) ($3.30 for 90+).
+* Also check for nRF52840 at [Symmetry Electronics](https://www.semiconductorstore.com/) (starting from $3.49).
 
 ## References
 
