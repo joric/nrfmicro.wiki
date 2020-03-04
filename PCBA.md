@@ -91,7 +91,7 @@ X2|[C99009](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Seiko-Epson-F
 
 * Note that JLCPCB SMT only sources small part of LCSC and all the above is unavailable. You can however use JCSC to source components for PCBWay or Elecrow.
 * You can also use look for MOSFETs in SOT-883 packages, e.g. LP0404N3T5G, they're pretty small.
-* The cheapest nRF5840 probably sells at [Winsource](https://www.win-source.net/search?q=nrf52840) ($3.30 for 90+).
+* The cheapest nRF52840 probably sells at [Winsource](https://www.win-source.net/search?q=nrf52840) ($3.30 for 90+).
 * Also check for nRF52840 at [Symmetry Electronics](https://www.semiconductorstore.com/) (starting from $3.49).
 
 ## References
