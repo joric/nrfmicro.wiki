@@ -72,13 +72,10 @@ Screenshot (pricing is for 5 assembled boards total, no shipping included):
 
 LCSC components only. Prices are for 10+ units. Most SMDs are 0201, large capacitors are 0402.
 
-Note that JLCPCB only sources a tiny part of the LCSC catalog and all the below is unavailable.
-
-You can however use JCSC to source components for PCBWay or Elecrow.
-
-The cheapest nRF5840 is probably here ($3.30 for 90+): https://www.win-source.net/search?q=nrf52840
-
-Also check for nRF52840 at [Symmetry Electronics](https://www.semiconductorstore.com/) (starting from $3.49).
+* Note that JLCPCB only sources a tiny part of the LCSC catalog and all the below is unavailable for PCBA.
+* You can however use JCSC to source components for PCBWay or Elecrow.
+* The cheapest nRF5840 probably sells at [Winsource](https://www.win-source.net/search?q=nrf52840) ($3.30 for 90+).
+* Also check for nRF52840 at [Symmetry Electronics](https://www.semiconductorstore.com/) (starting from $3.49).
 
 ID| LCSC PN | Price | Qt | Mfr.Part | Package |Description
 ---|---|--:|:-:|---|---|---
