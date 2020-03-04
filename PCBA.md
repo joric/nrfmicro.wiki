@@ -66,6 +66,8 @@ Screenshot (pricing is for 5 assembled boards total, no shipping included):
 
 ## PCBWay
 
+* https://www.pcbway.com/pcb-assembly.html
+
 Sourcing from LCSC and assembly in small batches would cost about $23 per board.
 
 ## Elecrow
