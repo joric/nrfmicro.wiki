@@ -74,7 +74,7 @@ Sourcing from LCSC and assembly in small batches would cost about $23 per board.
 
 * https://github.com/ai03-2725/Unified-Daughterboard (Elecrow example setup)
 
-Not checked, but it could be $100 a board at small batches but it should scale, maybe down to $15.
+Not checked, it could be $100 at small batches but it scales maybe down to $15.
 
 ## Components
 
