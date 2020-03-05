@@ -32,7 +32,7 @@ I've added a global power mosfet that turns off external GND (since 1.0). The sc
 
 ![](https://i.imgur.com/iUnn78r.jpg)
 
-Power saving should be fine, because you can keep LEDs turned off indefinitely and the matrix still works (it's connected to it's own GND bus through the MCU).
+Power saving should be fine, because you can keep LEDs turned off indefinitely and the matrix still works (it's connected to its own GND bus through the MCU).
 
 ```
 <Joric> hasuTMK, can you please elaborate about power control from Alt controller?
