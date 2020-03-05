@@ -37,7 +37,7 @@ Power saving should be fine, because you can keep LEDs turned off indefinitely a
 ```
 <Joric> hasuTMK, can you please elaborate about power control from Alt controller?
 apparently when power pin is GND it leaks about 0.5 mA straight to the ground. or not?
-how to make it battery friendly? https://github.com/joric/nrfmicro/wiki/Issues#global-power-mosfet
+how to make it battery friendly?
 <Joric> people say 100K or even 1M will do, mosfet doesn't need much current
 <Joric> i'm just wondering what were you thinking
 <hasuTMK> It is just for sake of my assembly process. I also think you can use those values.
