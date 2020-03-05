@@ -14,7 +14,7 @@ There are two other versions of the battery voltage measuring circuit pointed ou
 
 (Leakage current 4.2V / (10MOhm + 4MOhm) = 300nA)
 
-They require an extra resistor and possibly a capacitor, and the PCB space is very limited.
+Mind that they require an extra resistor and possibly a capacitor, and the PCB space is very limited.
 
 ### Battery leak on RGB keyboards
 
