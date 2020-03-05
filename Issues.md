@@ -28,7 +28,7 @@ Possible solutions would be desoldering ALL LEDs OR cutting VCC line on the Corn
 
 #### Global power mosfet
 
-I've added a global power mosfet that turns off external GND (since 1.0). The schematic is somewhat questionnable (taken from Hasu Alt controller), maybe it needs an extra 1K current limiting resistor between the power pin and the base (also it can leak if the pin is not in the Hi-Z state). You can significantly reduce battery leak with 100K or even 1M resistor, I'm leaning towards 1M. it might affect opening/closing time though, while mosfet "charges".
+I've added a global power mosfet that turns off external GND (since 1.0). The schematic is somewhat questionnable (taken from Hasu Alt controller), maybe it needs an extra 1K current limiting resistor between the power pin and the base (also it can leak if the pin is not in the Hi-Z state). You can significantly reduce battery leak with 100K or even 1M resistor, I'm leaning towards 1M.
 
 ![](https://i.imgur.com/iUnn78r.jpg)
 
