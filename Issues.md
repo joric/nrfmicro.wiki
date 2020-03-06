@@ -28,11 +28,7 @@ Possible solutions would be desoldering ALL LEDs OR cutting VCC line on the Corn
 
 #### Global power mosfet
 
-I've added a global power mosfet that turns off external GND (since 1.0). The schematic is somewhat questionnable (taken from Hasu Alt controller), maybe it needs an extra 1K current limiting resistor between the power pin and the base (also it can leak if the pin is not in the Hi-Z state). You can significantly reduce battery leak with 100K or even 1M resistor, I'm leaning towards 1M. With R9 = 1M and gate charge q = 3nС (max, at Vgs = 4.5V) with leakage current I = 3.3V/1M = 3.3uA, we get t = q/I = 3nC/3.3uA ~ 900uS mosfet opening time.
-
-![](https://i.imgur.com/iUnn78r.jpg)
-
-Power saving should be fine, because you can keep LEDs turned off indefinitely and the matrix still works (it's connected to its own GND bus through the MCU).
+I've added a global power mosfet that turns off external GND (since 1.0). The schematic is somewhat questionnable (taken from Hasu Alt controller), maybe it needs an extra 1K current limiting resistor between the power pin and the base (also it can leak if the pin is not in the Hi-Z state). You can significantly reduce battery leak with 100K or even 1M resistor, I'm leaning towards 1M.
 
 ```
 <Joric> hasuTMK, can you please elaborate about power control from Alt controller?
@@ -42,6 +38,12 @@ how to make it battery friendly?
 <Joric> i'm just wondering what were you thinking
 <hasuTMK> It is just for sake of my assembly process. I also think you can use those values.
 ```
+
+With R = 1M and gate charge q = 3nС (max, at Vgs = 4.5V) with leakage current I = 3.3V/1M = 3.3uA, we get t = q/I = 3nC/3.3uA ~ 900uS mosfet opening time.
+
+![](https://i.imgur.com/iUnn78r.jpg)
+
+Power saving should be fine, because you can keep LEDs turned off indefinitely and the matrix still works (it's connected to its own GND bus through the MCU).
 
 #### Keyboard mods (for the new keyboards with an old controllers)
 
