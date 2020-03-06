@@ -28,7 +28,7 @@ Possible solutions would be desoldering ALL LEDs OR cutting VCC line on the Corn
 
 #### Global power mosfet
 
-I've added a global power mosfet that turns off external GND (since 1.0). The schematic is somewhat questionnable (taken from Hasu Alt controller), maybe it needs an extra 1K current limiting resistor between the power pin and the base (also it can leak if the pin is not in the Hi-Z state). You can significantly reduce battery leak with 100K or even 1M resistor, I'm leaning towards 1M. Considering total gate charge q = 3nС (max, at Vgs = 4.5V) with I = 3.3uA charging voltage (3.3V/1M), we get t = q/I = 3nC/3.3uA ~ 900uS charging time.
+I've added a global power mosfet that turns off external GND (since 1.0). The schematic is somewhat questionnable (taken from Hasu Alt controller), maybe it needs an extra 1K current limiting resistor between the power pin and the base (also it can leak if the pin is not in the Hi-Z state). You can significantly reduce battery leak with 100K or even 1M resistor, I'm leaning towards 1M. Considering total gate charge q = 3nС (max, at Vgs = 4.5V) with current I = 3.3V/1M = 3.3uA, we get t = q/I = 3nC/3.3uA ~ 900uS charging time.
 
 ![](https://i.imgur.com/iUnn78r.jpg)
 
