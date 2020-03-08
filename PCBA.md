@@ -2,6 +2,10 @@ Currently in the [PCBA](https://github.com/joric/nrfmicro/tree/PCBA) branch (in 
 
 ## JLCPCB
 
+* https://jlcpcb.com/smt-assembly (JLCPCB SMT Assembly)
+* https://youtu.be/GpR87cdEdZc (video about JLCPCB PCBA)
+* https://jlcpcb.com/client/index.html#/parts (JLCPCB parts catalog, different from LCSC)
+
 Apparently [JLCPCB](https://jlcpcb.com) **doesn't have nRF52840**, and **doesn't have midmount USB-C** connector (they dont have ANY connectors, really, even MicroUSB ones), it's not in their working [inventory](https://jlcpcb.com/client/index.html#/parts/componentSearch?searchTxt=nrf).
 
 JLCPCB only does surface mount parts within a tiny (less than 5% apparently) subset of [LCSC](https://lcsc.com) inventory. Only common and in-demand parts. JLC manages to hold a lightning-fast turnaround and dirt cheap price by limiting the parts subset and fully automating. It's for prototypes not production so you're expected to solder on missing parts. Benefit is dirt cheap assembly if you optimize for it (e.g. <$7 for 66% keyboard boards at QTY 5 pcs but you'd have to solder USB connectors yourself).
@@ -50,14 +54,6 @@ PCB antenna is taken from [nRF52840-Dongle](https://www.nordicsemi.com/Software-
 ![](https://github.com/joric/nrfmicro/raw/PCBA/hardware/back.png)
 
 ## JLCPCB setup
-
-### Links
-
-* https://jlcpcb.com/smt-assembly (JLCPCB SMT Assembly)
-* https://youtu.be/GpR87cdEdZc (video about JLCPCB PCBA)
-* https://jlcpcb.com/client/index.html#/parts (JLCPCB parts catalog, different from LCSC)
-
-### Test build
 
 * Green mask only (yuck), min size 20x20, Pro Micro is 33x18, had to add pieces on the sides
 * They need "tooling holes" (managed to locate them outside of the board extended up to 20x20)
