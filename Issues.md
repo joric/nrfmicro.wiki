@@ -43,7 +43,7 @@ Replacing R = 10K with R = 1M, gate charge q = 3nС (max, at Vgs = 4.5V) we get 
 
 ![](https://i.imgur.com/iUnn78r.jpg)
 
-Power saving should be fine, because you can keep LEDs turned off indefinitely and the matrix still works (it's connected to its own GND bus through the MCU). Also nRF5x GPIO state is [retained in deep sleep mode](https://devzone.nordicsemi.com/f/nordic-q-a/19942/gpio-state-during-deepest-sleep-mode) so it's possible to keep the LOW state on the power pin even during a deep sleep.
+Power saving should be fine, because you can keep LEDs turned off indefinitely and the matrix still works (it's connected to its own GND bus through the MCU). Also nRF52 GPIO state is [retained in deep sleep mode](https://devzone.nordicsemi.com/f/nordic-q-a/19942/gpio-state-during-deepest-sleep-mode) so it's possible to keep the LOW state on the power pin even during a deep sleep.
 
 #### Keyboard mods (for the new keyboards with an old controllers)
 
@@ -66,7 +66,7 @@ static inline void KEY_POWER_OFF(void) {
 So the options are:
 
 1. Single N-MOSFET (Si2036) disconnects GND, usually there's no room for the second GND net.
-2. Single P-MOSFET (AO3047) disconnects VCC at logical 1, not always possible in deep sleep
+2. Single P-MOSFET (AO3047) disconnects VCC at 1, interferes with deep sleep on some MCUs
 3. Two mosfets and a resitor, as in high-side switch with active-high enable pin.
 
 Possible 2 mosfet solution (LVCC is LED VCC line, digital POWER_PIN turns LVCC on with the logical 1):
