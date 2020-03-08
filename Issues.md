@@ -43,7 +43,7 @@ Replacing R = 10K with R = 1M, gate charge q = 3nС (max, at Vgs = 4.5V) we get 
 
 ![](https://i.imgur.com/iUnn78r.jpg)
 
-Power saving should be fine, because you can keep LEDs turned off indefinitely and the matrix still works (it's connected to its own GND bus through the MCU).
+Power saving should be fine, because you can keep LEDs turned off indefinitely and the matrix still works (it's connected to its own GND bus through the MCU). Also nRF5x GPIO state is [retained in deep sleep mode](https://devzone.nordicsemi.com/f/nordic-q-a/19942/gpio-state-during-deepest-sleep-mode) so it would keep the LOW state.
 
 #### Keyboard mods (for the new keyboards with an old controllers)
 
