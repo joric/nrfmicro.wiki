@@ -6,7 +6,7 @@ PCBA (Printed Circuit Board Assembly), is required for mass production. The goal
 
 ### JLCPCB
 
-Uses single-sided design for the flatter profile (probably saves on PCB assembly, also note JLCPCB PCBA is yet limited to single side, green mask PCBs only, and minimum size is 20x20mm).
+JLCPCB PCBA is yet limited to single side, green mask PCBs only, and minimum size is 20x20mm.
 
 * https://jlcpcb.com/smt-assembly (JLCPCB SMT Assembly)
 * https://youtu.be/GpR87cdEdZc (video about JLCPCB PCBA)
