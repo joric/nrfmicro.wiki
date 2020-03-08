@@ -1,6 +1,10 @@
 Currently in the [PCBA](https://github.com/joric/nrfmicro/tree/PCBA) branch (in progress, doesn't work yet).
 
-## JLCPCB
+## PCBA overview
+
+PCBA (Printed Circuit Board Assembly), is required for mass production. The goal is to get a Pro Micro-sized, cheap, single-sided low profile nRF52840 board with Li-Po charger and USB-C. PCBA can be done by either Elecrow, AllPCB, or JLCPCB (recently started selling PCBA). Uses single-sided design for the flatter profile (probably saves on PCB assembly, also note JLCPCB PCBA is yet limited to single side, green mask PCBs only, and minimum size is 20x20mm).
+
+### JLCPCB
 
 * https://jlcpcb.com/smt-assembly (JLCPCB SMT Assembly)
 * https://youtu.be/GpR87cdEdZc (video about JLCPCB PCBA)
@@ -17,29 +21,17 @@ Maybe you can find replaceable parts in library, if there is no replaceable part
 
 It's possible, however to source from LCSC and use Elecrow/PCBWay SMT (haven't tried yet).
 
-## PCBWay
+### PCBWay
 
 * https://www.pcbway.com/pcb-assembly.html
 
 Sourcing from LCSC and assembly in small batches would cost about $23 per board.
 
-## Elecrow
+### Elecrow
 
 * https://github.com/ai03-2725/Unified-Daughterboard (Elecrow example setup)
 
 Not checked, it could be $100 at small batches but it scales maybe down to $15.
-
-## PCBA overview
-
-Automated PCBA (Printed Circuit Board Assembly), is required for mass production. The goal is to get a Pro Micro-sized, cheap, single-sided low profile nRF52840 board with Li-Po charger and USB-C. 
-
-PCBA can be done by either Elecrow, AllPCB, or JLCPCB (recently started selling PCBA). Uses single-sided design for the flatter profile (probably saves on PCB assembly, also note JLCPCB PCBA is yet limited to single side, green mask PCBs only, and minimum size is 20x20mm).
-
-A quick overview of some PCB fabs by [ai03](https://discordapp.com/channels/546284306482462731/620457733979897857/672197712447537152):
-
-* JLCPCB: Extremely cheap, extremely fast. Can do assembly of SMT parts within their inventory of less than 100 units in green mask only for dirt cheap. Very good choice for prototyping. Occasionally shoddy quality, so not the first pick for production runs.
-* AllPCB: Pretty good as well for speed and price. Single sided alu is cheap if you want to make cheap case parts for sandwich boards, although the edge cuts on them can be a tad rough. Can be used for production runs as well, especially for unassembled boards.
-* Elecrow: The go-to for assembled PCBs and production runs. Can source parts from just about anywhere, and also can do through-hole parts. Price is on the higher side, but scales well with volume. Nearly double the price of JLC for lower quantities, so not good for prototyping.
 
 ## Schematic
 
