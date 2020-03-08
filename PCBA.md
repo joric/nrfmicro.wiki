@@ -9,7 +9,7 @@ PCBA (Printed Circuit Board Assembly), is required for mass production. The goal
 JLCPCB PCBA is yet limited to single side, green mask PCBs only, and minimum size is 20x20mm.
 
 * https://jlcpcb.com/smt-assembly (JLCPCB SMT Assembly)
-* https://youtu.be/GpR87cdEdZc (video with an example JLCPCB PCBA setup)
+* https://youtu.be/GpR87cdEdZc (video about an example JLCPCB PCBA setup)
 * https://jlcpcb.com/client/index.html#/parts (JLCPCB parts catalog, different from LCSC)
 
 Apparently [JLCPCB](https://jlcpcb.com) **doesn't have nRF52840**, and **doesn't have midmount USB-C** connector (they dont have ANY connectors, really, even MicroUSB ones), it's not in their working [inventory](https://jlcpcb.com/client/index.html#/parts/componentSearch?searchTxt=nrf).
