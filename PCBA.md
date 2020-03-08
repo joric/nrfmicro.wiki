@@ -1,6 +1,6 @@
 Currently in the [PCBA](https://github.com/joric/nrfmicro/tree/PCBA) branch (in progress, doesn't work yet).
 
-### TL;DR
+## JLCPCB
 
 Apparently [JLCPCB](https://jlcpcb.com) **doesn't have nRF52840**, and **doesn't have midmount USB-C** connector (they dont have ANY connectors, really, even MicroUSB ones), it's not in their working [inventory](https://jlcpcb.com/client/index.html#/parts/componentSearch?searchTxt=nrf).
 
@@ -12,6 +12,18 @@ _For the components that not in [JLCPCB library](https://jlcpcb.com/client/index
 Maybe you can find replaceable parts in library, if there is no replaceable parts, eithter, then you only can make SMT order without the parts._
 
 It's possible, however to source from LCSC and use Elecrow/AllPCB SMT (haven't tried yet).
+
+## PCBWay
+
+* https://www.pcbway.com/pcb-assembly.html
+
+Sourcing from LCSC and assembly in small batches would cost about $23 per board.
+
+## Elecrow
+
+* https://github.com/ai03-2725/Unified-Daughterboard (Elecrow example setup)
+
+Not checked, it could be $100 at small batches but it scales maybe down to $15.
 
 ## PCBA overview
 
@@ -37,7 +49,7 @@ PCB antenna is taken from [nRF52840-Dongle](https://www.nordicsemi.com/Software-
 
 ![](https://github.com/joric/nrfmicro/raw/PCBA/hardware/back.png)
 
-## JLCPCB
+## JLCPCB setup
 
 ### Links
 
@@ -63,18 +75,6 @@ Extended parts (EVERY extended part adds $3 to the total price of the SMT assemb
 Screenshot (pricing is for 5 assembled boards total, no shipping included):
 
 ![](https://i.imgur.com/lkJr1Gl.jpg)
-
-## PCBWay
-
-* https://www.pcbway.com/pcb-assembly.html
-
-Sourcing from LCSC and assembly in small batches would cost about $23 per board.
-
-## Elecrow
-
-* https://github.com/ai03-2725/Unified-Daughterboard (Elecrow example setup)
-
-Not checked, it could be $100 at small batches but it scales maybe down to $15.
 
 ## Components
 
