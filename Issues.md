@@ -39,7 +39,7 @@ how to make it battery friendly?
 <hasuTMK> It is just for sake of my assembly process. I also think you can use those values.
 ```
 
-With R = 1M, gate charge q = 3nС (max, at Vgs = 4.5V) we get ~ 900uS mosfet opening time (t = q/I = 3nC/3.3uA) with 3.3uA (I = 3.3V/1M) leakage current.
+Replacing R = 10K with R = 1M, gate charge q = 3nС (max, at Vgs = 4.5V) we get ~ 900uS mosfet opening time (t = q/I = 3nC/3.3uA) with 3.3uA (I = 3.3V/1M) leakage current.
 
 ![](https://i.imgur.com/iUnn78r.jpg)
 
