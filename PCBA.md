@@ -11,7 +11,7 @@ Response from JLC about missing parts:
 _For the components that not in [JLCPCB library](https://jlcpcb.com/client/index.html#/parts/), I am sorry that we don't support to assemble them.
 Maybe you can find replaceable parts in library, if there is no replaceable parts, eithter, then you only can make SMT order without the parts._
 
-It's possible, however to source from LCSC and assemble with Elecrow or AllPCB (haven't contacted them yet).
+It's possible, however to source from LCSC and use Elecrow or AllPCB SMT (haven't contacted them yet).
 
 ## PCBA overview
 
