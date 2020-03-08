@@ -93,6 +93,7 @@ X2|[C99009](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Seiko-Epson-F
 * You can also use look for MOSFETs in SOT-883 packages, e.g. LP0404N3T5G, they're pretty small.
 * The cheapest nRF52840 probably sells at [Winsource](https://www.win-source.net/search?q=nrf52840) ($3.30 for 90+).
 * Also check for nRF52840 at [Symmetry Electronics](https://www.semiconductorstore.com/) (starting from $3.49).
+* Also the new nRF52833 came out and it looks to be super similar to nrf52840 in features with half the ram, half the flash, but a pretty cheap price ($3.32). It also has bt 5.1 direction finding.
 
 ## References
 
