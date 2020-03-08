@@ -66,7 +66,7 @@ static inline void KEY_POWER_OFF(void) {
 So the options are:
 
 1. Single N-MOSFET (Si2036) disconnects GND, usually there's no room for the second GND net.
-2. Single P-MOSFET (AO3047) disconnects VCC at logical 1, doable but not good for the deep sleep
+2. Single P-MOSFET (AO3047) disconnects VCC at logical 1, not always possible in deep sleep
 3. Two mosfets and a resitor, as in high-side switch with active-high enable pin.
 
 Possible 2 mosfet solution (LVCC is LED VCC line, digital POWER_PIN turns LVCC on with the logical 1):
