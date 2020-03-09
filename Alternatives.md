@@ -63,6 +63,7 @@ Sells for $17.95. Uses MDBT50Q module. The pinout is NOT Pro Micro compatible. D
 
 ![](https://cdn-learn.adafruit.com/assets/assets/000/086/932/medium800/adafruit_products_ItsynRF_Top.jpg?1579130852)
 ![](https://cdn-learn.adafruit.com/assets/assets/000/086/933/medium800/adafruit_products_ItsynRF_Back.jpg?1579130863)
+![](https://images-na.ssl-images-amazon.com/images/I/71ghUioqMwL.jpghttps://images-na.ssl-images-amazon.com/images/I/71ghUioqMwL.jpg)
 
 ### Adafruit Feather nRF52840 Express
 
