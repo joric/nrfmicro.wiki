@@ -49,6 +49,8 @@ PCB antenna is taken from [nRF52840-Dongle](https://www.nordicsemi.com/Software-
 
 ## JLCPCB setup
 
+(Ought to be impossible, they don't have parts in stock and not sourcing external parts.)
+
 * Green mask only (yuck), min size 20x20, Pro Micro is 33x18, had to add pieces on the sides
 * They need "tooling holes" (managed to locate them outside of the board extended up to 20x20)
 * No 0201 components at all, neither in Basic nor in Extended catalog, everything should be 0402+
