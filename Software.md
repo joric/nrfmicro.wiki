@@ -27,7 +27,7 @@ If the command above doesn't work just flash the bootloader:
 ```
 openocd -f interface/stlink.cfg -f target/nrf52.cfg -c "gdb_flash_program enable"
 -c "gdb_breakpoint_override hard" -c "init" -c "reset halt"
--c "flash write_image erase ./adafruitnrf52.hex"`
+-c "flash write_image erase ./adafruitnrf52.hex"
 ```
 
 #### Blackmagic 
