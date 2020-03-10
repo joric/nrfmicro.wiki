@@ -22,7 +22,7 @@ Modules arrive factory-locked, you have to unlock them first. You can use either
 
 `openocd -d2 -f interface/cmsis-dap.cfg -f target/nrf52.cfg -c "nrf52.dap apreg 1 0x04 0x01"`
 
-If the command above doesn't work just flash the bootloader:
+If the command above doesn't work just try flashing the bootloader:
 
 ```
 openocd -f interface/stlink.cfg -f target/nrf52.cfg -c "gdb_flash_program enable"
