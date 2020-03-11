@@ -41,10 +41,10 @@ openocd -f interface/stlink.cfg -f target/nrf52.cfg -c "gdb_flash_program enable
 Considering COM5 is the first virtual port:
 
 ```
-arm-none-eabi-gdb --batch -ex "target extended-remote \\.\COM5" -ex "mon swdp_scan"
--ex "att 2" -ex "mon erase_mass"
+arm-none-eabi-gdb --batch -ex "target extended-remote \\.\COM5"
+-ex "mon swdp_scan" -ex "att 2" -ex "mon erase_mass"
 
-arm-none-eabi-gdb --quiet --batch -ex "target extended-remote \\.\COM5" ^
+arm-none-eabi-gdb --quiet --batch -ex "target extended-remote \\.\COM5"
 -ex "mon swdp_scan" -ex "att 1" –ex "load adafruit.hex" –ex kill
 ```
 
