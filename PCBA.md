@@ -27,13 +27,13 @@ It's possible, however to source from LCSC and use Elecrow/PCBWay SMT.
 
 * https://www.pcbway.com/pcb-assembly.html
 
-Sourcing from LCSC and assembly in small batches would cost about $23 per board.
+Sourcing from LCSC and assembly in small batches would cost about $23 per board at 5 pcs. Assembly cost scales really well from there. PCBs and assembly cost $4 at 100 pcs, $2.3 at 200 pcs, $1.13 at 1000pcs. The most expensive part is parts cost, something like $8-$10 including nRF52840.
 
 ### Elecrow
 
 * https://github.com/ai03-2725/Unified-Daughterboard (Elecrow example setup)
 
-Not checked, it could be $100 at small batches but it scales maybe down to $15.
+Not checked, it could be $100 at small batches but it scales maybe down to $15 (can't really compete with PCBWay until getting into the 1000s).
 
 ## Schematic
 
