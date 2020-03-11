@@ -24,7 +24,6 @@ Flashing:
 
 ```
 nrfjprog -f nrf52 --program adafruit.hex --sectorerase
-nrfjprog -f nrf52 --reset
 ```
 
 #### ST-LINK/V2
