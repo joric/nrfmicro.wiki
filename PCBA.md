@@ -1,5 +1,17 @@
 Currently in the [PCBA](https://github.com/joric/nrfmicro/tree/PCBA) branch (in progress, doesn't work yet).
 
+## Schematic
+
+Schematic (see [PCBA](https://github.com/joric/nrfmicro/tree/PCBA) branch) is mostly taken from the [reference layouts](http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip) (ver 4 with high voltage mode, with the internal voltage regulator). I'm trying to use LCSC components only, so no prebuilt BT modules.
+
+PCB antenna is taken from [nRF52840-Dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle) Altium HW files (still considering ceramic antenna). Probably will reuse tracerouting from there as well.
+
+## Images
+
+![](https://github.com/joric/nrfmicro/raw/PCBA/hardware/front.png)
+
+![](https://github.com/joric/nrfmicro/raw/PCBA/hardware/back.png)
+
 ## PCBA overview
 
 PCBA (Printed Circuit Board Assembly), is required for mass production. The goal is to get a Pro Micro-sized, cheap, single-sided low profile nRF52840 board with Li-Po charger and USB-C. PCBA can be done by either Elecrow, PCBWay or JLCPCB (recently started selling PCBA).
@@ -74,18 +86,6 @@ Sourcing from LCSC and assembly in small batches would cost about $23 per board 
 * https://github.com/ai03-2725/Unified-Daughterboard (Elecrow example setup)
 
 Not checked, it could be $100 at small batches but it scales maybe down to $15 (can't really compete with PCBWay until getting into the 1000s).
-
-## Schematic
-
-Schematic (see [PCBA](https://github.com/joric/nrfmicro/tree/PCBA) branch) is mostly taken from the [reference layouts](http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip) (ver 4 with high voltage mode, with the internal voltage regulator). I'm trying to use LCSC components only, so no prebuilt BT modules.
-
-PCB antenna is taken from [nRF52840-Dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle) Altium HW files (still considering ceramic antenna). Probably will reuse tracerouting from there as well.
-
-## Images
-
-![](https://github.com/joric/nrfmicro/raw/PCBA/hardware/front.png)
-
-![](https://github.com/joric/nrfmicro/raw/PCBA/hardware/back.png)
 
 ## References
 
