@@ -45,7 +45,7 @@ arm-none-eabi-gdb --batch -ex "target extended-remote \\.\COM5"
 -ex "mon swdp_scan" -ex "att 2" -ex "mon erase_mass"
 
 arm-none-eabi-gdb --quiet --batch -ex "target extended-remote \\.\COM5"
--ex "mon swdp_scan" -ex "att 1" –ex "load adafruit.hex" –ex kill
+-ex "mon swdp_scan" -ex "att 1" –ex "load adafruit.hex"
 ```
 
 (Target 1 is protected and "mon erase_mass" is the only available command on target 2, after erasing with "mon erase_mass" on target 2, the next scan should recognize target 1 as Nordic nRF52.)
