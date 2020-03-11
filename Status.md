@@ -1,5 +1,5 @@
 ## Build log
-* 2020-03-11 - ordered nRFMicro 1.2 (devel branch) on OSHPark (After Dark, clear mask on black substrate)
+* 2020-03-11 - ordered nRFMicro 1.2 (devel branch) on OSHPark (clear mask, black substrate)
 * 2020-03-03 - added "nrfMicro V2" to the [Alternatives](https://github.com/joric/nrfmicro/wiki/Alternatives#nrfmicro-v2) article, check it out!
 * 2020-02-27 - version 1.1 pushed to master (added connection between 0.26 and 0.04)
 * 2020-02-26 - version 1.0 pushed to master
