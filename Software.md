@@ -18,21 +18,16 @@ After unlocking the module you can flash Adafruit bootloader the standard way (v
 
 #### J-Link
 
-`nrfjprog --recover --log`
-
-Flashing:
-
 ```
+nrfjprog --recover --log
 nrfjprog -f nrf52 --program adafruit.hex --sectorerase
 ```
 
 #### ST-LINK/V2
 
-`openocd -d2 -f interface/cmsis-dap.cfg -f target/nrf52.cfg -c "nrf52.dap apreg 1 0x04 0x01"`
-
-If the command above doesn't work just try flashing the bootloader:
-
 ```
+openocd -d2 -f interface/cmsis-dap.cfg -f target/nrf52.cfg -c "nrf52.dap apreg 1 0x04 0x01"
+
 openocd -f interface/stlink.cfg -f target/nrf52.cfg -c "gdb_flash_program enable"
 -c "gdb_breakpoint_override hard" -c "init" -c "reset halt"
 -c "flash write_image erase ./adafruit.hex"
@@ -41,19 +36,16 @@ openocd -f interface/stlink.cfg -f target/nrf52.cfg -c "gdb_flash_program enable
 #### Blackmagic 
 
 Considering COM5 is the first virtual port:
+
 ```
 arm-none-eabi-gdb --batch -ex "target extended-remote \\.\COM5" -ex "mon swdp_scan" ^
 -ex "att 2" -ex "mon erase_mass"
-```
-Flashing:
 
-```
 arm-none-eabi-gdb --quiet --batch -ex "target extended-remote \\.\COM5" ^
 -ex "mon swdp_scan" -ex "att 1" –ex "load adafruit.hex" –ex kill
 ```
 
 (Target 1 is protected and "mon erase_mass" is the only available command on target 2, after erasing with "mon erase_mass" on target 2, the next scan should recognize target 1 as Nordic nRF52.)
-
 
 ### Firmware update via USB
 
