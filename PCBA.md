@@ -6,6 +6,13 @@ Schematic (see [PCBA](https://github.com/joric/nrfmicro/tree/PCBA) branch) is mo
 
 PCB antenna is taken from [nRF52840-Dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle) Altium HW files (still considering ceramic antenna). Probably will reuse tracerouting from there as well.
 
+## Images
+
+![](https://github.com/joric/nrfmicro/raw/PCBA/hardware/front.png)
+
+![](https://github.com/joric/nrfmicro/raw/PCBA/hardware/back.png)
+
+
 ## Components
 
 LCSC components only. Prices are for 10+ units. Most SMDs are 0201, large capacitors are 0402.
@@ -26,12 +33,6 @@ X2|[C99009](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Seiko-Epson-F
 * Also the new nRF52833 came out and it looks to be super similar to nrf52840 in features with half the ram, half the flash, but a pretty cheap price ([$3.32](https://www.semiconductorstore.com/cart/pc/viewPrd.asp?idproduct=100419)). It also has bt 5.1 direction finding.
 
 It's possible, however to source from LCSC and use Elecrow/PCBWay SMT.
-
-## Images
-
-![](https://github.com/joric/nrfmicro/raw/PCBA/hardware/front.png)
-
-![](https://github.com/joric/nrfmicro/raw/PCBA/hardware/back.png)
 
 ## PCBA overview
 
