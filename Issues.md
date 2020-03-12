@@ -45,7 +45,7 @@ Replacing R = 10K with R = 1M, gate charge q = 3nС (max, at Vgs = 4.5V) we get 
 
 Power saving should be fine, because you can keep LEDs turned off indefinitely and the matrix still works (it's connected to its own GND bus through the MCU). Also nRF52 GPIO state is [retained in deep sleep mode](https://devzone.nordicsemi.com/f/nordic-q-a/19942/gpio-state-during-deepest-sleep-mode) so it's possible to keep the LOW state on the power pin even during a deep sleep.
 
-#### Keyboard mods (for the new keyboards with an old controllers)
+#### Keyboard mods (new keyboards with old controllers)
 
 You can also try adding power switching circuit to the keyboard. It could be problematic but possible to cut through the VCC line for the LEDs on the keyboard and to add a digital switch. You can cut off the OLED screen as well.
 
