@@ -43,7 +43,7 @@
 * Add power control mosfet to disconnect power-hungry switchboards such as HHKB Pro 2
 * PCBA setup, see [[PCBA]] article
 * High voltage supply option for nRF52840 (needs an inductor between VCC and DCCH and enabled DCDCEN0 register to activate the internal DC/DC converter, default is DCDCEN1).
-* Maybe remap pins the way it would not need to solder underside pins at all? There would be 18 GPIOs on the outer edge if we reuse XL1/XL2 and P0.18 (RESET) pins (see [[Pinout]]). Reusing RESET might be impossible though. See [minimal-outer-pins](https://github.com/joric/nrfmicro/tree/minimal-outer-pins) branch.
+* Maybe remap pins the way it would not need to solder underside pins at all? There would be 18 GPIOs on the outer edge if we reuse XL1/XL2 and P0.18 (RESET) pins (see [[Pinout]]). Reusing RESET might be impossible though.
 
 ## High voltage mode
 
