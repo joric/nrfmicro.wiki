@@ -63,3 +63,20 @@ The only requirement is that you also populate a 10µH and a 15nH inductor betwe
 ### Reference layouts
 
 * http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip
+
+
+### Shipping log for 0.01
+
+Item | Pcs | Total | Paid | Shipped | Received | Days
+:--|--:|--:|:-:|:-:|:-:|:-:
+[2G4M08S1C Modules](https://www.aliexpress.com/item//32944356249.html) | 2 | $14.78 | 2019-02-18 | 2019-02-19 | 2019-03-06 | 16
+[OSHPark PCBs 0.01](https://oshpark.com) | 3 | $4.70 | 2019-02-23 | 2019-03-06 | 2019-03-23 | 28
+
+
+### Shipping log for 0.03
+
+Item | Pcs | Total | Paid | Shipped | Received | Days
+:--|--:|--:|:-:|:-:|:-:|:-:
+[SMDs from Vanxy](https://vanxy888.aliexpress.com/store/1911309) | 1 | $11.38 | 2019-04-23 | 2019-04-27 | 2019-05-06 | 13
+[PCBS.io PCBs 0.03](https://pcbs.io/share/rEVPb) | 4 | $3.77 | 2019-04-23 | 2019-05-02 | 2019-05-14 | 21
+[2G4M08S1C Modules](https://www.aliexpress.com/item//32944356249.html) | 2 | $14.78 | 2019-04-23 | 2019-05-05 | 2019-05-17 | 24
