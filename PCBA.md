@@ -1,3 +1,5 @@
+PCBA (Printed Circuit Board Assembly), is required for mass production. The goal is to get a Pro Micro-sized, cheap, single-sided low profile nRF52840 board with Li-Po charger and USB-C. PCBA can be done by either Elecrow, PCBWay or JLCPCB (recently started selling PCBA).
+
 Currently in the [PCBA](https://github.com/joric/nrfmicro/tree/PCBA) branch (in progress, doesn't work yet).
 
 ## Schematic
@@ -32,11 +34,7 @@ X2|[C99009](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Seiko-Epson-F
 * Also check for nRF52840 at [Symmetry Electronics](https://www.semiconductorstore.com/) (starting from $3.49).
 * Also the new nRF52833 came out and it looks to be super similar to nrf52840 in features with half the ram, half the flash, but a pretty cheap price ([$3.32](https://www.semiconductorstore.com/cart/pc/viewPrd.asp?idproduct=100419)). It also has bt 5.1 direction finding.
 
-## PCBA overview
-
-PCBA (Printed Circuit Board Assembly), is required for mass production. The goal is to get a Pro Micro-sized, cheap, single-sided low profile nRF52840 board with Li-Po charger and USB-C. PCBA can be done by either Elecrow, PCBWay or JLCPCB (recently started selling PCBA).
-
-### JLCPCB
+## JLCPCB
 
 JLCPCB PCBA is yet limited to single side, green mask PCBs only, and minimum size is 20x20mm.
 
@@ -53,7 +51,7 @@ Response from JLC about missing parts:
 _For the components that not in [JLCPCB library](https://jlcpcb.com/client/index.html#/parts/), I am sorry that we don't support to assemble them.
 Maybe you can find replaceable parts in library, if there is no replaceable parts, eithter, then you only can make SMT order without the parts._
 
-#### JLCPCB setup
+### JLCPCB setup
 
 (Ought to be impossible, they don't have parts in stock and not sourcing external parts.)
 
@@ -74,13 +72,13 @@ Screenshot (pricing is for 5 assembled boards total, no shipping included):
 
 ![](https://i.imgur.com/lkJr1Gl.jpg)
 
-### PCBWay
+## PCBWay
 
 * https://www.pcbway.com/pcb-assembly.html
 
 Sourcing from LCSC and assembly in small batches would cost about $23 per board at 5 pcs. Assembly cost scales really well from there: PCBs and assembly cost $4 at 100 pcs, $2.3 at 200 pcs, $1.13 at 1000pcs. The most expensive part is parts cost, something like $8-$10 including nRF52840.
 
-### Elecrow
+## Elecrow
 
 * https://github.com/ai03-2725/Unified-Daughterboard (Elecrow example setup)
 
