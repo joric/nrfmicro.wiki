@@ -65,7 +65,7 @@ Keyboard firmware is based on sekigon's nrf52 QMK Fork:
 
 If you're looking for QMK firmware for the specific keyboard please refer to my QMK wiki:
 
-* https://github.com/joric/qmk_firmware/wiki
+* https://github.com/joric/qmk/wiki
 
 You will also need nRF52 SDK:
 
