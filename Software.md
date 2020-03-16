@@ -65,6 +65,10 @@ If you're looking for QMK firmware for the specific keyboard please refer to my 
 
 * https://github.com/joric/qmk_firmware/wiki
 
+You will also need nRF52 SDK:
+
+* https://developer.nordicsemi.com/nRF5_SDK/nRF5_SDK_v15.x.x/
+
 ### Building keyboard firmware
 
 You can build nrf52 QMK fork as so (paths are WSL-compatible):
