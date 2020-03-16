@@ -1,8 +1,9 @@
 ## Build log
+* 2020-03-16 - PCBS.io shipped PCB version 1.1 (4 pcs)
 * 2020-03-11 - ordered nRFMicro 1.2 ([devel branch](https://github.com/joric/nrfmicro/tree/devel)) on OSHPark (clear mask, black substrate)
 * 2020-03-03 - added "nrfMicro V2" to the [Alternatives](https://github.com/joric/nrfmicro/wiki/Alternatives#nrfmicro-v2) article, check it out!
-* 2020-02-27 - version 1.1 pushed to master (added connection between 0.26 and 0.04)
-* 2020-02-26 - version 1.0 pushed to master
+* 2020-02-27 - version 1.1 pushed to master (added connection between 0.26 and 0.04), untested!
+* 2020-02-26 - version 1.0 pushed to master, ordered version 1.1 on PCBs io
 * 2020-02-24 - power mosfet works ([video](https://www.youtube.com/watch?v=IeS5fJtMFu4)), LEDs need USB ([video](https://youtu.be/H9Vw5rEFeG4)), battery voltage works with 0.26 shorted to 0.04/AIN2 ([adc.c](https://github.com/joric/qmk/blob/nrf52-jorne/tmk_core/protocol/nrf/nrf52/adc.c#L50))
 * 2020-02-20 - Got nRFMicros 1.0 PCBs from mail. Now up to soldering and some testing.
 * 2020-01-29 - OSHPark shipped 6 nRFMicro PCBs (After Dark, clear mask on black substrate, [pic](https://i.imgur.com/2aMzi6k.jpg))
