@@ -4,7 +4,7 @@ Please note that most of the work is done by [sekigon-gonnoc](https://github.com
 
 ## Adafruit bootloader
 
-If you got your nRFMicro with a preinstalled bootloader you can skip this and go to [Firmware update](#firmware-update).
+If you got your nRFMicro with a preinstalled bootloader you can skip this and go to [Keyboard firmware](#keyboard-firmware).
 
 You have to get SWD programmer to flash bootloader before you could update userspace firmware via USB.
 I recommend [Bluepill](https://www.aliexpress.com/item//32583160323.html) board with [Blackmagic](https://github.com/blacksphere/blackmagic) software and [Adafruit nRF52 Bootloader](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases).
@@ -49,14 +49,6 @@ arm-none-eabi-gdb --batch -ex "target extended-remote \\.\COM5"
 
 (Target 1 is protected and "mon erase_mass" is the only available command on target 2, after erasing with "mon erase_mass" on target 2, the next scan should recognize target 1 as Nordic nRF52.)
 
-## Firmware update
-
-After flashing the bootloader press reset button twice within 500ms interval to boot to the UF2 Mass Storage device. You have to convert standard .hex firmware to the UF2 format, using [uf2conv.py](https://github.com/Microsoft/uf2/blob/master/utils/uf2conv.py).
-
-`uf2conv.py firmware.hex -c -f 0xADA52840`
-
-Then just copy the resulting flash.uf2 file to the UF2 USB drive (split keyboards require either master or slave firmware file accordingly). The module will automatically reboot after firmware update. 
-
 ## Keyboard firmware
 
 Keyboard firmware is based on sekigon's nrf52 QMK Fork:
@@ -70,6 +62,14 @@ If you're looking for QMK firmware for the specific keyboard please refer to my 
 You will also need nRF52 SDK:
 
 * https://developer.nordicsemi.com/nRF5_SDK/nRF5_SDK_v15.x.x/
+
+### Firmware update
+
+After flashing the bootloader press reset button twice within 500ms interval to boot to the UF2 Mass Storage device. You have to convert standard .hex firmware to the UF2 format, using [uf2conv.py](https://github.com/Microsoft/uf2/blob/master/utils/uf2conv.py).
+
+`uf2conv.py firmware.hex -c -f 0xADA52840`
+
+Then just copy the resulting flash.uf2 file to the UF2 USB drive (split keyboards require either master or slave firmware file accordingly). The module will automatically reboot after firmware update. 
 
 ### Building keyboard firmware
 
