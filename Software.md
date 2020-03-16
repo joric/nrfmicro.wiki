@@ -4,6 +4,8 @@ Please note that most of the work is done by [sekigon-gonnoc](https://github.com
 
 ## Adafruit bootloader
 
+If you got your nRFMicro with a preinstalled bootloader you can skip this part.
+
 You have to get SWD programmer to flash bootloader before you could update userspace firmware via USB.
 I recommend [Bluepill](https://www.aliexpress.com/item//32583160323.html) board with [Blackmagic](https://github.com/blacksphere/blackmagic) software and [Adafruit nRF52 Bootloader](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases).
 
