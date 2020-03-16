@@ -10,7 +10,7 @@ I recommend [Bluepill](https://www.aliexpress.com/item//32583160323.html) board 
 * [pca10056_bootloader-0.2.10_s140_6.1.1.hex](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.2.11/pca10056_bootloader-0.2.11_s140_6.1.1.hex) for nRFMicro 0.03+ (nRF52840-based boards)
 * [feather_nrf52832_bootloader-0.2.6_s132_6.1.1.hex](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.2.11/feather_nrf52832_bootloader-0.2.11_s132_6.1.1.hex) for [BlueMicro 2.0c](https://github.com/jpconstantineau/NRF52-Board) (nRF52832 boards)
 
-### Unlocking and flashing nRF52
+### Unlocking nRF52 and flashing bootloader
 
 Modules arrive factory-locked, you have to unlock them first. You can use either standard J-Link, ST-Link with the latest OpenOCD (untested) or Blackmagic programmer (recommended).
 
@@ -22,7 +22,6 @@ The first line is unlocking, the second line is flashing:
 
 ```
 nrfjprog --recover --log
-
 nrfjprog -f nrf52 --program adafruit.hex --sectorerase
 ```
 
@@ -30,7 +29,6 @@ nrfjprog -f nrf52 --program adafruit.hex --sectorerase
 
 ```
 openocd -d2 -f interface/cmsis-dap.cfg -f target/nrf52.cfg -c "nrf52.dap apreg 1 0x04 0x01"
-
 openocd -f interface/stlink.cfg -f target/nrf52.cfg -c "gdb_flash_program enable"
 -c "gdb_breakpoint_override hard" -c "init" -c "reset halt"
 -c "flash write_image erase ./adafruit.hex"
@@ -43,7 +41,6 @@ Considering COM5 is the first virtual port:
 ```
 arm-none-eabi-gdb --batch -ex "target extended-remote \\.\COM5"
 -ex "mon swdp_scan" -ex "att 2" -ex "mon erase_mass"
-
 arm-none-eabi-gdb --batch -ex "target extended-remote \\.\COM5"
 -ex "mon swdp_scan" -ex "att 1" –ex "load adafruit.hex"
 ```
