@@ -65,9 +65,11 @@ The only requirement is that you also populate a 10µH and a 15nH inductor betwe
 
 * http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip
 
-There's an issue with internal regulator I guess. it's up to 25 mA. If you use it as VCC for RGB keyboards (up to 500mA) it will probably burn https://devzone.nordicsemi.com/f/nordic-q-a/44051/nrf52840-internal-regulated-power-supply
+### Internal regulator issues
 
-One could just pass through the lipo to the keyboard LEDs and OLED screens. 4.2-3.0V should be good.
+The internal regulator power is up to 25 mA. If you use it as VCC for RGB keyboards (up to 500mA) it will probably burn. One could just pass through the lipo to the keyboard LEDs and OLED screens. 4.2-3.0V should be good.
+
+* https://devzone.nordicsemi.com/f/nordic-q-a/44051/nrf52840-internal-regulated-power-supply
 
 ### Shipping log for 0.01
 
