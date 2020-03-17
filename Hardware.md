@@ -61,9 +61,8 @@ PCB gerbers for version 1.1 are now published on PCBS.io. I tried OSHPark's "Aft
 
 * https://pcbs.io/share/46enW ($3.77 for 4 pcs, including shipping, preferred)
 * https://oshpark.com/shared_projects/4ov7EnoB ($4.70 for 3 pcs, including shipping)
-* https://github.com/joric/nrfmicro/releases/download/1.1/nrfmicro-1.1-gerbers.zip (gerbers)
 
-Note that custom gerbers uploaded to PCBS.io must have properly pre-drilled oval slots.
+**Note that custom gerbers uploaded to PCBS.io must have properly pre-drilled oval slots.**
 
 ## Soldering
 
