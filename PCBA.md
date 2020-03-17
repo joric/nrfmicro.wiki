@@ -2,6 +2,36 @@ PCBA (Printed Circuit Board Assembly), is required for mass production. The goal
 
 Currently in the [PCBA](https://github.com/joric/nrfmicro/tree/PCBA) branch (in progress, doesn't work yet).
 
+## Schematic
+
+Schematic (see [PCBA](https://github.com/joric/nrfmicro/tree/PCBA) branch) is mostly taken from the [reference layouts](http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip) (ver 4 with high voltage mode, with the internal voltage regulator). I'm trying to use LCSC components only, so no prebuilt BT modules.
+
+PCB antenna is taken from [nRF52840-Dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle) Altium HW files (still considering ceramic antenna). Probably will reuse tracerouting from there as well.
+
+![](https://github.com/joric/nrfmicro/raw/PCBA/hardware/front.png)
+
+![](https://github.com/joric/nrfmicro/raw/PCBA/hardware/back.png)
+
+
+## Components
+
+LCSC components only. Prices are for 10+ units. Most SMDs are 0201, large capacitors are 0402.
+
+ID| LCSC PN | Price | Qt | Mfr.Part | Package |Description
+---|---|--:|:-:|---|---|---
+U1   |[C190794](https://lcsc.com/product-detail/Others_Nordic-Semicon_NRF52840-QIAA-R_Nordic-Semicon-NRF52840-QIAA-R_C190794.html)|$4.41|1|NRF52840-QIAA-R|AQFN-73|nRF52840
+J1   |[C168688](https://lcsc.com/product-detail/USB-Connectors_Jing-Extension-of-the-Electronic-Co-C168688_C168688.html)|$0.31|1|USB-C SMD 16 pin|SMD|Midmount USB-C
+Q1|[C461063](https://lcsc.com/product-detail/MOSFET_Diodes-Incorporated-DMP2088LCP3-7_C461063.html)|$0.14|1|	DMP2088LCP3-7|X2-DSN1006-3|P Channel MOSFET
+Q2|[C443826](https://lcsc.com/product-detail/MOSFET_Diodes-Incorporated-DMN3110LCP3-7_C443826.html)|$0.14|1|DMN3110LCP3-7|X2-DSN1006-3|N Channel MOSFET
+X1|[C341819](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Murata-Electronics-XRCGB32M000F2P10R0_C341819.html)|$0.14|1|XRCGB32M000|SMD-2016_4P|32MHz Resonator
+X2|[C99009](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Seiko-Epson-FC-12M32-768KHZ7PF20PPM_C99009.html)|$0.15|1|7PF20PPM|SMD-2012_2P|32.768KHz Crystal
+
+* Note that JLCPCB SMT only sources small part of LCSC and all the above is unavailable. It's possible, however to source from LCSC and use Elecrow/PCBWay SMT.
+* You can also use look for MOSFETs in SOT-883 packages, e.g. LP0404N3T5G, they're pretty small.
+* The cheapest nRF52840 probably sells at [Winsource](https://www.win-source.net/search?q=nrf52840) ($3.30 for 90+).
+* Also check for nRF52840 at [Symmetry Electronics](https://www.semiconductorstore.com/) (starting from $3.49).
+* Also the new nRF52833 came out and it looks to be super similar to nrf52840 in features with half the ram, half the flash, but a pretty cheap price ([$3.32](https://www.semiconductorstore.com/cart/pc/viewPrd.asp?idproduct=100419)). It also has bt 5.1 direction finding.
+
 ## JLCPCB
 
 JLCPCB PCBA is yet limited to single side, green mask PCBs only, and minimum size is 20x20mm.
@@ -51,36 +81,6 @@ Sourcing from LCSC and assembly in small batches would cost about $23 per board 
 * https://github.com/ai03-2725/Unified-Daughterboard (Elecrow example setup)
 
 Not checked, it could be $100 at small batches but it scales maybe down to $15 (can't really compete with PCBWay until getting into the 1000s).
-
-## Schematic
-
-Schematic (see [PCBA](https://github.com/joric/nrfmicro/tree/PCBA) branch) is mostly taken from the [reference layouts](http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip) (ver 4 with high voltage mode, with the internal voltage regulator). I'm trying to use LCSC components only, so no prebuilt BT modules.
-
-PCB antenna is taken from [nRF52840-Dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle) Altium HW files (still considering ceramic antenna). Probably will reuse tracerouting from there as well.
-
-![](https://github.com/joric/nrfmicro/raw/PCBA/hardware/front.png)
-
-![](https://github.com/joric/nrfmicro/raw/PCBA/hardware/back.png)
-
-
-## Components
-
-LCSC components only. Prices are for 10+ units. Most SMDs are 0201, large capacitors are 0402.
-
-ID| LCSC PN | Price | Qt | Mfr.Part | Package |Description
----|---|--:|:-:|---|---|---
-U1   |[C190794](https://lcsc.com/product-detail/Others_Nordic-Semicon_NRF52840-QIAA-R_Nordic-Semicon-NRF52840-QIAA-R_C190794.html)|$4.41|1|NRF52840-QIAA-R|AQFN-73|nRF52840
-J1   |[C168688](https://lcsc.com/product-detail/USB-Connectors_Jing-Extension-of-the-Electronic-Co-C168688_C168688.html)|$0.31|1|USB-C SMD 16 pin|SMD|Midmount USB-C
-Q1|[C461063](https://lcsc.com/product-detail/MOSFET_Diodes-Incorporated-DMP2088LCP3-7_C461063.html)|$0.14|1|	DMP2088LCP3-7|X2-DSN1006-3|P Channel MOSFET
-Q2|[C443826](https://lcsc.com/product-detail/MOSFET_Diodes-Incorporated-DMN3110LCP3-7_C443826.html)|$0.14|1|DMN3110LCP3-7|X2-DSN1006-3|N Channel MOSFET
-X1|[C341819](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Murata-Electronics-XRCGB32M000F2P10R0_C341819.html)|$0.14|1|XRCGB32M000|SMD-2016_4P|32MHz Resonator
-X2|[C99009](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Seiko-Epson-FC-12M32-768KHZ7PF20PPM_C99009.html)|$0.15|1|7PF20PPM|SMD-2012_2P|32.768KHz Crystal
-
-* Note that JLCPCB SMT only sources small part of LCSC and all the above is unavailable. It's possible, however to source from LCSC and use Elecrow/PCBWay SMT.
-* You can also use look for MOSFETs in SOT-883 packages, e.g. LP0404N3T5G, they're pretty small.
-* The cheapest nRF52840 probably sells at [Winsource](https://www.win-source.net/search?q=nrf52840) ($3.30 for 90+).
-* Also check for nRF52840 at [Symmetry Electronics](https://www.semiconductorstore.com/) (starting from $3.49).
-* Also the new nRF52833 came out and it looks to be super similar to nrf52840 in features with half the ram, half the flash, but a pretty cheap price ([$3.32](https://www.semiconductorstore.com/cart/pc/viewPrd.asp?idproduct=100419)). It also has bt 5.1 direction finding.
 
 ## References
 
