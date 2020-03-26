@@ -8,9 +8,9 @@ Specific keyboard firmware moved to a separate QMK wiki:
 
 Mind that nRF52840 is a pretty powerful MCU (especially in comparison with Atmega 32u4):
 
-* 64 MHz 32-bit Cortex M4
-* 1 MB flash
-* 256 kB RAM
+* 32-bit 64 MHz Cortex M4 vs 8-bit 16 Mhz AVR
+* 1 MB flash vs 32 KB flash
+* 256 kB RAM vs 2.5 kB RAM
 
 It runs QMK, SSD1306 OLED displays and SK6812 RGB LEDs but the only QMK software is maintaned by one guy and it would never be merged because QMK is shit scared of dual-licensing with Nordic.
 
