@@ -12,7 +12,7 @@ Mind that nRF52840 is a very powerful MCU:
 * 1 MB flash
 * 256 kB RAM
 
-It easily runs QMK, SSD1306 OLED displays and SK6812 RGB LEDs but the only available software is maintaned by one guy and it would never be merged because QMK is shit scared of dual-licensing with Nordic.
+It runs QMK, SSD1306 OLED displays and SK6812 RGB LEDs but the only software is maintaned by one guy and it would never be merged because QMK is shit scared of dual-licensing with Nordic.
 
 ## Adafruit bootloader
 
