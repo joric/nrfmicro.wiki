@@ -2,6 +2,10 @@ Please note that most of the work is done by [sekigon-gonnoc](https://github.com
 
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52
 
+Specific keyboard firmware moved to a separate QMK wiki:
+
+* https://github.com/joric/qmk/wiki
+
 Mind that nRF52840 is a very powerful MCU:
 
 * 64 MHz 32-bit Cortex M4
@@ -9,10 +13,6 @@ Mind that nRF52840 is a very powerful MCU:
 * 256 kB RAM
 
 It easily runs QMK, SSD1306 OLED displays and SK6812 RGB LEDs but the only available software is maintaned by sekigon-gonnok and would never be merged because QMK guys are shit scared of grey areas in dual-licensing with Nordic.
-
-Specific keyboard firmware moved to a separate QMK wiki:
-
-* https://github.com/joric/qmk/wiki
 
 ## Adafruit bootloader
 
