@@ -55,15 +55,7 @@ arm-none-eabi-gdb --batch -ex "target extended-remote \\.\COM5"
 
 ## Keyboard firmware
 
-Keyboard firmware is based on sekigon's nrf52 QMK Fork:
-
-* https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52
-
-If you're looking for QMK firmware for the specific keyboard please refer to my QMK wiki:
-
-* https://github.com/joric/qmk/wiki
-
-You will also need nRF52 SDK:
+Note that you will need nRF52 SDK to build it:
 
 * https://developer.nordicsemi.com/nRF5_SDK/nRF5_SDK_v15.x.x/
 
