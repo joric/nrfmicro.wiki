@@ -55,12 +55,6 @@ arm-none-eabi-gdb --batch -ex "target extended-remote \\.\COM5"
 
 ## Keyboard firmware
 
-Note that you will need nRF52 SDK to build it:
-
-* https://developer.nordicsemi.com/nRF5_SDK/nRF5_SDK_v15.x.x/
-
-### Firmware update
-
 After flashing the bootloader press reset button twice within 500ms interval to boot to the UF2 Mass Storage device. You have to convert standard .hex firmware to the UF2 format, using [uf2conv.py](https://github.com/Microsoft/uf2/blob/master/utils/uf2conv.py).
 
 `uf2conv.py firmware.hex -c -f 0xADA52840`
@@ -68,6 +62,10 @@ After flashing the bootloader press reset button twice within 500ms interval to 
 Then just copy the resulting flash.uf2 file to the UF2 USB drive (split keyboards require either master or slave firmware file accordingly). The module will automatically reboot after firmware update. 
 
 ### Building keyboard firmware
+
+You will need nRF52 SDK to build it:
+
+* https://developer.nordicsemi.com/nRF5_SDK/nRF5_SDK_v15.x.x/
 
 You can build nrf52 QMK fork as so (paths are WSL-compatible):
 
