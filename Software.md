@@ -8,7 +8,7 @@ Mind that nRF52840 is a very powerful MCU:
 * 1 MB flash
 * 256 kB RAM
 
-It easily runs QMK, SSD1306 OLED displays and SK6812 RGB LEDs but the only available software is maintaned by sekigon-gonnok only and would never be merged because QMK guys are shit scared of grey areas in dual-licensing with Nordic.
+It easily runs QMK, SSD1306 OLED displays and SK6812 RGB LEDs but the only available software is maintaned by sekigon-gonnok and would never be merged because QMK guys are shit scared of grey areas in dual-licensing with Nordic.
 
 Specific keyboard firmware moved to a separate QMK wiki:
 
