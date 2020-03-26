@@ -6,7 +6,7 @@ Specific keyboard firmware moved to a separate QMK wiki:
 
 * https://github.com/joric/qmk/wiki
 
-Mind that nRF52840 is a very powerful MCU:
+Mind that nRF52840 is a pretty powerful MCU (especially in comparison with Atmega 32u4):
 
 * 64 MHz 32-bit Cortex M4
 * 1 MB flash
