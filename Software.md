@@ -12,7 +12,7 @@ nRF52840 is a pretty powerful MCU, especially in comparison with Atmega 32u4:
 * 1 Mb flash vs 32 Kb flash
 * 256 Kb RAM vs 2.5 Kb RAM
 
-It runs QMK, SSD1306 OLED displays and SK6812 RGB LEDs but the only QMK software is maintaned by one guy and it would never be merged because QMK is shit scared of dual-licensing with Nordic.
+It runs QMK, SSD1306 OLED displays and SK6812 RGB LEDs but the only QMK software is maintaned by sekigon and it would never be merged because QMK is shit scared of dual-licensing with Nordic.
 
 ## Adafruit bootloader
 
