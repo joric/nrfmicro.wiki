@@ -1,4 +1,4 @@
-Please note that most of the work is done by [sekigon-gonnoc](https://github.com/sekigon-gonnoc). He maintans the actual QMK nrf52 upstream (mine is always a little bit outdated), so please base all your forks off his repository:
+Please note that all the work was done by [sekigon-gonnoc](https://github.com/sekigon-gonnoc). He maintans the actual QMK nrf52 upstream (mine is always a little bit outdated), so please base all your forks off his repository:
 
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52
 
