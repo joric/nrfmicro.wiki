@@ -8,7 +8,7 @@ Specific keyboard firmware moved to a separate QMK wiki:
 
 nRF52840 is a pretty powerful MCU, especially in comparison with Atmega 32u4:
 
-* 32-bit 64 MHz Cortex M4 vs 8-bit 8/16 Mhz AVR
+* 64 MHz 32-bit Cortex M4 vs 8/16 Mhz 8-bit AVR
 * 1 Mb flash vs 32 Kb flash
 * 256 Kb RAM vs 2.5 Kb RAM
 
