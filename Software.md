@@ -2,7 +2,7 @@ Please note that all the work was done by [sekigon-gonnoc](https://github.com/se
 
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52
 
-Specific keyboard firmware moved to a separate QMK wiki:
+My specific keyboard firmware moved to a separate QMK wiki:
 
 * https://github.com/joric/qmk/wiki
 
