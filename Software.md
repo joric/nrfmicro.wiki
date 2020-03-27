@@ -6,13 +6,7 @@ Specific keyboard firmware moved to a separate QMK wiki:
 
 * https://github.com/joric/qmk/wiki
 
-Note that nRF52840 is a powerful MCU, especially in comparison with Atmega 32u4:
-
-* 64 MHz 32-bit Cortex M4 vs 8/16 Mhz 8-bit AVR
-* 1 Mb flash vs 32 Kb flash
-* 256 Kb RAM vs 2.5 Kb RAM
-
-It runs USB, SSD1306 displays and SK6812 LEDs but the only nRF52-compatible QMK fork is maintaned by sekigon and it would never be merged because QMK is shit scared of dual-licensing with Nordic.
+Note that the only nRF52-compatible QMK fork is maintaned by sekigon and it would never be merged because QMK is shit scared of dual-licensing with Nordic.
 
 ## Adafruit bootloader
 
