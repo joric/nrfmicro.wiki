@@ -8,7 +8,7 @@ Specific keyboard firmware moved to a separate QMK wiki:
 
 You will need to flash bootloader first, then you can use a built-in USB drive for the firmware updates.
 
-## Adafruit bootloader
+## Bootloader
 
 If you got your nRFMicro with a preinstalled bootloader you can skip to [Keyboard firmware](#keyboard-firmware).
 
