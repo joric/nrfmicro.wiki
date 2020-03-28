@@ -6,12 +6,6 @@ Specific keyboard firmware moved to a separate QMK wiki:
 
 * https://github.com/joric/qmk/wiki
 
-Just for your information, nRF52840 in comparison with Atmega 32u4:
-
-* 64 MHz 32-bit Cortex M4 vs 8/16 Mhz 8-bit AVR
-* 1 Mb flash vs 32 Kb flash
-* 256 Kb RAM vs 2.5 Kb RAM
-
 ## Adafruit bootloader
 
 If you got your nRFMicro with a preinstalled bootloader you can skip to [Keyboard firmware](#keyboard-firmware).
