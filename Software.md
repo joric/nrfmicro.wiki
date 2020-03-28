@@ -1,18 +1,10 @@
-All the work was done by [sekigon-gonnoc](https://github.com/sekigon-gonnoc). He maintans the actual QMK nrf52 upstream (mine is always a little bit outdated), so please base all your forks off his repository:
+Note that the only nRF52-compatible QMK fork will never be officially merged because QMK is shit scared of dual-licensing with Nordic. The actualy nRF52 upstream is maintaned by [sekigon-gonnoc](https://github.com/sekigon-gonnoc) (my fork is always a little bit outdated), so please base all your keyboards off his repository:
 
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52
 
 Specific keyboard firmware moved to a separate QMK wiki:
 
 * https://github.com/joric/qmk/wiki
-
-nRF52840 is pretty powerful, especially in comparison with Atmega 32u4:
-
-* 64 MHz 32-bit Cortex M4 vs 8/16 Mhz 8-bit AVR
-* 1 Mb flash vs 32 Kb flash
-* 256 Kb RAM vs 2.5 Kb RAM
-
-Please remember that the only nRF52-compatible QMK fork is maintaned by sekigon and it will never be officially merged because QMK is shit scared of dual-licensing with Nordic.
 
 ## Adafruit bootloader
 
