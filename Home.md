@@ -23,6 +23,13 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 
 There's almost no wiggle room on a board this size so I had to remap GPIO pins to the closest positions (see [[Pinout]]). The rest is taken from the [Adafruit Feather schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png) almost verbatim (see [[Alternatives]]), considering E73-2G4M08S1C modules have different layout and lack a few pins.
 
+### Comparison chart
+
+Board | MCU | Architecture | Clock | Flash | RAM 
+---|---|---|---|---|---
+nRFMicro | nRF52840 | 32-bit Cortex M4 | 64 Mhz | 1 Mb | 32 Kb
+Pro Micro | ATmega32u4 | 8-bit AVR | 16 Mhz (5V) 8 Mhz (3.3V) | 32 Kb | 2.5 Kb
+
 ## Pictures
 
 * https://imgur.com/a/zUSlpPi
