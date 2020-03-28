@@ -12,7 +12,7 @@ nRF52840 is pretty powerful, especially in comparison with Atmega 32u4:
 * 1 Mb flash vs 32 Kb flash
 * 256 Kb RAM vs 2.5 Kb RAM
 
-Note that the only nRF52-compatible QMK fork is maintaned by sekigon and it would never be merged because QMK is shit scared of dual-licensing with Nordic.
+Note that the only nRF52-compatible QMK fork is maintaned by sekigon and it would never be officially merged because QMK is shit scared of dual-licensing with Nordic.
 
 ## Adafruit bootloader
 
