@@ -1,4 +1,4 @@
-Note that the only nRF52-compatible QMK fork will never be officially merged because QMK is shit scared of dual-licensing with Nordic. The actualy nRF52 upstream is maintaned by [sekigon-gonnoc](https://github.com/sekigon-gonnoc) (my fork is always a little bit outdated), so please base all your keyboards off his repository:
+The only nRF52-compatible QMK fork is maintaned by [sekigon-gonnoc](https://github.com/sekigon-gonnoc) (my fork is always a little bit outdated), so please base all your keyboards off his repository. Note that it will never be officially merged because QMK is shit scared of dual-licensing with Nordic.
 
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52
 
