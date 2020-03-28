@@ -6,7 +6,7 @@ Specific keyboard firmware moved to a separate QMK wiki:
 
 * https://github.com/joric/qmk/wiki
 
-You will need to flash bootloader first, then you can use USB Mass Storage Device for the firmware updates.
+You will need to flash bootloader first, then you can use a built-in USB drive for the firmware updates.
 
 ## Adafruit bootloader
 
