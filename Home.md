@@ -22,7 +22,7 @@ Current version is 1.1. See [[Hardware]] article for BOM and build guide.
 Board | MCU | Architecture | Clock | Flash | RAM 
 ---|---|---|---|---|---
 nRFMicro | nRF52840 | 32-bit Cortex M4 | 64 Mhz | 1 Mb | 32 Kb
-Pro Micro | ATmega32u4 | 8-bit AVR | 16 Mhz (5V) 8 Mhz (3.3V) | 32 Kb | 2.5 Kb
+Pro Micro | ATmega32u4 | 8-bit AVR | 8/16 Mhz (5V/3.3V) | 32 Kb | 2.5 Kb
 
 ## Disclaimer
 
