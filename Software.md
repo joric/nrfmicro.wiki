@@ -6,7 +6,7 @@ Specific keyboard firmware moved to a separate QMK wiki:
 
 * https://github.com/joric/qmk/wiki
 
-nRF52840 in comparison with Atmega 32u4:
+Just for your information, nRF52840 in comparison with Atmega 32u4:
 
 * 64 MHz 32-bit Cortex M4 vs 8/16 Mhz 8-bit AVR
 * 1 Mb flash vs 32 Kb flash
