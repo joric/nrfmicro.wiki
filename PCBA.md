@@ -14,7 +14,7 @@ Apparently [JLCPCB](https://jlcpcb.com) **doesn't have nRF52840**, and **doesn't
 
 **JLCPCB only /does surface mount parts within a tiny subset (less than 1%, apparently) of [LCSC](https://lcsc.com) inventory. Only common and in-demand parts. JLC manages to hold a lightning-fast turnaround and dirt cheap price by limiting the parts subset and fully automating. It's for prototypes not production so you're expected to solder on missing parts. Benefit is dirt cheap assembly if you optimize for it but you'd have to solder USB connectors yourself.**
 
-* https://jlcpcb.com/parts - JLCPCB inventory (cannot be expanded from anouther source)
+* https://jlcpcb.com/parts - JLCPCB inventory (cannot be topped up from anouther source)
 * https://lcsc.com - LCSC inventory (thousands of parts, but unavailable for JLCPCB SMT)
 
 Response from JLC about missing parts:
