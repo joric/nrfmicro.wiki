@@ -15,7 +15,7 @@ JLCPCB PCBA is yet limited to single side, green mask PCBs only, and minimum siz
 * https://jlcpcb.com/parts - JLCPCB inventory (cannot be topped up from anouther source)
 * https://lcsc.com - LCSC inventory (thousands of parts, but unavailable for JLCPCB SMT)
 
-As for now [JLCPCB](https://jlcpcb.com) doesn't have nRF52840 and (any) USB connectors, not in their working inventory.
+As for now JLCPCB doesn't have nRF52840 and (any) USB connectors, not in their working inventory.
 
 Response from JLC about missing parts:
 
