@@ -10,7 +10,7 @@ JLCPCB PCBA is yet limited to single side, green mask PCBs only, and minimum siz
 * https://youtu.be/GpR87cdEdZc (video about an example JLCPCB PCBA setup)
 * https://jlcpcb.com/parts (JLCPCB parts catalog, different from LCSC)
 
-Apparently [JLCPCB](https://jlcpcb.com) doesn't have nRF52840, and USB connectors, it's not in their working inventory.
+Apparently [JLCPCB](https://jlcpcb.com) doesn't have nRF52840 and USB connectors, it's not in their working inventory.
 
 **JLCPCB only does surface mount parts within a [tiny subset](https://jlcpcb.com/parts) (less than 1%, apparently) of [LCSC](https://lcsc.com) inventory. Only common and in-demand parts. JLC manages to hold a lightning-fast turnaround and dirt cheap price by limiting the parts subset and fully automating. It's for prototypes not production so you're expected to solder on missing parts. Benefit is dirt cheap assembly if you optimize for it but you'd have to solder USB connectors yourself.**
 
