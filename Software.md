@@ -6,7 +6,7 @@ Specific keyboard firmware moved to a separate QMK wiki:
 
 * https://github.com/joric/qmk/wiki
 
-You need to flash bootloader first, then you can use built-in USB drive for the firmware updates.
+You need to flash UF2 bootloader first, then you can use built-in USB drive for the firmware updates.
 
 ## Bootloader
 
