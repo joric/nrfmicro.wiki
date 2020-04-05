@@ -28,14 +28,18 @@ The first line is unlocking, the second line is flashing:
 #### J-Link
 
 ```
+# unlock
 nrfjprog --recover --log
+# flash
 nrfjprog -f nrf52 --program adafruit.hex --sectorerase
 ```
 
 #### ST-LINK/V2
 
 ```
+# unlock
 openocd -d2 -f interface/cmsis-dap.cfg -f target/nrf52.cfg -c "nrf52.dap apreg 1 0x04 0x01"
+# flash
 openocd -f interface/stlink.cfg -f target/nrf52.cfg -c "gdb_flash_program enable"
 -c "gdb_breakpoint_override hard" -c "init" -c "reset halt"
 -c "flash write_image erase ./adafruit.hex"
@@ -46,8 +50,10 @@ openocd -f interface/stlink.cfg -f target/nrf52.cfg -c "gdb_flash_program enable
 Considering COM5 is the first virtual port:
 
 ```
+:: unlock
 arm-none-eabi-gdb --batch -ex "target extended-remote \\.\COM5"
 -ex "mon swdp_scan" -ex "att 2" -ex "mon erase_mass"
+:: flash
 arm-none-eabi-gdb --batch -ex "target extended-remote \\.\COM5"
 -ex "mon swdp_scan" -ex "att 1" –ex "load adafruit.hex"
 ```
