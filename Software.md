@@ -74,6 +74,10 @@ You will need nRF52 SDK to build it:
 
 * https://developer.nordicsemi.com/nRF5_SDK/nRF5_SDK_v15.x.x/
 
+You will also need following packages:
+
+`sudo apt-get install gcc unzip wget zip gcc-avr binutils-avr avr-libc dfu-programmer dfu-util gcc-arm-none-eabi binutils-arm-none-eabi libnewlib-arm-none-eabi`
+
 You can build nrf52 QMK fork as so (paths are WSL-compatible):
 
 ```
