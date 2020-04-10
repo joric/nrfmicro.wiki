@@ -40,6 +40,10 @@ Mind that there are also [minimal](https://github.com/joric/nrfmicro/tree/minima
 
 ![](https://i.imgur.com/rv2ljz0.jpg)
 
+### Version 1.0
+
+![](https://i.imgur.com/yiNclo1.jpg)
+
 ## Misc
 
 ### PCBS.io plot options
