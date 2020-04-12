@@ -222,7 +222,7 @@ An interesting module by SparkFun (NOT nRF52840-based, just Cortex-M4F with BLE 
 
 ### MS88SF2
 
-nRF52840-based, costs $3-$4. Too large for the Pro Micro footprint (23.2 x 17.4 x 2.0 mm).
+nRF52840-based, costs $3-$4. Too large for the Pro Micro footprint (17.4mm wide, need 13mm).
 
 * https://www.aliexpress.com/item/4000101935456.html
 * https://www.minew.com/download/nRF52840%20Module%20MS88SF2%20Datasheet.pdf
