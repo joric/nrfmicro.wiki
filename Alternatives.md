@@ -21,9 +21,7 @@ Pro-Micro compatible. Uses midmount USB-C connector. Has nRF52840 soldered on bo
 * https://imgur.com/a/OWH4Cym
 * https://discord.gg/CHd6hUy
 
-![](https://i.imgur.com/zwiMyiN.jpg)
-
-![](https://i.imgur.com/0N4cu5N.jpg)
+![](https://i.imgur.com/4z3v2mA.png)
 
 ### BlueMicro
 
