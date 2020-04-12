@@ -21,7 +21,7 @@ Pro-Micro compatible. Uses midmount USB-C connector. Has nRF52840 soldered on bo
 * https://imgur.com/a/OWH4Cym
 * https://discord.gg/CHd6hUy
 
-Project status (from Discord):
+Project status at 12 Apr 2020 (from Discord):
 
 _I just ordered v0.2 with a fixed power system from my PCB maker. I expect to get them in a month... Maybe. I'm currently using two of these to type on a split Lily58 Pro wirelessly-sort of. The firmware I'm using is a modified version of QMK that has a lot of shortfalls. If v0.2 turns out good, and I have a base level firmware working, I will start a group buy._
 
