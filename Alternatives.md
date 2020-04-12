@@ -13,6 +13,18 @@ Pro-Micro compatible. Uses [Lairdtech BL654](https://www.lairdconnect.com/bl654-
 
 ![](https://booth.pximg.net/c/620x620/9eb59d13-a644-4951-8279-08a5340df148/i/1177319/2aa406c2-97a5-445d-8579-af781a6cc70d_base_resized.jpg)
 
+### Nice!nano
+
+Pro-Micro compatible. Uses midmount USB-C connector. Has nRF52840 soldered on board. Built in Li-Po charger. Two extra GPIO pins. Runs QMK firmware. Gurrently in GB stage.
+
+* https://www.reddit.com/r/MechanicalKeyboards/comments/fzlfy8/fully_wireless_lily58_pro/
+* https://imgur.com/a/OWH4Cym
+* https://discord.gg/CHd6hUy
+
+![](https://i.imgur.com/zwiMyiN.jpg)
+
+![](https://i.imgur.com/0N4cu5N.jpg)
+
 ### BlueMicro
 
 Does NOT support wired connection (uses nRF52832-based E73-2G4M04S1B module, so no hardware USB) but has Li-Po charger on board (USB is used only for charging). Runs its own firmware but it's possible to run full QMK (nrf52 branch) on it, see [jian_bm](https://github.com/joric/qmk_firmware/wiki/jian_bm). The board is much longer than a regular Pro Micro so it's not really suited for the small keyboards such as Corne and Jian (Iris is fine). No indicator LEDs.
