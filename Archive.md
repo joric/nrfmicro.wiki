@@ -42,7 +42,10 @@ Mind that there are also [minimal](https://github.com/joric/nrfmicro/tree/minima
 
 ### Version 1.0
 
+* version 1.0 needs bridging 0.26 to analog pin (0.04/AIN2), version 1.1 fixes this issue
+
 ![](https://i.imgur.com/yiNclo1.jpg)
+
 
 ## Misc
 
