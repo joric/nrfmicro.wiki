@@ -81,7 +81,7 @@ Sells for $17.95. Uses MDBT50Q module. The pinout is NOT Pro Micro compatible. D
 
 ### Adafruit Feather nRF52840 Express
 
-NOT Pro-Micro compatible. Uses MDBT50Q module. Schematic and PCB are open source. Sells for $24.95. No QMK firmware available.
+NOT Pro-Micro compatible. Uses MDBT50Q module. Schematic and PCB are open source. Sells for $24.95. Not QMK firmware tested.
 
 * https://www.adafruit.com/product/4062
 * https://github.com/adafruit/Adafruit-nRF52-Bluefruit-Feather-PCB
@@ -92,7 +92,7 @@ NOT Pro-Micro compatible. Uses MDBT50Q module. Schematic and PCB are open source
 
 ### Particle.io Xenon
 
-NOT Pro-Micro compatible. Open source, nRF52840-based, assembled board sells for about $15. No module is used, nRF52840 soldered on board. Meets the Adafruit Feather [specification](https://learn.adafruit.com/adafruit-feather/feather-specification) in dimensions and pinout. No QMK firmware available.
+NOT Pro-Micro compatible. Open source, nRF52840-based, assembled board sells for about $15. No module is used, nRF52840 soldered on board. Meets the Adafruit Feather [specification](https://learn.adafruit.com/adafruit-feather/feather-specification) in dimensions and pinout. Not QMK firmware tested.
 
 * https://docs.particle.io/xenon
 * https://store.particle.io/products/xenon
@@ -103,7 +103,7 @@ NOT Pro-Micro compatible. Open source, nRF52840-based, assembled board sells for
 
 ### Arduino Nano 33 BLE
 
-NOT Pro-Micro compatible (rather, Nano-compatible), does NOT have a Li-Po charger on board. Sells for [$19 on arduino.cc](https://store.arduino.cc/usa/nano-33-ble). Uses [NINA B306](https://www.u-blox.com/sites/default/files/NINA-B3_DataSheet_%28UBX-17052099%29.pdf) module (nRF52840-based). It's much longer than Pro Micro and power pins are on the other edge of the board from the MicroUSB connector, also power pins are a little bit scrambled, note RST, GND and VCC locations. No QMK firmware available.
+NOT Pro-Micro compatible (rather, Nano-compatible), does NOT have a Li-Po charger on board. Sells for [$19 on arduino.cc](https://store.arduino.cc/usa/nano-33-ble). Uses [NINA B306](https://www.u-blox.com/sites/default/files/NINA-B3_DataSheet_%28UBX-17052099%29.pdf) module (nRF52840-based). It's much longer than Pro Micro and power pins are on the other edge of the board from the MicroUSB connector, also power pins are a little bit scrambled, note RST, GND and VCC locations. Not QMK firmware tested.
 
 * https://store.arduino.cc/usa/nano-33-ble
 * https://www.u-blox.com/sites/default/files/NINA-B3_DataSheet_%28UBX-17052099%29.pdf
@@ -121,7 +121,7 @@ Two cores: Cortex-M4 (64 Mhz) and Cortex-M0+ (radio, 32 Mhz), USB, 1M Flash, 256
 * https://www.aliexpress.com/item/32989918160.html ($62 for P-NUCLEO-WB55 SDK).
 
 Not widely available but have a higher chance to be merged into QMK (better licence than Nordic).
- No QMK firmware available.
+ Not QMK firmware tested.
 
 ![](https://media.digikey.com/Photos/STMicro%20Photos/MFG_P-NUCLEO-WB55.jpg)
 
@@ -140,7 +140,7 @@ Probably fully Pro Micro compatible (slightly larger so you can't use it on Corn
 
 * https://www.aliexpress.com/item/32849563958.html
 
-No specs and no QMK available. Looks like a regular Pro Micro with 2.4G NRF24L01 (non-bluetooth) radio on board.
+No specs and not QMK firmware tested. Looks like a regular Pro Micro with 2.4G NRF24L01 (non-bluetooth) radio on board.
 
 ![](https://ae01.alicdn.com/kf/Hea2053ebe0b2458fa1c792e625c9964ej/TENSTAR-ROBOT-Pro-Micro-With-the-bootloader-Black-Blue-ATmega32U4-5V-16MHz-Module-controller-Mega32U4-leonardo.jpg_640x640.jpg)
 
