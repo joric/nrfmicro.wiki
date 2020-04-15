@@ -1,4 +1,5 @@
 ## Build log
+* 2020-04-13 - got PCBs version 1.1 from PCBS.io
 * 2020-03-16 - PCBS.io shipped PCB version 1.1 (4 pcs)
 * 2020-03-11 - ordered nRFMicro 1.2 ([devel branch](https://github.com/joric/nrfmicro/tree/devel)) on OSHPark (clear mask, black substrate)
 * 2020-03-03 - added "nrfMicro V2" to the [Alternatives](https://github.com/joric/nrfmicro/wiki/Alternatives#nrfmicro-v2) article, check it out!
