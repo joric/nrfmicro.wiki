@@ -1,10 +1,10 @@
 Welcome to the nRFMicro hardware wiki! 
 
-nRFMicro-based keyboards moved here: http://github.com/joric/qmk/wiki
-
 Read about alternative and prebuilt boards and modules in the [[Alternatives]] article.
 
 See [[Status]] article for the recent updates.
+
+nRFMicro-based keyboards wiki moved here: http://github.com/joric/qmk/wiki
 
 ## How to Build
 
