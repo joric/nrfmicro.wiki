@@ -2,7 +2,7 @@ PCBA (Printed Circuit Board Assembly), is required for mass production. The goal
 
 Currently in the [PCBA](https://github.com/joric/nrfmicro/tree/PCBA) branch (in progress, doesn't work yet).
 
-There's a working board that's currently in IC stage, see https://github.com/joric/nrfmicro/wiki/Alternatives#nicenano
+There's a working board that's currently in IC stage, see Nice!Nano in the [[Alternatives]] article.
 
 ## JLCPCB
 
