@@ -23,33 +23,29 @@ Modules arrive factory-locked, you have to unlock them first. You can use either
 
 After unlocking the module you can flash Adafruit bootloader the standard way (via SWD). See Bluetosis [Uploading](https://github.com/joric/bluetosis/wiki/Uploading) article for example. You don't need to flash Softdevice, it's already merged with the bootloader. You can also flash userspace firmware this way but bootloader enables USB updates.
 
+**First line is unlock (you only have to perform it once), second line is flash**
+
 #### J-Link
 
-##### Unlock
 `nrfjprog --recover --log`
 
-##### Flash
 `nrfjprog -f nrf52 --program adafruit.hex --sectorerase`
 
 #### ST-LINK/V2
 
-##### Unlock
 `openocd -d2 -f interface/cmsis-dap.cfg -f target/nrf52.cfg -c "nrf52.dap apreg 1 0x04 0x01"`
 
-##### Flash
 `openocd -f interface/stlink.cfg -f target/nrf52.cfg -c "gdb_flash_program enable" -c "gdb_breakpoint_override hard" -c "init" -c "reset halt" -c "flash write_image erase ./adafruit.hex"`
 
 #### Blackmagic 
 
 Considering COM5 is the first virtual port:
 
-##### Unlock
 `arm-none-eabi-gdb --batch -ex "target extended-remote \\.\COM5" -ex "mon swdp_scan" -ex "att 2" -ex "mon erase_mass"`
 
-(Target 1 is protected and "mon erase_mass" is the only available command on target 2, after erasing with "mon erase_mass" on target 2, the next scan should recognize target 1 as Nordic nRF52.)
-
-##### Flash
 `arm-none-eabi-gdb --batch -ex "target extended-remote \\.\COM5" -ex "mon swdp_scan" -ex "att 1" –ex "load adafruit.hex"`
+
+(Target 1 is protected and "mon erase_mass" is the only available command on target 2, after erasing with "mon erase_mass" on target 2, the next scan should recognize target 1 as Nordic nRF52.)
 
 ## Keyboard firmware
 
