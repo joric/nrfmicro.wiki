@@ -23,7 +23,7 @@ Modules arrive factory-locked, you have to unlock them first. You can use either
 
 After unlocking the module you can flash Adafruit bootloader the standard way (via SWD). See Bluetosis [Uploading](https://github.com/joric/bluetosis/wiki/Uploading) article for example. You don't need to flash Softdevice, it's already merged with the bootloader. You can also flash userspace firmware this way but bootloader enables USB updates.
 
-**First line is unlock (you only have to perform it once), second line is flash**
+**First line is unlocking the chip (you only have to perform it once), second line is flashing the bootloader.**
 
 #### J-Link
 
