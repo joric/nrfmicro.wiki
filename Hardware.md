@@ -62,7 +62,7 @@ PCB gerbers for version 1.1 are now published on PCBS.io. I tried OSHPark's "Aft
 * https://pcbs.io/share/46enW ($3.77 for 4 pcs, including shipping, preferred)
 * https://oshpark.com/shared_projects/4ov7EnoB ($4.70 for 3 pcs, including shipping)
 
-**Note: PCBS.io doesn't support plated slots so gerbers must use series of round drills instead.**
+**Note: PCBS.io doesn't support plated slots, use series of round drills instead.**
 
 ## Soldering
 
