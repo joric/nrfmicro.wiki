@@ -20,9 +20,7 @@ I use a standard [Adafruit nRF52 Bootloader](https://github.com/adafruit/Adafrui
 
 ### Unlocking nRF52 and flashing bootloader
 
-Modules arrive factory-locked, you have to unlock them first. You can use either standard J-Link, ST-Link with the latest OpenOCD or Blackmagic programmer.
-
-After unlocking the module you can flash Adafruit bootloader the standard way (via SWD). See Bluetosis [Uploading](https://github.com/joric/bluetosis/wiki/Uploading) article for example. You don't need to flash Softdevice, it's already merged with the bootloader. You can also flash userspace firmware this way but bootloader enables USB updates.
+Modules arrive factory-locked, you have to unlock them first. After unlocking the module you can flash Adafruit bootloader the standard way (via SWD). See Bluetosis [Uploading](https://github.com/joric/bluetosis/wiki/Uploading) article for example. You don't need to flash Softdevice, it's already merged with the bootloader. You can also flash userspace firmware this way but bootloader enables USB updates.
 
 **First line unlocks the chip (you only have to perform it once), second line flashes the bootloader.**
 
