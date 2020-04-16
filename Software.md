@@ -13,7 +13,9 @@ You need to flash bootloader first, then you can use built-in USB drive for the 
 If you got your nRFMicro with a preinstalled bootloader you can skip to [Keyboard firmware](#keyboard-firmware).
 
 You have to get SWD programmer to flash bootloader before you could update userspace firmware via USB.
-I use [Bluepill](https://www.aliexpress.com/item//32583160323.html) board with [Blackmagic](https://github.com/blacksphere/blackmagic) software and [Adafruit nRF52 Bootloader](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases).
+I use [Bluepill](https://www.aliexpress.com/item//32583160323.html) board with [Blackmagic](https://github.com/blacksphere/blackmagic) software but it's probably easier to use ST-LINK/V2.
+
+For the default bootloader I use a standard [Adafruit nRF52 Bootloader](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases):
 
 * [pca10056_bootloader-0.2.10_s140_6.1.1.hex](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.2.11/pca10056_bootloader-0.2.11_s140_6.1.1.hex) for nRFMicro 0.03+ (nRF52840-based boards)
 
@@ -23,7 +25,7 @@ Modules arrive factory-locked, you have to unlock them first. You can use either
 
 After unlocking the module you can flash Adafruit bootloader the standard way (via SWD). See Bluetosis [Uploading](https://github.com/joric/bluetosis/wiki/Uploading) article for example. You don't need to flash Softdevice, it's already merged with the bootloader. You can also flash userspace firmware this way but bootloader enables USB updates.
 
-**First line unlocks the chip (you only have to perform it once), second line flashes bootloader.**
+**First line unlocks the chip (you only have to perform it once), second line flashes the bootloader.**
 
 #### J-Link
 
