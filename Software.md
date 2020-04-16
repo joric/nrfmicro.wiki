@@ -12,7 +12,7 @@ You need to flash bootloader first, then you can use built-in USB drive for the 
 
 If you got your nRFMicro with a preinstalled bootloader you can skip to [Keyboard firmware](#keyboard-firmware).
 
-You have to get SWD programmer to flash bootloader first. I use [Bluepill](https://www.aliexpress.com/item//32583160323.html) board with [Blackmagic](https://github.com/blacksphere/blackmagic) software but it's probably easier to use ST-LINK/V2 or J-Link (e.g. Segger clone).
+You have to get SWD programmer to flash the bootloader. I use [Bluepill](https://www.aliexpress.com/item//32583160323.html) board with [Blackmagic](https://github.com/blacksphere/blackmagic) software but it's probably easier to use ST-LINK/V2 or J-Link (e.g. Segger clone).
 
 For the default bootloader I use a standard [Adafruit nRF52 Bootloader](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases):
 
