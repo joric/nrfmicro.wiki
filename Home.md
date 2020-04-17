@@ -8,7 +8,7 @@ nRFMicro-based keyboards wiki moved here: http://github.com/joric/qmk/wiki
 
 ## How to Build
 
-Current version is 1.1. See [[Hardware]] article for BOM and build guide. See [[Software]] article for flashing.
+Current version is 1.1. See [[Hardware]] article for BOM and soldering. See [[Software]] article for flashing.
 
 ## nRFMicro Features
 * Built in KiCad and fully autorouted with [Freerouting](https://freerouting.org) (shouldn't be a problem to modify)
