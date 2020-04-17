@@ -68,7 +68,9 @@ PCB gerbers for version 1.1 are now published on PCBS.io. I tried OSHPark's "Aft
 
 The soldering scheme for 1.1 is the same as for 1.0. Schematic and gerbers are available in the [releases](https://github.com/joric/nrfmicro/releases) section. Previous versions moved to [[Archive]].
 
-![](https://i.imgur.com/DMGHiUm.jpg)
+![](https://i.imgur.com/yiNclo1.jpg)
+
+* Version 1.0 needs bridging 0.26 to analog pin (0.04/AIN2), version 1.1 fixes this issue
 
 * Pre-tin and flux inner pads (important). Use solder wick to make a thin layer to level the module. After soldering the outer pins, heat the pads from the other side and add more solder, if needed.
 
