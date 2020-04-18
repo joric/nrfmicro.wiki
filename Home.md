@@ -27,7 +27,7 @@ There's almost no wiggle room on a board this size so I had to remap GPIO pins t
 
 Board | MCU | Architecture | Clock | Flash | RAM 
 ---|---|---|---|---|---
-nRFMicro | nRF52840 | 32-bit Cortex M4 | 64 Mhz | 1 Mb | 32 Kb
+nRFMicro | nRF52840 | 32-bit Cortex M4 | 64 Mhz | 1 Mb | 256 Kb
 Pro Micro | ATmega32u4 | 8-bit AVR | 8/16 Mhz (3.3V/5V) | 32 Kb | 2.5 Kb
 
 ## Pictures
