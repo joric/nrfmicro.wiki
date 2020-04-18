@@ -66,15 +66,15 @@ PCB gerbers for version 1.1 are now published on PCBS.io. I tried OSHPark's "Aft
 
 ## Soldering
 
-The soldering scheme for 1.1 is the same as for 1.0. Schematic and gerbers are available in the [releases](https://github.com/joric/nrfmicro/releases) section. Previous versions moved to [[Archive]].
+The soldering scheme for 1.1 is about the same as for 1.0. Schematic and gerbers are available in the [releases](https://github.com/joric/nrfmicro/releases) section. Previous versions moved to [[Archive]].
+
+Version 1.0 needs bridging 0.26 to analog pin (0.04/AIN2) to read the actual battery voltage (version 1.1 fixes this issue).
 
 ![](https://i.imgur.com/yiNclo1.jpg)
 
 * Pre-tin and flux inner pads (important). Use solder wick to make a thin layer to level the module. After soldering the outer pins, heat the pads from the other side and add more solder, if needed.
 
 * Put some tape over MicroUSB pads before soldering the USB-C connector. There's a small gap between the USB-C shielding and the pads but it's better to make sure that they are insulated.
-
-* Version 1.0 needs bridging 0.26 to analog pin (0.04/AIN2) to read the actual battery voltage (version 1.1 fixes this issue).
 
 ### Solder Jumpers
 
