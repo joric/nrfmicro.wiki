@@ -15,7 +15,7 @@ Pro-Micro compatible. Uses [Lairdtech BL654](https://www.lairdconnect.com/bl654-
 
 ### Nice!nano
 
-Pro-Micro compatible. Uses midmount USB-C connector. Has nRF52840 soldered on board. Built in Li-Po charger (MCP73831-based). Two extra GPIO pins. Runs QMK firmware. Currently in IC stage. Closed source (based on the reference nRF52840 QIAA reference layout with PCB antenna).
+Pro-Micro compatible. Uses midmount USB-C connector. Has nRF52840 soldered on board. Built in Li-Po charger (MCP73831-based). Two extra GPIO pins. Runs QMK firmware. Currently in IC stage. Closed source hardware (based on the reference nRF52840 QIAA reference layout with PCB antenna).
 
 * https://www.reddit.com/r/MechanicalKeyboards/comments/fzlfy8/fully_wireless_lily58_pro/
 * https://imgur.com/a/OWH4Cym
