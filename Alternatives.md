@@ -25,7 +25,7 @@ _I just ordered v0.2 with a fixed power system from my PCB maker. I expect to ge
 
 ![](https://i.imgur.com/4z3v2mA.png)
 
-As of 23 April 2020, Nice!nano 0.2 is finished and shipped out (features external 3.3V AP2112/G3P LDO):
+As of 23 April 2020, Nice!nano 0.2 is finished and shipped out (features external 3.3V AP2112 LDO):
 
 ![](https://i.imgur.com/QOf4OqO.png)
 
