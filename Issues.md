@@ -177,9 +177,11 @@ The internal regulator power is up to 25 mA. If you use it as VCC for RGB keyboa
 
 ### Charging current for MCP73831 vs limiting resisor
 
+The 4.7K resistor sets Li-Po current (Icharge = 1000V/Rprog, use 10K for 100 mAh batteries).
+
 ![](https://i.imgur.com/COH40To.png)
 
-The 4.7K resistor sets Li-Po current (Icharge = 1000V/Rprog, use 10K for 100 mAh batteries).
+Charge and discharge rates for battery are generally given as C or C-rate. It is a measure or calculation of the rate at which a battery is charged or discharged relative to the battery capacity. The C-rate is charge/discharge current divided by the capacity of the battery to store or keeps an electrical charge. Most LiPo batteries have a charge rate - 1C. Thus, for a battery with 3000 mAh capacity, you should charge at 3 A. For a battery with 5000 mAh, you should charge at 5 A and so on.  In short, the safest charge rate for most LiPo batteries available in the market is 1C or 1 X battery capacity in amps.
 
 You have to match charging current with the battery current, smaller batteries need smaller current, the general rule is to use the nominal battery current per hour (or less), e.g. 100 mA for 100 mAh batteries.
 
