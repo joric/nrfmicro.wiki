@@ -29,7 +29,7 @@ Q2   |C88051|1|SOT-23-3 | AO3406 | N-MOSFET   |[$0.95 / 50](https://www.aliexpre
 R9   |C98220 |1|0603|10K | SMD Resistor        |[$0.61 / 100](https://www.aliexpress.com/item//32847135098.html)
 
 
-* The 4.7K resistor (Li-Po current) can be replaced with 5.1K if you want to save money
+* The 4.7K resistor sets Li-Po current (Icharge = 1000V/Rprog, use 10K for 100 mAh batteries)
 * Blue LED comes with Red LED (5 colors 20 pcs each, you also get other colors)
 * The 32.768 kHz external crystal is optional (QMK firmware does not use it)
 * MicroUSB is an option to replace USB-C (you can solder either of those)
