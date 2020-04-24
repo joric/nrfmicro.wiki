@@ -103,6 +103,8 @@ AAT4614
 R5523N
 SC1301A/B.
 
+#### Disabling external VCC
+
 Possible solution with a P-Mosfet and a logical 1 for disabling external VCC instead of logical 0 for disabling external GND (it seems better to have a common GND rather than a common VCC). nRF52840 retains logical levels in a deep sleep mode as well so that should work just fine (2M resistor should be fine, maybe even use a smaller one):
 
 ![](https://i.imgur.com/x4iiw9G.jpg)
