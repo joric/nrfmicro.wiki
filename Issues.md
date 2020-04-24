@@ -174,8 +174,13 @@ The only requirement is that you also populate a 10µH and a 15nH inductor betwe
 The internal regulator power is up to 25 mA. If you use it as VCC for RGB keyboards (up to 500mA) it will probably burn. One could just pass through the lipo to the keyboard LEDs and OLED screens. 4.2-3.0V should be good.
 
 * https://devzone.nordicsemi.com/f/nordic-q-a/44051/nrf52840-internal-regulated-power-supply
+
 ### Charging current for MCP73831 vs limiting resisor
 
 ![](https://i.imgur.com/COH40To.png)
 
+The 4.7K resistor sets Li-Po current (Icharge = 1000V/Rprog, use 10K for 100 mAh batteries).
 
+You have to match charging current with the battery current, smaller batteries need smaller current, the general rule is to use the nominal battery current per hour (or less), e.g. 100 mA for 100 mAh batteries.
+
+Mind that 28 LEDs on Corne at 40 mA each draw 28*40 mA = 1120 mA of current so wiring them directly to the charger doesn't make much sense.
