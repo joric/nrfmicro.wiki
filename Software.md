@@ -32,6 +32,8 @@ Modules arrive factory-locked, you have to unlock them first (just once). After 
 
 #### ST-LINK/V2
 
+The unlock step here seems unnecessary, try flashing first.
+
 ##### Unlock
 `openocd -d2 -f interface/cmsis-dap.cfg -f target/nrf52.cfg -c "nrf52.dap apreg 1 0x04 0x01"`
 
