@@ -30,6 +30,10 @@ As of 23 April 2020, Nice!nano 0.2 is finished and shipped out (features externa
 
 ![](https://i.imgur.com/QOf4OqO.png)
 
+As of 25 April 2020, Nice!nano 1.0 reference design exposes 21 pins via thru hole and 2 extra pad pins on the back for a total of 23 pins (changed the pin layout of 009, 010, 106, and 104).
+
+![](https://i.imgur.com/9R4BzOW.jpg)
+
 ### BlueMicro
 
 Does NOT support wired connection (uses nRF52832-based E73-2G4M04S1B module, so no hardware USB) but has Li-Po charger on board (USB is used only for charging). Runs its own firmware but it's possible to run full QMK (nrf52 branch) on it, see [jian_bm](https://github.com/joric/qmk_firmware/wiki/jian_bm). The board is much longer than a regular Pro Micro so it's not really suited for the small keyboards such as Corne and Jian (Iris is fine). No indicator LEDs.
