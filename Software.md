@@ -42,15 +42,13 @@ The unlock step here seems unnecessary, try flashing first.
 
 #### Blackmagic 
 
-Considering COM5 is the first virtual port:
+Target 1 is protected and "mon erase_mass" is the only available command on target 2, after erasing with "mon erase_mass" on target 2, the next scan should recognize target 1 as Nordic nRF52. COM5 is the first virtual port.
 
 ##### Unlock
 `arm-none-eabi-gdb --batch -ex "target extended-remote \\.\COM5" -ex "mon swdp_scan" -ex "att 2" -ex "mon erase_mass"`
 
 ##### Flash
 `arm-none-eabi-gdb --batch -ex "target extended-remote \\.\COM5" -ex "mon swdp_scan" -ex "att 1" –ex "load adafruit.hex"`
-
-(Target 1 is protected and "mon erase_mass" is the only available command on target 2, after erasing with "mon erase_mass" on target 2, the next scan should recognize target 1 as Nordic nRF52.)
 
 ## Keyboard firmware
 
