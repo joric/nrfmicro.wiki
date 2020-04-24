@@ -15,7 +15,7 @@ Pro-Micro compatible. Uses [Lairdtech BL654](https://www.lairdconnect.com/bl654-
 
 ### Nice!nano
 
-Pro-Micro compatible. Uses midmount USB-C connector. Has nRF52840 soldered on board. Built in Li-Po charger (MCP73831-based). Two extra GPIO pins. Runs QMK firmware. Currently in IC stage. Closed source hardware (based on the reference nRF52840 QIAA layout with the PCB antenna).
+Pro-Micro compatible. Uses midmount USB-C connector. Has nRF52840 soldered on board. Built in Li-Po charger (MCP73831-based). Two extra GPIO pins. Runs QMK firmware. Currently in IC stage. Closed source hardware (based on the reference nRF52840 QIAA layout with the PCB antenna). The board height is about 3.2 mm total (thinner than Pro Micro).
 
 * https://www.reddit.com/r/MechanicalKeyboards/comments/fzlfy8/fully_wireless_lily58_pro/
 * https://imgur.com/a/OWH4Cym (images)
@@ -30,7 +30,7 @@ As of 23 April 2020, Nice!nano 0.2 is finished (features external 3.3V AP2112 LD
 
 ![](https://i.imgur.com/QOf4OqO.png)
 
-As of 25 April 2020, Nice!nano 1.0 reference design exposes 21 pins via thru hole and 2 extra pad pins on the back for a total of 23 pins (changed the pin layout of 009, 010, 106, and 104). The board height is about 3.2 mm total (the highest point is the midmount USB-C connector, its total height is 3.2 mm and it sits 1.6mm down).
+As of 25 April 2020, Nice!nano 1.0 reference design exposes 21 pins via thru hole and 2 extra pad pins on the back for a total of 23 pins (changed the pin layout of 009, 010, 106, and 104).
 
 ![](https://i.imgur.com/9R4BzOW.jpg)
 
