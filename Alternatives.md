@@ -30,7 +30,7 @@ As of 23 April 2020, Nice!nano 0.2 is finished and shipped out (features externa
 
 ![](https://i.imgur.com/QOf4OqO.png)
 
-As of 25 April 2020, Nice!nano 1.0 reference design exposes 21 pins via thru hole and 2 extra pad pins on the back for a total of 23 pins (changed the pin layout of 009, 010, 106, and 104).
+As of 25 April 2020, Nice!nano 1.0 reference design exposes 21 pins via thru hole and 2 extra pad pins on the back for a total of 23 pins (changed the pin layout of 009, 010, 106, and 104). The board height is about 3.2 mm total (the highest point is the midmount USB-C connector, its total height is 3.2 mm and it sits 1.6mm down).
 
 ![](https://i.imgur.com/9R4BzOW.jpg)
 
