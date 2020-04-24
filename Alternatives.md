@@ -20,7 +20,7 @@ Pro-Micro compatible. Uses midmount USB-C connector. Has nRF52840 soldered on bo
 * https://www.reddit.com/r/MechanicalKeyboards/comments/fzlfy8/fully_wireless_lily58_pro/
 * https://imgur.com/a/OWH4Cym (images)
 * https://discord.gg/CHd6hUy (discord)
-* https://forms.gle/u5iaDF5mU6xMmfVG6 (IC form, 24 Apr 2020)
+* https://forms.gle/u5iaDF5mU6xMmfVG6 (IC form, works since 24 Apr 2020)
 
 _I just ordered v0.2 with a fixed power system from my PCB maker. I expect to get them in a month... Maybe. I'm currently using two of these to type on a split Lily58 Pro wirelessly-sort of. The firmware I'm using is a modified version of QMK that has a lot of shortfalls. If v0.2 turns out good, and I have a base level firmware working, I will start a group buy._ (12 Apr 2020, from [Discord](https://discord.gg/CHd6hUy))
 
