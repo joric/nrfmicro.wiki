@@ -1,6 +1,6 @@
 Welcome to the nRFMicro hardware wiki! 
 
-Read about alternative and prebuilt boards and modules in the [[Alternatives]] article.
+Read about alternative and prebuilt boards (**check out Nice!nano IC!**) in the [[Alternatives]] article.
 
 See [[Status]] article for the recent updates.
 
