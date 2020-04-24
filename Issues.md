@@ -181,8 +181,8 @@ The 4.7K resistor sets Li-Po current (Icharge = 1000V/Rprog, use 10K for 100 mAh
 
 ![](https://i.imgur.com/COH40To.png)
 
-Most LiPo batteries have a charge rate - 1C. Thus, for a battery with 3000 mAh capacity, you should charge at 3 A. For a battery with 5000 mAh, you should charge at 5 A and so on.  In short, the safest charge rate for most LiPo batteries available in the market is 1C or 1 X battery capacity in amps.
-
 You have to match charging current with the battery current, smaller batteries need smaller current, the general rule is to use the nominal battery current per hour (or less), e.g. 100 mA for 100 mAh batteries.
+
+Most LiPo batteries have a charge rate - 1C. Thus, for a battery with 3000 mAh capacity, you should charge at 3 A. For a battery with 5000 mAh, you should charge at 5 A and so on.  In short, the safest charge rate for most LiPo batteries available in the market is 1C or 1 X battery capacity in amps.
 
 Mind that 28 LEDs on Corne at 40 mA each draw 28*40 mA = 1120 mA of current so wiring them directly to the charger doesn't make much sense.
