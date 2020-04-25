@@ -245,7 +245,7 @@ nRF52822-based (same as nRF52840 but half the ram, half the flash and with BT 5.
 
 * https://www.aliexpress.com/item/33011597378.html ($8.48 for 2 pcs)
 
-![](https://ae01.alicdn.com/kf/Hc7fe258bcdd84545beca18430a90bd42s/2pcs-lot-130m-long-distance-transmission-nRF52832-module-32-GPIO-bluetooth-module-mesh-for-IOT-intelligent.jpg)
+![](https://i.imgur.com/A72SvLh.jpg)
 
 ![](https://ae01.alicdn.com/kf/Hd90111d7389346149aa2c9197d6894660.jpg)
 
