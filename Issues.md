@@ -47,7 +47,7 @@ Power saving should be fine, because you can keep LEDs turned off indefinitely a
 
 #### Disabling external VCC
 
-Possible solution with a P-Mosfet and a logical 1 for disabling external VCC instead of logical 0 for disabling external GND (it seems better to have a common GND rather than a common VCC). nRF52840 retains logical levels in a deep sleep mode so that should work (2M resistor should be fine, maybe even use a smaller one):
+Possible solution with a P-Mosfet and a logical 1 for disabling external VCC instead of logical 0 for disabling external GND (it seems better to have a common GND rather than a common VCC). nRF52840 retains logical levels in a deep sleep mode so that should work (2M resistor should be OK, it only affects mosfet opening time ~1800uS):
 
 ![](https://i.imgur.com/x4iiw9G.jpg)
 
