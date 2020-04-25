@@ -251,7 +251,7 @@ nRF52822-based (same as nRF52840 but half the ram, half the flash and with BT 5.
 
 ### PTR9813
 
-nRF52822-based, no shielding. Too large (Size: 24.3*17.5*1.8mm with Antenna).
+nRF52822-based, no shielding. Too large (Size: 24.3 x 17.5 x 1.8mm with Antenna).
 
 * https://www.aliexpress.com/item/4000712170592.html ($11.23 for 2 pcs)
 
