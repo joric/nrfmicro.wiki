@@ -26,7 +26,7 @@ All RGB Keyboards are affected (Corne, Helidox, etc.). According to specs, all s
 
 Possible solutions would be desoldering ALL LEDs OR cutting VCC line on the Corne/Helidox boards (and maybe adding a software-controllable switch).
 
-#### Global power mosfet
+#### Disabling external GND
 
 I've added a global power mosfet that turns off external GND (since 1.0). The schematic (taken from Hasu Alt controller) is somewhat flawed, it leaks current if the pin is not in the Hi-Z state. You can significantly reduce battery leak with 100K or even 1M resistor, I'm leaning towards 1M.
 
