@@ -241,7 +241,7 @@ nRF52840-based, costs $3-$4. Too large for the Pro Micro footprint (17.4mm wide,
 
 ### PTR9618
 
-nRF52822-based (same as nRF52840 but half the ram, half the flash and with BT 5.1 direction finding). Seems too large for Pro Micro (685 mil = 17.3 mm, need 13mm).
+nRF52822-based (BT 5.2 SoC, same as nRF52840 but half the ram, half the flash and with BT 5.1 direction finding). Seems too large for Pro Micro (685 mil = 17.3 mm, need 13mm).
 
 * https://www.aliexpress.com/item/33011597378.html ($8.48 for 2 pcs)
 
