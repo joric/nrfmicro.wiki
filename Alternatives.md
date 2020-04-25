@@ -238,3 +238,15 @@ nRF52840-based, costs $3-$4. Too large for the Pro Micro footprint (17.4mm wide,
 
 ![](https://i.imgur.com/a18a35S.png)
 ![](https://ae01.alicdn.com/kf/Hf4608dfee1464fb0a14ef910bf637c57U.png)
+
+### PTR9618
+
+nRF52822-based (same as nRF52840 but half the ram, half the flash and with BT 5.1 direction finding)
+
+* https://www.aliexpress.com/item/33011597378.html ($8.48 for 2 pcs)
+
+Seems too large for Pro Micro (685 mil = 17.3 mm, need 13mm)
+
+![](https://ae01.alicdn.com/kf/Hc7fe258bcdd84545beca18430a90bd42s/2pcs-lot-130m-long-distance-transmission-nRF52832-module-32-GPIO-bluetooth-module-mesh-for-IOT-intelligent.jpg)
+
+![](https://ae01.alicdn.com/kf/Hd90111d7389346149aa2c9197d6894660.jpg)
