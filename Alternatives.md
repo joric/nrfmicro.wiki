@@ -255,4 +255,4 @@ nRF52822-based, no shielding. Too large (Size: 24.3 x 17.5 x 1.8mm with Antenna)
 
 * https://www.aliexpress.com/item/4000712170592.html ($11.23 for 2 pcs)
 
-![](https://ae01.alicdn.com/kf/Hd800dbf01e9d42148df55510864d18a9r/2pcs-lot-nRF52833-module-bluetooth-5-2-multi-protocol-soc-module-PTR9813-support-zigbee-thread-mesh.jpg)
+![](https://i.imgur.com/NSQgCma.jpg)
