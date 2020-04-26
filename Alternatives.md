@@ -256,3 +256,7 @@ nRF52822-based, no shielding. Too large (Size: 24.3 x 17.5 x 1.8mm with Antenna)
 * https://www.aliexpress.com/item/4000712170592.html ($11.23 for 2 pcs)
 
 ![](https://i.imgur.com/NSQgCma.jpg)
+
+## References
+
+* https://www.nordicsemi.com/Software-and-tools/3rd-Party/3rd-party-modules
