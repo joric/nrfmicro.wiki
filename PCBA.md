@@ -6,7 +6,7 @@ There's a working board that's currently in IC stage, see Nice!nano in the [[Alt
 
 ## JLCPCB
 
-JLCPCB PCBA is yet limited to single side, green mask PCBs only, and minimum size is 20x20mm. Very limited quantity of very basic components that you can't extend. Generally totally useless for anything. Does not solder QFN components. Does not have and does not solder ANY USB connectors AT ALL.
+JLCPCB PCBA is yet limited to single side, green mask PCBs only, and minimum size is 20x20mm. Very limited quantity of very basic components that you can't extend. Generally totally useless for anything. Does not have and does not solder ANY USB connectors or any QFN Bluetooth MCUs AT ALL.
 
 * https://jlcpcb.com/smt-assembly (JLCPCB SMT Assembly)
 * https://youtu.be/GpR87cdEdZc (video about an example JLCPCB PCBA setup)
