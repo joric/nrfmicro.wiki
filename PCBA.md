@@ -6,7 +6,7 @@ There's a working board that's currently in IC stage, see Nice!nano in the [[Alt
 
 ## JLCPCB
 
-JLCPCB PCBA is yet limited to single side, green mask PCBs only, and minimum size is 20x20mm. Only common on-demand components (no Bluetooth IC, no USB connectors at all). Not affiliated with LCSC so you can't source from there.
+JLCPCB PCBA is yet limited to single side, green mask PCBs only, and minimum size is 20x20mm. Only common on-demand components (no Bluetooth IC, no USB connectors at all). Not affiliated with LCSC so you can't source from there. Totally useless for our purpose.
 
 * https://jlcpcb.com/smt-assembly (JLCPCB SMT Assembly)
 * https://youtu.be/GpR87cdEdZc (video about an example JLCPCB PCBA setup)
