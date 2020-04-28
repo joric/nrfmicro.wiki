@@ -70,7 +70,8 @@ The soldering scheme for 1.1 is about the same as for 1.0. Schematic and gerbers
 
 ![](https://i.imgur.com/yiNclo1.jpg)
 
-* Version 1.0 needs bridging 0.26 to analog pin (0.04/AIN2) to read the actual battery voltage (version 1.1 fixes this issue).
+* Version 1.0 needs bridging 0.26 to analog pin (0.04/AIN2) to read the actual battery voltage (version 1.1 fixes this 
+issue).
 
 * Pre-tin and flux inner pads (important). Use solder wick to make a thin layer to level the module. After soldering the outer pins, heat the pads from the other side and add more solder, if needed.
 
