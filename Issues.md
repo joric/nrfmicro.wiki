@@ -14,8 +14,6 @@ There are two other versions of the battery voltage measuring circuit pointed ou
 
 (Leakage current 4.2V / (10MOhm + 4MOhm) = 300nA)
 
-Mind that they require an extra resistor and possibly a capacitor, and the PCB space is very limited.
-
 You can also try using a pfet controlled by a mcu pin with a capacitor in series, that way there's no leakage, apart from the iq from the pfet (via @gms):
 
 ![](https://i.imgur.com/hNSugwp.png)
