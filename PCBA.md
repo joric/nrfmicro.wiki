@@ -24,6 +24,8 @@ Response from JLC about missing parts:
 _For the components that not in JLCPCB library, I am sorry that we don't support to assemble them.
 Maybe you can find replaceable parts in library, if there is no replaceable parts, eithter, then you only can make SMT order without the parts._
 
+As to date there was 689 Basic components and 30k+ Extended ($3 each) components.
+
 ### JLCPCB setup
 
 (Ought to be impossible, they don't have parts in stock and not sourcing external parts.)
