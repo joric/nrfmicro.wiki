@@ -16,6 +16,10 @@ There are two other versions of the battery voltage measuring circuit pointed ou
 
 Mind that they require an extra resistor and possibly a capacitor, and the PCB space is very limited.
 
+You can also try using a pfet controlled by a mcu pin with a capacitor in series, that way there's no leakage, apart from the iq from the pfet (via @gms):
+
+![](https://i.imgur.com/hNSugwp.png)
+
 ### Battery leak on RGB keyboards
 
 It's been discovered that battery could leak from LEDs (apparently there's still current when LEDs are off).
