@@ -40,6 +40,7 @@ Does NOT support wired connection (uses nRF52832-based E73-2G4M04S1B module, so 
 
 * https://github.com/jpconstantineau/NRF52-Board (hardware)
 * https://github.com/jpconstantineau/BlueMicro_BLE (firmware)
+* https://github.com/joric/BlueMicro_BLE/tree/joric-nyquist (my Nyquist firmware branch)
 * https://github.com/joric/qmk_firmware/wiki/jian_bm (alternative firmware)
 
 There also new BlueNano boards in the repository but they still don't support USB connectivity (nRF52832-based).
