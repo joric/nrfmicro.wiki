@@ -2,7 +2,7 @@
 
 ### BLE-Micro-Pro
 
-Pro-Micro compatible. Uses [Lairdtech BL654](https://www.lairdconnect.com/bl654-ble-modules-and-development-kits) module, assembled board sells for about $36. Schematic is open, but no PCB gerbers available for this board. Runs QMK firmware.
+Runs QMK firmware (nrf52 branch). Pro-Micro compatible. Uses [Lairdtech BL654](https://www.lairdconnect.com/bl654-ble-modules-and-development-kits) module, assembled board sells for about $36. Schematic is open, but no PCB gerbers available for this board.
 
 * https://nogikes.booth.pm (Online shop, sells for 4000 JPY, about $36)
 * https://yushakobo.jp/shop/ble-micro-pro (online shop, sells for 4000 JPY)
@@ -243,7 +243,7 @@ nRF52840-based, costs $3-$4. Too large for the Pro Micro footprint (17.4mm wide,
 
 ### PTR9618
 
-nRF52822-based (BT 5.2 SoC, same as nRF52840 but half the ram, half the flash and with BT 5.1 direction finding). Seems too large for Pro Micro (685 mil = 17.3 mm, need 13mm).
+nRF52822-based (BT 5.2 SoC, same as nRF52840 but half the ram, half the flash and with BT 5.1 direction finding). Seems too large for the Pro Micro footprint (685 mil = 17.3 mm, need 13mm).
 
 * https://www.aliexpress.com/item/33011597378.html ($8.48 for 2 pcs)
 
@@ -253,7 +253,7 @@ nRF52822-based (BT 5.2 SoC, same as nRF52840 but half the ram, half the flash an
 
 ### PTR9813
 
-nRF52822-based, no shielding. Too large (Size: 24.3 x 17.5 x 1.8mm with Antenna).
+nRF52822-based, no shielding. Too large for the Pro Micro footprint (Size: 24.3 x 17.5 x 1.8mm with Antenna).
 
 * https://www.aliexpress.com/item/4000712170592.html ($11.23 for 2 pcs)
 
