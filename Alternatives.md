@@ -1,4 +1,4 @@
-## Complete boards
+## Preassembled boards
 
 ### BLE-Micro-Pro
 
