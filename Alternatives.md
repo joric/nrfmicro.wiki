@@ -2,7 +2,7 @@
 
 ### BLE-Micro-Pro
 
-Runs QMK firmware (nrf52 branch). Pro-Micro compatible. Uses [Lairdtech BL654](https://www.lairdconnect.com/bl654-ble-modules-and-development-kits) module, assembled board sells for about $36. Schematic is open, but no PCB gerbers available for this board.
+Runs QMK firmware (open source [nrf52 branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52)). Pro-Micro compatible. Uses [Lairdtech BL654](https://www.lairdconnect.com/bl654-ble-modules-and-development-kits) module, assembled board sells for about $36. Schematic is open, but no PCB gerbers available for this board.
 
 * https://nogikes.booth.pm (Online shop, sells for 4000 JPY, about $36)
 * https://yushakobo.jp/shop/ble-micro-pro (online shop, sells for 4000 JPY)
