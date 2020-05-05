@@ -6,8 +6,6 @@ Specific keyboard firmware moved to a separate QMK wiki:
 
 * https://github.com/joric/qmk/wiki
 
-You need to flash bootloader via SWD, then you can use built-in USB drive for the firmware updates.
-
 ## Bootloader
 
 If you got your nRFMicro with a preinstalled bootloader you can skip to [Keyboard firmware](#keyboard-firmware).
