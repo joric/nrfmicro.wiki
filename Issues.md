@@ -6,7 +6,7 @@ _you will need to occasionally stop the charge current to read the battery volta
 
 * https://electronics.stackexchange.com/questions/428217/how-to-measure-the-battery-voltage-while-charging
 
-Sadly there's no place for another mosfet.  Possible solution could be replacing MCP73831 with MCP73811 (see [datasheet-mcp73812.pdf](http://electro-shema.ru/files/datasheet-mcp73812.pdf) which has CE digital pin (and also can digitally switch between 85 mA and 450 mA that could be useful) but it's kind of rare and expensive, the cheapest I could find is about $0.50 a piece:
+Sadly there's no place on the board for yet another mosfet.  Possible solution could be replacing MCP73831 with MCP73811 (see [datasheet-mcp73812.pdf](http://electro-shema.ru/files/datasheet-mcp73812.pdf) which has CE digital pin (and also can digitally switch between 85 mA and 450 mA that could be useful) but it's kind of rare and expensive, the cheapest I could find is about $0.50 a piece:
 
 * https://www.aliexpress.com/item/32977687533.html
 
