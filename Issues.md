@@ -1,3 +1,13 @@
+### Measuring battery voltage while charging
+
+It's currently impossible to monitor battery voltage while charging. That would need stopping the charge current and taking measures in 
+
+
+Sadly there's no place for another mosfet.  Possible solution could be replacing MCP73831 with MCP73811 (see [datasheet-mcp73812.pdf](http://electro-shema.ru/files/datasheet-mcp73812.pdf) which has CE digital pin (and also can digitally switch between 85 mA and 450 mA that could be useful) but it's kind of rare and expensive, the cheapest I could find is about $0.50 a piece:
+
+* https://www.aliexpress.com/item/32977687533.html
+
+
 ### Battery leak via battery voltage measuring circuit
 
 Currently I'm worried about the battery leak through the 10K/13K (external pull up/internal pull-down) pair. That'd give us about 4.2 V / 26 K = 0.16 mA, however it can be controlled from firmware (internal pull down can be turned off). Also the battery can be disconnected through the physical on/off switch.
