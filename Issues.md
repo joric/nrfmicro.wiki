@@ -8,6 +8,8 @@ _you will need to occasionally stop the charge current to read the battery volta
 
 Currently there's no place on the board for another SOT23 mosfet.  Possible solution could be replacing MCP73831 with MCP73811, which has CE digital pin and also can digitally switch between 85 mA and 450 mA, that could be very useful for using different batteries (recommended charging current is 1x capacity, e.g. 100 mA for 100 mAh battery).
 
+**Note that MCP73811 cannot be substituted by MCP73831, they have different pinout and control pins**
+
 * http://ww1.microchip.com/downloads/en/DeviceDoc/22036b.pdf
 
 #### MCP73811
