@@ -26,7 +26,7 @@ Sadly MCP73811 are kind of rare and expensive, the cheapest I could find cost $0
 
 * https://www.aliexpress.com/item/32977687533.html (MCP73811T-420IOT, $10 for 20 pcs)
 
-**Note that MCP73831 isn't MCP73811 substitute, the pinout is different and they need different PCBs**
+**Note that MCP73831 is not MCP73811 compatible, the pinout is different and they need different PCBs**
 
 ### Battery leak via battery voltage measuring circuit
 
