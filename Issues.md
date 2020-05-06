@@ -6,7 +6,7 @@ _you will need to occasionally stop the charge current to read the battery volta
 
 * https://electronics.stackexchange.com/questions/428217/how-to-measure-the-battery-voltage-while-charging
 
-Currently there's no place on the board for another SOT23 mosfet.  Possible solution could be replacing MCP73831 with MCP73811 (see [22036b.pdf](http://ww1.microchip.com/downloads/en/DeviceDoc/22036b.pdf) which has CE digital pin and also can digitally switch between 85 mA and 450 mA, that could be very useful for using different batteries (recommended charging current is 1x capacity, e.g. 100 mA for 100 mAh battery).
+Currently there's no place on the board for another SOT23 mosfet.  Possible solution could be replacing MCP73831 with MCP73811 (see [MCP 73811 datasheet](http://ww1.microchip.com/downloads/en/DeviceDoc/22036b.pdf)), which has CE digital pin and also can digitally switch between 85 mA and 450 mA, that could be very useful for using different batteries (recommended charging current is 1x capacity, e.g. 100 mA for 100 mAh battery).
 
 #### MCP73811
 ##### 3.1 Charge Enable Input (CE)
