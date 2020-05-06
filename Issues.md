@@ -11,6 +11,8 @@ Currently there's no place on the board for another SOT23 mosfet to cut power of
 * http://ww1.microchip.com/downloads/en/DeviceDoc/22036b.pdf (MCP73811 datasheet)
 * http://ww1.microchip.com/downloads/en/DeviceDoc/20001984g.pdf (MCP73831 datasheet)
 
+![](https://i.imgur.com/iWEuzSE.png)
+
 #### MCP73811
 ##### 3.1 Charge Enable Input (CE)
 A logic High enables battery charging. A logic Low
