@@ -19,7 +19,7 @@ For the MCP73811, the current regulation set input
 Low selects a 85 mA charge current; a logic High
 selects a 450 mA charge current.
 
-Sadly MCP73811 are kind of rare and expensive, the cheapest I could find is about $0.50 a piece:
+Sadly MCP73811 are kind of rare and expensive, the cheapest I could find cost $0.50 a piece:
 
 * https://www.aliexpress.com/item/32977687533.html
 
