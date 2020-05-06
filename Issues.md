@@ -1,11 +1,25 @@
 ### Measuring battery voltage while charging
 
-It's currently impossible to monitor battery voltage while charging. That would need stopping the charge current and taking measures in 
+It's currently impossible to monitor battery voltage while charging. You'd need to disable the charger to see the lipo's actual value.
 
+_you will need to occasionally stop the charge current to read the battery voltage at open load. This will help you correctly find the actual State Of Charge (SOC)_
+
+* https://electronics.stackexchange.com/questions/428217/how-to-measure-the-battery-voltage-while-charging
 
 Sadly there's no place for another mosfet.  Possible solution could be replacing MCP73831 with MCP73811 (see [datasheet-mcp73812.pdf](http://electro-shema.ru/files/datasheet-mcp73812.pdf) which has CE digital pin (and also can digitally switch between 85 mA and 450 mA that could be useful) but it's kind of rare and expensive, the cheapest I could find is about $0.50 a piece:
 
 * https://www.aliexpress.com/item/32977687533.html
+
+#### MCP73811
+##### 3.1 Charge Enable Input (CE)
+A logic High enables battery charging. A logic Low
+disables battery charging. The charge enable input is
+compatible with 1.8V logic.
+##### 3.5 Current Regulation Set (PROG)
+For the MCP73811, the current regulation set input
+(PROG) functions as a digital input selection. A logic
+Low selects a 85 mA charge current; a logic High
+selects a 450 mA charge current.
 
 
 ### Battery leak via battery voltage measuring circuit
