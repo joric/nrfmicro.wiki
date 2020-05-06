@@ -1,6 +1,6 @@
 ### Measuring battery voltage while charging
 
-It's currently impossible to monitor battery voltage while charging. You'd need to disable the charger to see the lipo's actual value.
+It's currently impossible to monitor battery voltage while charging, you will always get the charging voltage (precisely 4.2V). You'd need to disable the charger to see the lipo's actual value.
 
 _you will need to occasionally stop the charge current to read the battery voltage at open load. This will help you correctly find the actual State Of Charge (SOC)_
 
