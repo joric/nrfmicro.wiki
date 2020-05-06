@@ -10,7 +10,8 @@ Currently there's no place on the board for another SOT23 mosfet.  Possible solu
 
 **Note that MCP73811 cannot be substituted by MCP73831, they have different control pins**
 
-* http://ww1.microchip.com/downloads/en/DeviceDoc/22036b.pdf
+* http://ww1.microchip.com/downloads/en/DeviceDoc/22036b.pdf (MCP73811 datasheet)
+* http://ww1.microchip.com/downloads/en/DeviceDoc/20001984g.pdf (MCP73831 datasheet)
 
 #### MCP73811
 ##### 3.1 Charge Enable Input (CE)
