@@ -2,7 +2,7 @@ The nRF5x-compatible QMK fork is maintaned by [sekigon-gonnoc](https://github.co
 
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52
 
-Specific keyboard firmware moved to a separate QMK wiki:
+Articles about specific keyboards (e.g. [jorne_ble](https://github.com/joric/qmk/wiki/jorne_ble)) moved to a separate QMK wiki:
 
 * https://github.com/joric/qmk/wiki
 
