@@ -8,8 +8,6 @@ _you will need to occasionally stop the charge current to read the battery volta
 
 Currently there's no place on the board for another SOT23 mosfet to cut power off the charger.  Possible solution could be using MCP73811, which has enable pin (CE) and also can digitally switch between 85 mA and 450 mA, that could be useful for handling different batteries (recommended charging current is at most 1x capacity, e.g. 100 mA for 100 mAh battery).
 
-**Note that MCP73811 cannot be substituted by MCP73831, they have different control pins**
-
 * http://ww1.microchip.com/downloads/en/DeviceDoc/22036b.pdf (MCP73811 datasheet)
 * http://ww1.microchip.com/downloads/en/DeviceDoc/20001984g.pdf (MCP73831 datasheet)
 
@@ -26,9 +24,9 @@ selects a 450 mA charge current.
 
 Sadly MCP73811 are kind of rare and expensive, the cheapest I could find cost $0.50 a piece:
 
-* https://www.aliexpress.com/item/32977687533.html
+* https://www.aliexpress.com/item/32977687533.html (MCP73811T-420IOT, $10 for 20 pcs)
 
-
+**Note that MCP73831 isn't MCP73811 substitute, the pinout is different and they need different PCBs**
 
 ### Battery leak via battery voltage measuring circuit
 
