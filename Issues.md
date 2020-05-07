@@ -1,3 +1,13 @@
+### TRRS cable messes up the Switch pin on nRFMicro 1.1
+
+nRFMicro powered directly from VCC pin (from TRRS) affects switch pin status.
+I have no idea why just yet. Something to do with software pulldown on pin 0.26 perhaps.
+
+![](https://i.imgur.com/LsmFSbS.png)
+
+#### Video
+[![](http://img.youtube.com/vi/RLjTftCp_GA/0.jpg)](https://youtu.be/RLjTftCp_GA)
+
 ### Measuring battery voltage while charging
 
 It's currently impossible to monitor battery voltage while charging, you will always get the charging voltage (4.2V) and the battery would always appear 100% charged when the USB is plugged in. You'd need to disable the charger to see the lipo's actual value.
