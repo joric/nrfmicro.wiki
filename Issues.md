@@ -3,7 +3,7 @@
 nRFMicro powered directly from VCC pin (from TRRS) affects switch pin status.
 I have no idea why just yet. Something to do with software pulldown on pin 0.26 perhaps.
 Kind of serious issue, because switch pin is responsible for switching between USB/BT modes.
-Will probably get rid of it in 1.2 anyway.
+Will probably get rid of it in 1.2.
 
 ![](https://i.imgur.com/LsmFSbS.png)
 
