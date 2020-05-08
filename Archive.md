@@ -56,3 +56,33 @@ Item | Pcs | Total | Paid | Shipped | Received | Days
 [PCBS.io PCBs 0.03](https://pcbs.io/share/rEVPb) | 4 | $3.77 | 2019-04-23 | 2019-05-02 | 2019-05-14 | 21
 [2G4M08S1C Modules](https://www.aliexpress.com/item//32944356249.html) | 2 | $14.78 | 2019-04-23 | 2019-05-05 | 2019-05-17 | 24
 
+## RGB Issues
+
+* LEDs only light up with USB plugged in
+
+See https://github.com/sekigon-gonnoc/qmk_firmware/issues/28
+
+Figures out it was an explicit condition in ws2812 driver:
+```patch
+diff --git a/drivers/nrf52/ws2812.c b/drivers/nrf52/ws2812.c
+index 048f020ff..57b5f8ec5 100644
+--- a/drivers/nrf52/ws2812.c
++++ b/drivers/nrf52/ws2812.c
+@@ -38,10 +38,7 @@ void pwm_handler(nrfx_pwm_evt_type_t event_type) {
+ }
+ 
+ void ws2812_setleds(LED_TYPE *ledarray, uint16_t number_of_leds) {
+-  if (nrfx_power_usbstatus_get() == NRFX_POWER_USB_STATE_CONNECTED ||
+-      nrfx_power_usbstatus_get() == NRFX_POWER_USB_STATE_READY) {
+-    ws2812_setleds_pin(ledarray, number_of_leds, RGB_DI_PIN);
+-  }
++  ws2812_setleds_pin(ledarray, number_of_leds, RGB_DI_PIN);
+ }
+ 
+ void ws2812_setleds_pin (LED_TYPE *ledarray, uint16_t number_of_leds,uint8_t pinmask){
+```
+
+There are still numerous EEPROM problems in the Sekigon's QMK version ([nrf52 fork](https://github.com/sekigon-gonnoc/qmk_firmware/)). First of all, `quantum/rgblight.c` doesn't support eeprom other than AVR and even with patched `rgblight.c` eeprom doesn't get written and doesn't restore saved state after reset. Maybe wrong chip or wrong bootloader, I'm investigating. Anyway, `rgblight.c` still needs those `#ifdef __AVR__` removed to even start interacting with eeprom.
+
+**Everything RGB-related fixed by me, 8 May 2020**
+
