@@ -70,7 +70,9 @@ You will need nRF52 SDK to build it:
 
 * https://developer.nordicsemi.com/nRF5_SDK/nRF5_SDK_v15.x.x/
 
-You will also need following packages:
+#### Linux and Windows 10 (WSL 1)
+
+You will need following packages:
 
 `sudo apt-get install make gcc unzip wget zip gcc-avr binutils-avr avr-libc dfu-programmer dfu-util gcc-arm-none-eabi binutils-arm-none-eabi libnewlib-arm-none-eabi`
 
@@ -101,6 +103,10 @@ You might need to patch the makefile tmk_core/nrf.mk beforehand if you're using 
 Also make sure that arm-gcc --version is at least 5.4.0 (I'm using WSL on Windows 10 with Ubuntu 18.04).
 
 You have to flash Master and Slave firmwares separately, there's no unified firmware for both halves.
+
+#### Windows and ARM toolchain
+
+* https://launchpad.net/gcc-arm-embedded/
 
 ## Debugging
 
