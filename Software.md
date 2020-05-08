@@ -1,3 +1,7 @@
+Articles about specific keyboards (e.g. [jorne_ble](https://github.com/joric/qmk/wiki/jorne_ble)) moved to a separate QMK wiki:
+
+* https://github.com/joric/qmk/wiki
+
 The nRF5x-compatible QMK fork is maintaned by [sekigon-gonnoc](https://github.com/sekigon-gonnoc). My copy is always a little bit outdated (**WAS**), so please base all your keyboards off his repository (maybe not, my fork at least has working EEPROM and RGB sync, but, I'll try to merge, eventually). Note that it will never be officially merged into upstream, QMK apparently сonflicts with Nordic licensing terms.
 
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52
@@ -5,10 +9,6 @@ The nRF5x-compatible QMK fork is maintaned by [sekigon-gonnoc](https://github.co
 There's also another fork emerged lately (haven't really looked into it, but used its eeprom.c):
 
 * https://github.com/chie4hao/qmk_firmware_nrf52840
-
-Articles about specific keyboards (e.g. [jorne_ble](https://github.com/joric/qmk/wiki/jorne_ble)) moved to a separate QMK wiki:
-
-* https://github.com/joric/qmk/wiki
 
 ## Bootloader
 
