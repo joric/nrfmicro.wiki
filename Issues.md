@@ -6,7 +6,7 @@ Kind of serious issue, because switch pin is responsible for switching between U
 
 ![](https://i.imgur.com/LsmFSbS.png)
 
-It's not TRS/TRRS related, it's a VCC only issue. I'm not sure if TRS actually works, the firmware seems to be I2C-transport only, no serial duplex. The way it works now is there's always a wireless connection between the slave and the master even they don't have or use any batteries. I just can't determine if it's supposed to be in a wired mode because switch pin is always 1. I'll fix that in the upcoming 1.2.
+It's not TRS/TRRS related, it's a VCC only issue. I'm not sure if TRS actually works, the firmware seems to be I2C-transport only, no serial duplex. The way it works now is there's always a wireless connection between the slave and the master even if the master is in USB mode and both batteries are off. I just can't determine if it's supposed to be in a wired mode because switch pin is always 1. I'll fix that in the upcoming 1.2.
 
 #### Video
 [![](http://img.youtube.com/vi/RLjTftCp_GA/0.jpg)](https://youtu.be/RLjTftCp_GA)
