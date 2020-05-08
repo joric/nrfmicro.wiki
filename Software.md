@@ -6,7 +6,7 @@ The nRF5x-compatible QMK fork is maintaned by [sekigon-gonnoc](https://github.co
 
 My fork (has working EEPROM and RGB sync, I'll try to merge with sekigon, eventually):
 
-* https://github.com/joric/qmk_firmware/tree/nrf52-jorne
+* https://github.com/joric/qmk/tree/nrf52-jorne
 
 There's also another interesting recent fork (haven't really looked into it, used its eeprom.c):
 
