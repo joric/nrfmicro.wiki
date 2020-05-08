@@ -106,6 +106,8 @@ You have to flash Master and Slave firmwares separately, there's no unified firm
 
 #### Windows and ARM toolchain
 
+Couldn't make it work in a windows environment but you could start from here:
+
 * https://launchpad.net/gcc-arm-embedded/
 * https://github.com/gnu-mcu-eclipse/windows-build-tools/releases
 
