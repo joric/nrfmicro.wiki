@@ -109,7 +109,7 @@ You have to flash Master and Slave firmwares separately, there's no unified firm
 * https://launchpad.net/gcc-arm-embedded/
 * https://github.com/gnu-mcu-eclipse/windows-build-tools/releases
 
-The easiest way is probably to install ARM toolchain for Arduino IDE and add it to the path.
+The easiest way is to install nRF52 boards from Arduino IDE and add toolchain to the path.
 
 ## Debugging
 
