@@ -5,6 +5,8 @@ I have no idea why just yet. Something to do with software pulldown on pin 0.26 
 Kind of serious issue, because switch pin is responsible for switching between USB/BT modes.
 Will probably get rid of it in 1.2.
 
+Upd: It's VCC-related only issue. It all sorted out, kinda, all good. I'm not sure if TRS actually works with this fork. looks like there's i2c transport only so 4 wires needed, serial duplex arrived in QMK pretty recently. The way it works now is there's always a wireless connection between the slave and the master even they don't have or use any batteries. I just can't switch slave to wired mode because that switch pin is always 1. I'll fix that when my ADHD kicks in again. But it's kind of works as is.
+
 ![](https://i.imgur.com/LsmFSbS.png)
 
 #### Video
