@@ -7,7 +7,7 @@ Will probably get rid of it in 1.2.
 
 ![](https://i.imgur.com/LsmFSbS.png)
 
-It's a VCC-related only issue. It all sorted out, kinda, all good. I'm not sure if TRS actually works with this fork. looks like there's i2c transport only so 4 wires needed, serial duplex arrived in QMK pretty recently. The way it works now is there's always a wireless connection between the slave and the master even they don't have or use any batteries. I just can't switch slave to wired mode because that switch pin is always 1. I'll fix that when my ADHD kicks in. But it kind of works as is.
+It's a VCC-related only issue. It all sorted out, kinda, all good. I'm not sure if TRS actually works with this fork. looks like there's i2c transport only so 4 wires needed, serial duplex arrived in QMK pretty recently. The way it works now is there's always a wireless connection between the slave and the master even they don't have or use any batteries. I just can't switch slave to wired mode because that switch pin is always 1. I'll fix that in 1.2 when my ADHD kicks in. But it kind of works as is.
 
 #### Video
 [![](http://img.youtube.com/vi/RLjTftCp_GA/0.jpg)](https://youtu.be/RLjTftCp_GA)
