@@ -1,7 +1,7 @@
 ### TRRS cable messes up the Switch pin on nRFMicro 1.1
 
 nRFMicro powered directly from VCC pin (from TRRS) affects switch pin status.
-I have no idea why. Something to do with the software pulldown on 0.26 I guess.
+I have no idea why. Something to do with the software pulldown on 0.26 or the ADC PWM on 0.04, I guess.
 Kind of serious issue, because switch pin is responsible for switching between USB/BT modes.
 
 ![](https://i.imgur.com/LsmFSbS.png)
