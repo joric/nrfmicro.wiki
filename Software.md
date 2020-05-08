@@ -1,4 +1,4 @@
-The nRF5x-compatible QMK fork is maintaned by [sekigon-gonnoc](https://github.com/sekigon-gonnoc). My copy is always a little bit outdated (**WAS**), so please base all your keyboards off his repository (maybe not, his QMK version is fuck old, my fork at least has proper EEPROM support and RGB sync since 8 May 2020). Note that it will never be officially merged because QMK apparently сonflicts with Nordic licensing terms.
+The nRF5x-compatible QMK fork is maintaned by [sekigon-gonnoc](https://github.com/sekigon-gonnoc). My copy is always a little bit outdated (**WAS**), so please base all your keyboards off his repository (maybe not, my fork at least has proper EEPROM support and RGB sync). Note that it will never be officially merged because QMK apparently сonflicts with Nordic licensing terms.
 
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52
 
