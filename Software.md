@@ -6,7 +6,7 @@ The nRF5x-compatible QMK fork is maintaned by [sekigon-gonnoc](https://github.co
 
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52
 
-There's also another fork emerged lately (haven't really looked into it, but used its eeprom.c):
+There's also another fork emerged lately (haven't really looked into it, used its eeprom.c):
 
 * https://github.com/chie4hao/qmk_firmware_nrf52840
 
