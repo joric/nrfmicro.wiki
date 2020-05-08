@@ -6,7 +6,7 @@ My fork (has working EEPROM and RGB sync, I'll try to merge with sekigon, eventu
 
 * https://github.com/joric/qmk/tree/nrf52-jorne
 
-There's also another interesting recent fork (haven't really looked into it, but used its eeprom.c):
+There's another interesting recent fork (haven't really looked into it, but used its eeprom.c):
 
 * https://github.com/chie4hao/qmk_firmware_nrf52840
 
