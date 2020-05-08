@@ -109,6 +109,8 @@ You have to flash Master and Slave firmwares separately, there's no unified firm
 * https://launchpad.net/gcc-arm-embedded/
 * https://github.com/gnu-mcu-eclipse/windows-build-tools/releases
 
+The easiest way is probably to install ARM toolchain for Arduino IDE and add it to the path.
+
 ## Debugging
 
 Every nrf52 keyboard automatically creates two virtual interfaces on a single USB port - USB HID and USB Serial for debugging. Use terminal at 115200 baud to debug. You can debug both Master and Slave using two USB cables and two ports.
