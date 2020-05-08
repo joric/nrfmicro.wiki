@@ -6,6 +6,8 @@ Articles about specific keyboards (e.g. [jorne_ble](https://github.com/joric/qmk
 
 * https://github.com/joric/qmk/wiki
 
+As of 8 may 2020, my fork has proper EEPROM support and RGB sync.
+
 ## Bootloader
 
 If you got your nRFMicro with a preinstalled bootloader you can skip to [Keyboard firmware](#keyboard-firmware).
