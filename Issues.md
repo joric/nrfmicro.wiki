@@ -2,7 +2,7 @@
 
 nRFMicro powered directly from VCC pin (from TRRS) affects switch pin status.
 I have no idea why. Something to do with the software pulldown on 0.26 or the ADC PWM on 0.04, I guess.
-Kind of a serious issue, because switch pin is responsible for switching between USB/BT modes. Possible solution would be reading analog ADC data from pin 0.04.
+Kind of a serious issue, because switch pin is responsible for switching between USB/BT modes. Possible solution would be reading analog ADC data from pin 0.04 (check if it's more than 1V).
 
 ![](https://i.imgur.com/LsmFSbS.png)
 
