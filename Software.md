@@ -10,6 +10,10 @@ There's another interesting recent fork (haven't really looked into it, but used
 
 * https://github.com/chie4hao/qmk_firmware_nrf52840
 
+Also a lot of integration, staging and fixes by my buddy Lenbok here:
+
+* https://github.com/Lenbok/qmk_firmware/
+
 Articles about keyboards (e.g. [jorne_ble](https://github.com/joric/qmk/wiki/jorne_ble)) moved to QMK wiki: https://github.com/joric/qmk/wiki
 
 ## Bootloader
