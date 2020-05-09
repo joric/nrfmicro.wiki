@@ -110,7 +110,7 @@ Circuitjs simulation for the power switch: https://tinyurl.com/t9ayker
 
 [![](https://i.imgur.com/eMkYgma.jpg)](https://tinyurl.com/t9ayker)
 
-The "Hasu scheme" (see [HHKB_controller_revG.pdf](https://github.com/tmk/HHKB_controller/blob/master/schematic/HHKB_controller_revG.pdf)) sets power pin (PORTD) to low to disable switchboard, "input with pull-up" is related to the matrix output (PORTB). See [hhkb_avr.h](https://github.com/tmk/tmk_keyboard/blob/master/keyboard/hhkb/hhkb_avr.h#L51). So we just set mosfet pin to High for ON and set it Low for OFF.
+The "Hasu scheme" (see [HHKB_controller_revG.pdf](https://github.com/tmk/HHKB_controller/blob/master/schematic/HHKB_controller_revG.pdf)) sets power pin (PORTD) to low to disable switchboard ("input with pull-up" is not related to the power switch, it's another circuit, matrix output, PORTB). See [hhkb_avr.h](https://github.com/tmk/tmk_keyboard/blob/master/keyboard/hhkb/hhkb_avr.h#L51). For the power switch we just set mosfet pin to High for ON and set it Low for OFF.
 
 ```cpp
 static inline void KEY_POWER_OFF(void) {
