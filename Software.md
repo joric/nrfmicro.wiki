@@ -1,18 +1,9 @@
 The nRF5x-compatible QMK fork is maintaned by [sekigon-gonnoc](https://github.com/sekigon-gonnoc). My copy is always a little bit outdated, so please base all your keyboards off his repository. Note that it will never be officially merged into the upstream QMK, because it apparently сonflicts with the Nordic licensing terms.
 
-* https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52
-
-My fork (has working EEPROM and RGB sync, I'll try to merge with sekigon, eventually):
-
-* https://github.com/joric/qmk/tree/nrf52-jorne
-
-There's another interesting recent fork (haven't really looked into it, but used its eeprom.c):
-
-* https://github.com/chie4hao/qmk_firmware_nrf52840
-
-Also a lot of integration, staging and fixes by my buddy Lenbok here:
-
-* https://github.com/Lenbok/qmk_firmware/
+* https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52 (original fork by sekigon)
+* https://github.com/joric/qmk/tree/nrf52-jorne (my fork, working EEPROM and RGB sync)
+* https://github.com/Lenbok/qmk_firmware/ (lots of staging and features by Lenbok)
+* https://github.com/chie4hao/qmk_firmware_nrf52840 (different QMK fork by chie4hao)
 
 Articles about keyboards (e.g. [jorne_ble](https://github.com/joric/qmk/wiki/jorne_ble)) moved to QMK wiki: https://github.com/joric/qmk/wiki
 
