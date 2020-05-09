@@ -6,7 +6,7 @@ Kind of a serious issue, because switch pin is responsible for switching between
 
 ![](https://i.imgur.com/LsmFSbS.png)
 
-It's a VCC only issue. Not sure if TRS transport actually works, the firmware seems to be I2C-transport only, no serial duplex (I don't have an I2C-compatible keyboard at the moment). The way it works now is there's always a wireless connection between the slave and the master even if the master is in USB mode and both batteries are off. I just can't determine if battery is off because switch pin is always 1. I'll fix that in the upcoming 1.2.
+It's a VCC only issue. Not sure if TRS transport actually works, the firmware seems to be I2C-transport only, no serial duplex (I don't have an I2C-compatible keyboard at the moment). The way it works now is there's always a wireless connection between the slave and the master even if the master is in USB mode and both batteries are off. I just can't determine if battery is off because switch pin on the slave half is always 1. I'll fix that in the upcoming 1.2.
 
 #### Video
 [![](http://img.youtube.com/vi/RLjTftCp_GA/0.jpg)](https://youtu.be/RLjTftCp_GA)
