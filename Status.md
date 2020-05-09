@@ -1,5 +1,5 @@
 ## Build log
-* 2020-06-09 - Ordered [1.2 alpha](https://pcbs.io/share/rw607) on PCBS.io (sadly no schottky for powering from TRRS)
+* 2020-06-09 - Ordered [1.2 alpha](https://pcbs.io/share/rw607) on PCBS.io (sadly no 2nd schottky for powering from TRRS)
 * 2020-05-07 - RGB sync, eeprom.c from https://github.com/chie4hao/qmk_firmware_nrf52840
 * 2020-04-23 - expiremental 1.2 PCBs shipped out from PCBS.io
 * 2020-04-13 - got PCBs version 1.1 from PCBS.io
