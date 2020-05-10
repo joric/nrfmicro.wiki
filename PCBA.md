@@ -12,7 +12,7 @@ JLCPCB PCBA is yet limited to single side, green mask PCBs only, and minimum siz
 * https://youtu.be/GpR87cdEdZc (video about an example JLCPCB PCBA setup)
 * https://jlcpcb.com/parts (JLCPCB parts catalog, different from LCSC)
 
-**JLCPCB only does surface mount parts within a [tiny subset](https://jlcpcb.com/parts) (less than 1%, apparently) of [LCSC](https://lcsc.com) inventory. Only common and in-demand parts. JLC manages to hold fast turnaround and dirt cheap price by limiting the parts subset so it's mostly for prototypes, not production and you're expected to solder on missing parts. Benefit is dirt cheap assembly if you optimize for it but you'd have to solder USB connectors yourself.**
+**JLCPCB only does surface mount parts within a [tiny subset](https://jlcpcb.com/parts) of [LCSC](https://lcsc.com) inventory. Only common and in-demand parts. JLC manages to hold fast turnaround and dirt cheap price by limiting the parts subset so it's mostly for prototypes, not production and you're expected to solder on missing parts. Benefit is dirt cheap assembly if you optimize for it but you'd have to solder USB connectors yourself.**
 
 * https://jlcpcb.com/parts - JLCPCB inventory (cannot be topped up from anouther source)
 * https://lcsc.com - LCSC inventory (thousands of parts, but unavailable for JLCPCB SMT)
