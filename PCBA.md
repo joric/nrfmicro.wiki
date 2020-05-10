@@ -26,6 +26,8 @@ Maybe you can find replaceable parts in library, if there is no replaceable part
 
 As to date there was 689 Basic components and 30k+ Extended ($3 each) components.
 
+**NO USB connectors, no nRF52840 ICs**
+
 ### JLCPCB setup
 
 (Ought to be impossible, they don't have parts in stock and not sourcing external parts.)
