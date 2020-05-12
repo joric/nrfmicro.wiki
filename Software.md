@@ -46,10 +46,10 @@ Target 1 is protected and "mon erase_mass" is the only available command on targ
 COM5 in this example is the first virtual port in the device manager (the second one is UART).
 
 ##### Unlock
-`arm-none-eabi-gdb --batch -ex "target extended-remote \\.\COM5" -ex "mon swdp_scan" -ex "att 2" -ex "mon erase_mass"`
+`arm-none-eabi-gdb.exe --batch -ex "target extended-remote \\.\COM5" -ex "mon swdp_scan" -ex "att 2" -ex "mon erase_mass"`
 
 ##### Flash
-`arm-none-eabi-gdb --batch -ex "target extended-remote \\.\COM5" -ex "mon swdp_scan" -ex "att 1" –ex "load bootloader.hex"`
+`arm-none-eabi-gdb.exe --batch -ex "target extended-remote \\.\COM5" -ex "mon swdp_scan" -ex "att 1" –ex "load bootloader.hex"`
 
 ## Keyboard firmware
 
