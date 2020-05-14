@@ -1,6 +1,6 @@
 ## Build log
 * 2020-05-14 - Drafted 1.2 pre-release (high voltage mode, no AP2112K), ordered PCBs for testing.
-* 2020-05-09 - Ordered 1.2 alpha boards for testing (sadly no 2-nd schottky for powering from TRRS)
+* 2020-05-09 - Ordered 1.2 alpha boards (sadly no 2-nd schottky for powering from TRRS)
 * 2020-05-07 - [RGB sync](https://youtu.be/db0lufQQNZY), eeprom.c from https://github.com/chie4hao/qmk_firmware_nrf52840
 * 2020-04-23 - expiremental 1.2 PCBs shipped out from PCBS.io
 * 2020-04-13 - got PCBs version 1.1 from PCBS.io
