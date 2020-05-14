@@ -28,7 +28,7 @@ Currently there's no place on the board for another SOT23 mosfet to cut power of
 
 ![](https://i.imgur.com/iWEuzSE.png)
 
-Note thatn MCP73812 also has CE pin but doesn't have digital power selector, it's Rprog-controlled.
+If you're wondering what's MCP73812 it has CE pin but doesn't have digital power selector, it's Rprog-controlled.
 
 #### MCP73811
 ##### 3.1 Charge Enable Input (CE)
