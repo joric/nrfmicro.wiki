@@ -227,6 +227,8 @@ Note that in the old version to reconnect master to the computer you had to rest
 * enable "Exclude PCB Edge layer from other layers", "Use Protel filename extensions"
 * (drill file) enable "PTH and NPTH in a single file"
 
+**Note: PCBS.io doesn't support plated oval slots, use series of round drills instead.**
+
 As of 2020-02-27 PCBS.io supports edge cuts but I'm still not getting proper oval slots, they must be properly pre-drilled.
 
 ## TODO
