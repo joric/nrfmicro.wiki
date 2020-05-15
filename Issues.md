@@ -20,7 +20,7 @@ Note that P-FET needs active pin high to disable EXT_VCC (opposite to N-FET and 
 
 HHKB Pro 2 ([hhkb_ble](https://github.com/joric/qmk/wiki/hhkb_ble)) probably won't work with unregulated output, even in 3.3V mode. Not sure what would happen with variable voltage, clock generators could be off or something, I doubt that'd really ruin the timings but all the analog circuits could be unpredictable. Also some keyboards could demand 3.3V Pro Micros for peripherals and nRFMicro 1.2 PR would not be able to provide that. Still, feeding 3.3V from TRRS feels kind of questionnable. 
 
-The advantage of LDO is that there's EN pin so it wouldn't need another P-FET, but LDO won't work in reverse from the TRRS cable, it would need another schottky diode, but there's no space on the PCB.
+The advantage of LDO is that there's EN pin so it wouldn't need another P-FET. The disadvantage is that LDO doesn't work in reverse, it needs another schottky diode (there's no space on the PCB for that).
 
 ## 1.1 issues
 
