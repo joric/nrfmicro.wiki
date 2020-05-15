@@ -30,7 +30,7 @@ It's a VCC-only issue. Not sure if 3-wire cable transport actually works, the fi
 
 ### Unregulated output
 
-Just realized HHKB probably won't work with unregulated output as in 1.2. It's still better to have 3.3v than 3.3 to 5v range. Not sure what would happen with 5V rated boards with variable voltage, clock generators could be off or something. I doubt that'd really ruin the timings but analog circuits could be unpredictable. Also somewhere should be keyboards that work only with 3.3v pro micros (blackberry touchpads or whatever) i can't even do that. should've added the schottky to the 1.2 alpha probaby. Sadly it doesn't have reverse diode and I ran out of space on the PCB. I'll check if 1.2 alphas really work and maybe 1.2 release will have regulated output after all.
+HHKB Pro 2 probably won't work with unregulated output, even in 3.3V mode. Not sure what would happen with 5V rated boards with variable voltage, clock generators could be off or something, I doubt that'd really ruin the timings but analog circuits would be unpredictable. Also some keyboards could demand 3.3v Pro Micros for peripherals and I can't even do that. The problem is LDO doesn't work in reverse, it needs a diode but there's no space on the PCB. Maybe 1.2 release will have regulated output after all.
 
 #### Video
 [![](http://img.youtube.com/vi/RLjTftCp_GA/0.jpg)](https://youtu.be/RLjTftCp_GA)
