@@ -8,7 +8,7 @@ Can you spot any issues here?
 
 ### Voltage drop from EXT_VCC source
 
-I'm using body diode of the P-MOSFET to power the keyboard from TRRS. Voltage drop is about the same 0.7-1V as on regular diodes (it's also fairly slow but it doesn't really matter). No space for schottky.
+I'm using body diode of the P-MOSFET to power the keyboard from TRRS. Voltage drop is about the same 0.7-1V as on regular diodes (it's also fairly slow but it doesn't really matter).
 
 * Simulation: http://tinyurl.com/y8qwgr9a
 
