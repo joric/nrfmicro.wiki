@@ -8,7 +8,7 @@ Can you spot any issues here?
 
 ### Voltage drop from EXT_VCC source
 
-I'm using body diode of the P-MOSFET to power the keyboard from TRRS. Voltage drop is about the same 0.7-1V as on regular diodes (body diode is also fairly slow). Dedicated 1N5819 would be 0.6V max.
+I'm using body diode of the P-MOSFET to power the keyboard from TRRS. Voltage drop is about the same 0.7-1V as on regular diodes (it is also fairly slow). Dedicated 1N5819 would be 0.6V max.
 
 * Simulation: http://tinyurl.com/y8qwgr9a
 
