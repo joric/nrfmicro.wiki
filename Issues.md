@@ -1,4 +1,4 @@
-### 1.2 beta pre-release issues
+### 1.2 Pre-Release issues
 
 #### Schematic
 
