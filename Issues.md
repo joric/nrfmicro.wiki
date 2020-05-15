@@ -18,6 +18,8 @@ Note that P-FET needs active pin high to disable EXT_VCC (opposite to N-FET and 
 
 ### Unregulated output in 1.2 pre-release
 
+* Mind that LDO can't boost voltage up, it only shims it down. So you can't get 5V from a 3.6 Li-Po battery without a boost converter, but those things are huge, too large for the Pro Micro-sized board and not very energy efficient.
+
 * HHKB Pro 2 ([hhkb_ble](https://github.com/joric/qmk/wiki/hhkb_ble)) probably won't work with unregulated output, even in 3.3V mode. Not sure what would happen with variable voltage, clock generators could be off or something, I doubt that'd really ruin the timings but all the analog circuits could be unpredictable.
 
 * Some keyboards could demand 3.3V Pro Micros for peripherals and nRFMicro 1.2 PR would not be able to provide 3.3V. Maybe it's worth to have a voltage regulator on the board (could be replaced with 5V LDO if needed). Still, limiting all the output to 3.3V is kind of questionnable. 
