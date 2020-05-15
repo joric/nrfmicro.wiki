@@ -12,7 +12,7 @@ I'm using body diode of the P-MOSFET to power the keyboard from TRRS. Voltage dr
 
 * Simulation: http://tinyurl.com/yas8lkzn
 
-![](https://i.imgur.com/qIItlMH.jpg)
+![](https://i.imgur.com/46t1zgM.jpg)
 
 ## 1.1 issues
 
