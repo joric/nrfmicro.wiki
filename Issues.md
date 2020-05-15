@@ -2,7 +2,7 @@
 
 ### Schematic
 
-Can you spot any issues here?
+nRFMicro 1.2 uses High Voltage Mode to power Nordic MCU via VDDH pin (there's an internal voltage regulator, usually set at 1.8V). The external output is unregulated 3V..5V from the battery/USB power source selector.
 
 ![](https://i.imgur.com/ANtTj1o.jpg)
 
