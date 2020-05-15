@@ -1,6 +1,6 @@
 ### 1.2 beta pre-release issues
 
-#### 1.2 Schematic
+#### Schematic
 
 Can you spot any issues here?
 
