@@ -12,7 +12,7 @@ I'm using reverse diode of the P-MOSFET to power the keyboard from TRRS. Voltage
 
 * Simulation: http://tinyurl.com/y844xvhx
 
-![](https://imgur.com/aw9I5kJ)
+![](https://imgur.com/aw9I5kJ.png)
 
 ### TRRS cable messes up the Switch pin on nRFMicro 1.1
 
