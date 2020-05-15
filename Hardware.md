@@ -26,8 +26,6 @@ J1   |C40943 |1|5P |5P 4 legs|MicroUSB (opt.)|[$0.46 / 10](https://www.aliexpres
 SW1  |C16168 |1|SMD | MSK-12C02 | SPDT Switch   |[$1.31 / 10](https://www.aliexpress.com/item//32856542440.html)
 Q2   |C88051|1|SOT-23-3 | AO3406 | N-MOSFET   |[$0.95 / 50](https://www.aliexpress.com/item/33020379198.html)
 
-
-* The R2 resistor sets Li-Po current (Icharge = 1000V/Rprog, use 10K for 100 mAh batteries)
 * Blue LED comes with Red LED (5 colors 20 pcs each, you also get other colors)
 * The 32.768 kHz external crystal is optional (QMK firmware does not use it)
 * MicroUSB is an option to replace USB-C (you can solder either of those)
@@ -67,6 +65,8 @@ PCB gerbers for version 1.1 are now published on PCBS.io. I tried OSHPark's "Aft
 The soldering scheme for 1.1 is about the same as for 1.0. Schematic and gerbers are available in the [releases](https://github.com/joric/nrfmicro/releases) section. Previous versions moved to [[Archive]].
 
 ![](https://i.imgur.com/yiNclo1.jpg)
+
+* The 4.7K resistor sets Li-Po charging current (1000/Rprog). Replaced with 10K for 100 mAh batteries (charging current should not exceed mAh value).
 
 * Version 1.0 needs bridging 0.26 to analog pin (0.04/AIN2) to read the actual battery voltage (version 1.1 has totally identical footprint and BOM as 1.0, it just adds this bridge).
 
