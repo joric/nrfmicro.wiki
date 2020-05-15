@@ -8,11 +8,13 @@ Can you spot any issues here?
 
 ### Voltage drop from EXT_VCC source
 
-I'm using body diode of the P-MOSFET to power the keyboard from TRRS. Voltage drop is about the same 0.7-1V as on regular diodes (P-MOSFET need high to close but MCU retains GPIO states in off mode, will also try software pull-up).
+I'm using body diode of the P-MOSFET to power the keyboard from TRRS. Voltage drop is about the same 0.7-1V as on regular diodes (it's also fairly slow but speed doesn't really matter).
 
 * Simulation: http://tinyurl.com/yas8lkzn
 
 [![](https://i.imgur.com/46t1zgM.jpg)](http://tinyurl.com/yas8lkzn)
+
+Note that P-FET needs high level to close but MCU retains GPIO states in off mode, so it should be fine (will also try software pull-up).
 
 ## 1.1 issues
 
