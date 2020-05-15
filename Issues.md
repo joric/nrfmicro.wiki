@@ -14,7 +14,7 @@ I'm using body diode of the P-MOSFET to power the keyboard from TRRS. Voltage dr
 
 [![](https://i.imgur.com/XKAoMSX.png)](http://tinyurl.com/y8qwgr9a)
 
-Note that P-FET needs 1 to close EXT_VCC (opposite to N-FET and EXT_GND). MCU retains GPIO states in off mode, so it should be fine (will also try software pull-up/pull-down modes).
+Note that P-FET needs High state to cut off EXT_VCC (opposite to N-FET and EXT_GND). MCU retains GPIO states in off mode, so it should be fine (will also try software pull-up/pull-down modes).
 
 ## 1.1 issues
 
