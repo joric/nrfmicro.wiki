@@ -16,6 +16,10 @@ I'm using body diode of the P-MOSFET to power the keyboard from TRRS. Voltage dr
 
 Note that P-FET needs active pin high to disable EXT_VCC (opposite to N-FET and EXT_GND). MCU retains GPIO states in off mode, so it should be fine. Will also try internal pull-up/pull-down states.
 
+### Unregulated output in 1.2 pre-release
+
+HHKB Pro 2 probably won't work with unregulated output, even in 3.3V mode. Not sure what would happen with 5V rated boards with variable voltage, clock generators could be off or something, I doubt that'd really ruin the timings but analog circuits would be unpredictable. Also some keyboards could demand 3.3v Pro Micros for peripherals and I can't even do that. The problem is LDO doesn't work in reverse, it needs a diode but there's no space on the PCB. Maybe 1.2 release will have regulated output after all.
+
 ## 1.1 issues
 
 ### TRRS cable messes up the Switch pin on nRFMicro 1.1
@@ -27,10 +31,6 @@ Kind of a serious issue, because switch pin is responsible for switching between
 ![](https://i.imgur.com/nXk1p7F.png)
 
 It's a VCC-only issue. Not sure if 3-wire cable transport actually works, the firmware seems to have 4-wire I2C-transport only, no serial duplex (I don't have an I2C-compatible keyboard at the moment). The way it works now is there's always a wireless connection between the slave and the master even if the master is in USB mode and both batteries are off. I just can't determine if battery is off because switch pin (aka battery presence pin) on the slave half is always 1. I'll fix that in the upcoming 1.2.
-
-### Unregulated output in 1.2 pre-release
-
-HHKB Pro 2 probably won't work with unregulated output, even in 3.3V mode. Not sure what would happen with 5V rated boards with variable voltage, clock generators could be off or something, I doubt that'd really ruin the timings but analog circuits would be unpredictable. Also some keyboards could demand 3.3v Pro Micros for peripherals and I can't even do that. The problem is LDO doesn't work in reverse, it needs a diode but there's no space on the PCB. Maybe 1.2 release will have regulated output after all.
 
 #### Video
 [![](http://img.youtube.com/vi/RLjTftCp_GA/0.jpg)](https://youtu.be/RLjTftCp_GA)
