@@ -10,9 +10,9 @@ Can you spot any issues here?
 
 I'm using body diode of the P-MOSFET to power the keyboard from TRRS. Voltage drop is about the same 0.7-1V as on regular diodes (they're also very slow but the speed doesn't really matter).
 
-* Simulation: http://tinyurl.com/y844xvhx
+* Simulation: http://tinyurl.com/yc2taxud
 
-![](https://imgur.com/aw9I5kJ.png)
+![](https://i.imgur.com/lWBzhgV.jpg)
 
 ### TRRS cable messes up the Switch pin on nRFMicro 1.1
 
