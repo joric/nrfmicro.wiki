@@ -1,3 +1,19 @@
+### 1.2 beta pre-release issues
+
+#### 1.2 Schematic
+
+Can you spot any issues here?
+
+![](https://i.imgur.com/ANtTj1o.jpg)
+
+#### Voltage drop from EXT_VCC source
+
+I'm using reverse diode of the P-MOSFET to power the keyboard from TRRS. Voltage drop is about the same 0.7-1V as on regular diodes (they're also very slow but the speed doesn't really matter).
+
+* Simulation: http://tinyurl.com/y844xvhx
+
+![](https://imgur.com/aw9I5kJ)
+
 ### TRRS cable messes up the Switch pin on nRFMicro 1.1
 
 nRFMicro powered directly from VCC pin (from TRRS) affects switch pin status.
