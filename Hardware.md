@@ -62,9 +62,6 @@ PCB gerbers for version 1.1 are now published on PCBS.io. I tried OSHPark's "Aft
 * https://pcbs.io/share/46enW ($3.77 for 4 pcs, including shipping, preferred)
 * https://oshpark.com/shared_projects/4ov7EnoB ($4.70 for 3 pcs, including shipping)
 
-**Note: PCBS.io doesn't support plated oval slots, use series of round drills instead.**
-
-
 ![](https://i.imgur.com/yiNclo1.jpg)
 
 * The 4.7K resistor sets Li-Po charging current (1000/Rprog). Replaced with 10K for 100 mAh batteries (should not exceed mAh value). You can use 5.1K resistor for 200+ mAh batteries.
