@@ -135,7 +135,7 @@ Unfortunately it was closed source last time I checked and it's almost impossibl
 
 If you want it opensourced, bug sekigon here: https://discord.gg/MqufYtS
 
-As of May 2020 I have no idea if he's going to opensource it. I can't even tell if he has slightest intention to do so or not. Also there's probably another QMK inside it.
+As of May 2020 I have no idea if he's going to opensource this closed source blob. I can't even tell if he has slightest intention to do so or not. Also there's probably another QMK inside it.
 
 Related discussion on a QMK discord server:  
 
