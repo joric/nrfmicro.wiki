@@ -22,7 +22,7 @@ Note that P-FET needs active pin high to disable EXT_VCC (opposite to N-FET and 
 
 * Some keyboards could demand 3.3V Pro Micros for peripherals and nRFMicro 1.2 PR would not be able to provide that. Maybe it's worth to have a voltage regulator on the board (could be replaced with 5V LDO if needed). Still, limiting all the output to 3.3V is kind of questionnable. 
 
-* The advantage of LDO is that there's EN pin so you could get rid of the P-MOSFET. The disadvantage is that LDO doesn't work in reverse, it would need another Schottky diode, but there's currently no space on the PCB even for an extra diode.
+* The advantage of LDO is that there's EN pin so you could get rid of the P-MOSFET. The disadvantage is that LDO doesn't work in reverse, it would need another Schottky diode, but there's currently no space on the PCB even for that.
 
 ## 1.1 issues
 
