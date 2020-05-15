@@ -135,6 +135,8 @@ Unfortunately it was closed source last time I checked and it's almost impossibl
 
 If you want it opensourced, bug sekigon here: https://discord.gg/MqufYtS
 
+As of May 2020 I have no idea if he's going to opensource it. I can't even tell if he has slightest intention to do so or not.
+
 Related discussion on a QMK discord server:  
 
 * https://discord.com/channels/440868230475677696/473506116718952450/689250822361448595
