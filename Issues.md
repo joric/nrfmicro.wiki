@@ -8,7 +8,7 @@ Can you spot any issues here?
 
 ### Voltage drop from EXT_VCC source
 
-I'm using body diode of the P-MOSFET to power the keyboard from TRRS. Voltage drop is about the same 0.7-1V as on regular diodes (they're also very slow but the speed doesn't really matter). I'm also still not sure if I need to use logical levels or pull-up/pull-down levels for the power pin.
+I'm using body diode of the P-MOSFET to power the keyboard from TRRS. Voltage drop is about the same 0.7-1V as on regular diodes (they're also very slow but the speed doesn't really matter). I'm also still not sure if I need to use logical levels or pull-up/pull-down levels for the power pin. P-MOSFET need high level to close but nRF52840 retains GPIO states in system off so it should be fine.
 
 * Simulation: http://tinyurl.com/yas8lkzn
 
