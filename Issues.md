@@ -20,7 +20,7 @@ Note that P-FET needs active pin high to disable EXT_VCC (opposite to N-FET and 
 
 * Mind that LDO can't boost voltage up, it only shims it down. So you can't get 5V from a 3.6 Li-Po battery without a boost converter, but those things are huge, too large for the Pro Micro-sized board and not very energy efficient.
 
-* Some keyboards (e.g. HHKB Pro 2 ([hhkb_ble](https://github.com/joric/qmk/wiki/hhkb_ble))) could demand regulated 3.3V for peripherals. Maybe it's worth to have a voltage regulator on board. Still, limiting all the output to 3.3V feels kind of questionnable, considering there's a wired mode.
+* Some keyboards (e.g. HHKB Pro 2 ([hhkb_ble](https://github.com/joric/qmk/wiki/hhkb_ble))) could demand regulated 3.3V for the peripherals. Maybe it's worth to have a voltage regulator on board. Still, limiting all the output to 3.3V feels kind of questionnable, considering there's a wired mode.
 
 * The advantage of LDO is that there's EN pin so you could get rid of the P-MOSFET. The disadvantage is that LDO doesn't work in reverse, it would need another Schottky diode, but there's currently no space on the PCB even for that.
 
