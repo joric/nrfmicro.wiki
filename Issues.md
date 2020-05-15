@@ -10,9 +10,9 @@ Can you spot any issues here?
 
 I'm using body diode of the P-MOSFET to power the keyboard from TRRS. Voltage drop is about the same 0.7-1V as on regular diodes (it's also fairly slow but speed doesn't really matter).
 
-* Simulation: http://tinyurl.com/ybcgf2jl
+* Simulation: http://tinyurl.com/y8qwgr9a
 
-[![](https://i.imgur.com/XKAoMSX.png)](http://tinyurl.com/ybcgf2jl)
+[![](https://i.imgur.com/XKAoMSX.png)](http://tinyurl.com/y8qwgr9a)
 
 Note that P-FET needs high level to close but MCU retains GPIO states in off mode, so it should be fine (will try software pull-up/pull-down modes for the POWER_PIN).
 
