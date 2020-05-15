@@ -66,7 +66,7 @@ The soldering scheme for 1.1 is about the same as for 1.0. Schematic and gerbers
 
 ![](https://i.imgur.com/yiNclo1.jpg)
 
-* The 4.7K resistor sets Li-Po charging current (1000/Rprog). Replaced with 10K for 100 mAh batteries (charging current should not exceed mAh value). You can use 5.1K resistor for 200+ mAh batteries.
+* The 4.7K resistor sets Li-Po charging current (1000/Rprog). Replaced with 10K for 100 mAh batteries (should not exceed mAh value). You can use 5.1K resistor for 200+ mAh batteries.
 
 * Version 1.0 needs bridging 0.26 to analog pin (0.04/AIN2) to read the actual battery voltage (version 1.1 has totally identical footprint and BOM as 1.0, it just adds this bridge).
 
