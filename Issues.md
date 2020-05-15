@@ -14,7 +14,7 @@ I'm using body diode of the P-MOSFET to power the keyboard from TRRS. Voltage dr
 
 [![](https://i.imgur.com/SqAHNq2.jpg)](http://tinyurl.com/ycbr5y7y)
 
-Note that P-FET needs high level to close but MCU retains GPIO states in off mode, so it should be fine (will also try software pull-up).
+Note that P-FET needs high level to close but MCU retains GPIO states in off mode, so it should be fine (will also try software pull-up/pull-down).
 
 ## 1.1 issues
 
