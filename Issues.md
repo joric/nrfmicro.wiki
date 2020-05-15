@@ -10,9 +10,9 @@ Can you spot any issues here?
 
 I'm using body diode of the P-MOSFET to power the keyboard from TRRS. Voltage drop is about the same 0.7-1V as on regular diodes (they're also very slow but the speed doesn't really matter). I'm also still not sure if I need to use logical levels or pull-up/pull-down levels for the power pin.
 
-* Simulation: http://tinyurl.com/yc2taxud
+* Simulation: http://tinyurl.com/yas8lkzn
 
-![](https://i.imgur.com/lWBzhgV.jpg)
+![](https://i.imgur.com/qIItlMH.jpg)
 
 ## 1.1 issues
 
