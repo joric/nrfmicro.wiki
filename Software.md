@@ -135,6 +135,10 @@ Unfortunately it was closed source last time I checked and it's almost impossibl
 
 If you want it opensourced, bug sekigon here: https://discord.gg/MqufYtS
 
+Related discussion on a QMK discord server:  
+
+* https://discord.com/channels/440868230475677696/473506116718952450/689250822361448595
+
 ## References
 
 * https://github.com/AndruPol/nrf52832-recover/issues/1 (nRF52 unlocking)
