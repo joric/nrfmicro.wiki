@@ -28,6 +28,10 @@ Kind of a serious issue, because switch pin is responsible for switching between
 
 It's a VCC-only issue. Not sure if 3-wire cable transport actually works, the firmware seems to have 4-wire I2C-transport only, no serial duplex (I don't have an I2C-compatible keyboard at the moment). The way it works now is there's always a wireless connection between the slave and the master even if the master is in USB mode and both batteries are off. I just can't determine if battery is off because switch pin (aka battery presence pin) on the slave half is always 1. I'll fix that in the upcoming 1.2.
 
+### Unregulated output
+
+Just realized HHKB probably won't work with unregulated output as in 1.2. It's still better to have 3.3v than 3.3 to 5v range. Not sure what would happen with 5V rated boards with variable voltage, clock generators could be off or something. I doubt that'd really ruin the timings but analog circuits could be unpredictable. Also somewhere should be keyboards that work only with 3.3v pro micros (blackberry touchpads or whatever) i can't even do that. should've added the schottky to the 1.2 alpha probaby. Sadly it doesn't have reverse diode and I ran out of space on the PCB. I'll check if 1.2 alphas really work and maybe 1.2 release will have regulated output after all.
+
 #### Video
 [![](http://img.youtube.com/vi/RLjTftCp_GA/0.jpg)](https://youtu.be/RLjTftCp_GA)
 
