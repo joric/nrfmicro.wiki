@@ -18,7 +18,7 @@ Note that P-FET needs active pin high to disable EXT_VCC (opposite to N-FET and 
 
 ### Unregulated output in 1.2 pre-release
 
-HHKB Pro 2 probably won't work with unregulated output, even in 3.3V mode. Not sure what would happen with variable voltage, clock generators could be off or something, I doubt that'd really ruin the timings but analog circuits would be unpredictable. Also some keyboards could demand 3.3v Pro Micros for peripherals and I can't even do that. The problem is LDO doesn't work in reverse, it needs a diode but there's no space on the PCB. Maybe 1.2 release will have regulated output after all.
+HHKB Pro 2 probably won't work with unregulated output, even in 3.3V mode. Not sure what would happen with variable voltage, clock generators could be off or something, I doubt that'd really ruin the timings but analog circuits would be unpredictable. Also some keyboards could demand 3.3v Pro Micros for peripherals and I can't even do that. The problem is LDO won't work in reverse from the TRRS cable, it needs a diode but there's no space on the PCB. Maybe 1.2 release will have regulated output after all.
 
 ## 1.1 issues
 
