@@ -8,7 +8,7 @@ Can you spot any issues here?
 
 ### Voltage drop from EXT_VCC source
 
-I'm using body diode of the P-MOSFET to power the keyboard from TRRS. Voltage drop is about the same 0.7-1V as on regular diodes (they're also very slow but the speed doesn't really matter). I'm also still not sure if I need to use logical values or pull-up values for the power pin.
+I'm using body diode of the P-MOSFET to power the keyboard from TRRS. Voltage drop is about the same 0.7-1V as on regular diodes (they're also very slow but the speed doesn't really matter). I'm also still not sure if I need to use logical values or pull-up/pull-down values for the power pin.
 
 * Simulation: http://tinyurl.com/yc2taxud
 
