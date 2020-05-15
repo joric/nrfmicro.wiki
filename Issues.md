@@ -14,7 +14,7 @@ I'm using body diode of the P-MOSFET to power the keyboard from TRRS. Voltage dr
 
 [![](https://i.imgur.com/XKAoMSX.png)](http://tinyurl.com/y8qwgr9a)
 
-Note that P-FET needs active pin high to cut EXT_VCC (opposite to N-FET and EXT_GND). MCU retains GPIO states in off mode, so it should be fine. Will also try pull-up/pull-down modes.
+Note that P-FET needs active pin high to cut EXT_VCC (opposite to N-FET and EXT_GND). MCU retains GPIO states in off mode, so it should be fine. Will also try internal pull-up/pull-down states.
 
 ## 1.1 issues
 
