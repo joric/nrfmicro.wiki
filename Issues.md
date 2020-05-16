@@ -1,6 +1,6 @@
 ## 1.2 Pre-Release issues
 
-This section is about 1.2 Pre-Release (it's already in production).
+This section is about nRFMicro 1.2 Pre-Release (it's already in production).
 
 * https://github.com/joric/nrfmicro/releases/tag/1.2
 
