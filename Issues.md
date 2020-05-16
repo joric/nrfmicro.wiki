@@ -12,7 +12,7 @@ This board uses high voltage mode to power Nordic MCU via VDDH pin (internal vol
 
 ### Charging IC replacement
 
-You need to be able to disable the charger for while to read the Li-Po's actual value while charging.
+You need to be able to disable the charger for while to read and display the Li-Po's actual value.
 
 * MCP73811 Has a separate EN pin. PROG pin sets the charging current, 0 - 85 mA, 1 - 450 mA.
 * MCP73831 Disables by setting PROG input to float (high-z). 13K pull-down sets ~76 mA current.
