@@ -9,8 +9,6 @@ This board uses high voltage mode to power Nordic MCU via VDDH pin (internal vol
 * MCP73811 Has a separate EN pin. PROG pin sets the charging current, 0 - 85 mA, 1 - 450 mA.
 * MCP73831 Disabled by allowing the PROG input to float. 13K pull-down sets ~76 mA current.
 
-It's probably possible to get rid of the battery measuring circuit altogether (minus 2 resistors) and use internal input [VDDHDIV5](https://devzone.nordicsemi.com/f/nordic-q-a/46513/how-to-measure-battery-voltage-4-2v-3-0v-without-external-resistors-on-nrf52840) of SAADC.
-
 ### Voltage drop from EXT_VCC source
 
 I'm using body diode of the P-MOSFET to power the keyboard from TRRS. Voltage drop is about the same 0.7-1V as on regular diodes (it is also fairly slow). Dedicated 1N5819 would be 0.6V max.
@@ -28,6 +26,10 @@ Note that P-FET needs active pin high to disable EXT_VCC (opposite to N-FET and 
 * Some keyboards (e.g. HHKB Pro 2, see [hhkb_ble](https://github.com/joric/qmk/wiki/hhkb_ble)) could demand regulated 3.3V from the 3.3V Pro Micro for the peripherals to work reliably. Maybe it's worth to have a voltage regulator after all (you could replace it with a 5V LDO, if needed). Will consider in the next revision.
 
 * The advantage of LDO is that there's EN pin so you could get rid of the P-MOSFET. The disadvantage is that LDO doesn't work in reverse, it would need another Schottky diode, but there's currently no space on the PCB for that.
+
+### Battery measuring circuit
+
+The whole voltage divider thing might be unnecessary. It's probably possible to get rid of the battery measuring circuit altogether (minus 2 resistors) and use internal input [VDDHDIV5](https://devzone.nordicsemi.com/f/nordic-q-a/46513/how-to-measure-battery-voltage-4-2v-3-0v-without-external-resistors-on-nrf52840) of SAADC.
 
 ## 1.1 issues
 
