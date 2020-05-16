@@ -15,7 +15,7 @@ This board uses high voltage mode to power Nordic MCU via VDDH pin (internal vol
 
 ### Battery measuring circuit
 
-The whole voltage divider thing might be unnecessary. It's probably possible to get rid of the battery measuring circuit altogether (minus 2 resistors) and use internal input [VDDHDIV5](https://devzone.nordicsemi.com/f/nordic-q-a/46513/how-to-measure-battery-voltage-4-2v-3-0v-without-external-resistors-on-nrf52840) of SAADC.
+It's probably possible to get rid of the battery measuring voltage divider altogether (minus 2 resistors) and use internal input [VDDHDIV5](https://devzone.nordicsemi.com/f/nordic-q-a/46513/how-to-measure-battery-voltage-4-2v-3-0v-without-external-resistors-on-nrf52840) of SAADC.
 
 ### Voltage drop from EXT_VCC source
 
