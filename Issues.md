@@ -6,7 +6,7 @@ This board uses high voltage mode to power Nordic MCU via VDDH pin (internal vol
 
 ![](https://i.imgur.com/ANtTj1o.jpg)
 
-* MCP73811 Has a separate EN pin. PROG pin sets the current (0 - 85 mA, 1 - 450 mA)
+* MCP73811 Has a separate EN pin. PROG pin sets the charging current, 0 - 85 mA, 1 - 450 mA.
 * MCP73831 Disabled by allowing the PROG input to float. 13K pull-down sets ~76 mA current.
 
 ### Voltage drop from EXT_VCC source
