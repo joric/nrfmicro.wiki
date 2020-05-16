@@ -6,7 +6,7 @@ This section is about nRFMicro 1.2 Pre-Release (PCBs are already in production).
 
 ### Schematic
 
-This board uses high voltage mode to power Nordic MCU via VDDH pin (internal voltage regulator, working at 1.8V). VCC output is unregulated 3V..5V from the battery/USB power source selector. We still need 10 uH inductor for the high voltage mode.
+This board uses high voltage mode to power Nordic MCU via VDDH pin (internal voltage regulator, working at 1.8V). VCC output is unregulated 3V..5V from the battery/USB power source selector.
 
 ![](https://i.imgur.com/ANtTj1o.jpg)
 
@@ -19,7 +19,7 @@ Charger needs to be disabled for a while to read and display the Li-Po's actual 
 
 ### Battery measuring circuit
 
-It's probably possible to get rid of the battery measuring voltage divider altogether (minus 2 resistors) and use internal input [VDDHDIV5](https://devzone.nordicsemi.com/f/nordic-q-a/46513/how-to-measure-battery-voltage-4-2v-3-0v-without-external-resistors-on-nrf52840) of SAADC.
+It's probably possible to get rid of the battery measuring voltage divider altogether (minus 2 resistors) and use internal input [VDDHDIV5](https://devzone.nordicsemi.com/f/nordic-q-a/46513/how-to-measure-battery-voltage-4-2v-3-0v-without-external-resistors-on-nrf52840) of SAADC. We still need 10 uH inductor for the high voltage mode.
 
 ### Voltage drop from EXT_VCC source
 
