@@ -6,6 +6,9 @@ This board uses high voltage mode to power Nordic MCU via VDDH pin (internal vol
 
 ![](https://i.imgur.com/ANtTj1o.jpg)
 
+* MCP73811 Has a separate EN pin. PROG pin sets the current (0 - 85 mA, 1 - 450 mA)
+* MCP73831 Disabled by allowing the PROG input to float. 13K pull-down sets ~76 mA current.
+
 ### Voltage drop from EXT_VCC source
 
 I'm using body diode of the P-MOSFET to power the keyboard from TRRS. Voltage drop is about the same 0.7-1V as on regular diodes (it is also fairly slow). Dedicated 1N5819 would be 0.6V max.
