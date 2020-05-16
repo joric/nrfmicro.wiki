@@ -1,5 +1,9 @@
 ## 1.2 Pre-Release issues
 
+This section is about 1.2 Pre-Release (it's already in production).
+
+* https://github.com/joric/nrfmicro/releases/tag/1.2
+
 ### Schematic
 
 This board uses high voltage mode to power Nordic MCU via VDDH pin (internal voltage regulator, working at 1.8V). VCC output is unregulated 3V..5V from the battery/USB power source selector.
