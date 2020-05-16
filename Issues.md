@@ -10,7 +10,7 @@ This board uses high voltage mode to power Nordic MCU via VDDH pin (internal vol
 
 ![](https://i.imgur.com/ANtTj1o.jpg)
 
-### Charging IC replacement
+### Charging IC substitutes
 
 Charger needs to be briefly switched off to read and display the Li-Po's actual value while charging.
 
