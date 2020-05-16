@@ -9,6 +9,8 @@ This board uses high voltage mode to power Nordic MCU via VDDH pin (internal vol
 * MCP73811 Has a separate EN pin. PROG pin sets the charging current, 0 - 85 mA, 1 - 450 mA.
 * MCP73831 Disabled by allowing the PROG input to float. 13K pull-down sets ~76 mA current.
 
+It's probably possible to get rid of the battery measuring circuit altogether (minus 2 resistors) and use internal input [VDDHDIV5](https://devzone.nordicsemi.com/f/nordic-q-a/46513/how-to-measure-battery-voltage-4-2v-3-0v-without-external-resistors-on-nrf52840) of SAADC.
+
 ### Voltage drop from EXT_VCC source
 
 I'm using body diode of the P-MOSFET to power the keyboard from TRRS. Voltage drop is about the same 0.7-1V as on regular diodes (it is also fairly slow). Dedicated 1N5819 would be 0.6V max.
