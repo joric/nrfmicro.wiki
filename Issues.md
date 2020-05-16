@@ -6,7 +6,7 @@ This section is about nRFMicro 1.2 Pre-Release (PCBs are already in production).
 
 ### Schematic
 
-This board uses high voltage mode to power Nordic MCU via VDDH pin (internal voltage regulator, working at 1.8V). VCC output is unregulated 3V..5V from the battery/USB power source selector.
+This board uses high voltage mode to power Nordic MCU via VDDH pin (internal voltage regulator, working at 1.8V). VCC output is unregulated 3V..5V from the battery/USB power source selector. We still need 10 uH inductor for the high voltage mode.
 
 ![](https://i.imgur.com/ANtTj1o.jpg)
 
