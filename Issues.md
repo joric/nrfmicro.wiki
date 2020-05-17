@@ -33,9 +33,9 @@ Note that P-FET needs active pin high to disable EXT_VCC (opposite to N-FET and 
 
 ### Unregulated output in 1.2 pre-release
 
-* Mind that LDO can't boost voltage up, only push it down. So you can't get 5V from a 3.6 Li-Po battery without a step-up or boost converter. Those things usually include a coil inductor that's way too large for the Pro Micro-sized board and not very energy efficient.
-
 * Some keyboards (e.g. HHKB Pro 2, see [hhkb_ble](https://github.com/joric/qmk/wiki/hhkb_ble)) could demand regulated 3.3V from the 3.3V Pro Micro for the peripherals to work reliably. That would need an LDO voltage regulator on the board (see [devel-1.3](https://github.com/joric/nrfmicro/tree/devel-1.3) branch in progress). The advantage of LDO is that there's EN pin so you could get rid of the P-MOSFET, the disadvantage is it doesn't work in reverse, needs another diode.
+
+* Mind that LDO can't boost voltage up, only push it down. So you can't get 5V from a 3.6 Li-Po battery without a step-up or boost converter. Those things usually include a coil inductor that's way too large for the Pro Micro-sized board and not very energy efficient.
 
 ## 1.1 issues
 
