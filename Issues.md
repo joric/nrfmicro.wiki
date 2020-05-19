@@ -1,3 +1,9 @@
+## 1.3 issues
+
+This is very experimental, it doesn't work.
+
+* No battery divider, can't track charging progress with VDDH only.
+
 ## 1.2 Pre-Release issues
 
 This section is about nRFMicro 1.2 Pre-Release (PCBs are already in production).
