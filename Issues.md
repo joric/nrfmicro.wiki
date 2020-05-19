@@ -10,6 +10,12 @@ This board uses high voltage mode to power Nordic MCU via VDDH pin (internal vol
 
 ![](https://i.imgur.com/ANtTj1o.jpg)
 
+### Unregulated output
+
+* Some keyboards (e.g. HHKB Pro 2, see [hhkb_ble](https://github.com/joric/qmk/wiki/hhkb_ble)) could demand regulated 3.3V from the 3.3V Pro Micro for the peripherals to work reliably. That would need an LDO voltage regulator on the board (see [devel-1.3](https://github.com/joric/nrfmicro/tree/devel-1.3) branch in progress). The advantage of LDO is that there's EN pin so you could get rid of the P-MOSFET, the disadvantage is it doesn't work in reverse, needs another diode.
+
+* Mind that LDO can't boost voltage up, it only pushes voltage down. So you can't get 5V from a 3.6 Li-Po battery without a step-up or boost converter. Those things usually include a coil inductor that's way too large for the Pro Micro-sized board and not very energy efficient.
+
 ### Charging IC substitutes
 
 Charger needs to be briefly switched off to read and display the Li-Po's actual value while charging.
@@ -30,12 +36,6 @@ I'm using body diode of the P-MOSFET to power the keyboard from TRRS. Voltage dr
 [![](https://i.imgur.com/XKAoMSX.png)](http://tinyurl.com/y8qwgr9a)
 
 Note that P-FET needs active pin high to disable EXT_VCC (opposite to N-FET and EXT_GND). MCU retains GPIO states in off mode, so it should be fine. Will also try internal pull-up/pull-down modes.
-
-### Unregulated output in 1.2 pre-release
-
-* Some keyboards (e.g. HHKB Pro 2, see [hhkb_ble](https://github.com/joric/qmk/wiki/hhkb_ble)) could demand regulated 3.3V from the 3.3V Pro Micro for the peripherals to work reliably. That would need an LDO voltage regulator on the board (see [devel-1.3](https://github.com/joric/nrfmicro/tree/devel-1.3) branch in progress). The advantage of LDO is that there's EN pin so you could get rid of the P-MOSFET, the disadvantage is it doesn't work in reverse, needs another diode.
-
-* Mind that LDO can't boost voltage up, it only pushes voltage down. So you can't get 5V from a 3.6 Li-Po battery without a step-up or boost converter. Those things usually include a coil inductor that's way too large for the Pro Micro-sized board and not very energy efficient.
 
 ## 1.1 issues
 
