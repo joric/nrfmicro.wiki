@@ -1,9 +1,3 @@
-## 1.3 issues
-
-This is very experimental, it doesn't work.
-
-* No battery divider, can't track charging progress with VDDH only.
-
 ## 1.2 Pre-Release issues
 
 This section is about nRFMicro 1.2 Pre-Release (PCBs are already in production).
@@ -18,7 +12,7 @@ This board uses high voltage mode to power Nordic MCU via VDDH pin (internal vol
 
 ### Unregulated output
 
-* Some keyboards (e.g. HHKB Pro 2, see [hhkb_ble](https://github.com/joric/qmk/wiki/hhkb_ble)) could demand regulated 3.3V from the 3.3V Pro Micro for the peripherals to work reliably. That would need an LDO voltage regulator on the board (see [devel-1.3](https://github.com/joric/nrfmicro/tree/devel-1.3) branch in progress). The advantage of LDO is that there's EN pin so you could get rid of the P-MOSFET, the disadvantage is LDO doesn't work in reverse, needs another diode.
+* Some keyboards (e.g. HHKB Pro 2, see [hhkb_ble](https://github.com/joric/qmk/wiki/hhkb_ble)) could demand regulated 3.3V from the 3.3V Pro Micro for the peripherals to work reliably. That would need an LDO voltage regulator on the board. The advantage of LDO is that there's EN pin so you could get rid of the P-MOSFET, the disadvantage is LDO doesn't work in reverse, needs another diode.
 
 * Mind that LDO can't boost voltage up, it only pushes voltage down. So you can't get 5V from a 3.6 Li-Po battery without a step-up or boost converter. Those things usually include a coil inductor that's way too large for the Pro Micro-sized board and not very energy efficient.
 
