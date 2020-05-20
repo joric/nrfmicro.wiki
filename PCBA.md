@@ -6,7 +6,7 @@ There's a working board that's currently in IC stage, see Nice!nano in the [[Alt
 
 ## JLCPCB
 
-**JLCPCB won't work for this board, their working inventory is tiny and cannot be extended.**
+**JLCPCB PCBA won't work for this board, their working inventory is tiny and cannot be extended.**
 
 JLCPCB PCBA is yet limited to single side, green mask PCBs only, and minimum size is 20x20mm. Very limited quantity of very basic components that you can't extend. Generally totally useless for anything. Does not have and does not solder QFN Bluetooth MCUs or ANY USB connectors AT ALL.
 
