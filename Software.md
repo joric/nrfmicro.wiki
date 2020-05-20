@@ -1,4 +1,4 @@
-The nRF5x-compatible QMK fork is maintaned by [sekigon-gonnoc](https://github.com/sekigon-gonnoc). My copy is always a little bit outdated, so please base all your keyboards off his repository. Note that it will never be officially merged into the upstream, because QMK apparently сonflicts with the Nordic licensing terms.
+The nRF5x-compatible QMK fork is maintaned by [sekigon-gonnoc](https://github.com/sekigon-gonnoc). My copy is always a little bit outdated, so please base all your keyboards off his repository. You will also need my [custom_board.h](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/board/custom_board.h) for the nRFMicro pin definitions (currently 1.1). Note that it will never be officially merged into the upstream, because QMK apparently сonflicts with the Nordic licensing terms.
 
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52 (original fork by sekigon)
 * https://github.com/joric/qmk/tree/nrf52-jorne (my copy, working EEPROM and RGB sync)
@@ -6,10 +6,6 @@ The nRF5x-compatible QMK fork is maintaned by [sekigon-gonnoc](https://github.co
 * https://github.com/chie4hao/qmk_firmware_nrf52840 (different nrf5x fork by chie4hao)
 
 Articles about keyboards (e.g. [jorne_ble](https://github.com/joric/qmk/wiki/jorne_ble)) moved to QMK wiki: https://github.com/joric/qmk/wiki
-
-You will need my custom_board.h for the nRFMicro pin definitions (currently 1.1):
-
-* [custom_board.h](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/board/custom_board.h)
 
 ## Bootloader
 
