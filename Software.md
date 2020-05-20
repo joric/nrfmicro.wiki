@@ -7,6 +7,10 @@ The nRF5x-compatible QMK fork is maintaned by [sekigon-gonnoc](https://github.co
 
 Articles about keyboards (e.g. [jorne_ble](https://github.com/joric/qmk/wiki/jorne_ble)) moved to QMK wiki: https://github.com/joric/qmk/wiki
 
+You will need my custom_board.h for the nRFMicro pin definitions (currently 1.1):
+
+* [custom_board.h](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/board/custom_board.h)
+
 ## Bootloader
 
 If you got your nRFMicro with a preinstalled bootloader you can skip to [Keyboard firmware](#keyboard-firmware).
