@@ -32,7 +32,7 @@ As to date there was only 689 Basic components in the JLCPCB library.
 
 ### JLCPCB setup
 
-(Ought to be impossible, they don't have parts in stock and not sourcing external parts.)
+(Example setup, just for laughs.)
 
 * Green mask only (yuck), min size 20x20, Pro Micro is 33x18, had to add pieces on the sides
 * They need "tooling holes" (managed to locate them outside of the board extended up to 20x20)
