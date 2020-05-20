@@ -95,7 +95,7 @@ X2|[C99009](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Seiko-Epson-F
 
 ### External antenna
 
-Will try adding [U.FL-R-SMT-1(10)](https://lcsc.com/product-detail/RF-Connectors-Coaxial-Connectors_HRS-Hirose_U-FL-R-SMT-1-10_HRS-Hirose-HRS-U-FL-R-SMT-1-10_C88373.html) connector on board. Mind that it needs proper wiring, see:
+Will try adding [U.FL-R-SMT-1(10)](https://lcsc.com/product-detail/RF-Connectors-Coaxial-Connectors_HRS-Hirose_U-FL-R-SMT-1-10_HRS-Hirose-HRS-U-FL-R-SMT-1-10_C88373.html) SMT antenna connector on board. Mind that it needs proper wiring, see:
 
 * https://devzone.nordicsemi.com/f/nordic-q-a/38157/external-sma-antenna-on-nrf52840-dk
 
