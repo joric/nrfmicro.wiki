@@ -16,7 +16,7 @@ This board uses high voltage mode to power Nordic MCU via VDDH pin (internal vol
 
 * Mind that LDO can't boost voltage up, it only pushes voltage down. So you can't get 5V from a 3.6 Li-Po battery without a step-up or boost converter. Those things usually include a coil inductor that's way too large for the Pro Micro-sized board and not very energy efficient.
 
-### Charging IC substitutes
+### Charger
 
 Charger needs to be briefly switched off to read and display the Li-Po's actual value while charging.
 
