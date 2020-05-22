@@ -4,66 +4,6 @@ Currently in the [PCBA](https://github.com/joric/nrfmicro/tree/PCBA) branch (in 
 
 There's a working board that's currently in IC stage, see Nice!nano in the [[Alternatives]] article.
 
-## RF Antennas
-
-Tracks for all the PCB antennas (and even chip antennas) should be carefully calculated and checked before putting in production. RF block usually includes 0 ohms resistor for fine tuning, the 50 ohms impedance track and a single capacitor before exiting the shielded area. The whole GND plane area should be really well connected with vias (fill GND planes really well and more GND vias, especially under the MCU). PCB track impedance calculators:
-
-* AppCad: http://www.hp.woodshot.com (see "Coplanar Waveguide" for the 50 ohms track)
-* Saturn PCB design: https://saturnpcb.com/pcb_toolkit (see "Conductor Impedance", not used)
-
-RF part (from the Nordic USB dongle schematic):
-
-![](https://i.imgur.com/zW5jFSZ.jpg)
-
-PCB (from the Nordic USB dongle schematic):
-
-![](https://i.imgur.com/r1RH1gQ.jpg)
-
-You can download PDFs and Altium design files here:
-
-* https://www.nordicsemi.com/Software-and-tools/Development-Kits/nRF52840-Dongle/Download
-
-(You can use [altium2kicad](https://github.com/thesourcerer8/altium2kicad) for conversion)
-
-Impedance track example (from Nordic Dongle):
-
-![](https://i.imgur.com/UHU6Qmm.jpg)
-
-* https://www.nordicsemi.com/Software-and-tools/Development-Kits/nRF52840-Dongle/Download
-
-SMA socket placement example (from the Nordic DC):
-
-![](https://i.imgur.com/we8FpCS.jpg)
-
-Current PCBA pictures (from the [PCBA](https://github.com/joric/nrfmicro/tree/PCBA) branch):
-
-front | back
----|---
-![](https://github.com/joric/nrfmicro/raw/PCBA/hardware/plot/nrfmicro-Front.png)|![](https://github.com/joric/nrfmicro/raw/PCBA/hardware/plot/nrfmicro-Back.png)
-
-## BOM file example
-
-Bill of materials, see "File" - "Fabrication Outputs" - "BOM file..." in Pcbnew (Kicad).
-
-```
-Comment,Designator,Footprint
-"12pF","C1,C2","0201_C"
-"0.8pF","C3","0201_C"
-"0.5pF","C4","0201_C"
-```
-
-## CPL file example
-
-Coordinates, "File" - "Fabrication Outputs" - "Footprint position (pos) file..." in Pcbnew (Kicad).
-
-```
-Designator,MidX,MidY,Layer,Rotation
-C1,30.212,-44.708,top,180
-C2,30.4,-40.644,top,0
-C3,25.955,-42.676,top,0
-C4,25.955,-44.962,top,180
-```
-
 ## JLCPCB
 
 **JLCPCB PCBA won't work for this board, their working inventory is tiny and cannot be extended.**
@@ -153,6 +93,66 @@ X2|[C99009](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Seiko-Epson-F
 Will try adding [U.FL-R-SMT-1(10)](https://lcsc.com/product-detail/RF-Connectors-Coaxial-Connectors_HRS-Hirose_U-FL-R-SMT-1-10_HRS-Hirose-HRS-U-FL-R-SMT-1-10_C88373.html) SMT antenna connector on board. It needs proper wiring, see:
 
 * https://devzone.nordicsemi.com/f/nordic-q-a/38157/external-sma-antenna-on-nrf52840-dk
+
+## RF Antennas
+
+Tracks for all the PCB antennas (and even chip antennas) should be carefully calculated and checked before putting in production. RF block usually includes 0 ohms resistor for fine tuning, the 50 ohms impedance track and a single capacitor before exiting the shielded area. The whole GND plane area should be really well connected with vias (fill GND planes really well and more GND vias, especially under the MCU). PCB track impedance calculators:
+
+* AppCad: http://www.hp.woodshot.com (see "Coplanar Waveguide" for the 50 ohms track)
+* Saturn PCB design: https://saturnpcb.com/pcb_toolkit (see "Conductor Impedance", not used)
+
+RF part (from the Nordic USB dongle schematic):
+
+![](https://i.imgur.com/zW5jFSZ.jpg)
+
+PCB (from the Nordic USB dongle schematic):
+
+![](https://i.imgur.com/r1RH1gQ.jpg)
+
+You can download PDFs and Altium design files here:
+
+* https://www.nordicsemi.com/Software-and-tools/Development-Kits/nRF52840-Dongle/Download
+
+(You can use [altium2kicad](https://github.com/thesourcerer8/altium2kicad) for conversion)
+
+Impedance track example (from Nordic Dongle):
+
+![](https://i.imgur.com/UHU6Qmm.jpg)
+
+* https://www.nordicsemi.com/Software-and-tools/Development-Kits/nRF52840-Dongle/Download
+
+SMA socket placement example (from the Nordic DC):
+
+![](https://i.imgur.com/we8FpCS.jpg)
+
+Current PCBA pictures (from the [PCBA](https://github.com/joric/nrfmicro/tree/PCBA) branch):
+
+front | back
+---|---
+![](https://github.com/joric/nrfmicro/raw/PCBA/hardware/plot/nrfmicro-Front.png)|![](https://github.com/joric/nrfmicro/raw/PCBA/hardware/plot/nrfmicro-Back.png)
+
+## BOM file example
+
+Bill of materials, see "File" - "Fabrication Outputs" - "BOM file..." in Pcbnew (Kicad).
+
+```
+Comment,Designator,Footprint
+"12pF","C1,C2","0201_C"
+"0.8pF","C3","0201_C"
+"0.5pF","C4","0201_C"
+```
+
+## CPL file example
+
+Coordinates, "File" - "Fabrication Outputs" - "Footprint position (pos) file..." in Pcbnew (Kicad).
+
+```
+Designator,MidX,MidY,Layer,Rotation
+C1,30.212,-44.708,top,180
+C2,30.4,-40.644,top,0
+C3,25.955,-42.676,top,0
+C4,25.955,-44.962,top,180
+```
 
 ## References
 
