@@ -103,15 +103,17 @@ You can download PDFs and Altium design files here (use [altium2kicad](https://g
 
 * https://www.nordicsemi.com/Software-and-tools/Development-Kits/nRF52840-Dongle/Download
 
+Those antennas usually want a keepout area on both sides of the PCB and on the sides too but we can't just provide that for the Pro Micro footprint.
+
+See https://devzone.nordicsemi.com/f/nordic-q-a/38418/nrf52840-dongle-antenna-characteristics:
+
+![](https://devzone.nordicsemi.com/resized-image/__size/570x640/__key/communityserver-discussions-components-files/4/Radiation.png)
+
 Impedance track and antenna example (from the Nordic Dongle altium files):
 
 ![](https://i.imgur.com/UHU6Qmm.jpg)
 
 * https://www.nordicsemi.com/Software-and-tools/Development-Kits/nRF52840-Dongle/Download
-
-From https://devzone.nordicsemi.com/f/nordic-q-a/38418/nrf52840-dongle-antenna-characteristics:
-
-![](https://devzone.nordicsemi.com/resized-image/__size/570x640/__key/communityserver-discussions-components-files/4/Radiation.png)
 
 SMA socket placement example (from the Nordic DC):
 
