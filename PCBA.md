@@ -11,9 +11,13 @@ Tracks for all the PCB antennas (and even chip antennas) should be carefully cal
 * AppCad: http://www.hp.woodshot.com (see "Coplanar Waveguide" for the 50 ohms track)
 * Saturn PCB design: https://saturnpcb.com/pcb_toolkit (see "Conductor Impedance", not used)
 
-SMA socket example (from Nordic DC):
+SMA socket placement example (from the Nordic DC):
 
 ![](https://i.imgur.com/we8FpCS.jpg)
+
+Altium hardware files: [nRF52840 Development Kit - Hardware files 2_0_1.zip](https://www.nordicsemi.com/-/media/Software-and-other-downloads/Dev-Kits/nRF52840-DK/nRF52840-Development-Kit---Hardware-files-2_0_1.zip)
+
+(You can use [altium2kicad](https://github.com/thesourcerer8/altium2kicad) for conversion)
 
 Impedance track example (from Nordic Dongle):
 
