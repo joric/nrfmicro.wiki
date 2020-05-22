@@ -103,11 +103,9 @@ PCB (from the Nordic USB dongle schematic):
 
 ![](https://i.imgur.com/r1RH1gQ.jpg)
 
-You can download PDFs and Altium design files here:
+You can download PDFs and Altium design files here (use [altium2kicad](https://github.com/thesourcerer8/altium2kicad) for conversion):
 
 * https://www.nordicsemi.com/Software-and-tools/Development-Kits/nRF52840-Dongle/Download
-
-(You can use [altium2kicad](https://github.com/thesourcerer8/altium2kicad) for conversion)
 
 Impedance track example (from Nordic Dongle):
 
