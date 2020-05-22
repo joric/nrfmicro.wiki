@@ -84,7 +84,9 @@ X2|[C99009](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Seiko-Epson-F
 
 ## RF Antennas
 
-Tracks for all the PCB antennas (and even chip antennas) should be carefully calculated and checked before putting in production. RF block usually includes 0 ohms resistor for fine tuning, the 50 ohms impedance track and a single capacitor before exiting the shielded area. The whole GND plane area should be really well connected with vias (fill GND planes really well and more GND vias, especially under the MCU). PCB track impedance calculators:
+Tracks for all the PCB antennas (and even chip antennas) should be carefully calculated and checked before putting in production. Chip antennas are not better (they are usually worse) than PCB antennas and need the same clearance requirements.
+
+RF block usually includes 0 ohms resistor for fine tuning, the 50 ohms impedance track and a single capacitor before exiting the shielded area. The whole GND plane area should be really well connected with vias (fill GND planes really well and more GND vias, especially under the MCU). PCB track impedance calculators:
 
 * AppCad: http://www.hp.woodshot.com (see "Coplanar Waveguide" for the 50 ohms track)
 * Saturn PCB design: https://saturnpcb.com/pcb_toolkit (see "Conductor Impedance", not used)
