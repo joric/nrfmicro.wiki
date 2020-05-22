@@ -26,8 +26,6 @@ Maybe you can find replaceable parts in library, if there is no replaceable part
 
 As to date there was only 689 Basic components in the JLCPCB library.
 
-**NO USB connectors, no nRF52840 ICs, not even in the extended catalog.**
-
 ### JLCPCB setup
 
 (Example setup, just for laughs.)
