@@ -6,7 +6,7 @@ There's a working board that's currently in IC stage, see Nice!nano in the [[Alt
 
 ## RF Antennas
 
-All PCB antennas and even chip antennas should be carefully calculated and checked before putting in production. RF block track usually includes 0 ohms resistor for fine tuning if something goes wrong, the 50 ohms impedance track and a capacitor to the ground right before exiting the shielded area. The whole GND plane area should be really well connected with vias (fill GND planes really well and more GND vias, especially under the MCU). Impedance calculators:
+All PCB antennas and even chip antennas should be carefully calculated and checked before putting in production. RF block track usually includes 0 ohms resistor for fine tuning, the 50 ohms impedance track and a single capacitor before exiting the shielded area. The whole GND plane area should be really well connected with vias (fill GND planes really well and more GND vias, especially under the MCU). Impedance calculators:
 
 * AppCad: http://www.hp.woodshot.com (see "Coplanar Waveguide" for the 50 ohms track)
 * Saturn PCB design: https://saturnpcb.com/pcb_toolkit (see "Conductor Impedance", not used)
