@@ -13,7 +13,6 @@ JLCPCB PCBA is yet limited to single side, green mask PCBs only, and minimum siz
 * https://jlcpcb.com/smt-assembly (JLCPCB SMT Assembly)
 * https://youtu.be/GpR87cdEdZc (video about an example JLCPCB PCBA setup)
 * https://jlcpcb.com/parts (JLCPCB parts catalog, different from LCSC)
-* https://jlcpcb.com/parts - JLCPCB inventory (cannot be topped up from anouther source)
 * https://lcsc.com - LCSC inventory (thousands of parts, but unavailable for JLCPCB SMT)
 
 **As for now JLCPCB doesn't have nRF52840 and (any) USB connectors in their working inventory.**
@@ -23,7 +22,7 @@ Response from JLC about missing parts:
 _For the components that not in JLCPCB library, I am sorry that we don't support to assemble them.
 Maybe you can find replaceable parts in library, if there is no replaceable parts, eithter, then you only can make SMT order without the parts._
 
-As to date there was only 689 Basic components in the JLCPCB library.
+As to date there was only 689 Basic components in the [JLCPCB library](https://jlcpcb.com/parts).
 
 ### JLCPCB setup
 
