@@ -111,6 +111,10 @@ SMA socket placement example (from the Nordic DC):
 
 ![](https://i.imgur.com/we8FpCS.jpg)
 
+As you can see, DK uses a monopole antenna instead of the meander one, more info:
+
+* https://infocenter.nordicsemi.com/pdf/nwp_008.pdf
+
 ### External antenna
 
 Will try adding [U.FL-R-SMT-1(10)](https://lcsc.com/product-detail/RF-Connectors-Coaxial-Connectors_HRS-Hirose_U-FL-R-SMT-1-10_HRS-Hirose-HRS-U-FL-R-SMT-1-10_C88373.html) SMT antenna connector on board. It needs proper wiring, see:
