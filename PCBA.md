@@ -95,7 +95,7 @@ Tracks for all the PCB antennas (and even chip antennas) should be carefully cal
 * AppCad: http://www.hp.woodshot.com (see "Coplanar Waveguide" for the 50 ohms track)
 * Saturn PCB design: https://saturnpcb.com/pcb_toolkit (see "Conductor Impedance", not used)
 
-RF part (from the Nordic USB dongle schematic):
+RF part (from the Nordic USB dongle schematic, N.C. means Not Connected, this part is not used):
 
 ![](https://i.imgur.com/zW5jFSZ.jpg)
 
