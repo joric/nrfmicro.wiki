@@ -13,7 +13,6 @@ JLCPCB PCBA is yet limited to single side, green mask PCBs only, and minimum siz
 * https://jlcpcb.com/smt-assembly (JLCPCB SMT Assembly)
 * https://youtu.be/GpR87cdEdZc (video about an example JLCPCB PCBA setup)
 * https://jlcpcb.com/parts (JLCPCB parts catalog, different from LCSC)
-
 * https://jlcpcb.com/parts - JLCPCB inventory (cannot be topped up from anouther source)
 * https://lcsc.com - LCSC inventory (thousands of parts, but unavailable for JLCPCB SMT)
 
