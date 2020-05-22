@@ -1,4 +1,4 @@
-## 1.2 Pre-Release issues
+## Version 1.2 Pre-Release issues
 
 This section is about nRFMicro 1.2 Pre-Release (PCBs are already in production).
 
@@ -37,7 +37,7 @@ I'm using body diode of the P-MOSFET to power the keyboard from TRRS. Voltage dr
 
 Note that P-FET needs active pin high to disable EXT_VCC (opposite to N-FET and EXT_GND). MCU retains GPIO states in off mode, so it should be fine. Will also try internal pull-up/pull-down modes.
 
-## 1.1 issues
+## Version 1.1 issues
 
 ### TRRS cable messes up the Switch pin on nRFMicro 1.1
 
