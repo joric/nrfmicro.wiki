@@ -109,7 +109,7 @@ Impedance track and antenna example (from the Nordic Dongle altium files):
 
 * https://www.nordicsemi.com/Software-and-tools/Development-Kits/nRF52840-Dongle/Download
 
-See https://devzone.nordicsemi.com/f/nordic-q-a/38418/nrf52840-dongle-antenna-characteristics):
+From https://devzone.nordicsemi.com/f/nordic-q-a/38418/nrf52840-dongle-antenna-characteristics:
 
 ![](https://devzone.nordicsemi.com/resized-image/__size/570x640/__key/communityserver-discussions-components-files/4/Radiation.png)
 
