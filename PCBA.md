@@ -84,7 +84,7 @@ X2|[C99009](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Seiko-Epson-F
 
 ## RF Antennas
 
-Tracks for all the PCB antennas (and even chip antennas) should be carefully calculated and checked before putting in production. Chip antennas are not better (they are usually worse) than PCB antennas and need the same clearance requirements.
+Tracks for all the PCB antennas (and even chip antennas) should be carefully calculated and checked before putting in production. Chip antennas are not better (they are usually worse) than PCB antennas and need the same strict clearance requirements.
 
 RF block usually includes 0 ohms resistor for fine tuning, the 50 ohms impedance track and a single capacitor before exiting the shielded area. The whole GND plane area should be really well connected with vias (fill GND planes really well and more GND vias, especially under the MCU). PCB track impedance calculators:
 
@@ -108,6 +108,10 @@ Impedance track and antenna example (from the Nordic Dongle altium files):
 ![](https://i.imgur.com/UHU6Qmm.jpg)
 
 * https://www.nordicsemi.com/Software-and-tools/Development-Kits/nRF52840-Dongle/Download
+
+See https://devzone.nordicsemi.com/f/nordic-q-a/38418/nrf52840-dongle-antenna-characteristics):
+
+![](https://devzone.nordicsemi.com/resized-image/__size/570x640/__key/communityserver-discussions-components-files/4/Radiation.png)
 
 SMA socket placement example (from the Nordic DC):
 
