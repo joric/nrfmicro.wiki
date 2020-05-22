@@ -6,7 +6,7 @@ This section is about nRFMicro 1.2 Pre-Release (PCBs are already in production).
 
 ### Schematic
 
-This board uses high voltage mode (it is a Nordic term meaning we're using 5V directly from USB, without an external voltage regulator, there's an internal one in the MCU, usually set to 1.8V). There's no regulator on the board, meaning VCC output is unregulated 3-5V from the battery/USB selector. 
+This board uses high voltage mode (it is a Nordic term meaning we're using 5V directly from USB, without an external voltage regulator, there's an internal one in the MCU, usually set to 1.8V). There's no regulator on the board, meaning VCC output is unregulated 3-5V from the battery/USB selector. I can't use internal regulator because it's only 25 mA.
 
 ![](https://i.imgur.com/ANtTj1o.jpg)
 
