@@ -4,6 +4,50 @@ Currently in the [PCBA](https://github.com/joric/nrfmicro/tree/PCBA) branch (in 
 
 There's a working board that's currently in IC stage, see Nice!nano in the [[Alternatives]] article.
 
+## RF Antennas
+
+All PCB antennas and even chip antennas should be carefully calculated and checked before putting in production. RF block track usually includes 0 ohms resistor for fine tuning if something goes wrong, the 50 ohms impedance track and a capacitor to the ground right before exiting the shielded area. The whole GND plane area should be really well connected with vias (fill GND planes really well and more GND vias, especially under the MCU). Impedance calculators:
+
+* AppCad: http://www.hp.woodshot.com (use "Coplanar Waveguide" to get width and gaps for the 50 ohms track)
+* Saturn PCB design: https://saturnpcb.com/pcb_toolkit (see "Conductor Impedance", haven't really used that).
+
+SMA socket example (from Nordic DC):
+
+![](https://i.imgur.com/we8FpCS.jpg)
+
+Impedance track example (from Nordic Dongle):
+
+![](https://i.imgur.com/UHU6Qmm.jpg)
+
+Current PCBA pictures (from the [PCBA](https://github.com/joric/nrfmicro/tree/PCBA) branch):
+
+front | back
+---|---
+![](https://github.com/joric/nrfmicro/raw/PCBA/hardware/plot/nrfmicro-Front.png)|![](https://github.com/joric/nrfmicro/raw/PCBA/hardware/plot/nrfmicro-Back.png)
+
+## BOM file example
+
+Bill of materials, see "File" - "Fabrication Outputs" - "BOM file..." in Pcbnew (Kicad).
+
+```
+Comment,Designator,Footprint
+"12pF","C1,C2","0201_C"
+"0.8pF","C3","0201_C"
+"0.5pF","C4","0201_C"
+```
+
+## CPL file example
+
+Coordinates, "File" - "Fabrication Outputs" - "Footprint position (pos) file..." in Pcbnew (Kicad).
+
+```
+Designator,MidX,MidY,Layer,Rotation
+C1,30.212,-44.708,top,180
+C2,30.4,-40.644,top,0
+C3,25.955,-42.676,top,0
+C4,25.955,-44.962,top,180
+```
+
 ## JLCPCB
 
 **JLCPCB PCBA won't work for this board, their working inventory is tiny and cannot be extended.**
