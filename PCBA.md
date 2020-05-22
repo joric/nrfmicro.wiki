@@ -107,7 +107,7 @@ You can download PDFs and Altium design files here (use [altium2kicad](https://g
 
 * https://www.nordicsemi.com/Software-and-tools/Development-Kits/nRF52840-Dongle/Download
 
-Impedance track example (from Nordic Dongle):
+Impedance track and antenna example (from the Nordic Dongle altium files):
 
 ![](https://i.imgur.com/UHU6Qmm.jpg)
 
