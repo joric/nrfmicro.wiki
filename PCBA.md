@@ -104,6 +104,7 @@ You can download PDFs and Altium design files here (use [altium2kicad](https://g
 * https://www.nordicsemi.com/Software-and-tools/Development-Kits/nRF52840-Dongle/Download
 
 Those antennas usually want unobstructed sides but we can't just provide that for the Pro Micro footprint.
+Pro Micro headers sure mess it up. Luckily the antenna is omnidirectional.
 
 See https://devzone.nordicsemi.com/f/nordic-q-a/38418/nrf52840-dongle-antenna-characteristics:
 
