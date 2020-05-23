@@ -91,7 +91,7 @@ RF circuit usually includes 0 ohms resistor for fine tuning, the 50 ohms impedan
 * AppCad: http://www.hp.woodshot.com (see "Coplanar Waveguide" for the 50 ohms track)
 * Saturn PCB design: https://saturnpcb.com/pcb_toolkit (see "Conductor Impedance", not used)
 
-RF part (from the Nordic USB dongle schematic, N.C. means Not Connected, this part is not used):
+See Nordic USB dongle schematic (N.C. means Not Connected, this capacitor is optional):
 
 ![](https://i.imgur.com/zW5jFSZ.jpg)
 
