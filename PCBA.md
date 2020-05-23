@@ -4,7 +4,7 @@ Currently in the [PCBA](https://github.com/joric/nrfmicro/tree/PCBA) branch (in 
 
 There's a working board that's currently in IC stage, see Nice!nano in the [[Alternatives]] article.
 
-## PCBA Manufacturers
+## Manufacturers
 
 ### JLCPCB
 
