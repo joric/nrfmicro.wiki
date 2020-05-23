@@ -142,7 +142,7 @@ front | back
 
 ## Fabrication files
 
-You will also need bill of materials (BOM) file and a component placement file (CPL):
+With gerbers you also need bill of materials (BOM) file and a component placement file (CPL):
 
 ### BOM file example
 
