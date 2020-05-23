@@ -109,6 +109,14 @@ C3,25.955,-42.676,top,0
 C4,25.955,-44.962,top,180
 ```
 
+### Pictures
+
+Current PCBA pictures (from the [PCBA](https://github.com/joric/nrfmicro/tree/PCBA) branch):
+
+front | back
+---|---
+![](https://github.com/joric/nrfmicro/raw/PCBA/hardware/plot/nrfmicro-Front.png)|![](https://github.com/joric/nrfmicro/raw/PCBA/hardware/plot/nrfmicro-Back.png)
+
 ## RF Antennas
 
 Tracks on the PCB for the PCB antennas (and even chip antennas) should be carefully calculated and checked before putting in production. Ceramic antennas (chip antennas) designed for small modules are usually worse than PCB antennas and need strict clearance requirements as well.
@@ -158,14 +166,6 @@ They are usually way too large for the Pro Micro footprint.
 Will try adding [U.FL-R-SMT-1(10)](https://lcsc.com/product-detail/RF-Connectors-Coaxial-Connectors_HRS-Hirose_U-FL-R-SMT-1-10_HRS-Hirose-HRS-U-FL-R-SMT-1-10_C88373.html) SMT antenna connector on board. It needs proper wiring, see:
 
 * https://devzone.nordicsemi.com/f/nordic-q-a/38157/external-sma-antenna-on-nrf52840-dk
-
-### Pictures
-
-Current PCBA pictures (from the [PCBA](https://github.com/joric/nrfmicro/tree/PCBA) branch):
-
-front | back
----|---
-![](https://github.com/joric/nrfmicro/raw/PCBA/hardware/plot/nrfmicro-Front.png)|![](https://github.com/joric/nrfmicro/raw/PCBA/hardware/plot/nrfmicro-Back.png)
 
 ## References
 
