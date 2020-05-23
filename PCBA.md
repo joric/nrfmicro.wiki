@@ -140,7 +140,11 @@ front | back
 ---|---
 ![](https://github.com/joric/nrfmicro/raw/PCBA/hardware/plot/nrfmicro-Front.png)|![](https://github.com/joric/nrfmicro/raw/PCBA/hardware/plot/nrfmicro-Back.png)
 
-## BOM file example
+## Fabrication files
+
+You will also need bill of materials (BOM) file and a component placement file (CPL):
+
+### BOM file example
 
 Bill of materials, see "File" - "Fabrication Outputs" - "BOM file..." in Pcbnew (Kicad).
 
@@ -151,7 +155,7 @@ Comment,Designator,Footprint
 "0.5pF","C4","0201_C"
 ```
 
-## CPL file example
+### CPL file example
 
 Coordinates, "File" - "Fabrication Outputs" - "Footprint position (pos) file..." in Pcbnew (Kicad).
 
