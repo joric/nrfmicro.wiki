@@ -4,7 +4,9 @@ Currently in the [PCBA](https://github.com/joric/nrfmicro/tree/PCBA) branch (in 
 
 There's a working board that's currently in IC stage, see Nice!nano in the [[Alternatives]] article.
 
-## JLCPCB
+## PCBA manufacturers
+
+### JLCPCB
 
 **JLCPCB only does surface mount parts within a [tiny subset](https://jlcpcb.com/parts) of [LCSC](https://lcsc.com) (only common and in-demand parts), they manage to hold fast turnaround and dirt cheap price by limiting the parts subset, but it's mostly for prototypes (not production) and you're expected to solder on missing parts. Benefit is dirt cheap assembly if you optimize for it but you'd have to solder USB connectors yourself.**
 
@@ -24,7 +26,7 @@ Maybe you can find replaceable parts in library, if there is no replaceable part
 
 As to date there was only 689 Basic components in the [JLCPCB library](https://jlcpcb.com/parts).
 
-### JLCPCB setup
+#### JLCPCB setup
 
 (Example setup, just for laughs.)
 
@@ -45,13 +47,13 @@ Screenshot (pricing is for 5 assembled boards total, no shipping included):
 
 ![](https://i.imgur.com/lkJr1Gl.jpg)
 
-## PCBWay
+### PCBWay
 
 * https://www.pcbway.com/pcb-assembly.html
 
 Sourcing from LCSC and assembly in small batches would cost about $23 per board at 5 pcs. Assembly cost scales really well from there: PCBs and assembly cost $4 at 100 pcs, $2.3 at 200 pcs, $1.13 at 1000pcs. The most expensive part is parts cost, something like $8-$10 including nRF52840.
 
-## Elecrow
+### Elecrow
 
 * https://github.com/ai03-2725/Unified-Daughterboard (Elecrow example setup)
 
