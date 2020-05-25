@@ -161,13 +161,7 @@ As you can see, DK uses a straight antenna instead of the meander one, more info
 
 * https://infocenter.nordicsemi.com/pdf/nwp_008.pdf
 
-They are usually way too large for the Pro Micro footprint.
-
-### External antenna
-
-Will try adding [U.FL-R-SMT-1(10)](https://lcsc.com/product-detail/RF-Connectors-Coaxial-Connectors_HRS-Hirose_U-FL-R-SMT-1-10_HRS-Hirose-HRS-U-FL-R-SMT-1-10_C88373.html) SMT antenna connector on board. It needs proper wiring, see:
-
-* https://devzone.nordicsemi.com/f/nordic-q-a/38157/external-sma-antenna-on-nrf52840-dk
+Note the SMA connector (MM8130-2600) has a built in switch that disconnects the PCB antenna when the external antenna is plugged in.
 
 ## References
 
