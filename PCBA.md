@@ -97,6 +97,7 @@ Comment,Designator,Footprint
 "12pF","C1,C2","0201_C"
 "0.8pF","C3","0201_C"
 "0.5pF","C4","0201_C"
+...
 ```
 
 ### CPL file example
@@ -108,7 +109,7 @@ Designator,MidX,MidY,Layer,Rotation
 C1,30.212,-44.708,top,180
 C2,30.4,-40.644,top,0
 C3,25.955,-42.676,top,0
-C4,25.955,-44.962,top,180
+...
 ```
 
 ### Pictures
