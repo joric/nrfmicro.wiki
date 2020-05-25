@@ -1,6 +1,6 @@
 PCBA (Printed Circuit Board Assembly), or SMT (Surface Mount Technology) assembly is required for mass production. The goal is to get a Pro Micro-sized, cheap, single-sided low profile nRF52840 board with Li-Po charger and USB-C. PCBA can be done by either Elecrow, PCBWay or JLCPCB (recently started selling PCBA).
 
-Currently in the [PCBA](https://github.com/joric/nrfmicro/tree/PCBA) branch (in progress, doesn't work yet).
+Currently in the [pcba](https://github.com/joric/nrfmicro/tree/pcba) branch (in progress, doesn't work yet).
 
 There's a working board that's currently in IC stage, see Nice!nano in the [[Alternatives]] article.
 
@@ -61,9 +61,9 @@ Not checked, it could be $100 at small batches but it scales maybe down to $15 (
 
 ## Schematic
 
-Schematic (see [PCBA](https://github.com/joric/nrfmicro/tree/PCBA) branch) is mostly taken from the [reference layouts](http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip) (ver 4 with high voltage mode, with the internal voltage regulator). I'm trying to use LCSC components only, so no prebuilt BT modules. PCB antenna is taken from [nRF52840-Dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle) Altium HW files (still considering ceramic antenna).
+Schematic (see [pcba](https://github.com/joric/nrfmicro/tree/pcba) branch) is mostly taken from the [reference layouts](http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip) (ver 4 with high voltage mode, with the internal voltage regulator). I'm trying to use LCSC components only, so no prebuilt BT modules. PCB antenna is taken from [nRF52840-Dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle) Altium HW files (still considering ceramic antenna).
 
-* https://github.com/joric/nrfmicro/tree/PCBA
+* https://github.com/joric/nrfmicro/tree/pcba
 
 ## Components
 
@@ -113,7 +113,7 @@ C4,25.955,-44.962,top,180
 
 ### Pictures
 
-Current PCBA pictures (from the [PCBA](https://github.com/joric/nrfmicro/tree/PCBA) branch):
+Current PCBA pictures (from the [pcba](https://github.com/joric/nrfmicro/tree/pcba) branch):
 
 front | back
 ---|---
