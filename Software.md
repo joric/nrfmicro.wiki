@@ -114,6 +114,10 @@ Couldn't make it work in a windows environment but you could start from here:
 
 The easiest way is to install nRF52 boards from Arduino IDE and add toolchain to the path.
 
+See example firmware and all the hardware keyboard shortcuts here:
+
+* https://github.com/joric/qmk/wiki/jorne_ble
+
 ## Debugging
 
 Every nrf52 keyboard automatically creates two virtual interfaces on a single USB port - USB HID and USB Serial for debugging. Use terminal at 115200 baud to debug. You can debug both Master and Slave using two USB cables and two ports.
