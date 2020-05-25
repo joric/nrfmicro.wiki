@@ -105,6 +105,8 @@ Also make sure that arm-gcc --version is at least 5.4.0 (I'm using WSL on Window
 
 You have to flash Master and Slave firmwares separately, there's no unified firmware for both halves.
 
+See example firmware and all the hardware keyboard shortcuts here: https://github.com/joric/qmk/wiki/jorne_ble
+
 #### Windows and ARM toolchain
 
 Couldn't make it work in a windows environment but you could start from here:
@@ -113,10 +115,6 @@ Couldn't make it work in a windows environment but you could start from here:
 * https://github.com/gnu-mcu-eclipse/windows-build-tools/releases
 
 The easiest way is to install nRF52 boards from Arduino IDE and add toolchain to the path.
-
-See example firmware and all the hardware keyboard shortcuts here:
-
-* https://github.com/joric/qmk/wiki/jorne_ble
 
 ## Debugging
 
