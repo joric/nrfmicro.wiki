@@ -122,7 +122,7 @@ front | back
 
 ## RF Antennas
 
-Tracks on the PCB for the PCB antennas (and even chip antennas) should be carefully calculated and checked before putting in production. Ceramic antennas (chip antennas) are usually smaller, have lower db than PCB antennas and strict clearance requirements.
+Tracks on the PCB for the PCB antennas (and even chip antennas) should be carefully calculated and checked before putting in production. Ceramic antennas (chip antennas) are usually worse - they're smaller, have lower db than PCB antennas and the same strict clearance requirements.
 
 RF circuit usually includes 0 ohms resistor that can be changed later, the 50 ohms impedance track (important!) and a capacitor before exiting the GND plane area (the plane area should be really well connected with vias, add more GND vias, especially under the MCU). Impedance track calculators:
 
