@@ -118,7 +118,7 @@ Current PCBA pictures (from the [pcba](https://github.com/joric/nrfmicro/tree/pc
 
 front | back
 ---|---
-![](https://github.com/joric/nrfmicro/raw/PCBA/hardware/plot/nrfmicro-Front.png)|![](https://github.com/joric/nrfmicro/raw/PCBA/hardware/plot/nrfmicro-Back.png)
+![](https://github.com/joric/nrfmicro/raw/pcba/hardware/plot/nrfmicro-Front.png)|![](https://github.com/joric/nrfmicro/raw/pcba/hardware/plot/nrfmicro-Back.png)
 
 ## RF Antennas
 
