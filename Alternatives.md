@@ -189,13 +189,13 @@ nRF52840-based, 13.7x14.7mm, sells for $8.53 ($6 in bulks)
 * https://www.aliexpress.com/item/32984570877.html ($8.53)
 * https://www.aliexpress.com/item/32982453902.html ($59.27 for 10 pcs)
 
+**Please note that there is NO USB on this SKYLAB SKB501 module, and no USB pins in the pinout albeit it's nRF52840, so I would very much NOT recommend it for anything.**
+
 Mind that anything that's wider than about 14mm won't fit on a Pro Micro footprint. This one ought to be 13.7x17.4mm and it fits just fine, and it's about the cheapest on Aliexpress ($8.53 total) but there's **NO USB**.
 
 ![](https://i.imgur.com/stSzbJL.jpg)
 
 ![](https://i.imgur.com/Z9lMZPe.jpg)
-
-**Please note that there is NO USB on this SKYLAB SKB501 module, and no USB pins in the pinout albeit it's nRF52840, so I would very much NOT recommend it for anything.**
 
 ### NINA-B3
 
