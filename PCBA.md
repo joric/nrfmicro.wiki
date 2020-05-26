@@ -172,7 +172,7 @@ SMA socket placement example (from the Nordic DC):
 
 As you can see, DK uses a straight antenna instead of the meander one, more info:
 
-* https://infocenter.nordicsemi.com/pdf/nwp_008.pdf
+* https://infocenter.nordicsemi.com/pdf/nwp_008.pdf (printed monopole antennas)
 
 Note the SMA connector (MM8130-2600) has a built in switch that disconnects the PCB antenna when the external antenna is plugged in.
 
