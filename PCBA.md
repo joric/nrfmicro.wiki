@@ -71,6 +71,10 @@ Looks like you'd have to go beyond 0.15 tolerance to layout the RF block properl
 
 ![](https://i.imgur.com/Xmz5DN2.png)
 
+*Upd.* it works perfectly if you move side pins just 0.00625 mm apart, looks like a totally artificial retainer:
+
+![](https://i.imgur.com/SzqgTWN.jpg)
+
 ## Components
 
 LCSC components only. Prices are for 10+ units. Most SMDs are 0201, large capacitors are 0402.
