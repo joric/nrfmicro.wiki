@@ -66,7 +66,7 @@ PCB gerbers for version 1.1 are now published on PCBS.io. I tried OSHPark's "Aft
 
 * The 4.7K resistor sets Li-Po charging current (1000/Rprog). Replaced with 10K for 100 mAh batteries (should not exceed mAh value). You can use 5.1K resistor for 200+ mAh batteries.
 
-* Version 1.0 needs bridging 0.26 to analog pin (0.04/AIN2) to read the actual battery voltage (version 1.1 has totally identical footprint and BOM as 1.0, it just adds this bridge).
+* Version 1.0 needs bridging 0.26 to analog pin (0.04/AIN2) to read the actual battery voltage (version 1.1 already has this bridge).
 
 * Pre-tin and flux inner pads (important). Use solder wick to make a thin layer to level the module. After soldering the outer pins, heat the pads from the other side and add more solder, if needed.
 
