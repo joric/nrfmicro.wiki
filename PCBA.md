@@ -127,6 +127,14 @@ As you can see, DK uses a straight antenna instead of the meander one, more info
 
 Note the SMA connector (MM8130-2600) has a built in switch that disconnects the PCB antenna when the external antenna is plugged in.
 
+### Pictures
+
+Current PCBA pictures (from the [pcba](https://github.com/joric/nrfmicro/tree/pcba) branch):
+
+front | back
+---|---
+![](https://github.com/joric/nrfmicro/raw/pcba/hardware/plot/nrfmicro-Front.png)|![](https://github.com/joric/nrfmicro/raw/pcba/hardware/plot/nrfmicro-Back.png)
+
 ## Components
 
 LCSC components only. Prices are for 10+ units. Most SMDs are 0201, large capacitors are 0402.
@@ -173,14 +181,6 @@ C2,30.4,-40.644,top,0
 C3,25.955,-42.676,top,0
 ...
 ```
-
-### Pictures
-
-Current PCBA pictures (from the [pcba](https://github.com/joric/nrfmicro/tree/pcba) branch):
-
-front | back
----|---
-![](https://github.com/joric/nrfmicro/raw/pcba/hardware/plot/nrfmicro-Front.png)|![](https://github.com/joric/nrfmicro/raw/pcba/hardware/plot/nrfmicro-Back.png)
 
 ## References
 
