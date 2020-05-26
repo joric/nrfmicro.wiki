@@ -61,6 +61,56 @@ Sourcing from LCSC and assembly in small batches would cost about $23 per board 
 
 Not checked, it could be $100 at small batches but it scales maybe down to $15 (can't really compete with PCBWay until getting into the 1000s).
 
+## RF Antennas
+
+Tracks on the PCB for the PCB antennas (and even chip antennas) should be carefully calculated and checked before putting in production. Ceramic antennas (chip antennas) are usually worse - they're smaller, have lower db than PCB antennas and the same strict clearance requirements.
+
+RF circuit usually includes 0 ohms resistor that can be changed later, the 50 ohms impedance matching trace (important!) and a capacitor before exiting the GND plane area (the plane area should be really well connected with vias, add more GND vias, especially under the MCU). Impedance matching trace calculators:
+
+* AppCad: http://www.hp.woodshot.com (see "Coplanar Waveguide" for the 50 ohms track)
+* Saturn PCB design: https://saturnpcb.com/pcb_toolkit ("Conductor Impedance", haven't used)
+
+There's also a PCB calculator built in the Kicad launcher:
+
+![](https://i.imgur.com/vZjj8Zk.jpg)
+
+Apparently the 50 ohm track should be 1mm wide with 0.2 mm gap, length doesn't really matter much.
+
+See Nordic USB dongle schematic (N.C. means Not Connected, this part is optional for tuning):
+
+![](https://i.imgur.com/zW5jFSZ.jpg)
+
+PCB (from the Nordic USB dongle schematic):
+
+![](https://i.imgur.com/r1RH1gQ.jpg)
+
+You can download PDFs and Altium design files here (use [altium2kicad](https://github.com/thesourcerer8/altium2kicad) for conversion):
+
+* https://www.nordicsemi.com/Software-and-tools/Development-Kits/nRF52840-Dongle/Download
+
+Those antennas usually want unobstructed sides but we can't just provide that for the Pro Micro footprint.
+Luckily the antenna is omnidirectional, but the Pro Micro headers sure mess it up.
+
+See https://devzone.nordicsemi.com/f/nordic-q-a/38418/nrf52840-dongle-antenna-characteristics:
+
+![](https://devzone.nordicsemi.com/resized-image/__size/570x640/__key/communityserver-discussions-components-files/4/Radiation.png)
+
+Impedance track and antenna example (from the Nordic Dongle altium files):
+
+![](https://i.imgur.com/UHU6Qmm.jpg)
+
+* https://www.nordicsemi.com/Software-and-tools/Development-Kits/nRF52840-Dongle/Download
+
+SMA socket placement example (from the Nordic DC):
+
+![](https://i.imgur.com/we8FpCS.jpg)
+
+As you can see, DK uses a straight antenna instead of the meander one, more info:
+
+* https://infocenter.nordicsemi.com/pdf/nwp_008.pdf (printed monopole antennas)
+
+Note the SMA connector (MM8130-2600) has a built in switch that disconnects the PCB antenna when the external antenna is plugged in.
+
 ## Schematic
 
 Schematic (see [pcba](https://github.com/joric/nrfmicro/tree/pcba) branch) is mostly taken from the [reference layouts](http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip) (ver 4 with high voltage mode, with the internal voltage regulator). I'm trying to use LCSC components only, so no prebuilt BT modules. PCB antenna is taken from [nRF52840-Dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle) Altium HW files (still considering ceramic antenna).
@@ -131,56 +181,6 @@ Current PCBA pictures (from the [pcba](https://github.com/joric/nrfmicro/tree/pc
 front | back
 ---|---
 ![](https://github.com/joric/nrfmicro/raw/pcba/hardware/plot/nrfmicro-Front.png)|![](https://github.com/joric/nrfmicro/raw/pcba/hardware/plot/nrfmicro-Back.png)
-
-## RF Antennas
-
-Tracks on the PCB for the PCB antennas (and even chip antennas) should be carefully calculated and checked before putting in production. Ceramic antennas (chip antennas) are usually worse - they're smaller, have lower db than PCB antennas and the same strict clearance requirements.
-
-RF circuit usually includes 0 ohms resistor that can be changed later, the 50 ohms impedance matching trace (important!) and a capacitor before exiting the GND plane area (the plane area should be really well connected with vias, add more GND vias, especially under the MCU). Impedance matching trace calculators:
-
-* AppCad: http://www.hp.woodshot.com (see "Coplanar Waveguide" for the 50 ohms track)
-* Saturn PCB design: https://saturnpcb.com/pcb_toolkit ("Conductor Impedance", haven't used)
-
-There's also a PCB calculator built in the Kicad launcher:
-
-![](https://i.imgur.com/vZjj8Zk.jpg)
-
-Apparently the 50 ohm track should be 1mm wide with 0.2 mm gap, length doesn't really matter much.
-
-See Nordic USB dongle schematic (N.C. means Not Connected, this part is optional for tuning):
-
-![](https://i.imgur.com/zW5jFSZ.jpg)
-
-PCB (from the Nordic USB dongle schematic):
-
-![](https://i.imgur.com/r1RH1gQ.jpg)
-
-You can download PDFs and Altium design files here (use [altium2kicad](https://github.com/thesourcerer8/altium2kicad) for conversion):
-
-* https://www.nordicsemi.com/Software-and-tools/Development-Kits/nRF52840-Dongle/Download
-
-Those antennas usually want unobstructed sides but we can't just provide that for the Pro Micro footprint.
-Luckily the antenna is omnidirectional, but the Pro Micro headers sure mess it up.
-
-See https://devzone.nordicsemi.com/f/nordic-q-a/38418/nrf52840-dongle-antenna-characteristics:
-
-![](https://devzone.nordicsemi.com/resized-image/__size/570x640/__key/communityserver-discussions-components-files/4/Radiation.png)
-
-Impedance track and antenna example (from the Nordic Dongle altium files):
-
-![](https://i.imgur.com/UHU6Qmm.jpg)
-
-* https://www.nordicsemi.com/Software-and-tools/Development-Kits/nRF52840-Dongle/Download
-
-SMA socket placement example (from the Nordic DC):
-
-![](https://i.imgur.com/we8FpCS.jpg)
-
-As you can see, DK uses a straight antenna instead of the meander one, more info:
-
-* https://infocenter.nordicsemi.com/pdf/nwp_008.pdf (printed monopole antennas)
-
-Note the SMA connector (MM8130-2600) has a built in switch that disconnects the PCB antenna when the external antenna is plugged in.
 
 ## References
 
