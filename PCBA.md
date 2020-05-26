@@ -71,7 +71,7 @@ Looks like you'd have to go beyond 0.15 tolerance to layout the RF block properl
 
 ![](https://i.imgur.com/Xmz5DN2.png)
 
-It could work with 0.15 traces, 0.15 tolerance if you move side pins just 0.00625 mm apart:
+Figures it could be routed with 0.15 tracks, 0.15 spacing if move side pins just 0.00625 mm apart:
 
 ![](https://i.imgur.com/SzqgTWN.jpg)
 
