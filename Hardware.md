@@ -176,3 +176,8 @@ Slower pace video from [jpconstantineau](https://www.reddit.com/user/jpconstanti
 
 [![](http://img.youtube.com/vi/ZUOJoJSWu-E/maxresdefault.jpg)](https://youtu.be/ZUOJoJSWu-E)
 
+Slightly newer video about nRFMicro 1.1:
+
+[![](http://img.youtube.com/vi/7bNX6ZIGcIc/maxresdefault.jpg)](https://youtu.be/7bNX6ZIGcIc)
+
+Youtube search:  https://www.youtube.com/results?search_query=nrfmicro
