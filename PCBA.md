@@ -63,14 +63,13 @@ Not checked, it could be $100 at small batches but it scales maybe down to $15 (
 
 Schematic (see [pcba](https://github.com/joric/nrfmicro/tree/pcba) branch) is mostly taken from the [reference layouts](http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip) (ver 4 with high voltage mode, with the internal voltage regulator). I'm trying to use LCSC components only, so no prebuilt BT modules. PCB antenna is taken from [nRF52840-Dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle) Altium HW files (still considering ceramic antenna).
 
+* https://github.com/joric/nrfmicro/tree/pcba
+
 Looks like you'd have to go beyond 0.15 tolerance to layout the RF block properly. I tried to connect C3 via ground plane but apparently it might not work. See nRF52840 datasheet, page 542:
 
 * https://infocenter.nordicsemi.com/pdf/nRF52840_PS_v1.0.pdf
 
 ![](https://i.imgur.com/Xmz5DN2.png)
-
-
-* https://github.com/joric/nrfmicro/tree/pcba
 
 ## Components
 
