@@ -102,7 +102,7 @@ Comment,Designator,Footprint
 
 ### CPL file example
 
-Component placement list, "File" - "Fabrication Outputs" - "Footprint position (pos) file..." in Pcbnew (Kicad).
+Component placement list, "File" - "Fabrication Outputs" - "Footprint position (pos) file..." in Pcbnew.
 
 ```
 Designator,MidX,MidY,Layer,Rotation
