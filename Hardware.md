@@ -180,4 +180,8 @@ Slightly newer video about nRFMicro 1.1:
 
 [![](http://img.youtube.com/vi/7bNX6ZIGcIc/maxresdefault.jpg)](https://youtu.be/7bNX6ZIGcIc)
 
+Video about assembling a wireless keyboard:
+
+[![](http://img.youtube.com/vi/CsANtp6a3YU/maxresdefault.jpg)](https://youtu.be/CsANtp6a3YU)
+
 Youtube search:  https://www.youtube.com/results?search_query=nrfmicro
