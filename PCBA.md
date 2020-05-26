@@ -86,7 +86,7 @@ X2|[C99009](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Seiko-Epson-F
 
 ## Fabrication files
 
-Along With the gerbers you also need bill of materials (BOM) and a component placement list (CPL):
+Along with the gerbers you also need bill of materials (BOM) and a component placement list (CPL):
 
 ### BOM file example
 
