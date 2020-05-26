@@ -4,6 +4,8 @@ Currently in the [pcba](https://github.com/joric/nrfmicro/tree/pcba) branch (in 
 
 There's a working board that's currently in IC stage, see Nice!nano in the [[Alternatives]] article.
 
+If you want modify it remember it was done with 0.15 trace / 0.15 spacing and 0.6 mm vias in mind (standard process requirement) so try keeping it this way.
+
 ## Manufacturers
 
 ### JLCPCB
