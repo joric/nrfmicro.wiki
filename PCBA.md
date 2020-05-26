@@ -69,7 +69,7 @@ Schematic (see [pcba](https://github.com/joric/nrfmicro/tree/pcba) branch) is mo
 
 * https://github.com/joric/nrfmicro/tree/pcba
 
-Looks like you'd have to go beyond 0.15 tolerance to layout the RF block properly. I tried to connect C3 via ground plane but apparently it might not work. See nRF52840 datasheet, page 542:
+It would seem you'd have to go beyond 0.15 tolerance to layout the RF block properly. I tried to connect C3 via ground plane but apparently it might not work. See nRF52840 datasheet, page 542:
 
 * https://infocenter.nordicsemi.com/pdf/nRF52840_PS_v1.0.pdf
 
