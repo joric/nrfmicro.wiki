@@ -172,3 +172,7 @@ Use any spare through-hole LED for testing. Connect LED+ to VCC pin and test all
 
 [![](http://img.youtube.com/vi/hTTLyR1nII0/0.jpg)](https://youtu.be/hTTLyR1nII0)
 
+Slower pace video about soldering nrfmicro v2 (same module):
+
+[![](http://img.youtube.com/vi/ZUOJoJSWu-E/maxresdefault.jpg)](https://youtu.be/ZUOJoJSWu-E)
+
