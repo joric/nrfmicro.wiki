@@ -149,6 +149,12 @@ Related discussion on the QMK discord server:
 
 * https://discord.com/channels/440868230475677696/473506116718952450/689250822361448595
 
+## Videos
+
+RGB sync and EEPROM support:
+
+[![](http://img.youtube.com/vi/db0lufQQNZY/maxresdefault.jpg)](https://youtu.be/db0lufQQNZY)
+
 ## References
 
 * https://github.com/AndruPol/nrf52832-recover/issues/1 (nRF52 unlocking)
