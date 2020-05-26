@@ -145,6 +145,8 @@ There's also a PCB calculator built in the Kicad launcher:
 
 ![](https://i.imgur.com/vZjj8Zk.jpg)
 
+Apparently the 50 ohm track should be 1mm wide with 0.2 mm gap, length doesn't really matter much.
+
 See Nordic USB dongle schematic (N.C. means Not Connected, this part is optional for tuning):
 
 ![](https://i.imgur.com/zW5jFSZ.jpg)
