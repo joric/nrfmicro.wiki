@@ -71,7 +71,7 @@ Schematic (see [pcba](https://github.com/joric/nrfmicro/tree/pcba) branch) is mo
 
 * https://github.com/joric/nrfmicro/tree/pcba
 
-### PCB antennas
+### RF antennas
 
 Tracks on the PCB for the PCB antennas (and even chip antennas) should be carefully calculated and checked before putting in production. Ceramic antennas (chip antennas) are usually worse - they're smaller, have lower db than PCB antennas and have the same strict clearance requirements.
 
@@ -125,7 +125,7 @@ It would seem you'd have to go beyond 0.15 tolerance to layout the RF block prop
 
 ![](https://i.imgur.com/SzqgTWN.jpg)
 
-### External Antennas
+#### Combined Antennas
 
 SMA socket placement example (from the Nordic DC):
 
@@ -136,6 +136,8 @@ As you can see, DK uses a straight antenna instead of the meander one, more info
 * https://infocenter.nordicsemi.com/pdf/nwp_008.pdf (printed monopole antennas)
 
 Note the SMA connector (MM8130-2600) has a built in switch that disconnects the PCB antenna when the external antenna is plugged in.
+
+
 
 ### Fabrication files
 
