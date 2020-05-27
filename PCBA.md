@@ -6,7 +6,7 @@ Also check out nRF52832-QFAA-R based [BlueNano](https://github.com/jpconstantine
 
 ## Modification
 
-Currently in the [pcba](https://github.com/joric/nrfmicro/tree/pcba) branch (in progress, not tested yet):
+The project is currently in the [pcba](https://github.com/joric/nrfmicro/tree/pcba) branch (in progress, not tested yet):
 
 * https://github.com/joric/nrfmicro/tree/pcba
 
