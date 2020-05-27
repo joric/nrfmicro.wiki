@@ -198,7 +198,7 @@ SMA socket placement example (from the Nordic DC):
 
 ![](https://i.imgur.com/we8FpCS.jpg)
 
-As you can see, DK uses a straight antenna instead of the meander one, more info:
+DK uses a straight monopole antenna instead of the meander one, more info:
 
 * https://infocenter.nordicsemi.com/pdf/nwp_008.pdf (printed monopole antennas)
 
