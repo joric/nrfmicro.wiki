@@ -12,6 +12,8 @@ The project is currently in the pcba branch (in progress, not tested yet):
 
 If you want to modify the board (add or remove tooling holes, etc.) remember it was done with 0.15 mm trace, 0.15 mm spacing and 0.6mm vias to use default (non-premium) manufacturing process.
 
+The charging circuit is currently uses the same concept as nRFMicro 1.2, both PROG and STAT pins are wired directly to GPIO pins, so you'd need either to set STAT to internal 10K pull-down (MCP73831) or set PROG to logical 1 (MCP73811).
+
 ### TODO
 
 * Optimize for the cost price (use the cheapest nRF52840 from Alibaba, TP4054 chargers)
