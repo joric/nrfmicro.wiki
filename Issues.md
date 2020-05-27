@@ -39,11 +39,11 @@ Note that P-FET needs active pin high to disable EXT_VCC (opposite to N-FET and 
 
 ### Reversibility issues
 
-Antenna issues aside, E73 modules are still a little bit too large to fit between two pin headers. I moved side holes 0.1mm apart in 1.2 but it could still not fit, you might need to file the sides of the E73 module a little bit.
+Antenna issues aside, E73 modules are still a little bit too large to fit between two pin headers. I moved side holes 0.1mm apart in 1.2 but it could still not fit, you might need to file the sides of the E73 module a little bit (it needs to be done before soldering). 3.5mm headers I'm using are actually pretty slim, thin 0.5mm pin headers are even worse.
 
 ![](https://i.imgur.com/0ePD3N0.jpg)
 
-These headers on the picture are actually pretty slim, thin 0.5mm pin headers are even worse.  So yeah, "after fabrication is complete, remove any excess using a file or sledgehammer". Except it needs to be done before soldering.
+"After fabrication is complete, remove any excess using a file or sledgehammer."
 
 ## Version 1.1 issues
 
