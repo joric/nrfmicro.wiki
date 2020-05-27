@@ -1,3 +1,10 @@
+## PCB Manufacturers
+
+PCB gerbers for version 1.1 are now published on PCBS.io. I tried OSHPark's "After Dark" option (clear mask, black substrate) but the black mask on PCBS.io seems more practical. Download or order here:
+
+* https://pcbs.io/share/46enW ($3.77 for 4 pcs, including shipping, preferred)
+* https://oshpark.com/shared_projects/4ov7EnoB ($4.70 for 3 pcs, including shipping)
+
 ## Bill of materials
 
 You can use either Aliexpress or [LCSC](https://lcsc.com/) (the latter ships [JLCPCB](https://jlcpcb.com/) boards in the same box). Mind that LCSC doesn't usually have [E73-2G4M08S1C](https://www.aliexpress.com/wholesale?catId=0&SearchText=E73%202G4M08S1C) modules and [MSK-12C02](https://www.aliexpress.com/wholesale?catId=0&SearchText=MSK%2012C02) switches in stock.
@@ -29,13 +36,6 @@ Q2   |C88051|1|SOT-23-3 | AO3406 | N-MOSFET   |[$0.95 / 50](https://www.aliexpre
 * Blue LED comes with Red LED (5 colors 20 pcs each, you also get other colors)
 * The 32.768 kHz external crystal is optional (QMK firmware does not use it)
 * MicroUSB is an option to replace USB-C (you can solder either of those)
-
-### PCB Manufacturers
-
-PCB gerbers for version 1.1 are now published on PCBS.io. I tried OSHPark's "After Dark" option (clear mask, black substrate) but the black mask on PCBS.io seems more practical. Download or order here:
-
-* https://pcbs.io/share/46enW ($3.77 for 4 pcs, including shipping, preferred)
-* https://oshpark.com/shared_projects/4ov7EnoB ($4.70 for 3 pcs, including shipping)
 
 ### SWD Programmer
 
