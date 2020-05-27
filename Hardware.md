@@ -74,6 +74,8 @@ The soldering scheme for 1.1 is about the same as for 1.0. Schematic and gerbers
 
 * Put some tape over MicroUSB pads before soldering the USB-C connector. It works fine without that (there's a small gap) but it's better to make sure that they are insulated.
 
+* Those E73 modules actually can be a little bit too large to fit between two pin headers in reverse so you might need to remove excess FR4 on the sides with a file before soldering them on.
+
 ### Solder Jumpers
 
 Many split keyboards use upside down mounted Pro Micros. You can use solder jumpers to keep the antenna side up. top 4 rows of pins can be flipped by those jumpers, bottom 8 rows of pins could be just remapped, see [custom_board.h](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/board/custom_board.h) (build with `CFLAGS +=-DFLIPPED_NRFMICRO`).
