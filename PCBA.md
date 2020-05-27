@@ -1,4 +1,4 @@
-PCBA (Printed Circuit Board Assembly), or SMT (Surface Mount Technology) assembly is required for mass production. The goal is to make a Pro Micro-sized, cheap, single-sided low profile nRF52840 board with Li-Po charger and USB-C. PCBA can be done by either Elecrow, PCBWay or JLCPCB (recently started selling PCBA). Current best choice is [**PCBWay**](https://www.pcbway.com/pcb-assembly.html) (they get components from LCSC and other suppliers, see [Consigned/kitted, Turn-key and Partial Turn-key/Combo](https://www.pcbway.com/assembly-capabilities.html) options).
+PCBA (Printed Circuit Board Assembly), or SMT (Surface Mount Technology) assembly is required for mass production. The goal is to make a Pro Micro-sized, cheap, single-sided low profile nRF52840 board with Li-Po charger and USB-C. PCBA can be done by either Elecrow, PCBWay or JLCPCB (recently started selling PCBA). Current best choice is [**PCBWay**](https://www.pcbway.com/pcb-assembly.html).
 
 * There's a working board that's currently in IC stage, see Nice!nano in the [[Alternatives]] article.
 
@@ -129,6 +129,8 @@ The above setup is not working, saved for history only.
 * https://www.pcbway.com/pcb-assembly.html
 
 Sourcing from LCSC and assembly in small batches would cost about $23 per board at 5 pcs. Assembly cost scales really well from there: PCBs and assembly cost $4 at 100 pcs, $2.3 at 200 pcs, $1.13 at 1000pcs. The most expensive part is parts cost, something like $8-$10 including nRF52840.
+
+They also get components from other suppliers, see [Consigned/kitted, Turn-key and Partial Turn-key/Combo](https://www.pcbway.com/assembly-capabilities.html) options.
 
 ### Elecrow
 
