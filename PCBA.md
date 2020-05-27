@@ -123,6 +123,8 @@ Impedance matching trace and antenna example from Nice!nano 1.0:
 
 ![](https://i.imgur.com/kEifkQk.jpg)
 
+Note the C3 capacitor pad should not be connected to the GND fill, use keepout area to avoid that.
+
 SMA socket placement example (from the Nordic DC):
 
 ![](https://i.imgur.com/we8FpCS.jpg)
