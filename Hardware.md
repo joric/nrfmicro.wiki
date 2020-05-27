@@ -1,3 +1,5 @@
+Schematic and gerbers are available in the [releases](https://github.com/joric/nrfmicro/releases) section.
+
 ## PCB Manufacturers
 
 PCB gerbers for version 1.1 are now published on PCBS.io. I tried OSHPark's "After Dark" option (clear mask, black substrate) but the black mask on PCBS.io seems more practical. Download or order here:
@@ -62,7 +64,7 @@ Alternatively, you can buy a Bluepill board. Bluepill needs Blackmagic firmware 
 
 This board does not neet a hot air station, and can be done entirely with a soldering iron.
 
-The soldering scheme for 1.1 is about the same as for 1.0. Schematic and gerbers are available in the [releases](https://github.com/joric/nrfmicro/releases) section. Previous versions moved to [[Archive]].
+The soldering scheme for 1.1 is about the same as for 1.0. Previous versions moved to [[Archive]].
 
 ![](https://i.imgur.com/yiNclo1.jpg)
 
