@@ -188,7 +188,7 @@ X2|[C99009](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Seiko-Epson-F
 
 * Note that JLCPCB SMT only sources small part of LCSC and all the above is unavailable. It's possible, however to source from LCSC and use Elecrow/PCBWay SMT.
 * You can also use look for MOSFETs in SOT-883 packages, e.g. LP0404N3T5G, they're pretty small.
-* The cheapest nRF52840 probably sells at [Winsource](https://www.win-source.net/search?q=nrf52840) ($3.30 for 90+).
+* One of the cheapest nRF52840 is at [Winsource](https://www.win-source.net/search?q=nrf52840) ($3.30 for 90+).
 * Also check for nRF52840 at [Symmetry Electronics](https://www.semiconductorstore.com/) (starting from $3.49).
 * Also the new nRF52833 came out and it looks to be super similar to nrf52840 in features with half the ram, half the flash, but a pretty cheap price ([$3.32](https://www.semiconductorstore.com/cart/pc/viewPrd.asp?idproduct=100419)). It also has bt 5.1 direction finding.
 * Also nRF52840 QIAA costed just [14.80 CNY](https://item.taobao.com/item.htm?spm=a230r.1.14.21.30774d67iUBCOF&id=614923409464) (~ $2.07) on Taobao.
