@@ -69,16 +69,6 @@ Schematic (see [pcba](https://github.com/joric/nrfmicro/tree/pcba) branch) is mo
 
 * https://github.com/joric/nrfmicro/tree/pcba
 
-It would seem you'd have to go beyond 0.15 tolerance to layout the RF block properly. I tried to connect C3 via ground plane but apparently it might not work. See nRF52840 datasheet, page 542:
-
-* https://infocenter.nordicsemi.com/pdf/nRF52840_PS_v1.0.pdf
-
-![](https://i.imgur.com/q0tQ1vW.jpg)
-
-Figures it could be routed with 0.15 tracks, 0.15 spacing if you move side pins just 0.00625 mm apart:
-
-![](https://i.imgur.com/SzqgTWN.jpg)
-
 ### RF Antennas
 
 Tracks on the PCB for the PCB antennas (and even chip antennas) should be carefully calculated and checked before putting in production. Ceramic antennas (chip antennas) are usually worse - they're smaller, have lower db than PCB antennas and have the same strict clearance requirements.
@@ -124,6 +114,16 @@ Impedance matching trace and antenna example from Nice!nano 1.0:
 ![](https://i.imgur.com/kEifkQk.jpg)
 
 Note the C3 capacitor should be connected separately to enable harmonic filtering, use keepout area to keep it off the zone fill.
+
+It would seem you'd have to go beyond 0.15 tolerance to layout the RF block properly. I tried to connect C3 via ground plane but apparently it might not work. See nRF52840 datasheet, page 542:
+
+* https://infocenter.nordicsemi.com/pdf/nRF52840_PS_v1.0.pdf
+
+![](https://i.imgur.com/q0tQ1vW.jpg)
+
+Figures it could be routed with 0.15 tracks, 0.15 spacing if you move side pins just 0.00625 mm apart:
+
+![](https://i.imgur.com/SzqgTWN.jpg)
 
 SMA socket placement example (from the Nordic DC):
 
