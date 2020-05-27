@@ -30,6 +30,13 @@ Q2   |C88051|1|SOT-23-3 | AO3406 | N-MOSFET   |[$0.95 / 50](https://www.aliexpre
 * The 32.768 kHz external crystal is optional (QMK firmware does not use it)
 * MicroUSB is an option to replace USB-C (you can solder either of those)
 
+### PCB Manufacturers
+
+PCB gerbers for version 1.1 are now published on PCBS.io. I tried OSHPark's "After Dark" option (clear mask, black substrate) but the black mask on PCBS.io seems more practical. Download or order here:
+
+* https://pcbs.io/share/46enW ($3.77 for 4 pcs, including shipping, preferred)
+* https://oshpark.com/shared_projects/4ov7EnoB ($4.70 for 3 pcs, including shipping)
+
 ### SWD Programmer
 
 To flash the bootloader you may need either ST-LINK/V2 or the STM32-based Bluepill board. Read more about unblocking and flashing the nRFMicro bootloader in the [[Software]] article.
@@ -50,13 +57,6 @@ Alternatively, you can buy a Bluepill board. Bluepill needs Blackmagic firmware 
 * [CP2102-based Micro USB to UART TTL Module](https://www.aliexpress.com/item//32650897782.html) ($0.98)
 
 ![](https://i.imgur.com/ds9N8w1.jpg)
-
-## PCB Manufacturers
-
-PCB gerbers for version 1.1 are now published on PCBS.io. I tried OSHPark's "After Dark" option (clear mask, black substrate) but the black mask on PCBS.io seems more practical. Download or order here:
-
-* https://pcbs.io/share/46enW ($3.77 for 4 pcs, including shipping, preferred)
-* https://oshpark.com/shared_projects/4ov7EnoB ($4.70 for 3 pcs, including shipping)
 
 ## Soldering
 
