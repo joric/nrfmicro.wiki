@@ -6,7 +6,7 @@ There's a working board that's currently in IC stage, see Nice!nano in the [[Alt
 
 ## Modification
 
-You might need to add or/and remove GPIOs, tooling holes, etc. If you want to modify the board it was done with 0.15 trace / 0.15 spacing and 0.6 mm vias so it could use default (non-premium) services.
+If you want to modify the board (add or/and remove GPIOs, tooling holes, etc.) remember it was done with 0.15 trace / 0.15 spacing and 0.6 mm vias in mind so it could use default (non-premium) services.
 
 ## Manufacturers
 
