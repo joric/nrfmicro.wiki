@@ -53,6 +53,8 @@ Alternatively, you can buy a Bluepill board. Bluepill needs Blackmagic firmware 
 
 ## Soldering
 
+This board does not neet a hot air station, and can be done entirely with a soldering iron.
+
 The soldering scheme for 1.1 is about the same as for 1.0. Schematic and gerbers are available in the [releases](https://github.com/joric/nrfmicro/releases) section. Previous versions moved to [[Archive]].
 
 ### PCB Manufacturers
