@@ -74,7 +74,7 @@ The soldering scheme for 1.1 is about the same as for 1.0. Schematic and gerbers
 
 * Put some tape over MicroUSB pads before soldering the USB-C connector. It works fine without that (there's a small gap) but it's better to make sure that they are insulated.
 
-* Those E73 modules are a little bit too large to fit between two hotswap headers if you flip the board, you might want to remove excess FR4 (~0.1mm) on the sides with a file before soldering.
+* Those E73 modules a little bit too large to fit between two hotswap headers when flipped, so you might want to remove excess FR4 (~0.1mm) on the sides with a file before soldering.
 
 ### Solder Jumpers
 
