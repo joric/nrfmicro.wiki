@@ -4,7 +4,7 @@ Currently in the [pcba](https://github.com/joric/nrfmicro/tree/pcba) branch (in 
 
 There's a working board that's currently in IC stage, see Nice!nano in the [[Alternatives]] article.
 
-Also check out a working nRF52832 QFAA-based [BlueNano](https://github.com/jpconstantineau/NRF52-Board/tree/master/BlueNano) board (made entirely in Kicad) by [jpconstantineau](https://github.com/jpconstantineau).
+Also check out a working nRF52832 QFAA-based [BlueNano](https://github.com/jpconstantineau/NRF52-Board/tree/master/BlueNano) board (made entirely in Kicad) by [jpconstantineau](https://github.com/jpconstantineau), this is a great starting point.
 
 ## Modification
 
