@@ -1,6 +1,6 @@
-PCBA (Printed Circuit Board Assembly), or SMT (Surface Mount Technology) assembly is required for mass production. The goal is to get a Pro Micro-sized, cheap, single-sided low profile nRF52840 board with Li-Po charger and USB-C. PCBA can be done by either Elecrow, PCBWay or JLCPCB (recently started selling PCBA). Current best choice is [**PCBWay**](https://www.pcbway.com/pcb-assembly.html).
-
 Currently in the [pcba](https://github.com/joric/nrfmicro/tree/pcba) branch (in progress, not tested yet).
+
+PCBA (Printed Circuit Board Assembly), or SMT (Surface Mount Technology) assembly is required for mass production. The goal is to get a Pro Micro-sized, cheap, single-sided low profile nRF52840 board with Li-Po charger and USB-C. PCBA can be done by either Elecrow, PCBWay or JLCPCB (recently started selling PCBA). Current best choice is [**PCBWay**](https://www.pcbway.com/pcb-assembly.html).
 
 There's a working board that's currently in IC stage, see Nice!nano in the [[Alternatives]] article.
 
