@@ -37,6 +37,14 @@ I'm using body diode of the P-MOSFET to power the keyboard from TRRS. Voltage dr
 
 Note that P-FET needs active pin high to disable EXT_VCC (opposite to N-FET and EXT_GND). MCU retains GPIO states in off mode, so it should be fine. Will also try internal pull-up/pull-down modes.
 
+### Reversibility issues
+
+Antenna issues aside, E73 modules are usually too large to fit between two pin headers.
+
+![](https://i.imgur.com/0ePD3N0.jpg)
+
+These headers are actually the best, thin pin headers are even worse. I moved side holes 0.1mm apart in 1.2 but it could still not fit, so yeah, "after fabrication is complete, remove any excess using a file or sledgehammer" except you need to file the E73 module them a little bit on the sides before soldering.
+
 ## Version 1.1 issues
 
 ### TRRS cable messes up the Switch pin on nRFMicro 1.1
