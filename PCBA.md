@@ -125,8 +125,6 @@ It would seem you'd have to go beyond 0.15 tolerance to layout the RF block prop
 
 ![](https://i.imgur.com/SzqgTWN.jpg)
 
-#### Combined Antennas
-
 SMA socket placement example (from the Nordic DC):
 
 ![](https://i.imgur.com/we8FpCS.jpg)
