@@ -73,7 +73,7 @@ It would seem you'd have to go beyond 0.15 tolerance to layout the RF block prop
 
 * https://infocenter.nordicsemi.com/pdf/nRF52840_PS_v1.0.pdf
 
-![](https://i.imgur.com/Xmz5DN2.png)
+![](https://i.imgur.com/q0tQ1vW.jpg)
 
 Figures it could be routed with 0.15 tracks, 0.15 spacing if you move side pins just 0.00625 mm apart:
 
