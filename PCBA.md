@@ -31,7 +31,7 @@ front | back
 
 ### Components
 
-LCSC components only. Prices are for 10+ units. Most SMDs are 0201, large capacitors are 0402.
+Example components from LCSC. Prices are for 10+ units. Most SMDs are 0201, large capacitors are 0402.
 
 ID| LCSC PN | Price | Qt | Mfr.Part | Package |Description
 ---|---|--:|:-:|---|---|---
