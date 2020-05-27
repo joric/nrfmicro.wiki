@@ -129,6 +129,34 @@ As you can see, DK uses a straight antenna instead of the meander one, more info
 
 Note the SMA connector (MM8130-2600) has a built in switch that disconnects the PCB antenna when the external antenna is plugged in.
 
+### Fabrication files
+
+Along with the gerbers you also need bill of materials (BOM) and a component placement list (CPL):
+
+#### BOM file example
+
+Bill of materials, see "File" - "Fabrication Outputs" - "BOM file..." in Pcbnew (Kicad).
+
+```
+Comment,Designator,Footprint
+"12pF","C1,C2","0201_C"
+"0.8pF","C3","0201_C"
+"0.5pF","C4","0201_C"
+...
+```
+
+#### CPL file example
+
+Component placement list, "File" - "Fabrication Outputs" - "Footprint position (pos) file..." in Pcbnew.
+
+```
+Designator,MidX,MidY,Layer,Rotation
+C1,30.212,-44.708,top,180
+C2,30.4,-40.644,top,0
+C3,25.955,-42.676,top,0
+...
+```
+
 ### Pictures
 
 Current PCBA pictures (from the [pcba](https://github.com/joric/nrfmicro/tree/pcba) branch):
@@ -137,7 +165,7 @@ front | back
 ---|---
 ![](https://github.com/joric/nrfmicro/raw/pcba/hardware/plot/nrfmicro-Front.png)|![](https://github.com/joric/nrfmicro/raw/pcba/hardware/plot/nrfmicro-Back.png)
 
-## Components
+### Components
 
 LCSC components only. Prices are for 10+ units. Most SMDs are 0201, large capacitors are 0402.
 
@@ -157,33 +185,12 @@ X2|[C99009](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Seiko-Epson-F
 * Also the new nRF52833 came out and it looks to be super similar to nrf52840 in features with half the ram, half the flash, but a pretty cheap price ([$3.32](https://www.semiconductorstore.com/cart/pc/viewPrd.asp?idproduct=100419)). It also has bt 5.1 direction finding.
 * Also nRF52840 QIAA costed just [14.80 CNY](https://item.taobao.com/item.htm?spm=a230r.1.14.21.30774d67iUBCOF&id=614923409464) (~ $2.07) on Taobao.
 
-## Fabrication files
+Alibaba.com (kinda like taobao for suppliers) do have some of these for fairly reasonable prices. But the downside is you gotta message/chat with them for a quote (larger suppliers are more responsive from my experience):
 
-Along with the gerbers you also need bill of materials (BOM) and a component placement list (CPL):
-
-### BOM file example
-
-Bill of materials, see "File" - "Fabrication Outputs" - "BOM file..." in Pcbnew (Kicad).
-
-```
-Comment,Designator,Footprint
-"12pF","C1,C2","0201_C"
-"0.8pF","C3","0201_C"
-"0.5pF","C4","0201_C"
-...
-```
-
-### CPL file example
-
-Component placement list, "File" - "Fabrication Outputs" - "Footprint position (pos) file..." in Pcbnew.
-
-```
-Designator,MidX,MidY,Layer,Rotation
-C1,30.212,-44.708,top,180
-C2,30.4,-40.644,top,0
-C3,25.955,-42.676,top,0
-...
-```
+E73s ($4.56 for 100-499 pcs):
+* https://www.alibaba.com/product-detail/small-size-integrated-ARM-MCU-wireless_62096319088.html
+NRF52480 (I'm assuming highest price would be around $2.86):
+* https://www.alibaba.com/product-detail/-Bluetooth-Module-NRF52840_62403034094.html
 
 ## References
 
