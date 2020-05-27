@@ -9,7 +9,7 @@ The nRF5x-compatible QMK fork is maintaned by [sekigon-gonnoc](https://github.co
 
 Articles about keyboards (e.g. [jorne_ble](https://github.com/joric/qmk/wiki/jorne_ble)) moved to QMK wiki: https://github.com/joric/qmk/wiki
 
-Also check out alternative firmware in development: https://github.com/jpconstantineau/BlueMicro_BLE
+Also check out alternative firmware: https://github.com/jpconstantineau/BlueMicro_BLE
 
 ## Bootloader
 
