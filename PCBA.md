@@ -16,7 +16,7 @@ If you want to modify the board (add or remove tooling holes, etc.) remember it 
 
 * Optimize for the cost price (use the cheapest nRF52840 from Alibaba, TP4054 chargers, etc)
 * Make sure RF antenna is working (check for GND planes, impedance matching trace, etc.)
-* Add more GPIOs keeping 0.15 spacing (maybe try deleting/moving AQFN-73 pads)
+* Add more GPIOs with the same 0.15/0.15 spacing (maybe try deleting/moving AQFN-73 pads)
 * Thicker traces for VBUS and power lines, matching differential pairs
 
 ### Pictures
