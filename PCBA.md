@@ -18,6 +18,13 @@ If you want to modify the board (add or remove tooling holes, etc.) remember it 
 
 **As for now JLCPCB won't work, it doesn't have nRF52840 and USB connectors in their inventory.**
 
+Response from JLC about missing parts:
+
+_For the components that not in JLCPCB library, I am sorry that we don't support to assemble them.
+Maybe you can find replaceable parts in library, if there is no replaceable parts, eithter, then you only can make SMT order without the parts._
+
+As to date there was only 689 Basic components in the [JLCPCB library](https://jlcpcb.com/parts), their extended catalog (items marked as "Extended Part") is pretty expensive ($3 per every name) and also very limited.
+
 JLCPCB only does surface mount parts within a [tiny subset](https://jlcpcb.com/parts) of [LCSC](https://lcsc.com) (only common and in-demand parts), they manage to hold fast turnaround and dirt cheap price by limiting the parts subset, but it's mostly for prototypes (not production) and you're expected to solder on missing parts. Benefit is dirt cheap assembly if you optimize for it but you'd have to solder USB connectors yourself.
 
 JLCPCB is yet limited to single side, green mask PCBs only, and minimum size is 20x20mm. Very limited quantity of very basic components that you can't extend. Generally totally useless for anything. Does not have and does not solder QFN Bluetooth MCUs or ANY USB connectors AT ALL.
@@ -26,13 +33,6 @@ JLCPCB is yet limited to single side, green mask PCBs only, and minimum size is 
 * https://youtu.be/GpR87cdEdZc (video about an example JLCPCB PCBA setup)
 * https://jlcpcb.com/parts (JLCPCB parts catalog, different from LCSC)
 * https://lcsc.com - LCSC inventory (thousands of parts, but unavailable for JLCPCB SMT)
-
-Response from JLC about missing parts:
-
-_For the components that not in JLCPCB library, I am sorry that we don't support to assemble them.
-Maybe you can find replaceable parts in library, if there is no replaceable parts, eithter, then you only can make SMT order without the parts._
-
-As to date there was only 689 Basic components in the [JLCPCB library](https://jlcpcb.com/parts), their extended catalog (items marked as "Extended Part") is pretty expensive ($3 per every name) and also very limited.
 
 #### JLCPCB setup
 
