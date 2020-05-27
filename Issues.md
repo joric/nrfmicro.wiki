@@ -23,6 +23,8 @@ Charger needs to be briefly switched off to read and display the Li-Po's actual 
 * MCP73811 Has a separate EN pin. PROG pin sets the charging current, 0 - 85 mA, 1 - 450 mA.
 * MCP73831 Disabled by setting PROG input to float (high-z). 13K pull-down sets ~77 mA current.
 
+It's not really needed though. You can adjust charging voltage and make a correction considering USB on/off state. It's never strictly 4.2V if the battery is charging (google about CC/CV phase).
+
 ### Battery measuring circuit
 
 It's probably possible to get rid of the battery measuring voltage divider altogether (minus 2 resistors) and use internal input [VDDHDIV5](https://devzone.nordicsemi.com/f/nordic-q-a/46513/how-to-measure-battery-voltage-4-2v-3-0v-without-external-resistors-on-nrf52840) of SAADC. Still needs 10 uH inductor for the high voltage mode. Note that without the divider we lose the ability to measure the real battery voltage while USB is on.
