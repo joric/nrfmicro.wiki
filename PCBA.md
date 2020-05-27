@@ -188,8 +188,11 @@ X2|[C99009](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Seiko-Epson-F
 Alibaba.com (kinda like taobao for suppliers) do have some of these for fairly reasonable prices. But the downside is you gotta message/chat with them for a quote (larger suppliers are more responsive from my experience):
 
 E73s ($4.56 for 100-499 pcs):
+
 * https://www.alibaba.com/product-detail/small-size-integrated-ARM-MCU-wireless_62096319088.html
+
 NRF52480 (I'm assuming highest price would be around $2.86):
+
 * https://www.alibaba.com/product-detail/-Bluetooth-Module-NRF52840_62403034094.html
 
 ## References
