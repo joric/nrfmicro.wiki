@@ -34,7 +34,7 @@ As of 23 April 2020, Nice!nano 0.2 is finished (features external 3.3V AP2112 LD
 
 As of 25 April 2020, Nice!nano 1.0 design exposes 21 pins via thru hole and 2 extra pad pins on the back for a total of 23 pins (changed the pin layout of 009, 010, 106, and 104).
 
-![](https://i.imgur.com/9R4BzOW.jpg)
+![](https://i.imgur.com/Usce6CN.jpg)
 
 ### Adafruit ItsyBitsy nRF52840 Express
 
