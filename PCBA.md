@@ -1,7 +1,7 @@
 PCBA (Printed Circuit Board Assembly), or SMT (Surface Mount Technology) assembly is required for mass production. The goal is to make a Pro Micro-sized, cheap, single-sided low profile nRF52840 board with Li-Po charger and USB-C. PCBA can be done by either Elecrow, PCBWay or JLCPCB. Current best choice is [PCBWay](https://www.pcbway.com/pcb-assembly.html), because JLCPCB working inventory is very small and completely useless.
 
 * There's a working board that's currently in IC stage, see Nice!nano in the [[Alternatives]] article.
-* Also check out nRF52832-QFAA-R based [BlueNano](https://github.com/jpconstantineau/NRF52-Board/tree/master/BlueNano) board  (made entirely in Kicad) by [jpconstantineau](https://github.com/jpconstantineau), this is a great starting point. The latest tested version at the moment was [BlueNano 2.0](https://github.com/jpconstantineau/NRF52-Board/tree/master/BlueNano/BlueNano%202.0) ([picture](https://imgur.com/gallery/Yr4n42w)).
+* Also check out nRF52832-QFAA-R based [BlueNano](https://github.com/jpconstantineau/NRF52-Board/tree/master/BlueNano) board  (made entirely in Kicad) by [jpconstantineau](https://github.com/jpconstantineau), this is a great starting point. The latest tested version is [BlueNano 2.0](https://github.com/jpconstantineau/NRF52-Board/tree/master/BlueNano/BlueNano%202.0).
 
 ## Repository
 
