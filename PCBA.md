@@ -69,7 +69,7 @@ Schematic (see [pcba](https://github.com/joric/nrfmicro/tree/pcba) branch) is mo
 
 * https://github.com/joric/nrfmicro/tree/pcba
 
-### RF Antennas
+### PCB antennas
 
 Tracks on the PCB for the PCB antennas (and even chip antennas) should be carefully calculated and checked before putting in production. Ceramic antennas (chip antennas) are usually worse - they're smaller, have lower db than PCB antennas and have the same strict clearance requirements.
 
@@ -103,16 +103,6 @@ See https://devzone.nordicsemi.com/f/nordic-q-a/38418/nrf52840-dongle-antenna-ch
 
 ![](https://devzone.nordicsemi.com/resized-image/__size/570x640/__key/communityserver-discussions-components-files/4/Radiation.png)
 
-SMA socket placement example (from the Nordic DC):
-
-![](https://i.imgur.com/we8FpCS.jpg)
-
-As you can see, DK uses a straight antenna instead of the meander one, more info:
-
-* https://infocenter.nordicsemi.com/pdf/nwp_008.pdf (printed monopole antennas)
-
-Note the SMA connector (MM8130-2600) has a built in switch that disconnects the PCB antenna when the external antenna is plugged in.
-
 Impedance matching trace and antenna example (from the Nordic Dongle altium files):
 
 ![](https://i.imgur.com/UHU6Qmm.jpg)
@@ -132,6 +122,18 @@ Note the C3 capacitor should be connected separately to enable harmonic filterin
 It would seem you'd have to go beyond 0.15 tolerance to layout the RF block properly. I tried to connect C3 via ground plane but apparently it might not work. Figures it could be routed with 0.15 tracks, 0.15 spacing if you move side pins just 0.00625 mm apart:
 
 ![](https://i.imgur.com/SzqgTWN.jpg)
+
+### External Antennas
+
+SMA socket placement example (from the Nordic DC):
+
+![](https://i.imgur.com/we8FpCS.jpg)
+
+As you can see, DK uses a straight antenna instead of the meander one, more info:
+
+* https://infocenter.nordicsemi.com/pdf/nwp_008.pdf (printed monopole antennas)
+
+Note the SMA connector (MM8130-2600) has a built in switch that disconnects the PCB antenna when the external antenna is plugged in.
 
 ### Fabrication files
 
