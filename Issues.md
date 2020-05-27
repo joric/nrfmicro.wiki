@@ -39,7 +39,7 @@ Note that P-FET needs active pin high to disable EXT_VCC (opposite to N-FET and 
 
 ### Reversibility issues
 
-Antenna issues aside, E73 modules are usually too large to fit between two pin headers. I moved side holes 0.1mm apart in 1.2 but it could still not fit, you need to file the sides of the E73 module a little bit on the sides.
+Antenna issues aside, E73 modules are still a little bit too large to fit between two pin headers. I moved side holes 0.1mm apart in 1.2 but it could still not fit, you need to file the sides of the E73 module a little bit on the sides.
 
 ![](https://i.imgur.com/0ePD3N0.jpg)
 
