@@ -4,6 +4,8 @@ Currently in the [pcba](https://github.com/joric/nrfmicro/tree/pcba) branch (in 
 
 There's a working board that's currently in IC stage, see Nice!nano in the [[Alternatives]] article.
 
+Also one of the starting points could be a working open source [BlueNano](https://github.com/jpconstantineau/NRF52-Board/tree/master/BlueNano) board (made entirely in Kicad) by [jpconstantineau](https://github.com/jpconstantineau).
+
 ## Modification
 
 If you want to modify the board (add or remove tooling holes, etc.) remember it was done with 0.15 trace / 0.15 spacing and 0.6 mm vias in mind so it could use default (non-premium) services.
