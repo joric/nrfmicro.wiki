@@ -45,7 +45,7 @@ Antenna issues aside, E73 modules are still a little bit too large to fit betwee
 
 ![](https://i.imgur.com/0ePD3N0.jpg)
 
-"After fabrication is complete, remove any excess using a file or sledgehammer."
+"After fabrication is complete, remove any excess using a file or a sledgehammer."
 
 ## Version 1.1 issues
 
