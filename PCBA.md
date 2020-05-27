@@ -113,15 +113,13 @@ Impedance matching trace and antenna example from Nice!nano 1.0:
 
 ![](https://i.imgur.com/kEifkQk.jpg)
 
-Note the C3 capacitor should be connected separately to enable harmonic filtering, use keepout area to keep it off the GND zone fill. I don't know how that matters (it's still connected to the GND pour on the other side). RF works in misterious ways.
-
-It would seem you'd have to go beyond 0.15 tolerance to layout the RF block properly. I tried to connect C3 via ground plane but apparently it might not work. See nRF52840 datasheet, page 542:
+Note the C3 capacitor should be connected separately to enable harmonic filtering, use keepout area to keep it off the GND zone fill. I don't know how that matters (it's still connected to the GND pour on the other side). RF works in misterious ways. See nRF52840 datasheet, page 542:
 
 * https://infocenter.nordicsemi.com/pdf/nRF52840_PS_v1.0.pdf
 
 ![](https://i.imgur.com/q0tQ1vW.jpg)
 
-Figures it could be routed with 0.15 tracks, 0.15 spacing if you move side pins just 0.00625 mm apart:
+It would seem you'd have to go beyond 0.15 tolerance to layout the RF block properly. I tried to connect C3 via ground plane but apparently it might not work. Figures it could be routed with 0.15 tracks, 0.15 spacing if you move side pins just 0.00625 mm apart:
 
 ![](https://i.imgur.com/SzqgTWN.jpg)
 
