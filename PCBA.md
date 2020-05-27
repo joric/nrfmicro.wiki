@@ -34,8 +34,6 @@ As to date there was only 689 Basic components in the [JLCPCB library](https://j
 
 #### JLCPCB setup
 
-(Example setup, just for laughs.)
-
 * Green mask only (yuck), min size 20x20, Pro Micro is 33x18, had to add pieces on the sides
 * They need "tooling holes" (managed to locate them outside of the board extended up to 20x20)
 * No 0201 components at all, neither in Basic nor in Extended catalog, everything should be 0402+
@@ -52,6 +50,8 @@ Extended parts (EVERY extended part adds $3 to the total price of the SMT assemb
 Screenshot (pricing is for 5 assembled boards total, no shipping included):
 
 ![](https://i.imgur.com/lkJr1Gl.jpg)
+
+The above setup is not working, saved for history only.
 
 ### PCBWay
 
