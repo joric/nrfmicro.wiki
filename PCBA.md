@@ -113,7 +113,7 @@ See https://devzone.nordicsemi.com/f/nordic-q-a/38418/nrf52840-dongle-antenna-ch
 
 ![](https://devzone.nordicsemi.com/resized-image/__size/570x640/__key/communityserver-discussions-components-files/4/Radiation.png)
 
-Impedance track and antenna example (from the Nordic Dongle altium files):
+Impedance matching trace and antenna example (from the Nordic Dongle altium files):
 
 ![](https://i.imgur.com/UHU6Qmm.jpg)
 
