@@ -119,6 +119,10 @@ Impedance matching trace and antenna example (from the Nordic Dongle altium file
 
 * https://www.nordicsemi.com/Software-and-tools/Development-Kits/nRF52840-Dongle/Download
 
+Impedance matching trace and antenna example from Nice!nano 1.0:
+
+![](https://i.imgur.com/kEifkQk.jpg)
+
 SMA socket placement example (from the Nordic DC):
 
 ![](https://i.imgur.com/we8FpCS.jpg)
