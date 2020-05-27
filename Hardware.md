@@ -74,7 +74,7 @@ The soldering scheme for 1.1 is about the same as for 1.0. Schematic and gerbers
 
 * Put some tape over MicroUSB pads before soldering the USB-C connector. It works fine without that (there's a small gap) but it's better to make sure that they are insulated.
 
-* Those E73 modules actually can be a little bit too large to fit between two pin headers so you might need to remove excess FR4 (~0.1mm) on the sides with a file before soldering them on.
+* Those E73 modules actually can be a little bit too large to fit between two pin headers so you might want to remove excess FR4 (~0.1mm) on the sides with a file before soldering them on.
 
 ### Solder Jumpers
 
