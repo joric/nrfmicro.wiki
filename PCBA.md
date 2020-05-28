@@ -11,13 +11,6 @@ The project is currently in the pcba branch (in progress, not tested yet):
 
 If you want to modify the board (add or remove tooling holes, etc.) remember it was done with 0.15 mm trace, 0.15 mm spacing and 0.6mm vias to use default (non-premium) manufacturing process.
 
-### TODO
-
-* Optimize for the cost price (use the cheapest nRF52840 from Alibaba, TP4054 chargers)
-* Make sure RF antenna is working (check GND planes and impedance matching trace)
-* Add more GPIOs with the same 0.15/0.15 spacing (maybe try deleting/moving AQFN-73 pads)
-* Thicker traces for VBUS and power lines, matching differential pairs, etc.
-
 ### Pictures
 
 Current PCBA pictures (from the [pcba](https://github.com/joric/nrfmicro/tree/pcba) branch):
