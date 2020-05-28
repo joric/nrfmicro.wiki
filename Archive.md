@@ -1,6 +1,6 @@
 ### Versions
 
-Mind that there is [devel](https://github.com/joric/nrfmicro/tree/devel) branche that is yet untested.
+Mind that there is [devel](https://github.com/joric/nrfmicro/tree/devel) branch that is yet untested.
 
 #### 1.0
 
