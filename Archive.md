@@ -1,6 +1,6 @@
 ### Versions
 
-Mind that there are also [minimal](https://github.com/joric/nrfmicro/tree/minimal) and [devel](https://github.com/joric/nrfmicro/tree/devel) branches that are yet untested.
+Mind that there is [devel](https://github.com/joric/nrfmicro/tree/devel) branches that is yet untested.
 
 #### 1.0
 
