@@ -132,7 +132,7 @@ Not checked, it could be $100 at small batches but it scales maybe down to $15 (
 
 ## Schematic
 
-Schematic (see [pcba](https://github.com/joric/nrfmicro/tree/pcba) branch) is mostly taken from the [reference layouts](http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip) (ver 4 with high voltage mode, with the internal voltage regulator). I'm trying to use LCSC components only, so no prebuilt BT modules. PCB antenna is taken from [nRF52840-Dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle) Altium HW files.
+Schematic (see [pcba](https://github.com/joric/nrfmicro/tree/pcba) branch) is mostly taken from the [reference layouts](http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip) (ver 4 with VDDH, ver 5 with DCDC). I'm trying to use LCSC components only, so no prebuilt BT modules. PCB antenna is taken from [nRF52840-Dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle) Altium HW files.
 
 ### RF antennas
 
