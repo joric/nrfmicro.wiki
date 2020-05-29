@@ -27,7 +27,7 @@ It's not really needed though. You can adjust displayed voltage considering USB 
 
 ### Battery measuring circuit
 
-It's probably possible to get rid of the battery measuring voltage divider altogether (minus 2 resistors) and use internal input [VDDHDIV5](https://devzone.nordicsemi.com/f/nordic-q-a/46513/how-to-measure-battery-voltage-4-2v-3-0v-without-external-resistors-on-nrf52840) of SAADC. Still needs 10 uH inductor for the high voltage mode. Note that without the divider we'd get 5V if the USB is on because it feeds directly to VDDH.
+It's probably possible to get rid of the battery measuring voltage divider altogether (minus 2 resistors) and use internal input [VDDHDIV5](https://devzone.nordicsemi.com/f/nordic-q-a/46513/how-to-measure-battery-voltage-4-2v-3-0v-without-external-resistors-on-nrf52840) of SAADC. Still needs 10 uH inductor for the high voltage mode. Note that without the divider we'd get 5V when the MCU is powered from USB.
 
 ### Voltage drop from EXT_VCC source
 
