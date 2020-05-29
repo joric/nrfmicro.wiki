@@ -142,9 +142,13 @@ _I tested it with Adafruit's Arduino library and bootloader and it works.  Flash
 
 ![](https://i.imgur.com/W4JH1WF.jpg)
 
+Video about assembling those boards:
+
 [![](http://img.youtube.com/vi/ZUOJoJSWu-E/maxresdefault.jpg)](https://youtu.be/ZUOJoJSWu-E)
 
+Recent video about wireless Corne using those boards:
 
+[![](http://img.youtube.com/vi/CpmQc1aTDpA/maxresdefault.jpg)](https://youtu.be/CpmQc1aTDpA)
 
 ## Modules
 
