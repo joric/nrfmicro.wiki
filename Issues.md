@@ -23,7 +23,7 @@ Charger needs to be briefly switched off to read and display the Li-Po's actual 
 * MCP73811 Has a separate EN pin. PROG pin sets the charging current, 0 - 85 mA, 1 - 450 mA.
 * MCP73831 Disabled by setting PROG input to float (high-z). 13K pull-down sets ~77 mA current.
 
-It's not really needed though. You can adjust displayed voltage making a correction considering USB on/off state. It's never strictly 4.2V if the battery is charging (see CC/CV phase, it's mostly constant current rather than constant voltage).
+It's not really needed though. You can adjust displayed voltage making a correction considering USB on/off state. It's never strictly 4.2V if the battery is charging (see CC/CV phase, it's mostly constant current rather than constant voltage) so you can measure the battery pretty accurately with the charger on.
 
 ### Battery measuring circuit
 
