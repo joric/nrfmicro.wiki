@@ -13,7 +13,7 @@ Mind that the board was made with 0.15mm trace, 0.15mm spacing and 0.6mm vias wi
 
 ### Pictures
 
-Current PCBA pictures (from the [pcba](https://github.com/joric/nrfmicro/tree/pcba) branch):
+Current pictures (from the [pcba](https://github.com/joric/nrfmicro/tree/pcba) branch):
 
 front | back
 ---|---
