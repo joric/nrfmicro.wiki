@@ -16,7 +16,7 @@ How the new RGB sync feature works basically: Master is central, Slave is periph
 
 * https://github.com/joric/qmk/commit/b6363608f97c91fdfb4b28cb1c48832b1bb8e9b2
 
-Working EEPROM code for nRF52840:
+Working eeprom.c for nRF52840:
 
 * https://github.com/joric/qmk/blob/nrf52-jorne/tmk_core/common/nrf/eeprom.c
 
