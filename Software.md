@@ -11,7 +11,7 @@ Articles about keyboards (e.g. [jorne_ble](https://github.com/joric/qmk/wiki/jor
 
 Also check out alternative firmware: https://github.com/jpconstantineau/BlueMicro_BLE
 
-How the new RGB sync feature works basically: Master is NUS (Nordic UART Service) central, Slave is peripheral. The connection wasn't bidirectional, but it's ought to be possible: Master can use `ble_nus_c_string_send` to send RGB sync packet to slave and slave can receive that data with `ble_nus_recv_bytes` in the data handler. Commit in question:
+How the new RGB sync feature works basically: Master is central, Slave is peripheral via NUS (Nordic UART Service). The connection wasn't bidirectional, but it's ought to be possible: Master can use `ble_nus_c_string_send` to send RGB sync packet to slave and slave can receive that data with `ble_nus_recv_bytes` in the data handler. Commit in question:
 
 * https://github.com/joric/qmk/commit/b6363608f97c91fdfb4b28cb1c48832b1bb8e9b2
 
