@@ -9,7 +9,7 @@ The project is currently in the pcba branch (in progress, not tested yet):
 
 * https://github.com/joric/nrfmicro/tree/pcba
 
-If you want to modify the board (add or remove tooling holes, etc.) remember it was done with 0.15mm trace, 0.15mm spacing and 0.6mm vias (0.3mm drill) for the default (non-premium) PCB process.
+If you want to modify the board (add or remove tooling holes, etc.) remember it was done with 0.15mm trace, 0.15mm spacing and 0.6mm vias with 0.3mm drill for the default (non-premium) process.
 
 ### Pictures
 
