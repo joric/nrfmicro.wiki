@@ -200,7 +200,7 @@ DK uses a straight monopole antenna instead of the meander one, more info:
 
 Note the SMA connector on the picture (MM8130-2600) has a built in switch that disconnects the PCB antenna when the external antenna is plugged in.
 
-BlueNano (832 chip) antenna is based on the TI Aplication note 43 (it's similar to the nordic one but has a clear grounding point):
+See Nordic antenna in the project footprints. Note that BlueNano (832 chip) antenna is based on the TI Aplication note 43 (it's similar to the nordic one but has a clear grounding point):
 
 * http://www.ti.com/lit/an/swra117d/swra117d.pdf
 
