@@ -21,7 +21,7 @@ Pro-Micro compatible. Uses midmount USB-C connector. Has nRF52840 soldered on bo
 * https://imgur.com/a/OWH4Cym (images)
 * https://discord.gg/CHd6hUy (discord)
 * https://forms.gle/u5iaDF5mU6xMmfVG6 (IC form, open since 24 Apr 2020)
-* https://www.reddit.com/r/MechanicalKeyboards/comments/gsszq7/ic_nicenano_the_super_thin_wireless_bluetooth/
+* https://redd.it/gsszq7 (the final IC posted on Reddit, 29 May 2020)
 
 ![](https://i.imgur.com/zwSb4ak.jpg)
 
@@ -37,9 +37,7 @@ As of 25 April 2020, Nice!nano 1.0 design exposes 21 pins via thru hole and 2 ex
 
 ![](https://i.imgur.com/Usce6CN.jpg)
 
-As of 29 May 2020, the final, more public IC posted to Reddit:
-
-* https://www.reddit.com/r/MechanicalKeyboards/comments/gsszq7/ic_nicenano_the_super_thin_wireless_bluetooth/
+As of 29 May 2020, the final, more public IC posted to Reddit: https://redd.it/gsszq7
 
 ### Adafruit ItsyBitsy nRF52840 Express
 
