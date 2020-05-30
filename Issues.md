@@ -27,7 +27,7 @@ You don't really need to disable the charger though. It's never strictly 4.2V if
 
 ### Battery measuring circuit
 
-It's probably possible to get rid of the battery measuring voltage divider altogether (minus 2 resistors) and use internal input [VDDHDIV5](https://devzone.nordicsemi.com/f/nordic-q-a/46513/how-to-measure-battery-voltage-4-2v-3-0v-without-external-resistors-on-nrf52840) of SAADC. Still needs 10 uH inductor for the high voltage mode. But without the divider we'd get 5V from the power source selector if we're connected to USB.
+It's probably possible to get rid of the battery measuring voltage divider altogether (minus 2 resistors) and use internal input [VDDHDIV5](https://devzone.nordicsemi.com/f/nordic-q-a/46513/how-to-measure-battery-voltage-4-2v-3-0v-without-external-resistors-on-nrf52840) of SAADC. Still needs 10 uH inductor for the high voltage mode. But without the divider we get precisely 5V from the power source selector if we're connected to USB.
 
 ### Voltage drop from EXT_VCC source
 
