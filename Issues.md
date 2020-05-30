@@ -18,7 +18,7 @@ This board uses high voltage mode (it is a Nordic term meaning we're using 5V di
 
 ### Charger
 
-Charger needs to be briefly switched off to read and display the Li-Po's actual value while charging.
+Charger can be briefly switched off to read and display the Li-Po's actual value while charging.
 
 * MCP73811 Has a separate EN pin. PROG pin sets the charging current, 0 - 85 mA, 1 - 450 mA.
 * MCP73831 Disabled by setting PROG input to float (high-z). 13K pull-down sets ~77 mA current.
