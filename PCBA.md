@@ -9,7 +9,7 @@ The project is currently in the pcba branch (in progress, not tested yet):
 
 * https://github.com/joric/nrfmicro/tree/pcba
 
-Mind that the board was made with 0.15mm trace, 0.15mm spacing and 0.6mm vias with 0.3mm drill to use default (non-premium) manufacturing process.
+Mind that the board was made with 0.15 mm trace, 0.15 mm spacing and 0.6 mm vias with 0.33 mm drill to use default (non-premium) manufacturing process.
 
 ### Pictures
 
