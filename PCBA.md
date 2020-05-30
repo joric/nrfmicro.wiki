@@ -177,10 +177,6 @@ Impedance matching trace and antenna example (from the Nordic Dongle altium file
 
 * https://www.nordicsemi.com/Software-and-tools/Development-Kits/nRF52840-Dongle/Download
 
-Impedance matching trace and antenna example from Nice!nano 1.0:
-
-![](https://i.imgur.com/kEifkQk.jpg)
-
 Note the C3 capacitor should be connected separately to enable harmonic filtering, use keepout area to keep it off the common GND plane. I don't know how that matters (it's still connected to the GND plane on the opposite end), but it is somehow important. See nRF52840 datasheet, page 542:
 
 * https://infocenter.nordicsemi.com/pdf/nRF52840_PS_v1.0.pdf
