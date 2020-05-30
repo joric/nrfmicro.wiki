@@ -1,4 +1,4 @@
-The latest tested version is 1.1. Schematic and gerbers are available in the [releases](https://github.com/joric/nrfmicro/releases) section.
+The latest tested version is 1.1.
 
 ## PCB Manufacturers
 
@@ -6,6 +6,8 @@ PCB gerbers for version 1.1 are now published on PCBS.io. I tried OSHPark's "Aft
 
 * https://pcbs.io/share/46enW ($3.77 for 4 pcs, including shipping, preferred)
 * https://oshpark.com/shared_projects/4ov7EnoB ($4.70 for 3 pcs, including shipping)
+
+Gerbers are also available in the [releases](https://github.com/joric/nrfmicro/releases) section.
 
 ## Bill of materials
 
