@@ -25,8 +25,6 @@ Charger needs to be briefly switched off to read and display the Li-Po's actual 
 
 You don't really need to disable the charger though. It's never strictly 4.2V if the battery is charging (see CC/CV phase, it's mostly constant current rather than constant voltage) so you can measure the battery pretty accurately (considering USB on/off state) with the charger turned on.
 
-### Battery measuring circuit
-
 It's probably possible to get rid of the battery measuring voltage divider altogether (minus 2 resistors) and use internal input [VDDHDIV5](https://devzone.nordicsemi.com/f/nordic-q-a/46513/how-to-measure-battery-voltage-4-2v-3-0v-without-external-resistors-on-nrf52840) of SAADC. Still needs 10 uH inductor for the high voltage mode. But without the divider we get precisely 5V from the power source selector if we're connected to USB.
 
 It's probably worth considering using a smarter charger, like STC3100 with a built in battery gauge measure current in current out (over time), not the voltage, but it might be counterintuitive and pretty expensive overall: STC3100 costs $1.5 while TP4056 costs like $0.05. Current gives way more accurate measurement in terms of battery capacity, voltage is superflat almost the entire discharge time.
