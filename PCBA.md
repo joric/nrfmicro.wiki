@@ -13,7 +13,7 @@ Mind that the board was made with 0.15 mm trace, 0.15 mm spacing and 0.6 mm vias
 
 ### Pictures
 
-Current pictures from the [pcba](https://github.com/joric/nrfmicro/tree/pcba) branch (made with [kicadScripts](https://github.com/gregdavill/kicadScripts)):
+Current pictures from the [pcba](https://github.com/joric/nrfmicro/tree/pcba) branch:
 
 front | back
 ---|---
