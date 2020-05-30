@@ -156,7 +156,7 @@ How the new RGB sync feature works basically: Master is central, Slave is periph
 
 * https://github.com/joric/qmk/commit/b6363608f97c91fdfb4b28cb1c48832b1bb8e9b2
 * https://github.com/joric/qmk/blob/nrf52-jorne/tmk_core/common/nrf/eeprom.c (nRF5840 eeprom)
-* https://github.com/sekigon-gonnoc/qmk_firmware/issues/28 (enabling LEDs from the battery)
+* https://github.com/sekigon-gonnoc/qmk_firmware/issues/28 (enabling LEDs on battery)
 
 #### Video:
 
