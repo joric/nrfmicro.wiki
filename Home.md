@@ -49,3 +49,4 @@ There's almost no wiggle room on a board this size so I had to remap GPIO pins t
 * [Adafruit Feather nRF52840 Express pinout (read carefully)](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/pinouts)
 * https://redd.it/bby5y4 (Reddit post about nRFMicro)
 * https://github.com/joric/qmk_firmware/wiki (keyboard firmware that uses nRFMicro)
+* [ShiroMicro - ProMicro clone with Mid-Mount USB Type-C connector](https://github.com/elfmimi/MMCProMicro)
