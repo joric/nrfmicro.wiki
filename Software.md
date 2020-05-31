@@ -22,7 +22,7 @@ How the RGB sync feature works basically: master is central, slave is peripheral
 
 [![](http://img.youtube.com/vi/db0lufQQNZY/maxresdefault.jpg)](https://youtu.be/db0lufQQNZY)
 
-Another video with a working [BlueMicro_BLE(https://github.com/jpconstantineau/BlueMicro_BLE) firmware:
+Alternative firmware ([BlueMicro_BLE](https://github.com/jpconstantineau/BlueMicro_BLE)):
 
 [![](http://img.youtube.com/vi/CpmQc1aTDpA/maxresdefault.jpg)](https://youtu.be/CpmQc1aTDpA)
 
