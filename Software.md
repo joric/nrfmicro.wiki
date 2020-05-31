@@ -151,14 +151,14 @@ Related discussion on the QMK discord server:
 
 * https://discord.com/channels/440868230475677696/473506116718952450/689250822361448595
 
-### RGB sync
+## RGB sync
 How the RGB sync feature works basically: master is central, slave is peripheral via NUS (Nordic UART Service), the connection is inherently bidirectional: aside from receiving keystrokes from slave, master can also use `ble_nus_c_string_send` to send RGB sync packet to slave and slave can receive that data with `ble_nus_recv_bytes` in the data handler. Related links (the commit adds reverse communication from master to slave and RGB sync, the eeprom file adds eeprom support, sekigon just used a stub):
 
 * https://github.com/joric/qmk/commit/b6363608f97c91fdfb4b28cb1c48832b1bb8e9b2
 * https://github.com/joric/qmk/blob/nrf52-jorne/tmk_core/common/nrf/eeprom.c
 * https://github.com/sekigon-gonnoc/qmk_firmware/issues/28 (enabling LEDs on battery)
 
-#### Video
+### Video
 
 [![](http://img.youtube.com/vi/db0lufQQNZY/maxresdefault.jpg)](https://youtu.be/db0lufQQNZY)
 
