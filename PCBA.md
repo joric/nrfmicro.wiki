@@ -3,23 +3,7 @@ PCBA (Printed Circuit Board Assembly), or SMT assembly (Surface Mount Technology
 * There's a working board that's currently in IC stage, see [Nice!nano](https://github.com/joric/nrfmicro/wiki/Alternatives#nicenano) in the [[Alternatives]] article.
 * Also check out nRF52832-QFAA-R based [BlueNano](https://github.com/jpconstantineau/NRF52-Board/tree/master/BlueNano) board made entirely in Kicad by [jpconstantineau](https://github.com/jpconstantineau), it's a great starting point. Tested version is [BlueNano 2.0](https://github.com/jpconstantineau/NRF52-Board/tree/master/BlueNano/BlueNano%202.0).
 
-## Repository
-
-The project is currently in the pcba branch (in progress, not tested yet):
-
-* https://github.com/joric/nrfmicro/tree/pcba
-
-Mind that the board was made with 0.15 mm trace, 0.15 mm spacing and 0.6 mm vias with 0.33 mm drill to use default (non-premium) manufacturing process.
-
-### Pictures
-
-Current pictures from the [pcba](https://github.com/joric/nrfmicro/tree/pcba) branch:
-
-front | back
----|---
-![](https://github.com/joric/nrfmicro/raw/pcba/hardware/plot/nrfmicro-Front.png)|![](https://github.com/joric/nrfmicro/raw/pcba/hardware/plot/nrfmicro-Back.png)
-
-### Components
+## Components
 
 Example LCSC components. Prices are for 10+ units. Most SMDs are 0201, large capacitors are 0402.
 
@@ -134,7 +118,7 @@ Not checked, it could be $100 at small batches but it scales maybe down to $15 (
 
 ## Schematic
 
-Schematic (see [pcba](https://github.com/joric/nrfmicro/tree/pcba) branch) is mostly taken from the [reference layouts](http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip) (ver 4 with High Voltage mode, ver 5 with reg1/DCDC). I'm trying to use LCSC components only, so no prebuilt BT modules. PCB antenna is taken from [nRF52840-Dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle) Altium HW files.
+Schematic is mostly taken from the [reference layouts](http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip) (ver 4 with High Voltage mode, ver 5 with reg1/DCDC). I'm trying to use LCSC components only, so no prebuilt BT modules. PCB antenna is taken from [nRF52840-Dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle) Altium HW files.
 
 ### Impedance matching trace
 
@@ -198,7 +182,7 @@ DK uses a straight monopole antenna instead of the meander one, more info:
 
 Note the SMA connector on the picture (MM8130-2600) has a built in switch that disconnects the PCB antenna when the external antenna is plugged in.
 
-See Nordic PCB antenna in the PCBA project footprints. Note that BlueNano (832 chip) antenna is based on the TI Aplication note 43 (it's similar to the nordic one but has a clear grounding point):
+See Nordic PCB antenna in the project footprints. Note that BlueNano (832 chip) antenna is based on the TI Aplication note 43 (it's similar to the nordic one but has a clear grounding point):
 
 * http://www.ti.com/lit/an/swra117d/swra117d.pdf
 
