@@ -27,7 +27,7 @@ You don't really need to disable the charger though. It's never strictly 4.2V if
 
 It's probably possible to get rid of the battery measuring voltage divider altogether (minus 2 resistors) and use internal input [VDDHDIV5](https://devzone.nordicsemi.com/f/nordic-q-a/46513/how-to-measure-battery-voltage-4-2v-3-0v-without-external-resistors-on-nrf52840) of SAADC. Still needs 10 uH inductor for the high voltage mode. But without the divider we get precisely 5V from the power source selector if we're connected to USB.
 
-It's probably worth considering using a smarter charger, like STC3100 with a built in battery gauge (current in/current out over time), but it's a bit counterintuitive and pretty expensive overall: STC3100 costs $1-$1.5 while SOT-23-5 TP4056 costs like $0.05. Current gives way more accurate measurement in terms of battery capacity though, voltage is superflat almost the entire discharge time.
+It's probably worth considering using a smarter charger, like STC3100 with a built in battery gauge (current in/current out over time), but it's a bit counterintuitive and pretty expensive overall: STC3100 costs $1-$1.5 while SOT-23-5 TP4055 costs like $0.05. Current gives way more accurate measurement in terms of battery capacity though, voltage is superflat almost the entire discharge time.
 
 ![](https://devzone.nordicsemi.com/cfs-file/__key/communityserver-discussions-components-files/4/e3e3e3e3.png)
 
