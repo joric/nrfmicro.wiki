@@ -56,7 +56,7 @@ Sourcing from LCSC and assembly in small batches would cost about $23 per board 
 
 * https://github.com/ai03-2725/Unified-Daughterboard (Elecrow example setup)
 
-Not checked, it could be $100 at small batches but it scales maybe down to $15 (can't really compete with PCBWay until getting into the 1000s). From June 1st 2020, they have a 20%-50% discount for the PCB assembly cost.
+Not checked, it could be $100 at small batches but it scales maybe down to $15 (can't really compete with PCBWay until getting into the 1000s). From June 1st 2020, they offer a 20%-50% discount for the PCB assembly cost.
 
 ## Schematic
 
