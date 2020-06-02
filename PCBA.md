@@ -192,7 +192,9 @@ Alibaba.com (kinda like taobao for suppliers) do have some of these for fairly r
 
 E73s ($4.56 for 100-499 pcs): https://www.alibaba.com/product-detail/small-size-integrated-ARM-MCU-wireless_62096319088.html
 
-NRF52480 (I'm assuming highest price would be around $2.86): https://www.alibaba.com/product-detail/-Bluetooth-Module-NRF52840_62403034094.html
+NRF52480 (I'm assuming highest price would be around $2.86, although it doesn't get much better until you get into the 10000s): https://www.alibaba.com/product-detail/-Bluetooth-Module-NRF52840_62403034094.html
+
+![](https://i.imgur.com/sjwdVlQ.jpg)
 
 ## References
 
