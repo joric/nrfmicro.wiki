@@ -18,7 +18,7 @@ How the RGB sync feature works basically: master is NUS (Nordic UART Service) ce
 * https://github.com/joric/qmk/blob/nrf52-jorne/tmk_core/common/nrf/eeprom.c
 * https://github.com/sekigon-gonnoc/qmk_firmware/issues/28 (enabling LEDs on battery)
 
-There's no realtime data exchange it only synchronizes RGB eeprom data when you manually change the mode, nothing else.
+There's no realtime data exchange it only sends the packet when you manually change the mode, nothing else.
 
 #### Video
 
