@@ -14,7 +14,7 @@ Also check out alternative firmware: https://github.com/jpconstantineau/BlueMicr
 Also check out alternative bluetooth stacks:
 
 * https://www.zephyrproject.org (GPL2+ licensed Bluetooth platform, sadly not a library)
-* https://github.com/apache/mynewt-nimble (replaces SoftDevice on Nordic chipsets)
+* https://github.com/apache/mynewt-nimble (open source SoftDevice for Nordic chipsets)
 
 ### RGB sync
 How the RGB sync feature works basically: master is NUS (Nordic UART Service) central, slave is peripheral, connection is inherently bidirectional, so aside from receiving keystrokes from slave, master can also use `ble_nus_c_string_send` to send RGB sync packet to slave and slave can receive that data with `ble_nus_recv_bytes` in the data handler. Related links (the commit adds reverse communication from master to slave and RGB sync, the eeprom file adds eeprom support, sekigon just used a stub):
