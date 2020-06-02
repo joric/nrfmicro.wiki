@@ -13,7 +13,7 @@ Also check out alternative firmware: https://github.com/jpconstantineau/BlueMicr
 
 Also check out alternative bluetooth stacks:
 
-* https://www.zephyrproject.org (GPL2+ licensed bluetooth platform, sadly not QMK compatible)
+* https://www.zephyrproject.org (GPL2+ licensed Bluetooth platform, sadly not QMK compatible)
 * https://github.com/apache/mynewt-nimble (replaces SoftDevice on Nordic chipsets)
 
 ### RGB sync
