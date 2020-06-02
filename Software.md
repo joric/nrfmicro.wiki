@@ -11,7 +11,7 @@ Articles about keyboards (e.g. [jorne_ble](https://github.com/joric/qmk/wiki/jor
 
 Also check out alternative firmware: https://github.com/jpconstantineau/BlueMicro_BLE
 
-Also check alternative bluetooth stacks:
+Also check out alternative bluetooth stacks:
 
 * https://www.zephyrproject.org (GPL2+ licensed bluetooth platform, sadly not QMK compatible)
 * https://github.com/apache/mynewt-nimble (replaces SoftDevice on Nordic chipsets)
