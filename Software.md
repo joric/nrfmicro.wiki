@@ -164,11 +164,6 @@ If you want it opensourced, bug sekigon here: https://discord.gg/MqufYtS
 
 As of May 2020 I have no idea if he's going to opensource this closed source blob. I can't even tell if he has slightest intention to do so or not. As a speculation there could be another QMK inside it. It duplicates so much stuff it ends up with its own matrix/encoder/etc implementation.
 
-Related discussion on the QMK discord server:  
-
-* https://discord.com/channels/440868230475677696/473506116718952450/689250822361448595
-
-
 ## References
 
 * https://github.com/AndruPol/nrf52832-recover/issues/1 (nRF52 unlocking)
