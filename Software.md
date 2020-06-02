@@ -11,6 +11,11 @@ Articles about keyboards (e.g. [jorne_ble](https://github.com/joric/qmk/wiki/jor
 
 Also check out alternative firmware: https://github.com/jpconstantineau/BlueMicro_BLE
 
+Also check alternative bluetooth stacks:
+
+* https://www.zephyrproject.org (GPL2+ licensed bluetooth platform, sadly not QMK compatible)
+* https://github.com/apache/mynewt-nimble (replaces the proprietary SoftDevice on Nordic chipsets)
+
 ### RGB sync
 How the RGB sync feature works basically: master is NUS (Nordic UART Service) central, slave is peripheral, connection is inherently bidirectional, so aside from receiving keystrokes from slave, master can also use `ble_nus_c_string_send` to send RGB sync packet to slave and slave can receive that data with `ble_nus_recv_bytes` in the data handler. Related links (the commit adds reverse communication from master to slave and RGB sync, the eeprom file adds eeprom support, sekigon just used a stub):
 
