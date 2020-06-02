@@ -194,7 +194,7 @@ NRF52480 (I'm assuming highest price would be around $2.86, although it doesn't 
 
 ![](https://i.imgur.com/sjwdVlQ.jpg)
 
-Winsource quoted $2.65 for 19+ pcs but I don't know how much I trust them: https://www.win-source.net/search?q=nrf52840
+Winsource quoted nRF52840-QIAA-R $2.65 for 19+ pcs but I don't know how much I trust them: https://www.win-source.net/search?q=nrf52840
 
 ## References
 
