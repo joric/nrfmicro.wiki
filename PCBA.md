@@ -132,11 +132,11 @@ See Nordic PCB antenna in the project footprints. Note that BlueNano (832 chip) 
 
 * http://www.ti.com/lit/an/swra117d/swra117d.pdf
 
-## Fabrication files
+### Fabrication files
 
 Along with the gerbers you also need bill of materials (BOM) and a component placement list (CPL):
 
-### BOM file example
+#### BOM file example
 
 Bill of materials, see "File" - "Fabrication Outputs" - "BOM file..." in Pcbnew (Kicad).
 
@@ -148,7 +148,7 @@ Comment,Designator,Footprint
 ...
 ```
 
-### CPL file example
+#### CPL file example
 
 Component placement list, "File" - "Fabrication Outputs" - "Footprint position (pos) file..." in Pcbnew.
 
@@ -160,7 +160,7 @@ C3,25.955,-42.676,top,0
 ...
 ```
 
-## Components
+### Components
 
 Example LCSC components. Prices are for 10+ units. Most SMDs are 0201, large capacitors are 0402.
 
