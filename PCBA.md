@@ -182,6 +182,8 @@ X2|[C99009](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Seiko-Epson-F
 
 * [Symmetry Electronics](https://www.semiconductorstore.com/) has nRF52840-QIAA in stock (starting from $3.49).
 
+* Also the new nRF52833 came out and it looks to be super similar to nrf52840 in features with half the ram, half the flash, but a pretty cheap price ([$3.32](https://www.semiconductorstore.com/cart/pc/viewPrd.asp?idproduct=100419)). It also has Bluetooth 5.2 direction finding.
+
 * nRF52840 QIAA costed just [14.80 CNY](https://item.taobao.com/item.htm?spm=a230r.1.14.21.30774d67iUBCOF&id=614923409464) (~ $2.07) on Taobao.
 
 * Alibaba.com (kinda like taobao for suppliers) do have some of these for fairly reasonable prices. But the downside is you gotta message/chat with them for a quote (larger suppliers are more responsive from my experience).
@@ -193,8 +195,6 @@ X2|[C99009](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Seiko-Epson-F
 ![](https://i.imgur.com/sjwdVlQ.jpg)
 
 * Winsource quoted nRF52840-QIAA-R $2.65 for 19+ pcs but I don't know how much I trust them: https://www.win-source.net/search?q=nrf52840
-
-* Also the new nRF52833 came out and it looks to be super similar to nrf52840 in features with half the ram, half the flash, but a pretty cheap price ([$3.32](https://www.semiconductorstore.com/cart/pc/viewPrd.asp?idproduct=100419)). It also has Bluetooth 5.2 direction finding.
 
 ## References
 
