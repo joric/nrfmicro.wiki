@@ -178,8 +178,6 @@ Note that JLCPCB SMT only sources small part of LCSC and all the above is unavai
 
 You can also use look for MOSFETs in SOT-883 packages, e.g. LP0404N3T5G, they're pretty small.
 
-One of the cheapest nRF52840 is at [Winsource](https://www.win-source.net/search?q=nrf52840) ($3.30 for 90+).
-
 Also check for nRF52840 at the [Symmetry Electronics](https://www.semiconductorstore.com/) (starting from $3.49).
 
 Also the new nRF52833 came out and it looks to be super similar to nrf52840 in features with half the ram, half the flash, but a pretty cheap price ([$3.32](https://www.semiconductorstore.com/cart/pc/viewPrd.asp?idproduct=100419)). It also has bt 5.1 direction finding.
@@ -195,6 +193,8 @@ E73s ($4.56 for 100-499 pcs): https://www.alibaba.com/product-detail/small-size-
 NRF52480 (I'm assuming highest price would be around $2.86, although it doesn't get much better until you get into the 10000s): https://www.alibaba.com/product-detail/-Bluetooth-Module-NRF52840_62403034094.html
 
 ![](https://i.imgur.com/sjwdVlQ.jpg)
+
+Winsource quoted $2.65 for 19+ pcs but I don't know how much I trust them: https://www.win-source.net/search?q=nrf52840
 
 ## References
 
