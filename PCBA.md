@@ -131,15 +131,17 @@ DK uses a straight monopole antenna instead of the meander one, more info:
 
 * https://infocenter.nordicsemi.com/pdf/nwp_008.pdf (printed monopole antennas)
 
-See Nordic PCB antenna in the project footprints. Note that BlueNano (832 chip) antenna is based on the TI Aplication note 43 (it's similar to the nordic one but has a clear grounding point):
+See Nordic PCB antenna in the project footprints.
+
+### Alternatives
+
+BlueNano (832 chip) antenna is based on the TI Aplication note 43 (it's similar to the nordic one but has a clear grounding point):
 
 * http://www.ti.com/lit/an/swra117d/swra117d.pdf
 
 Another similar project, TinyPICO (https://www.tinypico.com) uses 3D antenna (proant 440). It's absurdly large but has 75% efficiency (PCB antennas can't do 50%, ceramic antennas are even worse).
 
 ![](https://i.imgur.com/BPYjjLR.jpg)
-
-Read more about antenna efficiency in [Antenna Design and RF Layout Guidelines](https://www.cypress.com/file/136236/download) paper.
 
 ### Fabrication files
 
