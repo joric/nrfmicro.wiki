@@ -143,11 +143,11 @@ Another similar project, TinyPICO (https://www.tinypico.com) uses 3D antenna (pr
 
 ![](https://i.imgur.com/BPYjjLR.jpg)
 
-### Fabrication files
+## Fabrication files
 
 Along with the gerbers you also need bill of materials (BOM) and a component placement list (CPL):
 
-#### BOM file example
+### BOM file example
 
 Bill of materials, see "File" - "Fabrication Outputs" - "BOM file..." in Pcbnew (Kicad).
 
@@ -159,7 +159,7 @@ Comment,Designator,Footprint
 ...
 ```
 
-#### CPL file example
+### CPL file example
 
 Component placement list, "File" - "Fabrication Outputs" - "Footprint position (pos) file..." in Pcbnew.
 
