@@ -127,11 +127,11 @@ Note **the C3 capacitor should be connected separately of the common ground** to
 
 ![](https://i.imgur.com/q0tQ1vW.jpg)
 
-### Misc
-
 It would seem you'd have to go beyond 0.15 tolerance to layout the RF block properly. I tried to connect C3 via ground plane but apparently it might not work. Figures it could be routed with 0.15 tracks, 0.15 spacing if you move side pins just 0.00625 mm apart:
 
 ![](https://i.imgur.com/SzqgTWN.jpg)
+
+### Misc
 
 SMA socket placement example (from the Nordic DC):
 
