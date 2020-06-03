@@ -31,13 +31,10 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 There's almost no wiggle room on a board this size so I had to remap GPIO pins to the closest positions (see [[Pinout]]). The rest is taken from the [Adafruit Feather schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png) almost verbatim (see [[Alternatives]]), considering E73-2G4M08S1C modules have different layout and lack a few pins.
 
 ## FAQ
-
 * Q. Do you sell them?
-* A. No. It's a DIY project for kids. It's not suitable for mass production.
-
+* A. No. It's a DIY project for kids.
 * Q. Do you still need TRRS cable for wireless splits?
 * A. Yes. This one:
-
 ![Submarine cable cross-section](https://s3-us-west-1.amazonaws.com/hmt-forum/submarine_cable_crosssection.jpg)
 
 ## Pictures
