@@ -63,9 +63,9 @@ Schematic is mostly taken from the [reference layouts](http://infocenter.nordics
 
 ## Antenna design
 
-When you're designing antennas that should be your bible (please read):
+That should be your bible for designing RF antennas (please read):
 
-* [Antenna Design and RF Layout Guidelines](https://www.cypress.com/file/136236/download)
+* [AN91445 - Antenna Design and RF Layout Guidelines](https://www.cypress.com/file/136236/download)
 
 ### Impedance matching trace
 
