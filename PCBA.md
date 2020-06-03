@@ -190,7 +190,7 @@ X2|[C99009](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Seiko-Epson-F
 
 ![](https://i.imgur.com/sjwdVlQ.jpg)
 
-* Winsource quoted nRF52840-QIAA-R $2.65 for 19+ pcs, but sellers may be somewhat unreliable: https://www.win-source.net/search?q=nrf52840
+* Winsource quoted nRF52840-QIAA-R $2.65 for 19+ pcs, but at your own risk: https://www.win-source.net/search?q=nrf52840
 
 ## References
 
