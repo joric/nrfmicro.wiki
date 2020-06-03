@@ -67,6 +67,14 @@ If you're designing RF antenna that paper should be your bible (please read):
 
 * [AN91445 - Antenna Design and RF Layout Guidelines](https://www.cypress.com/file/136236/download)
 
+Basic testaments:
+
+1. Thou shall have proper clearance area
+2. Thou shall have a 50 Ohm impedance matching trace
+3. Thou shall have VSS_PA capacitor connected separately of the common ground plane
+4. Thou shall place components directly on the impedance matching trace without stubs
+5. Thou shall have separate ground vias for every leg of every capacitor
+
 ### Impedance matching trace
 
 Tracks on the PCB for the PCB antennas (and even chip antennas) should be carefully calculated and checked before putting in production. Ceramic antennas (chip antennas) are usually worse - they're smaller, have lower db than PCB antennas and have the same strict clearance requirements.
