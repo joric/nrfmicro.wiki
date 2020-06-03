@@ -2,7 +2,7 @@ PCBA (Printed Circuit Board Assembly), or SMT assembly (Surface Mount Technology
 
 **As of 2 May 2020 PCBA branch gained more attention than I can handle and went closed source.**
 
-**I don't currently have a working and tested board for the mass production.**
+**I don't currently have a working board tested for the mass production.**
 
 * There's a working board that's currently in IC stage, see [Nice!nano](https://github.com/joric/nrfmicro/wiki/Alternatives#nicenano) in the [[Alternatives]] article.
 * Also check out nRF52832-QFAA-R based [BlueNano](https://github.com/jpconstantineau/NRF52-Board/tree/master/BlueNano) board made entirely in Kicad by [jpconstantineau](https://github.com/jpconstantineau), it's a great starting point. Tested version is [BlueNano 2.0](https://github.com/jpconstantineau/NRF52-Board/tree/master/BlueNano/BlueNano%202.0).
