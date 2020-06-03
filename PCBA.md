@@ -63,7 +63,7 @@ Schematic is mostly taken from the [reference layouts](http://infocenter.nordics
 
 ## Antenna design
 
-That should be your bible for designing RF antennas (please read):
+That paper is your bible for designing RF antennas (please read):
 
 * [AN91445 - Antenna Design and RF Layout Guidelines](https://www.cypress.com/file/136236/download)
 
