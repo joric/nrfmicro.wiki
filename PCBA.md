@@ -71,9 +71,9 @@ Basic testaments:
 
 1. Thou shall have proper clearance area
 2. Thou shall have a 50 Ohm impedance matching trace
-3. Thou shall have VSS_PA capacitor connected separately of the common ground plane
-4. Thou shall place components directly on the impedance matching trace without stubs
-5. Thou shall have separate ground vias near every ground leg of every capacitor
+3. Thou shall place components directly on the impedance matching trace without stubs
+4. Thou shall have VSS_PA capacitor connected separately of the common ground plane
+5. Thou shall have separate ground vias near every ground leg of every remaining capacitor
 
 ### Impedance matching trace
 
