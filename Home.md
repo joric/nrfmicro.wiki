@@ -17,6 +17,13 @@ Current version is 1.1. See [[Hardware]] article for BOM and soldering. See [[So
 * Supports wired split keyboards via USB-C, MicroUSB and I2C/Serial extension cables
 * Runs fully wireless split keyboards over Bluetooth, does NOT need TRRS cables or receivers
 
+### Comparison table
+
+Board | MCU | Architecture | Clock | Flash | RAM 
+---|---|---|---|---|---
+nRFMicro | nRF52840 | 32-bit Cortex M4 | 64 Mhz | 1 Mb | 256 Kb
+Pro Micro | ATmega32u4 | 8-bit AVR | 8/16 Mhz (3.3V/5V) | 32 Kb | 2.5 Kb
+
 ### Battery Life
 
 Author of https://github.com/sekigon-gonnoc/BLE-Micro-Pro commented on battery life [here](https://twitter.com/_gonnoc/status/1108306431579553794):
@@ -25,19 +32,13 @@ _It higly depends on configuration and connection parameters which determine del
 
 So at 0.2mA average it discharges a 130 mAh battery in about 130/0.2 = 650 hours (27 days). With 2500 mAh battery that would be about 2500/0.2 = 12500 hours (520 days).
 
-### Comparison table
-
-Board | MCU | Architecture | Clock | Flash | RAM 
----|---|---|---|---|---
-nRFMicro | nRF52840 | 32-bit Cortex M4 | 64 Mhz | 1 Mb | 256 Kb
-Pro Micro | ATmega32u4 | 8-bit AVR | 8/16 Mhz (3.3V/5V) | 32 Kb | 2.5 Kb
-
 ## Disclaimer
 
 The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro) board and [nrf52]( https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52) QMK firmware branch by [sekigon-gonnoc](https://github.com/sekigon-gonnoc). I've made my own version using E73 module and other cheap components instead of rare Japanese ones. I've also added Li-Po charger, USB Type-C and a physical ON/OFF switch on board.
 
 There's almost no wiggle room on a board this size so I had to remap GPIO pins to the closest positions (see [[Pinout]]). The rest is taken from the [Adafruit Feather schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png) almost verbatim (see [[Alternatives]]), considering E73-2G4M08S1C modules have different layout and lack a few pins.
 
+Remember this is not mass product, it's a DIY project for kids (c).
 
 ## Pictures
 
