@@ -17,6 +17,14 @@ Current version is 1.1. See [[Hardware]] article for BOM and soldering. See [[So
 * Supports wired split keyboards via USB-C, MicroUSB and I2C/Serial extension cables
 * Runs fully wireless split keyboards over Bluetooth, does NOT need TRRS cables or receivers
 
+### Battery Life
+
+Author of https://github.com/sekigon-gonnoc/BLE-Micro-Pro commented on battery life [here](https://twitter.com/_gonnoc/status/1108306431579553794):
+
+_It higly depends on configuration and connection parameters which determine delay. With default parameters in master-slave configuration, current is 300uA while typing, <100uA in stanby (keyboard is connecting but you don't type), and <1uA in deep-sleep mode (no connection)._
+
+So at 0.2mA average it discharges a 130 mAh battery in about 130/0.2 = 650 hours (27 days).
+
 ### Comparison table
 
 Board | MCU | Architecture | Clock | Flash | RAM 
