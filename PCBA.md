@@ -134,7 +134,7 @@ Another similar project, TinyPICO (https://www.tinypico.com) uses 3D antenna (pr
 
 ![](https://i.imgur.com/BPYjjLR.jpg)
 
-Read more about antenna efficiency here: https://www.cypress.com/file/136236/download
+Read more about antenna efficiency in [Antenna Design and RF Layout Guidelines](https://www.cypress.com/file/136236/download) paper.
 
 ### Fabrication files
 
