@@ -118,11 +118,16 @@ SMA socket placement example (from the Nordic DC):
 
 ![](https://i.imgur.com/we8FpCS.jpg)
 
+Closeup:
+
+![](https://i.imgur.com/H8DehCx.jpg)
+
 DK uses a straight monopole antenna instead of the meander one, more info:
 
 * https://infocenter.nordicsemi.com/pdf/nwp_008.pdf (printed monopole antennas)
 
 Note the SMA connector on the picture (MM8130-2600) has a built in switch that disconnects the PCB antenna when the external antenna is plugged in.
+
 
 See Nordic PCB antenna in the project footprints. Note that BlueNano (832 chip) antenna is based on the TI Aplication note 43 (it's similar to the nordic one but has a clear grounding point):
 
