@@ -24,18 +24,6 @@ Board | MCU | Architecture | Clock | Flash | RAM
 nRFMicro | nRF52840 | 32-bit Cortex M4 | 64 Mhz | 1 Mb | 256 Kb
 Pro Micro | ATmega32u4 | 8-bit AVR | 8/16 Mhz (3.3V/5V) | 32 Kb | 2.5 Kb
 
-### Battery Life
-
-Author of https://github.com/sekigon-gonnoc/BLE-Micro-Pro commented on battery life [here](https://twitter.com/_gonnoc/status/1108306431579553794):
-
-_It higly depends on configuration and connection parameters which determine delay. With default parameters in master-slave configuration, current is 300uA while typing, <100uA in stanby (keyboard is connecting but you don't type), and <1uA in deep-sleep mode (no connection)._
-
-So at 0.2mA average it discharges a 130 mAh battery in about 130/0.2 = 650 hours (27 days). With 2500 mAh battery that would be about 2500/0.2 = 12500 hours (520 days).
-
-Also check out this video by [jpconstantineau](https://github.com/jpconstantineau):
-
-[![](http://img.youtube.com/vi/bMEYIw4oQrw/maxresdefault.jpg)](https://youtu.be/bMEYIw4oQrw)
-
 ## Disclaimer
 
 The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro) board and [nrf52]( https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52) QMK firmware branch by [sekigon-gonnoc](https://github.com/sekigon-gonnoc). I've made my own version using E73 module and other cheap components instead of rare Japanese ones. I've also added Li-Po charger, USB Type-C and a physical ON/OFF switch on board.
