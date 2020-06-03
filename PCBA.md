@@ -75,6 +75,15 @@ Basic testaments:
 4. Thou shall have VSS_PA capacitor connected separately of the common ground plane
 5. Thou shall have separate ground vias near every remaining capacitor of the RF block
 
+### Clearance area
+
+Antennas usually want unobstructed sides but we can't just provide that for the Pro Micro footprint.
+Luckily the antenna is omnidirectional, but the Pro Micro headers sure mess it up.
+
+See https://devzone.nordicsemi.com/f/nordic-q-a/38418/nrf52840-dongle-antenna-characteristics:
+
+![](https://devzone.nordicsemi.com/resized-image/__size/570x640/__key/communityserver-discussions-components-files/4/Radiation.png)
+
 ### Impedance matching trace
 
 Tracks on the PCB for the PCB antennas (and even chip antennas) should be carefully calculated and checked before putting in production. Ceramic antennas (chip antennas) are usually worse - they're smaller, have lower db than PCB antennas and have the same strict clearance requirements.
@@ -104,18 +113,13 @@ You can download PDFs and Altium design files here (use [altium2kicad](https://g
 
 * https://www.nordicsemi.com/Software-and-tools/Development-Kits/nRF52840-Dongle/Download
 
-Those antennas usually want unobstructed sides but we can't just provide that for the Pro Micro footprint.
-Luckily the antenna is omnidirectional, but the Pro Micro headers sure mess it up.
-
-See https://devzone.nordicsemi.com/f/nordic-q-a/38418/nrf52840-dongle-antenna-characteristics:
-
-![](https://devzone.nordicsemi.com/resized-image/__size/570x640/__key/communityserver-discussions-components-files/4/Radiation.png)
-
 Impedance matching trace and antenna example (from the Nordic Dongle altium files):
 
 ![](https://i.imgur.com/UHU6Qmm.jpg)
 
 * https://www.nordicsemi.com/Software-and-tools/Development-Kits/nRF52840-Dongle/Download
+
+### VSS_PA Capacitor
 
 Note **the C3 capacitor should be connected separately of the common ground** to enable harmonic filtering, use keepout area to keep it off the common GND plane. I don't know how that matters (it's still connected to the GND plane on the opposite end), but it is somehow important. See nRF52840 datasheet, page 542:
 
