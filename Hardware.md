@@ -99,7 +99,9 @@ The battery width could not exceed 13 mm to fit between the pin headers, length 
 
 #### Battery Life
 
-Author of https://github.com/sekigon-gonnoc/BLE-Micro-Pro commented on battery life [here](https://twitter.com/_gonnoc/status/1108306431579553794):
+Author of https://github.com/sekigon-gonnoc/BLE-Micro-Pro commented on battery life on twitter:
+
+* https://twitter.com/_gonnoc/status/1108306431579553794
 
 _It higly depends on configuration and connection parameters which determine delay. With default parameters in master-slave configuration, current is 300uA while typing, <100uA in stanby (keyboard is connecting but you don't type), and <1uA in deep-sleep mode (no connection)._
 
