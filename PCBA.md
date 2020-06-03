@@ -132,6 +132,10 @@ See Nordic PCB antenna in the project footprints. Note that BlueNano (832 chip) 
 
 * http://www.ti.com/lit/an/swra117d/swra117d.pdf
 
+Another similar project, TinyPICO (https://github.com/tinypico/tinypico-hardware) uses 3D antenna (proant 440). It's absurdly large but has 75% efficiency (PCB antennas can't go over 50%).
+
+![](https://i.imgur.com/BPYjjLR.jpg)
+
 ### Fabrication files
 
 Along with the gerbers you also need bill of materials (BOM) and a component placement list (CPL):
