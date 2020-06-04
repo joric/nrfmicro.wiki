@@ -16,7 +16,7 @@ Also check out alternative bluetooth stacks:
 * https://github.com/apache/mynewt-nimble (NimBLE - open source softdevice for Nordic)
 * https://www.zephyrproject.org (GPL2+ licensed Bluetooth platform, sadly not a library)
 
-NimBLE looks promising for [merging into QMK upstream](https://discord.com/channels/440868230475677696/568161140534935572/717858292445216820). Finally!
+NimBLE (same license as ChibiOS) looks promising for [merging into QMK upstream](https://discord.com/channels/440868230475677696/568161140534935572/717858292445216820). Finally!
 
 ### RGB sync
 How the RGB sync feature works basically: master is NUS (Nordic UART Service) central, slave is peripheral, the connection is bidirectional, so along with receiving keystrokes from slave, master can also use `ble_nus_c_string_send` to send RGB sync packet to slave and slave can receive that data with `ble_nus_recv_bytes`. Related links (the commit adds reverse communication from master to slave and RGB sync, the eeprom file adds eeprom support, sekigon just used a stub):
