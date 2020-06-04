@@ -153,7 +153,7 @@ BlueNano (832 chip) antenna is based on the TI Aplication note 43 (it's similar 
 
 * http://www.ti.com/lit/an/swra117d/swra117d.pdf
 
-Another similar project, TinyPICO (https://www.tinypico.com) uses 3D antenna (proant 440). It's absurdly large but has 75% efficiency (PCB antennas can't do 50%, ceramic antennas are even worse).
+Another similar project, TinyPICO (https://www.tinypico.com) uses 3D antenna (proant 440). It's absurdly large but has 75% efficiency (PCB antennas barely do 50%, ceramic antennas are even worse).
 
 ![](https://i.imgur.com/BPYjjLR.jpg)
 
