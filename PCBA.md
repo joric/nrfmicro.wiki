@@ -71,7 +71,7 @@ Basic checkpoints (miss anything and it won't work):
 
 1. Clearance area
 2. 50 Ohm impedance matching trace
-3. Components should be placed directly on the impedance matching trace without stubs
+3. Components placed directly on the impedance matching trace without stubs
 4. VSS_PA capacitor connected separately from the common ground plane
 5. Separate ground vias near every remaining capacitor of the RF block
 
