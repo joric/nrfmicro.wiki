@@ -63,17 +63,17 @@ Schematic is mostly taken from the [reference layouts](http://infocenter.nordics
 
 ## Antenna design
 
-If you're designing PCB antenna that should be your bible (please read):
+If you're designing PCB antenna that should help (please read):
 
 * [AN91445 - Antenna Design and RF Layout Guidelines](https://www.cypress.com/file/136236/download)
 
-Basic testaments:
+Basic checkpoints:
 
-1. Thou shall have proper clearance area
-2. Thou shall have 50 Ohm impedance matching trace
-3. Thou shall place components directly on the impedance matching trace without stubs
-4. Thou shall have VSS_PA capacitor connected separately from the common ground plane
-5. Thou shall have separate ground vias near every remaining capacitor of the RF block
+1. Proper clearance area
+2. 50 Ohm impedance matching trace
+3. Components placed directly on the impedance matching trace without stubs
+4. VSS_PA capacitor connected separately from the common ground plane
+5. Separate ground vias near every remaining capacitor of the RF block
 
 ### Clearance area
 
