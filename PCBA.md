@@ -92,14 +92,16 @@ RF circuit usually includes 0 ohms resistor that can be changed later, the 50 oh
 
 Impedance matching trace calculators:
 
-* AppCad: http://www.hp.woodshot.com (see "Coplanar Waveguide" for the 50 ohms track)
-* Saturn PCB design: https://saturnpcb.com/pcb_toolkit ("Conductor Impedance", haven't used)
-
-There's also a PCB calculator built in the Kicad launcher:
+There's a PCB calculator built in the Kicad launcher:
 
 ![](https://i.imgur.com/vZjj8Zk.jpg)
 
 Apparently the 50 ohm track should be 1mm wide with 0.2 mm gap, length doesn't really matter much.
+
+There are also other calculators:
+
+* AppCad: http://www.hp.woodshot.com (see "Coplanar Waveguide" for the 50 ohms track)
+* Saturn PCB design: https://saturnpcb.com/pcb_toolkit ("Conductor Impedance", haven't used)
 
 See Nordic USB dongle schematic (N.C. means Not Connected, this part is optional for tuning):
 
