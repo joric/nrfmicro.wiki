@@ -67,7 +67,7 @@ If you're designing PCB antenna that should help (please read):
 
 * [AN91445 - Antenna Design and RF Layout Guidelines](https://www.cypress.com/file/136236/download)
 
-Basic checkpoints (miss anything - it won't work):
+Basic checkpoints (miss anything and it won't work):
 
 1. Clearance area
 2. 50 Ohm impedance matching trace
