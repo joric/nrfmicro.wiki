@@ -21,9 +21,9 @@ NimBLE (same license as ChibiOS) looks promising for [merging into QMK upstream]
 ### RGB sync
 How the RGB sync feature works basically: master is NUS (Nordic UART Service) central, slave is peripheral, the connection is bidirectional, so along with receiving keystrokes from slave, master can also use `ble_nus_c_string_send` to send RGB sync packet to slave and slave can receive that data with `ble_nus_recv_bytes`. There's no much traffic, it doesn't affect the battery, it sends RGB config once when you change the mode. Related links (the commit adds reverse communication from master to slave and RGB sync, the eeprom file adds eeprom support because sekigon just used a stub):
 
+* https://github.com/sekigon-gonnoc/qmk_firmware/issues/28 (enabling LEDs from battery)
 * https://github.com/joric/qmk/commit/b6363608f97c91fdfb4b28cb1c48832b1bb8e9b2
 * https://github.com/joric/qmk/blob/nrf52-jorne/tmk_core/common/nrf/eeprom.c
-* https://github.com/sekigon-gonnoc/qmk_firmware/issues/28 (enabling LEDs on battery)
 
 #### Video
 
