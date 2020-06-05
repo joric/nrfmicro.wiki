@@ -24,6 +24,8 @@ P1.6  |B5    |PIN12 |PIN13 |B6    |P1.11
 * P0.26 - SWITCH_PIN (since 0.03)
 * P1.09 - POWER_PIN (since 1.0)
 * P0.04 - BATTERY_PIN (since 1.1)
+* P0.07 - STAT (since 1.2)
+* P0.05 - PROG (since 1.2)
 
 ### E73-2G4M08S1C Pinout
 
