@@ -37,11 +37,11 @@ P1.6  |B5    |PIN12 |PIN13 |B6    |P1.11
 
 ## E73-2G4M08S1C Schematic
 
-(From the PDF here: http://www.ebyte.com/en/downpdf.aspx?id=445)
-
 ![](https://i.imgur.com/RRqmXEO.jpg)
 
 ### E73-2G4M08S1C Notes 
+
+(From the PDF here: http://www.ebyte.com/en/downpdf.aspx?id=445)
 
 * It is recommended to use a DC stabilized power supply. The power supply ripple factor is as small as possible and
 the module needs to be reliably grounded.
