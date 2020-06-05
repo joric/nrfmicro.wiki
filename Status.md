@@ -1,4 +1,5 @@
 ## Build log
+* 2020-06-05 - Got 1.2 PCBs from JLCPCB ($5 for 30 pcs)
 * 2020-05-14 - Drafted [1.2 pre-release](https://github.com/joric/nrfmicro/releases/tag/1.2) (high voltage mode, no AP2112K), ordered PCBs for testing.
 * 2020-05-09 - Ordered 1.2 alpha boards (sadly no 2-nd schottky for powering from TRRS)
 * 2020-05-07 - [RGB sync](https://youtu.be/db0lufQQNZY), eeprom.c from https://github.com/chie4hao/qmk_firmware_nrf52840
