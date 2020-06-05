@@ -34,6 +34,10 @@ As of 25 April 2020, Nice!nano 1.0 design exposes 21 pins via thru hole and 2 ex
 
 As of 29 May 2020, the final, more public IC posted to r/mk: https://redd.it/gsszq7 and r/mm https://redd.it/gst1n6
 
+#### Pinout
+
+![](https://i.imgur.com/6Ehn2Nz.jpg)
+
 ### Adafruit ItsyBitsy nRF52840 Express
 
 * https://www.adafruit.com/product/4481
