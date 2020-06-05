@@ -145,8 +145,6 @@ DK uses a straight monopole antenna instead of the meander one, more info:
 
 * https://infocenter.nordicsemi.com/pdf/nwp_008.pdf (printed monopole antennas)
 
-See Nordic PCB antenna in the project footprints.
-
 ### Alternatives
 
 * BlueNano (832 chip) antenna is based on the TI Aplication note 43 (it's similar to the nordic one but has a clear grounding point): http://www.ti.com/lit/an/swra117d/swra117d.pdf
