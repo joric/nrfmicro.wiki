@@ -35,7 +35,7 @@ There's a whole bunch of SOT-23-5 chargers it seems https://www.aliexpress.com/i
 TP4054 TP4055 TP4065 all SOT-23-5 all MCP73831 clones. Hell knows why I went MCP73831 at the time. Bad decision. It's just that Adafruit feather uses it. I'd probably use TP4054 in for the next build.
 
 Also disabling the charger that uses a pre-defined PROG resistor is also super easy, you don't need MCP73811 for that.
-Just cut the line after the resistor and put an analog pin there. It's officially disabled when the PROG pin floats, so set it to 0 to enable, set it to input (high-z) to disable, that's basically it.
+Just cut the line after the resistor and put an analog pin there. It's officially disabled when the PROG pin floats, so set it to 0 to enable, set it to input (default high-z state) to disable, that's basically it.
 
 ![](https://i.imgur.com/oK58d9B.png)
 
