@@ -166,7 +166,7 @@ It looks like an attempt to get around Nordic/QMK licensing issues (are there an
 
 Unfortunately it was closed source last time I checked and it's almost impossible to proxy because it only works with a fixed set of BMP pins, so you'd need to reimplement all the API from scratch. It's also incompatible with the Adafruit bootloader (adresses slightly overlap).
 
-The blob is distributed as UF2 and it's called "BLE Micro Pro Bootloader" (it's not really a bootloader):
+The blob is distributed as UF2 and it's called "BLE Micro Pro Bootloader":
 
 * https://github.com/sekigon-gonnoc/BLE-Micro-Pro/releases
 
