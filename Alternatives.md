@@ -24,7 +24,7 @@ Pro-Micro compatible. Uses midmount USB-C connector. Has nRF52840 soldered on bo
 * https://redd.it/gsszq7 (the final IC posted on r/mk, 29 May 2020)
 * https://redd.it/gst1n6 (IC posted on r/mm)
 
-![](https://docs.nicekeyboards.com/_images/nicenano.jpg)
+![](https://i.imgur.com/fha5q9V.jpg)
 
 _I just ordered v0.2 with a fixed power system from my PCB maker. I expect to get them in a month... Maybe. I'm currently using two of these to type on a split Lily58 Pro wirelessly-sort of. The firmware I'm using is a modified version of QMK that has a lot of shortfalls. If v0.2 turns out good, and I have a base level firmware working, I will start a group buy._ (12 Apr 2020, from [Discord](https://discord.gg/CHd6hUy))
 
@@ -36,7 +36,7 @@ As of 29 May 2020, the final, more public IC posted to r/mk: https://redd.it/gss
 
 #### Pinout
 
-![](https://docs.nicekeyboards.com/_images/pinout.png)
+![](https://i.imgur.com/rox9dad.png)
 
 ### Adafruit ItsyBitsy nRF52840 Express
 
