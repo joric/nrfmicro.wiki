@@ -13,8 +13,8 @@ Also check out alternative firmware: https://github.com/jpconstantineau/BlueMicr
 
 Also check out alternative bluetooth stacks:
 
-* https://github.com/apache/mynewt-nimble (NimBLE - open source softdevice for Nordic)
 * https://www.zephyrproject.org (GPL2+ licensed Bluetooth platform, sadly not a library)
+* https://github.com/apache/mynewt-nimble (NimBLE - open source SoftDevice for Nordic)
 
 NimBLE (same license as ChibiOS) looks promising for [merging into QMK upstream](https://discord.com/channels/440868230475677696/568161140534935572/717858292445216820). Finally!
 
