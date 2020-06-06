@@ -29,8 +29,6 @@ P1.6  |B5    |PIN12 |PIN13 |B6    |P1.11
 
 ### E73-2G4M08S1C Pinout
 
-E73-2G4M08S1C module datasheet: http://www.ebyte.com/en/downpdf.aspx?id=445
-
 ![E73-2G4M08S1C Pinout](https://i.imgur.com/E21XkfW.jpg)
 
 ![E73-2G4M08S1C Size](https://camo.githubusercontent.com/6debec873725a8dafb4ef04175977062d888e819/68747470733a2f2f692e696d6775722e636f6d2f7350336f5149362e706e67)
@@ -43,7 +41,7 @@ E73-2G4M08S1C module datasheet: http://www.ebyte.com/en/downpdf.aspx?id=445
 
 ### E73-2G4M08S1C Notes 
 
-(From the PDF here: http://www.ebyte.com/en/downpdf.aspx?id=445)
+(From the datasheet here: http://www.ebyte.com/en/downpdf.aspx?id=445)
 
 * It is recommended to use a DC stabilized power supply. The power supply ripple factor is as small as possible and
 the module needs to be reliably grounded.
