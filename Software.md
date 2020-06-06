@@ -163,9 +163,7 @@ It looks like an attempt to get around Nordic/QMK licensing issues (are there an
 
 Unfortunately it was closed source last time I checked and it's almost impossible to proxy because it only works with a fixed set of BMP pins, so you'd need to reimplement all the API from scratch. It's also incompatible with the Adafruit bootloader.
 
-If you want it opensourced, bug sekigon here: https://discord.gg/MqufYtS
-
-As of May 2020 I have no idea if he's going to opensource this closed source blob. I can't even tell if he has slightest intention to do so or not. As a speculation there could be another QMK inside it. It duplicates so much stuff it ends up with its own matrix/encoder/etc implementation.
+If you want it opensourced, bug sekigon here: https://discord.gg/MqufYtS. As of May 2020 I have no idea if he's going to opensource this closed source blob. I can't even tell if he has slightest intention to do so or not. As a speculation there could be another QMK inside it. It duplicates so much stuff it ends up with its own matrix/encoder/etc implementation.
 
 ## References
 
