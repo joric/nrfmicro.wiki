@@ -1,6 +1,6 @@
 Welcome to the nRFMicro hardware wiki! 
 
-Read about alternative and prebuilt boards ([**check out Nice!nano IC**](https://github.com/joric/nrfmicro/wiki/Alternatives#nicenano)) in the [[Alternatives]] article.
+Read about alternative and prebuilt boards ([**check out Nice!nano IC in the Alternatives article**](https://github.com/joric/nrfmicro/wiki/Alternatives#nicenano)).
 
 nRFMicro-based keyboards wiki moved here: http://github.com/joric/qmk/wiki
 
