@@ -25,11 +25,9 @@ You don't really need to disable the charger though. It's never strictly 4.2V if
 
 It's probably possible to get rid of the battery measuring voltage divider altogether (minus 2 resistors) and use internal input [VDDHDIV5](https://devzone.nordicsemi.com/f/nordic-q-a/46513/how-to-measure-battery-voltage-4-2v-3-0v-without-external-resistors-on-nrf52840) of SAADC. Still needs 10 uH inductor for the high voltage mode. But without the divider we get precisely 5V from the power source selector if we're connected to USB.
 
-It's probably worth considering using a smarter charger, like STC3100 with a built in battery gauge (current in/current out over time), but it's a bit counterintuitive and pretty expensive overall: STC3100 costs $1-$1.5 while SOT-23-5 TP4054 or TP4055 cost like $0.05. Current gives way more accurate measurement in terms of battery capacity though, voltage is superflat almost the entire discharge time.
+It's probably worth considering using a smarter charger, like STC3100 with a built in battery gauge (current in/current out over time), but it's a bit counterintuitive and pretty expensive overall: STC3100 costs $1-$1.5 while SOT-23-5 TP4054 or TP4055 cost like $0.05. Current gives way more accurate measurement in terms of battery capacity though, voltage is superflat almost the entire discharge time. Also controlled via I2C, that might be too complicated.
 
 ![](https://devzone.nordicsemi.com/cfs-file/__key/communityserver-discussions-components-files/4/e3e3e3e3.png)
-
-Might be a better choice to use STC3100 really due to the integrated battery current gauge but boy it's so expensive. 30 fold of tp4054. $0.05 vs $1.5. Also controlled via I2C, might be overcomplicated really.
 
 There's a whole bunch of SOT-23-5 chargers it seems ([TP4054, TP4055, TP4065](https://www.aliexpress.com/item/4001017358928.html)), all SOT-23-5 all MCP73831 clones. Hell knows why I went MCP73831 at the time, bad decision, it's just that Adafruit feather uses it, I'll probably go with TP4054 for the next build. The cheapest substitute with the english datasheet is LN2054Y42AMR (used in nice!nano).
 
