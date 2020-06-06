@@ -45,8 +45,6 @@ When the board is flipped upside down, reception issues aside, E73 modules are s
 
 ![](https://i.imgur.com/0ePD3N0.jpg)
 
-"After fabrication is complete, remove any excess using a file or a sledgehammer."
-
 You might need to file the sides of the E73 module a little bit (it needs to be done before soldering).
 
 Video:
