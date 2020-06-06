@@ -13,7 +13,7 @@ Runs QMK firmware (open source [nrf52 branch](https://github.com/sekigon-gonnoc/
 
 ![](https://booth.pximg.net/c/620x620/9eb59d13-a644-4951-8279-08a5340df148/i/1177319/2aa406c2-97a5-445d-8579-af781a6cc70d_base_resized.jpg)
 
-### Nice!nano
+### nice!nano
 
 Pro-Micro compatible. Uses midmount USB-C connector. Has nRF52840 soldered on board. Built in Li-Po charger (MCP73831-based). Has 3+ extra GPIO pins. Runs QMK firmware. Currently in IC stage. Closed source hardware (based on the reference nRF52840 QIAA layout with the PCB antenna). The board height is about 3.2 mm (0.55mm thinner than Pro Micro).
 
