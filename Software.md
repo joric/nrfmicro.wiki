@@ -151,6 +151,10 @@ Example output:
 <info> app: Connected to the slave keyboard
 ```
 
+## Reception issues
+
+See https://github.com/joric/nrfmicro/wiki/Issues#reception
+
 ## BLE-Micro-Pro "Default Firmware"
 
 There's a new firmware that reads json layouts from the USB drive (not ported yet), related links:
