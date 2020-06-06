@@ -195,7 +195,7 @@ His another recent video:
 
 [![](http://img.youtube.com/vi/3ojTlSJr4NA/maxresdefault.jpg)](https://youtu.be/3ojTlSJr4NA)
 
-Slightly newer video about nRFMicro 1.1:
+Video about nRFMicro 1.1:
 
 [![](http://img.youtube.com/vi/7bNX6ZIGcIc/maxresdefault.jpg)](https://youtu.be/7bNX6ZIGcIc)
 
