@@ -183,8 +183,6 @@ Use any spare through-hole LED for testing. Connect LED+ to VCC pin and test all
 
 ## Videos
 
-**It does not need a hot air station**, it's just faster for me to build it this way.
-
 [![](http://img.youtube.com/vi/hTTLyR1nII0/maxresdefault.jpg)](https://youtu.be/hTTLyR1nII0)
 
 Slower pace video from [jpconstantineau](https://www.reddit.com/user/jpconstantineau) about soldering [nrfMicro v2](https://github.com/joric/nrfmicro/wiki/Alternatives#nrfmicro-v2) (same E73 module):
