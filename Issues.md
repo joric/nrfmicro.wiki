@@ -49,6 +49,10 @@ When the board is flipped upside down, reception issues aside, E73 modules are s
 
 You might need to file the sides of the E73 module a little bit (it needs to be done before soldering).
 
+Video:
+
+[![](http://img.youtube.com/vi/ckfX9zsFPag/0.jpg)](https://youtu.be/ckfX9zsFPag)
+
 ## Version 1.1 issues
 
 ### TRRS cable messes up the Switch pin on nRFMicro 1.1
