@@ -34,7 +34,7 @@ Might be a better choice to use STC3100 really due to the integrated battery cur
 There's a whole bunch of SOT-23-5 chargers it seems ([TP4054, TP4055, TP4065](https://www.aliexpress.com/item/4001017358928.html)), all SOT-23-5 all MCP73831 clones. Hell knows why I went MCP73831 at the time, bad decision, it's just that Adafruit feather uses it, I'll probably go with TP4054 for the next build. The cheapest substitute with the english datasheet is LN2054Y42AMR (used in nice!nano).
 
 Also disabling the charger that uses a pre-defined PROG resistor is also super easy, you don't need MCP73811 for that.
-Just cut the line after the resistor and put an analog pin there. Set it to 0 to enable, set it to input (default high-z state) to disable. It's the official way to disable a charger, from the datasheet.
+Just cut the line after the resistor and put an analog pin there. Set it to 0 to enable, set it to input (default high-z state) to disable. It's an official datasheet way to disable a charger.
 
 ![](https://i.imgur.com/oK58d9B.png)
 
