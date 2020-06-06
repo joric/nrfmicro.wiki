@@ -6,6 +6,7 @@ PCB gerbers for version 1.1 are now published on PCBS.io. I tried OSHPark's "Aft
 
 * https://pcbs.io/share/46enW ($3.77 for 4 pcs, including shipping, preferred)
 * https://oshpark.com/shared_projects/4ov7EnoB (better quality, $4.70 for 3 pcs, including shipping)
+* https://jlcpcb.com (you can order 30 boards for about $5 but shipping will cost another $15)
 
 ## Bill of materials
 
