@@ -36,7 +36,7 @@ As of 29 May 2020, the final, more public IC posted to r/mk: https://redd.it/gss
 
 #### Pinout
 
-![](https://i.imgur.com/6Ehn2Nz.jpg)
+![](https://docs.nicekeyboards.com/_images/pinout.png)
 
 ### Adafruit ItsyBitsy nRF52840 Express
 
