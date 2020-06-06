@@ -33,7 +33,7 @@ There's a whole bunch of SOT-23-5 chargers it seems ([TP4054, TP4055, TP4065](ht
 
 Disabling a charger that uses a pre-defined PROG resistor is also super easy, you don't need MCP73811 with EN pin. Just cut the line after the resistor and put a pin there. Set it to 0 to enable, set it to input (default high-z state) to disable. It's an official datasheeted way to disable a charger.
 
-![](https://i.imgur.com/oK58d9B.png)
+![](https://i.imgur.com/jSSHjzq.png)
 
 It's probably even better when the charger is disabled by default, people using non-chargeable batteries all the time, getting a Li-Po is somewhat more complicated.
 
