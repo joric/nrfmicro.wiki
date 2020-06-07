@@ -38,7 +38,7 @@ There's almost no wiggle room on a board this size so I had to remap GPIO pins t
 * Q. What's the battery life?
 * A. 2 weeks on a tiny 100 mAh battery, a year on a 2500 mAh battery
 * Q. Is there a noticeable lag?
-* A. Please stop. BLE latency is officially 1.3 ms.
+* A. BLE latency is officially 1.3 ms, so no.
 
 ## Pictures
 
