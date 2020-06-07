@@ -34,8 +34,7 @@ There's almost no wiggle room on a board this size so I had to remap GPIO pins t
 * Q. Do you sell them?
 * A. No. It's a DIY project for kids. It's NOT suitable for mass production. See [[PCBA]].
 * Q. Do I still need TRRS cable for the wireless split keyboard?
-* A. Yes. This one:
-![Submarine cable cross-section](https://s3-us-west-1.amazonaws.com/hmt-forum/submarine_cable_crosssection.jpg)
+* A. No.
 
 ## Pictures
 
