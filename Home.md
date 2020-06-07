@@ -38,7 +38,7 @@ There's almost no wiggle room on a board this size so I had to remap GPIO pins t
 * Do I still need TRRS cable for the wireless split keyboard?
 * **No. It is, however, supported in the wired mode (no charging over TRRS though).**
 * Is there a noticeable lag while typing?
-* **BLE latency is officially 1.3 ms, so no, there's no lag.**
+* **BLE latency is officially 1.3 ms, so no, there's theoretically no lag.**
 
 ## Pictures
 
