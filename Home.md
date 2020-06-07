@@ -31,14 +31,14 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 There's almost no wiggle room on a board this size so I had to remap GPIO pins to the closest positions (see [[Pinout]]). The rest is taken from the [Adafruit Feather schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png) almost verbatim (see [[Alternatives]]), considering E73-2G4M08S1C modules have different layout and lack a few pins.
 
 ## FAQ
-* **Do you sell them?**
-* No. It's a DIY project for kids. It's NOT suitable for mass production. See [[PCBA]].
-* **What's the battery life?**
-* 2 weeks on a 100 mAh battery, a year on a 2500 mAh battery. Charger is built in.
-* **Do I still need TRRS cable for the wireless split keyboard?**
-* No. It is, however, supported in the wired mode (no charging over TRRS though).
-* **Is there a noticeable lag while typing?**
-* BLE latency is officially 1.3 ms, so no, there's no lag.
+* Do you sell them?
+* **No. It's a DIY project for kids. It's NOT suitable for mass production. See [[PCBA]].**
+* What's the battery life?
+* **2 weeks on a 100 mAh battery, a year on a 2500 mAh battery. Charger is built in.**
+* Do I still need TRRS cable for the wireless split keyboard?
+* **No. It is, however, supported in the wired mode (no charging over TRRS though).**
+* Is there a noticeable lag while typing?
+* **BLE latency is officially 1.3 ms, so no, there's no lag.**
 
 ## Pictures
 
