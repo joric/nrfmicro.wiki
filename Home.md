@@ -36,7 +36,7 @@ There's almost no wiggle room on a board this size so I had to remap GPIO pins t
 * Q. Do I still need TRRS cable for the wireless split keyboard?
 * A. No.
 * Q. What's the battery life?
-* A. 2 weeks on a tiny 100 mAh battery, a year on a 2500 mAh battery
+* A. 2 weeks on a 100 mAh battery, a year on a 2500 mAh battery
 * Q. Is there a noticeable lag?
 * A. BLE latency is officially 1.3 ms, so no.
 
