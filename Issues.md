@@ -23,6 +23,12 @@ Charger can be briefly switched off to read and display the Li-Po's actual value
 
 You don't really need to disable the charger though. It's never strictly 4.2V if the battery is charging (see CC/CV phase, it's mostly constant current rather than constant voltage) so you can measure the battery pretty accurately (considering USB on/off state) with the charger turned on.
 
+Disabling a charger that uses a pre-defined PROG resistor is also super easy, you don't need MCP73811 with EN pin. Just cut the line after the resistor and put a pin there. Set it to 0 to enable, set it to input (default high-z state) to disable. It's the official documented way to disable a charger.
+
+![](https://i.imgur.com/jSSHjzq.png)
+
+It's probably even better when the charger is disabled by default, people using non-chargeable batteries all the time, getting a Li-Po is somewhat more complicated.
+
 It's probably possible to get rid of the battery measuring voltage divider altogether (minus 2 resistors) and use internal input [VDDHDIV5](https://devzone.nordicsemi.com/f/nordic-q-a/46513/how-to-measure-battery-voltage-4-2v-3-0v-without-external-resistors-on-nrf52840) of SAADC. Still needs 10 uH inductor for the high voltage mode. Sadly, without the divider we can't measure the battery when the USB is on.
 
 It's probably worth considering using a smarter charger, like STC3100 with a built in battery gauge (current in/current out over time), but it's controlled via I2C, so that might be too complicated and it's pretty expensive overall: STC3100 costs $1-$1.5 while SOT-23-5 TP4054 or TP4055 cost like $0.05. Current gives way more accurate measurement in terms of battery capacity though, voltage is superflat almost the entire discharge time.
@@ -30,12 +36,6 @@ It's probably worth considering using a smarter charger, like STC3100 with a bui
 ![](https://devzone.nordicsemi.com/cfs-file/__key/communityserver-discussions-components-files/4/e3e3e3e3.png)
 
 There's a whole bunch of SOT-23-5 chargers it seems ([TP4054, TP4055, TP4065](https://www.aliexpress.com/item/4001017358928.html)), all SOT-23-5 all MCP73831 clones. Using MCP73831 at the time probably was a bad decision, it's just that Adafruit feather uses it. It's worth to go with TP4054 next time. The cheapest substitute with the english datasheet is LN2054Y42AMR.
-
-Disabling a charger that uses a pre-defined PROG resistor is also super easy, you don't need MCP73811 with EN pin. Just cut the line after the resistor and put a pin there. Set it to 0 to enable, set it to input (default high-z state) to disable. It's the official documented way to disable a charger.
-
-![](https://i.imgur.com/jSSHjzq.png)
-
-It's probably even better when the charger is disabled by default, people using non-chargeable batteries all the time, getting a Li-Po is somewhat more complicated.
 
 ### Voltage drop from EXT_VCC source
 
