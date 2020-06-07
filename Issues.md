@@ -16,10 +16,8 @@ This board uses high voltage mode (it is a Nordic term meaning we're using 5V di
 
 ### Charger
 
-Charger can be briefly switched off to read and display the Li-Po's actual value while charging.
-
-* MCP73811 Has a separate EN pin. PROG pin sets the charging current, 0 - 85 mA, 1 - 450 mA.
-* MCP73831 Disabled by setting PROG input to float (high-z). 13K pull-down sets ~77 mA current.
+Charger can be briefly switched off to read and display the Li-Po's actual value while charging. 
+Current schematic uses MCP73811 charger by default - it has a separate EN pin. PROG pin sets the charging current, 0 - 85 mA, 1 - 450 mA. You can also use MCP73831, which is disabled by setting PROG input to float (high-z) and 13K software pull-down on PROG sets ~77 mA current.
 
 * There's a whole bunch of SOT-23-5 chargers it seems ([TP4054, TP4055, TP4065](https://www.aliexpress.com/item/4001017358928.html)), all SOT-23-5 all MCP73831 clones. Using MCP73831 at the time probably was a bad decision, it's just that Adafruit feather uses it. It's worth to go with TP4054 next time. The cheapest substitute with the english datasheet is LN2054Y42AMR.
 
