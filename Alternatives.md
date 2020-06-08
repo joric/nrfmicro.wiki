@@ -269,6 +269,27 @@ Not widely available but have a higher chance to be merged into QMK (better lice
 
 ![](https://media.digikey.com/Photos/STMicro%20Photos/MFG_P-NUCLEO-WB55.jpg)
 
+## Non-wireless boards
+
+### Elite-C
+
+Non-wireless, Atmega32u4 based. V4 version introduces midmount connector to make board thinner.
+
+* https://www.hidtech.ca/?product=elite-c
+* https://deskthority.net/wiki/Elite-C
+* https://keeb.io/products/elite-c-usb-c-pro-micro-replacement-arduino-compatible-atmega32u4
+
+![](https://www.hidtech.ca/wp-content/uploads/2019/09/elite-c.18.jpg) ![]https://www.hidtech.ca/wp-content/uploads/2019/09/elite-c.19.jpg
+
+### ShiroMicro
+
+Non-wireless, Atmega32u4 based. Also known as AoMicro but in blue (Ao in Japanese).
+
+* https://github.com/elfmimi/MMCProMicro
+* https://www.reddit.com/r/crkbd/comments/gsomak/ao_blue_crkbd_with_aomicros/
+
+![](https://i.redd.it/j62m322cun151.jpg)
+
 
 ## References
 
