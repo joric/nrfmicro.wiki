@@ -8,6 +8,7 @@ This board uses high voltage mode (it is a Nordic term meaning we're using 5V di
 
 ![](https://i.imgur.com/ANtTj1o.jpg)
 
+![](https://i.imgur.com/7388qZF.jpg)
 ### Unregulated output
 
 * Some keyboards (e.g. HHKB Pro 2, see [hhkb_ble](https://github.com/joric/qmk/wiki/hhkb_ble)) want regulated 3.3V for the peripherals to work reliably. That would need an LDO voltage regulator on the board. The advantage of LDO is that there's EN pin so you could get rid of the power mosfet, the disadvantage is that LDO doesn't work in reverse so you would need to add another schottky diode for the TRRS input.
