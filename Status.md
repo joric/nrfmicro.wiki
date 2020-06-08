@@ -1,5 +1,5 @@
 ## Build log
-* 2020-06-08 - Soldered and tested 1.2pr PCBs. Does not work. I'm getting 0.5V on VCC. Maybe firmware problem.
+* 2020-06-08 - Soldered 1.2pr PCB. Does not work. Got 0.5V on VCC. Maybe firmware problem.
 * 2020-06-05 - Got 1.2 PCBs from JLCPCB ($5 for 30 pcs). Now up to soldering and some testing.
 * 2020-05-14 - Drafted [1.2 pre-release](https://github.com/joric/nrfmicro/releases/tag/1.2) (high voltage mode, no AP2112K), ordered PCBs for testing.
 * 2020-05-09 - Ordered 1.2 alpha boards (sadly no 2-nd schottky for powering from TRRS)
