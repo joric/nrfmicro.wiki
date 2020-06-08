@@ -58,7 +58,7 @@ Video:
 
 ### Unshielding the module
 
-1.2 revisions supposed to be unshielded to be thinner. Shelding is soldered in 4 places and it's very pretty to remove. You can try sticking tweezers into the vertical slid along one of the corners and pry it open on one side so you can get a good grip and use a lever to create tension, then heat all the soldering points one by one and remove the shielding.
+1.2 revisions supposed to be unshielded to be thinner. Shelding is soldered in 4 places and it's very pretty to remove. You can try sticking tweezers into the vertical slid along one of the corners and pry it open on one side so you can use them as a lever to create tension, then heat all the soldering points one by one and remove the shielding.
 
 ## Version 1.1 issues
 
