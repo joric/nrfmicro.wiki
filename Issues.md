@@ -56,6 +56,10 @@ Video:
 
 [![](http://img.youtube.com/vi/ckfX9zsFPag/0.jpg)](https://youtu.be/ckfX9zsFPag)
 
+### Unshielding the module
+
+1.2+ revisions are supposed to be unshielded to be thinner. Sheld is soldered in 4 places and it's almost impossible to remove. You can try to stick tweezers into the slid on the side and pry it open so you can get a good grip and use a lever to create tension, then heat all the soldering points one by one and remove the shielding.
+
 ## Version 1.1 issues
 
 ### TRRS cable messes up the Switch pin on nRFMicro 1.1
