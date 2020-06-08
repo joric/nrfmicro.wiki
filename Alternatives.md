@@ -293,6 +293,23 @@ Non-wireless, Atmega32u4 based. Also known as AoMicro but in blue (Ao in Japanes
 ![](https://i.redd.it/j62m322cun151.jpg)
 
 
+### Proton-C
+
+Non-wireless, STM32-based. Official QMK hardware (split keyboard support has been recently pushed to upstream)
+
+* https://qmk.fm/proton-c/
+
+![](https://i.imgur.com/GdsN1Rd.jpg)
+
+### Goldfish
+
+Non-wireless, Atmega32u4-based, uses midmount USB-C connector.
+
+* https://geekhack.org/index.php?topic=93571.0
+* https://github.com/Dr-Derivative/Goldfish
+
+![](https://i.imgur.com/NThQN4L.png) ![](https://i.imgur.com/WIE2VP1.png)
+
 ## References
 
 * https://www.nordicsemi.com/Software-and-tools/3rd-Party/3rd-party-modules
