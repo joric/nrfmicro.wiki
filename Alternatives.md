@@ -271,6 +271,8 @@ Not widely available but have a higher chance to be merged into QMK (better lice
 
 ## Non-wireless boards
 
+This section is given just for the reference
+
 ### Elite-C
 
 Non-wireless, Atmega32u4 based. V4 version introduces midmount connector to make board thinner.
@@ -279,7 +281,7 @@ Non-wireless, Atmega32u4 based. V4 version introduces midmount connector to make
 * https://deskthority.net/wiki/Elite-C
 * https://keeb.io/products/elite-c-usb-c-pro-micro-replacement-arduino-compatible-atmega32u4
 
-![](https://www.hidtech.ca/wp-content/uploads/2019/09/elite-c.18.jpg) ![]https://www.hidtech.ca/wp-content/uploads/2019/09/elite-c.19.jpg
+![](https://www.hidtech.ca/wp-content/uploads/2019/09/elite-c.18.jpg) ![](https://www.hidtech.ca/wp-content/uploads/2019/09/elite-c.19.jpg)
 
 ### ShiroMicro
 
