@@ -1,4 +1,4 @@
-## Version 1.2 Pre-Release issues
+## Version 1.2 Pre-Release
 
 This section is about [nRFMicro 1.2 Pre-Release](https://github.com/joric/nrfmicro/releases/tag/1.2) (PCBs are already in production).
 
