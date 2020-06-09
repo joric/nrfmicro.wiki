@@ -6,6 +6,17 @@ This section is about [nRFMicro 1.2 Pre-Release](https://github.com/joric/nrfmic
 
 ![](https://i.imgur.com/ANtTj1o.jpg)
 
+### High Voltage mode
+
+This board uses high voltage mode (it is a Nordic term meaning we're using 5V directly from USB, without an external voltage regulator, there's an internal one in the MCU, usually set to 1.8V). There's no regulator on the board, meaning VCC output is unregulated 3-5V from the battery/USB selector. I can't use internal regulator for VCC output because it's only 25 mA and it won't fly with RGB LEDs.
+
+Due to the low 1.8V core voltage we can't use regular onboard LED, voltage drop is too high. Blue LEDs don't work, green LEDs are super-dim, the best brightness you get with the red onboard LED.
+
+* https://www.circuitbread.com/ee-faq/the-forward-voltages-of-different-leds
+* https://www.petervis.com/electronics/led/led-resistor-calculator.html
+
+![](https://lednique.com/wp/wp-content/uploads/2016/09/IV-curves-all-colours.png)
+
 ### Unregulated output
 
 * Some keyboards (e.g. HHKB Pro 2, see [hhkb_ble](https://github.com/joric/qmk/wiki/hhkb_ble)) want regulated 3.3V for the peripherals to work reliably. That would need an LDO voltage regulator on the board. The advantage of LDO is that there's EN pin so you could get rid of the power mosfet, the disadvantage is that LDO doesn't work in reverse so you would need to add another schottky diode for the TRRS input.
@@ -57,18 +68,6 @@ Video:
 ### Unshielding the module
 
 1.2 revision supposed to be unshielded. Shelding is soldered in 4 places and pretty hard to remove. You can try sticking tweezers into the vertical slit in the corner and pry the case open on one side so you can insert tweezers a little bit further and use them as a tension wrench, then heat all the soldering points one by one and remove the shielding.
-
-### High Voltage mode
-
-This board uses high voltage mode (it is a Nordic term meaning we're using 5V directly from USB, without an external voltage regulator, there's an internal one in the MCU, usually set to 1.8V). There's no regulator on the board, meaning VCC output is unregulated 3-5V from the battery/USB selector. I can't use internal regulator for VCC output because it's only 25 mA and it won't fly with RGB LEDs.
-
-Due to the low 1.8V core voltage we can't use regular onboard LED, voltage drop is too high. Blue LEDs don't work, green LEDs are super-dim, the best brightness you get with the red onboard LED.
-
-* https://www.circuitbread.com/ee-faq/the-forward-voltages-of-different-leds
-* https://www.petervis.com/electronics/led/led-resistor-calculator.html
-
-![](https://lednique.com/wp/wp-content/uploads/2016/09/IV-curves-all-colours.png)
-
 
 ## Version 1.1 issues
 
