@@ -67,7 +67,7 @@ Video:
 
 ### Unshielding the module
 
-1.2 revision is supposed to be unshielded. Shelding is soldered in 4 points and it's pretty hard to remove. You can try sticking tweezers into a vertical slit in the corner and slightly pry the case open on one side so you can insert tweezers a little bit further and use them as a tension wrench, then heat all the soldering points one by one and remove the shielding.
+1.2 revision is supposed to be unshielded. Shelding is soldered in 4 points and it's pretty hard to remove. You can try sticking tweezers into a corner of the case and slightly pry the case open on one side so you can insert tweezers a little bit further and use them as a tension wrench, then heat all the soldering points one by one and remove the shielding.
 
 ## Version 1.1 issues
 
