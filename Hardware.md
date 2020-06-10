@@ -112,45 +112,6 @@ Also check out this video by [jpconstantineau](https://github.com/jpconstantinea
 
 [![](http://img.youtube.com/vi/bMEYIw4oQrw/maxresdefault.jpg)](https://youtu.be/bMEYIw4oQrw)
 
-### Switch Pin
-
-Pin 0.26 is connected to the battery switch via 10K resistor and detects whether the battery switch (SW1) is ON or OFF in wired mode. The switch disconnects the battery from the BT module, but not from the Li-Po charger. Used as wireless/wired mode flag in [Jian BLE](https://github.com/joric/qmk/blob/nrf52-jian/keyboards/jian_ble/master/master.c#L37) while USB is plugged in:
-
-```cpp
-#define SWITCH_PIN GPIO(0,26)
-...
-nrf_gpio_cfg_input(SWITCH_PIN, NRF_GPIO_PIN_PULLDOWN);
-...
-if (nrf_gpio_pin_read(SWITCH_PIN)) {
-    // battery switch is ON
-} else {
-    // battery switch is OFF
-}
-```
-
-### Battery voltage
-
-I was under impression 0.26 could be configured as an analog pin but it only detects two logic levels. After bridging 0.26 to analog pin (currently 0.04/AIN2) it's possible to read the actual voltage. If you use the internal pull down of 13kOhms, you get a useable range of 2.37V (at 4.2V) to 1.36 (at 2.4V). Currently it only works if the battery switch is ON.
-
-Code in question ([adc.c](https://github.com/joric/qmk/blob/nrf52-jorne/tmk_core/protocol/nrf/nrf52/adc.c#L50)):
-
-```cpp
-void adc_start() {
-  nrf_saadc_channel_config_t pincfg = 
-    NRF_DRV_SAADC_DEFAULT_CHANNEL_CONFIG_SE(NRF_SAADC_INPUT_AIN2); // was NRF_SAADC_INPUT_VDD
-  nrf_drv_saadc_channel_init(0, &pincfg);
-  nrf_drv_saadc_buffer_convert(adc_buffer, 1);
-  nrf_drv_saadc_sample();
-}
-
-uint16_t get_vcc() {
-  // we're using pin AIN2 with 10K/13K pulldown so we have to adjust the voltage a little bit
-  // charged shows 2371mV so we scale that up to 4.2 and we get about 1.77 or 453/256
-  // 2.37V (at 4.2V) to 1.36 (at 2.4V).
-  return ((uint32_t)adc_buffer[0]*6*600/255) * 453/256;
-}
-```
-
 ### Indicator LEDs
 
 Onboard Red LED should blink if battery is not connected or the power switch is off, it's normal (it's wired directly to the charger). Onboard Blue LED is internally connected to the unused pin (P1.10) and controlled from firmware.
@@ -158,20 +119,6 @@ Onboard Red LED should blink if battery is not connected or the power switch is 
 ### External Crystal
 
 The 32.768 kHz external crystal (xtal) could improve battery life and help running precompiled 3-rd party firmware. You can solder it directly to the module as shown [here](https://devzone.nordicsemi.com/f/nordic-q-a/40627/zigbee-coordinator-production-configuration-missing-or-invalid/158061#158061) (just two pins - XL1/XL2, no capacitors, and no grounding needed). You can switch to the external crystal by setting source to `NRF_CLOCK_LF_SRC_XTAL` in `custom_board.h` (default QMK firmware does not use it). 
-
-### Power mosfet
-
-Power mosfet (pin 1.09, since version 1.0) disconnects external GND to improve battery life for power hungry switchboards such as HHKB and SK6812 RGB LEDs (each LED consumes ~1mA of current when OFF). Keyboard matrix still works no matter what, because matrix connects to GND internally via MCU. Usage:
-
-```cpp
-#define POWER_PIN GPIO(1,9)
-...
-nrf_gpio_cfg_output(POWER_PIN);
-...
-nrf_gpio_pin_set(POWER_PIN); // set power on
-...
-nrf_gpio_pin_clear(POWER_PIN); // set power off
-```
 
 ## Testing
 
