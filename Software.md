@@ -18,18 +18,6 @@ Also check out alternative bluetooth stacks:
 
 NimBLE (same license as ChibiOS) looks promising for [merging into QMK upstream](https://discord.com/channels/440868230475677696/568161140534935572/717858292445216820). Finally!
 
-### RGB sync
-How the RGB sync feature works basically: master is NUS (Nordic UART Service) central, slave is peripheral, the connection is bidirectional so along with receiving keystrokes from slave master also can send RGB sync packet to slave using `ble_nus_c_string_send` and slave can receive that data with `ble_nus_recv_bytes`. There's no much traffic, it doesn't affect the battery, it sends RGB config once when you change the mode. Related links (the commit adds reverse communication from master to slave and RGB sync, the eeprom file adds eeprom support because sekigon just used a stub):
-
-* https://github.com/sekigon-gonnoc/qmk_firmware/issues/28 (enabling LEDs from battery)
-* https://github.com/joric/qmk/commit/b6363608f97c91fdfb4b28cb1c48832b1bb8e9b2
-* https://github.com/joric/qmk/blob/nrf52-jorne/tmk_core/common/nrf/eeprom.c
-
-#### Video
-
-[![](http://img.youtube.com/vi/db0lufQQNZY/maxresdefault.jpg)](https://youtu.be/db0lufQQNZY)
-
-
 ## Bootloader
 
 If you got your nRFMicro with a preinstalled bootloader you can skip to [Keyboard firmware](#keyboard-firmware).
@@ -154,6 +142,71 @@ Example output:
 ## Reception issues
 
 See https://github.com/joric/nrfmicro/wiki/Issues#reception
+
+### RGB sync
+How the RGB sync feature works basically: master is NUS (Nordic UART Service) central, slave is peripheral, the connection is bidirectional so along with receiving keystrokes from slave master also can send RGB sync packet to slave using `ble_nus_c_string_send` and slave can receive that data with `ble_nus_recv_bytes`. There's no much traffic, it doesn't affect the battery, it sends RGB config once when you change the mode. Related links (the commit adds reverse communication from master to slave and RGB sync, the eeprom file adds eeprom support because sekigon just used a stub):
+
+* https://github.com/sekigon-gonnoc/qmk_firmware/issues/28 (enabling LEDs from battery)
+* https://github.com/joric/qmk/commit/b6363608f97c91fdfb4b28cb1c48832b1bb8e9b2
+* https://github.com/joric/qmk/blob/nrf52-jorne/tmk_core/common/nrf/eeprom.c
+
+#### Video
+
+[![](http://img.youtube.com/vi/db0lufQQNZY/maxresdefault.jpg)](https://youtu.be/db0lufQQNZY)
+
+
+### Power mosfet
+
+Power mosfet (pin 1.09, since version 1.0) disconnects external GND to improve battery life for power hungry switchboards such as HHKB and SK6812 RGB LEDs (each LED consumes ~1mA of current when OFF). Keyboard matrix still works no matter what, because matrix connects to GND internally via MCU. Usage:
+
+```cpp
+#define POWER_PIN GPIO(1,9)
+...
+nrf_gpio_cfg_output(POWER_PIN);
+...
+nrf_gpio_pin_set(POWER_PIN); // set power on
+...
+nrf_gpio_pin_clear(POWER_PIN); // set power off
+```
+
+### Switch Pin
+
+Pin 0.26 is connected to the battery switch via 10K resistor and detects whether the battery switch (SW1) is ON or OFF in wired mode. The switch disconnects the battery from the BT module, but not from the Li-Po charger. Used as wireless/wired mode flag in [Jian BLE](https://github.com/joric/qmk/blob/nrf52-jian/keyboards/jian_ble/master/master.c#L37) while USB is plugged in:
+
+```cpp
+#define SWITCH_PIN GPIO(0,26)
+...
+nrf_gpio_cfg_input(SWITCH_PIN, NRF_GPIO_PIN_PULLDOWN);
+...
+if (nrf_gpio_pin_read(SWITCH_PIN)) {
+    // battery switch is ON
+} else {
+    // battery switch is OFF
+}
+```
+
+### Battery voltage
+
+I was under impression 0.26 could be configured as an analog pin but it only detects two logic levels. After bridging 0.26 to analog pin (currently 0.04/AIN2) it's possible to read the actual voltage. If you use the internal pull down of 13kOhms, you get a useable range of 2.37V (at 4.2V) to 1.36 (at 2.4V). Currently it only works if the battery switch is ON.
+
+Code in question ([adc.c](https://github.com/joric/qmk/blob/nrf52-jorne/tmk_core/protocol/nrf/nrf52/adc.c#L50)):
+
+```cpp
+void adc_start() {
+  nrf_saadc_channel_config_t pincfg = 
+    NRF_DRV_SAADC_DEFAULT_CHANNEL_CONFIG_SE(NRF_SAADC_INPUT_AIN2); // was NRF_SAADC_INPUT_VDD
+  nrf_drv_saadc_channel_init(0, &pincfg);
+  nrf_drv_saadc_buffer_convert(adc_buffer, 1);
+  nrf_drv_saadc_sample();
+}
+
+uint16_t get_vcc() {
+  // we're using pin AIN2 with 10K/13K pulldown so we have to adjust the voltage a little bit
+  // charged shows 2371mV so we scale that up to 4.2 and we get about 1.77 or 453/256
+  // 2.37V (at 4.2V) to 1.36 (at 2.4V).
+  return ((uint32_t)adc_buffer[0]*6*600/255) * 453/256;
+}
+```
 
 ## BLE-Micro-Pro "Default Firmware"
 
