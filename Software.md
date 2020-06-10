@@ -139,7 +139,7 @@ Example output:
 <info> app: Connected to the slave keyboard
 ```
 
-## Reception issues
+### Reception issues
 
 See https://github.com/joric/nrfmicro/wiki/Issues#reception
 
