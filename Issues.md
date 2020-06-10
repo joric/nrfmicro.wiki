@@ -4,7 +4,7 @@ This section is about the upcoming [1.3](https://github.com/joric/nrfmicro/tree/
 
 I like how 1.3 turns out. really clean and short traces, 0.2 tolerance everywhere, all the features I wanted. Large cheap components. Software controllable charger. Will test in a few weeks.
 
-![](https://i.imgur.com/k6WKCAn.jpg)
+![](https://i.imgur.com/v47xkWc.jpg)
 
 ## Version 1.2 Pre-Release
 
