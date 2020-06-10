@@ -226,13 +226,11 @@ There's a new firmware that reads json layouts from the USB drive (not ported ye
 
 It looks like an attempt to get around Nordic/QMK licensing issues (are there any?) by creating an extra API layer. Everything nRF52-related is packed into a binary blob that exposes a set of wireless API functions at address 0xFDE00 (see [apidef.h](https://github.com/sekigon-gonnoc/qmk_firmware/blob/4d087223b43653d2557e59f4afbc356201e9d2b9/tmk_core/protocol/nrf/sdk15/apidef.h#L379-L398)). Zvekr@QMK said [it's totally one way to do it](https://discord.com/channels/440868230475677696/473506116718952450/689251337149481071).
 
-Unfortunately it was closed source last time I checked and it's almost impossible to proxy because it only works with a fixed set of BMP pins, so you'd need to reimplement all the API from scratch. It's also incompatible with the Adafruit bootloader (adresses slightly overlap).
-
 The blob is distributed as UF2 and it's called "BLE Micro Pro Bootloader":
 
 * https://github.com/sekigon-gonnoc/BLE-Micro-Pro/releases
 
-If you want it opensourced, bug sekigon here: https://discord.gg/MqufYtS. As of May 2020 I have no idea if he's going to opensource this closed source blob. I can't even tell if he has slightest intention to do so or not. As a speculation there could be another QMK inside it. It duplicates so much stuff it ends up with its own matrix/encoder/etc implementation.
+Unfortunately it was closed source last time I checked and it's almost impossible to proxy because it only works with a fixed set of BMP pins, so you'd need to reimplement all the API from scratch. It's also incompatible with the Adafruit bootloader (adresses slightly overlap). If you want it opensourced, bug sekigon here: https://discord.gg/MqufYtS. As of May 2020 I have no idea if he's going to opensource this closed source blob. I can't even tell if he has slightest intention to do so or not. As a speculation there could be another QMK inside it. It duplicates so much stuff it ends up with its own matrix/encoder/etc implementation.
 
 ## References
 
