@@ -240,19 +240,6 @@ Another possible solution (the best, IMO, and the cheapest one) is just using a 
 * https://www.aliexpress.com/item/32527338845.html (AP2112K-3.3-TRG1, $6 for 100 pcs)
 
 
-
-### Reception
-
-Stock QMK nrf52 is pretty laggy. Use these settings from [let's split BLE config.h](https://github.com/sekigon-gonnoc/qmk_firmware/blob/nrf52/keyboards/lets_split_ble/config.h) to make it better.
-
-```
-#define BLE_NUS_MIN_INTERVAL 30 // default 60
-#define BLE_NUS_MAX_INTERVAL 60 // default 75
-#define BLE_HID_MAX_INTERVAL 80 // default 90
-#define BLE_HID_SLAVE_LATENCY 10 // default 4
-```
-It's all usually the smaller the faster, and bigger values save the battery life (e.g. use smaller `BLE_HID_SLAVE_LATENCY` if master-slave link lags). More info here https://github.com/sekigon-gonnoc/BLE-Micro-Pro (in Japanese). Also this guy talks about lags on QMK nrf52 (in Japanese): https://log.brdr.jp/post/395. Also follow this reddit thread: https://redd.it/brcxha. 
-
 ### Bluetooth pairing
 
 One could experience problems with Bluetooth pairing between the halves or to the computer.
