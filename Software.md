@@ -3,7 +3,7 @@ See [[Alternatives]] article for supported boards.
 The nRF5x-compatible QMK fork is maintaned by [sekigon-gonnoc](https://github.com/sekigon-gonnoc). My copy is always a little bit outdated, so please base all your keyboards off his repository. You will also need my [custom_board.h](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/board/custom_board.h) for the nRFMicro pin definitions (works up to 1.2). Note that nrf52 fork will never be officially merged into QMK, because QMK apparently сonflicts with the Nordic licensing terms.
 
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52 (original fork by sekigon)
-* https://github.com/joric/qmk/tree/nrf52-jorne/keyboards/jorne_ble (RGB sync and EEPROM)
+* https://github.com/joric/qmk/tree/nrf52-jorne (my fork with RGB sync and EEPROM, see [jorne_ble](https://github.com/joric/qmk/wiki/jorne_ble))
 * https://github.com/Lenbok/qmk_firmware/ (integration, staging and features by Lenbok)
 * https://github.com/chie4hao/qmk_firmware_nrf52840 (took [eeprom.c](https://github.com/joric/qmk/blob/nrf52-jorne/tmk_core/common/nrf/eeprom.c) from there)
 
