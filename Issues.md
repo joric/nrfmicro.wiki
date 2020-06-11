@@ -6,8 +6,8 @@ I like how 1.3 turns out. really clean and short traces, 0.2 tolerance everywher
 
 PCBs are available at PCBS.io: https://pcbs.io/share/rb5Oj order at your own risk.
 
-Schematic is pretty similar to 1.2 except there's a voltage regulator on board. Charger can be replaced with MCP73831.
-Schottky diode is in sod-323 package. SMD components are 0603. Single sided board.
+Components are pretty similar to 1.2 except there's a voltage regulator on board. Charger can be replaced with MCP73831.
+Schottky diode is in sod-323 package. SMD packages are 0603. Single sided board.
 
 ![](https://i.imgur.com/Pvq5TO2.jpg)
 
