@@ -6,7 +6,7 @@ I like how 1.3 turns out. really clean and short traces, 0.2 tolerance everywher
 
 PCBs are available at PCBS.io: https://pcbs.io/share/rb5Oj order at your own risk.
 
-Charger can be replaced with MCP73831.
+Schematic is pretty similar to 1.2 except there's a voltage regulator on board. Charger can be replaced with MCP73831.
 
 ![](https://i.imgur.com/Pvq5TO2.jpg)
 
