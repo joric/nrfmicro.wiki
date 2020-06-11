@@ -11,13 +11,9 @@ Runs QMK firmware (open source [nrf52 branch](https://github.com/sekigon-gonnoc/
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52
 * https://discord.gg/MqufYtS (Ble-Micro-Pro Discord channel, ask @_gonnoc)
 
-![](https://booth.pximg.net/c/620x620/9eb59d13-a644-4951-8279-08a5340df148/i/1177319/2aa406c2-97a5-445d-8579-af781a6cc70d_base_resized.jpg)
-
 BLE-Micro-Pro now ships with midmount USB-C.
 
-![](https://s2.booth.pm/9eb59d13-a644-4951-8279-08a5340df148/i/1177319/12c7cb1c-4c9d-4eb4-8cc7-594042708e8c_base_resized.jpg)
-
-![](https://yushakobo.jp/wp-content/uploads/2019/08/DSC0005.jpg)
+![](https://i.imgur.com/NcWXZKb.jpg)
 
 ### nice!nano
 
