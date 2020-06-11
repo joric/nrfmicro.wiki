@@ -1,6 +1,6 @@
 ## Version 1.3
 
-This section is about the upcoming [1.3](https://github.com/joric/nrfmicro/tree/devel-1.3) revision.
+This section is about the [upcoming 1.3 revision](https://github.com/joric/nrfmicro/tree/devel-1.3).
 
 I like how 1.3 turns out. really clean and short traces, 0.2 tolerance everywhere, all the features I wanted. Large cheap components. Software controllable charger. Will test in a few weeks.
 
