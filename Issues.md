@@ -1,13 +1,8 @@
 ## Version 1.3
 
-This section is about the [upcoming 1.3 revision](https://github.com/joric/nrfmicro/tree/devel-1.3).
+This section is about the [upcoming 1.3 revision](https://github.com/joric/nrfmicro/releases/tag/1.3).
 
 I like how 1.3 turns out. really clean and short traces, 0.2 tolerance everywhere, all the features I wanted. Large cheap components. Software controllable charger. Will test in a few weeks.
-
-PCBs are available at PCBS.io: https://pcbs.io/share/rb5Oj order at your own risk.
-
-Components are pretty similar to 1.2 except there's a voltage regulator on board. Charger can be replaced with MCP73831.
-Schottky diode is in sod-323 package. Resistors are 0603. Single sided board.
 
 ## Version 1.2 Pre-Release
 
