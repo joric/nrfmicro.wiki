@@ -4,6 +4,10 @@ This section is about the [upcoming 1.3 revision](https://github.com/joric/nrfmi
 
 I like how 1.3 turns out. really clean and short traces, 0.2 tolerance everywhere, all the features I wanted. Large cheap components. Software controllable charger. Will test in a few weeks.
 
+PCBs are available at PCBS.io: https://pcbs.io/share/rb5Oj order at your own risk.
+
+Charger can be replaced with MCP73831.
+
 ![](https://i.imgur.com/Pvq5TO2.jpg)
 
 ## Version 1.2 Pre-Release
