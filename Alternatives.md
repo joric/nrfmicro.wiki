@@ -17,6 +17,7 @@ BLE-Micro-Pro now ships with midmount USB-C.
 
 ![](https://s2.booth.pm/9eb59d13-a644-4951-8279-08a5340df148/i/1177319/12c7cb1c-4c9d-4eb4-8cc7-594042708e8c_base_resized.jpg)
 
+![](https://yushakobo.jp/wp-content/uploads/2019/08/DSC0005.jpg)
 
 ### nice!nano
 
