@@ -4,6 +4,9 @@ This section is about the [upcoming 1.3 revision](https://github.com/joric/nrfmi
 
 I like how 1.3 turns out. really clean and short traces, 0.2 tolerance everywhere, all the features I wanted. Large cheap components. Software controllable charger. Will test in a few weeks.
 
+There are no capacitors on board. E73 already has a few large 4.7uF inside the module, one is on the VDD pin.
+So all the regulated stuff on the output is covered with a 4.7 uF cap. As for USB input TP4054 (MCP73831) was designed to work with really bad PSUs I guess. The reason for the input capacitor is to ensure that the chip is stable and doesn't oscillate. USB should be perfectly still. And all the battery/VDD stuff is schunted with an internal cap. Also the battery essentially works as a capacitor, doesn't really need one.
+
 ## Version 1.2 Pre-Release
 
 This section is about [nRFMicro 1.2 Pre-Release](https://github.com/joric/nrfmicro/releases/tag/1.2) (PCBs are already in production).
