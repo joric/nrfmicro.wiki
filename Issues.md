@@ -8,7 +8,7 @@ I like how 1.3 turns out. really clean and short traces, 0.2 tolerance everywher
 
 There are no capacitors on the board. E73 already has a few large 4.7uF inside the module, one is on the VDD pin. So all the regulated stuff on the output is covered with a large 4.7 uF cap.
 
-As for USB input TP4054 (MCP73831) was designed to work with really bad PSUs I guess. The reason for the input capacitor is to ensure that the chip is stable and doesn't oscillate. USB should be perfectly still. Also the battery essentially works as a capacitor, doesn't really need one.
+As for USB input for TP4054 (MCP73831) the reason for the input capacitor is to ensure that the chip is stable and doesn't oscillate, those chargers were designed to work with really bad PSUs, USB should be perfectly still. Also the battery essentially works as a capacitor, doesn't really need one.
 
 ## Version 1.2 Pre-Release
 
