@@ -11,13 +11,6 @@ Articles about keyboards (e.g. [jorne_ble](https://github.com/joric/qmk/wiki/jor
 
 Also check out alternative firmware: https://github.com/jpconstantineau/BlueMicro_BLE
 
-Also check out alternative bluetooth stacks:
-
-* https://www.zephyrproject.org (GPL2+ licensed Bluetooth platform, sadly not a library)
-* https://github.com/apache/mynewt-nimble (NimBLE - open source SoftDevice for Nordic)
-
-NimBLE (same license as ChibiOS) looks promising for [merging into QMK upstream](https://discord.com/channels/440868230475677696/568161140534935572/717858292445216820). Finally!
-
 ## Bootloader
 
 If you got your nRFMicro with a preinstalled bootloader you can skip to [Keyboard firmware](#keyboard-firmware).
@@ -233,6 +226,14 @@ The blob is distributed as UF2 and it's called "BLE Micro Pro Bootloader":
 Unfortunately it was closed source last time I checked and it's almost impossible to proxy because it only works with a fixed set of BMP pins, so you'd need to reimplement all the API from scratch. It's also incompatible with the Adafruit bootloader (adresses slightly overlap). If you want it opensourced, bug sekigon here: https://discord.gg/MqufYtS.
 
 As of May 2020 I have no idea if sekigon is going to opensource this closed source blob. I can't even tell if he has slightest intention to do so or not. As a speculation there could be another QMK inside it. It duplicates so much stuff it ends up with its own matrix/encoder/etc implementation.
+
+
+## Alternative Bluetooth stacks
+
+* https://www.zephyrproject.org (GPL2+ licensed Bluetooth platform, sadly not a library)
+* https://github.com/apache/mynewt-nimble (NimBLE - open source SoftDevice for Nordic)
+
+NimBLE (same license as ChibiOS) looks promising for [merging into QMK upstream](https://discord.com/channels/440868230475677696/568161140534935572/717858292445216820). Finally!
 
 ## References
 
