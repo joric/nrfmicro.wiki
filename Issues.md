@@ -1,4 +1,4 @@
-**WARNING. Breaking bug with the power switch in 1.2 and potentially in 1.3 too.**
+**WARNING. Breaking bug with the power switch in 1.2 and potentially in 1.3 pre-release too.**
 
 This part of the schematic doesn't seem to work on 1.2 (1.1 is fine):
 
