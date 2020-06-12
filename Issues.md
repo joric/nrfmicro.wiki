@@ -81,6 +81,10 @@ Video:
 
 1.2 revision is supposed to be unshielded. Shelding is soldered in 4 points and it's pretty hard to remove. You can try sticking tweezers into a corner of the case and slightly pry the case open on one side so you can insert tweezers a little bit further and use them as a tension wrench, then heat all the soldering points one by one and remove the shielding.
 
+Without the shielding the MCU is flush with the midmount USB connector (3.2 mm). Ceramic antenna is a little bit higher (3.5 mm). Shield adds another 1.3 mm.
+
+![](https://i.imgur.com/RJkMWJZ.jpg)
+
 ## Version 1.1 issues
 
 ### TRRS cable messes up the Switch pin on nRFMicro 1.1
