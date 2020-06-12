@@ -8,7 +8,7 @@ When POWER_PIN blinks with 1.8V EXT_VCC is always 5V. Still investigating.
 Looks like 1.8V can't close P-FET at 5V (at -3.2V on the base).
 
 * Revision 1.1 with EXT_GND doesn't have this problem at all.
-* Revision 1.2 is fully affected, no fix at the moment (maybe another mosfet)
+* Revision 1.2 is fully affected, no fix at the moment (maybe set higher core voltage)
 * Revision 1.3 with 3.3V core and 3.3V input/output should be fine.
 
 
