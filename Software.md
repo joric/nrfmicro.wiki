@@ -99,7 +99,7 @@ See example firmware and all the hardware keyboard shortcuts here: https://githu
 
 #### Windows and ARM toolchain
 
-Couldn't make it work in a windows environment but you could start from here:
+Couldn't make it work without WSL but you could start from here:
 
 * https://launchpad.net/gcc-arm-embedded/
 * https://github.com/gnu-mcu-eclipse/windows-build-tools/releases
