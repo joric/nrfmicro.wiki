@@ -1,3 +1,11 @@
+**WARNING. Breaking bug with the power switch in 1.2 and potentially in 1.3 too.**
+
+This part of the schematic doesn't seem to work on 1.2:
+
+![](https://i.imgur.com/PB1CmPI.png)
+
+POWER_PIN blinks with 1.8V but EXT_VCC is always 5V and doesn't turn off. Still investigating (maybe bad MOSFET).
+
 ## Version 1.3
 
 This section is about the [upcoming 1.3 revision](https://github.com/joric/nrfmicro/releases/tag/1.3).
