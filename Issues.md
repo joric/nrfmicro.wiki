@@ -10,6 +10,14 @@ There are no capacitors on the board. E73 already has a few large 4.7uF inside t
 
 As for USB input for TP4054 (MCP73831) the reason for the input capacitor is to ensure that the chip is stable and doesn't oscillate. Those chargers were designed to work with really bad PSUs, USB should be perfectly stable. Also the battery essentially works as a capacitor, doesn't really need one.
 
+### Unshielding the module
+
+1.2+ revisions are supposed to be unshielded. Shelding is soldered in 4 points and it's pretty hard to remove. You can try sticking tweezers into a corner of the case and slightly pry the case open on one side so you can insert tweezers a little bit further and use them as a tension wrench, then heat all the soldering points one by one and remove the shielding.
+
+Without the shielding the MCU is flush with the midmount USB connector (3.2 mm). Ceramic antenna is a little bit higher (3.5 mm). Shielding adds another 1.3 mm.
+
+![](https://i.imgur.com/RJkMWJZ.jpg)
+
 ## Version 1.2 Pre-Release
 
 This section is about [nRFMicro 1.2 Pre-Release](https://github.com/joric/nrfmicro/releases/tag/1.2) (PCBs are already in production).
@@ -76,14 +84,6 @@ You might need to file the sides of the E73 module a little bit (it needs to be 
 Video:
 
 [![](http://img.youtube.com/vi/ckfX9zsFPag/0.jpg)](https://youtu.be/ckfX9zsFPag)
-
-### Unshielding the module
-
-1.2 revision is supposed to be unshielded. Shelding is soldered in 4 points and it's pretty hard to remove. You can try sticking tweezers into a corner of the case and slightly pry the case open on one side so you can insert tweezers a little bit further and use them as a tension wrench, then heat all the soldering points one by one and remove the shielding.
-
-Without the shielding the MCU is flush with the midmount USB connector (3.2 mm). Ceramic antenna is a little bit higher (3.5 mm). Shield adds another 1.3 mm.
-
-![](https://i.imgur.com/RJkMWJZ.jpg)
 
 ## Version 1.1 issues
 
