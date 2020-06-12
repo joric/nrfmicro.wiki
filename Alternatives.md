@@ -151,6 +151,10 @@ Recent video about wireless Corne using those boards:
 
 [![](http://img.youtube.com/vi/CpmQc1aTDpA/maxresdefault.jpg)](https://youtu.be/CpmQc1aTDpA)
 
+Also check out the whole channel for recent videos: 
+
+* https://www.youtube.com/channel/UCFpGp4hHe03nvF9c8_gF_jA
+
 ## Modules
 
 ### E73-2G4M08S1C
