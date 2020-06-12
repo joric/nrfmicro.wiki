@@ -249,7 +249,7 @@ Possible single SOT-23 package solution: [G5243A](https://www.aliexpress.com/ite
 
 Wire POWER_PIN to EN, GND to GND, VCC to IN, LVCC to OUT. Capacitors are not necessary.
 
-You can also just use a voltage regulator such as AP2112K, there's EN pin.
+**You can also just use a voltage regulator such as AP2112K, there's EN pin.**
 
 * G5243A substitutes (high-side switch with active-high enable pin): AP2821, RT9724.
 * Other possible substitutes (different pinout):
