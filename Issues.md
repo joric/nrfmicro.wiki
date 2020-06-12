@@ -7,9 +7,8 @@ This part of the schematic doesn't seem to work on 1.2 (1.1 is fine):
 When POWER_PIN blinks with 1.8V EXT_VCC is always 5V. Still investigating.
 Looks like 1.8V can't close P-FET at 5V (-3.2V on the base).
 
-Revision 1.3 with 3.3V core and 3.3V output still could be fine.
-
-Revision 1.1 with EXT_GND doesn't have this problem at all.
+* Revision 1.3 with 3.3V core and 3.3V input/output still could be fine.
+* Revision 1.1 with EXT_GND doesn't have this problem at all.
 
 ## Version 1.3
 
