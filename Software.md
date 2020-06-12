@@ -23,7 +23,7 @@ You have to get SWD programmer to flash the bootloader. I use [Bluepill](https:/
 
 ### Unlocking nRF52 and flashing bootloader
 
-Modules arrive factory-locked, you have to unlock them first (just once). After unlocking the module you can flash Adafruit bootloader the standard way (via SWD). You can also flash userspace firmware this way but bootloader enables easier and more convenient USB updates. First line is unlock, second line is flash:
+Modules arrive factory-locked, you have to unlock them first (just once). After unlocking the module you can flash Adafruit bootloader the standard way (via SWD). You can also flash userspace firmware this way but bootloader enables easier USB updates. First line is unlock, second line is flash:
 
 #### J-Link
 
