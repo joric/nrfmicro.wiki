@@ -4,7 +4,7 @@ This part of the schematic doesn't seem to work on 1.2 (1.1 is fine):
 
 ![](https://i.imgur.com/PB1CmPI.png)
 
-POWER_PIN blinks with 1.8V but EXT_VCC is always 5V and doesn't turn off. Still investigating (maybe bad MOSFET).
+When POWER_PIN blinks with 1.8V EXT_VCC is always 5V. Still investigating (maybe bad P-FET).
 
 ## Version 1.3
 
