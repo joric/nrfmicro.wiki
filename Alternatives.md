@@ -46,7 +46,7 @@ As of 29 May 2020, the final, more public IC posted to r/mk: https://redd.it/gss
 * https://learn.adafruit.com/adafruit-itsybitsy-nrf52840-express
 * https://cdn-learn.adafruit.com/downloads/pdf/adafruit-itsybitsy-nrf52840-express.pdf
 
-Sells for $17.95. Uses MDBT50Q module. The pinout is NOT Pro Micro compatible. Does NOT have Li-Po charger on board (needs a [Li-Po charger backpack](https://www.adafruit.com/product/2124) which is sold separately for $4.95). The board size is 36x18mm, 3mm longer than Pro Micro (14 pins in a row instead of 12-13) and a little bit taller (SMD components on both sides). Has 6 power pins, 21 digital GPIO pins (6 of which can be analog in). Uses MicroUSB connector. [Confirmed](https://www.reddit.com/r/MechanicalKeyboards/comments/f3uod6/made_a_bluetoothwired_split_ergo_keyboard/fhlc0km/) to work with QMK (nRF52 branch).
+Sells for $17.95. Uses [MDBT50Q module](https://github.com/joric/nrfmicro/wiki/Alternatives#raytac-mdbt50q). The pinout is NOT Pro Micro compatible. Does NOT have Li-Po charger on board (needs a [Li-Po charger backpack](https://www.adafruit.com/product/2124) which is sold separately for $4.95). The board size is 36x18mm, 3mm longer than Pro Micro (14 pins in a row instead of 12-13) and a little bit taller (SMD components on both sides). Has 6 power pins, 21 digital GPIO pins (6 of which can be analog in). Uses MicroUSB connector. [Confirmed](https://www.reddit.com/r/MechanicalKeyboards/comments/f3uod6/made_a_bluetoothwired_split_ergo_keyboard/fhlc0km/) to work with QMK (nRF52 branch).
 
 ![](https://cdn-learn.adafruit.com/assets/assets/000/086/932/medium800/adafruit_products_ItsynRF_Top.jpg?1579130852)
 ![](https://cdn-learn.adafruit.com/assets/assets/000/086/933/medium800/adafruit_products_ItsynRF_Back.jpg?1579130863)
@@ -56,7 +56,7 @@ Sells for $17.95. Uses MDBT50Q module. The pinout is NOT Pro Micro compatible. D
 
 ### Adafruit Feather nRF52840 Express
 
-NOT Pro-Micro compatible. Uses MDBT50Q module. Schematic and PCB are open source. Sells for $24.95. Not QMK firmware tested.
+NOT Pro-Micro compatible. Uses [MDBT50Q module](https://github.com/joric/nrfmicro/wiki/Alternatives#raytac-mdbt50q). Schematic and PCB are open source. Sells for $24.95. Not QMK firmware tested.
 
 * https://www.adafruit.com/product/4062
 * https://github.com/adafruit/Adafruit-nRF52-Bluefruit-Feather-PCB
