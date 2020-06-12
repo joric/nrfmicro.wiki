@@ -22,16 +22,13 @@ Without the shielding the MCU is about flush with the midmount USB connector (3.
 
 This section is about [nRFMicro 1.2 Pre-Release](https://github.com/joric/nrfmicro/releases/tag/1.2) (test board is already in the works).
 
+### Schematic
+
+![](https://i.imgur.com/ANtTj1o.jpg)
+
 ### Power Switch
 
-**WARNING. Breaking bug with the power switch in 1.2.**
-
-This part of the schematic doesn't seem to work on 1.2 (1.1 is fine):
-
-![](https://i.imgur.com/PB1CmPI.png)
-
-When POWER_PIN blinks with 1.8V EXT_VCC is always 5V. Still investigating.
-Looks like 1.8V can't close P-FET at 5V (at -3.2V on the base).
+When POWER_PIN blinks with 1.8V EXT_VCC is always 5V. Looks like 1.8V can't close P-FET at 5V (at -3.2V on the base).
 
 * Revision 1.1 with EXT_GND doesn't have this problem at all.
 * Revision 1.2 is fully affected, no fix at the moment (maybe set higher core voltage)
@@ -50,10 +47,6 @@ Tried setting 3.3V core voltage. Status LED is now much brighter, mosfet still d
 It only closes at about 3.8V on the battery and 3.3V core voltage. Video:
 
 [![](http://img.youtube.com/vi/_Vfgp7auMtI/0.jpg)](https://youtu.be/_Vfgp7auMtI)
-
-### Schematic
-
-![](https://i.imgur.com/ANtTj1o.jpg)
 
 ### High Voltage mode
 
