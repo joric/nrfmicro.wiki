@@ -31,7 +31,7 @@ This section is about [nRFMicro 1.2 Pre-Release](https://github.com/joric/nrfmic
 When POWER_PIN blinks with 1.8V EXT_VCC is always 5V. Looks like 1.8V can't close P-FET at 5V (at -3.2V on the base).
 
 * Revision 1.1 with EXT_GND doesn't have this problem at all.
-* Revision 1.2 is fully affected, no fix at the moment (maybe set higher core voltage)
+* Revision 1.2 is affected, partial fix with a 3.3V core voltage
 * Revision 1.3 with 3.3V core and 3.3V input/output should be fine.
 
 Tried setting 3.3V core voltage. Status LED is now much brighter, mosfet still doesn't close from USB.
