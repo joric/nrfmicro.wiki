@@ -20,7 +20,7 @@ Without the shielding the MCU is about flush with the midmount USB connector (3.
 
 ## Version 1.2 Pre-Release
 
-This section is about [nRFMicro 1.2 Pre-Release](https://github.com/joric/nrfmicro/releases/tag/1.2) (PCBs are already in production).
+This section is about [nRFMicro 1.2 Pre-Release](https://github.com/joric/nrfmicro/releases/tag/1.2) (test board is already in the works).
 
 ### Power Switch
 
