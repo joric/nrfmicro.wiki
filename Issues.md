@@ -5,7 +5,7 @@ This part of the schematic doesn't seem to work on 1.2 (1.1 is fine):
 ![](https://i.imgur.com/PB1CmPI.png)
 
 When POWER_PIN blinks with 1.8V EXT_VCC is always 5V. Still investigating.
-Looks like 1.8V can't close P-FET at 5V (-3.2V on the base).
+Looks like 1.8V can't close P-FET at 5V (at -3.2V on the base).
 
 * Revision 1.1 with EXT_GND doesn't have this problem at all.
 * Revision 1.2 is fully affected, no fix at the moment (maybe another mosfet)
