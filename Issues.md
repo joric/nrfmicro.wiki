@@ -12,7 +12,7 @@ As for USB input for TP4054 (MCP73831) the reason for the input capacitor is to 
 
 ### Unshielding the module
 
-1.2+ revisions are supposed to be unshielded. Shelding is soldered in 4 points and it's pretty hard to remove. You can try sticking tweezers into a corner of the case and slightly pry the case open on one side so you can insert tweezers a little bit further and use them as a tension wrench, then heat all the soldering points one by one and remove the shielding.
+1.2+ revisions are supposed to be unshielded. Shelding is soldered in 4 places and pretty hard to remove. You can try sticking tweezers into a corner and slightly pry the case open on one side so you could use tweezers as a tension wrench, then heat all the solder joints one by one and remove the shielding.
 
 Without the shielding the MCU is flush with the midmount USB connector (3.2 mm). Ceramic antenna is a little bit higher (3.5 mm). Shielding adds another 1.3 mm.
 
