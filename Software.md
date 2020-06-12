@@ -27,32 +27,21 @@ Modules arrive factory-locked, you have to unlock them first (just once). After 
 
 #### J-Link
 
-##### Unlock
 `nrfjprog --recover --log`
-
-##### Flash
 `nrfjprog -f nrf52 --program bootloader.hex --sectorerase`
 
 #### ST-LINK/V2
 
 The unlock step here seems unnecessary, try flashing first.
 
-##### Unlock
 `openocd -d2 -f interface/cmsis-dap.cfg -f target/nrf52.cfg -c "nrf52.dap apreg 1 0x04 0x01"`
-
-##### Flash
 `openocd -f interface/stlink.cfg -f target/nrf52.cfg -c "gdb_flash_program enable" -c "gdb_breakpoint_override hard" -c "init" -c "reset halt" -c "flash write_image erase ./bootloader.hex"`
 
 #### Blackmagic 
 
-Target 1 is protected and "mon erase_mass" is the only available command on target 2, after erasing with "mon erase_mass" on target 2, the next scan should recognize target 1 as Nordic nRF52.
+Target 1 is protected and "mon erase_mass" is the only available command on target 2, after erasing with "mon erase_mass" on target 2, the next scan should recognize target 1 as Nordic nRF52. COM5 in this example is the first virtual port in the device manager (the second one is UART).
 
-COM5 in this example is the first virtual port in the device manager (the second one is UART).
-
-##### Unlock
 `arm-none-eabi-gdb.exe --batch -ex "target extended-remote \\.\COM5" -ex "mon swdp_scan" -ex "att 2" -ex "mon erase_mass"`
-
-##### Flash
 `arm-none-eabi-gdb.exe --batch -ex "target extended-remote \\.\COM5" -ex "mon swdp_scan" -ex "att 1" –ex "load bootloader.hex"`
 
 ## Keyboard firmware
