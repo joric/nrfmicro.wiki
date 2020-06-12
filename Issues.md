@@ -11,6 +11,15 @@ Looks like 1.8V can't close P-FET at 5V (at -3.2V on the base).
 * Revision 1.2 is fully affected, no fix at the moment (maybe set higher core voltage)
 * Revision 1.3 with 3.3V core and 3.3V input/output should be fine.
 
+Tried settin 3.3V on the internal LDO. Status LED is now much brighter, mosfet still doesn't close.
+
+```c
+  if (NRF_UICR->REGOUT0 != UICR_REGOUT0_VOUT_3V3) {
+    NRF_NVMC->CONFIG = NVMC_CONFIG_WEN_Wen << NVMC_CONFIG_WEN_Pos;
+    NRF_UICR->REGOUT0 = UICR_REGOUT0_VOUT_3V3;
+    NRF_NVMC->CONFIG = NVMC_CONFIG_WEN_Ren << NVMC_CONFIG_WEN_Pos;
+  }
+```
 
 ## Version 1.3
 
