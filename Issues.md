@@ -1,26 +1,3 @@
-**WARNING. Breaking bug with the power switch in 1.2.**
-
-This part of the schematic doesn't seem to work on 1.2 (1.1 is fine):
-
-![](https://i.imgur.com/PB1CmPI.png)
-
-When POWER_PIN blinks with 1.8V EXT_VCC is always 5V. Still investigating.
-Looks like 1.8V can't close P-FET at 5V (at -3.2V on the base).
-
-* Revision 1.1 with EXT_GND doesn't have this problem at all.
-* Revision 1.2 is fully affected, no fix at the moment (maybe set higher core voltage)
-* Revision 1.3 with 3.3V core and 3.3V input/output should be fine.
-
-Tried setting 3.3V on the internal LDO. Status LED is now much brighter, mosfet still doesn't close.
-
-```c
-  if (NRF_UICR->REGOUT0 != UICR_REGOUT0_VOUT_3V3) {
-    NRF_NVMC->CONFIG = NVMC_CONFIG_WEN_Wen << NVMC_CONFIG_WEN_Pos;
-    NRF_UICR->REGOUT0 = UICR_REGOUT0_VOUT_3V3;
-    NRF_NVMC->CONFIG = NVMC_CONFIG_WEN_Ren << NVMC_CONFIG_WEN_Pos;
-  }
-```
-
 ## Version 1.3
 
 This section is about the [upcoming 1.3 revision](https://github.com/joric/nrfmicro/releases/tag/1.3).
@@ -44,6 +21,35 @@ Without the shielding the MCU is about flush with the midmount USB connector (3.
 ## Version 1.2 Pre-Release
 
 This section is about [nRFMicro 1.2 Pre-Release](https://github.com/joric/nrfmicro/releases/tag/1.2) (PCBs are already in production).
+
+### Power Switch
+
+**WARNING. Breaking bug with the power switch in 1.2.**
+
+This part of the schematic doesn't seem to work on 1.2 (1.1 is fine):
+
+![](https://i.imgur.com/PB1CmPI.png)
+
+When POWER_PIN blinks with 1.8V EXT_VCC is always 5V. Still investigating.
+Looks like 1.8V can't close P-FET at 5V (at -3.2V on the base).
+
+* Revision 1.1 with EXT_GND doesn't have this problem at all.
+* Revision 1.2 is fully affected, no fix at the moment (maybe set higher core voltage)
+* Revision 1.3 with 3.3V core and 3.3V input/output should be fine.
+
+Tried setting 3.3V core voltage. Status LED is now much brighter, mosfet still doesn't close from USB.
+
+```c
+  if (NRF_UICR->REGOUT0 != UICR_REGOUT0_VOUT_3V3) {
+    NRF_NVMC->CONFIG = NVMC_CONFIG_WEN_Wen << NVMC_CONFIG_WEN_Pos;
+    NRF_UICR->REGOUT0 = UICR_REGOUT0_VOUT_3V3;
+    NRF_NVMC->CONFIG = NVMC_CONFIG_WEN_Ren << NVMC_CONFIG_WEN_Pos;
+  }
+```
+
+It only closes at about 3.8V on the battery and 3.3V core voltage. Video:
+
+[![](http://img.youtube.com/vi/_Vfgp7auMtI/0.jpg)](https://youtu.be/_Vfgp7auMtI)
 
 ### Schematic
 
