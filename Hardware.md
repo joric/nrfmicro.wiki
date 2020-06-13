@@ -42,17 +42,7 @@ Q2   |C88051|1|SOT-23-3 | AO3406 | N-MOSFET   |[$0.95 / 50](https://www.aliexpre
 
 ### SWD Programmer
 
-To flash the bootloader you may need either ST-LINK/V2 or the STM32-based Bluepill board. Read more about unblocking and flashing the nRFMicro bootloader in the [[Software]] article.
-
-#### ST-LINK/V2
-
-**WARNING: figures out you need two ST-LINK/V2 to upgrade for CMSIS-DAP. Better use Bluepill.**
-
-See https://stackoverflow.com/a/52723152/1191438
-
-* [ST-LINK/V2 on Aliexpress](https://www.aliexpress.com/wholesale?catId=0&SearchText=ST-LINK%20V2) ($1.50)
-
-![](https://i.imgur.com/WUCKbaS.png)
+To flash the bootloader you may need either ST-LINK/V2 or the STM32-based Bluepill board. Read more about unblocking and flashing the nRFMicro bootloader in the [[Software]] article. ST-LINK/V2 can't unlock nRF52 so the only option left is Bluepill.
 
 #### Bluepill
 
