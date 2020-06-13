@@ -32,10 +32,11 @@ Modules arrive factory-locked, you have to unlock them first (just once). After 
 
 #### ST-LINK/V2
 
-Openocd needs `--enable-cmsis-dap` build. Try https://gnutoolchains.com/arm-eabi/openocd
-
 * `openocd -d2 -f interface/cmsis-dap.cfg -f target/nrf52.cfg -c "nrf52.dap apreg 1 0x04 0x01"`
 * `openocd -f interface/stlink.cfg -f target/nrf52.cfg -c "gdb_flash_program enable" -c "gdb_breakpoint_override hard" -c "init" -c "reset halt" -c "flash write_image erase ./bootloader.hex"`
+
+See https://mvdlande.wordpress.com/2015/10/05/cmsis-dap-on-a-cheap-st-link-v2-mini-adapter/
+
 #### Blackmagic 
 
 Target 1 is protected and "mon erase_mass" is the only available command on target 2, after erasing with "mon erase_mass" on target 2, the next scan should recognize target 1 as Nordic nRF52. COM5 in this example is the first virtual port in the device manager (the second one is UART).
