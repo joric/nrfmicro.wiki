@@ -120,20 +120,6 @@ Example output:
 <info> app: Connected to the slave keyboard
 ```
 
-#### Battery Life
-
-Author of https://github.com/sekigon-gonnoc/BLE-Micro-Pro commented on battery life on twitter:
-
-* https://twitter.com/_gonnoc/status/1108306431579553794
-
-_It higly depends on configuration and connection parameters which determine delay. With default parameters in master-slave configuration, current is 300uA while typing, <100uA in stanby (keyboard is connecting but you don't type), and <1uA in deep-sleep mode (no connection)._
-
-So at 0.2mA average it discharges a 130 mAh battery in about 130/0.2 = 650 hours (27 days). With 2500 mAh battery that would be about 2500/0.2 = 12500 hours (520 days).
-
-Also check out this video by [jpconstantineau](https://github.com/jpconstantineau) (numbers are a little different, 1.2-1.5 mA average):
-
-[![](http://img.youtube.com/vi/bMEYIw4oQrw/maxresdefault.jpg)](https://youtu.be/bMEYIw4oQrw)
-
 ### Reception issues
 
 Stock QMK nrf52 is pretty laggy. Use these settings from [let's split BLE config.h](https://github.com/sekigon-gonnoc/qmk_firmware/blob/nrf52/keyboards/lets_split_ble/config.h) to make it better.
@@ -211,6 +197,20 @@ uint16_t get_vcc() {
   return ((uint32_t)adc_buffer[0]*6*600/255) * 453/256;
 }
 ```
+#### Battery Life
+
+Author of https://github.com/sekigon-gonnoc/BLE-Micro-Pro commented on battery life on twitter:
+
+* https://twitter.com/_gonnoc/status/1108306431579553794
+
+_It higly depends on configuration and connection parameters which determine delay. With default parameters in master-slave configuration, current is 300uA while typing, <100uA in stanby (keyboard is connecting but you don't type), and <1uA in deep-sleep mode (no connection)._
+
+So at 0.2mA average it discharges a 130 mAh battery in about 130/0.2 = 650 hours (27 days). With 2500 mAh battery that would be about 2500/0.2 = 12500 hours (520 days).
+
+Also check out this video by [jpconstantineau](https://github.com/jpconstantineau) (numbers are a little different, 1.2-1.5 mA average):
+
+[![](http://img.youtube.com/vi/bMEYIw4oQrw/maxresdefault.jpg)](https://youtu.be/bMEYIw4oQrw)
+
 
 ## BLE-Micro-Pro "Default Firmware"
 
