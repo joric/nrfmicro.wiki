@@ -42,7 +42,7 @@ Q2   |C88051|1|SOT-23-3 | AO3406 | N-MOSFET   |[$0.95 / 50](https://www.aliexpre
 
 ### Parts for 1.2+ (test) revisions
 
-If you already have parts for 1.1 you just need the midmount connector and resistors:
+If you already have parts for 0.03 you just need the midmount connector, resistors and diode:
 
 * [Midmount USB-C connector for 1.6 mm PCBs](https://www.aliexpress.com/item/32998900371.html)
 * [820K and 2M resistors (0603 packages)](https://www.aliexpress.com/item/32847135098.html) for the battery voltage measuring circuit
