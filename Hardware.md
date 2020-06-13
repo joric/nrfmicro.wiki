@@ -129,7 +129,7 @@ Slower pace video from [jpconstantineau](https://www.reddit.com/user/jpconstanti
 
 [![](http://img.youtube.com/vi/ZUOJoJSWu-E/maxresdefault.jpg)](https://youtu.be/ZUOJoJSWu-E)
 
-His another recent video:
+Another recent video:
 
 [![](http://img.youtube.com/vi/3ojTlSJr4NA/maxresdefault.jpg)](https://youtu.be/3ojTlSJr4NA)
 
