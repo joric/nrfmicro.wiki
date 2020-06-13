@@ -219,7 +219,7 @@ There's a new firmware that reads json layouts from the USB drive (not ported ye
 * https://github.com/sekigon-gonnoc/BLE-Micro-Pro/tree/master/AboutDefaultFirmware
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro
 
-It looks like an attempt to get around Nordic/QMK licensing issues (are there any?) by creating an extra API layer. Everything nRF52-related is packed into a binary blob that exposes a set of wireless API functions at address 0xFDE00 (see [apidef.h](https://github.com/sekigon-gonnoc/qmk_firmware/blob/4d087223b43653d2557e59f4afbc356201e9d2b9/tmk_core/protocol/nrf/sdk15/apidef.h#L379-L398)). Zvekr@QMK said [it's totally one way to do it](https://discord.com/channels/440868230475677696/473506116718952450/689251337149481071).
+It looks like an attempt to get around Nordic/QMK licensing issues (are there any?) by creating an unnecessary API layer. Everything nRF52-related is packed into a binary blob that exposes a set of wireless API functions at address 0xFDE00 (see [apidef.h](https://github.com/sekigon-gonnoc/qmk_firmware/blob/4d087223b43653d2557e59f4afbc356201e9d2b9/tmk_core/protocol/nrf/sdk15/apidef.h#L379-L398)). Zvekr@QMK said [it's totally one way to do it](https://discord.com/channels/440868230475677696/473506116718952450/689251337149481071).
 
 The blob is distributed as UF2 and it's called "BLE Micro Pro Bootloader":
 
