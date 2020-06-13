@@ -40,6 +40,14 @@ Q2   |C88051|1|SOT-23-3 | AO3406 | N-MOSFET   |[$0.95 / 50](https://www.aliexpre
 * The 32.768 kHz external crystal is optional (QMK firmware does not use it)
 * MicroUSB is an option to replace USB-C (you can solder either of those)
 
+### Parts for 1.2+ (test) revisions
+
+If you already have parts for 0.03 you just need the midmount connector, battery resistors and a smaller diode:
+
+* [Midmount USB-C connector for 1.6 mm PCBs](https://www.aliexpress.com/item/32998900371.html)
+* [820K and 2M resistors (0603 packages)](https://www.aliexpress.com/item/32847135098.html) for the battery voltage measuring circuit
+* [Schottky 1N5819 diode is now SOD-323](https://www.aliexpress.com/item/32849879904.html) (smaller)
+
 ### SWD Programmer
 
 To flash the bootloader you may need either ST-LINK/V2 or the STM32-based Bluepill board. Generic ST-LINK/V2 [can't unlock nRF52](https://stackoverflow.com/a/52723152/1191438) so the only cheap option left is Bluepill (you can also use J-Link).
