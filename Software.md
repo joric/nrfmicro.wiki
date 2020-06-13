@@ -32,7 +32,7 @@ Modules arrive factory-locked, you have to unlock them first (just once). After 
 
 #### ST-LINK/V2
 
-Openocd needs to be built with `--enable-cmsis-dap`. Try https://gnutoolchains.com/arm-eabi/openocd
+Openocd needs `--enable-cmsis-dap` build. Try https://gnutoolchains.com/arm-eabi/openocd
 
 * `openocd -d2 -f interface/cmsis-dap.cfg -f target/nrf52.cfg -c "nrf52.dap apreg 1 0x04 0x01"`
 * `openocd -f interface/stlink.cfg -f target/nrf52.cfg -c "gdb_flash_program enable" -c "gdb_breakpoint_override hard" -c "init" -c "reset halt" -c "flash write_image erase ./bootloader.hex"`
