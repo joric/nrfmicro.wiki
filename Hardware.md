@@ -51,7 +51,7 @@ As for new [pre-releases](https://github.com/joric/nrfmicro/releases), if you al
 
 ### SWD Programmer
 
-To flash the bootloader you may need either J-Link or ST-LINK/V2 or the STM32-based Bluepill board. Generic ST-LINK/V2 [can't unlock nRF52](https://stackoverflow.com/a/52723152/1191438) so the only cheap option left is Bluepill.
+To flash the bootloader you may need either Segger J-Link or ST-LINK/V2 or the STM32-based Bluepill board. Segger is pretty expensive, Generic ST-LINK/V2 [can't unlock nRF52](https://stackoverflow.com/a/52723152/1191438) so the only cheap option left is Bluepill.
 
 Bluepill needs Blackmagic firmware and external UART to program the Blackmagic firmware, but it also provides an additional virtual COM port for debugging.
 
