@@ -38,7 +38,7 @@ See https://mvdlande.wordpress.com/2015/10/05/cmsis-dap-on-a-cheap-st-link-v2-mi
 
 #### Blackmagic
 
-Target 1 is protected and "mon erase_mass" is the only available command on target 2, after erasing with "mon erase_mass" on target 2, the next scan should recognize target 1 as Nordic nRF52. COM5 in this example is the first virtual port in the device manager (the second one is UART).
+Target 1 is protected and "mon erase_mass" is the only available command on target 2, after erasing with "mon erase_mass" on target 2, the next scan should recognize target 1 as Nordic nRF52. COM5 in this example is the first virtual port in the device manager (the second port is UART).
 
 * `arm-none-eabi-gdb.exe --batch -ex "target extended-remote \\.\COM5" -ex "mon swdp_scan" -ex "att 2" -ex "mon erase_mass"`
 * `arm-none-eabi-gdb.exe --batch -ex "target extended-remote \\.\COM5" -ex "mon swdp_scan" -ex "att 1" –ex "load bootloader.hex"`
