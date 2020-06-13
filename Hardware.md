@@ -62,7 +62,7 @@ Bluepill needs Blackmagic firmware and external UART to program the Blackmagic f
 
 To upgrade Bluepill, hook an UART adapter first (A9 - RX, A10 - TX). Set Bluepill jumpers to bootloader mode (BOOT0 jumper=1, BOOT1 jumper=0). Flash blackmagic_dfu.bin at offset 0x08000000 with "Erase all" option then flash blackmagic.bin at 0x08002000 with "Erase necessary pages" option. The blackmagic.bin needs to be stripped down to about 57K for the Bluepill, or you could try force selecting 128K device (doesn't always work).
 
-* [STM32 Flash loader demonstrator](https://www.st.com/en/development-tools/flasher-stm32.html) (stock STM32 firmware flasher)
+* [STM32 Flash loader demonstrator](https://www.st.com/en/development-tools/flasher-stm32.html) (official STM32 firmware flasher)
 * [blackmagic_dfu.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic_dfu.bin) (blackmagic bootloader)
 * [blackmagic.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic.bin) (stripped down to 57kb as written [here](https://primalcortex.wordpress.com/2017/06/13/building-a-black-magic-debug-probe/), only stm32f1 and nrf5x supported)
 
