@@ -44,9 +44,7 @@ Q2   |C88051|1|SOT-23-3 | AO3406 | N-MOSFET   |[$0.95 / 50](https://www.aliexpre
 
 To flash the bootloader you may need either ST-LINK/V2 or the STM32-based Bluepill board. Read more about unblocking and flashing the nRFMicro bootloader in the [[Software]] article. ST-LINK/V2 can't unlock nRF52 so the only option left is Bluepill.
 
-#### Bluepill
-
-Alternatively, you can buy a Bluepill board. Bluepill needs Blackmagic firmware and external UART to program the Blackmagic firmware, but it provides an additional virtual COM port for debugging. Read more about flashing the Bluepill here: https://github.com/joric/bluetosis/wiki/Uploading.
+Bluepill needs Blackmagic firmware and external UART to program the Blackmagic firmware, but it provides an additional virtual COM port for debugging. Read more about flashing the Bluepill here: https://github.com/joric/bluetosis/wiki/Uploading.
 
 * [Bluepill - STM32F103C8T6 ARM STM32 Minimum System Development Board](https://www.aliexpress.com/item/32583160323.html) ($1.56)
 * [CP2102-based Micro USB to UART TTL Module](https://www.aliexpress.com/item//32650897782.html) ($0.98)
