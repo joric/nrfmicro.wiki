@@ -44,7 +44,7 @@ Q2   |C88051|1|SOT-23-3 | AO3406 | N-MOSFET   |[$0.95 / 50](https://www.aliexpre
 
 To flash the bootloader you may need either ST-LINK/V2 or the STM32-based Bluepill board. Read more about unblocking and flashing the nRFMicro bootloader in the [[Software]] article. Generic ST-LINK/V2 [can't unlock nRF52](https://stackoverflow.com/a/52723152/1191438) so the only cheap option left is Bluepill (you can also use J-Link).
 
-Bluepill needs Blackmagic firmware and external UART to program the Blackmagic firmware, but it provides an additional virtual COM port for debugging. Read more about flashing the Bluepill here: https://github.com/joric/bluetosis/wiki/Uploading.
+Bluepill needs Blackmagic firmware and external UART to program the Blackmagic firmware, but it provides an additional virtual COM port for debugging.
 
 * [Bluepill - STM32F103C8T6 ARM STM32 Minimum System Development Board](https://www.aliexpress.com/item/32583160323.html) ($1.56)
 * [CP2102-based Micro USB to UART TTL Module](https://www.aliexpress.com/item//32650897782.html) ($0.98)
@@ -55,7 +55,9 @@ Bluepill needs Blackmagic firmware and external UART to program the Blackmagic f
 * [blackmagic.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic.bin) (stripped down to 57kb as written [here](https://primalcortex.wordpress.com/2017/06/13/building-a-black-magic-debug-probe/), only stm32f1 and nrf5x supported)
 * [STM32 Flash loader demonstrator](https://www.st.com/en/development-tools/flasher-stm32.html) (stock STM32 firmware flasher)
 
-Hook an UART adapter first (A9 - RX, A10 - TX).  Set Bluepill jumpers to bootloader mode (BOOT0 jumper=1, BOOT1 jumper=0). Flash blackmagic_dfu.bin at offset 0x08000000 with "Erase all" option then flash blackmagic.bin at 0x08002000 with "Erase necessary pages" option. The blackmagic.bin needs to be stripped down to about 57K for the Bluepill, or you could try force selecting 128K device (doesn't always work). 
+Hook an UART adapter first (A9 - RX, A10 - TX).  Set Bluepill jumpers to bootloader mode (BOOT0 jumper=1, BOOT1 jumper=0). Flash blackmagic_dfu.bin at offset 0x08000000 with "Erase all" option then flash blackmagic.bin at 0x08002000 with "Erase necessary pages" option. The blackmagic.bin needs to be stripped down to about 57K for the Bluepill, or you could try force selecting 128K device (doesn't always work).
+
+Read more about flashing the Bluepill here: https://github.com/joric/bluetosis/wiki/Uploading.
 
 ## Soldering
 
