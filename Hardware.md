@@ -74,7 +74,7 @@ The soldering scheme for 1.1 is about the same as for 1.0. Previous versions mov
 
 ![](https://i.imgur.com/yiNclo1.jpg)
 
-* Pre-tin and flux inner e73 pads (important). Use solder wick to make a thin layer to level the module. After soldering the outer pins, heat the pads from the other side and add more solder, if needed.
+* Pre-tin and flux inner pads (important). Use solder wick to make a thin layer to level the module. After soldering the outer pins, heat the pads from the other side and add more solder, if needed.
 
 * Put some tape over MicroUSB pads before soldering the USB-C connector. It works fine without that (there's a small gap) but it's better to make sure that they are insulated.
 
