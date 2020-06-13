@@ -48,7 +48,7 @@ To flash the bootloader you may need either ST-LINK/V2 or the STM32-based Bluepi
 
 **WARNING: figures out you need upgraded ST-LINK/V2 to unlock nRF52. Better use Bluepill.**
 
-You can use ST-LINK/V2 and OpenOCD software (easier, and you won't need UART adapter then).
+See https://stackoverflow.com/questions/52308978/problem-flashing-nrf52-chip-using-openocd
 
 * [ST-LINK/V2 on Aliexpress](https://www.aliexpress.com/wholesale?catId=0&SearchText=ST-LINK%20V2) ($1.50)
 
