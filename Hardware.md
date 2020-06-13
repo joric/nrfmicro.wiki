@@ -42,7 +42,7 @@ Q2   |C88051|1|SOT-23-3 | AO3406 | N-MOSFET   |[$0.95 / 50](https://www.aliexpre
 
 ### Newer revisions
 
-There's been a few [pre-releases](https://github.com/joric/nrfmicro/releases) lately. If you already have parts for 0.03+ and want to build 1.3 you just need the midmount connector, battery resistors and a smaller diode:
+There's been a few [pre-releases](https://github.com/joric/nrfmicro/releases) lately. If you already have parts for 0.03+ and want to build 1.3 for testing you just need the midmount connector, battery resistors and a smaller diode:
 
 * [Midmount USB-C connector for 1.6 mm PCBs](https://www.aliexpress.com/item/32998900371.html)
 * [820K and 2M resistors (0603 packages)](https://www.aliexpress.com/item/32847135098.html) for the battery voltage measuring circuit
