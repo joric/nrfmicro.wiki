@@ -105,20 +105,6 @@ just fine with longer pins, but lower profile could be better, e.g 3mm 301230 (t
 
 The battery width could not exceed 13 mm to fit between the pin headers, length is limited by the keyboard, (e.g. 33-35mm on Corne). Mind that there's a [limited set of sizes](https://www.batterylipo.com/lithium-polymer-battery-list-by-capacity/).
 
-#### Battery Life
-
-Author of https://github.com/sekigon-gonnoc/BLE-Micro-Pro commented on battery life on twitter:
-
-* https://twitter.com/_gonnoc/status/1108306431579553794
-
-_It higly depends on configuration and connection parameters which determine delay. With default parameters in master-slave configuration, current is 300uA while typing, <100uA in stanby (keyboard is connecting but you don't type), and <1uA in deep-sleep mode (no connection)._
-
-So at 0.2mA average it discharges a 130 mAh battery in about 130/0.2 = 650 hours (27 days). With 2500 mAh battery that would be about 2500/0.2 = 12500 hours (520 days).
-
-Also check out this video by [jpconstantineau](https://github.com/jpconstantineau) (numbers are a little different, 1.2-1.5 mA average):
-
-[![](http://img.youtube.com/vi/bMEYIw4oQrw/maxresdefault.jpg)](https://youtu.be/bMEYIw4oQrw)
-
 ### Indicator LEDs
 
 Onboard Red LED should blink if battery is not connected or the power switch is off, it's normal (it's wired directly to the charger). Onboard Blue LED is internally connected to the unused pin (P1.10) and controlled from firmware.
