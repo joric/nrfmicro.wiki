@@ -31,11 +31,10 @@ Modules arrive factory-locked, you have to unlock them first (just once). After 
 * `nrfjprog -f nrf52 --program bootloader.hex --sectorerase`
 
 #### ST-LINK/V2
+See https://mvdlande.wordpress.com/2015/10/05/cmsis-dap-on-a-cheap-st-link-v2-mini-adapter/
 
 * `openocd -d2 -f interface/cmsis-dap.cfg -f target/nrf52.cfg -c "nrf52.dap apreg 1 0x04 0x01"`
 * `openocd -f interface/stlink.cfg -f target/nrf52.cfg -c "gdb_flash_program enable" -c "gdb_breakpoint_override hard" -c "init" -c "reset halt" -c "flash write_image erase ./bootloader.hex"`
-
-See https://mvdlande.wordpress.com/2015/10/05/cmsis-dap-on-a-cheap-st-link-v2-mini-adapter/
 
 #### Blackmagic 
 
