@@ -56,6 +56,7 @@ As for new [pre-releases](https://github.com/joric/nrfmicro/releases), if you al
 * [Midmount USB-C connector for 1.6 mm PCBs](https://www.aliexpress.com/item/32998900371.html)
 * [820K and 2M resistors (0603 packages)](https://www.aliexpress.com/item/32847135098.html) for the battery voltage measuring circuit
 * [Schottky 1N5819 diode is now SOD-323](https://www.aliexpress.com/item/32849879904.html) (smaller)
+* [TP4054 charger (slightly cheaper MCP73831 substitute)](https://www.aliexpress.com/item/32903061307.html)
 
 
 ### SWD Programmer
