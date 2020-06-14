@@ -28,7 +28,7 @@ This section is about [nRFMicro 1.2 Pre-Release](https://github.com/joric/nrfmic
 
 ### Power Switch
 
-Power MOSFET can't close 5V output at 1.8V core (-3.2V on the base). Works fine with 3.8V battery.
+Power MOSFET can't close 5V output at 1.8V core (-3.2V on the base). Works with 3.3V core/3.8V battery.
 
 * Revision 1.1 with EXT_GND doesn't have this problem at all.
 * Revision 1.2 is affected, partial fix with a 3.3V core voltage
