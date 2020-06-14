@@ -50,7 +50,7 @@ Avoid reverse polarity! 1N5819 or MCP73831 fry first. Non-chargeable batteries n
 
 ### Newer revisions
 
-As for new [pre-releases](https://github.com/joric/nrfmicro/releases), if you already have parts for 0.03+ and want to build 1.3 for testing you just need the midmount connector, battery resistors and a smaller diode. 1.3 revision is non-reversibe and there's no on/off switch on board. You can als try using [TP4054 charger](https://www.aliexpress.com/item/32903061307.html) (same as MCP73831 but cheaper).
+As for new [pre-releases](https://github.com/joric/nrfmicro/releases), if you already have parts for 0.03+ and want to build 1.3 for testing you just need the midmount connector, battery resistors and a smaller diode. 1.3 revision is non-reversibe and there's no on/off switch on board. It uses [TP4054 charger](https://www.aliexpress.com/item/32903061307.html) by default (same as MCP73831 but cheaper).
 
 * https://pcbs.io/share/rb5Oj (1.3 PCBs, $3.77 for 4 pcs including shipping)
 * [Midmount USB-C connector for 1.6 mm PCBs](https://www.aliexpress.com/item/32998900371.html)
