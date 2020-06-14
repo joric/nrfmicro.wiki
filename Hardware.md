@@ -117,7 +117,7 @@ Use any spare through-hole LED for testing. Connect LED+ to VCC pin and test all
 
 ## Videos
 
-* https://youtu.be/hTTLyR1nII0 soldering and flashing nRFMicro 1.0
+* https://youtu.be/hTTLyR1nII0 soldering and flashing nRFMicro 0.03
 * https://youtu.be/ZUOJoJSWu-E video from [jpconstantineau](https://www.reddit.com/user/jpconstantineau) about E73 soldering
 * https://youtu.be/3ojTlSJr4NA another video from [jpconstantineau](https://www.reddit.com/user/jpconstantineau)
 * https://youtu.be/7bNX6ZIGcIc assembling nRFMicro 1.1
