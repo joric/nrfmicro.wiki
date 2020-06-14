@@ -122,6 +122,6 @@ Use any spare through-hole LED for testing. Connect LED+ to VCC pin and test all
 * https://youtu.be/ZUOJoJSWu-E video from [jpconstantineau](https://www.reddit.com/user/jpconstantineau) about E73 soldering
 * https://youtu.be/3ojTlSJr4NA another video from [jpconstantineau](https://www.reddit.com/user/jpconstantineau)
 * https://youtu.be/7bNX6ZIGcIc assembling nRFMicro 1.1
-* https://youtu.be/CsANtp6a3YU assembling a Wireless keyboard
+* https://youtu.be/CsANtp6a3YU assembling a wireless keyboard
 
 Youtube search:  https://www.youtube.com/results?search_query=nrfmicro
