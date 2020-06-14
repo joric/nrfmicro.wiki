@@ -119,11 +119,9 @@ Use any spare through-hole LED for testing. Connect LED+ to VCC pin and test all
 
 [![](http://img.youtube.com/vi/hTTLyR1nII0/maxresdefault.jpg)](https://youtu.be/hTTLyR1nII0)
 
-Slower pace videos from [jpconstantineau](https://www.reddit.com/user/jpconstantineau) about soldering [nrfMicro v2](https://github.com/joric/nrfmicro/wiki/Alternatives#nrfmicro-v2) (same E73 module):
-
-* https://youtu.be/ZUOJoJSWu-E
-* https://youtu.be/3ojTlSJr4NA
-* https://youtu.be/7bNX6ZIGcIc
-* https://youtu.be/CsANtp6a3YU
+* https://youtu.be/ZUOJoJSWu-E video from [jpconstantineau](https://www.reddit.com/user/jpconstantineau) about E73 soldering
+* https://youtu.be/3ojTlSJr4NA another video from [jpconstantineau](https://www.reddit.com/user/jpconstantineau)
+* https://youtu.be/7bNX6ZIGcIc assembling nRFMicro 1.1
+* https://youtu.be/CsANtp6a3YU assembling a Wireless keyboard
 
 Youtube search:  https://www.youtube.com/results?search_query=nrfmicro
