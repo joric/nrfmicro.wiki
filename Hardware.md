@@ -42,7 +42,7 @@ Q2   |C88051|1|SOT-23-3 | AO3406 | N-MOSFET   |[$0.95 / 50](https://www.aliexpre
 
 ### Batteries
 
-I'm using 301230, they sit flush and fit snugly between the pro micro headers ([picture](https://i.imgur.com/ZJabnat.jpg)). Li-Po battery uses RAW and GND pins (check for 4.2V charging voltage after assembly).Avoid reverse polarity! If charging circuit appears dead, replace 1N5819 or MCP73831, they fry first. 
+I'm using 301230, they sit flush and fit snugly between the pro micro headers ([picture](https://i.imgur.com/ZJabnat.jpg)). Battery uses RAW and GND pins (check for 4.2V charging voltage after assembly).Avoid reverse polarity! If charging circuit appears dead, replace 1N5819 or MCP73831, they fry first. Non-chargeable batteries need desoldering the charger (software controlled in 1.3 revision).
 
 * https://www.aliexpress.com/item/32831998939.html (301230, 80(110?) mAh, $8.81 for 10 pcs)
 
