@@ -46,7 +46,7 @@ Tried setting 3.3V core voltage. Status LED is now much brighter, mosfet still d
 
 It only closes at about 3.8V on the battery and 3.3V core voltage. Video:
 
-[![](http://img.youtube.com/vi/_Vfgp7auMtI/0.jpg)](https://youtu.be/_Vfgp7auMtI)
+[![](http://img.youtube.com/vi/_Vfgp7auMtI/maxresdefault.jpg)](https://youtu.be/_Vfgp7auMtI)
 
 ### High Voltage mode
 
@@ -105,7 +105,7 @@ You might need to file the sides of the E73 module a little bit (it needs to be 
 
 Video:
 
-[![](http://img.youtube.com/vi/ckfX9zsFPag/0.jpg)](https://youtu.be/ckfX9zsFPag)
+[![](http://img.youtube.com/vi/ckfX9zsFPag/maxresdefault.jpg)](https://youtu.be/ckfX9zsFPag)
 
 ## Version 1.1 issues
 
@@ -122,7 +122,7 @@ The way it works now is there's always a wireless connection between the slave a
 Regarding TRRS vs TRS - not sure if 3-wire cable transport actually works now, the firmware seems to have 4-wire I2C-transport only, no serial duplex (I don't have an I2C-compatible keyboard at the moment). But it's a VCC-only issue so transport doesn't really matter.
 
 #### Video
-[![](http://img.youtube.com/vi/RLjTftCp_GA/0.jpg)](https://youtu.be/RLjTftCp_GA)
+[![](http://img.youtube.com/vi/RLjTftCp_GA/maxresdefault.jpg)](https://youtu.be/RLjTftCp_GA)
 
 ### Measuring battery voltage while charging
 
