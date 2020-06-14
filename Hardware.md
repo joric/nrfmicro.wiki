@@ -40,6 +40,12 @@ Q2   |C88051|1|SOT-23-3 | AO3406 | N-MOSFET   |[$0.95 / 50](https://www.aliexpre
 * The 32.768 kHz external crystal is optional (QMK firmware does not use it)
 * MicroUSB is an option to replace USB-C (you can solder either of those)
 
+### Batteries
+
+Li-Po battery uses RAW and GND pins (check for 4.2V charging voltage after assembly). Avoid reverse polarity! If charging circuit appears dead, replace 1N5819 or MCP73831, they fry first. I'm using 301230, they [fit snugly] between the pro micro headers (https://i.imgur.com/ZJabnat.jpg).
+
+* https://www.aliexpress.com/item/32831998939.html (301230, 80(110?) mAh, $8.81 for 10 pcs)
+
 ### Newer revisions
 
 As for new [pre-releases](https://github.com/joric/nrfmicro/releases), if you already have parts for 0.03+ and want to build 1.3 for testing you just need the midmount connector, battery resistors and a smaller diode. 1.3 revision is slimmer but it's non-reversibe and there's no on/off switch on board.
@@ -91,18 +97,6 @@ Many split keyboards use upside down mounted Pro Micros. You can use solder jump
 
 * regular Pro Micro - solder jumpers on the antenna side (bluetooth module side)
 * flipped Pro Micro - solder jumpers on the on/off switch side (keeps antenna side up) 
-
-### Battery
-
-Li-Po battery uses RAW and GND pins (check for 4.2V charging voltage after assembly). Avoid reverse polarity! If charging circuit appears dead, replace 1N5819 or MCP73831, they fry first.
-
-Literally every 3.7V Li-Po works, I got 501230 (5.0x12x30mm, it [fits under Pro Micros](https://i.imgur.com/O1yX529.jpg)
-just fine with longer pins, but lower profile could be better, e.g 3mm 301230 (tested, they [fit snugly](https://i.imgur.com/ZJabnat.jpg), I'm using those).
-
-* https://www.aliexpress.com/item/32831998939.html (301230, 80(110?) mAh, $8.81 for 10 pcs)
-* https://www.aliexpress.com/item/32973664026.html (501230, 130 mAh, $4.73 for 4 pcs, 5mm)
-
-The battery width could not exceed 13 mm to fit between the pin headers, length is limited by the keyboard, (e.g. 33-35mm on Corne). Mind that there's a [limited set of sizes](https://www.batterylipo.com/lithium-polymer-battery-list-by-capacity/).
 
 ### Indicator LEDs
 
