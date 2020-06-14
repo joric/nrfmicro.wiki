@@ -28,7 +28,7 @@ This section is about [nRFMicro 1.2 Pre-Release](https://github.com/joric/nrfmic
 
 ### Power Switch
 
-When POWER_PIN blinks with 1.8V EXT_VCC is always 5V. Looks like 1.8V can't close P-FET at 5V (at -3.2V on the base).
+Power MOSFET can't close 5V output at 1.8V core (-3.2V on the base is not enough).
 
 * Revision 1.1 with EXT_GND doesn't have this problem at all.
 * Revision 1.2 is affected, partial fix with a 3.3V core voltage
