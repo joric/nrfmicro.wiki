@@ -119,20 +119,11 @@ Use any spare through-hole LED for testing. Connect LED+ to VCC pin and test all
 
 [![](http://img.youtube.com/vi/hTTLyR1nII0/maxresdefault.jpg)](https://youtu.be/hTTLyR1nII0)
 
-Slower pace video from [jpconstantineau](https://www.reddit.com/user/jpconstantineau) about soldering [nrfMicro v2](https://github.com/joric/nrfmicro/wiki/Alternatives#nrfmicro-v2) (same E73 module):
+Slower pace videos from [jpconstantineau](https://www.reddit.com/user/jpconstantineau) about soldering [nrfMicro v2](https://github.com/joric/nrfmicro/wiki/Alternatives#nrfmicro-v2) (same E73 module):
 
-[![](http://img.youtube.com/vi/ZUOJoJSWu-E/maxresdefault.jpg)](https://youtu.be/ZUOJoJSWu-E)
-
-Another recent video:
-
-[![](http://img.youtube.com/vi/3ojTlSJr4NA/maxresdefault.jpg)](https://youtu.be/3ojTlSJr4NA)
-
-Video about nRFMicro 1.1:
-
-[![](http://img.youtube.com/vi/7bNX6ZIGcIc/maxresdefault.jpg)](https://youtu.be/7bNX6ZIGcIc)
-
-Video about assembling a wireless keyboard:
-
-[![](http://img.youtube.com/vi/CsANtp6a3YU/maxresdefault.jpg)](https://youtu.be/CsANtp6a3YU)
+* https://youtu.be/ZUOJoJSWu-E
+* https://youtu.be/3ojTlSJr4NA
+* https://youtu.be/7bNX6ZIGcIc
+* https://youtu.be/CsANtp6a3YU
 
 Youtube search:  https://www.youtube.com/results?search_query=nrfmicro
