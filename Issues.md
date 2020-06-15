@@ -107,6 +107,12 @@ Video:
 
 [![](http://img.youtube.com/vi/ckfX9zsFPag/maxresdefault.jpg)](https://youtu.be/ckfX9zsFPag)
 
+### Shorted VCC to GND
+
+I somehow managed to fry the module while testing the board. I blame High Voltage mode. Related:
+
+* https://devzone.nordicsemi.com/f/nordic-q-a/8520/nrf51822-showing-short-in-power-after-it-is-first-powered-on-a-custom-board
+
 ## Version 1.1 issues
 
 ### TRRS cable messes up the Switch pin on nRFMicro 1.1
