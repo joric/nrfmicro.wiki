@@ -109,7 +109,7 @@ Video:
 
 ### Shorted VCC to GND
 
-I somehow managed to fry the module while testing the board. I blame High Voltage mode. Related:
+I somehow managed to fry the module while testing the board (maybe accidently shorted 5V to something). I blame High Voltage mode. Second board worked okay though. Related issue:
 
 * https://devzone.nordicsemi.com/f/nordic-q-a/8520/nrf51822-showing-short-in-power-after-it-is-first-powered-on-a-custom-board
 
