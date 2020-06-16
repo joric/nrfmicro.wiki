@@ -107,7 +107,7 @@ Video:
 
 [![](http://img.youtube.com/vi/ckfX9zsFPag/maxresdefault.jpg)](https://youtu.be/ckfX9zsFPag)
 
-### Shorted VCC to GND
+### VCC shorted to GND
 
 I somehow managed to fry the module while testing the board. I blame High Voltage mode (maybe accidently shorted 5V to something). Large caps seem okay. Some of the smaller capacitors are shorted, not sure if it's caps or MCU, checking 0201 caps could be problematic because they're just so small. Second board worked okay though. Related issue:
 
