@@ -177,7 +177,7 @@ if (nrf_gpio_pin_read(SWITCH_PIN)) {
 
 ### Battery voltage
 
-I was under impression 0.26 could be configured as an analog pin but it only detects two logic levels. After bridging 0.26 to analog pin (currently 0.04/AIN2) it's possible to read the actual voltage. If you use the internal pull-down of 13kOhms, you get a useable range of 2.37V (at 4.2V) to 1.36 (at 2.4V). Currently it only works if the battery switch is ON. In this example BATTERY_R1 is 10K, BATTERY R2 is 13K (internal pull-down resistor).
+I was under impression 0.26 could be configured as an analog pin but it only detects two logic levels. After bridging 0.26 to analog pin (currently 0.04/AIN2) it's possible to read the actual voltage. If you use the internal pull-down of 13kOhms, you get a useable range of 2.37V (at 4.2V) to 1.36 (at 2.4V). Currently it only works if the battery switch is ON. In this example BATTERY_R1 is 10, BATTERY R2 is 13 (internal pull-down resistor, values given in kOhms).
 
 Code in question ([adc.c](https://github.com/joric/qmk/blob/nrf52-jorne/tmk_core/protocol/nrf/nrf52/adc.c#L50)):
 
