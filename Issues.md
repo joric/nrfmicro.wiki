@@ -113,6 +113,10 @@ I somehow managed to fry the module while testing the board. I blame High Voltag
 
 * https://devzone.nordicsemi.com/f/nordic-q-a/8520/nrf51822-showing-short-in-power-after-it-is-first-powered-on-a-custom-board
 
+### MCP73811 issues
+
+MCP78311 charger (marked KSB7) doesn't work as expected (see [jorne_ble.c](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/jorne_ble.c#L87)). Looks like logical 1 on the PROG pin doesn't enable 450 mA charging current, but rather disables the charger, it only works with logical 0 on the PROG. STAT pin (EN pin) doesn't seem to affect anything at all. 
+
 ## Version 1.1 issues
 
 ### TRRS cable messes up the Switch pin on nRFMicro 1.1
