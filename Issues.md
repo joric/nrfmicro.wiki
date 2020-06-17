@@ -71,6 +71,10 @@ Charger can be briefly switched off to read and display the Li-Po's actual value
 
 * Current schematic uses MCP73811 charger by default - it has a separate EN pin and its PROG pin sets the charging current, 0 - 85 mA, 1 - 450 mA. You can also use MCP73831, which is disabled by setting PROG input to float (high-z) and 13K software pull-down on PROG sets ~77 mA current.
 
+#### MCP73811 issues
+
+Tested MCP78311 charger (marked KSB7) doesn't work as expected (see [jorne_ble.c](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/jorne_ble.c#L87)). Looks like logical 1 on the PROG pin doesn't enable 450 mA charging current, but rather disables the charger, it only works with logical 0 on the PROG. STAT pin (EN pin) state doesn't seem to affect anything at all, doesn't matter if it's 0 or 1, charger behavior is only affected by the PROG pin. TL;DR looks like it works similar to the MCP3831 or TP4056 chargers (maybe faulty/fake/part mismatch), if that is so, then shorting PROG to ground might be somewhat dangerous. Unless it disables automatically if there's no battery. KSB7 marking seems to match MCP73811 though.
+
 * There's a whole bunch of SOT-23-5 chargers it seems ([TP4054, TP4055, TP4065](https://www.aliexpress.com/item/4001017358928.html)), all SOT-23-5 all MCP73831 clones. Using MCP73831 at the time probably was a bad decision, it's just that Adafruit feather uses it. It's worth to go with TP4054 next time. The cheapest substitute with the english datasheet is LN2054Y42AMR.
 
 * For the future builds, note that disabling a charger that uses a pre-defined current set with a PROG resistor (such as TP4054 and MCP73831) is super easy, you don't need MCP73811 with EN pin. Just cut the line after the resistor and put a pin there. Set it to 0 to enable, set it to input (default high-z state) to disable. It's the official documented way to disable a charger.
@@ -112,10 +116,6 @@ Video:
 I somehow managed to fry the module while testing the board. I blame High Voltage mode (maybe accidently shorted 5V to something). Large caps seem okay. Some of the smaller capacitors are shorted, not sure if it's caps or MCU, checking 0201 caps could be problematic because they're just so small. Second board worked okay though. Related issue:
 
 * https://devzone.nordicsemi.com/f/nordic-q-a/8520/nrf51822-showing-short-in-power-after-it-is-first-powered-on-a-custom-board
-
-### MCP73811 issues
-
-MCP78311 charger (marked KSB7) doesn't work as expected (see [jorne_ble.c](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/jorne_ble.c#L87)). Looks like logical 1 on the PROG pin doesn't enable 450 mA charging current, but rather disables the charger, it only works with logical 0 on the PROG. STAT pin (EN pin) state doesn't seem to affect anything at all, doesn't matter if it's 0 or 1, charger behavior is only affected by the PROG pin. TL;DR looks like it works similar to the MCP3831 or TP4056 chargers (maybe faulty/fake/part mismatch), if that is so, then shorting PROG to ground might be somewhat dangerous. Unless it disables automatically if there's no battery. KSB7 marking seems to match MCP73811 though.
 
 ## Version 1.1 issues
 
