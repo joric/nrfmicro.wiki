@@ -69,11 +69,13 @@ Due to the low 1.8V core voltage we can't use regular onboard LED, voltage drop 
 
 Charger can be briefly switched off to read and display the Li-Po's actual value while charging. 
 
+Current 1.2 schematic uses MCP73811 charger by default - it has a separate EN pin and its PROG pin sets the charging current, 0 - 85 mA, 1 - 450 mA. You can also use MCP73831, which is disabled by setting PROG input to float (high-z) and 13K software pull-down on PROG sets ~77 mA current.
+
 #### MCP73811 issues
 
-Current schematic uses MCP73811 charger by default - it has a separate EN pin and its PROG pin sets the charging current, 0 - 85 mA, 1 - 450 mA. You can also use MCP73831, which is disabled by setting PROG input to float (high-z) and 13K software pull-down on PROG sets ~77 mA current.
-
 Tested MCP78311 charger (marked KSB7) doesn't work as expected (see [jorne_ble.c](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/jorne_ble.c#L87)). Looks like logical 1 on the PROG pin doesn't enable 450 mA charging current, but rather disables the charger, it only works with logical 0 on the PROG. STAT pin (EN pin) state doesn't seem to affect anything at all, doesn't matter if it's 0 or 1, charger behavior is only affected by the PROG pin. TL;DR looks like it works similar to the MCP3831 or TP4056 chargers (maybe faulty/fake/part mismatch), if that is so, then shorting PROG to ground might be somewhat dangerous. Unless it disables automatically if there's no battery. KSB7 marking seems to match MCP73811 though.
+
+#### Other chargers
 
 * There's a whole bunch of SOT-23-5 chargers it seems ([TP4054, TP4055, TP4065](https://www.aliexpress.com/item/4001017358928.html)), all SOT-23-5 all MCP73831 clones. Using MCP73831 at the time probably was a bad decision, it's just that Adafruit feather uses it. It's worth to go with TP4054 next time. The cheapest substitute with the english datasheet is LN2054Y42AMR.
 
