@@ -115,7 +115,7 @@ I somehow managed to fry the module while testing the board. I blame High Voltag
 
 ### MCP73811 issues
 
-MCP78311 charger (marked KSB7) doesn't work as expected (see [jorne_ble.c](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/jorne_ble.c#L87)). Looks like logical 1 on the PROG pin doesn't enable 450 mA charging current, but rather disables the charger, it only works with logical 0 on the PROG. STAT pin (EN pin) state doesn't seem to affect anything at all, doesn't matter if it's 0 or 1, charger behavior is only affected by the PROG pin. TL;DR looks like the work similar to the MCP3831 or TP4056 chargers (maybe faulty/fake/part mismatch), if that is so, then shorting PROG to ground might be somewhat dangerous. KSB7 marking seems to match MCP73811 though.
+MCP78311 charger (marked KSB7) doesn't work as expected (see [jorne_ble.c](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/jorne_ble.c#L87)). Looks like logical 1 on the PROG pin doesn't enable 450 mA charging current, but rather disables the charger, it only works with logical 0 on the PROG. STAT pin (EN pin) state doesn't seem to affect anything at all, doesn't matter if it's 0 or 1, charger behavior is only affected by the PROG pin. TL;DR looks like it works similar to the MCP3831 or TP4056 chargers (maybe faulty/fake/part mismatch), if that is so, then shorting PROG to ground might be somewhat dangerous. Unless it disables automatically if there's no battery. KSB7 marking seems to match MCP73811 though.
 
 ## Version 1.1 issues
 
