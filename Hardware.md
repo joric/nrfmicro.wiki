@@ -78,7 +78,7 @@ Read more about flashing the Bluepill here: https://github.com/joric/bluetosis/w
 
 This board does not neet a hot air station, and can be done entirely with a soldering iron.
 
-The soldering scheme for 1.1 is about the same as for 1.0. Previous versions moved to [[Archive]].
+The soldering scheme for 1.1 is the same as for 1.0. Previous versions moved to [[Archive]].
 
 ![](https://i.imgur.com/yiNclo1.jpg)
 
