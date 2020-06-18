@@ -4,6 +4,9 @@ This section is about the [upcoming 1.3 revision](https://github.com/joric/nrfmi
 
 I like how 1.3 turns out. really clean and short traces, 0.2 tolerance everywhere, all the features I wanted. Large cheap components. Software controllable charger. Will test in a few weeks.
 
+* No more high voltage mode (caused a lot of problems)
+* Regulated 3.3V output for the VCC pin
+
 ### Capacitors
 
 There are no capacitors on the 1.3 board. E73 modules already has a few large 4.7uF inside the module, one is on the VDD pin. So all the regulated stuff on the output is covered with a large 4.7 uF cap.
