@@ -237,9 +237,7 @@ As of May 2020 I have no idea if sekigon is going to opensource this closed sour
 * https://www.zephyrproject.org (GPL2+ licensed Bluetooth platform, sadly not a library)
 * https://github.com/apache/mynewt-nimble (NimBLE - open source SoftDevice for Nordic)
 
-NimBLE (same license as ChibiOS) looks promising for [merging into QMK upstream](https://discord.com/channels/440868230475677696/568161140534935572/717858292445216820). Finally!
-
-Sadly up to date NimBLE didn't seem to have any keyboard-related samples or even reference HID implementation.
+NimBLE (same license as ChibiOS) looks promising for [merging into QMK upstream](https://discord.com/channels/440868230475677696/568161140534935572/717858292445216820). Finally! Sadly up to date NimBLE didn't seem to have any keyboard-related samples or even reference HID implementation.
 
 * https://github.com/apache/mynewt-nimble/pull/37
 
