@@ -231,6 +231,9 @@ Unfortunately it was closed source last time I checked and it's almost impossibl
 
 As of May 2020 I have no idea if sekigon is going to opensource this closed source blob. I can't even tell if he has slightest intention to do so or not. As a speculation there could be another QMK inside it. It duplicates so much stuff it ends up with its own matrix/encoder/etc implementation.
 
+As of June 2020 I started my own implementation:
+
+* https://github.com/joric/qmk_bmpapi/
 
 ## Alternative Bluetooth stacks
 
