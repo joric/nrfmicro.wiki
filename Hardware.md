@@ -10,7 +10,7 @@ PCB gerbers for version 1.1 are now published on PCBS.io. I tried OSHPark's "Aft
 
 ### Newer revisions
 
-As for new [pre-releases](https://github.com/joric/nrfmicro/releases), if you have parts for 1.1 and want to build 1.3 for testing you just need the midmount connector, battery resistors and a smaller diode. New 1.3 is thinner, but it's non-reversible and there is no on/off switch on board. [TP4054 charger](https://www.aliexpress.com/item/32903061307.html) is the same as MCP73831, but cheaper.
+As for new [pre-releases](https://github.com/joric/nrfmicro/releases), if you have parts for 1.1 and want to build 1.3 for testing you just need the midmount connector, battery resistors and a smaller diode. The latest 1.3 is thinner, but it's non-reversible and there is no on/off switch on board. [TP4054 charger](https://www.aliexpress.com/item/32903061307.html) is the same as MCP73831, but cheaper.
 
 * https://pcbs.io/share/rb5Oj (1.3 PCBs, $3.77 for 4 pcs including shipping)
 * [Midmount USB-C connector for 1.6 mm PCBs](https://www.aliexpress.com/item/32998900371.html)
