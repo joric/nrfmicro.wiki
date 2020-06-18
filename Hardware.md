@@ -8,6 +8,16 @@ PCB gerbers for version 1.1 are now published on PCBS.io. I tried OSHPark's "Aft
 * https://oshpark.com/shared_projects/4ov7EnoB (better quality, $4.70 for 3 pcs with shipping)
 * https://jlcpcb.com (you can order 30 boards for about $5 but shipping will cost another $7)
 
+### Newer revisions
+
+As for new [pre-releases](https://github.com/joric/nrfmicro/releases), if you already have parts for 0.03+ and want to build 1.3 for testing you just need the midmount connector, battery resistors and a smaller diode. 1.3 revision is non-reversibe and there's no on/off switch on board. [TP4054 charger](https://www.aliexpress.com/item/32903061307.html) is the same as MCP73831 but cheaper.
+
+* https://pcbs.io/share/rb5Oj (1.3 PCBs, $3.77 for 4 pcs including shipping)
+* [Midmount USB-C connector for 1.6 mm PCBs](https://www.aliexpress.com/item/32998900371.html)
+* [820K and 2M resistors (0603 packages)](https://www.aliexpress.com/item/32847135098.html) for the battery voltage measuring circuit
+* [Schottky 1N5819 diode is now SOD-323](https://www.aliexpress.com/item/32849879904.html) (smaller)
+
+
 ## Bill of materials
 
 You can use either Aliexpress or [LCSC](https://lcsc.com/) (the latter was shipping [JLCPCB](https://jlcpcb.com/) boards in the same box). Mind that LCSC doesn't usually have [E73-2G4M08S1C](https://www.aliexpress.com/wholesale?catId=0&SearchText=E73%202G4M08S1C) modules and [MSK-12C02](https://www.aliexpress.com/wholesale?catId=0&SearchText=MSK%2012C02) switches in stock.
@@ -47,15 +57,6 @@ I'm using 301230 Li-Po batteries, they sit flush and fit snugly between two 3.5 
 * https://www.aliexpress.com/item/32831998939.html 301230, 80(110?) mAh, $8.81 for 10 pcs
 
 Avoid reverse polarity! 1N5819 or MCP73831 fry first. Non-chargeable batteries need desoldering the charger PROG resistor (it is software-controlled in revision 1.3).
-
-### Newer revisions
-
-As for new [pre-releases](https://github.com/joric/nrfmicro/releases), if you already have parts for 0.03+ and want to build 1.3 for testing you just need the midmount connector, battery resistors and a smaller diode. 1.3 revision is non-reversibe and there's no on/off switch on board. [TP4054 charger](https://www.aliexpress.com/item/32903061307.html) is the same as MCP73831 but cheaper.
-
-* https://pcbs.io/share/rb5Oj (1.3 PCBs, $3.77 for 4 pcs including shipping)
-* [Midmount USB-C connector for 1.6 mm PCBs](https://www.aliexpress.com/item/32998900371.html)
-* [820K and 2M resistors (0603 packages)](https://www.aliexpress.com/item/32847135098.html) for the battery voltage measuring circuit
-* [Schottky 1N5819 diode is now SOD-323](https://www.aliexpress.com/item/32849879904.html) (smaller)
 
 ### SWD Programmer
 
