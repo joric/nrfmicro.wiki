@@ -11,6 +11,8 @@ Articles about keyboards (e.g. [jorne_ble](https://github.com/joric/qmk/wiki/jor
 
 Also check out alternative firmware: https://github.com/jpconstantineau/BlueMicro_BLE
 
+Also I started my own BMPAPI implementation: https://github.com/joric/qmk_bmpapi
+
 ## Bootloader
 
 If you got your nRFMicro with a preinstalled bootloader you can skip to [Keyboard firmware](#keyboard-firmware).
