@@ -98,14 +98,19 @@ You have to flash Master and Slave firmwares separately, there's no unified firm
 
 See example firmware and all the hardware keyboard shortcuts here: https://github.com/joric/qmk/wiki/jorne_ble
 
+#### Windows and MSYS
+
+* https://beta.docs.qmk.fm/tutorial/newbs_getting_started
+
 #### Windows and ARM toolchain
 
-Couldn't make it work without WSL but you could start from here:
+Couldn't make it work but you could start from here:
 
 * https://launchpad.net/gcc-arm-embedded/
 * https://github.com/gnu-mcu-eclipse/windows-build-tools/releases
 
 The easiest way is to install nRF52 boards from Arduino IDE and add toolchain to the path.
+
 
 ## Debugging
 
