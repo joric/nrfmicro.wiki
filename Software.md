@@ -104,13 +104,15 @@ See example firmware and all the hardware keyboard shortcuts here: https://githu
 
 #### Windows and ARM toolchain
 
+
 Couldn't make it work but you could start from here:
 
+* https://distortos.org/documentation/arm-toolchain-windows/
 * https://launchpad.net/gcc-arm-embedded/
 * https://github.com/gnu-mcu-eclipse/windows-build-tools/releases
 
 The easiest way is to install nRF52 boards from Arduino IDE and add toolchain to the path.
-
+"Bleeding edge" ARM toolchain also looks promising, but needs rebuilding.
 
 ## Debugging
 
