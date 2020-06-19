@@ -214,28 +214,6 @@ Also check out this video by [jpconstantineau](https://github.com/jpconstantinea
 
 [![](http://img.youtube.com/vi/bMEYIw4oQrw/maxresdefault.jpg)](https://youtu.be/bMEYIw4oQrw)
 
-
-## BLE-Micro-Pro "Default Firmware"
-
-There's a new firmware that reads json layouts from the USB drive (not ported yet), related links:
-
-* https://github.com/sekigon-gonnoc/BLE-Micro-Pro/tree/master/AboutDefaultFirmware
-* https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro
-
-It looks like an attempt to get around Nordic/QMK licensing issues (are there any?) by creating an unnecessary API layer. Everything nRF52-related is packed into a binary blob that exposes a set of wireless API functions at address 0xFDE00 (see [apidef.h](https://github.com/sekigon-gonnoc/qmk_firmware/blob/4d087223b43653d2557e59f4afbc356201e9d2b9/tmk_core/protocol/nrf/sdk15/apidef.h#L379-L398)). Zvekr@QMK said [it's totally one way to do it](https://discord.com/channels/440868230475677696/473506116718952450/689251337149481071).
-
-The blob is distributed as UF2 and it's called "BLE Micro Pro Bootloader":
-
-* https://github.com/sekigon-gonnoc/BLE-Micro-Pro/releases
-
-Unfortunately it was closed source last time I checked and it's almost impossible to proxy because it only works with a fixed set of BMP pins, so you'd need to reimplement all the API from scratch. It's also incompatible with the Adafruit bootloader (adresses slightly overlap). If you want it opensourced, bug sekigon here: https://discord.gg/MqufYtS.
-
-As of May 2020 I have no idea if sekigon is going to opensource this closed source blob. I can't even tell if he has slightest intention to do so or not. As a speculation there could be another QMK inside it. It duplicates so much stuff it ends up with its own matrix/encoder/etc implementation.
-
-As of June 2020 I started my own implementation:
-
-* https://github.com/joric/qmk_bmpapi/
-
 ## Alternative Bluetooth stacks
 
 * https://www.zephyrproject.org (GPL2+ licensed Bluetooth platform, sadly not a library)
