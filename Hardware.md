@@ -82,7 +82,7 @@ The soldering scheme for 1.1 is the same as for 1.0. Previous versions moved to 
 
 ![](https://i.imgur.com/yiNclo1.jpg)
 
-* The 4.7K resistor sets Li-Po charging current (1000/Rprog, so 1000/4.7 ~= 212 mA). Replaced with 10K for 100 mAh batteries (should not exceed mAh value). Use 5.1K for large batteries.
+* The 4.7K resistor sets Li-Po charging current (1000/Rprog, so 1000/4.7 ~= 212 mA). Replaced with 10K for 100 mAh batteries (should not exceed mAh value). You can reuse 5.1K for large batteries.
 
 * E73 modules are a little bit too [large](https://i.imgur.com/0ePD3N0.jpg) to fit between two hotswap headers when the board is flipped, so you might want to file the sides a little bit (~0.1mm) before soldering.
 
