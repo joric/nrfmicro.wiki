@@ -73,7 +73,7 @@ GCC linker description file can force symbol to be at specific address, see:
 
 * Burn the Adafruit bootloader (skip this step if you already have a bootloader)
 * Flash ble_micro_pro_default.uf2 (built from the ble_micro_pro QMK branch)
-* Flash the bmpapi.uf2
+* Flash the bmpapi.uf2 (still not sure if needs to be a single uf2 merged with QMK)
 
 ### Building ble_micro_pro_default.uf2
 
