@@ -131,6 +131,17 @@ SECTIONS
 
 Open the .map file to verify that the Delay() function is indeed located at 0x20000.
 
+C-structures can be filled as so:
+
+```
+bmp_api_t bmpapi_static = {
+	.api_version = 0,
+	.bootloader_jump = bootloader_jump
+};
+```
+
+But I'm really not sure it works it compile time. It should though.
+
 #### Usage
 
 * Burn the Adafruit bootloader (skip this step if you already have a bootloader)
