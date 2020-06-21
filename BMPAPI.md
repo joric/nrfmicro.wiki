@@ -55,8 +55,7 @@ python uf2conv.py ./build/ble_micro_pro_default.hex -c -f 0xADA52840
 
 ### bmpapi
 
-Standalone blob version. Doesn't really seem too troubling to debug, could be even faster because there are less files to rebuild.
-Will eventially move all the development there (when I find out how to export BMPAPI structures properly).
+Standalone blob version. Should be located at 0xFDE00 (at least expose a BMPAPI structure at address 0xFDE00). Doesn't really seem too troubling to debug, could be even faster because there are less files to rebuild. Will eventially move all the development there (when I find out how to export BMPAPI structures properly).
 
 * https://github.com/joric/bmpapi (standalone blob, nothing works for now)
 
