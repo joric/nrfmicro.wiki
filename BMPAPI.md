@@ -17,6 +17,7 @@ If you want it opensourced, bug @_gonnok here: https://discord.gg/MqufYtS.
 
 As of May 2020 I have no idea if he is going to opensource this closed source blob. I can't even tell if he has slightest intention to do so or not. As a speculation there could be another QMK inside it. It duplicates so much stuff it ends up with its own matrix/encoder/etc implementation.
 
+* https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro (QMK branch that uses BMPAPI)
 * https://sekigon-gonnoc.github.io/BLE-Micro-Pro (Documentation in Japanese)
 * https://sekigon-gonnoc.github.io/BLE-Micro-Pro-WebConfigurator (Web Configurator)
 * https://sekigon-gonnoc.github.io/qmk_configurator (QMK Configurator)
