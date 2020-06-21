@@ -72,7 +72,7 @@ GCC linker description file can force symbol to be at specific address, see:
 The best read about this is probably https://github.com/adafruit/Adafruit_nRF52_Bootloader it has a lot of stuff aligned at specific addresses.
 
 
-i can export the bmp_api_t structure at 0xFDE00 with the define in the linker ld file, no issues here. but it uses pointers to functions. in the bmp_api_app_t etc it's all pointers they all should be filled somehow. There's no init call or something. it just starts from BMPAPI->api_version and then BMPAPI->bootloader_jump() that is static and then right away it's `BMPAPI->logger.init()` as the next call.
+i can export the bmp_api_t structure at 0xFDE00 with the define in the linker ld file, no issues here. but it uses pointers to functions. in the bmp_api_app_t etc it's all pointers they all should be filled somehow. There's no init call or something. it just starts from `BMPAPI->api_version` and then `BMPAPI->bootloader_jump()` that is static and then right away it's `BMPAPI->logger.init()` as the next call.
 
 bmpapi_t structure:
 
