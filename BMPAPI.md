@@ -98,7 +98,10 @@ typedef struct {
 } bmp_api_t;
 ```
 
-It's either linker can set them properly at the compile time or the init call should fill up all the structures. How to align a specific function:
+It's either linker can set them properly at the compile time or the init call should fill up all the structures.
+
+#### How to align a specific function
+
 ```
 #define LOCATE_FUNC  __attribute__((__section__(".mysection")))
 ```
@@ -130,6 +133,8 @@ SECTIONS
 ```
 
 Open the .map file to verify that the Delay() function is indeed located at 0x20000.
+
+#### How to fill the structure
 
 C-structures can be filled as so (outside of all the function definitions):
 
