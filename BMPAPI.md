@@ -195,7 +195,7 @@ But I'm really not sure just yet if it works it compile time or it needs to be d
 
 ### GPIO Access
 
-BMPAPI maps pin_num to the Pro Micro footprint (PIN1..24), so there's no access to arbirary nRF5x pins. That's essentially the whole point of open-sourcing this blob (aside from adding new features and fixing bugs). Also I haven't managed to run this binary blob on the nRFMicro just yet, probably Adafruit bootloader issues. See bmp_api_gpio_t structure:
+BMPAPI maps pin_num to the Pro Micro footprint (PIN1 ... PIN24), so there's no access to arbirary nRF5x pins. See bmp_api_gpio_t structure:
 
 ```cpp
 typedef struct {
@@ -205,6 +205,8 @@ typedef struct {
     bmp_error_t (*clear_pin)(uint8_t pin_num);
 } bmp_api_gpio_t;
 ```
+
+That's essentially the whole point of open-sourcing this blob (aside from adding new features and fixing bugs). Also I haven't managed to run this binary blob on the nRFMicro just yet, probably Adafruit bootloader issues. 
 
 ## References
 * https://github.com/joric/nrfmicro/wiki/Software (nRFMicro software documentation)
