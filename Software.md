@@ -7,7 +7,7 @@ The nRF5x-compatible QMK fork is maintaned by [sekigon-gonnoc](https://github.co
 * https://github.com/Lenbok/qmk_firmware/ (integration, staging and features by Lenbok)
 * https://github.com/chie4hao/qmk_firmware_nrf52840 (took [eeprom.c](https://github.com/joric/qmk/blob/nrf52-jorne/tmk_core/common/nrf/eeprom.c) from there)
 
-Working nRFMicro firmware configurations (e.g. [jorne_ble](https://github.com/joric/qmk/wiki/jorne_ble)) moved to QMK wiki: https://github.com/joric/qmk/wiki
+Working nRFMicro firmware configurations moved to QMK wiki (e.g. https://github.com/joric/qmk/wiki/jorne_ble).
 
 * Also check out alternative firmware: https://github.com/jpconstantineau/BlueMicro_BLE
 * Also my take on open-sourcing the BLE-Micro-Pro "Default Firmware" bootloader: [[BMPAPI]]
