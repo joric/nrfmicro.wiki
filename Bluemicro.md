@@ -9,7 +9,7 @@ It uses Arduino IDE packages. Use left for master, right for slave (I don't know
 * Install Arduino IDE from https://www.arduino.cc/
 * Preferences->Additional Boards Manager URLs: https://www.adafruit.com/package_adafruit_index.json
 * Restart, Tools->Board->Boards Manager->Search for "nrf", "Adafruit nRF52 by Adafruit", install
-(if not present, check json above is not blocked by provider). Select Adafruit Feather nRF52840 Express. Close.
+(if not present, check json above is not blocked by provider). Select Nordic nRF52840DK (PC10056) board. Close.
 * Edit keyboard configuration in `keyboard_config.h`: `#define HARDWARE_MAPPING  NRFMICROV0_3`
 There's no flipped nRFMicro support just yet, you have to edit pins in `breakout_mapping.h` if you have flipped board.
 * Use this bat file to build bluemicro firmware for corne (left is master, right is slave):
