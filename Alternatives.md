@@ -22,7 +22,6 @@ Pro-Micro compatible. Uses midmount USB-C connector. Has nRF52840 soldered on bo
 * https://www.reddit.com/r/MechanicalKeyboards/comments/fzlfy8/fully_wireless_lily58_pro/
 * https://imgur.com/a/OWH4Cym (images)
 * https://discord.gg/CHd6hUy (discord)
-* https://forms.gle/u5iaDF5mU6xMmfVG6 (IC form, open since 24 Apr 2020)
 * https://redd.it/gsszq7 (the final IC posted on r/mk, 29 May 2020)
 * https://redd.it/gst1n6 (IC posted on r/mm)
 * https://nicekeyboards.com (shop)
