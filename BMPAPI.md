@@ -28,7 +28,7 @@ As of May 2020 I have no idea if he is going to opensource this closed source bl
 
 ### qmk_bmpapi
 
-* https://github.com/joric/qmk_bmpapi (monolithic experimental version)
+* https://github.com/joric/qmk_bmpapi (QMK-based experimental version)
 
 This firmware is based on the [dev/ble_micro_pro](https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro)
 branch and my version of the BLE-Micro-Pro "Default Firmware" binary blob (BMPAPI) ported from [nrf52 branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52), but instead of using a separate
