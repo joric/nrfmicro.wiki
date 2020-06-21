@@ -55,18 +55,6 @@ python uf2conv.py ./build/ble_micro_pro_default.hex -c -f 0xADA52840
 
 ### bmpapi
 
-## Works
-
-Almost nothing works so far, except very basic things:
-
-* Pointers to functions are filled, firmware compiles and runs, doesn't crash
-* ws2812-based RGB strip, built in [nRFMicro](https://github.com/joric/nrfmicro/wiki) status LED
-* virtual COM port via USB, microshell and dfu handler
-
-## Todo
-
-Almost everything, starting from BLE transport and JSON configs on the USB drive
-
 ## Usage
 
 * Burn the Adafruit bootloader (skip this step if you already have a bootloader)
