@@ -10,8 +10,7 @@ It uses Arduino IDE packages. Use left for master, right for slave (I don't know
 * Run, Preferences->Additional Boards Manager URLs, paste url https://www.adafruit.com/package_adafruit_index.json
 * Restart, Tools->Board->Boards Manager->Search for "nrf", "Adafruit nRF52 by Adafruit", install
 (if not present, check json above is not blocked by provider). Select Nordic nRF52840DK (PC10056) board. Close.
-* Edit keyboard configuration in `keyboard_config.h`: `#define HARDWARE_MAPPING  NRFMICROV0_3`
-There's no flipped nRFMicro support just yet, you have to edit pins in `breakout_mapping.h` if you have flipped board. See [[Pinout]].
+* Edit keyboard configuration in `keyboard_config.h`: `#define HARDWARE_MAPPING  NRFMICROV0_3` if you have flipped board, you have to edit pins in `breakout_mapping.h` (see [[Pinout]]), there's no flipped nRFMicro support just yet
 * Edit `%localappdata%\Arduino15\packages\adafruit\hardware\nrf52\0.20.1\variants\pca10056\variant.h`:
 ```cpp
 //#define USE_LFXO      // Board uses 32khz crystal for LF
