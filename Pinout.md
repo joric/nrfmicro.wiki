@@ -1,6 +1,6 @@
 ## nRFMicro pinout
 
-The pinout is the same for all the versions from 0.01 up to the latest 1.2.
+The pinout is the same for all the versions from 0.01 up to the latest revision.
 
 nRFMicro | ProMicro | Left | Right | ProMicro | nRFMicro
 :----:|:----:|:----:|:----:|:----:|:----:
