@@ -140,7 +140,7 @@ C file:
 ...
 void LOCATE_FUNC Delay(uint32_t dlyTicks)
 {
-...
+    ...
 )
 ```
 Linker .ld file:
@@ -171,7 +171,7 @@ Clean and build the project again to use the updated linker script, open the .ma
 
 C-structures can be filled as so (outside of all the function definitions):
 
-```
+```cpp
 bmp_api_t bmpapi_static = {
 	.api_version = 0,
 	.bootloader_jump = bootloader_jump
