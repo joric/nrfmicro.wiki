@@ -109,7 +109,6 @@ GCC linker description file can force symbol to be at specific address, see:
 
 The best read about this is probably https://github.com/adafruit/Adafruit_nRF52_Bootloader it has a lot of stuff aligned at specific addresses.
 
-
 i can export the bmp_api_t structure at 0xFDE00 with the define in the linker ld file, no issues here. but it uses pointers to functions. in the bmp_api_app_t etc it's all pointers they all should be filled somehow. There's no init call or something. it just starts from `BMPAPI->api_version` and then `BMPAPI->bootloader_jump()` and then right away it's `BMPAPI->logger.init()` as the next call.
 
 bmpapi_t structure (from the `apidef.h`):
@@ -193,6 +192,22 @@ bmp_api_t bmpapi_static = {
 ```
 
 But I'm really not sure just yet if it works it compile time or it needs to be done entirely in linker.
+
+
+### GPIO Access
+
+BMPAPI maps pin_num to the Pro Micro footprint, so there's no access to arbirary nRF5x pins.
+
+bmp_api_gpio_t structure:
+
+```
+typedef struct {
+    bmp_error_t (*set_mode)(uint8_t pin_num, bmp_api_gpio_mode_t const* const);
+    uint32_t (*read_pin)(uint8_t pin_num);
+    bmp_error_t (*set_pin)(uint8_t pin_num);
+    bmp_error_t (*clear_pin)(uint8_t pin_num);
+} bmp_api_gpio_t;
+```
 
 ## References
 * https://github.com/joric/nrfmicro/wiki/Software (nRFMicro software documentation)
