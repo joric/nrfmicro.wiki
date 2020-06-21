@@ -12,7 +12,12 @@ It uses Arduino IDE packages. Use left for master, right for slave (I don't know
 (if not present, check json above is not blocked by provider). Select Nordic nRF52840DK (PC10056) board. Close.
 * Edit keyboard configuration in `keyboard_config.h`: `#define HARDWARE_MAPPING  NRFMICROV0_3`
 There's no flipped nRFMicro support just yet, you have to edit pins in `breakout_mapping.h` if you have flipped board. See [[Pinout]].
-* Since there's no external crystal (xtal) on the nRFMicro, you need to edit build.ps1 and replace pca10056 with feather52840sense (or cplaynrf52840 or cluenrf52840). You can also search for all NRF_CLOCK_LF_SRC_XTAL in %appdata%\Arduino15 and replace it with NRF_CLOCK_LF_SRC_RC. If your firmware uses XTAL that's not on the board you won't be able to connect via Bluetooth. 
+* Since there's no external crystal (xtal) on the nRFMicro, you need to edit to edit %localappdata%\Arduino15\packages\adafruit\hardware\nrf52\0.20.1\variants\pca10056\variant.h:
+```
+//#define USE_LFXO      // Board uses 32khz crystal for LF
+#define USE_LFRC    // Board uses RC for LF
+```
+Sadly you can't just edit build.ps1 and replace pca10056 with feather52840sense (or cplaynrf52840 or cluenrf52840) because those boars have different pin configurations. You can also search for all NRF_CLOCK_LF_SRC_XTAL in %appdata%\Arduino15 and replace it with NRF_CLOCK_LF_SRC_RC. If your firmware uses XTAL that's not on the board you won't be able to connect via Bluetooth. 
 * Use this bat file to build bluemicro firmware for corne (left is master, right is slave):
 
 ```bat
