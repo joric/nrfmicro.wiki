@@ -13,7 +13,7 @@ It uses Arduino IDE packages. Use left for master, right for slave (I don't know
 * Edit keyboard configuration in `keyboard_config.h`: `#define HARDWARE_MAPPING  NRFMICROV0_3`
 There's no flipped nRFMicro support just yet, you have to edit pins in `breakout_mapping.h` if you have flipped board. See [[Pinout]].
 * Since there's no external crystal (xtal) on the nRFMicro, you need to edit to edit %localappdata%\Arduino15\packages\adafruit\hardware\nrf52\0.20.1\variants\pca10056\variant.h:
-```
+```cpp
 //#define USE_LFXO      // Board uses 32khz crystal for LF
 #define USE_LFRC    // Board uses RC for LF
 ```
