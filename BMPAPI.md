@@ -206,7 +206,7 @@ typedef struct {
 } bmp_api_gpio_t;
 ```
 
-That's essentially the whole point of open-sourcing this blob (aside from adding new features and fixing bugs), it couldn't run on boards other than BLE Micro Pro (pin mapping is almost always different on different boards, there are hardware limitations). Also I haven't managed to run this binary blob on the nRFMicro just yet, probably Adafruit bootloader issues (it won't work as intended anyway). Patching this blob inplace seems a much harder task than rewriting it from scratch (pin references are pretty much scattered across all the address space).
+That's essentially the whole point of open-sourcing this blob (aside from adding new features and fixing bugs), it couldn't run on boards other than BLE Micro Pro (pin mapping is almost always different on different boards, there are hardware limitations). Also I haven't managed to run this binary blob on the nRFMicro just yet, it just hangs (probably Adafruit bootloader issues, but it won't work as intended anyway). Patching this blob inplace seems a much harder task than rewriting it from scratch (pin references are pretty much scattered across all the address space).
 
 ## References
 * https://github.com/joric/nrfmicro/wiki/Software (nRFMicro software documentation)
