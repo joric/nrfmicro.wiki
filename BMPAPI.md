@@ -55,6 +55,8 @@ python uf2conv.py ./build/ble_micro_pro_default.hex -c -f 0xADA52840
 
 ### bmpapi
 
+* https://github.com/joric/bmpapi (nothing works for now)
+
 ## Usage
 
 * Burn the Adafruit bootloader (skip this step if you already have a bootloader)
