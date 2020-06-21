@@ -1,4 +1,4 @@
-Stands for BLE-Micro-Pro API. Doesn't work yet, see [[Software]] for more stuff.
+BMPAPI Stands for BLE-Micro-Pro API. Doesn't work yet, see [[Software]] for more stuff.
 
 ## Disclaimer
 
