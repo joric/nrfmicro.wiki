@@ -22,7 +22,7 @@ If you want it opensourced, bug @_gonnok here: https://discord.gg/MqufYtS.
 * https://sekigon-gonnoc.github.io/BLE-Micro-Pro-WebConfigurator (BLE Micro Pro Web Configurator)
 * https://sekigon-gonnoc.github.io/qmk_configurator (BLE Micro Pro QMK Configurator)
 
-As of May 2020 I have no idea if he is going to opensource this closed source blob. I can't even tell if he has slightest intention to do so or not. Even if there will be an open source implementation, BMPAPI pretty much duplicates QMK functionality rather than implementing the current GPIO interface, so сhances of merging it into the QMK are pretty slim.
+As of May 2020 I have no idea if he is going to opensource this closed source blob. I can't even tell if he has slightest intention to do so or not. Even if there will be an open source implementation, BMPAPI pretty much duplicates QMK functionality rather than implementing the current GPIO interface, so сhances of merging it into the QMK are still pretty slim.
 
 ## Repositories
 
