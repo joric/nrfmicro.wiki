@@ -1,4 +1,7 @@
+Firmware:
 * https://github.com/jpconstantineau/BlueMicro_BLE
+
+It uses Arduino IDE packages. Use left configuration for master, right for slave (I don't know what's "master" but it's not used).
 
 * Install Arduino IDE from https://www.arduino.cc/
 * Preferences->Additional Boards Manager URLs: https://www.adafruit.com/package_adafruit_index.json
