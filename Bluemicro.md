@@ -44,4 +44,4 @@ copy flash.uf2 e:\
 
 ## Issues
 
-Since there's no external crystal (xtal) on the nRFMicro, you need to edit to edit variant.h and set USE_LFRC. Sadly you can't just edit build.ps1 and replace pca10056 with feather52840sense (or cplaynrf52840 or cluenrf52840) because those boards have different pin configurations. You can also search for all NRF_CLOCK_LF_SRC_XTAL in %appdata%\Arduino15 and replace it with NRF_CLOCK_LF_SRC_RC. If your firmware uses XTAL that's not on the board you won't be able to connect via Bluetooth. 
+Since there's no external crystal (xtal) on the nRFMicro, you need to edit to edit variant.h and set USE_LFRC. Sadly you can't just edit build.ps1 and replace pca10056 with feather52840sense (or cplaynrf52840 or cluenrf52840) boards that don't use xtal because those boards have different pin configurations. You can also search for all NRF_CLOCK_LF_SRC_XTAL in %appdata%\Arduino15 and replace it with NRF_CLOCK_LF_SRC_RC. If your firmware uses XTAL that's not on the board you won't be able to connect via Bluetooth. 
