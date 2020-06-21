@@ -195,4 +195,4 @@ bmp_api_t bmpapi_static = {
 But I'm really not sure just yet if it works it compile time or it needs to be done entirely in linker.
 
 ## References
-* https://github.com/joric/nrfmicro/wiki/Software (nRFMicro documentation)
+* https://github.com/joric/nrfmicro/wiki/Software (nRFMicro software documentation)
