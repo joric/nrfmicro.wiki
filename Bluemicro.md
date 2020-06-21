@@ -1,6 +1,6 @@
 This article is about Bluemicro firmware. Read about Bluemicro hardware in the [[Alternatives]] article.
 
-Download repository here (OLED branch has OLED support):
+Clone repository from here (OLED branch has OLED support, use git checkout OLED):
 
 * https://github.com/jpconstantineau/BlueMicro_BLE
 
