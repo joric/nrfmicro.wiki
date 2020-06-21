@@ -89,17 +89,11 @@ python uf2conv.py ./build/ble_micro_pro_default.hex -c -f 0xADA52840
 
 ### Building bmpapi.uf2
 
-A cofiguration file that came with the SDK needs to be changed. Assuming you installed gcc-arm with apt, the compiler root path needs to be changed in /components/toolchain/gcc/Makefile.posix, the line:
-
-GNU_INSTALL_ROOT := /usr/local/gcc-arm-none-eabi-4_9-2015q1
-
-Replaced with:
-
-GNU_INSTALL_ROOT := /usr/bin/
+A cofiguration file that came with the SDK needs to be changed. Assuming you installed gcc-arm with apt, the compiler root path needs to be changed in /components/toolchain/gcc/Makefile.posix, the line: `GNU_INSTALL_ROOT := /usr/local/gcc-arm-none-eabi-4_9-2015q1` replaced with: `GNU_INSTALL_ROOT := /usr/bin/`
 
 ```bash
 git clone https://github.com/joric/bmpapi && cd bmpapi
-cd nrf5x
+cd minimal
 export NRFSDK15_ROOT=/mnt/c/SDK/nRF5_SDK_15.0.0_a53641a && make
 python uf2conv.py ./build/bmpapi.hex -c -f 0xADA52840
 ```
