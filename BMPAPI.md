@@ -1,4 +1,4 @@
-My take on open-sourcing the BLE-Micro-Pro "Default Firmware" bootloader. Doesn't work yet, see [[Software]] for more stuff.
+Stands for BLE-Micro-Pro API. Doesn't work yet, see [[Software]] for more stuff.
 
 ## Disclaimer
 
