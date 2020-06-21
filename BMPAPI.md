@@ -145,7 +145,7 @@ bmp_api_t bmpapi_static = {
 };
 ```
 
-But I'm really not sure it works it compile time. It should though.
+But I'm really not sure it works it compile time or it needs more linker definitions.
 
 #### Usage
 
