@@ -8,7 +8,7 @@ that reads JSON keyboard layouts from the COM port or the internal USB drive. It
 that exposes a set of nRF52-based API (BMPAPI) functions at address 0xFDE00 (see [apidef.h](https://github.com/sekigon-gonnoc/qmk_firmware/blob/4d087223b43653d2557e59f4afbc356201e9d2b9/tmk_core/protocol/nrf/sdk15/apidef.h#L379-L398)).
 It looks like an attempt to weasel out of the Nordic/QMK licensing issues (are there any?),
 so the BMPAPI-based QMK branch could be eventially merged into the QMK upstream.
-Zvekr@QMK said [it's totally one way to do it](https://discord.com/channels/440868230475677696/473506116718952450/689251337149481071).
+Zvekr said [it's totally one way to do it](https://discord.com/channels/440868230475677696/473506116718952450/689251337149481071).
 
 The binary blob is distributed as UF2 and it's called "[BLE Micro Pro Bootloader](https://github.com/sekigon-gonnoc/BLE-Micro-Pro/releases)".
 Unfortunately it was closed source last time I checked and it's almost impossible to proxy
