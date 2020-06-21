@@ -133,7 +133,7 @@ SECTIONS
 }
 ```
 
-Open the .map file to verify that the Delay() function is indeed located at 0x20000.
+Clean and build the project again to use the updated linker script, open the .map file to verify that the Delay() function is indeed located at 0x20000.
 
 #### How to fill the structure
 
