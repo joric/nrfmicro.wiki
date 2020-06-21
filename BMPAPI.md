@@ -60,7 +60,39 @@ Will eventially move all the development there (when I find out how to export BM
 
 * https://github.com/joric/bmpapi (nothing works for now)
 
-#### Function table
+
+#### Usage
+
+* Burn the Adafruit bootloader (skip this step if you already have a bootloader)
+* Flash ble_micro_pro_default.uf2 (built from the ble_micro_pro QMK branch)
+* Flash the bmpapi.uf2 (still not sure if needs to be a single uf2 merged with QMK)
+
+#### Building ble_micro_pro_default.uf2
+
+There are default and no_msc versions, no_msc disables USB Mass Storage Class protocol (USB drive).
+
+```bash
+git clone https://github.com/sekigon-gonnoc/qmk_firmware && cd qmk_firmware
+git checkout dev/ble_micro_pro
+make git-submodule
+make ble_micro_pro:default
+python uf2conv.py ./build/ble_micro_pro_default.hex -c -f 0xADA52840
+```
+
+#### Building bmpapi.uf2
+
+A cofiguration file that came with the SDK needs to be changed. Assuming you installed gcc-arm with apt, the compiler root path needs to be changed in /components/toolchain/gcc/Makefile.posix, the line: `GNU_INSTALL_ROOT := /usr/local/gcc-arm-none-eabi-4_9-2015q1` replaced with: `GNU_INSTALL_ROOT := /usr/bin/`
+
+```bash
+git clone https://github.com/joric/bmpapi && cd bmpapi
+cd minimal
+export NRFSDK15_ROOT=/mnt/c/SDK/nRF5_SDK_15.0.0_a53641a && make
+python uf2conv.py ./build/bmpapi.hex -c -f 0xADA52840
+```
+
+To flash the uf2 file double press reset within 500ms interval and drag the uf2 file to the USB drive.
+
+## Exporting functions
 
 GCC linker description file can force symbol to be at specific address, see:
 
@@ -147,37 +179,6 @@ bmp_api_t bmpapi_static = {
 ```
 
 But I'm really not sure it works it compile time or it needs to be done entirely in linker.
-
-#### Usage
-
-* Burn the Adafruit bootloader (skip this step if you already have a bootloader)
-* Flash ble_micro_pro_default.uf2 (built from the ble_micro_pro QMK branch)
-* Flash the bmpapi.uf2 (still not sure if needs to be a single uf2 merged with QMK)
-
-#### Building ble_micro_pro_default.uf2
-
-There are default and no_msc versions, no_msc disables USB Mass Storage Class protocol (USB drive).
-
-```bash
-git clone https://github.com/sekigon-gonnoc/qmk_firmware && cd qmk_firmware
-git checkout dev/ble_micro_pro
-make git-submodule
-make ble_micro_pro:default
-python uf2conv.py ./build/ble_micro_pro_default.hex -c -f 0xADA52840
-```
-
-#### Building bmpapi.uf2
-
-A cofiguration file that came with the SDK needs to be changed. Assuming you installed gcc-arm with apt, the compiler root path needs to be changed in /components/toolchain/gcc/Makefile.posix, the line: `GNU_INSTALL_ROOT := /usr/local/gcc-arm-none-eabi-4_9-2015q1` replaced with: `GNU_INSTALL_ROOT := /usr/bin/`
-
-```bash
-git clone https://github.com/joric/bmpapi && cd bmpapi
-cd minimal
-export NRFSDK15_ROOT=/mnt/c/SDK/nRF5_SDK_15.0.0_a53641a && make
-python uf2conv.py ./build/bmpapi.hex -c -f 0xADA52840
-```
-
-To flash the uf2 file double press reset within 500ms interval and drag the uf2 file to the USB drive.
 
 ## References
 
