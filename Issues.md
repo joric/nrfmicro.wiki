@@ -29,6 +29,17 @@ This section is about [nRFMicro 1.2 Pre-Release](https://github.com/joric/nrfmic
 
 ![](https://i.imgur.com/ANtTj1o.jpg)
 
+### High Voltage mode
+
+This board uses high voltage mode (it is a Nordic term meaning we're using 5V directly from USB, without an external voltage regulator, there's an internal one in the MCU, usually set to 1.8V). There's no regulator on the board, meaning VCC output is unregulated 3-5V from the battery/USB selector. I can't use internal regulator for VCC output because it's only 25 mA and it won't fly with RGB LEDs.
+
+Due to the low 1.8V core voltage we can't use regular onboard LED, voltage drop is too high. Blue LEDs don't work, green LEDs are super-dim, the best brightness you get with the red onboard LED.
+
+* https://www.circuitbread.com/ee-faq/the-forward-voltages-of-different-leds
+* https://www.petervis.com/electronics/led/led-resistor-calculator.html
+
+![](https://lednique.com/wp/wp-content/uploads/2016/09/IV-curves-all-colours.png)
+
 ### Power Switch
 
 Power MOSFET can't close 5V output at 1.8V core (-3.2V base). Works with 3.3V core/3.8V battery.
@@ -50,17 +61,6 @@ Tried setting 3.3V core voltage. Status LED is now much brighter, mosfet still d
 It only closes at about 3.8V on the battery and 3.3V core voltage. Video:
 
 [![](http://img.youtube.com/vi/_Vfgp7auMtI/maxresdefault.jpg)](https://youtu.be/_Vfgp7auMtI)
-
-### High Voltage mode
-
-This board uses high voltage mode (it is a Nordic term meaning we're using 5V directly from USB, without an external voltage regulator, there's an internal one in the MCU, usually set to 1.8V). There's no regulator on the board, meaning VCC output is unregulated 3-5V from the battery/USB selector. I can't use internal regulator for VCC output because it's only 25 mA and it won't fly with RGB LEDs.
-
-Due to the low 1.8V core voltage we can't use regular onboard LED, voltage drop is too high. Blue LEDs don't work, green LEDs are super-dim, the best brightness you get with the red onboard LED.
-
-* https://www.circuitbread.com/ee-faq/the-forward-voltages-of-different-leds
-* https://www.petervis.com/electronics/led/led-resistor-calculator.html
-
-![](https://lednique.com/wp/wp-content/uploads/2016/09/IV-curves-all-colours.png)
 
 ### Unregulated output
 
