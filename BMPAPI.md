@@ -1,7 +1,27 @@
 My take on open-sourcing the BLE-Micro-Pro "Default Firmware" bootloader
 
+## Disclaimer
+
+There's a [dev/ble_micro_pro](https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro)
+QMK branch (based on the obsolete [nrf52](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52) branch)
+that reads keyboard layouts from the internal USB drive. It needs a binary blob
+that exposes a set of nRF52-based API (BMPAPI) functions at address 0xFDE00 (see [apidef.h](https://github.com/sekigon-gonnoc/qmk_firmware/blob/4d087223b43653d2557e59f4afbc356201e9d2b9/tmk_core/protocol/nrf/sdk15/apidef.h#L379-L398)).
+This is an attempt to weasel out of the Nordic/QMK licensing issues (are there any?),
+so the BMPAPI-based QMK branch could be eventially merged into the QMK upstream.
+Zvekr@QMK said [it's totally one way to do it](https://discord.com/channels/440868230475677696/473506116718952450/689251337149481071).
+
+The binary blob is distributed as UF2 and it's called "[BLE Micro Pro Bootloader](https://github.com/sekigon-gonnoc/BLE-Micro-Pro/releases)".
+Unfortunately it was closed source last time I checked and it's almost impossible to proxy
+because it works with a fixed set of [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro) pins, so you'd need to reimplement it from scratch.
+If you want it opensourced, bug @_gonnok here: https://discord.gg/MqufYtS.
+
+As of May 2020 I have no idea if he is going to opensource this closed source blob. I can't even tell if he has slightest intention to do so or not. As a speculation there could be another QMK inside it. It duplicates so much stuff it ends up with its own matrix/encoder/etc implementation.
+
+## Repositories
+
+### qmk_bmpapi
+
 * https://github.com/joric/qmk_bmpapi (monolithic experimental version)
-* https://github.com/joric/bmpapi (closed source for now, will be posted eventually)
 
 This firmware is based on the [dev/ble_micro_pro](https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro)
 branch and my version of the BLE-Micro-Pro "Default Firmware" binary blob (BMPAPI) ported from [nrf52 branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52), but instead of using a separate
@@ -33,28 +53,69 @@ export NRFSDK15_ROOT=/mnt/c/SDK/nRF5_SDK_15.0.0_a53641a && make ble_micro_pro:de
 python uf2conv.py ./build/ble_micro_pro_default.hex -c -f 0xADA52840
 ```
 
-## BLE-Micro-Pro "Default Firmware" blob
+### bmpapi
 
-There's a [dev/ble_micro_pro](https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro) QMK branch 
-(based on [nRF52 branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52)) that
-reads json layouts from the USB drive.
-It looks like an attempt to weasel out of the Nordic/QMK licensing issues (are there any?) by packing everything nRF52-related into 
-a binary blob that exposes a set of wireless API functions at address 0xFDE00
-(see [apidef.h](https://github.com/sekigon-gonnoc/qmk_firmware/blob/4d087223b43653d2557e59f4afbc356201e9d2b9/tmk_core/protocol/nrf/sdk15/apidef.h#L379-L398)).
-This branch has slightly better chances for merging into QMK than nrf52 branch.
-Zvekr@QMK said [it's totally one way to do it](https://discord.com/channels/440868230475677696/473506116718952450/689251337149481071).
+## Works
 
-The binary blob is distributed as UF2 and it's called "[BLE Micro Pro Bootloader](https://github.com/sekigon-gonnoc/BLE-Micro-Pro/releases)".
-Unfortunately it was closed source last time I checked and it's almost impossible to proxy
-because it works with a fixed set of [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro) pins, so you'd need to reimplement it from scratch.
-If you want it opensourced, bug sekigon here: https://discord.gg/MqufYtS.
+Almost nothing works so far, except very basic things:
 
-As of May 2020 I have no idea if sekigon is going to opensource this closed source blob. I can't even tell if he has slightest intention to do so or not. As a speculation there could be another QMK inside it. It duplicates so much stuff it ends up with its own matrix/encoder/etc implementation.
+* Pointers to functions are filled, firmware compiles and runs, doesn't crash
+* ws2812-based RGB strip, built in [nRFMicro](https://github.com/joric/nrfmicro/wiki) status LED
+* virtual COM port via USB, microshell and dfu handler
 
+## Todo
+
+Almost everything, starting from BLE transport and JSON configs on the USB drive
+
+## Usage
+
+* Burn the Adafruit bootloader (skip this step if you already have a bootloader)
+* Flash ble_micro_pro_default.uf2 (built from the ble_micro_pro QMK branch)
+* Flash the bmpapi.uf2
+
+### Building ble_micro_pro_default.uf2
+
+There are default and no_msc versions, no_msc disables USB Mass Storage Class protocol (USB drive).
+
+```bash
+git clone https://github.com/sekigon-gonnoc/qmk_firmware && cd qmk_firmware
+git checkout dev/ble_micro_pro
+make git-submodule
+make ble_micro_pro:default
+python uf2conv.py ./build/ble_micro_pro_default.hex -c -f 0xADA52840
+```
+
+### Building bmpapi.uf2
+
+A cofiguration file that came with the SDK needs to be changed. Assuming you installed gcc-arm with apt, the compiler root path needs to be changed in /components/toolchain/gcc/Makefile.posix, the line:
+
+GNU_INSTALL_ROOT := /usr/local/gcc-arm-none-eabi-4_9-2015q1
+
+Replaced with:
+
+GNU_INSTALL_ROOT := /usr/bin/
+
+```bash
+git clone https://github.com/joric/bmpapi && cd bmpapi
+cd nrf5x
+export NRFSDK15_ROOT=/mnt/c/SDK/nRF5_SDK_15.0.0_a53641a && make
+python uf2conv.py ./build/bmpapi.hex -c -f 0xADA52840
+```
+
+To flash the uf2 file double press reset within 500ms interval and drag the uf2 file to the USB drive.
+
+## Function table
+
+GCC linker description file can force symbol to be at specific address, see:
+
+* [gcc linker description file force symbol to be at specific address](https://stackoverflow.com/questions/22457446/gcc-linker-description-file-force-symbol-to-be-at-specific-address)
+* [GCC: how to tell GCC to put the 'main' function at the start of the .text section?](https://stackoverflow.com/questions/19470666/gcc-how-to-tell-gcc-to-put-the-main-function-at-the-start-of-the-text-sectio)
+* [Using a linker script in GCC to locate functions at specific memory regions](https://www.silabs.com/community/mcu/32-bit/knowledge-base.entry.html/2016/03/07/using_a_linker_scrip-s5bu)
+* [Placing jump tables in ROM](http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.100748_0607_00_en/vqw1475079323835.html)
 
 ## References
 
-* https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro (BMPAPI branch)
+* https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro (original BMPAPI branch)
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52 (original nRF52 branch)
 * https://github.com/sekigon-gonnoc/BLE-Micro-Pro (Documentation in Japanese)
 * https://github.com/sekigon-gonnoc/BLE-Micro-Pro/releases ("bootloader" releases)
