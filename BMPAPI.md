@@ -62,6 +62,7 @@ Will eventially move all the development there (when I find out how to export BM
 
 #### Function table
 
+
 GCC linker description file can force symbol to be at specific address, see:
 
 * [gcc linker description file force symbol to be at specific address](https://stackoverflow.com/questions/22457446/gcc-linker-description-file-force-symbol-to-be-at-specific-address)
@@ -69,6 +70,7 @@ GCC linker description file can force symbol to be at specific address, see:
 * [Using a linker script in GCC to locate functions at specific memory regions](https://www.silabs.com/community/mcu/32-bit/knowledge-base.entry.html/2016/03/07/using_a_linker_scrip-s5bu)
 * [Placing jump tables in ROM](http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.100748_0607_00_en/vqw1475079323835.html)
 
+The best read about this is probably https://github.com/adafruit/Adafruit_nRF52_Bootloader it has a lot of stuff aligned at specific addresses.
 
 #### Usage
 
