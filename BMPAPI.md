@@ -16,6 +16,8 @@ because it works with a fixed set of [BLE-Micro-Pro](https://github.com/sekigon-
 If you want it opensourced, bug @_gonnok here: https://discord.gg/MqufYtS.
 
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro (QMK branch that uses BMPAPI)
+* https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52 (original nRF52 branch, now obsolete)
+* https://github.com/sekigon-gonnoc/BLE-Micro-Pro/releases (BLE-Micro-Pro "bootloader" releases)
 * https://sekigon-gonnoc.github.io/BLE-Micro-Pro (Documentation in Japanese)
 * https://sekigon-gonnoc.github.io/BLE-Micro-Pro-WebConfigurator (Web Configurator)
 * https://sekigon-gonnoc.github.io/qmk_configurator (QMK Configurator)
@@ -193,9 +195,4 @@ bmp_api_t bmpapi_static = {
 But I'm really not sure just yet if it works it compile time or it needs to be done entirely in linker.
 
 ## References
-
-* https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro (original BMPAPI branch)
-* https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52 (original nRF52 branch)
-* https://github.com/sekigon-gonnoc/BLE-Micro-Pro (Documentation in Japanese)
-* https://github.com/sekigon-gonnoc/BLE-Micro-Pro/releases ("bootloader" releases)
 * https://github.com/joric/nrfmicro/wiki/Software (nRFMicro documentation)
