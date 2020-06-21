@@ -206,7 +206,7 @@ typedef struct {
 } bmp_api_gpio_t;
 ```
 
-That's essentially the whole point of open-sourcing this blob (aside from adding new features and fixing bugs), so it could run on other boards (pins are  almost always mapped differently on different boards, hardware limitations). Also I haven't managed to run this binary blob on the nRFMicro just yet, probably Adafruit bootloader issues. 
+That's essentially the whole point of open-sourcing this blob (aside from adding new features and fixing bugs), so it could run on other boards (pins are  almost always mapped differently on different boards, there are hardware limitations). Also I haven't managed to run this binary blob on the nRFMicro just yet, probably Adafruit bootloader issues. 
 
 ## References
 * https://github.com/joric/nrfmicro/wiki/Software (nRFMicro software documentation)
