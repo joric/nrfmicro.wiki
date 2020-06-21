@@ -24,8 +24,6 @@ If you want it opensourced, bug @_gonnok here: https://discord.gg/MqufYtS.
 
 As of May 2020 I have no idea if he is going to opensource this closed source blob. I can't even tell if he has slightest intention to do so or not. As a speculation there could be another QMK inside it. It duplicates so much stuff it ends up with its own matrix/encoder/etc implementation.
 
-I haven't managed to run this binary blob on the nRFMicro just yet, probably Adafruit bootloader issues.
-
 ## Repositories
 
 ### qmk_bmpapi
@@ -197,7 +195,7 @@ But I'm really not sure just yet if it works it compile time or it needs to be d
 
 ### GPIO Access
 
-BMPAPI maps pin_num to the Pro Micro footprint (PIN1..24), so there's no access to arbirary nRF5x pins. That's essentially the whole point of open-sourcing this blob (aside from adding new features and fixing bugs). See bmp_api_gpio_t structure:
+BMPAPI maps pin_num to the Pro Micro footprint (PIN1..24), so there's no access to arbirary nRF5x pins. That's essentially the whole point of open-sourcing this blob (aside from adding new features and fixing bugs). Also I haven't managed to run this binary blob on the nRFMicro just yet, probably Adafruit bootloader issues. See bmp_api_gpio_t structure:
 
 ```cpp
 typedef struct {
