@@ -22,7 +22,7 @@ If you want it opensourced, bug @_gonnok here: https://discord.gg/MqufYtS.
 * https://sekigon-gonnoc.github.io/BLE-Micro-Pro-WebConfigurator (BLE Micro Pro Web Configurator)
 * https://sekigon-gonnoc.github.io/qmk_configurator (BLE Micro Pro QMK Configurator)
 
-As of May 2020 I have no idea if he is going to opensource this closed source blob. I can't even tell if he has slightest intention to do so or not. As a speculation there could be another QMK inside it. It duplicates so much stuff it ends up with its own matrix/encoder/etc implementation.
+As of May 2020 I have no idea if he is going to opensource this closed source blob. I can't even tell if he has slightest intention to do so or not. As a speculation there could be another QMK inside it. It duplicates so much stuff it ends up with its own matrix/encoder/etc implementation. Even if there will be an open source implementation, BMPAPI pretty much duplicates QMK functionality rather than implementing the current GPIO interface, so it won't ever be merged in its current form.
 
 ## Repositories
 
@@ -206,7 +206,7 @@ typedef struct {
 } bmp_api_gpio_t;
 ```
 
-That's essentially the whole point of reimplementing this blob (aside from adding new features and fixing bugs), it couldn't run on boards other than BLE Micro Pro (pin mapping is almost always different on different boards, there are hardware limitations). Also I haven't managed to run this binary blob on the nRFMicro just yet, it just hangs (probably Adafruit bootloader issues, but it won't work as intended anyway). Patching this blob inplace seems a much harder task than rewriting it from scratch (pin references are pretty much scattered across all the address space). BMPAPI also pretty much duplicates QMK functionality rather than implementing the current GPIO interface, so it won't ever be merged in its current form.
+That's essentially the whole point of reimplementing this blob (aside from adding new features and fixing bugs), it couldn't run on boards other than BLE Micro Pro (pin mapping is almost always different on different boards, there are hardware limitations). Also I haven't managed to run this binary blob on the nRFMicro just yet, it just hangs (probably Adafruit bootloader issues, but it won't work as intended anyway). Patching this blob inplace seems a much harder task than rewriting it from scratch (pin references are pretty much scattered across all the address space).
 
 ## QMK as a library
 
