@@ -145,7 +145,7 @@ void LOCATE_FUNC Delay(uint32_t dlyTicks)
 ```
 Linker .ld file:
 
-```
+```js
 MEMORY
 {
 	FLASH (rx) : ORIGIN = 0x0, LENGTH = 128K
