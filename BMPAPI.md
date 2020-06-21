@@ -130,7 +130,7 @@ typedef struct {
 } bmp_api_t;
 ```
 
-It's either linker can set them properly at the compile time or the init call should fill up all the structures.
+It's either linker can set them properly at the compile time or some kind of the init call (similar to dllmain function) should fill up all the structures.
 
 #### How to align a specific function
 
