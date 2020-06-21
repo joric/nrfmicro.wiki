@@ -1,4 +1,4 @@
-My take on open-sourcing the BLE-Micro-Pro "Default Firmware" bootloader
+My take on open-sourcing the BLE-Micro-Pro "Default Firmware" bootloader. This is very experimental stuff and it's not used anywhere so far.
 
 ## Disclaimer
 
