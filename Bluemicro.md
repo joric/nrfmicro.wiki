@@ -12,6 +12,7 @@ It uses Arduino IDE packages. Use left for master, right for slave (I don't know
 (if not present, check json above is not blocked by provider). Select Nordic nRF52840DK (PC10056) board. Close.
 * Edit keyboard configuration in `keyboard_config.h`: `#define HARDWARE_MAPPING  NRFMICROV0_3`
 There's no flipped nRFMicro support just yet, you have to edit pins in `breakout_mapping.h` if you have flipped board.
+* Search for NRF_CLOCK_LF_SRC_XTAL in %appdata%\Arduino15 and replace it with NRF_CLOCK_LF_SRC_RC (you can try #define USE_LFXO)
 * Use this bat file to build bluemicro firmware for corne (left is master, right is slave):
 
 ```bat
