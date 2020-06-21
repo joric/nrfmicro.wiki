@@ -59,6 +59,9 @@ Standalone blob version, still haven't managed to export the BMPAPI structure pr
 
 * https://github.com/joric/bmpapi (nothing works for now)
 
+A separate blob version doesn't really seem too troubling to debug, could be even faster because there are less files to rebuild.
+Will eventially move all the development there (when I find out how to export structures properly).
+
 #### Function table
 
 GCC linker description file can force symbol to be at specific address, see:
