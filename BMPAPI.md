@@ -104,7 +104,7 @@ It's either linker can set them properly at the compile time or the init call sh
 
 ```
 #define LOCATE_FUNC  __attribute__((__section__(".mysection")))
-```
+...
 void LOCATE_FUNC Delay(uint32_t dlyTicks)
 {
 ...
