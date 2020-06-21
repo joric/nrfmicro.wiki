@@ -1,5 +1,7 @@
 This article is about Bluemicro firmware. Read about Bluemicro hardware in the [[Alternatives]] article.
 
+Download repository here (develop branch has OLED support):
+
 * https://github.com/jpconstantineau/BlueMicro_BLE
 
 It uses Arduino IDE packages. Use left configuration for master, right for slave (I don't know what's "master" but it's not used).
