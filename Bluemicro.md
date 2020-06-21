@@ -7,6 +7,10 @@ It uses Arduino IDE packages. Use left configuration for master, right for slave
 * Restart, Tools->Board->Boards Manager->Search for "nrf", "Adafruit nRF52 by Adafruit", install
 (if not present, check json above is not blocked by provider)
 
+Edit corne configuration in keyboard_config.h:
+
+`#define HARDWARE_MAPPING  NRFMICROV0_3`
+
 Use this bat file to build bluemicro firmware for corne:
 
 ```bat
