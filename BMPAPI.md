@@ -1,5 +1,3 @@
-# bmpapi
-
 My take on open-sourcing the BLE-Micro-Pro "Default Firmware" bootloader
 
 ## About this project
