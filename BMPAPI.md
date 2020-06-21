@@ -4,7 +4,7 @@ My take on open-sourcing the BLE-Micro-Pro "Default Firmware" bootloader. Doesn'
 
 There's a [dev/ble_micro_pro](https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro)
 QMK branch (based on the obsolete [nrf52](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52) branch)
-that reads keyboard layouts from the internal USB drive. It needs a binary blob
+that reads JSON keyboard layouts from the COM port or the internal USB drive. It needs a binary blob
 that exposes a set of nRF52-based API (BMPAPI) functions at address 0xFDE00 (see [apidef.h](https://github.com/sekigon-gonnoc/qmk_firmware/blob/4d087223b43653d2557e59f4afbc356201e9d2b9/tmk_core/protocol/nrf/sdk15/apidef.h#L379-L398)).
 It looks like an attempt to weasel out of the Nordic/QMK licensing issues (are there any?),
 so the BMPAPI-based QMK branch could be eventially merged into the QMK upstream.
