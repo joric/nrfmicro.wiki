@@ -1,6 +1,6 @@
 My take on open-sourcing the BLE-Micro-Pro "Default Firmware" bootloader
 
-* https://github.com/joric/qmk_bmpapi
+* https://github.com/joric/qmk_bmpapi (experimental)
 * https://github.com/joric/bmpapi (closed source for now)
 
 This firmware is based on the [dev/ble_micro_pro](https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro)
