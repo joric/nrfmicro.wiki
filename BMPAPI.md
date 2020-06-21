@@ -55,7 +55,19 @@ python uf2conv.py ./build/ble_micro_pro_default.hex -c -f 0xADA52840
 
 ### bmpapi
 
+Standalone blob version, still haven't managed to export the BMPAPI structure properly.
+
 * https://github.com/joric/bmpapi (nothing works for now)
+
+## Function table
+
+GCC linker description file can force symbol to be at specific address, see:
+
+* [gcc linker description file force symbol to be at specific address](https://stackoverflow.com/questions/22457446/gcc-linker-description-file-force-symbol-to-be-at-specific-address)
+* [GCC: how to tell GCC to put the 'main' function at the start of the .text section?](https://stackoverflow.com/questions/19470666/gcc-how-to-tell-gcc-to-put-the-main-function-at-the-start-of-the-text-sectio)
+* [Using a linker script in GCC to locate functions at specific memory regions](https://www.silabs.com/community/mcu/32-bit/knowledge-base.entry.html/2016/03/07/using_a_linker_scrip-s5bu)
+* [Placing jump tables in ROM](http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.100748_0607_00_en/vqw1475079323835.html)
+
 
 ## Usage
 
@@ -93,15 +105,6 @@ python uf2conv.py ./build/bmpapi.hex -c -f 0xADA52840
 ```
 
 To flash the uf2 file double press reset within 500ms interval and drag the uf2 file to the USB drive.
-
-## Function table
-
-GCC linker description file can force symbol to be at specific address, see:
-
-* [gcc linker description file force symbol to be at specific address](https://stackoverflow.com/questions/22457446/gcc-linker-description-file-force-symbol-to-be-at-specific-address)
-* [GCC: how to tell GCC to put the 'main' function at the start of the .text section?](https://stackoverflow.com/questions/19470666/gcc-how-to-tell-gcc-to-put-the-main-function-at-the-start-of-the-text-sectio)
-* [Using a linker script in GCC to locate functions at specific memory regions](https://www.silabs.com/community/mcu/32-bit/knowledge-base.entry.html/2016/03/07/using_a_linker_scrip-s5bu)
-* [Placing jump tables in ROM](http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.100748_0607_00_en/vqw1475079323835.html)
 
 ## References
 
