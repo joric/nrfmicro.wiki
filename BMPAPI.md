@@ -131,7 +131,7 @@ SECTIONS
 
 Open the .map file to verify that the Delay() function is indeed located at 0x20000.
 
-C-structures can be filled as so:
+C-structures can be filled as so (outside of all the function definitions):
 
 ```
 bmp_api_t bmpapi_static = {
