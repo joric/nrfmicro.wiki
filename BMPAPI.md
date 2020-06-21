@@ -33,7 +33,7 @@ to test and debug on initial stages. What it currently does:
 * modifies [apidef.h](https://github.com/joric/qmk_bmpapi/blob/master/tmk_core/protocol/nrf/sdk15/apidef.h) so `BMPAPI` is an extern symbol and not `0xFDE00`
 * modifies [bmp.c](https://github.com/joric/qmk_bmpapi/blob/master/tmk_core/protocol/nrf/bmp.c) to add `bmpapi_init()` call, filling the `BMPAPI` structure
 
-### Works
+#### Works
 
 Almost nothing works so far, except very basic things:
 
@@ -41,11 +41,11 @@ Almost nothing works so far, except very basic things:
 * ws2812-based RGB strip, built in [nRFMicro](https://github.com/joric/nrfmicro/wiki) status LED
 * virtual COM port via USB, microshell and dfu handler
 
-### Todo
+#### Todo
 
 Almost everything, starting from BLE transport and JSON configs on the USB drive
 
-### Build
+#### Build
 
 ```cmd
 make git-submodule
@@ -59,7 +59,7 @@ Standalone blob version, still haven't managed to export the BMPAPI structure pr
 
 * https://github.com/joric/bmpapi (nothing works for now)
 
-## Function table
+#### Function table
 
 GCC linker description file can force symbol to be at specific address, see:
 
@@ -69,13 +69,13 @@ GCC linker description file can force symbol to be at specific address, see:
 * [Placing jump tables in ROM](http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.100748_0607_00_en/vqw1475079323835.html)
 
 
-## Usage
+#### Usage
 
 * Burn the Adafruit bootloader (skip this step if you already have a bootloader)
 * Flash ble_micro_pro_default.uf2 (built from the ble_micro_pro QMK branch)
 * Flash the bmpapi.uf2 (still not sure if needs to be a single uf2 merged with QMK)
 
-### Building ble_micro_pro_default.uf2
+#### Building ble_micro_pro_default.uf2
 
 There are default and no_msc versions, no_msc disables USB Mass Storage Class protocol (USB drive).
 
@@ -87,7 +87,7 @@ make ble_micro_pro:default
 python uf2conv.py ./build/ble_micro_pro_default.hex -c -f 0xADA52840
 ```
 
-### Building bmpapi.uf2
+#### Building bmpapi.uf2
 
 A cofiguration file that came with the SDK needs to be changed. Assuming you installed gcc-arm with apt, the compiler root path needs to be changed in /components/toolchain/gcc/Makefile.posix, the line: `GNU_INSTALL_ROOT := /usr/local/gcc-arm-none-eabi-4_9-2015q1` replaced with: `GNU_INSTALL_ROOT := /usr/bin/`
 
