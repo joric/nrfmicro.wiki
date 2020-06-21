@@ -208,6 +208,8 @@ typedef struct {
 
 That's essentially the whole point of reverse-engineering this blob (aside from adding new features and fixing bugs), it couldn't run on boards other than BLE Micro Pro (pin mapping is almost always different on different boards, there are hardware limitations). Also I haven't managed to run this binary blob on the nRFMicro just yet, it just hangs (probably Adafruit bootloader issues, but it won't work as intended anyway). Patching this blob inplace seems a much harder task than rewriting it from scratch (pin references are pretty much scattered across all the address space).
 
+That's also the main reason against merging BMPAPI into QMK, aside from lack of open source implementations, it duplicates too many QMK functionality rather than implementing the current GPIO interface, so it won't ever be merged in its current form.
+
 ## QMK as a library
 
 All that could be much easier if instead of trying to be an OS, QMK could be a standalone library that just parses keyboard matrix and layouts and outputs keycodes. For now it's just kind of a monolithic mess. There's a setup that tries to use QMK as a library, but I don't really know its current state, from the look of it it's kind of stalled and wasn't updated for 2 years.
