@@ -1,5 +1,7 @@
 ## nRFMicro pinout
 
+This is the [custom_board.h](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/board/custom_board.h). Use non-flipped version because later revisions are not reversible.
+
 The pinout is the same for all the versions from 0.01 up to the latest revision.
 
 nRFMicro | ProMicro | Left | Right | ProMicro | nRFMicro
