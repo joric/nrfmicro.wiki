@@ -1,6 +1,11 @@
 * https://github.com/jpconstantineau/BlueMicro_BLE
 
-Use this bat file to builf bluemicro firmware for corne:
+* Install Arduino IDE from https://www.arduino.cc/
+* Preferences->Additional Boards Manager URLs: https://www.adafruit.com/package_adafruit_index.json
+* Restart, Tools->Board->Boards Manager->Search for "nrf", "Adafruit nRF52 by Adafruit", install
+(if not present, check json above is not blocked by provider)
+
+Use this bat file to build bluemicro firmware for corne:
 
 ```
 @echo off
