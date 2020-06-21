@@ -210,7 +210,7 @@ That's essentially the whole point of reverse-engineering this blob (aside from 
 
 ## QMK as a library
 
-All that could be much easier if instead of trying to be an OS, QMK could be a standalone library that just parses keyboard matrix and layouts and outputs keycodes. For now it's just kind of a monolithic mess. There's an embedded version that tries to use QMK as a library, but I don't really know its current state, from the look of it it's kind of stalled and wasn't updated for 2 years.
+All that could be much easier if instead of trying to be an OS, QMK could be a standalone library that just parses keyboard matrix and layouts and outputs keycodes. For now it's just kind of a monolithic mess. There's a setup that tries to use QMK as a library, but I don't really know its current state, from the look of it it's kind of stalled and wasn't updated for 2 years.
 
 * https://github.com/jackhumbert/qmk_firmware_embeded
 
