@@ -92,7 +92,7 @@ python uf2conv.py ./build/bmpapi.hex -c -f 0xADA52840
 
 To flash the uf2 file double press reset within 500ms interval and drag the uf2 file to the USB drive.
 
-## Exporting functions
+## Development
 
 GCC linker description file can force symbol to be at specific address, see:
 
