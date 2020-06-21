@@ -11,6 +11,8 @@ Edit keyboard configuration in keyboard_config.h:
 
 `#define HARDWARE_MAPPING  NRFMICROV0_3`
 
+Theres no flipped nRFMicro support just yet, you have to edit pins in `breakout_mapping.h` if you have flipped board.
+
 Use this bat file to build bluemicro firmware for corne:
 
 ```bat
