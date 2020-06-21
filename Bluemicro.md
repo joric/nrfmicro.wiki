@@ -9,7 +9,7 @@ It uses Arduino IDE packages. Use left configuration for master, right for slave
 
 Use this bat file to build bluemicro firmware for corne:
 
-```
+```bat
 @echo off
 
 set root=%~dp0
