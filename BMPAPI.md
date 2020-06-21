@@ -195,7 +195,7 @@ But I'm really not sure just yet if it works it compile time or it needs to be d
 
 ### GPIO Access
 
-BMPAPI maps pin_num to the Pro Micro footprint (PIN1 ... PIN21) in the bmp_pin_def.h, so there's no access to arbirary nRF5x pins. See bmp_api_gpio_t structure:
+BMPAPI uses its on set of hardcoded pins (PIN1 ... PIN21) there's no access to arbirary nRF5x pins. See bmp_api_gpio_t structure:
 
 ```cpp
 typedef struct {
