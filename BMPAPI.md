@@ -16,7 +16,7 @@ because it works with a fixed set of [BLE-Micro-Pro](https://github.com/sekigon-
 If you want it opensourced, bug @_gonnok here: https://discord.gg/MqufYtS.
 
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro (QMK branch that uses BMPAPI)
-* https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52 (nRF52 QMK branch)
+* https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52 (abandoned nRF52 QMK branch)
 * https://github.com/sekigon-gonnoc/BLE-Micro-Pro/releases (BLE Micro Pro "bootloader" releases)
 * https://sekigon-gonnoc.github.io/BLE-Micro-Pro (Documentation in Japanese)
 * https://sekigon-gonnoc.github.io/BLE-Micro-Pro-WebConfigurator (BLE Micro Pro Web Configurator)
