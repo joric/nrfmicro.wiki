@@ -30,40 +30,6 @@ As of May 2020 I have no idea if he is going to opensource this closed source bl
 
 Firmware should be located at 0xFDE00 (at least expose a BMPAPI structure at address 0xFDE00). Doesn't really seem too troubling to debug, could be even faster than rebuilding and reuploading the entire QMK.
 
-### How it works
-
-`od -Ax -tx1 ble_micro_pro_bootloader_0_5_1.uf2 | less` shows bootloader dump
-
-* bootloader starts at  0xE0000 (00 00 0e 00)
-* api table starts from 00 de 0e 00 
-* UICR region starts from 0x10001000
-
-Address 0x10001014 (13 UICR — User information configuration registers) is called NRFFW[0] and it is where MBR looks to know the location of the main application. It this case bootloader is the main application. and qmk is sort of child application launched from bootloader.
-
-Use objdump to make sure if it's properly compiled:
-
-`arm-none-eabi-objdump -d -D -C _build/nrf52840_xxaa.out | less`
-
-It builds fine with this .ld but doesn't call anything (apparently I also need to modify the UICR region):
-
-```js
-MEMORY
-{
-  FLASH (rx) : ORIGIN = 0xE0000, LENGTH = 0x1E000
-  RAM (rwx) :  ORIGIN = 0x20018000, LENGTH = 0x28000
-}
-
-SECTIONS
-{
-    .api_table 0xFDE00:
-    {
-    KEEP(*(.api_table))
-    } > FLASH
-}
-```
-
-if ORIGIN = 0x26000, you should make LENGTH = 0xD8000. or something like that, tried that too, but API still won't work.
-
 ### Building BMPAPI
 
 * Burn the Adafruit bootloader (skip this step if you already have a bootloader)
@@ -117,7 +83,39 @@ It does just a few very basic things (will be eventually deleted and merged into
 * ws2812-based RGB strip, built in [nRFMicro](https://github.com/joric/nrfmicro/wiki) status LED
 * virtual COM port via USB, microshell and dfu handler
 
-## Exporting BMPAPI
+## How it works
+
+`od -Ax -tx1 ble_micro_pro_bootloader_0_5_1.uf2 | less` shows bootloader dump
+
+* bootloader starts at  0xE0000 (00 00 0e 00)
+* api table starts from 00 de 0e 00 
+* UICR region starts from 0x10001000
+
+Address 0x10001014 (13 UICR — User information configuration registers) is called NRFFW[0] and it is where MBR looks to know the location of the main application. It this case bootloader is the main application. and qmk is sort of child application launched from bootloader.
+
+Use objdump to make sure if it's properly compiled:
+
+`arm-none-eabi-objdump -d -D -C _build/nrf52840_xxaa.out | less`
+
+It builds fine with this .ld but doesn't call anything (apparently I also need to modify the UICR region):
+
+```js
+MEMORY
+{
+  FLASH (rx) : ORIGIN = 0xE0000, LENGTH = 0x1E000
+  RAM (rwx) :  ORIGIN = 0x20018000, LENGTH = 0x28000
+}
+
+SECTIONS
+{
+    .api_table 0xFDE00:
+    {
+    KEEP(*(.api_table))
+    } > FLASH
+}
+```
+
+if ORIGIN = 0x26000, you should make LENGTH = 0xD8000. or something like that, tried that too, but API still won't work.
 
 There are several ways to construct an api table. I couldn't make any of them work yet.
 Really not sure if I should use -b 0xFDE00 for the uf2conv.py. FLASH region builds as so but API doesn't get called for some reason.
