@@ -119,7 +119,7 @@ if ORIGIN = 0x26000, you should make LENGTH = 0xD8000. or something like that, t
 
 I need brainstorming. if anyone could make BMPAPI->bootloader_jump(); properly called (make the LED blink) please tell me how at https://discord.gg/CHd6hUy #qmk.
 
-**Upd** finally got it working at much higher address (0x30000 instead of 0xfde00). Looks like Adafruit is refusing to rewrite higher address which is of course reserved for bootloader itself. I guess I would need to develop a proper bootloader, not just a binary blob. Or change the API address from default 0xfde00 to a lower one in the QMK firmware. Okay so it's actually a bootloader I guess. I probably just can modify QMK a little bit so it uses 0x30000 or something. Either that or would have to drop using Adafruit bootloader which is kind of a major nuisance (all nRFMicro boards come with Adafruit bootloader, and updating bootloader from the userspace uf2 firmware is pretty complicated, it needs to modify fuses etc.).
+**Upd** finally got it working at much higher address (0x30000 instead of 0xfde00). Looks like Adafruit is refusing to rewrite higher address which is of course reserved for bootloader itself. I guess I would need to develop a proper bootloader, not just a binary blob. Or change the API address from default 0xfde00 to a lower one in the QMK firmware. Okay so it's actually a bootloader I guess. I probably just can modify QMK a little bit so it uses 0x30000 or something. Either that or would have to drop using Adafruit bootloader which is kind of a major nuisance.
 
 ### Exporting BMPAPI
 
