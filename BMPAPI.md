@@ -64,7 +64,7 @@ python uf2conv.py ./build/ble_micro_pro_default.hex -c -f 0xADA52840
 
 To flash the uf2 files double press reset within 500ms interval and drag the uf2 file to the USB drive.
 
-### qmk_bmpapi
+### Other repositories
 
 There's also another experimental repository:
 
