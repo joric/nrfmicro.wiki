@@ -50,7 +50,7 @@ The nRF5 SDK have to be changed in `components/toolchain/gcc/Makefile.posix`, th
 
 #### Building QMK
 
-It should be only done once. There are default and no_msc versions, no_msc disables USB Mass Storage Class protocol (USB drive).
+It should be only done once. There are "default" and "no_msc" keymaps, "no_msc" disables "Mass Storage Class" protocol (USB drive).
 The BMPAPI-using version of QMK (dev/ble_micro_pro) doesn't have any nRF5x dependencies, which is kind of cool.
 
 ```sh
