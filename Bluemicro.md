@@ -48,6 +48,6 @@ copy flash.uf2 e:\
 
 ## Issues
 
-If you build firmware with XTAL (external 32.768 KHz crystal) support and you don't have it on the board it can advertise via Bluetooth but would not be able to connect.
+This firware uses XTAL (external 32.768 KHz crystal) by default. If you don't have it on the board it can advertise via Bluetooth but would not be able to connect.
 
 Since there's no XTAL on the lastest revisions of nRFMicro, you need to edit `pca10056\variant.h` in the board package and set `USE_LFRC` as default. You can't just replace pca10056 with feather52840sense or cplaynrf52840 or cluenrf52840 (these boards don't use XTAL) because they have different pin configurations.
