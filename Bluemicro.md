@@ -6,7 +6,7 @@ Clone repository from here (OLED branch has OLED support, use git checkout OLED)
 
 It uses Arduino IDE packages. There are three configurations in the keyboard folder, "master" "left" and "right". Configuration called "master" is in fact "standalone"  For a left/right config, master is used as a single test layout with no layers or any special keys that's used to test that your hardware works fine (every key does register). For standard keyboards, like a 60%, "master" is just a regular layout. For split keyboards just use "left" as master and "right" as slave. 
 
-## Installation
+## Building
 
 * Install Arduino IDE from https://www.arduino.cc/
 * Run, Preferences->Additional Boards Manager URLs, paste url https://www.adafruit.com/package_adafruit_index.json
