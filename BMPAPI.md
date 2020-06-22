@@ -44,7 +44,7 @@ Use objdump to make sure if it's properly compiled:
 
 `arm-none-eabi-objdump -d -D -C _build/nrf52840_xxaa.out | less`
 
-#### Building BMPAPI
+### Building BMPAPI
 
 * Burn the Adafruit bootloader (skip this step if you already have a bootloader)
 * Flash the bmpapi.uf2 (still not sure if needs to be a single uf2 merged with QMK)
@@ -59,8 +59,7 @@ uf2conv.py _build/nrf52840_xxaa.hex -c -f 0xADA52840 -o bmpapi.uf2
 
 The nRF5 SDK have to be changed in `components/toolchain/gcc/Makefile.posix`, the line: `GNU_INSTALL_ROOT := /usr/local/gcc-arm-none-eabi-4_9-2015q1` replaced with: `GNU_INSTALL_ROOT := /usr/bin/` (same as with mitosis firmware).
 
-
-#### Building QMK
+### Building QMK
 
 It should be only done once. There are "default" and "no_msc" keymaps, "no_msc" disables "Mass Storage Class" protocol (USB drive).
 The BMPAPI-using version of QMK (dev/ble_micro_pro) doesn't have any nRF5x dependencies, which is kind of cool.
