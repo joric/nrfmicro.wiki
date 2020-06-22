@@ -177,7 +177,7 @@ MEMORY
 }
 ```
 
-## Placing functions at specific adresses
+### Linker scripts
 
 GCC linker description file can force symbol to be at specific address, see:
 
