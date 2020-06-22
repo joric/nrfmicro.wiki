@@ -72,8 +72,7 @@ There's also another experimental repository:
 
 This firmware is based on the [dev/ble_micro_pro](https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro)
 branch and my version of the BLE-Micro-Pro "Default Firmware" binary blob (BMPAPI) ported from [nrf52 branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52), but instead of using a separate
-binary blob I'm building everything as a single uf2 file, at least for now, it's much easier
-to test and debug on initial stages. What it currently does:
+binary blob I'm building everything as a single uf2 file, it's a little bit easier to test and debug on initial stages. What it currently does:
 
 * adds [bmpapi](https://github.com/joric/qmk_bmpapi/tree/master/tmk_core/protocol/nrf/bmpapi) folder with all the Nordic SDK-dependent code
 * modifies [nrf.mk](https://github.com/joric/qmk_bmpapi/blob/master/tmk_core/nrf.mk) to add Nordic SDK files to the compilation
