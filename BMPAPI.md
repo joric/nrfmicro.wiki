@@ -24,11 +24,19 @@ As of May 2020 I have no idea if he is going to opensource this closed source bl
 * https://sekigon-gonnoc.github.io/BLE-Micro-Pro-WebConfigurator (BLE Micro Pro Web Configurator)
 * https://sekigon-gonnoc.github.io/qmk_configurator (BLE Micro Pro QMK Configurator)
 
-## Repository
+## BMPAPI
 
 * https://github.com/joric/bmpapi (very experimental, doesn't work for now)
 
 Firmware should be located at 0xFDE00 (at least expose a BMPAPI structure at address 0xFDE00). Doesn't really seem too troubling to debug, could be even faster than rebuilding and reuploading the entire QMK.
+
+`od -Ax -tx1 ble_micro_pro_bootloader_0_5_1.uf2 | less` shows bootloader dump
+
+* bootloader starts at  0xE0000 (00 00 0e 00)
+* api table starts from 00 de 0e 00 
+* UICR region starts from 0x10001000
+
+Address 0x10001014 is called NRFFW[0] and it is where MBR looks to know the location of the main application. It this case bootloader is the main application. and qmk is sort of child application launched from bootloader.
 
 ### Usage
 
