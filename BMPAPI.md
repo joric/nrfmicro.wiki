@@ -213,6 +213,19 @@ I can export the bmp_api_t structure at 0xFDE00 with the define in the linker ld
 
 It's either linker can set them properly at the compile time or some kind of the init call (similar to dllmain function) should fill up all the structures.
 
+#### How to fill the structure in compile time
+
+C-structures can be filled as so (outside of all the function definitions):
+
+```cpp
+bmp_api_t bmpapi_static = {
+	.api_version = 0,
+	.bootloader_jump = bootloader_jump
+};
+```
+
+But I'm really not sure just yet if it works it compile time or it needs to be done entirely int the linker definition file
+
 #### How to align a specific function
 
 C file:
@@ -247,19 +260,6 @@ SECTIONS
 ```
 
 Clean and build the project again to use the updated linker script, open the .map file to verify that the Delay() function is indeed located at 0x20000.
-
-#### How to fill the structure
-
-C-structures can be filled as so (outside of all the function definitions):
-
-```cpp
-bmp_api_t bmpapi_static = {
-	.api_version = 0,
-	.bootloader_jump = bootloader_jump
-};
-```
-
-But I'm really not sure just yet if it works it compile time or it needs to be done entirely int the linker definition file.
 
 ### GPIO Access
 
