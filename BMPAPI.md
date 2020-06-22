@@ -32,18 +32,18 @@ Standalone blob version. Should be located at 0xFDE00 (at least expose a BMPAPI 
 
 ### Exporting BMPAPI
 
-First, it adds this to the linker script:
+First, add this to the linker script:
 
-```
+```js
     .api_table 0xFDE00:
     {
     KEEP(*(.api_table))
     } > FLASH
 ```
 
-And then prepares the content in C like this:
+And then prepare the content in C like this:
 
-```
+```cpp
 void bootloader_jump(void) { }
 void reset(uint32_t _) { }
 void enter_sleep_mode(void) { }
