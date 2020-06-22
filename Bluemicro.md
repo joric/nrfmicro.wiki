@@ -50,6 +50,6 @@ copy flash.uf2 e:\
 
 If you build firmware with XTAL (external 32.768 KHz crystal) support and you don't have it on the board it can advertise via Bluetooth but would not be able to connect.
 
-Since there's no XTAL on nRFMicro, you need to edit `pca10056\variant.h` in the adafruit package and set `USE_LFRC` define as default. You can't just replace pca10056 with feather52840sense or cplaynrf52840 or cluenrf52840 (these boards don't use XTAL) because they have different pin configurations.
+Since there's no XTAL on nRFMicro, you need to edit `pca10056\variant.h` in the adafruit board package and set `USE_LFRC` define as default. You can't just replace pca10056 with feather52840sense or cplaynrf52840 or cluenrf52840 (these boards don't use XTAL) because they have different pin configurations.
 
 You can also search for all NRF_CLOCK_LF_SRC_XTAL in %appdata%\Arduino15 and replace it with NRF_CLOCK_LF_SRC_RC. 
