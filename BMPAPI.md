@@ -30,6 +30,8 @@ As of May 2020 I have no idea if he is going to opensource this closed source bl
 
 **Upd2.** I've just recently read about updating bootloader from uf2 files. it's possible with modifying fuses from the userspace and proper bootstrapping but it would need SWD to reanimate it if not done properly. I guess sekigon really did it. he did went all the way through. which is amazing.
 
+I need brainstorming. if anyone could make some progress please tell me at https://discord.gg/CHd6hUy #qmk.
+
 * https://github.com/joric/bmpapi (very experimental, doesn't work for now)
 
 Firmware should be located at 0xFDE00 (at least expose a BMPAPI structure at address 0xFDE00). Doesn't really seem too troubling to debug, could be even faster than rebuilding and reuploading the entire QMK.
