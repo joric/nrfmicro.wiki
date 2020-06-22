@@ -46,7 +46,7 @@ Use objdump to make sure if it's properly compiled:
 
 It builds fine with this .ld but doesn't call anything (apparently I also need to modify the UICR region):
 
-```
+```js
 MEMORY
 {
   FLASH (rx) : ORIGIN = 0xE0000, LENGTH = 0x1E000
