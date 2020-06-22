@@ -40,6 +40,10 @@ Firmware should be located at 0xFDE00 (at least expose a BMPAPI structure at add
 
 Address 0x10001014 is called NRFFW[0] and it is where MBR looks to know the location of the main application. It this case bootloader is the main application. and qmk is sort of child application launched from bootloader.
 
+Use objdump to make sure if it's properly compiled:
+
+`arm-none-eabi-objdump -d -D -C _build/nrf52840_xxaa.out | less`
+
 #### Building BMPAPI
 
 * Burn the Adafruit bootloader (skip this step if you already have a bootloader)
