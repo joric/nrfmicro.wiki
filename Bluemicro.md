@@ -4,7 +4,9 @@ This article is about Bluemicro firmware. Read about Bluemicro hardware in the [
 
 * https://github.com/jpconstantineau/BlueMicro_BLE (use git checkout OLED for OLED branch)
 
-It uses Arduino IDE packages. There are usually three configurations in the keyboard folders: "master", "left" and "right".
+Adafruit nRF52 package-based firmware. You can build it either with build script or with Arduino IDE.
+
+There are usually three configurations in the keyboard folders: "master", "left" and "right".
 
 * The "master" is in fact "standalone", it's a single test layout with no layers or any special keys that's used to test that your hardware works fine (every key does register). For standard keyboards, like a 60%, "master" is just a regular layout.
 * For split keyboards just use "left" as master and "right" as slave.
