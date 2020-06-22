@@ -119,6 +119,8 @@ SECTIONS
 
 if ORIGIN = 0x26000, you should make LENGTH = 0xD8000. or something like that, tried that too, but API calls still won't work when invoked from the main().
 
+### Exporting BMPAPI
+
 There are several ways to construct an api table.
 
 First, add this to the linker script:
