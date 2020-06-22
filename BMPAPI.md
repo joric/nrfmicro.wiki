@@ -196,16 +196,6 @@ bmp_api_t API_TABLE = {
 };
 ```
 
-Memory region can be built as so (really not sure it's a proper configuration):
-
-```js
-MEMORY
-{
-  FLASH (rx) : ORIGIN = 0xFDE00-0x1000, LENGTH = 0x5000
-  RAM (rwx) :  ORIGIN = 0x20018000, LENGTH = 0x28000
-}
-```
-
 ### Linker scripts
 
 GCC linker description file can force symbol to be at specific address, see:
