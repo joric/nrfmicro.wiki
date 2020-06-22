@@ -33,8 +33,20 @@ Should be located at 0xFDE00 (at least expose a BMPAPI structure at address 0xFD
 ### Usage
 
 * Burn the Adafruit bootloader (skip this step if you already have a bootloader)
-* Flash ble_micro_pro_default.uf2 (built from the ble_micro_pro QMK branch)
 * Flash the bmpapi.uf2 (still not sure if needs to be a single uf2 merged with QMK)
+* Flash ble_micro_pro_default.uf2 (built from the ble_micro_pro QMK branch)
+
+#### Building BMPAPI
+
+```sh
+git clone https://github.com/joric/bmpapi && cd bmpapi
+cd minimal
+export NRFSDK15_ROOT=/mnt/c/SDK/nRF5_SDK_15.0.0_a53641a && make
+uf2conv.py _build/nrf52840_xxaa.hex -c -f 0xADA52840 -o bmpapi.uf2
+```
+
+The nRF5 SDK have to be changed in `components/toolchain/gcc/Makefile.posix`, the line: `GNU_INSTALL_ROOT := /usr/local/gcc-arm-none-eabi-4_9-2015q1` replaced with: `GNU_INSTALL_ROOT := /usr/bin/` (same as with mitosis firmware).
+
 
 #### Building QMK
 
@@ -48,17 +60,6 @@ make git-submodule
 make ble_micro_pro:default
 python uf2conv.py .build/ble_micro_pro_default.hex -c -f 0xADA52840 -o ble_micro_pro_default.uf2
 ```
-
-#### Building BMPAPI
-
-```sh
-git clone https://github.com/joric/bmpapi && cd bmpapi
-cd minimal
-export NRFSDK15_ROOT=/mnt/c/SDK/nRF5_SDK_15.0.0_a53641a && make
-uf2conv.py _build/nrf52840_xxaa.hex -c -f 0xADA52840 -o bmpapi.uf2
-```
-
-The nRF5 SDK have to be changed in `components/toolchain/gcc/Makefile.posix`, the line: `GNU_INSTALL_ROOT := /usr/local/gcc-arm-none-eabi-4_9-2015q1` replaced with: `GNU_INSTALL_ROOT := /usr/bin/` (same as with mitosis firmware).
 
 ### Uploading
 
