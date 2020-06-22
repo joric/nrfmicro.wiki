@@ -14,7 +14,7 @@ It uses Arduino IDE packages. There are usually three configurations in the keyb
 * Install Arduino IDE from https://www.arduino.cc/
 * Run, Preferences->Additional Boards Manager URLs, paste url https://www.adafruit.com/package_adafruit_index.json
 * Restart, Tools->Board->Boards Manager->Search for "nrf", find "Adafruit nRF52 by Adafruit", install
-(if not present, check json above is not blocked by provider). Select Nordic nRF52840DK (PC10056) board. Close.
+(if not present, check json above is not blocked by the internet provider). Select Nordic nRF52840DK (PC10056) board. Close.
 * Edit keyboard configuration in `keyboard_config.h`: `#define HARDWARE_MAPPING  NRFMICROV0_3` if you use board flipped with solder jumpers, you have to edit pins in `breakout_mapping.h` (see [[Pinout]]), there's no flipped nRFMicro support just yet
 * Edit `%localappdata%\Arduino15\packages\adafruit\hardware\nrf52\0.20.1\variants\pca10056\variant.h`:
 ```cpp
