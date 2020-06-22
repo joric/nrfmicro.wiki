@@ -26,9 +26,82 @@ As of May 2020 I have no idea if he is going to opensource this closed source bl
 
 ## Repository
 
+* https://github.com/joric/bmpapi (standalone blob, nothing works for now)
+
 Standalone blob version. Should be located at 0xFDE00 (at least expose a BMPAPI structure at address 0xFDE00). Doesn't really seem too troubling to debug, could be even faster because it's much smaller than QMK, uploads much faster, and there are less files to rebuild. Will eventially move all the development there (when I find out how to export BMPAPI structures properly).
 
-* https://github.com/joric/bmpapi (standalone blob, nothing works for now)
+### Exporting BMPAPI
+
+First, add this to the linker script:
+
+```
+    .api_table 0xFDE00:
+    {
+    KEEP(*(.api_table))
+    } > FLASH
+```
+
+And then prepare the content in C like this:
+
+```
+void bootloader_jump(void) { }
+void reset(uint32_t _) { }
+void enter_sleep_mode(void) { }
+
+typedef struct
+{
+//  int32_t (*init)(bmp_api_config_t const * const);
+  void (*reset)(uint32_t);
+  void (*enter_sleep_mode)(void);
+  void (*main_task_start)(void(*main_task)(void*), uint8_t interval_ms);
+/*
+  void (*process_task)(void);
+  bmp_error_t (*push_keystate_change)(bmp_api_key_event_t const *  const key);
+  uint32_t (*pop_keystate_change)(bmp_api_key_event_t* key, uint32_t len, uint8_t burst_threshold);
+  uint16_t (*keymap_key_to_keycode)(uint8_t layer, bmp_api_keypos_t const * const key);
+  bmp_error_t (*set_keymap)(const uint16_t* keymap, uint16_t len, const char * layout_name);
+  bmp_error_t (*set_config)(bmp_api_config_t const * const);
+  bmp_error_t (*get_keymap_info)(bmp_api_keymap_info_t* const keymap_info);
+  const bmp_api_config_t* (*get_config)(void);
+  bmp_error_t (*save_file)(uint8_t file_id);
+  bmp_error_t (*delete_file)(uint8_t file_id);
+  bmp_error_t (*get_file)(uint8_t file_id, uint8_t **buf, uint32_t * const len);
+  uint16_t (*get_vcc_mv)(void);
+  bmp_error_t (*set_state_change_cb)(bmp_api_state_change_cb_t);
+*/
+} bmp_api_app_t;
+
+typedef struct
+{
+  //////DO NOT CHANGE///////
+  uint32_t api_version;
+  void (*bootloader_jump)(void);
+  /////////////////////////
+  const char* (*get_bootloader_info)(void);
+  bmp_api_app_t app;
+/*
+  bmp_api_usb_t usb;
+  bmp_api_ble_t ble;
+  bmp_api_gpio_t gpio;
+  bmp_api_i2c_master_t i2cm;
+  bmp_api_i2c_slave_t i2cs;
+  bmp_api_spi_master_t spim;
+  bmp_api_ws2812_t ws2812;
+  bmp_api_logger_t logger;
+  bmp_api_web_config_t web_config;
+  bmp_api_encoder_t encoder;
+  bmp_api_adc_t adc;
+*/
+} bmp_api_t;
+
+__attribute__((section(".api_table")))
+bmp_api_t API_TABLE = {
+    .api_version = 0x01020304,
+    .bootloader_jump = bootloader_jump,
+    .app = { reset, enter_sleep_mode, /* ... */ },
+    // ...
+};
+```
 
 #### Usage
 
