@@ -62,6 +62,8 @@ SECTIONS
 }
 ```
 
+if ORIGIN = 0x26000, you should make LENGTH = 0xD8000. or something like that.
+
 ### Building BMPAPI
 
 * Burn the Adafruit bootloader (skip this step if you already have a bootloader)
