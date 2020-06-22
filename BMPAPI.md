@@ -87,7 +87,7 @@ It does just a few very basic things (will be eventually deleted and merged into
 
 ## Exporting BMPAPI
 
-There are several ways to construct an api table. I couldn't make either of those work yet.
+There are several ways to construct an api table. I couldn't make any of them work yet.
 
 First, add this to the linker script:
 
