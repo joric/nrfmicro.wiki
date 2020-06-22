@@ -37,8 +37,8 @@ Firmware should be located at 0xFDE00 (at least expose a BMPAPI structure at add
 ### Building BMPAPI
 
 * Burn the Adafruit bootloader (skip this step if you already have a bootloader)
-* Flash the bmpapi.uf2 (still not sure if needs to be a single uf2 merged with QMK)
-* Flash ble_micro_pro_default.uf2 (built from the ble_micro_pro QMK branch)
+* Flash BMPAPI as bmpapi.uf2 (still not sure if needs to be a single uf2 merged with QMK)
+* Flash QMK as ble_micro_pro_default.uf2 (built from the ble_micro_pro QMK branch)
 
 ```sh
 git clone https://github.com/joric/bmpapi && cd bmpapi
