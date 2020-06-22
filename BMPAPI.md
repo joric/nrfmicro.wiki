@@ -117,9 +117,9 @@ SECTIONS
 }
 ```
 
-if ORIGIN = 0x26000, you should make LENGTH = 0xD8000. or something like that, tried that too, but API still won't work.
+if ORIGIN = 0x26000, you should make LENGTH = 0xD8000. or something like that, tried that too, but API calls still won't work when invoked from the main().
 
-There are several ways to construct an api table. I couldn't make any of them work yet.
+There are several ways to construct an api table.
 
 First, add this to the linker script:
 
