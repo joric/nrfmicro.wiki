@@ -25,10 +25,9 @@ As of May 2020 I have no idea if he is going to opensource this closed source bl
 * https://sekigon-gonnoc.github.io/qmk_configurator (BLE Micro Pro QMK Configurator)
 
 ## BMPAPI
+Firmware should be located at 0xFDE00 (at least expose a BMPAPI structure at address 0xFDE00). Doesn't really seem too troubling to debug, could be even faster than rebuilding and reuploading the entire QMK.
 
 * https://github.com/joric/bmpapi (very experimental, doesn't work for now)
-
-Firmware should be located at 0xFDE00 (at least expose a BMPAPI structure at address 0xFDE00). Doesn't really seem too troubling to debug, could be even faster than rebuilding and reuploading the entire QMK.
 
 **Upd.** finally got API working (just a single call for now) at much higher address (0x30000 instead of 0xFDE00). Looks like Adafruit is refusing to rewrite higher address which is of course reserved for bootloader itself. I guess I would need to develop a proper bootloader (not just a binary blob), or change the API address to a lower one in the QMK firmware. Either that or would have to stop using Adafruit bootloader altogether which is kind of a major nuisance.
 
