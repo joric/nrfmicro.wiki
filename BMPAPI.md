@@ -47,6 +47,7 @@ git checkout dev/ble_micro_pro
 make git-submodule
 make ble_micro_pro:default
 python uf2conv.py ./build/ble_micro_pro_default.hex -c -f 0xADA52840
+copy flash.uf2 e:\
 ```
 
 #### Building BMPAPI
@@ -56,6 +57,7 @@ git clone https://github.com/joric/bmpapi && cd bmpapi
 cd minimal
 export NRFSDK15_ROOT=/mnt/c/SDK/nRF5_SDK_15.0.0_a53641a && make
 python uf2conv.py ./build/bmpapi.hex -c -f 0xADA52840
+copy flash.uf2 e:\
 ```
 
 The nRF5 SDK have to be changed in `components/toolchain/gcc/Makefile.posix`, the line: `GNU_INSTALL_ROOT := /usr/local/gcc-arm-none-eabi-4_9-2015q1` replaced with: `GNU_INSTALL_ROOT := /usr/bin/` (same as with mitosis firmware).
