@@ -6,7 +6,7 @@ Clone repository from here (OLED branch has OLED support, use git checkout OLED)
 
 It uses Arduino IDE packages. There are usually three configurations in the keyboard folders: "master", "left" and "right".
 
-* Configuration called "master" is in fact "standalone", it's a single test layout with no layers or any special keys that's used to test that your hardware works fine (every key does register). For standard keyboards, like a 60%, "master" is just a regular layout.
+* The "master" configuration is in fact "standalone", it's a single test layout with no layers or any special keys that's used to test that your hardware works fine (every key does register). For standard keyboards, like a 60%, "master" is just a regular layout.
 * For split keyboards just use "left" as master and "right" as slave.
 
 ## Building
