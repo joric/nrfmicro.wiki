@@ -101,40 +101,6 @@ It does just a few very basic things (will be eventually deleted and merged into
 * ws2812-based RGB strip, built in [nRFMicro](https://github.com/joric/nrfmicro/wiki) status LED
 * virtual COM port via USB, microshell and dfu handler
 
-## How it works
-
-`od -Ax -tx1 ble_micro_pro_bootloader_0_5_1.uf2 | less` shows bootloader dump
-
-* bootloader starts at  0xE0000 (00 00 0e 00)
-* api table starts from 00 de 0e 00 
-* UICR region starts from 0x10001000
-
-Address 0x10001014 (13 UICR — User information configuration registers) is called NRFFW[0] and it is where MBR looks to know the location of the main application. It this case bootloader is the main application. and qmk is sort of child application launched from bootloader.
-
-Use objdump to make sure if it's properly compiled:
-
-`arm-none-eabi-objdump -d -D -C _build/nrf52840_xxaa.out | less`
-
-It builds fine with this .ld but doesn't call anything (apparently I also need to modify the UICR region):
-
-```js
-MEMORY
-{
-  FLASH (rx) : ORIGIN = 0xE0000, LENGTH = 0x1E000
-  RAM (rwx) :  ORIGIN = 0x20018000, LENGTH = 0x28000
-}
-
-SECTIONS
-{
-    .api_table 0xFDE00:
-    {
-    KEEP(*(.api_table))
-    } > FLASH
-}
-```
-
-if ORIGIN = 0x26000, you should make LENGTH = 0xD8000. or something like that, tried that too, but API calls still won't work. It works if i do that in the main(): `BMPAPI->bootloader_jump = bootloader_jump; BMPAPI->bootloader_jump();` but crashes otherwise. It doesn't look like a proper way because BMPAPI has to be pointing at flash region, which is not writable. I don't think `-b 0xFDE00` for the uf2conv.py really changes anything, it should properly map as is. (Upd. it was all Adafruit bootloader related issues.)
-
 ### Exporting BMPAPI
 
 First, add this to the linker script:
@@ -212,6 +178,42 @@ bmp_api_t API_TABLE = {
 ```
 
 You can export the bmp_api_t structure at 0xFDE00 with the define in the linker ld file, no issues here. All pointers to functions should be filled somehow, either in compile time or dynamically. Mind that there's no init call in the QMK. it just starts from `BMPAPI->api_version` and then `BMPAPI->bootloader_jump()` and then right away it's `BMPAPI->logger.init()` as the next call. It's either linker can set them properly at the compile time or some kind of the init call (similar to dllmain function) should fill up the structures. I'm not sure if everything could be settled up in compile time or I still would need an init call.
+
+## How it works
+
+`od -Ax -tx1 ble_micro_pro_bootloader_0_5_1.uf2 | less` shows bootloader dump
+
+* bootloader starts at  0xE0000 (00 00 0e 00)
+* api table starts from 00 de 0e 00 
+* UICR region starts from 0x10001000
+
+Address 0x10001014 (13 UICR — User information configuration registers) is called NRFFW[0] and it is where MBR looks to know the location of the main application. It this case bootloader is the main application. and qmk is sort of child application launched from bootloader.
+
+Use objdump to make sure if it's properly compiled:
+
+`arm-none-eabi-objdump -d -D -C _build/nrf52840_xxaa.out | less`
+
+It builds fine with this .ld but doesn't call anything (apparently I also need to modify the UICR region):
+
+```js
+MEMORY
+{
+  FLASH (rx) : ORIGIN = 0xE0000, LENGTH = 0x1E000
+  RAM (rwx) :  ORIGIN = 0x20018000, LENGTH = 0x28000
+}
+
+SECTIONS
+{
+    .api_table 0xFDE00:
+    {
+    KEEP(*(.api_table))
+    } > FLASH
+}
+```
+
+if ORIGIN = 0x26000, you should make LENGTH = 0xD8000. or something like that, tried that too, but API calls still won't work. It works if i do that in the main(): `BMPAPI->bootloader_jump = bootloader_jump; BMPAPI->bootloader_jump();` but crashes otherwise. It doesn't look like a proper way because BMPAPI has to be pointing at flash region, which is not writable. I don't think `-b 0xFDE00` for the uf2conv.py really changes anything, it should properly map as is. (Upd. it was all Adafruit bootloader related issues.)
+
+
 
 ### Linker scripts
 
