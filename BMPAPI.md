@@ -196,7 +196,7 @@ bmp_api_t API_TABLE = {
 };
 ```
 
-You can export the bmp_api_t structure at 0xFDE00 with the define in the linker ld file, no issues here. All pointers to functions should be filled somehow, either in compile time or dynamically. Mind that there's no init call in the QMK. it just starts from `BMPAPI->api_version` and then `BMPAPI->bootloader_jump()` and then right away it's `BMPAPI->logger.init()` as the next call. It's either linker can set them properly at the compile time or some kind of the init call (similar to dllmain function) should fill up the structures. I'm not sure if I could do everyhthing in compile time using a linker definition file or I still would need an init call.
+You can export the bmp_api_t structure at 0xFDE00 with the define in the linker ld file, no issues here. All pointers to functions should be filled somehow, either in compile time or dynamically. Mind that there's no init call in the QMK. it just starts from `BMPAPI->api_version` and then `BMPAPI->bootloader_jump()` and then right away it's `BMPAPI->logger.init()` as the next call. It's either linker can set them properly at the compile time or some kind of the init call (similar to dllmain function) should fill up the structures. I'm not sure if everything would work in compile time or I still would need an init call.
 
 ### Linker scripts
 
