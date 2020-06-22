@@ -211,38 +211,6 @@ The best read about this is probably https://github.com/adafruit/Adafruit_nRF52_
 
 i can export the bmp_api_t structure at 0xFDE00 with the define in the linker ld file, no issues here. but it uses pointers to functions. in the bmp_api_app_t etc it's all pointers they all should be filled somehow. There's no init call or something. it just starts from `BMPAPI->api_version` and then `BMPAPI->bootloader_jump()` and then right away it's `BMPAPI->logger.init()` as the next call.
 
-bmpapi_t structure (from the `apidef.h`):
-
-```cpp
-typedef struct {
-    //////DO NOT CHANGE///////
-    uint32_t api_version;
-    void (*bootloader_jump)(void);
-    /////////////////////////
-    const char* (*get_bootloader_info)(void);
-    bmp_api_app_t        app;
-    bmp_api_usb_t        usb;
-    bmp_api_ble_t        ble;
-    bmp_api_gpio_t       gpio;
-    bmp_api_i2c_master_t i2cm;
-    bmp_api_i2c_slave_t  i2cs;
-    bmp_api_spi_master_t spim;
-    bmp_api_ws2812_t     ws2812;
-    bmp_api_logger_t     logger;
-    bmp_api_web_config_t web_config;
-    bmp_api_encoder_t    encoder;
-    bmp_api_adc_t        adc;
-} bmp_api_t;
-```
-bmp_api_logger_t structure:
-
-```cpp
-typedef struct {
-    void (*init)(void);
-    void (*info)(const char*);
-} bmp_api_logger_t;
-```
-
 It's either linker can set them properly at the compile time or some kind of the init call (similar to dllmain function) should fill up all the structures.
 
 #### How to align a specific function
