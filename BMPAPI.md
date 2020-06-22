@@ -115,7 +115,7 @@ SECTIONS
 }
 ```
 
-if ORIGIN = 0x26000, you should make LENGTH = 0xD8000. or something like that, tried that too, but API calls still won't work when invoked from the main().
+if ORIGIN = 0x26000, you should make LENGTH = 0xD8000. or something like that, tried that too, but API calls still won't work when invoked from the main(). it works if i do that in the main(): `BMPAPI->bootloader_jump = bootloader_jump; BMPAPI->bootloader_jump();` but crashes otherwise.
 
 I need brainstorming. if anyone could make BMPAPI->bootloader_jump(); properly called (make the LED blink) please tell me how at https://discord.gg/CHd6hUy #qmk.
 
