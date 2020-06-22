@@ -30,8 +30,6 @@ As of May 2020 I have no idea if he is going to opensource this closed source bl
 
 Firmware should be located at 0xFDE00 (at least expose a BMPAPI structure at address 0xFDE00). Doesn't really seem too troubling to debug, could be even faster than rebuilding and reuploading the entire QMK.
 
-I need brainstorming. if anyone could make BMPAPI->bootloader_jump(); properly called (make the LED blink) please tell me how at https://discord.gg/CHd6hUy #qmk.
-
 ### Building BMPAPI
 
 * Burn the Adafruit bootloader (skip this step if you already have a bootloader)
@@ -118,6 +116,8 @@ SECTIONS
 ```
 
 if ORIGIN = 0x26000, you should make LENGTH = 0xD8000. or something like that, tried that too, but API calls still won't work when invoked from the main().
+
+I need brainstorming. if anyone could make BMPAPI->bootloader_jump(); properly called (make the LED blink) please tell me how at https://discord.gg/CHd6hUy #qmk.
 
 ### Exporting BMPAPI
 
