@@ -38,11 +38,29 @@ Firmware should be located at 0xFDE00 (at least expose a BMPAPI structure at add
 * api table starts from 00 de 0e 00 
 * UICR region starts from 0x10001000
 
-Address 0x10001014 is called NRFFW[0] and it is where MBR looks to know the location of the main application. It this case bootloader is the main application. and qmk is sort of child application launched from bootloader.
+Address 0x10001014 (13 UICR — User information configuration registers) is called NRFFW[0] and it is where MBR looks to know the location of the main application. It this case bootloader is the main application. and qmk is sort of child application launched from bootloader.
 
 Use objdump to make sure if it's properly compiled:
 
 `arm-none-eabi-objdump -d -D -C _build/nrf52840_xxaa.out | less`
+
+It builds fine with this .ld but doesn't call anything (apparently I also need to modify the UICR region):
+
+```
+MEMORY
+{
+  FLASH (rx) : ORIGIN = 0xE0000, LENGTH = 0x1E000
+  RAM (rwx) :  ORIGIN = 0x20018000, LENGTH = 0x28000
+}
+
+SECTIONS
+{
+    .api_table 0xFDE00:
+    {
+    KEEP(*(.api_table))
+    } > FLASH
+}
+```
 
 ### Building BMPAPI
 
