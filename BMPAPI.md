@@ -26,8 +26,6 @@ As of May 2020 I have no idea if he is going to opensource this closed source bl
 
 ## BMPAPI
 
-I need brainstorming. if anyone could make BMPAPI->bootloader_jump(); properly called (make the LED blink) please tell me how at https://discord.gg/CHd6hUy #qmk.
-
 **Upd1.** finally got it working at much higher address (0x30000 instead of 0xfde00). Looks like Adafruit is refusing to rewrite higher address which is of course reserved for bootloader itself. I guess I would need to develop a proper bootloader, not just a binary blob. Or change the API address from default 0xfde00 to a lower one in the QMK firmware. Okay so it's actually a bootloader I guess. I probably just can modify QMK a little bit so it uses 0x30000 or something. Either that or would have to stop using Adafruit bootloader which is kind of a major nuisance.
 
 **Upd2.** I've just recently read about updating bootloader from uf2 files. it's possible with modifying fuses from the userspace and proper bootstrapping but it would need SWD to reanimate it if not done properly. I guess sekigon really did it. he did went all the way through. which is amazing.
