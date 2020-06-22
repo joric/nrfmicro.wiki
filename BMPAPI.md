@@ -93,7 +93,7 @@ binary blob I'm building everything as a single uf2 file, it's a little bit easi
 * adds [bmpapi](https://github.com/joric/qmk/tree/qmk_bmpapi/tmk_core/protocol/nrf/bmpapi) folder with all the Nordic SDK-dependent code
 * modifies [nrf.mk](https://github.com/joric/qmk/blob/qmk_bmpapi/tmk_core/nrf.mk) to add Nordic SDK files to the compilation
 * modifies [apidef.h](https://github.com/joric/qmk/blob/qmk_bmpapi/tmk_core/protocol/nrf/sdk15/apidef.h) so `BMPAPI` is an extern symbol and not `0xFDE00`
-* modifies [bmp.c](https://github.com/joric/qmk/blob/qmk_bmpapi/master/tmk_core/protocol/nrf/bmp.c) to add `bmpapi_init()` call, filling the `BMPAPI` structure
+* modifies [bmp.c](https://github.com/joric/qmk/blob/qmk_bmpapi/tmk_core/protocol/nrf/bmp.c) to add `bmpapi_init()` call, filling the `BMPAPI` structure
 
 It does just a few very basic things (will be eventually deleted and merged into bmpapi repository):
 
