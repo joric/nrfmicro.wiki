@@ -35,10 +35,13 @@ Standalone blob version. Should be located at 0xFDE00 (at least expose a BMPAPI 
 First, add this to the linker script:
 
 ```js
+SECTIONS
+{
     .api_table 0xFDE00:
     {
     KEEP(*(.api_table))
     } > FLASH
+}
 ```
 
 And then prepare the content in C like this:
