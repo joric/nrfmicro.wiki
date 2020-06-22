@@ -6,11 +6,11 @@ Clone repository from here (OLED branch has OLED support, use git checkout OLED)
 
 It uses Arduino IDE packages. There are three configurations in the keyboard folder:
 
-* master (it is is in fact "standalone", it's single test layout with no layers or any special keys that's used to test if every key does register).  for standard keyboards, like a 60%, master is just a regular layout.
+* master (it is is in fact "standalone", used for standard bluetooth keyboards, e.g. 60% or numpads)
 * left (split keyboards only, also acts as "master" half for the split keyboards)
 * right (split keyboards only, aka "slave" half)
 
-Use left for master, right for slave. "master" configuration is for standalone keyboards like nice60.
+Use left for master, right for slave. "master" configuration is for standalone keyboards, it's single test layout with no layers or any special keys that's used to test if every key does register). For standard keyboards, like a 60%, master is just a regular layout.
 
 * Install Arduino IDE from https://www.arduino.cc/
 * Run, Preferences->Additional Boards Manager URLs, paste url https://www.adafruit.com/package_adafruit_index.json
