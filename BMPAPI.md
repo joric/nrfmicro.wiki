@@ -30,7 +30,60 @@ As of May 2020 I have no idea if he is going to opensource this closed source bl
 
 Standalone blob version. Should be located at 0xFDE00 (at least expose a BMPAPI structure at address 0xFDE00). Doesn't really seem too troubling to debug, could be even faster than rebuilding and reuploading the entire QMK because there are less files.
 
-### Exporting BMPAPI
+### Usage
+
+* Burn the Adafruit bootloader (skip this step if you already have a bootloader)
+* Flash ble_micro_pro_default.uf2 (built from the ble_micro_pro QMK branch)
+* Flash the bmpapi.uf2 (still not sure if needs to be a single uf2 merged with QMK)
+
+#### Building ble_micro_pro_default.uf2
+
+There are default and no_msc versions, no_msc disables USB Mass Storage Class protocol (USB drive).
+
+```bash
+git clone https://github.com/sekigon-gonnoc/qmk_firmware && cd qmk_firmware
+git checkout dev/ble_micro_pro
+make git-submodule
+make ble_micro_pro:default
+python uf2conv.py ./build/ble_micro_pro_default.hex -c -f 0xADA52840
+```
+
+#### Building bmpapi.uf2
+
+A cofiguration file that came with the SDK needs to be changed. Assuming you installed gcc-arm with apt, the compiler root path needs to be changed in /components/toolchain/gcc/Makefile.posix, the line: `GNU_INSTALL_ROOT := /usr/local/gcc-arm-none-eabi-4_9-2015q1` replaced with: `GNU_INSTALL_ROOT := /usr/bin/`
+
+```bash
+git clone https://github.com/joric/bmpapi && cd bmpapi
+cd minimal
+export NRFSDK15_ROOT=/mnt/c/SDK/nRF5_SDK_15.0.0_a53641a && make
+python uf2conv.py ./build/bmpapi.hex -c -f 0xADA52840
+```
+
+To flash the uf2 file double press reset within 500ms interval and drag the uf2 file to the USB drive.
+
+There's also another experimental repository:
+
+* https://github.com/joric/qmk_bmpapi (QMK-based experimental version)
+
+This firmware is based on the [dev/ble_micro_pro](https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro)
+branch and my version of the BLE-Micro-Pro "Default Firmware" binary blob (BMPAPI) ported from [nrf52 branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52), but instead of using a separate
+binary blob I'm building everything as a single uf2 file, at least for now, it's much easier
+to test and debug on initial stages. What it currently does:
+
+* adds [bmpapi](https://github.com/joric/qmk_bmpapi/tree/master/tmk_core/protocol/nrf/bmpapi) folder with all the Nordic SDK-dependent code
+* modifies [nrf.mk](https://github.com/joric/qmk_bmpapi/blob/master/tmk_core/nrf.mk) to add Nordic SDK files to the compilation
+* modifies [apidef.h](https://github.com/joric/qmk_bmpapi/blob/master/tmk_core/protocol/nrf/sdk15/apidef.h) so `BMPAPI` is an extern symbol and not `0xFDE00`
+* modifies [bmp.c](https://github.com/joric/qmk_bmpapi/blob/master/tmk_core/protocol/nrf/bmp.c) to add `bmpapi_init()` call, filling the `BMPAPI` structure
+
+It does just a few very basic things (will be eventually deleted and merged into bmpapi repository):
+
+* Pointers to functions are filled, firmware compiles and runs, doesn't crash
+* ws2812-based RGB strip, built in [nRFMicro](https://github.com/joric/nrfmicro/wiki) status LED
+* virtual COM port via USB, microshell and dfu handler
+
+## Exporting BMPAPI
+
+There are several ways to construct an api table.
 
 First, add this to the linker script:
 
@@ -105,57 +158,6 @@ bmp_api_t API_TABLE = {
     // ...
 };
 ```
-
-#### Usage
-
-* Burn the Adafruit bootloader (skip this step if you already have a bootloader)
-* Flash ble_micro_pro_default.uf2 (built from the ble_micro_pro QMK branch)
-* Flash the bmpapi.uf2 (still not sure if needs to be a single uf2 merged with QMK)
-
-#### Building ble_micro_pro_default.uf2
-
-There are default and no_msc versions, no_msc disables USB Mass Storage Class protocol (USB drive).
-
-```bash
-git clone https://github.com/sekigon-gonnoc/qmk_firmware && cd qmk_firmware
-git checkout dev/ble_micro_pro
-make git-submodule
-make ble_micro_pro:default
-python uf2conv.py ./build/ble_micro_pro_default.hex -c -f 0xADA52840
-```
-
-#### Building bmpapi.uf2
-
-A cofiguration file that came with the SDK needs to be changed. Assuming you installed gcc-arm with apt, the compiler root path needs to be changed in /components/toolchain/gcc/Makefile.posix, the line: `GNU_INSTALL_ROOT := /usr/local/gcc-arm-none-eabi-4_9-2015q1` replaced with: `GNU_INSTALL_ROOT := /usr/bin/`
-
-```bash
-git clone https://github.com/joric/bmpapi && cd bmpapi
-cd minimal
-export NRFSDK15_ROOT=/mnt/c/SDK/nRF5_SDK_15.0.0_a53641a && make
-python uf2conv.py ./build/bmpapi.hex -c -f 0xADA52840
-```
-
-To flash the uf2 file double press reset within 500ms interval and drag the uf2 file to the USB drive.
-
-There's also another experimental repository:
-
-* https://github.com/joric/qmk_bmpapi (QMK-based experimental version)
-
-This firmware is based on the [dev/ble_micro_pro](https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro)
-branch and my version of the BLE-Micro-Pro "Default Firmware" binary blob (BMPAPI) ported from [nrf52 branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52), but instead of using a separate
-binary blob I'm building everything as a single uf2 file, at least for now, it's much easier
-to test and debug on initial stages. What it currently does:
-
-* adds [bmpapi](https://github.com/joric/qmk_bmpapi/tree/master/tmk_core/protocol/nrf/bmpapi) folder with all the Nordic SDK-dependent code
-* modifies [nrf.mk](https://github.com/joric/qmk_bmpapi/blob/master/tmk_core/nrf.mk) to add Nordic SDK files to the compilation
-* modifies [apidef.h](https://github.com/joric/qmk_bmpapi/blob/master/tmk_core/protocol/nrf/sdk15/apidef.h) so `BMPAPI` is an extern symbol and not `0xFDE00`
-* modifies [bmp.c](https://github.com/joric/qmk_bmpapi/blob/master/tmk_core/protocol/nrf/bmp.c) to add `bmpapi_init()` call, filling the `BMPAPI` structure
-
-It does just a few very basic things (will be eventually deleted and merged into bmpapi repository):
-
-* Pointers to functions are filled, firmware compiles and runs, doesn't crash
-* ws2812-based RGB strip, built in [nRFMicro](https://github.com/joric/nrfmicro/wiki) status LED
-* virtual COM port via USB, microshell and dfu handler
 
 ## Misc
 
