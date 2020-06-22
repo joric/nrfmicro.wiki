@@ -5,8 +5,8 @@ BMPAPI stands for BLE-Micro-Pro API. My open source version doesn't work yet, se
 There's a [dev/ble_micro_pro](https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro)
 QMK branch (based on the obsolete [nrf52](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52) branch)
 that can import keyboard layouts as text files from the internal USB drive (or COM port). It needs a binary blob
-that exposes a set of nRF52-based API (BMPAPI) functions at address 0xFDE00 (see [apidef.h](https://github.com/sekigon-gonnoc/qmk_firmware/blob/4d087223b43653d2557e59f4afbc356201e9d2b9/tmk_core/protocol/nrf/sdk15/apidef.h#L379-L398)).
-It looks like an attempt to weasel out of the Nordic/QMK licensing issues (are there any?),
+that exposes a set of nRF52-based API (BMPAPI) functions at address 0xFDE00 (see [apidef.h](https://github.com/sekigon-gonnoc/qmk_firmware/blob/4d087223b43653d2557e59f4afbc356201e9d2b9/tmk_core/protocol/nrf/sdk15/apidef.h#L379-L398)),
+looks like an attempt to weasel out of the Nordic/QMK licensing issues (are there any?),
 so the BMPAPI-based QMK branch could be eventially merged into the QMK upstream.
 Zvekr said [it's totally one way to do it](https://discord.com/channels/440868230475677696/473506116718952450/689251337149481071).
 
