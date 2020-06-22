@@ -7,7 +7,7 @@ The nRF5x-compatible QMK fork is maintaned by [sekigon-gonnoc](https://github.co
 
 Example keyboards moved to my [QMK wiki](https://github.com/joric/qmk/wiki) (e.g. https://github.com/joric/qmk/wiki/jorne_ble).
 
-* Try alternative firmware by [jpconstantineau](https://www.reddit.com/user/jpconstantineau), it's much simpler than QMK: [[Bluemicro]] (recommended!)
+* Also try alternative firmware by [jpconstantineau](https://www.reddit.com/user/jpconstantineau), it's much simpler than QMK: [[Bluemicro]] (recommended!)
 * My take on open-sourcing the BLE-Micro-Pro "Default Firmware" bootloader: [[BMPAPI]]
 
 ## Bootloader
