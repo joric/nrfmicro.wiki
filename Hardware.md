@@ -1,4 +1,4 @@
-The latest tested version is 1.1. Schematic and gerbers are available in the [releases](https://github.com/joric/nrfmicro/releases) section. Read about alternative hardware in the [[Alternatives]] article.
+The latest tested version is 1.1. Schematic and gerbers are available in the [releases](https://github.com/joric/nrfmicro/releases) section. Alternative hardware in the [[Alternatives]] article.
 
 ## PCB
 
