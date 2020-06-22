@@ -196,6 +196,8 @@ bmp_api_t API_TABLE = {
 };
 ```
 
+You can export the bmp_api_t structure at 0xFDE00 with the define in the linker ld file, no issues here. All pointers to functions should be filled somehow, either in compile time or dynamically. Mind that there's no init call in the QMK. it just starts from `BMPAPI->api_version` and then `BMPAPI->bootloader_jump()` and then right away it's `BMPAPI->logger.init()` as the next call. It's either linker can set them properly at the compile time or some kind of the init call (similar to dllmain function) should fill up the structures. I'm not sure if I could do everyhthing in compile time using a linker definition file or I still would need an init call.
+
 ### Linker scripts
 
 GCC linker description file can force symbol to be at specific address, see:
@@ -206,10 +208,6 @@ GCC linker description file can force symbol to be at specific address, see:
 * [Placing jump tables in ROM](http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.100748_0607_00_en/vqw1475079323835.html)
 
 The best read about this is probably https://github.com/adafruit/Adafruit_nRF52_Bootloader it has a lot of stuff aligned at specific addresses.
-
-I can export the bmp_api_t structure at 0xFDE00 with the define in the linker ld file, no issues here. but it uses pointers to functions. in the bmp_api_app_t etc it's all pointers they all should be filled somehow. There's no init call or something. it just starts from `BMPAPI->api_version` and then `BMPAPI->bootloader_jump()` and then right away it's `BMPAPI->logger.init()` as the next call.
-
-It's either linker can set them properly at the compile time or some kind of the init call (similar to dllmain function) should fill up the structures. I'm not sure if I could do everyhthing in compile time using a linker definition file or I still would need an init call.
 
 #### How to align a specific function
 
