@@ -118,7 +118,7 @@ SECTIONS
 }
 ```
 
-if ORIGIN = 0x26000, you should make LENGTH = 0xD8000. or something like that, tried that too, but API calls still won't work. It works if i do that in the main(): `BMPAPI->bootloader_jump = bootloader_jump; BMPAPI->bootloader_jump();` but crashes otherwise. It doesn't look like a proper way because BMPAPI has to be pointing at flash region, which is not writable (upd. it all was bootloader issues).
+if ORIGIN = 0x26000, you should make LENGTH = 0xD8000. or something like that, tried that too, but API calls still won't work. It works if i do that in the main(): `BMPAPI->bootloader_jump = bootloader_jump; BMPAPI->bootloader_jump();` but crashes otherwise. It doesn't look like a proper way because BMPAPI has to be pointing at flash region, which is not writable (upd. it all was bootloader issues). I don't think `-b 0xFDE00` for the uf2conv.py really changes anything, it should properly map as is.
 
 ### Exporting BMPAPI
 
@@ -197,10 +197,6 @@ bmp_api_t API_TABLE = {
     // ...
 };
 ```
-
-FLASH region builds just fine so but API doesn't get called for some reason.
-
-I don't think `-b 0xFDE00` for the uf2conv.py really changes anything, it should properly map as is.
 
 ### Linker scripts
 
