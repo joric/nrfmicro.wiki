@@ -26,9 +26,9 @@ As of May 2020 I have no idea if he is going to opensource this closed source bl
 
 ## Repository
 
-There is a standalone blob version. Should be located at 0xFDE00 (at least expose a BMPAPI structure at address 0xFDE00). Doesn't really seem too troubling to debug, could be even faster than rebuilding and reuploading the entire QMK because there are less files.
-
 * https://github.com/joric/bmpapi (standalone blob, nothing works for now)
+
+Should be located at 0xFDE00 (at least expose a BMPAPI structure at address 0xFDE00). Doesn't really seem too troubling to debug, could be even faster than rebuilding and reuploading the entire QMK because there are less files.
 
 ### Usage
 
