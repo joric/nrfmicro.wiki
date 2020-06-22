@@ -2,9 +2,9 @@ This article is about Bluemicro firmware. Read about Bluemicro hardware in the [
 
 ## Repository
 
-* https://github.com/jpconstantineau/BlueMicro_BLE (use git checkout OLED for OLED branch)
+This is Adafruit nRF52 Arduino package-based firmware. You can build it either with build script or with Arduino IDE.
 
-Adafruit nRF52 package-based firmware. You can build it either with build script or with Arduino IDE.
+* https://github.com/jpconstantineau/BlueMicro_BLE (use git checkout OLED for OLED branch)
 
 There are usually three configurations in the keyboard folders: "master", "left" and "right".
 
