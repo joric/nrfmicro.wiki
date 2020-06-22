@@ -34,7 +34,7 @@ Firmware should be located at 0xFDE00 (at least expose a BMPAPI structure at add
 
 **Upd2.** I've just recently read about updating bootloader from uf2 files. it's possible with modifying fuses from the userspace and proper bootstrapping but it would need SWD to reanimate it if not done properly. I guess sekigon really did it. he did went all the way through. which is amazing.
 
-I need brainstorming. if anyone could make some progress please tell me at https://discord.gg/CHd6hUy #qmk.
+If anyone could make some progress please tell me at https://discord.gg/CHd6hUy #qmk.
 
 ### Building BMPAPI
 
