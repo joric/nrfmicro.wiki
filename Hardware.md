@@ -47,10 +47,6 @@ Q2   |C88051|1|SOT-23-3 | AO3406 | N-MOSFET   |[$0.95 / 50](https://www.aliexpre
 * The 32.768 kHz external crystal is optional (QMK firmware does not use it)
 * MicroUSB is an option to replace USB-C (you can solder either of those)
 
-1.3 revision:
-
-![](https://i.imgur.com/Pvq5TO2.jpg)
-
 ### Batteries
 
 I'm using 301230 Li-Po batteries, they sit flush and fit snugly between two 3.5 mm Pro Micro headers ([picture](https://i.imgur.com/ZJabnat.jpg)). Battery uses B+ (or RAW) and GND pins (check for 4.2V charging voltage after assembly). 
@@ -93,6 +89,10 @@ The soldering scheme for 1.1 is the same as for 1.0. Previous versions moved to 
 * Put some tape over MicroUSB pads before soldering the USB-C connector. It works fine without that (there's a small gap) but it's better to make sure that they are insulated.
 
 * Version 1.0 needs bridging 0.26 to analog pin (0.04/AIN2) to read the actual battery voltage (version 1.1 already has this bridge).
+
+Version 1.3 is a little bit different (single sided).
+
+![](https://i.imgur.com/Pvq5TO2.jpg)
 
 ### Solder Jumpers
 
