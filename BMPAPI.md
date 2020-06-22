@@ -30,7 +30,7 @@ As of May 2020 I have no idea if he is going to opensource this closed source bl
 
 Firmware should be located at 0xFDE00 (at least expose a BMPAPI structure at address 0xFDE00). Doesn't really seem too troubling to debug, could be even faster than rebuilding and reuploading the entire QMK.
 
-**Upd1.** finally got calls working at much higher address (0x30000 instead of 0xfde00). Looks like Adafruit is refusing to rewrite higher address which is of course reserved for bootloader itself. I guess I would need to develop a proper bootloader, not just a binary blob. Or change the API address from default 0xfde00 to a lower one (e.g. 0x30000) in the QMK firmware. Either that or would have to stop using Adafruit bootloader which is kind of a major nuisance.
+**Upd1.** finally got calls working at much higher address (0x30000 instead of 0xFDE00). Looks like Adafruit is refusing to rewrite higher address which is of course reserved for bootloader itself. I guess I would need to develop a proper bootloader, not just a binary blob. Or change the API address to a lower one in the QMK firmware. Either that or would have to stop using Adafruit bootloader which is kind of a major nuisance.
 
 **Upd2.** I've just recently read about updating bootloader from uf2 files. it's possible with modifying fuses from the userspace and proper bootstrapping but it would need SWD to reanimate it if not done properly. I guess sekigon really did it. he did went all the way through. which is amazing.
 
