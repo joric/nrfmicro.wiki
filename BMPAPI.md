@@ -213,7 +213,7 @@ SECTIONS
 
 if ORIGIN = 0x26000, you should make LENGTH = 0xD8000. or something like that so it could compile without RAM overflow.
 
-### Linker scripts
+### How to align a specific function
 
 GCC linker description file can force symbol to be at specific address, see:
 
@@ -223,8 +223,6 @@ GCC linker description file can force symbol to be at specific address, see:
 * [Placing jump tables in ROM](http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.100748_0607_00_en/vqw1475079323835.html)
 
 The best read about this is probably https://github.com/adafruit/Adafruit_nRF52_Bootloader it has a lot of stuff aligned at specific addresses.
-
-#### How to align a specific function
 
 C file:
 ```cpp
