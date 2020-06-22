@@ -89,8 +89,17 @@ It does just a few very basic things (will be eventually deleted and merged into
 ## Exporting BMPAPI
 
 There are several ways to construct an api table. I couldn't make any of them work yet.
+Really not sure if I should use -b 0xFDE00 for the uf2conv.py. FLASH region builds as so but API doesn't get called for some reason.
 
-First, add this to the linker script:
+```js
+MEMORY
+{
+  FLASH (rx) : ORIGIN = 0xFDE00-0x1000, LENGTH = 0x5000
+  RAM (rwx) :  ORIGIN = 0x20018000, LENGTH = 0x28000
+}
+```
+
+Add this to the linker script:
 
 ```js
 SECTIONS
@@ -102,7 +111,7 @@ SECTIONS
 }
 ```
 
-And then prepare the content in C like this:
+Then prepare the content in C like this:
 
 ```cpp
 void bootloader_jump(void) { }
