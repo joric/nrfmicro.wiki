@@ -33,6 +33,21 @@ Firmware should be located at 0xFDE00 (at least expose a BMPAPI structure at add
 
 **Upd 2.** I've just recently read about updating bootloader from uf2 files. it's possible with modifying fuses from the userspace and proper bootstrapping but it would need SWD to reanimate it if not done properly. I guess he really did it, he did go all the way through, which is amazing.
 
+### GPIO Access
+
+BMPAPI uses its own set of pins (PIN1 ... PIN21) there's no access to arbirary nRF5x pins. See bmp_api_gpio_t structure:
+
+```cpp
+typedef struct {
+    bmp_error_t (*set_mode)(uint8_t pin_num, bmp_api_gpio_mode_t const* const);
+    uint32_t (*read_pin)(uint8_t pin_num);
+    bmp_error_t (*set_pin)(uint8_t pin_num);
+    bmp_error_t (*clear_pin)(uint8_t pin_num);
+} bmp_api_gpio_t;
+```
+
+That means stock BMPAPI couldn't run on boards other than BLE Micro Pro (pin mapping is almost always different on different boards, there are hardware limitations). This is the main reason for reimplementing this closed source blob (aside from adding new features and fixing bugs). Patching this blob inplace seems a much harder task than rewriting it from scratch (pin references are pretty much scattered across the address space). Also I haven't managed to run this binary blob on the nRFMicro just yet, it just hangs (probably Adafruit bootloader issues, but it won't work as intended anyway).
+
 ### Building BMPAPI
 
 ```sh
@@ -244,20 +259,6 @@ SECTIONS
 
 Clean and build the project again to use the updated linker script, open the .map file to verify that the Delay() function is indeed located at 0x20000.
 
-### GPIO Access
-
-BMPAPI uses its own set of pins (PIN1 ... PIN21) there's no access to arbirary nRF5x pins. See bmp_api_gpio_t structure:
-
-```cpp
-typedef struct {
-    bmp_error_t (*set_mode)(uint8_t pin_num, bmp_api_gpio_mode_t const* const);
-    uint32_t (*read_pin)(uint8_t pin_num);
-    bmp_error_t (*set_pin)(uint8_t pin_num);
-    bmp_error_t (*clear_pin)(uint8_t pin_num);
-} bmp_api_gpio_t;
-```
-
-That means stock BMPAPI couldn't run on boards other than BLE Micro Pro (pin mapping is almost always different on different boards, there are hardware limitations). This is the main reason for reimplementing this closed source blob (aside from adding new features and fixing bugs). Patching this blob inplace seems a much harder task than rewriting it from scratch (pin references are pretty much scattered across the address space). Also I haven't managed to run this binary blob on the nRFMicro just yet, it just hangs (probably Adafruit bootloader issues, but it won't work as intended anyway).
 
 ## QMK as a library
 
