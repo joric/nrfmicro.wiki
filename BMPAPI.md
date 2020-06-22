@@ -84,16 +84,16 @@ To flash the uf2 files double press reset within 500ms interval and drag the uf2
 
 There's also another experimental repository (obsolete):
 
-* https://github.com/joric/qmk_bmpapi (QMK-based experimental version)
+* https://github.com/joric/qmk/tree/qmk_bmpapi (QMK-based experimental version)
 
 This firmware is based on the [dev/ble_micro_pro](https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro)
 branch and my version of the BLE-Micro-Pro "Default Firmware" binary blob (BMPAPI) ported from [nrf52 branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52), but instead of using a separate
 binary blob I'm building everything as a single uf2 file, it's a little bit easier to test and debug on initial stages. What it currently does:
 
-* adds [bmpapi](https://github.com/joric/qmk_bmpapi/tree/master/tmk_core/protocol/nrf/bmpapi) folder with all the Nordic SDK-dependent code
-* modifies [nrf.mk](https://github.com/joric/qmk_bmpapi/blob/master/tmk_core/nrf.mk) to add Nordic SDK files to the compilation
-* modifies [apidef.h](https://github.com/joric/qmk_bmpapi/blob/master/tmk_core/protocol/nrf/sdk15/apidef.h) so `BMPAPI` is an extern symbol and not `0xFDE00`
-* modifies [bmp.c](https://github.com/joric/qmk_bmpapi/blob/master/tmk_core/protocol/nrf/bmp.c) to add `bmpapi_init()` call, filling the `BMPAPI` structure
+* adds [bmpapi](https://github.com/joric/qmk/tree/qmk_bmpapi/tmk_core/protocol/nrf/bmpapi) folder with all the Nordic SDK-dependent code
+* modifies [nrf.mk](https://github.com/joric/qmk/blob/qmk_bmpapi/tmk_core/nrf.mk) to add Nordic SDK files to the compilation
+* modifies [apidef.h](https://github.com/joric/qmk/blob/qmk_bmpapi/tmk_core/protocol/nrf/sdk15/apidef.h) so `BMPAPI` is an extern symbol and not `0xFDE00`
+* modifies [bmp.c](https://github.com/joric/qmk/blob/qmk_bmpapi/master/tmk_core/protocol/nrf/bmp.c) to add `bmpapi_init()` call, filling the `BMPAPI` structure
 
 It does just a few very basic things (will be eventually deleted and merged into bmpapi repository):
 
