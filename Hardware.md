@@ -1,10 +1,8 @@
-The latest tested version is 1.1. Schematic and gerbers are available in the [releases](https://github.com/joric/nrfmicro/releases) section.
-
-Alternative hardware in the [[Alternatives]] article.
+The latest tested version is 1.1. Read about alternative hardware is in the [[Alternatives]] article.
 
 ## PCB
 
-PCB gerbers for version 1.1 are now published on PCBS.io. I tried OSHPark's "After Dark" option (clear mask, black substrate) but the black mask on PCBS.io seems more practical. Download or order here:
+Schematic and gerbers are available in the [releases](https://github.com/joric/nrfmicro/releases) section. PCB gerbers for version 1.1 are now published on PCBS.io. I tried OSHPark's "After Dark" option (clear mask, black substrate) but the black mask on PCBS.io seems more practical. Download or order here:
 
 * https://pcbs.io/share/46enW ($3.77 for 4 pcs, including shipping from Miami FL, preferred)
 * https://oshpark.com/shared_projects/4ov7EnoB (better quality, $4.70 for 3 pcs with shipping)
