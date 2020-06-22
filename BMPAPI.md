@@ -62,7 +62,7 @@ SECTIONS
 }
 ```
 
-if ORIGIN = 0x26000, you should make LENGTH = 0xD8000. or something like that.
+if ORIGIN = 0x26000, you should make LENGTH = 0xD8000. or something like that, tried that too, but API still won't work.
 
 ### Building BMPAPI
 
