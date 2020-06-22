@@ -67,7 +67,7 @@ To flash the uf2 files double press reset within 500ms interval and drag the uf2
 
 ### Other versions
 
-There's also another experimental repository:
+There's also another experimental repository (obsolete):
 
 * https://github.com/joric/qmk_bmpapi (QMK-based experimental version)
 
