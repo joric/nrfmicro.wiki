@@ -179,9 +179,9 @@ bmp_api_t API_TABLE = {
 
 You can export the bmp_api_t structure at 0xFDE00 with the define in the linker ld file, no issues here. All pointers to functions should be filled somehow, either in compile time or dynamically. Mind that there's no init call in the QMK. it just starts from `BMPAPI->api_version` and then `BMPAPI->bootloader_jump()` and then right away it's `BMPAPI->logger.init()` as the next call. It's either linker can set them properly at the compile time or some kind of the init call (similar to dllmain function) should fill up the structures. I'm not sure if everything could be settled up in compile time or I still would need an init call.
 
-## How it works
+You can examine the original bootloader dump:
 
-`od -Ax -tx1 ble_micro_pro_bootloader_0_5_1.uf2 | less` shows bootloader dump
+`od -Ax -tx1 ble_micro_pro_bootloader_0_5_1.uf2 | less` 
 
 * bootloader starts at  0xE0000 (00 00 0e 00)
 * api table starts from 00 de 0e 00 
