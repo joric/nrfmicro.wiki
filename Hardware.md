@@ -80,6 +80,10 @@ The soldering scheme for 1.1 is the same as for 1.0. Previous versions moved to 
 
 ![](https://i.imgur.com/yiNclo1.jpg)
 
+Version 1.3 is a little bit different (single sided).
+
+![](https://i.imgur.com/Pvq5TO2.jpg)
+
 * The 4.7K resistor sets Li-Po charging current (1000/Rprog, so 1000/4.7 ~= 212 mA). Replaced with 10K for 100 mAh batteries (mA value should not exceed mAh value). You can use 5.1K for large batteries (1000/5.1K ~= 196 mA).
 
 * E73 modules are a little bit too [large](https://i.imgur.com/0ePD3N0.jpg) to fit between two hotswap headers when the board is flipped, so you might want to file the sides a little bit (~0.1mm) before soldering.
@@ -89,10 +93,6 @@ The soldering scheme for 1.1 is the same as for 1.0. Previous versions moved to 
 * Put some tape over MicroUSB pads before soldering the USB-C connector. It works fine without that (there's a small gap) but it's better to make sure that they are insulated.
 
 * Version 1.0 needs bridging 0.26 to analog pin (0.04/AIN2) to read the actual battery voltage (version 1.1 already has this bridge).
-
-Version 1.3 is a little bit different (single sided).
-
-![](https://i.imgur.com/Pvq5TO2.jpg)
 
 ### Solder Jumpers
 
