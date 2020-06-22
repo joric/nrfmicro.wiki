@@ -163,8 +163,6 @@ bmp_api_t API_TABLE = {
 };
 ```
 
-## Misc
-
 GCC linker description file can force symbol to be at specific address, see:
 
 * [gcc linker description file force symbol to be at specific address](https://stackoverflow.com/questions/22457446/gcc-linker-description-file-force-symbol-to-be-at-specific-address)
