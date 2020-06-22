@@ -38,14 +38,14 @@ Should be located at 0xFDE00 (at least expose a BMPAPI structure at address 0xFD
 
 #### Building BMPAPI
 
-The compiler root path needs to be changed in /components/toolchain/gcc/Makefile.posix, the line: `GNU_INSTALL_ROOT := /usr/local/gcc-arm-none-eabi-4_9-2015q1` replaced with: `GNU_INSTALL_ROOT := /usr/bin/`
-
 ```bash
 git clone https://github.com/joric/bmpapi && cd bmpapi
 cd minimal
 export NRFSDK15_ROOT=/mnt/c/SDK/nRF5_SDK_15.0.0_a53641a && make
 python uf2conv.py ./build/bmpapi.hex -c -f 0xADA52840
 ```
+
+The SDK have to be changed in /components/toolchain/gcc/Makefile.posix, the line: `GNU_INSTALL_ROOT := /usr/local/gcc-arm-none-eabi-4_9-2015q1` replaced with: `GNU_INSTALL_ROOT := /usr/bin/`.
 
 #### Building QMK
 
