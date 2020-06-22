@@ -1,8 +1,8 @@
 This article is about Bluemicro firmware. Read about Bluemicro hardware in the [[Alternatives]] article.
 
-Clone repository from here (OLED branch has OLED support, use git checkout OLED):
+## Repository
 
-* https://github.com/jpconstantineau/BlueMicro_BLE
+* https://github.com/jpconstantineau/BlueMicro_BLE (OLED branch has OLED support, use git checkout OLED)
 
 It uses Arduino IDE packages. There are usually three configurations in the keyboard folders: "master", "left" and "right".
 
