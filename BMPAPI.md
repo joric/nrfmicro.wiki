@@ -89,7 +89,9 @@ It does just a few very basic things (will be eventually deleted and merged into
 ## Exporting BMPAPI
 
 There are several ways to construct an api table. I couldn't make any of them work yet.
-Really not sure if I should use -b 0xFDE00 for the uf2conv.py. FLASH region builds as so but API doesn't get called for some reason. If you manage to make it work (you don't really need QMK for that, calls can be done from main), tell me how at https://discord.gg/CHd6hUy #qmk.
+Really not sure if I should use -b 0xFDE00 for the uf2conv.py. FLASH region builds as so but API doesn't get called for some reason.
+
+I need brainstorming. if anyone could make BMPAPI->bootloader_jump(); properly called (make the LED blink) please tell me how at https://discord.gg/CHd6hUy #qmk.
 
 ```js
 MEMORY
