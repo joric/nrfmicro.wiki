@@ -30,6 +30,8 @@ As of May 2020 I have no idea if he is going to opensource this closed source bl
 
 Firmware should be located at 0xFDE00 (at least expose a BMPAPI structure at address 0xFDE00). Doesn't really seem too troubling to debug, could be even faster than rebuilding and reuploading the entire QMK.
 
+### How it works
+
 `od -Ax -tx1 ble_micro_pro_bootloader_0_5_1.uf2 | less` shows bootloader dump
 
 * bootloader starts at  0xE0000 (00 00 0e 00)
@@ -38,13 +40,11 @@ Firmware should be located at 0xFDE00 (at least expose a BMPAPI structure at add
 
 Address 0x10001014 is called NRFFW[0] and it is where MBR looks to know the location of the main application. It this case bootloader is the main application. and qmk is sort of child application launched from bootloader.
 
-### Usage
+#### Building BMPAPI
 
 * Burn the Adafruit bootloader (skip this step if you already have a bootloader)
 * Flash the bmpapi.uf2 (still not sure if needs to be a single uf2 merged with QMK)
 * Flash ble_micro_pro_default.uf2 (built from the ble_micro_pro QMK branch)
-
-#### Building BMPAPI
 
 ```sh
 git clone https://github.com/joric/bmpapi && cd bmpapi
