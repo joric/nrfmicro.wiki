@@ -118,7 +118,7 @@ SECTIONS
 }
 ```
 
-if ORIGIN = 0x26000, you should make LENGTH = 0xD8000. or something like that, tried that too, but API calls still won't work. It works if i do that in the main(): `BMPAPI->bootloader_jump = bootloader_jump; BMPAPI->bootloader_jump();` but crashes otherwise. It doesn't look like a proper way because BMPAPI has to be pointing at flash region, which is not writable.
+if ORIGIN = 0x26000, you should make LENGTH = 0xD8000. or something like that, tried that too, but API calls still won't work. It works if i do that in the main(): `BMPAPI->bootloader_jump = bootloader_jump; BMPAPI->bootloader_jump();` but crashes otherwise. It doesn't look like a proper way because BMPAPI has to be pointing at flash region, which is not writable (upd. it all was bootloader issues).
 
 ### Exporting BMPAPI
 
