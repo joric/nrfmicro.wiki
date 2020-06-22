@@ -62,7 +62,7 @@ python uf2conv.py .build/ble_micro_pro_default.hex -c -f 0xADA52840 -o ble_micro
 
 * Burn the Adafruit bootloader (skip this step if you already have a bootloader)
 * Flash BMPAPI as bmpapi.uf2 (still not sure if needs to be a single uf2 merged with QMK)
-* Flash QMK as ble_micro_pro_default.uf2 (you can skip this step for now, because nothing works)
+* Flash QMK as ble_micro_pro_default.uf2 (you can skip this step, because it doesn't work yet)
 
 To flash the uf2 files double press reset within 500ms interval and drag the uf2 file to the USB drive.
 
