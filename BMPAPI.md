@@ -93,15 +93,7 @@ Really not sure if I should use -b 0xFDE00 for the uf2conv.py. FLASH region buil
 
 I need brainstorming. if anyone could make BMPAPI->bootloader_jump(); properly called (make the LED blink) please tell me how at https://discord.gg/CHd6hUy #qmk.
 
-```js
-MEMORY
-{
-  FLASH (rx) : ORIGIN = 0xFDE00-0x1000, LENGTH = 0x5000
-  RAM (rwx) :  ORIGIN = 0x20018000, LENGTH = 0x28000
-}
-```
-
-Add this to the linker script:
+First, add this to the linker script:
 
 ```js
 SECTIONS
@@ -174,6 +166,18 @@ bmp_api_t API_TABLE = {
     // ...
 };
 ```
+
+Memory region can be built as so (really not sure it's a proper configuration):
+
+```js
+MEMORY
+{
+  FLASH (rx) : ORIGIN = 0xFDE00-0x1000, LENGTH = 0x5000
+  RAM (rwx) :  ORIGIN = 0x20018000, LENGTH = 0x28000
+}
+```
+
+## Placing functions at specific adresses
 
 GCC linker description file can force symbol to be at specific address, see:
 
