@@ -33,8 +33,19 @@ There is a standalone blob version. Should be located at 0xFDE00 (at least expos
 ### Usage
 
 * Burn the Adafruit bootloader (skip this step if you already have a bootloader)
-* Flash ble_micro_pro_default.uf2 (built from the ble_micro_pro QMK branch)
 * Flash the bmpapi.uf2 (still not sure if needs to be a single uf2 merged with QMK)
+* Flash ble_micro_pro_default.uf2 (built from the ble_micro_pro QMK branch)
+
+#### Building bmpapi.uf2
+
+A cofiguration file that came with the SDK needs to be changed. Assuming you installed gcc-arm with apt, the compiler root path needs to be changed in /components/toolchain/gcc/Makefile.posix, the line: `GNU_INSTALL_ROOT := /usr/local/gcc-arm-none-eabi-4_9-2015q1` replaced with: `GNU_INSTALL_ROOT := /usr/bin/`
+
+```bash
+git clone https://github.com/joric/bmpapi && cd bmpapi
+cd minimal
+export NRFSDK15_ROOT=/mnt/c/SDK/nRF5_SDK_15.0.0_a53641a && make
+python uf2conv.py ./build/bmpapi.hex -c -f 0xADA52840
+```
 
 #### Building ble_micro_pro_default.uf2
 
@@ -46,17 +57,6 @@ git checkout dev/ble_micro_pro
 make git-submodule
 make ble_micro_pro:default
 python uf2conv.py ./build/ble_micro_pro_default.hex -c -f 0xADA52840
-```
-
-#### Building bmpapi.uf2
-
-A cofiguration file that came with the SDK needs to be changed. Assuming you installed gcc-arm with apt, the compiler root path needs to be changed in /components/toolchain/gcc/Makefile.posix, the line: `GNU_INSTALL_ROOT := /usr/local/gcc-arm-none-eabi-4_9-2015q1` replaced with: `GNU_INSTALL_ROOT := /usr/bin/`
-
-```bash
-git clone https://github.com/joric/bmpapi && cd bmpapi
-cd minimal
-export NRFSDK15_ROOT=/mnt/c/SDK/nRF5_SDK_15.0.0_a53641a && make
-python uf2conv.py ./build/bmpapi.hex -c -f 0xADA52840
 ```
 
 To flash the uf2 file double press reset within 500ms interval and drag the uf2 file to the USB drive.
