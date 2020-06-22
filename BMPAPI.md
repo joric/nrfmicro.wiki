@@ -38,7 +38,7 @@ Should be located at 0xFDE00 (at least expose a BMPAPI structure at address 0xFD
 
 #### Building BMPAPI
 
-A cofiguration file that came with the SDK needs to be changed. Assuming you installed gcc-arm with apt, the compiler root path needs to be changed in /components/toolchain/gcc/Makefile.posix, the line: `GNU_INSTALL_ROOT := /usr/local/gcc-arm-none-eabi-4_9-2015q1` replaced with: `GNU_INSTALL_ROOT := /usr/bin/`
+The compiler root path needs to be changed in /components/toolchain/gcc/Makefile.posix, the line: `GNU_INSTALL_ROOT := /usr/local/gcc-arm-none-eabi-4_9-2015q1` replaced with: `GNU_INSTALL_ROOT := /usr/bin/`
 
 ```bash
 git clone https://github.com/joric/bmpapi && cd bmpapi
