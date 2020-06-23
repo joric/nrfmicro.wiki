@@ -1,6 +1,6 @@
 BMPAPI stands for BLE-Micro-Pro API. My open source version doesn't work yet, see [[Software]] for working stuff.
 
-**Contents**
+**[Contents](http://ecotrust-canada.github.io/markdown-toc)**
 
 - [Disclaimer](#disclaimer)
 - [BMPAPI](#bmpapi)
@@ -14,8 +14,6 @@ BMPAPI stands for BLE-Micro-Pro API. My open source version doesn't work yet, se
   * [How to align a specific function](#how-to-align-a-specific-function)
   * [QMK as a library](#qmk-as-a-library)
 - [References](#references)
-
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 ## Disclaimer
 
