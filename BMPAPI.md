@@ -10,8 +10,8 @@ so the BMPAPI-based QMK branch could be eventially merged into the QMK upstream.
 Zvekr said [it's totally one way to do it](https://discord.com/channels/440868230475677696/473506116718952450/689251337149481071).
 
 The binary blob is distributed as UF2 and it's called "[BLE Micro Pro Bootloader](https://github.com/sekigon-gonnoc/BLE-Micro-Pro/releases)".
-Unfortunately it was closed source last time I checked and it's almost impossible to proxy
-because it works with a fixed set of [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro) pins, so you'd need to reimplement it from scratch.
+Unfortunately it was closed source last time I checked and it's impossible to proxy
+because it works with a fixed set of [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro) pins, so you'd need to rewrite it from scratch.
 If you want it opensourced, bug @_gonnok here: https://discord.gg/MqufYtS.
 
 As of May 2020 I have no idea if he is going to opensource this closed source blob. I can't even tell if he has slightest intention to do so or not. Closed source aside, the main issue is the duplication of so much stuff so it ends up with its own matrix/encoder/etc implementation rather than implementing the current GPIO interface, and [it won't get merged in its current form](https://discord.com/channels/440868230475677696/473506116718952450/689250971653636111).
