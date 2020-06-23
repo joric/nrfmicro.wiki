@@ -229,7 +229,7 @@ if ORIGIN = 0x26000, you should make LENGTH = 0xD8000. or something like that so
 
 Default memory placement for nRF52840-QIAA (see [Nordic infocenter](https://infocenter.nordicsemi.com/index.jsp?topic=%2Fcom.nordic.infocenter.sdk5.v15.2.0%2Flib_bootloader.html)):
 
-Usage|Start|End|Size|Size (Kb)
+Usage|Start|End|Size|Size (kB)
 ---|--:|--:|--:|--:
 Master Boot Record (MBR)|0x0|0x1000|0x1000|4 kB
 SoftDevice (S140 v6.1.x)|0x1000|0x26000|0x25000|148 kB
