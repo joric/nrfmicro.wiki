@@ -15,6 +15,8 @@ BMPAPI stands for BLE-Micro-Pro API. My open source version doesn't work yet, se
   * [QMK as a library](#qmk-as-a-library)
 - [References](#references)
 
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 ## Disclaimer
 
 There's a QMK [dev/ble_micro_pro branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro) (based on the abandoned [nrf52 branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52))
