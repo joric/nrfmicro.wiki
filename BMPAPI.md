@@ -1,5 +1,18 @@
 BMPAPI stands for BLE-Micro-Pro API. My open source version doesn't work yet, see [[Software]] for working stuff.
 
+- [Disclaimer](#disclaimer)
+- [BMPAPI](#bmpapi)
+  * [GPIO Access](#gpio-access)
+  * [Building BMPAPI](#building-bmpapi)
+  * [Building QMK](#building-qmk)
+  * [Uploading](#uploading)
+  * [Older versions](#older-versions)
+  * [Exporting BMPAPI](#exporting-bmpapi)
+- [Misc](#misc)
+  * [How to align a specific function](#how-to-align-a-specific-function)
+  * [QMK as a library](#qmk-as-a-library)
+- [References](#references)
+
 ## Disclaimer
 
 There's a QMK [dev/ble_micro_pro branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro) (based on the abandoned [nrf52 branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52))
