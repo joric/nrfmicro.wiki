@@ -1,4 +1,4 @@
-This article is about nRFMicro-compatible Bluemicro firmware. Read about Bluemicro hardware in the [[Alternatives]] article.
+This article is about (nRFMicro-compatible) Bluemicro firmware. Read about Bluemicro hardware in the [[Alternatives]] article.
 
 ## Repository
 
