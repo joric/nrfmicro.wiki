@@ -227,6 +227,8 @@ if ORIGIN = 0x26000, you should make LENGTH = 0xD8000. or something like that so
 
 ## Memory placement
 
+Default memory placement (see [Nordic infocenter](https://infocenter.nordicsemi.com/index.jsp?topic=%2Fcom.nordic.infocenter.sdk5.v15.2.0%2Flib_bootloader.html)):
+
 Usage|Start|End|Size|Kb
 ---|--:|--:|--:|--:
 Master Boot Record (MBR)|0x0|0x1000|0x1000|4 kB
