@@ -210,6 +210,7 @@ SECTIONS
 
 if ORIGIN = 0x26000, you should make LENGTH = 0xD8000. or something like that so it could compile without RAM overflow.
 
+## Misc
 ### How to align a specific function
 
 GCC linker description file can force symbol to be at specific address, see:
@@ -254,8 +255,7 @@ SECTIONS
 
 Clean and build the project again to use the updated linker script, open the .map file to verify that the Delay() function is indeed located at 0x20000.
 
-
-## QMK as a library
+### QMK as a library
 
 All that could be much easier if instead of trying to be an OS, QMK could be a standalone library that reads layouts, parses keyboard matrix and outputs keycodes. There's a setup that tries to use QMK as a library (QMK hardware platform is still the same), but I don't really know its current state, from the look of it it's kind of stalled and wasn't updated for 2 years.
 
