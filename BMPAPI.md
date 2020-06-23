@@ -254,7 +254,7 @@ Launcher kind of works as:
 
 But it still crashes in the very middle (I still can see a subtle LED flash).
 
-Picture for clarity (taken from Nordic):
+**Picture for clarity (taken from Nordic)**
 
 ![](https://infocenter.nordicsemi.com/topic/com.nordic.infocenter.sdk5.v15.2.0/bootloader_memory_nrf52.svg)
 
