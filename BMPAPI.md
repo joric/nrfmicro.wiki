@@ -1,7 +1,5 @@
 BMPAPI stands for BLE-Micro-Pro API. My open source version doesn't work yet, see [[Software]] for working stuff.
 
-[[_TOC_]]
-
 **Contents** (by [markdown-toc](https://ecotrust-canada.github.io/markdown-toc/))
 
 - [Disclaimer](#disclaimer)
