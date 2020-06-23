@@ -10,6 +10,7 @@ BMPAPI stands for BLE-Micro-Pro API. My open source version doesn't work yet, se
   * [Uploading](#uploading)
   * [Older versions](#older-versions)
   * [Exporting BMPAPI](#exporting-bmpapi)
+  * [Memory placement](#memory-placement)
 - [Misc](#misc)
   * [How to align a specific function](#how-to-align-a-specific-function)
   * [QMK as a library](#qmk-as-a-library)
@@ -223,6 +224,40 @@ SECTIONS
 ```
 
 if ORIGIN = 0x26000, you should make LENGTH = 0xD8000. or something like that so it could compile without RAM overflow.
+
+## Memory placement
+
+## Memory placement
+
+Usage|Start|End|Size|Kb
+---|--:|--:|--:|--:
+Master Boot Record (MBR)|0x0|0x1000|0x1000|4 kB
+SoftDevice (S140 v6.1.x)|0x1000|0x26000|0x25000|148 kB
+Application area (incl. free space)|0x26000|0xF8000|0xD2000|840 kB
+Bootloader|0xF8000|0xFE000|0x6000|24 kB
+MBR parameter storage|0xFE000|0xFF000|0x1000|4 kB
+Bootloader settings|0xFF000|0x100000|0x1000|4 kB
+
+* Original BMPAPI: 0xFDE00
+* Default App: 0x26000 ... 0xF8000 (length 0xD2000)
+* Default Ble Micro Pro: 0x26000 ... 0xE0000 (length 0xba000)
+* Default Adafruit Bootloader: 0xF4000 ... 0xFD800
+
+### Launcher
+
+Added launcher folder (https://github.com/joric/bmpapi/tree/master/launcher) to test API.
+
+BMPAPI only works starting from 0xA0000 for some reason.
+
+Launcher kind of works as:
+```
+  FLASH (rx) : ORIGIN = 0x26000, LENGTH = 0x4000
+```
+
+But it still crashes in the very middle (I still can see a subtle LED flash).
+
+![](https://infocenter.nordicsemi.com/topic/com.nordic.infocenter.sdk5.v15.2.0/bootloader_memory_nrf52.svg)
+
 
 ## Misc
 ### How to align a specific function
