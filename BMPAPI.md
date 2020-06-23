@@ -71,7 +71,7 @@ export NRFSDK15_ROOT=/mnt/c/SDK/nRF5_SDK_15.0.0_a53641a && make
 python uf2conv.py _build/nrf52840_xxaa.hex -c -f 0xADA52840 -o bmpapi.uf2
 ```
 
-There's also a test app in the launcher folder (build the same way, flash the same way, after bmpapi.uf2).
+There's also a test app in the launcher folder (build the same way, flash the same way after bmpapi.uf2).
 
 ### Building QMK
 
