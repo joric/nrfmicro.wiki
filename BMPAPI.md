@@ -47,6 +47,8 @@ Firmware should be located at 0xFDE00 (at least expose a BMPAPI structure at add
 
 Possible solution could be adding BMPAPI to the [Adafruit nRF52 Bootloader](https://github.com/adafruit/Adafruit_nRF52_Bootloader) and rebuilding the bootloader. This is most plausible thing for now but it would need using a lot of SWD flashing at least on initial stages.
 
+The way I'm trying to make it work for now is just using two userspace apps, one with the BMPAPI functions and a small launcher app that flashes on top of the BMPAPI app and calls it's functions. Sadly it's still crashes for now, so I probably should move on to the bootloader scheme.
+
 ### GPIO Access
 
 BMPAPI uses its own set of pins (PIN1 ... PIN21) there's no access to arbirary nRF5x pins. See bmp_api_gpio_t structure:
