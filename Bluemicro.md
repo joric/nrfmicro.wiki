@@ -6,7 +6,7 @@ This is Adafruit nRF52 Arduino package-based firmware. You can build it either w
 
 * https://github.com/jpconstantineau/BlueMicro_BLE (use git checkout OLED for OLED branch)
 
-There are usually three configurations in the keyboard folders: "master", "left" and "right".
+There are usually three configurations in the keyboard folder: "master", "left" and "right".
 
 * The "master" is in fact "standalone", it's a single test layout with no layers or any special keys that's used to test that your hardware works fine (every key does register). For standard keyboards, like a 60%, "master" is just a regular layout.
 * For split keyboards just use "left" as master and "right" as slave.
