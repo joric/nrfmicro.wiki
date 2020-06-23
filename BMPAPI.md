@@ -5,9 +5,9 @@ BMPAPI stands for BLE-Micro-Pro API. My open source version doesn't work yet, se
 - [Disclaimer](#disclaimer)
 - [BMPAPI](#bmpapi)
   * [GPIO Access](#gpio-access)
+  * [Uploading](#uploading)
   * [Building BMPAPI](#building-bmpapi)
   * [Building QMK](#building-qmk)
-  * [Uploading](#uploading)
   * [Older versions](#older-versions)
   * [Exporting BMPAPI](#exporting-bmpapi)
   * [Memory placement](#memory-placement)
@@ -60,6 +60,14 @@ typedef struct {
 
 That means stock BMPAPI couldn't run on boards other than BLE Micro Pro (pin mapping is almost always different on different boards, there are hardware limitations). This is the main reason for reimplementing this closed source blob from scratch, patching it inplace seems a much harder task than rewriting it (pin references are pretty much scattered across the address space). Also I haven't managed to run this binary blob on the nRFMicro just yet, it just hangs (probably stock Adafruit bootloader issues, but it won't work as intended anyway).
 
+### Uploading
+
+* Burn the Adafruit bootloader with the SWD programmer (skip this if you already have a bootloader)
+* Flash BMPAPI as bmpapi.uf2 (still not sure if needs to be a single uf2 merged with QMK)
+* Flash QMK as ble_micro_pro_default.uf2 (you can use a launcher app instead for now)
+
+To flash the uf2 files double press reset within 500ms interval and drag the uf2 file to the USB drive.
+
 ### Building BMPAPI
 
 The nRF5 SDK have to be changed in `components/toolchain/gcc/Makefile.posix`, the line: `GNU_INSTALL_ROOT := /usr/local/gcc-arm-none-eabi-4_9-2015q1` replaced with: `GNU_INSTALL_ROOT := /usr/bin/` (same as with [mitosis firmware](https://github.com/reversebias/mitosis)).
@@ -85,14 +93,6 @@ make git-submodule
 make ble_micro_pro:default
 python uf2conv.py .build/ble_micro_pro_default.hex -c -f 0xADA52840 -o ble_micro_pro_default.uf2
 ```
-
-### Uploading
-
-* Burn the Adafruit bootloader with the SWD programmer (skip this if you already have a bootloader)
-* Flash BMPAPI as bmpapi.uf2 (still not sure if needs to be a single uf2 merged with QMK)
-* Flash QMK as ble_micro_pro_default.uf2 (you can skip this step, because BMPAPI doesn't work yet)
-
-To flash the uf2 files double press reset within 500ms interval and drag the uf2 file to the USB drive.
 
 ### Older versions
 
