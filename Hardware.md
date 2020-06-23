@@ -89,7 +89,7 @@ The soldering scheme for 1.1 is the same as for 1.0. Previous versions moved to 
 
 * Version 1.0 needs bridging 0.26 to analog pin (0.04/AIN2) to read the actual battery voltage (version 1.1 already has this bridge).
 
-Version [1.3](https://github.com/joric/nrfmicro/releases/tag/1.3) is a little bit different (single sided). Components are mostly the same except midmount USB-C.
+Version [1.3](https://github.com/joric/nrfmicro/releases/tag/1.3) is a little bit different (single sided). Components are mostly interchangeable except midmount USB-C.
 
 ![](https://i.imgur.com/Pvq5TO2.jpg)
 
