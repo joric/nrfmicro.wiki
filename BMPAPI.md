@@ -236,8 +236,8 @@ Bootloader|0xF8000|0xFE000|0x6000|24 kB
 MBR parameter storage|0xFE000|0xFF000|0x1000|4 kB
 Bootloader settings|0xFF000|0x100000|0x1000|4 kB
 
+* Example Nordic App: 0x26000 ... 0xF8000 (length 0xD2000)
 * Original BMPAPI: 0xFDE00
-* Default App: 0x26000 ... 0xF8000 (length 0xD2000)
 * Default Ble Micro Pro: 0x26000 ... 0xE0000 (length 0xBA000)
 * Default Adafruit Bootloader: 0xF4000 ... 0xFD800
 
