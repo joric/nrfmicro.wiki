@@ -241,9 +241,7 @@ Bootloader settings|0xFF000|0x100000|0x1000|4 kB
 * Default Ble Micro Pro: 0x26000 ... 0xE0000 (length 0xBA000)
 * Default Adafruit Bootloader: 0xF4000 ... 0xFD800
 
-### Launcher
-
-Added launcher folder (https://github.com/joric/bmpapi/tree/master/launcher) to test API.
+Added launcher app (https://github.com/joric/bmpapi/tree/master/launcher) to test API.
 
 BMPAPI only works starting from 0xA0000 for some reason.
 
