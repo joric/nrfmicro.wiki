@@ -28,7 +28,7 @@ Firmware should be located at 0xFDE00 (at least expose a BMPAPI structure at add
 
 * https://github.com/joric/bmpapi (very experimental, doesn't work for now)
 
-**Upd.** finally got API working (just a single call for now) at much higher address (0x30000 instead of 0xFDE00). Looks like Adafruit bootloader is refusing to rewrite higher address which is of course reserved for bootloader itself. I guess I would need to develop a proper bootloader (not just a binary blob), or change the API address to a lower one in the QMK firmware. Either that or I would have to stop using Adafruit bootloader altogether which is kind of a major nuisance.
+**Upd.** finally got API working (just a single call for now) at much higher address (0x30000 instead of 0xFDE00). Looks like Adafruit bootloader is refusing to rewrite higher address which is of course reserved for bootloader itself. I guess I would need to develop a proper bootloader (not just a binary blob), or change the API address to a lower one in the QMK firmware. Either that, or stop using Adafruit bootloader altogether which is kind of a major nuisance.
 
 **Upd 2.** I've just recently read about updating bootloader from uf2 files. it's possible with modifying fuses from the userspace and proper bootstrapping but it would need SWD to reanimate it if not done properly. I guess he really did it, he did go all the way through, which is amazing.
 
