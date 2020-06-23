@@ -7,7 +7,7 @@ that can import keyboard layouts as text files from the internal USB drive. It n
 that exposes a set of nRF52-based API (BMPAPI) functions at address 0xFDE00 (see [apidef.h](https://github.com/sekigon-gonnoc/qmk_firmware/blob/4d087223b43653d2557e59f4afbc356201e9d2b9/tmk_core/protocol/nrf/sdk15/apidef.h#L379-L398)),
 that looks like an attempt to weasel out of the Nordic/QMK licensing issues (are there any?),
 so the BMPAPI-based QMK branch could be eventially merged into the QMK upstream.
-Zvekr said [it's totally one way to do it](https://discord.com/channels/440868230475677696/473506116718952450/689251337149481071).
+Looks like [it's totally one way to do it](https://discord.com/channels/440868230475677696/473506116718952450/689251337149481071).
 
 The binary blob is distributed as UF2 and it's called "[BLE Micro Pro Bootloader](https://github.com/sekigon-gonnoc/BLE-Micro-Pro/releases)".
 Unfortunately it was closed source last time I checked and it's impossible to proxy
