@@ -71,7 +71,7 @@ python uf2conv.py .build/ble_micro_pro_default.hex -c -f 0xADA52840 -o ble_micro
 
 ### Uploading
 
-* Burn the Adafruit bootloader with SWD programmer (skip this if you already have a bootloader)
+* Burn the Adafruit bootloader with the SWD programmer (skip this if you already have a bootloader)
 * Flash BMPAPI as bmpapi.uf2 (still not sure if needs to be a single uf2 merged with QMK)
 * Flash QMK as ble_micro_pro_default.uf2 (you can skip this step, because BMPAPI doesn't work yet)
 
