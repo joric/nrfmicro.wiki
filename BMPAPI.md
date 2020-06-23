@@ -254,8 +254,9 @@ Launcher kind of works as:
 
 But it still crashes in the very middle (I still can see a subtle LED flash).
 
-![](https://infocenter.nordicsemi.com/topic/com.nordic.infocenter.sdk5.v15.2.0/bootloader_memory_nrf52.svg)
+Example picture (taken from Nordic):
 
+![](https://infocenter.nordicsemi.com/topic/com.nordic.infocenter.sdk5.v15.2.0/bootloader_memory_nrf52.svg)
 
 ## Misc
 ### How to align a specific function
