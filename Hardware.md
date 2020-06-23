@@ -1,19 +1,4 @@
-PCB gerbers for version 1.1 are now published on PCBS.io. I tried OSHPark's "After Dark" option (clear mask, black substrate) but the black mask on PCBS.io seems more practical. Download or order here:
-
-* https://pcbs.io/share/46enW ($3.77 for 4 pcs, including shipping from Miami FL, preferred)
-* https://oshpark.com/shared_projects/4ov7EnoB (better quality, $4.70 for 3 pcs with shipping)
-* https://jlcpcb.com (you can order 30 boards for about $5 but shipping will cost another $7)
-
 The latest tested version is 1.1. Schematic and gerbers are available in the [releases](https://github.com/joric/nrfmicro/releases) section.
-
-### Newer revisions
-
-As for the new [pre-releases](https://github.com/joric/nrfmicro/releases), if you have parts for 1.1 and want to build 1.3 for testing you just need the midmount connector, battery resistors and a smaller diode. 1.3 is thinner, but it's non-reversible and there is no on/off switch on board. [TP4054 charger](https://www.aliexpress.com/item/32903061307.html) is the same as MCP73831, but a little bit cheaper.
-
-* https://pcbs.io/share/rb5Oj (1.3 PCBs, $3.77 for 4 pcs including shipping)
-* [Midmount USB-C connector for 1.6 mm PCBs](https://www.aliexpress.com/item/32998900371.html)
-* [820K and 2M resistors (0603 packages)](https://www.aliexpress.com/item/32847135098.html) for the battery voltage measuring circuit
-* [Schottky 1N5819 diode is now SOD-323](https://www.aliexpress.com/item/32849879904.html) (smaller)
 
 ## Bill of materials
 
@@ -46,6 +31,23 @@ Q2   |C88051|1|SOT-23-3 | AO3406 | N-MOSFET   |[$0.95 / 50](https://www.aliexpre
 * Blue LED comes with Red LED (5 colors 20 pcs each, you also get other colors)
 * The 32.768 kHz external crystal is optional (QMK firmware does not use it)
 * MicroUSB is an option to replace USB-C (you can solder either of those)
+
+### PCB
+
+PCB gerbers for version 1.1 are now published on PCBS.io. I tried OSHPark's "After Dark" option (clear mask, black substrate) but the black mask on PCBS.io seems more practical. Download or order here:
+
+* https://pcbs.io/share/46enW ($3.77 for 4 pcs, including shipping from Miami FL, preferred)
+* https://oshpark.com/shared_projects/4ov7EnoB (better quality, $4.70 for 3 pcs with shipping)
+* https://jlcpcb.com (you can order 30 boards for about $5 but shipping will cost another $7)
+
+### Newer revisions
+
+As for the new [pre-releases](https://github.com/joric/nrfmicro/releases), if you have parts for 1.1 and want to build 1.3 for testing you just need the midmount connector, battery resistors and a smaller diode. 1.3 is thinner, but it's non-reversible and there is no on/off switch on board. [TP4054 charger](https://www.aliexpress.com/item/32903061307.html) is the same as MCP73831, but a little bit cheaper.
+
+* https://pcbs.io/share/rb5Oj (1.3 PCBs, $3.77 for 4 pcs including shipping)
+* [Midmount USB-C connector for 1.6 mm PCBs](https://www.aliexpress.com/item/32998900371.html)
+* [820K and 2M resistors (0603 packages)](https://www.aliexpress.com/item/32847135098.html) for the battery voltage measuring circuit
+* [Schottky 1N5819 diode is now SOD-323](https://www.aliexpress.com/item/32849879904.html) (smaller)
 
 ### Batteries
 
