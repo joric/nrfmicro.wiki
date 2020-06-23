@@ -82,7 +82,7 @@ The soldering scheme for 1.1 is the same as for 1.0. Previous versions moved to 
 
 ### Newer revisions
 
-Version [1.3](https://github.com/joric/nrfmicro/releases/tag/1.3) is a little bit thinner, but it's non-reversible and there is no on/off switch on board. If you have parts for 1.1 and want to build 1.3 for testing you just need the midmount connector, battery resistors and a smaller diode. [TP4054 charger](https://www.aliexpress.com/item/32903061307.html) is the same as MCP73831, but a little bit cheaper. 
+Version [1.3-pre-release](https://github.com/joric/nrfmicro/releases/tag/1.3) is a little bit thinner, but it's non-reversible and there is no on/off switch on board. If you have parts for 1.1 and want to build 1.3 for testing you just need the midmount connector, battery resistors and a smaller diode. [TP4054 charger](https://www.aliexpress.com/item/32903061307.html) is the same as MCP73831, but a little bit cheaper. 
 
 * https://pcbs.io/share/rb5Oj (1.3 PCBs, $3.77 for 4 pcs including shipping)
 * [Midmount USB-C connector for 1.6 mm PCBs](https://www.aliexpress.com/item/32998900371.html)
