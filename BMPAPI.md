@@ -45,7 +45,7 @@ typedef struct {
 } bmp_api_gpio_t;
 ```
 
-That means stock BMPAPI couldn't run on boards other than BLE Micro Pro (pin mapping is almost always different on different boards, there are hardware limitations). This is the main reason for reimplementing this closed source blob from scratch (aside from adding new features and fixing bugs). Patching this blob inplace seems a much harder task than rewriting it (pin references are pretty much scattered across the address space). Also I haven't managed to run this binary blob on the nRFMicro just yet, it just hangs (probably Adafruit bootloader issues, but it won't work as intended anyway).
+That means stock BMPAPI couldn't run on boards other than BLE Micro Pro (pin mapping is almost always different on different boards, there are hardware limitations). This is the main reason for reimplementing this closed source blob from scratch, patching it inplace seems a much harder task than rewriting it (pin references are pretty much scattered across the address space). Also I haven't managed to run this binary blob on the nRFMicro just yet, it just hangs (probably Adafruit bootloader issues, but it won't work as intended anyway).
 
 ### Building BMPAPI
 
