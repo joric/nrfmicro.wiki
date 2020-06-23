@@ -64,7 +64,7 @@ That means stock BMPAPI couldn't run on boards other than BLE Micro Pro (pin map
 
 * Burn the Adafruit bootloader with the SWD programmer (skip this if you already have a bootloader)
 * Flash BMPAPI as bmpapi.uf2 (still not sure if needs to be a single uf2 merged with QMK)
-* Flash QMK as ble_micro_pro_default.uf2 (you can use a launcher app instead for now)
+* Flash QMK as ble_micro_pro_default.uf2 (you can use launcher.uf2 instead, see launcher folder)
 
 To flash the uf2 files double press reset within 500ms interval and drag the uf2 file to the USB drive.
 
