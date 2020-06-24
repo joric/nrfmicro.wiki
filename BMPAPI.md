@@ -96,6 +96,8 @@ make ble_micro_pro:default
 python uf2conv.py .build/ble_micro_pro_default.hex -c -f 0xADA52840 -o ble_micro_pro_default.uf2
 ```
 
+You can get uf2conv.py here: https://github.com/microsoft/uf2/blob/master/utils/uf2conv.py
+
 ### Uploading
 
 * Burn the Adafruit bootloader with the SWD programmer (skip this if you already have a bootloader)
