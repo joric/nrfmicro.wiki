@@ -9,9 +9,9 @@ BMPAPI stands for BLE-Micro-Pro API. My open source version doesn't work yet, se
   * [Building BMPAPI](#building-bmpapi)
   * [Building QMK](#building-qmk)
   * [Older versions](#older-versions)
+- [Misc](#misc)
   * [Exporting BMPAPI](#exporting-bmpapi)
   * [Memory placement](#memory-placement)
-- [Misc](#misc)
   * [How to align a specific function](#how-to-align-a-specific-function)
   * [QMK as a library](#qmk-as-a-library)
 - [References](#references)
@@ -143,6 +143,8 @@ It does just a few very basic things (will be eventually deleted and merged into
 * Pointers to functions are filled, firmware compiles and runs, doesn't crash
 * ws2812-based RGB strip, built in [nRFMicro](https://github.com/joric/nrfmicro/wiki) status LED
 * virtual COM port via USB, microshell and dfu handler
+
+## Misc
 
 ### Exporting BMPAPI
 
@@ -292,7 +294,7 @@ BMPAPI only works starting from 0xA0000 for some reason (0xFDE00 is out of reach
 
 ![](https://infocenter.nordicsemi.com/topic/com.nordic.infocenter.sdk5.v15.2.0/bootloader_memory_nrf52.svg)
 
-## Misc
+
 ### How to align a specific function
 
 GCC linker description file can force symbol to be at specific address, see:
