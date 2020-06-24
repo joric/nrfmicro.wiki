@@ -83,7 +83,7 @@ export NRFSDK15_ROOT=/mnt/c/SDK/nRF5_SDK_15.0.0_a53641a && make
 python uf2conv.py _build/nrf52840_xxaa.hex -c -f 0xADA52840 -o bmpapi.uf2
 ```
 
-The "minimal" branch just blinks for now. There's still a lot to do, but it's 99% of just porting the nrf52 branch plus USB MSC support.
+The "minimal" version just blinks for now. There's still a lot to do, but it's 99% of just porting the nrf52 branch.
 
 ### Building QMK
 
