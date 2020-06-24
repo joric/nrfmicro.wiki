@@ -252,12 +252,12 @@ Added a separate launcher app (https://github.com/joric/bmpapi/tree/master/launc
 
 Launcher .ld script:
 ```js
-  FLASH (rx) : ORIGIN = 0x26000, LENGTH = 0x4000
+  FLASH (rx) : ORIGIN = 0x26000, LENGTH = 0x16000
 ```
 BMPAPI .ld script:
 
 ```js
-  FLASH (rx) : ORIGIN = 0x26000+0x4000, LENGTH = 0xD2000-0x4000
+  FLASH (rx) : ORIGIN = 0x26000+0x16000, LENGTH = 0xD2000-0x16000
 ```
 
 **Picture for clarity (taken from Nordic)**
