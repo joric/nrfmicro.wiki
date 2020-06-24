@@ -102,7 +102,7 @@ python uf2conv.py .build/ble_micro_pro_default.hex -c -f 0xADA52840 -o ble_micro
 * Flash BMPAPI as bmpapi.uf2 (still not sure if needs to be a single uf2 merged with QMK)
 * Flash QMK as ble_micro_pro_default.uf2 (or use [launcher](https://github.com/joric/bmpapi/tree/master/launcher) app for testing, it's much smaller)
 
-To flash the .uf2 file, press reset twice withing 500 ms interval, then drag and drop the file to the corresponding USB drive.
+To flash the .uf2 file, press reset twice withing 500 ms interval, then drag and drop the file to the appeared USB drive.
 
 It works just fine with QMK firmware at 0x26000 with length 0x16000 (90kB) and BMPAPI exported at 0xA0000 (BMPAPI firmware starts from 0x26000+0x16000 with length 0xD2000-0x16000, so it occupies the rest of the FLASH memory).
 
