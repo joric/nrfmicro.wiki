@@ -74,6 +74,8 @@ To flash the uf2 files double press reset within 500ms interval and drag the uf2
 
 ### Building BMPAPI
 
+Repository: https://github.com/joric/bmpapi
+
 The nRF5 SDK have to be changed in `components/toolchain/gcc/Makefile.posix`, the line: `GNU_INSTALL_ROOT := /usr/local/gcc-arm-none-eabi-4_9-2015q1` replaced with: `GNU_INSTALL_ROOT := /usr/bin/` (same as with [mitosis firmware](https://github.com/reversebias/mitosis)).
 
 ```sh
