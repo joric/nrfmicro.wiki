@@ -91,10 +91,29 @@ The whole point of BMPAPI is that QMK branch ([dev/ble_micro_pro](https://github
 ```sh
 git clone https://github.com/sekigon-gonnoc/qmk_firmware && cd qmk_firmware
 git checkout dev/ble_micro_pro
+```
+
+Modify build scripts as so:
+
+keyboards/ble_micro_pro/ld/nrf52840_ao.ld:
+```js
+  FLASH (rx) : ORIGIN = 0x26000, LENGTH = 0x16000
+```
+
+tmk_core/protocol/nrf/sdk15/apidef.h:
+```cpp
+#define BMPAPI ((bmp_api_t*)0xA0000)
+```
+
+Build QMK:
+
+```sh
 make git-submodule
 make ble_micro_pro:default
 python uf2conv.py .build/ble_micro_pro_default.hex -c -f 0xADA52840 -o ble_micro_pro_default.uf2
 ```
+
+It works just fine with BMPAPI exported at 0xA0000 (firmware starts from 0x26000+0x16000) and QMK firmware starting from 0x26000 with length 0x16000 (90kB).
 
 ### Older versions
 
