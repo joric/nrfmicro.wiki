@@ -248,7 +248,7 @@ Bootloader settings|0xFF000|0x100000|0x1000|4 kB
 * Original BMPAPI offset: 0xFDE00
 
 
-Added a separate launcher app (https://github.com/joric/bmpapi/tree/master/launcher) for testing. BMPAPI only works starting from 0xA0000 for some reason (0xFDE00 is certainly out of reach for the userspace app, it's a bootloader area).
+Added a separate launcher app (https://github.com/joric/bmpapi/tree/master/launcher) for testing. BMPAPI only works starting from 0xA0000 for some reason (0xFDE00 is out of reach for the userspace app, it's a bootloader area). It works like so:
 
 Launcher .ld script:
 ```js
