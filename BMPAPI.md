@@ -97,12 +97,12 @@ git checkout dev/ble_micro_pro
 
 Modify build scripts as so:
 
-keyboards/ble_micro_pro/ld/nrf52840_ao.ld:
+`keyboards/ble_micro_pro/ld/nrf52840_ao.ld`
 ```js
   FLASH (rx) : ORIGIN = 0x26000, LENGTH = 0x16000
 ```
 
-tmk_core/protocol/nrf/sdk15/apidef.h:
+`tmk_core/protocol/nrf/sdk15/apidef.h`
 ```cpp
 #define BMPAPI ((bmp_api_t*)0xA0000)
 ```
