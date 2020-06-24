@@ -257,7 +257,7 @@ Launcher kind of works as:
   FLASH (rx) : ORIGIN = 0x26000, LENGTH = 0x4000
 ```
 
-But it still crashes in the very middle (I still can see a subtle LED flash).  I think this is because functions get overwritten by the launcher.
+But it still crashes in the very middle (I still can see a subtle LED flash).  I think this is because functions get overwritten by the launcher so I need to move all the functions out of the launcher memory space as well.
 
 **Picture for clarity (taken from Nordic)**
 
