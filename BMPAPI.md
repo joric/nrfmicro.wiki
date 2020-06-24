@@ -107,7 +107,7 @@ Fix `tmk_core/protocol/nrf/sdk15/apidef.h`:
 
 You can also use my branch that's already fixed: https://github.com/joric/qmk/tree/dev/ble_micro_pro
 
-Build the rest of the QMK:
+Build the rest of QMK:
 
 ```sh
 make git-submodule
