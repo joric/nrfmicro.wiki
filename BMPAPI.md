@@ -269,7 +269,7 @@ Bootloader settings|0xFF000|0x100000|0x1000|4 kB
 * Original BMPAPI offset: 0xFDE00
 
 
-Added a separate launcher app (https://github.com/joric/bmpapi/tree/master/launcher) for testing. BMPAPI only works starting from 0xA0000 for some reason (0xFDE00 is out of reach for the userspace app, it's a bootloader area). I tried overlapping addresses first but it crashed in the very middle (there still was a subtle LED flash). This is because functions were overwritten by the launcher so I needed to move all the functions out of the launcher memory space as well. I did it with the following setup for the BMPAPI app and two apps now work together just fine.
+Added a separate launcher app (https://github.com/joric/bmpapi/tree/master/launcher) for testing. 
 
 Launcher .ld script:
 ```js
@@ -280,6 +280,8 @@ BMPAPI .ld script:
 ```js
   FLASH (rx) : ORIGIN = 0x26000+0x16000, LENGTH = 0xD2000-0x16000
 ```
+
+BMPAPI only works starting from 0xA0000 for some reason (0xFDE00 is out of reach for the userspace app, it's a bootloader area). I tried overlapping addresses first but it crashed in the very middle (there still was a subtle LED flash). This is because functions were overwritten by the launcher so I needed to move all the functions out of the launcher memory space as well. I did it with the following setup for the BMPAPI app and two apps now work together just fine.
 
 **Picture for clarity (taken from Nordic)**
 
