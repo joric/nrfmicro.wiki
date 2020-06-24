@@ -253,13 +253,13 @@ Added a separate launcher app (https://github.com/joric/bmpapi/tree/master/launc
 BMPAPI only works starting from 0xA0000 for some reason.
 
 Launcher kind of works as:
-```
+```js
   FLASH (rx) : ORIGIN = 0x26000, LENGTH = 0x4000
 ```
 
 But it still crashed in the very middle (I still can see a subtle LED flash).  I think this is because functions get overwritten by the launcher so I need to move all the functions out of the launcher memory space as well. I did it with the following setup for the bootloader and it worked:
 
-```
+```js
   FLASH (rx) : ORIGIN = 0x26000+0x4000, LENGTH = 0xD2000-0x4000
 ```
 
