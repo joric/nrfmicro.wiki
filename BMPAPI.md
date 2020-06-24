@@ -113,7 +113,7 @@ make ble_micro_pro:default
 python uf2conv.py .build/ble_micro_pro_default.hex -c -f 0xADA52840 -o ble_micro_pro_default.uf2
 ```
 
-It works just fine with QMK firmware at 0x26000 with length 0x16000 (90kB) and BMPAPI exported at 0xA0000 (starts from 0x26000+0x16000).
+It works just fine with QMK firmware at 0x26000 with length 0x16000 (90kB) and BMPAPI exported at 0xA0000 (BMPAPI firmware starts from 0x26000+0x16000 with length 0xD2000-0x16000, so it occupies the rest of the FLASH memory).
 
 Then just copy those two .uf2 files (bmpapi.uf2 and ble_micro_pro_default.uf2) to the USB drive. Order does not matter.
 
