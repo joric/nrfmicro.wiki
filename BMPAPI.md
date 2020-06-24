@@ -49,14 +49,6 @@ Possible solution could be adding BMPAPI to the [Adafruit nRF52 Bootloader](http
 
 The way I'm trying to do it now is two userspace apps, one with the BMPAPI functions, the other is a small launcher app that I flash on top of the BMPAPI app (I plan to replace the launcher app with QMK later).
 
-### Uploading
-
-* Burn the Adafruit bootloader with the SWD programmer (skip this if you already have a bootloader)
-* Flash BMPAPI as bmpapi.uf2 (still not sure if needs to be a single uf2 merged with QMK)
-* Flash QMK as ble_micro_pro_default.uf2 (or use [launcher](https://github.com/joric/bmpapi/tree/master/launcher) app for testing, it's much smaller)
-
-To flash the uf2 files double press reset within 500ms interval and drag the uf2 file to the USB drive.
-
 ### Building BMPAPI
 
 Repository: https://github.com/joric/bmpapi
@@ -107,6 +99,14 @@ python uf2conv.py .build/ble_micro_pro_default.hex -c -f 0xADA52840 -o ble_micro
 Then just copy those two .uf2 files (bmpapi.uf2 and ble_micro_pro_default.uf2) to the USB drive. Order does not matter.
 
 It works just fine with QMK firmware at 0x26000 with length 0x16000 (90kB) and BMPAPI exported at 0xA0000 (BMPAPI firmware starts from 0x26000+0x16000 with length 0xD2000-0x16000, so it occupies the rest of the FLASH memory).
+
+### Uploading
+
+* Burn the Adafruit bootloader with the SWD programmer (skip this if you already have a bootloader)
+* Flash BMPAPI as bmpapi.uf2 (still not sure if needs to be a single uf2 merged with QMK)
+* Flash QMK as ble_micro_pro_default.uf2 (or use [launcher](https://github.com/joric/bmpapi/tree/master/launcher) app for testing, it's much smaller)
+
+To flash the uf2 files double press reset within 500ms interval and drag the uf2 file to the USB drive.
 
 ### Older versions
 
