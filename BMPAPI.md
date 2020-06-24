@@ -274,8 +274,7 @@ Bootloader settings|0xFF000|0x100000|0x1000|4 kB
 * Original dev/ble_micro_pro: 0x26000 ... 0xE0000 (length 0xBA000)
 * Original BMPAPI offset: 0xFDE00
 
-
-Added a separate launcher app (https://github.com/joric/bmpapi/tree/master/launcher) for testing. 
+I've added a separate launcher app (https://github.com/joric/bmpapi/tree/master/launcher) for testing. 
 
 Launcher .ld script:
 ```js
