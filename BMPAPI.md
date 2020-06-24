@@ -89,6 +89,8 @@ The "minimal" version just blinks for now. There's still a lot to do, but it's 9
 
 ### Building QMK
 
+Repository: https://github.com/sekigon-gonnoc/qmk_firmware
+
 It should be only done once. There are "default" and "no_msc" keymaps, the latter disables "Mass Storage Class" (USB drive).
 The whole point of BMPAPI is that QMK branch ([dev/ble_micro_pro](https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro)) doesn't have any Nordic dependencies, only generic ARM.
 
