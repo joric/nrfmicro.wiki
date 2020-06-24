@@ -4,9 +4,9 @@ BMPAPI stands for BLE-Micro-Pro API. My open source version doesn't work yet, se
 
 - [Disclaimer](#disclaimer)
 - [BMPAPI](#bmpapi)
-  * [Uploading](#uploading)
   * [Building BMPAPI](#building-bmpapi)
   * [Building QMK](#building-qmk)
+  * [Uploading](#uploading)
   * [Older versions](#older-versions)
 - [Misc](#misc)
   * [GPIO Access](#gpio-access)
