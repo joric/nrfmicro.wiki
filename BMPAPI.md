@@ -86,7 +86,7 @@ python uf2conv.py _build/nrf52840_xxaa.hex -c -f 0xADA52840 -o bmpapi.uf2
 ### Building QMK
 
 It should be only done once. There are "default" and "no_msc" keymaps, the latter disables "Mass Storage Class" (USB drive).
-The whole point of BMPAPI is that QMK branch ([dev/ble_micro_pro](https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro)) doesn't have nRF5x dependencies aside from generic ARM.
+The whole point of BMPAPI is that QMK branch ([dev/ble_micro_pro](https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro)) doesn't have any Nordic dependencies, only generic ARM.
 
 ```sh
 git clone https://github.com/sekigon-gonnoc/qmk_firmware && cd qmk_firmware
