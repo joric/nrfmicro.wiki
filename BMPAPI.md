@@ -252,16 +252,17 @@ Added a separate launcher app (https://github.com/joric/bmpapi/tree/master/launc
 
 BMPAPI only works starting from 0xA0000 for some reason.
 
-Launcher kind of works as:
+Launcher .ld script:
 ```js
   FLASH (rx) : ORIGIN = 0x26000, LENGTH = 0x4000
 ```
-
-But it still crashed in the very middle (I still can see a subtle LED flash). This is because functions were overwritten by the launcher so I needed to move all the functions out of the launcher memory space as well. I did it with the following setup for the BMPAPI app and two apps now work together just fine:
+BMPAPI .ld script:
 
 ```js
   FLASH (rx) : ORIGIN = 0x26000+0x4000, LENGTH = 0xD2000-0x4000
 ```
+
+Note that addresses must not overlap. I tried overlapping addresses first but it crashed in the very middle (there still was a subtle LED flash). This is because functions were overwritten by the launcher so I needed to move all the functions out of the launcher memory space as well. I did it with the following setup for the BMPAPI app and two apps now work together just fine.
 
 **Picture for clarity (taken from Nordic)**
 
