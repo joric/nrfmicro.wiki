@@ -4,12 +4,12 @@ BMPAPI stands for BLE-Micro-Pro API. My open source version doesn't work yet, se
 
 - [Disclaimer](#disclaimer)
 - [BMPAPI](#bmpapi)
-  * [GPIO Access](#gpio-access)
   * [Uploading](#uploading)
   * [Building BMPAPI](#building-bmpapi)
   * [Building QMK](#building-qmk)
   * [Older versions](#older-versions)
 - [Misc](#misc)
+  * [GPIO Access](#gpio-access)
   * [Exporting BMPAPI](#exporting-bmpapi)
   * [Memory placement](#memory-placement)
   * [How to align a specific function](#how-to-align-a-specific-function)
@@ -48,21 +48,6 @@ Firmware should be located at 0xFDE00 (at least expose a BMPAPI structure at add
 Possible solution could be adding BMPAPI to the [Adafruit nRF52 Bootloader](https://github.com/adafruit/Adafruit_nRF52_Bootloader) and rebuilding the bootloader. This is probably the easiest way to make it work but it would need using a lot of SWD flashing at least at the initial stage.
 
 The way I'm trying to do it now is two userspace apps, one with the BMPAPI functions, the other is a small launcher app that I flash on top of the BMPAPI app (I plan to replace the launcher app with QMK later).
-
-### GPIO Access
-
-BMPAPI uses its own set of pins (PIN1 ... PIN21) there's no access to arbirary nRF5x pins. See bmp_api_gpio_t structure:
-
-```cpp
-typedef struct {
-    bmp_error_t (*set_mode)(uint8_t pin_num, bmp_api_gpio_mode_t const* const);
-    uint32_t (*read_pin)(uint8_t pin_num);
-    bmp_error_t (*set_pin)(uint8_t pin_num);
-    bmp_error_t (*clear_pin)(uint8_t pin_num);
-} bmp_api_gpio_t;
-```
-
-That means stock BMPAPI couldn't run on boards other than BLE Micro Pro (pin mapping is almost always different on different boards, there are hardware limitations). This is the main reason for reimplementing this closed source blob from scratch, patching it inplace seems a much harder task than rewriting it (pin references are pretty much scattered across the address space). Also I haven't managed to run this binary blob on the nRFMicro just yet, it just hangs (probably stock Adafruit bootloader issues, but it won't work as intended anyway).
 
 ### Uploading
 
@@ -145,6 +130,22 @@ It does just a few very basic things (will be eventually deleted and merged into
 * virtual COM port via USB, microshell and dfu handler
 
 ## Misc
+
+
+### GPIO Access
+
+BMPAPI uses its own set of pins (PIN1 ... PIN21) there's no access to arbirary nRF5x pins. See bmp_api_gpio_t structure:
+
+```cpp
+typedef struct {
+    bmp_error_t (*set_mode)(uint8_t pin_num, bmp_api_gpio_mode_t const* const);
+    uint32_t (*read_pin)(uint8_t pin_num);
+    bmp_error_t (*set_pin)(uint8_t pin_num);
+    bmp_error_t (*clear_pin)(uint8_t pin_num);
+} bmp_api_gpio_t;
+```
+
+That means stock BMPAPI couldn't run on boards other than BLE Micro Pro (pin mapping is almost always different on different boards, there are hardware limitations). This is the main reason for reimplementing this closed source blob from scratch, patching it inplace seems a much harder task than rewriting it (pin references are pretty much scattered across the address space). Also I haven't managed to run this binary blob on the nRFMicro just yet, it just hangs (probably stock Adafruit bootloader issues, but it won't work as intended anyway).
 
 ### Exporting BMPAPI
 
