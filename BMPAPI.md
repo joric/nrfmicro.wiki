@@ -56,12 +56,12 @@ To flash the .uf2 file, press reset twice withing 500 ms interval, then drag and
 
 It works just fine with QMK firmware at 0x26000 with length 0x16000 (90kB) and BMPAPI exported at 0xA0000 (BMPAPI firmware starts from 0x26000+0x16000 with length 0xD2000-0x16000, so it occupies the rest of the FLASH memory).
 
-TL;DR: just copy those two .uf2 files (bmpapi.uf2 and ble_micro_pro_default.uf2) to the USB drive. Order does not matter.
-
 You can use precompiled versions (ble_micro_pro_default.uf2 is universal QMK, bmpapi.uf2 is nRFMicro hardware layer):
 
 * https://github.com/joric/bmpapi/raw/master/precompiled/ble_micro_pro_default.uf2
 * https://github.com/joric/bmpapi/raw/master/precompiled/bmpapi.uf2
+
+TL;DR: just copy those two .uf2 files (bmpapi.uf2 and ble_micro_pro_default.uf2) to the USB drive. Order does not matter.
 
 ### Building BMPAPI
 
