@@ -5,9 +5,9 @@ BMPAPI stands for BLE-Micro-Pro API. My open source version doesn't really work 
 - [Disclaimer](#disclaimer)
 - [BMPAPI](#bmpapi)
   * [Status](#status)
+  * [Uploading](#uploading)
   * [Building BMPAPI](#building-bmpapi)
   * [Building QMK](#building-qmk)
-  * [Uploading](#uploading)
   * [Older versions](#older-versions)
 - [Misc](#misc)
   * [GPIO Access](#gpio-access)
@@ -47,6 +47,11 @@ Possible solution could be adding BMPAPI to the [Adafruit nRF52 Bootloader](http
 
 The way I'm doing it now is two userspace apps, a launcher app (ble_micro_pro_default.uf2, an abstract ARM app that doesn't have any nRF5x dependencies), and a hardware layer (bmpapi.uf2), that I flash on top of the launcher app.
 
+### Status
+
+* 2020-06-25 Trying to run USB CDC and microshell from QMK (hangs in app_usbd_power_events_enable)
+* 2020-06-24 Created launcher, QMK, nrf5x and minimal configurations, calls API, blinks.
+
 ### Uploading
 
 * Burn the Adafruit bootloader with the SWD programmer (skip this if you already have a bootloader)
@@ -63,11 +68,6 @@ You can use precompiled versions (ble_micro_pro_default.uf2 is universal QMK, bm
 * https://github.com/joric/bmpapi/raw/master/precompiled/bmpapi.uf2
 
 TL;DR: just copy those two .uf2 files (ble_micro_pro_default.uf2 and bmpapi.uf2) to the USB drive. Order does not matter.
-
-### Status
-
-* 2020-06-25 Trying to run USB CDC and microshell from QMK (hangs in app_usbd_power_events_enable)
-* 2020-06-24 Created launcher, QMK, nrf5x and minimal configurations, calls API, blinks.
 
 ### Building BMPAPI
 
