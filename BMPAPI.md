@@ -49,7 +49,7 @@ The way I'm doing it now is two userspace apps, a hardware layer (bmpapi.uf2), a
 
 ### Status
 
-* 2020-06-25 Trying to run USB CDC from QMK (hangs in app_usbd_power_events_enable, USDB configuration issues)
+* 2020-06-25 Trying to run USB CDC from QMK (hangs in app_usbd_power_events_enable, usbd configuration issues)
 * 2020-06-24 Created launcher, QMK, nrf5x and minimal configurations (exported at 0xA0000), calls API, blinks.
 
 ### Uploading
