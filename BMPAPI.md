@@ -41,7 +41,7 @@ As of May 2020 I have no idea if he is going to opensource this closed source bl
 ## BMPAPI
 I got API working at much higher address (0xA0000 instead of 0xFDE00). Looks like Adafruit bootloader is refusing to rewrite higher address which is of course reserved for bootloader itself. So it's either change the API address to a lower one in the QMK firmware or ditch Adafruit bootloader altogether which is kind of a major nuisance.
 
-It's possible to update bootloader from uf2 files with rewriting fuses from the userspace app and proper bootstrapping, so I guess he really went all the way through and made his own self-updateable uf2 bootloader, which is amazing.
+It's possible to update bootloader from uf2 with rewriting fuses from the userspace app and proper bootstrapping, so I guess he really went all the way through and made his own self-updateable uf2 bootloader, which is amazing.
 
 Possible solution could be adding BMPAPI to the [Adafruit nRF52 Bootloader](https://github.com/adafruit/Adafruit_nRF52_Bootloader) and rebuilding the bootloader. This is probably the easiest way to make it work but it would need using a lot of SWD flashing at least at the initial stage.
 
