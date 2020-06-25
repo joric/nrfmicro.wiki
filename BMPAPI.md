@@ -265,7 +265,7 @@ SECTIONS
 }
 ```
 
-if ORIGIN = 0x26000, you should make LENGTH = 0xD2000. or something like that so it could compile and run without overflow.
+For ORIGIN = 0x26000, you should make LENGTH = 0xD2000 or something like that so it could compile and without overflow.
 
 ## Memory placement
 
