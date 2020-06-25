@@ -80,7 +80,7 @@ export NRFSDK15_ROOT=/mnt/c/SDK/nRF5_SDK_15.0.0_a53641a && make
 python uf2conv.py _build/nrf52840_xxaa.hex -c -f 0xADA52840 -o bmpapi.uf2
 ```
 
-The "minimal" version just blinks for now. The nrf5x version is in progress (it's mostly just porting nrf52 branch).
+The "minimal" version just blinks for now. The nrf5x version is in progress (it's mostly just about porting the nrf52 branch).
 
 ### Building QMK
 
