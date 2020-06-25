@@ -66,8 +66,8 @@ TL;DR: just copy those two .uf2 files (ble_micro_pro_default.uf2 and bmpapi.uf2)
 
 ### Status
 
-* 2020-06-25 Created nrf5x configuration, trying to run USB CDC (hangs in app_usbd_power_events_enable)
-* 2020-06-24 Created launcher and minimal configuration, calls API, blinks.
+* 2020-06-25 Trying to run USB CDC and microshell from QMK (hangs in app_usbd_power_events_enable)
+* 2020-06-24 Created launcher, QMK, nrf5x and minimal configurations, calls API, blinks.
 
 ### Building BMPAPI
 
