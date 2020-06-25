@@ -60,7 +60,7 @@ The way I'm doing it now is two userspace apps, a launcher app (ble_micro_pro_de
 
 It works just fine with QMK firmware at 0x26000 with length 0x16000 (90kB) and BMPAPI exported at 0xA0000 (BMPAPI firmware starts from 0x26000+0x16000 with length 0xD2000-0x16000, so it occupies the rest of the FLASH memory).
 
-TL;DR: just copy those two .uf2 files (ble_micro_pro_default.uf2 and bmpapi.uf2) to the USB drive. Order does not matter.
+TL;DR: just flash those two .uf2 files (ble_micro_pro_default.uf2 and bmpapi.uf2). Order does not matter.
 
 * https://github.com/joric/bmpapi/raw/master/precompiled/ble_micro_pro_default.uf2 (QMK built for BMPAPI)
 * https://github.com/joric/bmpapi/raw/master/precompiled/bmpapi.uf2 (BMPAPI built for nRF5x/nRFMicro)
