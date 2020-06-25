@@ -58,8 +58,8 @@ It works just fine with QMK firmware at 0x26000 with length 0x16000 (90kB) and B
 
 You can use precompiled versions (ble_micro_pro_default.uf2 is universal QMK, bmpapi.uf2 is nRFMicro hardware layer):
 
-* https://github.com/joric/bmpapi/raw/master/precompiled/ble_micro_pro_default.uf2
 * https://github.com/joric/bmpapi/raw/master/precompiled/bmpapi.uf2
+* https://github.com/joric/bmpapi/raw/master/precompiled/ble_micro_pro_default.uf2
 
 TL;DR: just copy those two .uf2 files (bmpapi.uf2 and ble_micro_pro_default.uf2) to the USB drive. Order does not matter.
 
