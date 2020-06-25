@@ -44,7 +44,7 @@ I got API working at much higher address (0xA0000 instead of 0xFDE00). Looks lik
 
 Possible solution could be adding BMPAPI to the [Adafruit nRF52 Bootloader](https://github.com/adafruit/Adafruit_nRF52_Bootloader) and rebuilding the bootloader. This is probably the easiest way to make it work but it would need using a lot of SWD flashing at least at the initial stage.
 
-The way I'm trying to do it now is two userspace apps, one with the BMPAPI functions, the other is a launcher app that I flash on top of the BMPAPI app (it's either my launcher app or the QMK branch, they work similarly).
+The way I'm trying to do it now is two userspace apps, one with the BMPAPI functions, the other is a launcher app that I flash on top of the BMPAPI app (it's either my example launcher or the QMK branch, they work similarly).
 
 ### Building BMPAPI
 
