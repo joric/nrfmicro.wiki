@@ -49,7 +49,7 @@ The way I'm doing it now is two userspace apps, a launcher app (ble_micro_pro_de
 
 ### Status
 
-* 2020-06-25 Trying to run USB CDC from QMK (hangs in app_usbd_power_events_enable, probably Makefile issues)
+* 2020-06-25 Trying to run USB CDC from QMK (hangs in app_usbd_power_events_enable, USDB configuration issues)
 * 2020-06-24 Created launcher, QMK, nrf5x and minimal configurations, calls API, blinks.
 
 ### Uploading
