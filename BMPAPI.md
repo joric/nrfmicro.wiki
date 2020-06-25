@@ -4,6 +4,7 @@ BMPAPI stands for BLE-Micro-Pro API. My open source version doesn't really work 
 
 - [Disclaimer](#disclaimer)
 - [BMPAPI](#bmpapi)
+  * [Status](#status)
   * [Building BMPAPI](#building-bmpapi)
   * [Building QMK](#building-qmk)
   * [Uploading](#uploading)
@@ -62,6 +63,11 @@ You can use precompiled versions (ble_micro_pro_default.uf2 is universal QMK, bm
 * https://github.com/joric/bmpapi/raw/master/precompiled/bmpapi.uf2
 
 TL;DR: just copy those two .uf2 files (ble_micro_pro_default.uf2 and bmpapi.uf2) to the USB drive. Order does not matter.
+
+### Status
+
+* 2020-06-25 Created nrf5x configuration, trying to run USB CDC (hangs in app_usbd_power_events_enable)
+* 2020-06-24 Created launcher and minimal configuration, calls API, blinks.
 
 ### Building BMPAPI
 
