@@ -284,7 +284,7 @@ Bootloader settings|0xFF000|0x100000|0x1000|4 kB
 
 * Example Nordic App: 0x26000 ... 0xF8000 (length 0xD2000)
 * Original Adafruit Bootloader: 0xF4000 ... 0xFD800 (length 0x9800)
-* Original dev/ble_micro_pro: 0x26000 ... 0xE0000 (length 0xBA000)
+* Original dev/ble_micro_pro QMK: 0x26000 ... 0xE0000 (length 0xBA000)
 * Original BMPAPI offset: 0xFDE00
 
 There is a separate launcher app (https://github.com/joric/bmpapi/tree/master/launcher) for testing. 
