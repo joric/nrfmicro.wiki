@@ -60,7 +60,7 @@ You can get example precompiled firmware here:
 
 ### Building keyboard firmware
 
-You will need nRF52 SDK (namely nRF5_SDK_15.0.0_a53641a) to build it:
+You will need nRF52 SDK (namely nRF5_SDK_15.0.0_a53641a) to build the firmware:
 
 * https://developer.nordicsemi.com/nRF5_SDK/nRF5_SDK_v15.x.x/
 
