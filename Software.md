@@ -217,7 +217,7 @@ _It higly depends on configuration and connection parameters which determine del
 
 So at 0.2mA average it discharges a 130 mAh battery in about 130/0.2 = 650 hours (27 days). With 2500 mAh battery that would be about 2500/0.2 = 12500 hours (520 days).
 
-Check out this video by [jpconstantineau](https://github.com/jpconstantineau) (numbers are different, 1.2-1.5 mA average): https://youtu.be/bMEYIw4oQrw
+Also check out this video by [jpconstantineau](https://github.com/jpconstantineau) (he counts 1.2-1.5 mA average): https://youtu.be/bMEYIw4oQrw
 
 ## Alternative Bluetooth stacks
 
