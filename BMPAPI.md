@@ -47,7 +47,7 @@ The way I'm doing it now is just two userspace apps, a hardware layer (bmpapi.uf
 
 ### Status
 
-The main issue for now is that USB CDC doesn't work as two apps, it only works as a single app. I have no idea why it's happening, probably linker script issues, but USB only works in monolithic firmware built with origin 0x26000. Tried to change the upload order but it doesn't help.
+The main issue for now is that USB CDC doesn't work as two apps, it only works as a single app. I have no idea why it's happening, probably linker script issues, but USB only works in a monolithic firmware built with origin 0x26000. Tried to change the upload order but it doesn't help.
 
 * 2020-06-25 Trying to run USB CDC in nrf5x (hangs in app_usbd_power_events_enable, only works as a single app)
 * 2020-06-24 Created launcher, QMK, nrf5x and minimal configurations (exported at 0xA0000), calls API, blinks.
