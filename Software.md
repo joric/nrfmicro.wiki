@@ -120,7 +120,7 @@ The easiest way is to install nRF52 boards from Arduino IDE and add toolchain to
 
 Every nrf52 keyboard automatically creates two virtual interfaces on a single USB port - USB HID and USB Serial for debugging. Use terminal at 115200 baud to debug. You can debug both Master and Slave using two USB cables and two ports.
 
-Example output:
+Example output (dfu command reboots into bootloader):
 
 ```
 <info> app: Erase all bonds!
