@@ -1,6 +1,6 @@
 This article is mostly about nrf52 QMK branch. Example keyboards moved to my [QMK wiki](https://github.com/joric/qmk/wiki), start from the [Jorne BLE](https://github.com/joric/qmk/wiki/jorne_ble) article.
 
-* Also there's an article about alternative firmware by [jpconstantineau](https://www.reddit.com/user/jpconstantineau), it's much simpler than QMK: [[Bluemicro]] (recommended!)
+* Also there's an article about alternative firmware by [jpconstantineau](https://www.reddit.com/user/jpconstantineau), much simpler than QMK: [[Bluemicro]] (recommended!)
 * Also an article on open-sourcing the BLE-Micro-Pro "Default Firmware" bootloader: [[BMPAPI]] (doesn't work yet)
 
 ## QMK
