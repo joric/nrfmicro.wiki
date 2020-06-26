@@ -46,7 +46,9 @@ Target 1 is protected and "mon erase_mass" is the only available command on targ
 
 ## Keyboard firmware
 
-After flashing the bootloader press reset button twice within 500ms interval to boot to the UF2 Mass Storage device. To flash the keyboard firmware you have to convert standard .hex to the UF2 format, using [uf2conv.py](https://github.com/Microsoft/uf2/blob/master/utils/uf2conv.py).
+After flashing the bootloader press reset button twice within 500ms interval to boot to the UF2 Mass Storage device. 
+
+To flash the keyboard firmware you have to convert standard .hex to the UF2 format, using [uf2conv.py](https://github.com/Microsoft/uf2/blob/master/utils/uf2conv.py).
 
 `uf2conv.py firmware.hex -c -f 0xADA52840`
 
