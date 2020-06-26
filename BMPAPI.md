@@ -43,7 +43,7 @@ I got API working at much higher address (0xA0000 instead of 0xFDE00). Looks lik
 
 It's possible to update bootloader from uf2 with rewriting fuses from the userspace app and proper bootstrapping. The easiest way to make it work would be adding BMPAPI to the [Adafruit nRF52 Bootloader](https://github.com/adafruit/Adafruit_nRF52_Bootloader) and rebuilding the bootloader, but it would need a lot of SWD flashing at least at the initial stage.
 
-The way I'm doing it now is two userspace apps, a hardware layer (bmpapi.uf2), and a QMK app (ble_micro_pro_default.uf2) that I flash next to each other in arbitrary order (it's also really easy to merge them into a single uf2 file).
+The way I'm doing it now without modifying the bootloader is two userspace apps, a hardware layer (bmpapi.uf2), and a QMK app (ble_micro_pro_default.uf2) that I flash next to each other in arbitrary order (it's also really easy to merge them into a single uf2 file).
 
 ### Status
 
