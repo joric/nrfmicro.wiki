@@ -47,7 +47,9 @@ The way I'm doing it now is just two userspace apps, a hardware layer (bmpapi.uf
 
 ### Status
 
-* 2020-06-25 Trying to run USB CDC in nrf5x (hangs in app_usbd_power_events_enable, only works as monolithic app)
+The main issue for now is that USB CDC doesn't work in a split app, only works as a single app. Still investigating.
+
+* 2020-06-25 Trying to run USB CDC in nrf5x (hangs in app_usbd_power_events_enable, only works as a single app)
 * 2020-06-24 Created launcher, QMK, nrf5x and minimal configurations (exported at 0xA0000), calls API, blinks.
 
 ### Uploading
