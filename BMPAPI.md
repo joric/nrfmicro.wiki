@@ -137,6 +137,8 @@ It does just a few very basic things (will be eventually deleted and merged into
 * ws2812-based RGB strip, built in [nRFMicro](https://github.com/joric/nrfmicro/wiki) status LED
 * virtual COM port via USB, microshell and dfu handler
 
+Figures the monolithic version can actually make USB work (can't make it work in split version so far).
+
 ## Misc
 
 
