@@ -1,4 +1,4 @@
-## Version 1.3
+## 1.3
 
 This section is about the [upcoming 1.3 revision](https://github.com/joric/nrfmicro/releases/tag/1.3).
 
