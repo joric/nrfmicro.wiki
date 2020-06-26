@@ -1,3 +1,5 @@
+## QMK
+
 The nRF5x-compatible QMK fork is maintaned by [sekigon-gonnoc](https://github.com/sekigon-gonnoc). My copy is always a little bit outdated, so please base all your keyboards off his repository. You will also need my [custom_board.h](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/board/custom_board.h) for the nRFMicro pin definitions. Note that nrf52 fork will never be officially merged into QMK, because QMK apparently сonflicts with the Nordic licensing terms.
 
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52 (original fork by sekigon)
@@ -7,8 +9,11 @@ The nRF5x-compatible QMK fork is maintaned by [sekigon-gonnoc](https://github.co
 
 Example keyboards moved to my [QMK wiki](https://github.com/joric/qmk/wiki), you can start from the [Jorne BLE](https://github.com/joric/qmk/wiki/jorne_ble) article.
 
-* Also try alternative firmware by [jpconstantineau](https://www.reddit.com/user/jpconstantineau), it's much simpler than QMK: [[Bluemicro]] (recommended!)
-* My take on open-sourcing the BLE-Micro-Pro "Default Firmware" bootloader: [[BMPAPI]]
+* Also my take on open-sourcing the BLE-Micro-Pro "Default Firmware" bootloader: [[BMPAPI]] (doesn't work yet)
+
+## Bluemicro
+
+* There's an alternative firmware by [jpconstantineau](https://www.reddit.com/user/jpconstantineau), it's much simpler than QMK: [[Bluemicro]] (recommended!)
 
 ## Bootloader
 
