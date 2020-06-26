@@ -21,7 +21,7 @@ Without the shielding the MCU is about flush with the midmount USB connector (3.
 
 ![](https://i.imgur.com/RJkMWJZ.jpg)
 
-## Version 1.2 Pre-Release
+## 1.2
 
 This section is about [nRFMicro 1.2 Pre-Release](https://github.com/joric/nrfmicro/releases/tag/1.2) (this is the only board with the High Voltage mode).
 
