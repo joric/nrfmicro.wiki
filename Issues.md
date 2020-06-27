@@ -13,14 +13,6 @@ There are no capacitors on the 1.3 board. E73 modules already has a few large 4.
 
 As for USB input for TP4054 (MCP73831) the reason for the input capacitor is to ensure that the chip is stable and doesn't oscillate. Those issues are commmon with bad switched mode PSUs but USB should be perfectly stable. Also the battery essentially works as a capacitor, doesn't really need one.
 
-### Unshielding the module
-
-1.2+ revisions are supposed to be unshielded. Shelding is soldered in 4 places and pretty hard to remove. You can try sticking tweezers into a corner and slightly pry the case open on one side so you could use tweezers as a tension wrench, then heat all the solder joints one by one and remove the shielding.
-
-Without the shielding the MCU is about flush with the midmount USB connector (3.2 mm). Ceramic antenna is a little bit higher (3.5 mm). Shielding adds up to 4.5 mm total, that's quite a lot.
-
-![](https://i.imgur.com/RJkMWJZ.jpg)
-
 ## 1.2
 
 This section is about [nRFMicro 1.2 Pre-Release](https://github.com/joric/nrfmicro/releases/tag/1.2) (this is the only board with the High Voltage mode).
@@ -121,6 +113,15 @@ Video:
 Aside from super-tight tolerances that need a fine soldering tip and soldering external 3.3V for flashing the bootloader, I somehow managed to fry the nRF52840 while testing the board (VCC is now shorted to GND). I blame High Voltage mode (maybe accidently shorted 5V to something). Large caps seem okay. Some of the smaller capacitors are shorted, not sure if it's caps or MCU, checking 0201 caps could be problematic because they're just so small. Second board worked okay though. Related issue:
 
 * https://devzone.nordicsemi.com/f/nordic-q-a/8520/nrf51822-showing-short-in-power-after-it-is-first-powered-on-a-custom-board
+
+### Unshielding the module
+
+1.2+ revisions are supposed to be unshielded. Shelding is soldered in 4 places and pretty hard to remove. You can try sticking tweezers into a corner and slightly pry the case open on one side so you could use tweezers as a tension wrench, then heat all the solder joints one by one and remove the shielding.
+
+Without the shielding the MCU is about flush with the midmount USB connector (3.2 mm). Ceramic antenna is a little bit higher (3.5 mm). Shielding adds up to 4.5 mm total, that's quite a lot.
+
+![](https://i.imgur.com/RJkMWJZ.jpg)
+
 
 ## Version 1.1 issues
 
