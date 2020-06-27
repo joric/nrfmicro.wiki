@@ -16,7 +16,7 @@ The nRF5x-compatible nrf52 QMK fork is maintaned by [sekigon-gonnoc](https://git
 
 If you got your nRFMicro with a preinstalled bootloader you can skip to [Keyboard firmware](#keyboard-firmware).
 
-I use a standard [Adafruit nRF52 Bootloader](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases). You don't need to flash Softdevice, it's already merged:
+I use a standard [Adafruit nRF52 Bootloader](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases). You don't need to flash Softdevice, it's already merged.
 
 * [pca10056_bootloader-0.2.10_s140_6.1.1.hex](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.2.11/pca10056_bootloader-0.2.11_s140_6.1.1.hex) for nRFMicro 0.03+ (nRF52840-based boards)
 
