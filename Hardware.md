@@ -42,7 +42,7 @@ I'm using 301230 Li-Po batteries, they sit flush and fit snugly between two 3.5 
 
 * https://www.aliexpress.com/item/32831998939.html 301230, 80(110?) mAh, $8.81 for 10 pcs
 
-Avoid reverse polarity! 1N5819 or MCP73831 fry first. Non-chargeable batteries need desoldering the charger PROG resistor (it is software-controlled in revision 1.3).
+Avoid reverse polarity! 1N5819 or MCP73831 fry first. Non-chargeable batteries need desoldering the charger PROG resistor (it is software-controlled in revision 1.3 so there's no 4.2V right away, you have to enable the charger first).
 
 ### SWD Programmer
 
