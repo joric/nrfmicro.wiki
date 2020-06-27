@@ -249,7 +249,7 @@ Use objdump to make sure if it's properly compiled:
 
 `arm-none-eabi-objdump -d -D -C _build/nrf52840_xxaa.out | less`
 
-It builds fine with this .ld but doesn't call anything (apparently I also need to modify the UICR region from the bootloader).
+Example BMPAPI builds fine with this .ld but doesn't call anything (apparently I also need to modify the UICR region from the bootloader).
 
 ```js
 MEMORY
