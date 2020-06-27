@@ -169,6 +169,8 @@ nrf_gpio_pin_set(POWER_PIN); // set power on
 nrf_gpio_pin_clear(POWER_PIN); // set power off
 ```
 
+Since versions 1.2+ it works in reverse (mosfet turns off VCC at logical 1).
+
 ### Switch Pin
 
 Pin 0.26 is connected to the battery switch via 10K resistor and detects whether the battery switch (SW1) is ON or OFF in wired mode. The switch disconnects the battery from the BT module, but not from the Li-Po charger. Used as wireless/wired mode flag in [Jian BLE](https://github.com/joric/qmk/blob/nrf52-jian/keyboards/jian_ble/master/master.c#L37) while USB is plugged in:
