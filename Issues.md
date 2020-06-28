@@ -1,47 +1,5 @@
 See [Releases](https://github.com/joric/nrfmicro/releases) section for details about specific revision.
 
-**Contents**
-
-- [Versions](#versions)
-  * [1.3](#13)
-    + [Capacitors](#capacitors)
-  * [1.2](#12)
-    + [Schematic](#schematic)
-    + [High Voltage mode in 1.2](#high-voltage-mode-in-12)
-    + [Power Switch](#power-switch)
-    + [Unregulated output](#unregulated-output)
-    + [Charger](#charger)
-      - [MCP73811 issues](#mcp73811-issues)
-      - [Other chargers](#other-chargers)
-    + [Voltage drop from EXT_VCC source](#voltage-drop-from-ext-vcc-source)
-    + [Reversibility issues](#reversibility-issues)
-    + [Soldering issues](#soldering-issues)
-    + [Unshielding the module](#unshielding-the-module)
-  * [1.1](#11)
-    + [TRRS cable messes up the Switch pin on nRFMicro 1.1](#trrs-cable-messes-up-the-switch-pin-on-nrfmicro-11)
-      - [Video](#video)
-    + [Measuring battery voltage while charging](#measuring-battery-voltage-while-charging)
-      - [MCP73811](#mcp73811)
-        * [3.1 Charge Enable Input (CE)](#31-charge-enable-input--ce-)
-      - [3.5 Current Regulation Set (PROG)](#35-current-regulation-set--prog-)
-    + [Battery leak via battery voltage measuring circuit](#battery-leak-via-battery-voltage-measuring-circuit)
-    + [Battery leak on RGB keyboards](#battery-leak-on-rgb-keyboards)
-      - [Disabling external GND](#disabling-external-gnd)
-      - [Disabling external VCC](#disabling-external-vcc)
-      - [Keyboard mods (new keyboards with old controllers)](#keyboard-mods--new-keyboards-with-old-controllers-)
-- [Bluetooth pairing](#bluetooth-pairing)
-  * [Slave to Master](#slave-to-master)
-  * [Master to computer](#master-to-computer)
-- [Misc](#misc)
-  * [PCBS.io plot options](#pcbsio-plot-options)
-- [TODO](#todo)
-  * [Long term future plans (no TBD)](#long-term-future-plans--no-tbd-)
-- [High voltage mode](#high-voltage-mode)
-  * [Related topics](#related-topics)
-  * [Reference layouts](#reference-layouts)
-  * [Internal regulator issues](#internal-regulator-issues)
-  * [Charging current for MCP73831 vs limiting resisor](#charging-current-for-mcp73831-vs-limiting-resisor)
-
 ## Versions
 
 See https://github.com/joric/nrfmicro/releases section for version descriptions.
@@ -208,11 +166,13 @@ Currently there's no place on the board for another SOT23 mosfet to cut power of
 If you're wondering what's MCP73812 it has CE pin but doesn't have digital power selector, it's Rprog-controlled.
 
 ##### MCP73811
-###### 3.1 Charge Enable Input (CE)
+
+* 3.1 Charge Enable Input (CE)
 A logic High enables battery charging. A logic Low
 disables battery charging. The charge enable input is
 compatible with 1.8V logic.
-##### 3.5 Current Regulation Set (PROG)
+
+* 3.5 Current Regulation Set (PROG)
 For the MCP73811, the current regulation set input
 (PROG) functions as a digital input selection. A logic
 Low selects a 85 mA charge current; a logic High
