@@ -38,10 +38,9 @@ Q2   |C88051|1|SOT-23-3 | AO3406 | N-MOSFET   |[$0.95 / 50](https://www.aliexpre
 
 ### Batteries
 
-I'm using 301230 Li-Po batteries, they sit flush and fit snugly between two 3.5 mm Pro Micro headers ([picture](https://i.imgur.com/ZJabnat.jpg)). Battery uses B+ (or RAW) and GND pins (check for 4.2V charging voltage after assembly). 
+I'm using 301230 Li-Po batteries, they sit flush and fit snugly between two hotswap headers ([picture](https://i.imgur.com/ZJabnat.jpg)). Battery uses B+ (or RAW) and GND pins (check for 4.2V charging voltage after assembly). 
 
 * https://www.aliexpress.com/item/32831998939.html 301230, 80(110?) mAh, $8.81 for 10 pcs
-* [3.5mm pin headers](https://www.aliexpress.com/item/32899635835.html) (5 pcs) to hotswap OLEDs and Pro Micros. Also [10 pcs](https://www.aliexpress.com/item/32888288845.html) lot (cheaper).
 
 Avoid reverse polarity! 1N5819 or MCP73831 fry first. Non-chargeable batteries need desoldering the charger PROG resistor (it is software-controlled in revision 1.3 so there's no 4.2V right away, you have to enable the charger pin).
 
