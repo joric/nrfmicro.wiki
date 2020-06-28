@@ -1,3 +1,7 @@
+See https://github.com/joric/nrfmicro/releases section for brief version descriptions.
+
+**Contents**
+
 - [Versions](#versions)
   * [1.3](#13)
     + [Capacitors](#capacitors)
