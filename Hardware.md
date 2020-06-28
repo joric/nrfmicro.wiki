@@ -44,6 +44,18 @@ I'm using 301230 Li-Po batteries, they sit flush and fit snugly between two 3.5 
 
 Avoid reverse polarity! 1N5819 or MCP73831 fry first. Non-chargeable batteries need desoldering the charger PROG resistor (it is software-controlled in revision 1.3 so there's no 4.2V right away, you have to enable the charger pin).
 
+#### Battery Life
+
+Author of https://github.com/sekigon-gonnoc/BLE-Micro-Pro commented on battery life on twitter:
+
+* https://twitter.com/_gonnoc/status/1108306431579553794
+
+_It higly depends on configuration and connection parameters which determine delay. With default parameters in master-slave configuration, current is 300uA while typing, <100uA in stanby (keyboard is connecting but you don't type), and <1uA in deep-sleep mode (no connection)._
+
+So at 0.2mA average it discharges a 130 mAh battery in about 130/0.2 = 650 hours (27 days). With 2500 mAh battery that would be about 2500/0.2 = 12500 hours (520 days).
+
+Also check out this video by [jpconstantineau](https://github.com/jpconstantineau) (he counts 1.2-1.5 mA average): https://youtu.be/bMEYIw4oQrw
+
 ### SWD Programmer
 
 To flash the bootloader you may need either J-Link or ST-LINK/V2 or the Bluepill board. Original J-Link is pretty expensive, generic ST-LINK/V2 [can't unlock nRF52](https://stackoverflow.com/a/52723152/1191438) so the only option left is Bluepill. Bluepill needs Blackmagic firmware and external UART to program the Blackmagic firmware, but it also provides an additional virtual COM port for debugging.
