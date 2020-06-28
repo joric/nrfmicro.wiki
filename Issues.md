@@ -1,4 +1,4 @@
-See [Releases](https://github.com/joric/nrfmicro/releases) section for details.
+See [Releases](https://github.com/joric/nrfmicro/releases) section for details about specific revision.
 
 **Contents**
 
