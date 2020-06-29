@@ -73,6 +73,8 @@ To upgrade Bluepill, hook up an UART adapter first (A9 - RX, A10 - TX). Set Blue
 
 Read more about flashing the Bluepill here: https://github.com/joric/bluetosis/wiki/Uploading. Read more about unlocking and flashing the nRFMicro bootloader in the [[Software]] article. 
 
+* Random Bluepill versions have wrong resistors, read how to fix here https://github.com/joric/bluetosis/issues/13
+
 ## Soldering
 
 This board does not need a hot air station, and can be done entirely with a soldering iron.
