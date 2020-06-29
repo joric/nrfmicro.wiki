@@ -66,7 +66,7 @@ You will need nRF52 SDK (namely nRF5_SDK_15.0.0_a53641a) to build the firmware:
 
 #### Linux and Windows 10 (WSL 1)
 
-You will need following packages:
+WSL1 is 10+ times faster than WSL2 if you work off NTFS partition. You will need following packages:
 
 `sudo apt-get install make gcc unzip wget zip gcc-avr binutils-avr avr-libc dfu-programmer dfu-util gcc-arm-none-eabi binutils-arm-none-eabi libnewlib-arm-none-eabi`
 
