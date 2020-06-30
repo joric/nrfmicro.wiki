@@ -25,6 +25,8 @@ As for USB input for TP4054 (MCP73831) the reason for the input capacitor is to 
 
 ![](https://i.imgur.com/zwncX5b.png)
 
+![](https://i.imgur.com/Pvq5TO2.jpg)
+
 ### 1.2
 
 This section is about [nRFMicro 1.2 Pre-Release](https://github.com/joric/nrfmicro/releases/tag/1.2) (this is the only board with the High Voltage mode).
