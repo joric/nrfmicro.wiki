@@ -138,6 +138,12 @@ Testing firmware for nRFMicro (copy this file to the USB Mass Storage device):
 
 Use any spare through-hole LED for testing. Connect LED+ to VCC pin and test all the Pro Micro GPIO pins consequently with LED- via 1K resistor. LED should blink on all GPIO pins. If it doesn't blink, it's mostly bad soldering on the underside pins (maybe you forgot to pre-tin them), add more solder to the pads on the other side and heat them well to fill the gaps.
 
+## Issues
+
+* Double reset doesn't work in 1.1
+
+This is pretty obvious when EXT_GND is off (on nRFMicro 1.1 and the stable firmware) reset button doesn't work too because it uses external GND bus. Either use tweezers on B- and RST or send "dfu" to the debugging serial port to reset to bootloader programmatically. Possible software solution would be checking if usb is USB plugged in and enable the power accordingly. Will fix.
+
 ## Videos
 
 * https://youtu.be/hTTLyR1nII0 soldering and flashing nRFMicro 0.03
