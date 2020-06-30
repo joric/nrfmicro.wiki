@@ -146,7 +146,11 @@ There's an issue with Reset because GND is off by default, use tweezers on B- an
 
 ## Videos
 
-* https://youtu.be/hTTLyR1nII0 soldering and flashing nRFMicro 0.03
+Soldering and flashing nRFMicro 0.03 (https://youtu.be/hTTLyR1nII0):
+
+[![](http://img.youtube.com/vi/hTTLyR1nII0/hqdefault.jpg)](https://youtu.be/hTTLyR1nII0)
+
+* https://youtu.be/hTTLyR1nII0 
 * https://youtu.be/ZUOJoJSWu-E video from [jpconstantineau](https://www.reddit.com/user/jpconstantineau) about E73 soldering
 * https://youtu.be/3ojTlSJr4NA another video from [jpconstantineau](https://www.reddit.com/user/jpconstantineau)
 * https://youtu.be/7bNX6ZIGcIc assembling nRFMicro 1.1
