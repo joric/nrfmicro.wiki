@@ -142,7 +142,7 @@ Use any spare through-hole LED for testing. Connect LED+ to VCC pin and test all
 
 * Double reset doesn't work
 
-There's an issue with Reset because GND is off by default, use tweezers on B- and RST instead of GND and RST to reset the module (double reset to open the USB drive). You can also send "dfu" to the serial port. Software solution would be checking if usb is USB plugged in and enabling the power automatically (fixed in latest firmware). Affected revisions are 1.0 and 1.1.
+There's an issue with Reset because GND is off by default, use tweezers on B- and RST instead of GND and RST to reset the module (double reset to open the USB drive). Software solution would be checking if usb is USB plugged in and enabling the power automatically (fixed in latest firmware). You can also send "dfu" to the serial port. Affected revisions are 1.0 and 1.1.
 
 ## Videos
 
