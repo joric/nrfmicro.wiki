@@ -50,7 +50,7 @@ timeout 1
 copy flash.uf2 e:\
 ```
 
-### Building from IDE
+### Building from Arduino IDE
 
 Open the `BlueMicro_BLE\firmware\firmware.ino` file in Arduino IDE, then:
 
