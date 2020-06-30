@@ -48,7 +48,7 @@ timeout 1
 copy flash.uf2 e:\
 ```
 
-You can also use Arduino IDE somehow to build the firmware, haven't really tried, see documentation.
+You can also use Arduino IDE (open and build .ino file?), haven't really tried, see documentation:
 
 * http://bluemicro.jpconstantineau.com
 
