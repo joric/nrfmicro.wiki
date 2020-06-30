@@ -140,9 +140,9 @@ Use any spare through-hole LED for testing. Connect LED+ to VCC pin and test all
 
 ## Issues
 
-* Double reset doesn't work in 1.1
+* Double reset doesn't work
 
-This is pretty obvious when EXT_GND is off (on nRFMicro 1.1 and the stable firmware) reset button doesn't work too because it uses external GND bus. Either use tweezers on B- and RST. You can also send "dfu" to the debugging serial port to reset to bootloader programmatically. Software solution would be checking if usb is USB plugged in and enabling the power.
+When GND is off reset button doesn't work because it uses external GND bus (revisions 1.0 and 1.1). Use tweezers on B- and RST. You can also send "dfu" to the serial port. Software solution would be checking if usb is USB plugged in and enabling the power automatically (fixed in latest firmware).
 
 ## Videos
 
