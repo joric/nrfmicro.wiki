@@ -104,6 +104,8 @@ See example firmware and all the hardware keyboard shortcuts here: https://githu
 
 * https://beta.docs.qmk.fm/tutorial/newbs_getting_started
 
+TL;DR install msys2, read (or run) [qmk/util/msys2_install.sh](https://github.com/qmk/qmk_firmware/blob/master/util/msys2_install.sh) for dependencies.
+
 #### Windows and ARM toolchain
 
 
