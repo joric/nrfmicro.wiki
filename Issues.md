@@ -19,6 +19,12 @@ There are no capacitors on the 1.3 board. E73 modules already has a few large 4.
 
 As for USB input for TP4054 (MCP73831) the reason for the input capacitor is to ensure that the chip is stable and doesn't oscillate. Those issues are commmon with bad switched mode PSUs but USB should be perfectly stable. Also the battery works as a capacitor, doesn't really need one.
 
+#### Overlapping courtyards
+
+1.3 footprints are kind of messed up for the JLCPCB SMT assembly I guess. Too much overlapping courtyards. Couldn't do it without overlapping. It's probably fixable with 0402 resistors, figures they have 0402 parts in the basic catalog.
+
+![](https://i.imgur.com/zwncX5b.png)
+
 ### 1.2
 
 This section is about [nRFMicro 1.2 Pre-Release](https://github.com/joric/nrfmicro/releases/tag/1.2) (this is the only board with the High Voltage mode).
