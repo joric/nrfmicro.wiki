@@ -23,7 +23,8 @@ There are usually three configurations in the keyboard folder: "master", "left" 
 //#define USE_LFXO      // Board uses 32khz crystal for LF
 #define USE_LFRC    // Board uses RC for LF
 ```
-* Use this bat file to build bluemicro firmware for corne (left is master, right is slave):
+
+### Building from command line
 
 ```bat
 @echo off
@@ -34,7 +35,8 @@ cd %root%/build/windows
 
 set keyboard=crkbd
 set keymap=jpconstantineau
-set role=left
+:: left is master, right is slave
+set role=left 
 
 powershell ./build.ps1 %keyboard%:%keymap%:%role% -nrf52840
 set path=C:\SDK\gcc-arm-none-eabi-8-2018-q4-major-win32\bin;%path%
@@ -48,9 +50,26 @@ timeout 1
 copy flash.uf2 e:\
 ```
 
-You can also use Arduino IDE (open and build .ino file?), haven't really tried, see documentation:
+### Building from IDE
 
-* http://bluemicro.jpconstantineau.com
+Open the `BlueMicro_BLE\firmware\firmware.ino` file in Arduino IDE, then:
+
+* copy the following files from your favorite keyboard example in the keyboard folder into the "firmware" folder (Same place as the ino file)
+  - keyboard_config.h
+  - keymap.cpp
+  - keymap.h
+* choose the correct board: "Nordic nRF52840DK (PCA10056)". Don't choose nrf52840 feather - they mix GPIO/Pin numbers...
+* compile
+
+If you have nicenano:
+
+* select your serial port where your nicenano is connected
+* upload
+
+If you have nRFMicro:
+
+* There are upload scripts in: `AppData\Local\Arduino15\packages\adafruit\hardware\nrf52\0.20.1`: `boards.txt` and `platform.txt`. Modify them add your upload scripts there somehow.
+* Alternatively, use Sketch->Export compiled binary in Arduino IDE, it puts hex file into .ino directory. Convert it to UF2 with uf2conv.py, double press reset, and copy to the USB drive.
 
 ## Issues
 
