@@ -142,7 +142,7 @@ Use any spare through-hole LED for testing. Connect LED+ to VCC pin and test all
 
 * Double reset doesn't work
 
-When GND is off reset button doesn't work because it uses external GND bus (revisions 1.0 and 1.1). Use tweezers on B- and RST. You can also send "dfu" to the serial port. Software solution would be checking if usb is USB plugged in and enabling the power automatically (fixed in latest firmware).
+When GND is off reset button doesn't work because it uses external GND bus. You can reset using B- and RST instead of GND and RST. You can also send "dfu" to the serial port. Software solution would be checking if usb is USB plugged in and enabling the power automatically (fixed in latest firmware).  Affected revisions are 1.0 and 1.1.
 
 ## Videos
 
