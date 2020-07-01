@@ -1,5 +1,5 @@
 ## Build log
-* 2020-07-01 - First 1.3 soldered by NOT ME, USB works, advertises via Bluetooth. [image1](https://i.imgur.com/0R0EtCE.jpg) [image2](https://i.imgur.com/V8NAHbv.jpg) [image3](https://i.imgur.com/gVP20zi.jpg)
+* 2020-07-01 - First 1.3 soldered by NOT ME, USB works, advertises via Bluetooth. [pic.1](https://i.imgur.com/0R0EtCE.jpg) [pic.2](https://i.imgur.com/V8NAHbv.jpg) [pic.3](https://i.imgur.com/gVP20zi.jpg)
 * 2020-06-30 - 1.3 PCBs shipped from PCBS.io
 * 2020-06-16 - 1.3 PCBs shipped from PCBWay
 * 2020-06-11 - Drafted [1.3 pre-release](https://github.com/joric/nrfmicro/releases/tag/1.3) (3.3V regulator mode, no inductor), ordered PCBs for testing.
