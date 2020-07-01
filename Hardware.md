@@ -103,9 +103,9 @@ TL;DR: 1.1 is reversible and has an on/off switch on board. 1.3 is thinner but i
 * [820K and 2M resistors (0603 packages)](https://www.aliexpress.com/item/32847135098.html) for the battery voltage measuring circuit
 * [Schottky 1N5819 diode is now SOD-323](https://www.aliexpress.com/item/32849879904.html) (smaller)
 
-![](https://i.imgur.com/Pvq5TO2.jpg)
+It's currently in testing stage. Read more about 1.3 here https://github.com/joric/nrfmicro/wiki/Issues#13
 
-Read more about possible 1.3 issues here https://github.com/joric/nrfmicro/wiki/Issues#13
+![](https://i.imgur.com/Pvq5TO2.jpg)
 
 ### Solder Jumpers
 
