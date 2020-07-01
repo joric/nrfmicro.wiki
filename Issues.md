@@ -13,7 +13,7 @@ I like how 1.3 turns out. really clean and short traces, 0.2 tolerance everywher
 * No more high voltage mode (caused a lot of problems)
 * Regulated 3.3V output for the VCC pin
 
-You can check pin mapping on the pictures to fix bad soldering and find free GPIO pins (there's no lack of free pins on that board).
+See check pin mapping to fix bad soldering and find free GPIO pins (there's no lack of free pins on that board).
 
 front | back
 ---|---
