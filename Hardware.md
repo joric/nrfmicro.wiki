@@ -105,6 +105,8 @@ TL;DR: 1.1 is reversible and has an on/off switch on board. 1.3 is thinner but i
 
 ![](https://i.imgur.com/Pvq5TO2.jpg)
 
+Read more about possible 1.3 issues here https://github.com/joric/nrfmicro/wiki/Issues#13
+
 ### Solder Jumpers
 
 Many split keyboards use upside down mounted Pro Micros. You can use solder jumpers to keep the antenna side up. top 4 rows of pins can be flipped by those jumpers, bottom 8 rows of pins could be just remapped, see [custom_board.h](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/board/custom_board.h) (build with `CFLAGS +=-DFLIPPED_NRFMICRO`).
