@@ -13,6 +13,11 @@ I like how 1.3 turns out. really clean and short traces, 0.2 tolerance everywher
 * No more high voltage mode (caused a lot of problems)
 * Regulated 3.3V output for the VCC pin
 
+front | back
+---|---
+![](https://github.com/joric/nrfmicro/raw/devel-1.3/hardware/plot/nrfmicro-Front.png)|![](https://github.com/joric/nrfmicro/raw/devel-1.3/hardware/plot/nrfmicro-Back.png)
+
+
 #### Capacitors
 
 There are no capacitors on the 1.3 board. E73 modules already has a few large 4.7uF inside the module, one is on the VDD pin. So all the regulated stuff on the output is covered with a large 4.7 uF cap.
