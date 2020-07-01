@@ -1,7 +1,12 @@
 This article is about nrf52 QMK branch, the most mature software up to date. Keyboards moved to [QMK wiki](https://github.com/joric/qmk/wiki) (see [Jorne BLE](https://github.com/joric/qmk/wiki/jorne_ble)).
 
+## Alternative firmware
+
 * There's also an article about alternative firmware by [jpconstantineau](https://www.reddit.com/user/jpconstantineau), it's simpler than QMK: [[Bluemicro]] (recommended!)
 * Also check out my take on open-sourcing the BLE-Micro-Pro "Default Firmware" bootloader: [[BMPAPI]] (doesn't work yet)
+
+## Alternative Bluetooth stacks
+
 * https://www.zephyrproject.org (GPL2+ licensed Bluetooth platform, sadly not a library)
 * https://github.com/apache/mynewt-nimble (NimBLE - open source SoftDevice for Nordic). NimBLE (same license as ChibiOS) looks promising for [merging into QMK upstream](https://discord.com/channels/440868230475677696/568161140534935572/717858292445216820). Finally! Sadly up to date NimBLE lacks any keyboard-related samples or even [reference HID implementation](https://github.com/apache/mynewt-nimble/pull/37).
 
