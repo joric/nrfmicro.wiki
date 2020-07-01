@@ -17,6 +17,7 @@ front | back
 ---|---
 ![](https://github.com/joric/nrfmicro/raw/devel-1.3/hardware/plot/nrfmicro-Front.png)|![](https://github.com/joric/nrfmicro/raw/devel-1.3/hardware/plot/nrfmicro-Back.png)
 
+![](https://i.imgur.com/Pvq5TO2.jpg)
 
 #### Capacitors
 
@@ -29,8 +30,6 @@ As for USB input for TP4054 (MCP73831) the reason for the input capacitor is to 
 1.3 footprints are kind of messed up for the JLCPCB SMT assembly I guess. Too much overlapping courtyards. Couldn't do it without overlapping. It's probably fixable with 0402 resistors, they have some 0402 parts in the basic catalog. But don't seem to have ANY SOT-23-5 P-MOSFETS in the basic catalog (https://jlcpcb.com/parts).
 
 ![](https://i.imgur.com/zwncX5b.png)
-
-![](https://i.imgur.com/Pvq5TO2.jpg)
 
 ### 1.2
 
