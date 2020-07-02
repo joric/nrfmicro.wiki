@@ -27,15 +27,17 @@ Pro-Micro compatible. Uses midmount USB-C connector. Has nRF52840 soldered on bo
 * https://nicekeyboards.com (shop)
 * https://docs.nicekeyboards.com (documentation)
 
-![](https://i.imgur.com/zwSb4ak.jpg)
+Build log:
 
 * [2020-04-12](https://discord.gg/CHd6hUy), _I just ordered v0.2 with a fixed power system from my PCB maker. I expect to get them in a month... Maybe. I'm currently using two of these to type on a split Lily58 Pro wirelessly-sort of. The firmware I'm using is a modified version of QMK that has a lot of shortfalls. If v0.2 turns out good, and I have a base level firmware working, I will start a group buy._
 * 2020-04-23, Nice!nano 0.2 is finished (features external 3.3V AP2112 LDO).
 * 2020-04-25, Nice!nano 1.0 design exposes 21 pins via thru hole and 2 extra pad pins on the back for a total of 23 pins (changed the pin layout of 009, 010, 106, and 104).
 * 2020-05-29, the final, more public IC posted to r/mk and r/mm.
-* 2020-06-20, GB started and finished. 1000 boards sold, 700 sold in the first hour.
+* 2020-06-20, GB started and finished. 1000 boards sold in about 2 hours.
 
-#### Pinout
+
+
+![](https://i.imgur.com/zwSb4ak.jpg)
 
 ![](https://i.imgur.com/rox9dad.png)
 
