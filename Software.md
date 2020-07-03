@@ -24,7 +24,7 @@ You have to get SWD programmer to flash the bootloader. I use [Bluepill](https:/
 
 ### Unlocking nRF52 and flashing bootloader
 
-Modules arrive factory-locked, you have to unlock them first (just once). After unlocking the module you can flash Adafruit bootloader the standard way (via SWD). You can also flash userspace firmware this way but bootloader enables easier USB updates. First line is unlock, second line is flash:
+Modules arrive factory-locked, you have to unlock them first (just once). After unlocking the module you can flash Adafruit bootloader the standard way (via SWD). You can also flash userspace firmware this way but bootloader enables easier USB updates. ST-LINK/V2 needs [firmware upgrade](See https://mvdlande.wordpress.com/2015/10/05/cmsis-dap-on-a-cheap-st-link-v2-mini-adapter/) to unlock. First line is unlock, second line is flash:
 
 #### J-Link
 
@@ -32,7 +32,6 @@ Modules arrive factory-locked, you have to unlock them first (just once). After 
 * `nrfjprog -f nrf52 --program bootloader.hex --sectorerase`
 
 #### ST-LINK/V2
-See https://mvdlande.wordpress.com/2015/10/05/cmsis-dap-on-a-cheap-st-link-v2-mini-adapter/
 
 * `openocd -d2 -f interface/cmsis-dap.cfg -f target/nrf52.cfg -c "nrf52.dap apreg 1 0x04 0x01"`
 * `openocd -f interface/stlink.cfg -f target/nrf52.cfg -c "gdb_flash_program enable" -c "gdb_breakpoint_override hard" -c "init" -c "reset halt" -c "flash write_image erase ./bootloader.hex"`
