@@ -222,11 +222,11 @@ Version 1.3 has a software controllable charger:
 ```cpp
 #define PROG_PIN GPIO(0,5)
 ...
-nrf_gpio_cfg_output(PROG_PIN); nrf_gpio_pin_clear(PROG_PIN); // enable charger (set prog to ground)
+nrf_gpio_cfg_output(PROG_PIN); nrf_gpio_pin_clear(PROG_PIN); // enable charger (prog to ground, 10K ~= 100 mA)
 ...
 nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_NOPULL); // disable charget (set prog pin to float)
 ...
-nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_PULLDONW); // enable low-current mode (prog resistor + 13K pulldown)
+nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_PULLDONW); // low-current mode for small batteries (10K+13K ~= 43 mA)
 ```
 
 ## Alternative Bluetooth stacks
