@@ -226,7 +226,7 @@ nrf_gpio_cfg_output(PROG_PIN); nrf_gpio_pin_clear(PROG_PIN); // enable charger (
 ...
 nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_NOPULL); // disable charget (set prog pin to float)
 ...
-nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_PULLDONW); // enable low-current mode (prog resistor + 13K internal pulldown)
+nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_PULLDONW); // enable low-current mode (prog resistor + 13K pulldown)
 ```
 
 ## Alternative Bluetooth stacks
