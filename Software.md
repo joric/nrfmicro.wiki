@@ -219,7 +219,7 @@ uint16_t get_vcc() {
 
 Version 1.3 has a software controllable charger:
 
-```
+```cpp
 #define PROG_PIN GPIO(0,5)
 ...
 nrf_gpio_cfg_output(PROG_PIN); nrf_gpio_pin_clear(PROG_PIN); // enable charger (set prog to ground)
