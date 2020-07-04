@@ -217,14 +217,14 @@ uint16_t get_vcc() {
 
 ### Charger Pin
 
-Version 1.3 has a software controllable charger (you DON't need to disable it if the battery is charged, it happens automatically):
+Version 1.3 has a software controllable charger (you DON't need to disable it if the battery is charged):
 
 ```cpp
 #define PROG_PIN GPIO(0,5)
 ...
-nrf_gpio_cfg_output(PROG_PIN); nrf_gpio_pin_clear(PROG_PIN); // enable charger for 100+ mAh batteries (prog to ground, 10K ~= 100 mA)
+nrf_gpio_cfg_output(PROG_PIN); nrf_gpio_pin_clear(PROG_PIN); // enable for 100+ mAh batteries (prog to ground, 10K ~= 100 mA)
 ...
-nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_NOPULL); // disable charger for non-chargeable batteries (prog to float)
+nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_NOPULL); // disable for non-chargeable batteries (prog to float)
 ...
 nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_PULLDONW); // low-current mode for LIR2032 batteries (10K+13K ~= 43 mA)
 ```
