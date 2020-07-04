@@ -226,7 +226,7 @@ nrf_gpio_cfg_output(PROG_PIN); nrf_gpio_pin_clear(PROG_PIN); // 100+ mAh batteri
 ...
 nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_NOPULL); // non-chargeable batteries (prog to float)
 ...
-nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_PULLDONW); // low-current mode for LIR2032 batteries (10K+13K ~= 43 mA)
+nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_PULLDONW); // LIR2032 batteries (low-current mode, 10K+13K ~= 43 mA)
 ```
 
 ## Alternative Bluetooth stacks
