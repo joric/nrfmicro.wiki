@@ -67,7 +67,7 @@ Note that Adafruit UF2 bootloader also supports uploading via DFU. When you pres
 
 * double press reset (or send "dfu" command via microshell if you were using QMK firmware)
 * select your serial port where your board is connected
-* upload via Arduino IDE
+* upload via Arduino IDE (press "upload" button)
 
 #### Uploading (UF2)
 
