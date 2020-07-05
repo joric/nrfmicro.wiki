@@ -23,7 +23,7 @@ P1.6  |B5    |PIN12 |PIN13 |B6    |P1.11
 
 * P0.18 - RESET
 * P1.10 - BLUE_LED
-* P0.26 - SWITCH_PIN (since 0.03)
+* P0.26 - SWITCH_PIN (since 0.03 to 1.1)
 * P1.09 - POWER_PIN (since 1.0)
 * P0.04 - BATTERY_PIN (since 1.1)
 * P0.07 - STAT (since 1.2)
