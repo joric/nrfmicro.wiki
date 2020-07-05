@@ -28,16 +28,11 @@ There are usually three configurations in the keyboard folder: "master", "left" 
 
 ```bat
 @echo off
-
 set root=%~dp0
-
 cd %root%/build/windows
-
 set keyboard=crkbd
 set keymap=jpconstantineau
-:: left is master, right is slave
-set role=left 
-
+set role=left :: left is master, right is slave
 powershell ./build.ps1 %keyboard%:%keymap%:%role% -nrf52840
 set path=C:\SDK\gcc-arm-none-eabi-8-2018-q4-major-win32\bin;%path%
 cd %~dp0
