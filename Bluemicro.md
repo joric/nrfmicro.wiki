@@ -77,11 +77,8 @@ To blink on start put this into `firmware_main.cpp`:
 void setupMatrix(void) {
     #define LED_PIN (32+10) //1.10  = 32+10
     pinMode(LED_PIN, OUTPUT);
-    for (int i=0; i<4; i++) {
-      digitalWrite(LED_PIN, i%2 ? LOW : HIGH );
-      delay(200);
-    }
-   ...
+    for (int i=0; i<4; i++) { digitalWrite(LED_PIN, i%2 ? LOW : HIGH ); delay(200); }
+    ...
 }
 ```
 
