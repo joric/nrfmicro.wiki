@@ -36,6 +36,7 @@ These pins are available on the back side via through hole pads:
 * P1.04
 * P1.02
 * P1.00
+* P0.22
 * P0.07
 * P0.12
 * P0.26 (not used since 1.2)
@@ -44,6 +45,8 @@ These pins are available on the top side of the module:
 
 * P0.00 (XL1)
 * P0.01 (XL2)
+
+So there are at least 6-7 free pins (9 including the top side)
 
 ### E73-2G4M08S1C Pinout
 
