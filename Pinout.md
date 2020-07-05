@@ -29,7 +29,7 @@ P1.6  |B5    |PIN12 |PIN13 |B6    |P1.11
 * P0.07 - STAT (since 1.2)
 * P0.05 - PROG (since 1.2)
 
-### Unassigned (free) pins
+### nRFMicro unassigned (free) pins
 
 These pins are available on the back side via through hole pads:
 
