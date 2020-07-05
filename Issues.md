@@ -33,6 +33,12 @@ As for USB input for TP4054 (MCP73831) the reason for the input capacitor is to 
 
 ![](https://i.imgur.com/zwncX5b.png)
 
+#### Free pins!!!
+
+There are 7 free pins only on the underside. You can also solder to some pins on the top of the module (at least XL1/XL2 are free), it'll survive.
+
+![](https://i.imgur.com/yOWrqIM.jpg)
+
 ### 1.2
 
 This section is about [nRFMicro 1.2 Pre-Release](https://github.com/joric/nrfmicro/releases/tag/1.2) (this is the only board with the High Voltage mode).
