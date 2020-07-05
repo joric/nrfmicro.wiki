@@ -61,12 +61,12 @@ Open the `BlueMicro_BLE\firmware\firmware.ino` file in Arduino IDE, then:
 * choose the correct board: "Nordic nRF52840DK (PCA10056)". Don't choose nrf52840 feather - they mix GPIO/Pin numbers...
 * compile
 
-If you have nicenano:
+#### Bluemicro:
 
-* select your serial port where your nicenano is connected
+* select your serial port where your Bluemicro is connected
 * upload
 
-If you have nRFMicro:
+#### nRFMicro:
 
 * There are upload scripts in: `AppData\Local\Arduino15\packages\adafruit\hardware\nrf52\0.20.1`: `boards.txt` and `platform.txt`. Modify them and add your upload scripts there somehow.
 * Alternatively, use Sketch->Export compiled binary in Arduino IDE, it puts hex file into .ino directory. Convert it to UF2 with uf2conv.py, double press reset, and copy to the USB drive.
