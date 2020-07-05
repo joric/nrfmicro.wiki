@@ -15,6 +15,11 @@ I like how 1.3 turns out. really clean and short traces, 0.2 tolerance everywher
 
 See check pin mapping to fix bad soldering and find free GPIO pins (there's no lack of free pins on that board).
 
+There are 7 free pins only on the underside. You can also solder to some pins on the top of the module (at least XL1/XL2 are free), it'll survive. So 9 free pins overall, maybe more.
+
+![](https://i.imgur.com/yOWrqIM.jpg)
+
+
 front | back
 ---|---
 ![](https://github.com/joric/nrfmicro/raw/devel-1.3/hardware/plot/nrfmicro-Front.png)|![](https://github.com/joric/nrfmicro/raw/devel-1.3/hardware/plot/nrfmicro-Back.png)
@@ -32,12 +37,6 @@ As for USB input for TP4054 (MCP73831) the reason for the input capacitor is to 
 1.3 footprints are kind of messed up for the JLCPCB SMT assembly I guess. Too much overlapping courtyards. Couldn't do it without overlapping. It's probably fixable with 0402 resistors, they have some 0402 parts in the basic catalog. But don't seem to have ANY SOT-23-5 P-MOSFETS in the basic catalog (https://jlcpcb.com/parts).
 
 ![](https://i.imgur.com/zwncX5b.png)
-
-#### Free pins!!!
-
-There are 7 free pins only on the underside. You can also solder to some pins on the top of the module (at least XL1/XL2 are free), it'll survive.
-
-![](https://i.imgur.com/yOWrqIM.jpg)
 
 ### 1.2
 
