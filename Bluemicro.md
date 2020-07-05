@@ -65,7 +65,7 @@ Open the `BlueMicro_BLE\firmware\firmware.ino` file in Arduino IDE, then:
 
 Note that Adafruit UF2 bootloader also supports uploading via DFU. When you press reset twice there's also a DFU COM port arrives along with the USB drive. It's really easier and more convenient to upload via COM port than dealing with UF2 files.
 
-* double press reset (or send "dfu" command via microshell)
+* double press reset (or send "dfu" command via microshell if you were using QMK firmware)
 * select your serial port where your board is connected
 * upload via Arduino IDE
 
