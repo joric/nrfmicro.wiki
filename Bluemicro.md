@@ -35,7 +35,7 @@ set keymap=jpconstantineau
 set role=left
 powershell ./build.ps1 %keyboard%:%keymap%:%role% -nrf52840
 set path=C:\SDK\gcc-arm-none-eabi-8-2018-q4-major-win32\bin;%path%
-cd %~dp0
+cd %root%
 set file=%root%/output/crkbd/%keyboard%-%keymap%-%role%.hex
 python ./uf2conv.py %file% -c -f 0xADA52840 || exit
 echo Waiting for the UF2 drive. Press Reset twice...
