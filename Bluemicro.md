@@ -61,12 +61,15 @@ Open the `BlueMicro_BLE\firmware\firmware.ino` file in Arduino IDE, then:
 * choose the correct board: "Nordic nRF52840DK (PCA10056)". Don't choose nrf52840 feather - they mix GPIO/Pin numbers...
 * compile
 
-#### Uploading (Bluemicro)
+#### Uploading (DFU)
 
-* select your serial port where your Bluemicro is connected
-* upload
+Note that Adafruit UF2 bootloader also supports uploading via DFU. When you press reset twice there's also a DFU COM port arrives along with the USB drive. It's really easier and more convenient than dealing with UF2 files.
 
-#### Uploading (nRFMicro)
+* double press reset (or send "dfu" command via microshell)
+* select your serial port where your board is connected
+* upload via Arduino IDE
+
+#### Uploading (UF2)
 
 * There are upload scripts in: `AppData\Local\Arduino15\packages\adafruit\hardware\nrf52\0.20.1`: `boards.txt` and `platform.txt`. Modify them and add your upload scripts there somehow.
 * Alternatively, use Sketch->Export compiled binary in Arduino IDE, it puts hex file into .ino directory. Convert it to UF2 with uf2conv.py, double press reset, and copy to the USB drive.
