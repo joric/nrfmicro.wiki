@@ -69,6 +69,22 @@ Note that Adafruit UF2 bootloader also supports uploading via DFU. When you pres
 * There are upload scripts in: `AppData\Local\Arduino15\packages\adafruit\hardware\nrf52\0.20.1`: `boards.txt` and `platform.txt`. Modify them and add your upload scripts there somehow.
 * Alternatively, use Sketch->Export compiled binary in Arduino IDE, it puts hex file into .ino directory. Convert it to UF2 with uf2conv.py, double press reset, and copy to the USB drive.
 
+## Misc
+
+To blink on start put this into `firmware_main.cpp`:
+
+```
+void setupMatrix(void) {
+    #define LED_PIN (32+10) //1.10  = 32+10
+    pinMode(LED_PIN, OUTPUT);
+    for (int i=0; i<4; i++) {
+      digitalWrite(LED_PIN, i%2? LOW : HIGH );
+      delay(200);
+    }
+...
+}
+```
+
 ## Issues
 
 This firmware uses XTAL (external 32.768 KHz crystal) by default. If you don't have it on the board it can advertise via Bluetooth but would not be able to connect. Since there's no XTAL on the lastest revisions of nRFMicro, you need to edit `pca10056\variant.h` in the board package and set `USE_LFRC` as default.
