@@ -39,7 +39,7 @@ These pins are available on the back side via through hole pads:
 * P0.22
 * P0.07
 * P0.12
-* P0.26 (not used since 1.2)
+* P0.26 (free since 1.2)
 
 These pins are available on the top side of the module:
 
