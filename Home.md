@@ -5,9 +5,15 @@ Welcome to the nRFMicro hardware wiki!
 * See [[Status]] article for the recent updates.
 * nRFMicro-based keyboards wiki moved here: http://github.com/joric/qmk/wiki
 
-## Disclaimer
-
-The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro) board and [nrf52]( https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52) QMK firmware branch by [sekigon-gonnoc](https://github.com/sekigon-gonnoc). I've made my own version using E73 module and other cheap components instead of rare Japanese ones. I've also added Li-Po charger, USB Type-C and a physical ON/OFF switch on board. There's almost no wiggle room on a board this size so I had to remap GPIO pins to the closest positions (see [[Pinout]]). The rest is taken from the [Adafruit Feather schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png) almost verbatim (see [[Alternatives]]), considering E73-2G4M08S1C modules have different layout and lack a few pins.
+## FAQ
+* Do you sell them?
+* **No. It's a DIY project for kids. It's NOT suitable for mass production. See [[PCBA]].**
+* What's the battery life?
+* **2 weeks on a 100 mAh battery, a year on a 2500 mAh battery. Charger is built in.**
+* Do I still need TRRS cable for the wireless split keyboard?
+* **No. But it's supported in wired mode (no charging over TRRS though).**
+* Is there a noticeable lag while typing?
+* **BLE latency is officially 1.3 ms, so no, there's virtually no lag.**
 
 ## How to Build
 
@@ -20,22 +26,17 @@ Current version is 1.1. See [[Hardware]] article for BOM and soldering. See [[So
 * Supports wired split keyboards via USB-C, MicroUSB and I2C/Serial extension cables
 * Runs fully wireless split keyboards over Bluetooth, does NOT need TRRS cables or receivers
 
-## FAQ
-* Do you sell them?
-* **No. It's a DIY project for kids. It's NOT suitable for mass production. See [[PCBA]].**
-* What's the battery life?
-* **2 weeks on a 100 mAh battery, a year on a 2500 mAh battery. Charger is built in.**
-* Do I still need TRRS cable for the wireless split keyboard?
-* **No. But it's supported in wired mode (no charging over TRRS though).**
-* Is there a noticeable lag while typing?
-* **BLE latency is officially 1.3 ms, so no, there's virtually no lag.**
-
 ### Comparison table
 
 Board | MCU | Architecture | Clock | Flash | RAM 
 ---|---|---|---|---|---
 nRFMicro | nRF52840 | 32-bit Cortex M4 | 64 Mhz | 1 Mb | 256 Kb
 Pro Micro | ATmega32u4 | 8-bit AVR | 8/16 Mhz (3.3V/5V) | 32 Kb | 2.5 Kb
+
+## Disclaimer
+
+The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro) board and [nrf52]( https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52) QMK firmware branch by [sekigon-gonnoc](https://github.com/sekigon-gonnoc). I've made my own version using E73 module and other cheap components instead of rare Japanese ones. I've also added Li-Po charger, USB Type-C and a physical ON/OFF switch on board. There's almost no wiggle room on a board this size so I had to remap GPIO pins to the closest positions (see [[Pinout]]). The rest is taken from the [Adafruit Feather schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png) almost verbatim (see [[Alternatives]]), considering E73-2G4M08S1C modules have different layout and lack a few pins.
+
 
 ## Pictures
 
