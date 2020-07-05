@@ -280,7 +280,7 @@ Not widely available but have a higher chance to be merged into QMK (better lice
 
 ## Non-wireless boards
 
-This section is given just for the reference
+This section is just for the reference
 
 ### Elite-C
 
