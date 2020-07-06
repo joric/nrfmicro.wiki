@@ -13,10 +13,13 @@ I like how 1.3 turns out. really clean and short traces, 0.2 tolerance everywher
 * No more high voltage mode (caused a lot of problems)
 * Regulated 3.3V output for the VCC pin
 
+#### 1.3 free pins
+
 There are 7 free pins only on the underside. You can also solder to some pins on the top of the module (at least XL1/XL2 are free), it'll survive. So 9 free pins overall, maybe more. See [[Pinout]] (there's no lack of free pins on that board).
 
 ![](https://i.imgur.com/yOWrqIM.jpg)
 
+#### 1.3 layout
 
 front | back
 ---|---
