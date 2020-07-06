@@ -25,6 +25,8 @@ front | back
 ---|---
 ![](https://github.com/joric/nrfmicro/raw/devel-1.3/hardware/plot/nrfmicro-Front.png)|![](https://github.com/joric/nrfmicro/raw/devel-1.3/hardware/plot/nrfmicro-Back.png)
 
+#### Soldering
+
 ![](https://i.imgur.com/Pvq5TO2.jpg)
 
 #### Capacitors
