@@ -15,7 +15,7 @@ Welcome to the nRFMicro hardware wiki!
 * Is there a noticeable lag while typing?
 * **BLE latency is officially 1.3 ms, so no, there's virtually no lag.**
 * Can it switch between bluetooth devices?
-* **QMK firmware supports ADV_ID0..ADV_ID4 keycodes to switch between 5 host devices.**
+* **QMK firmware supports ADV_ID0 ... ADV_ID4 keycodes to switch between 5 host devices.**
 
 ## How to Build
 
