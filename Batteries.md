@@ -32,4 +32,4 @@ Check out this video by [jpconstantineau](https://github.com/jpconstantineau) (h
 
 ### Summary
 
-I don't think QMK is really better than [[Bluemicro]] firmware in terms of battery consumption, it looks pretty unrealistic now. According to tests both QMK and Bluemicro work about 2 weeks on a 301230 LiPo battery.
+I don't think QMK is really better than [[Bluemicro]] firmware in terms of battery consumption, it looks pretty unrealistic now. According to tests both QMK and Bluemicro work for about 2 weeks on a 301230 LiPo battery.
