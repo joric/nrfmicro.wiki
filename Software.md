@@ -190,7 +190,7 @@ if (nrf_gpio_pin_read(SWITCH_PIN)) {
 
 Switch pin is obsolete in 1.2+ version because there's no physical on/off switch on board anymore.
 
-### Battery pin
+### Battery Pin
 
 I was under impression 0.26 could be configured as an analog pin but it only detects two logic levels. After bridging 0.26 to analog pin (currently 0.04/AIN2) it's possible to read the actual voltage. If you use 10K resistor and the internal pull-down of 13kOhms, you get a useable range of 2.37V (at 4.2V) to 1.36 (at 2.4V). Newer revisions use fixed 820K/2M divider. Code in question ([adc.c](https://github.com/joric/qmk/blob/nrf52-jorne/tmk_core/protocol/nrf/nrf52/adc.c#L50)):
 
