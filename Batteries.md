@@ -30,4 +30,6 @@ So at 0.2mA average it discharges a 130 mAh battery in about 130/0.2 = 650 hours
 
 Check out this video by [jpconstantineau](https://github.com/jpconstantineau) (he counts 1.2-1.5 mA average): https://youtu.be/bMEYIw4oQrw
 
+### Summary
+
 I don't think QMK is really better than [[Bluemicro]] firmware in terms of battery consumption, it looks pretty unrealistic now. According to tests both QMK and Bluemicro work about 2 weeks on a 301230 LiPo battery.
