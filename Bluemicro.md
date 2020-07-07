@@ -50,6 +50,8 @@ Note that Adafruit UF2 bootloader also supports uploading via DFU. When you pres
 
 ### Building from command line
 
+This method does not require copying files, you just use the keyboard configuration folder.
+
 ```bat
 @echo off
 set root=%~dp0
