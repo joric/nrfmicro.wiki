@@ -92,20 +92,6 @@ The soldering scheme for 1.1 is the same as for 1.0. Previous versions moved to 
 
 * Version 1.0 needs bridging 0.26 to analog pin (0.04/AIN2) to read the actual battery voltage (version 1.1 already has this bridge).
 
-### Newer revisions
-
-Version [1.3-pre-release](https://github.com/joric/nrfmicro/releases/tag/1.3) is a little bit thinner, but it's non-reversible and there is no on/off switch on board. If you have parts for 1.1 and want to build 1.3 for testing you just need the midmount connector, 820K/2M resistors (same 0603 packages) and a smaller (SOD-323) diode. [TP4054 charger](https://www.aliexpress.com/item/32903061307.html) is the same as MCP73831, but a little bit cheaper.
-
-TL;DR: 1.1 is reversible and has an on/off switch on board. 1.3 is thinner but its NOT TESTED so it might not work at all i could miss a trace or something.
-
-* https://pcbs.io/share/rb5Oj (1.3 PCBs, $3.77 for 4 pcs including shipping)
-* [Midmount USB-C connector for 1.6 mm PCBs](https://www.aliexpress.com/item/32998900371.html)
-* [820K and 2M resistors (0603 packages)](https://www.aliexpress.com/item/32847135098.html) for the battery voltage measuring circuit
-* [Schottky 1N5819 diode is now SOD-323](https://www.aliexpress.com/item/32849879904.html) (smaller)
-
-It's currently in testing stage. Read more about 1.3 here https://github.com/joric/nrfmicro/wiki/Issues#13
-
-![](https://i.imgur.com/Pvq5TO2.jpg)
 
 ### Solder Jumpers
 
@@ -131,6 +117,22 @@ _An external 32 kHz crystal will give lower average current consumption than usi
 3. _The run current or the RC is 0.8 µA instead of 0.4 µA for a typical crystal._
 
 _In total, this gives 8-10 µA extra average current consumption. Depending on application, this may be enough to justify the cost and board space for a crystal._
+
+### Newer revisions
+
+Version [1.3-pre-release](https://github.com/joric/nrfmicro/releases/tag/1.3) is a little bit thinner, but it's non-reversible and there is no on/off switch on board. If you have parts for 1.1 and want to build 1.3 for testing you just need the midmount connector, 820K/2M resistors (same 0603 packages) and a smaller (SOD-323) diode. [TP4054 charger](https://www.aliexpress.com/item/32903061307.html) is the same as MCP73831, but a little bit cheaper.
+
+TL;DR: 1.1 is reversible and has an on/off switch on board. 1.3 is thinner but its NOT TESTED so it might not work at all i could miss a trace or something.
+
+* https://pcbs.io/share/rb5Oj (1.3 PCBs, $3.77 for 4 pcs including shipping)
+* [Midmount USB-C connector for 1.6 mm PCBs](https://www.aliexpress.com/item/32998900371.html)
+* [820K and 2M resistors (0603 packages)](https://www.aliexpress.com/item/32847135098.html) for the battery voltage measuring circuit
+* [Schottky 1N5819 diode is now SOD-323](https://www.aliexpress.com/item/32849879904.html) (smaller)
+
+It's currently in testing stage. Read more about 1.3 here https://github.com/joric/nrfmicro/wiki/Issues#13
+
+![](https://i.imgur.com/Pvq5TO2.jpg)
+
 
 ## Testing
 
