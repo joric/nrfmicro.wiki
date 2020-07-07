@@ -108,4 +108,4 @@ You can't just replace `pca10056` with `feather52840sense`, `cplaynrf52840` or `
 
 Building in Arduino IDE is a killer feature no doubt (also built in DFU uploading), but if you're using Arduino IDE, you have to copy  keyboard files to the main folder (this the official way for now, so don't blame me on that). Copying doesn't seem too convenient (you also have to copy and compile twice, for left and right halves).
 
-Adding defines to the firmware.ino probably could be better (could also select hardware configuration there). Maybe even use a local config.h so one could contribute keymaps and build things in IDE without altering the rest of the repository.
+Adding defines to `firmware.ino` probably could be better (could also select hardware configuration there). Maybe even use a local config.h so one could contribute keymaps and build things in IDE without altering the rest of the repository.
