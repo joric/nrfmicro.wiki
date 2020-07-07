@@ -28,7 +28,7 @@ There are usually three configurations in the keyboard folder: "master", "left" 
 
 Open the `BlueMicro_BLE\firmware\firmware.ino` file in Arduino IDE, then:
 
-* copy the following files from your favorite keyboard example in the keyboard folder into the "firmware" folder, same place as the ino file (copying files is the official way for now so don't blame me on that, you also need to copy and build twice, for left and right halves):
+* copy the following files from your favorite keyboard example in the keyboard folder into the "firmware" folder, same place as the ino file:
   - keyboard_config.h
   - keymap.cpp
   - keymap.h
@@ -87,6 +87,8 @@ void setupMatrix(void) {
 
 ## Issues
 
+### External crystal
+
 This firmware uses XTAL (external 32.768 KHz crystal) by default. If you don't have it on the board it can advertise via Bluetooth but would not be able to connect. Since there's no XTAL on the lastest revisions of nRFMicro, you need to edit `pca10056\variant.h` in the board package and set `USE_LFRC` as default:
 
 ```cpp
@@ -95,3 +97,7 @@ This firmware uses XTAL (external 32.768 KHz crystal) by default. If you don't h
 ```
 
 You can't just replace `pca10056` with `feather52840sense`, `cplaynrf52840` or `cluenrf52840` in the build script, these boards don't use XTAL but they are not supported by this firmware (it uses `pca10056` pin definitions).
+
+### Build system
+
+Building things in Arduino IDE is super sweet, a killer feature no doubt (also built in DFU uploading), but if you're using Arduino IDE, you have to copy  keyboard files to the main folder (this the official way for now, so don't blame me on that). Copying doesn't seem too convenient (you also have to copy and compile twice, for left and right halves). Adding defines to the firmware.ino probably could be better (could also select hardware configuration there). The main problem you're modifying the copies of the files, unless you symlink them or something. Maybe use a temp local file like a local config.h so one could contribute keymaps and build things in IDE without altering the system files.
