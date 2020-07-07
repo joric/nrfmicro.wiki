@@ -4,19 +4,20 @@ I'm using 301230 (3.0x12x30mm) Li-Po batteries, they sit flush and fit snugly be
 
 Battery uses B+ (or RAW) and GND pins, check for 4.2V charging voltage after flashing (newer versions can disable the charger in software, older versions need desoldering the PROG resistor). Avoid reverse polarity! 1N5819 or MCP73831 fry first.
 
-#### Video
+## Video
 
 [![](https://i.imgur.com/ZJabnat.jpg)](https://youtu.be/CsANtp6a3YU?t=166)
 
 
-#### 80 mAh vs 110 mAh controversy
+## 80 mAh vs 110 mAh controversy
 
 Latest batches come without 110 mAh printing. I'm not sure if they are 110 mAh or 80 mAh (probably the latter, they are pretty small, but all the 301230 batteries, even declared as 110 mAh look precisely the same). New batch vs old batch, [same seller](https://www.aliexpress.com/item/32831998939.html):
 
 ![](https://i.imgur.com/EnNckLC.jpg)
 
-#### Battery Life
+## Battery Life
 
+### QMK
 Author of https://github.com/sekigon-gonnoc/BLE-Micro-Pro commented on battery life on twitter:
 
 * https://twitter.com/_gonnoc/status/1108306431579553794
@@ -25,4 +26,7 @@ _It higly depends on configuration and connection parameters which determine del
 
 So at 0.2mA average it discharges a 130 mAh battery in about 130/0.2 = 650 hours (27 days). With 2500 mAh battery that would be about 2500/0.2 = 12500 hours (520 days).
 
-Also check out this video by [jpconstantineau](https://github.com/jpconstantineau) (he counts 1.2-1.5 mA average): https://youtu.be/bMEYIw4oQrw
+### Bluemicro
+
+Check out this video by [jpconstantineau](https://github.com/jpconstantineau) (he counts 1.2-1.5 mA average): https://youtu.be/bMEYIw4oQrw
+I don't think QMK is really better than [[Bluemicro]] firmware in terms of battery consumption, it looks pretty unrealistic.
