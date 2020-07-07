@@ -4,7 +4,7 @@ I'm using 301230 (3.0x12x30mm) Li-Po batteries, they sit flush and fit snugly be
 
 Battery uses B+ (or RAW) and GND pins, check for 4.2V charging voltage after flashing (newer versions can disable the charger in software, older versions need desoldering the PROG resistor). Avoid reverse polarity! 1N5819 or MCP73831 usually fry first.
 
-See [[Software#charger-pin]] about configuring a charger.
+See [[Software#charger-pin]] about configuring a charger in latest revisions.
 
 ## Video
 
