@@ -1,4 +1,4 @@
-I'm using 301230 Li-Po batteries, they sit flush and fit snugly between two hotswap headers. Battery uses B+ (or RAW) and GND pins (check for 4.2V charging voltage after assembly). 
+I'm using 301230 Li-Po batteries, they sit flush and fit snugly between two hotswap headers. Battery uses B+ (or RAW) and GND pins, check for 4.2V charging voltage after assembly (newer versions need enabling the charger in software).
 
 * https://www.aliexpress.com/item/32831998939.html 301230, 80(110?) mAh, $8.81 for 10 pcs
 
