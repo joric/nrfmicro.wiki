@@ -2,8 +2,7 @@ I'm using 301230 Li-Po batteries, they sit flush and fit snugly between two hots
 
 * https://www.aliexpress.com/item/32831998939.html 301230, 80(110?) mAh, $8.81 for 10 pcs
 
-Battery uses B+ (or RAW) and GND pins, check for 4.2V charging voltage after assembly (newer versions need enabling the charger in software).
-Avoid reverse polarity! 1N5819 or MCP73831 fry first.
+Battery uses B+ (or RAW) and GND pins, check for 4.2V charging voltage after assembly (newer versions need enabling the charger in software, older versions needed desoldering the PROG resistor). Avoid reverse polarity! 1N5819 or MCP73831 fry first.
 
 #### Video
 
