@@ -4,13 +4,16 @@ I'm using 301230 Li-Po batteries, they sit flush and fit snugly between two hots
 
 Avoid reverse polarity! 1N5819 or MCP73831 fry first. Non-chargeable batteries need desoldering the charger PROG resistor.
 
-Latest batches come without printing. I'm not sure if they are 110 mAh or 80 mAh (probably the latter, they are pretty small, but all the 301230 batteries, even declared as 110 mAh look precisely the same). New batch vs old batch, same seller:
-
-![](https://i.imgur.com/EnNckLC.jpg)
-
 #### Video
 
 [![](https://i.imgur.com/ZJabnat.jpg)](https://youtu.be/CsANtp6a3YU?t=166)
+
+
+#### 80 mAh vs 110 mAh controversy
+
+Latest batches come without printing. I'm not sure if they are 110 mAh or 80 mAh (probably the latter, they are pretty small, but all the 301230 batteries, even declared as 110 mAh look precisely the same). New batch vs old batch, [same seller](https://www.aliexpress.com/item/32831998939.html):
+
+![](https://i.imgur.com/EnNckLC.jpg)
 
 #### Battery Life
 
