@@ -147,7 +147,7 @@ Soldering and flashing nRFMicro 0.03 (https://youtu.be/hTTLyR1nII0):
 
 Youtube search:  https://www.youtube.com/results?search_query=nrfmicro
 
-### Newer revisions
+### Untested revisions
 
 Version [1.3-pre-release](https://github.com/joric/nrfmicro/releases/tag/1.3) is a little bit thinner, but it's non-reversible and there is no on/off switch on board. If you have parts for 1.1 and want to build 1.3 for testing you just need the midmount connector, 820K/2M resistors (same 0603 packages) and a smaller (SOD-323) diode. [TP4054 charger](https://www.aliexpress.com/item/32903061307.html) is the same as MCP73831, but a little bit cheaper.
 
