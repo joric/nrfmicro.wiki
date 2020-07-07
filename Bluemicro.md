@@ -84,6 +84,12 @@ void setupMatrix(void) {
     ...
 }
 ```
+To enable charger in 1.3+ revisions:
+```
+    #define PROG_PIN 5 // 0.05
+    pinMode(PROG_PIN, OUTPUT);
+    digitalWrite(PROG_PIN, 0); // enable charger
+```
 
 ## Issues
 
