@@ -28,7 +28,7 @@ There are usually three configurations in the keyboard folder: "master", "left" 
 
 Open the `BlueMicro_BLE\firmware\firmware.ino` file in Arduino IDE, then:
 
-* copy the following files from your favorite keyboard example in the keyboard folder into the "firmware" folder (Same place as the ino file)
+* copy the following files from your favorite keyboard example in the keyboard folder into the "firmware" folder, same place as the ino file (copying files is the official way for now so don't blame me for that):
   - keyboard_config.h
   - keymap.cpp
   - keymap.h
