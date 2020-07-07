@@ -88,7 +88,7 @@ To enable charger in 1.3+ revisions:
 ```
     #define PROG_PIN 5 // 0.05
     pinMode(PROG_PIN, OUTPUT);
-    digitalWrite(PROG_PIN, 0); // enable charger
+    digitalWrite(PROG_PIN, 0); // enable charger (set PROG to ground)
 ```
 
 ## Issues
