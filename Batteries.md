@@ -1,8 +1,14 @@
-I'm using 301230 Li-Po batteries, they sit flush and fit snugly between two hotswap headers ([picture](https://i.imgur.com/ZJabnat.jpg)). Battery uses B+ (or RAW) and GND pins (check for 4.2V charging voltage after assembly). 
+I'm using 301230 Li-Po batteries, they sit flush and fit snugly between two hotswap headers. Battery uses B+ (or RAW) and GND pins (check for 4.2V charging voltage after assembly). 
 
 * https://www.aliexpress.com/item/32831998939.html 301230, 80(110?) mAh, $8.81 for 10 pcs
 
 Avoid reverse polarity! 1N5819 or MCP73831 fry first. Non-chargeable batteries need desoldering the charger PROG resistor.
+
+Latest batches come without printing. I'm not sure if they are 110 mAh or 80 mAh (probably the latter, they are pretty small, but so all the batteries declared as 110 mAh).
+
+![](https://i.imgur.com/EnNckLC.jpg)
+
+![](https://i.imgur.com/ZJabnat.jpg)
 
 #### Battery Life
 
