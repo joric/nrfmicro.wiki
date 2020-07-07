@@ -84,7 +84,7 @@ void setupMatrix(void) {
     ...
 }
 ```
-Use this to enable charger in 1.3+ revisions (put it next to the code above):
+Use this to enable charger in nRFMicro 1.3+ revisions (put it next to the code above):
 ```cpp
 #define PROG_PIN 5 // 0.05
 pinMode(PROG_PIN, OUTPUT);
