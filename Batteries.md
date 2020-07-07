@@ -8,7 +8,9 @@ Latest batches come without printing. I'm not sure if they are 110 mAh or 80 mAh
 
 ![](https://i.imgur.com/EnNckLC.jpg)
 
-![](https://i.imgur.com/ZJabnat.jpg)
+#### Video
+
+[![](https://i.imgur.com/ZJabnat.jpg)](https://youtu.be/CsANtp6a3YU?t=166)
 
 #### Battery Life
 
