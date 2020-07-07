@@ -24,27 +24,6 @@ There are usually three configurations in the keyboard folder: "master", "left" 
 #define USE_LFRC    // Board uses RC for LF
 ```
 
-### Building from command line
-
-```bat
-@echo off
-set root=%~dp0
-cd %root%/build/windows
-set keyboard=crkbd
-set keymap=jpconstantineau
-set role=left
-powershell ./build.ps1 %keyboard%:%keymap%:%role% -nrf52840
-set path=C:\SDK\gcc-arm-none-eabi-8-2018-q4-major-win32\bin;%path%
-cd %root%
-set file=%root%/output/crkbd/%keyboard%-%keymap%-%role%.hex
-python ./uf2conv.py %file% -c -f 0xADA52840 || exit
-echo Waiting for the UF2 drive. Press Reset twice...
-:loop
-if not exist e:\ goto :loop
-timeout 1
-copy flash.uf2 e:\
-```
-
 ### Building from Arduino IDE
 
 Open the `BlueMicro_BLE\firmware\firmware.ino` file in Arduino IDE, then:
@@ -68,6 +47,27 @@ Note that Adafruit UF2 bootloader also supports uploading via DFU. When you pres
 
 * There are upload scripts in: `AppData\Local\Arduino15\packages\adafruit\hardware\nrf52\0.20.1`: `boards.txt` and `platform.txt`. Modify them and add your upload scripts there somehow.
 * Alternatively, use Sketch->Export compiled binary in Arduino IDE, it puts hex file into .ino directory. Convert it to UF2 with uf2conv.py, double press reset, and copy to the USB drive.
+
+### Building from command line
+
+```bat
+@echo off
+set root=%~dp0
+cd %root%/build/windows
+set keyboard=crkbd
+set keymap=jpconstantineau
+set role=left
+powershell ./build.ps1 %keyboard%:%keymap%:%role% -nrf52840
+set path=C:\SDK\gcc-arm-none-eabi-8-2018-q4-major-win32\bin;%path%
+cd %root%
+set file=%root%/output/crkbd/%keyboard%-%keymap%-%role%.hex
+python ./uf2conv.py %file% -c -f 0xADA52840 || exit
+echo Waiting for the UF2 drive. Press Reset twice...
+:loop
+if not exist e:\ goto :loop
+timeout 1
+copy flash.uf2 e:\
+```
 
 ## Misc
 
