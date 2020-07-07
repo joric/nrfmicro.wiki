@@ -28,7 +28,7 @@ There are usually three configurations in the keyboard folder: "master", "left" 
 
 Open the `BlueMicro_BLE\firmware\firmware.ino` file in Arduino IDE, then:
 
-* copy the following files from your favorite keyboard example in the keyboard folder into the "firmware" folder, same place as the ino file (copying files is the official way for now so don't blame me on that):
+* copy the following files from your favorite keyboard example in the keyboard folder into the "firmware" folder, same place as the ino file (copying files is the official way for now so don't blame me on that, you also need to copy and build twice, for left and right halves):
   - keyboard_config.h
   - keymap.cpp
   - keymap.h
@@ -50,7 +50,7 @@ Note that Adafruit UF2 bootloader also supports uploading via DFU (Device Firmwa
 
 ### Building from command line
 
-This method does not require copying files, you just use the keyboard configuration folder.
+This method does not require copying files, you're using use the keyboard folder. Just set keyboard name and role (left/right).
 
 ```bat
 @echo off
