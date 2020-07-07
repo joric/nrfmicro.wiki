@@ -30,7 +30,7 @@ So at 0.2mA average it discharges a 130 mAh battery in about 130/0.2 = 650 hours
 
 ### Bluemicro
 
-Check out this video by [jpconstantineau](https://github.com/jpconstantineau) (he counts 1.2-1.5 mA average): https://youtu.be/bMEYIw4oQrw
+Check out this video by [jpconstantineau](https://github.com/jpconstantineau) (he got 1.2-1.5 mA average): https://youtu.be/bMEYIw4oQrw
 
 ### Summary
 
