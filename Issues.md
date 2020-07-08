@@ -297,8 +297,6 @@ Possible single SOT-23 package solution: [G5243A](https://www.aliexpress.com/ite
 
 Wire POWER_PIN to EN, GND to GND, VCC to IN, LVCC to OUT. Capacitors are not necessary.
 
-**You can also just use a voltage regulator such as AP2112K, there's EN pin.**
-
 * G5243A substitutes (high-side switch with active-high enable pin): AP2821, RT9724.
 * Other possible substitutes (different pinout):
 RT9711
@@ -322,6 +320,8 @@ SiP4610
 AAT4614
 R5523N
 SC1301A/B.
+
+**You can also just use a voltage regulator such as AP2112K, there's EN pin.**
 
 Another possible solution (the best, IMO, and the cheapest one) is just using a 3.3V regulator for the output. So you get 3.3V regulated output AND a trigger (there's EN pin on the regulator) and the problem is solved! I'm using AP2112K-3.3-TRG1, they cost just $6 for 100 pcs, or 6 cents a piece:
 
