@@ -234,7 +234,7 @@ nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_PULLDONW); // LIR2032 batteries (low-c
 * https://www.zephyrproject.org (GPL2+ licensed Bluetooth platform, but it's not a library)
 * https://github.com/apache/mynewt-nimble (NimBLE - open source SoftDevice for Nordic). NimBLE (same license as ChibiOS) looks promising for [merging into QMK upstream](https://discord.com/channels/440868230475677696/568161140534935572/717858292445216820). Sadly up to date NimBLE lacks any keyboard-related samples or even [reference HID implementation](https://github.com/apache/mynewt-nimble/pull/37).
 
-## Unsorted branches
+## Unsorted
 
 * https://github.com/luantty2/qmk (EEPROM fixes)
 * https://github.com/luantty2/nRF52840-instruction (useful info, encoder support)
