@@ -50,11 +50,11 @@ The way I'm doing it now is just two userspace apps, a hardware layer (bmpapi.uf
 The main issue for now is that USB CDC doesn't work as two apps, it only works as a single app. I have no idea why it's happening, but USB only works in a monolithic firmware built with origin 0x26000. Tried to change the upload order but it doesn't help. Probably linker script issues.
 
 Current code is in nRF5x folder, it's currently bootstraping itself (has a built in launcher to test USB code).
-if you want to test it in real conditions (as a binary blob) you just have to set `bmpapi.ld` back to normal:
+if you want to test it in real conditions (as a separate binary blob) you just have to set `bmpapi.ld` back to normal:
 
 ```diff
 -  FLASH (rx) : ORIGIN = 0x26000, LENGTH = 0xD2000
-+  FLASH (rx) : ORIGIN = 0x26000+0x16000, LENGTH = 0xD2000-0x16000*/
++  FLASH (rx) : ORIGIN = 0x26000+0x16000, LENGTH = 0xD2000-0x16000
 ```
 
 * 2020-06-25 Trying to run USB CDC in nrf5x (hangs in app_usbd_power_events_enable, only works as a single app)
