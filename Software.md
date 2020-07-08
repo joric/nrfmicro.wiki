@@ -14,8 +14,9 @@ The nRF5x-compatible nrf52 QMK fork is maintaned by [sekigon-gonnoc](https://git
 
 ### Unsorted
 
-* https://github.com/tsiank/dev_qmk_nrf52840_ciank
+* https://github.com/luantty2/qmk (EEPROM fixes)
 * https://github.com/luantty2/nRF52840-instruction
+* https://github.com/tsiank/dev_qmk_nrf52840_ciank
 * https://github.com/Lotlab/nrf52-keyboard
 
 ## Bootloader
