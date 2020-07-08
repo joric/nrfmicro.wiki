@@ -237,7 +237,7 @@ nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_PULLDONW); // LIR2032 batteries (low-c
 ## Unsorted branches
 
 * https://github.com/luantty2/qmk (EEPROM fixes)
-* https://github.com/luantty2/nRF52840-instruction (encoder support)
+* https://github.com/luantty2/nRF52840-instruction (useful info, encoder support)
 * https://github.com/tsiank/dev_qmk_nrf52840_ciank
 * https://github.com/Lotlab/nrf52-keyboard
 
