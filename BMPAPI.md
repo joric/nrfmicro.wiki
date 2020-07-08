@@ -58,7 +58,7 @@ if you want to test it in real conditions (as a separate binary blob) you just h
 ```
 
 If you do that, don't forget to upload a separate launcher app at 0x26000 (max size 0x16000), either my test launcher or the BMPAPI QMK version.
-I haven't even tried calling BLE softdevice functions from the blob, probably there would be the same problems as with USB CDC (init vectors or something, not sure why it doesn't work).
+I haven't even tried calling BLE softdevice functions from the blob, probably there would be the same problems as with USB CDC (init vectors or something, not sure why it doesn't work, blinker app works just fine).
 
 * 2020-06-25 Trying to run USB CDC in nrf5x (hangs in app_usbd_power_events_enable, only works as a single app)
 * 2020-06-24 Created launcher, QMK, nrf5x and minimal configurations (exported at 0xA0000), calls API, blinks.
