@@ -27,6 +27,8 @@ front | back
 
 #### Soldering
 
+ALl resistors and LEDs are in 0603 packages.
+
 ![](https://i.imgur.com/Pvq5TO2.jpg)
 
 #### Capacitors
