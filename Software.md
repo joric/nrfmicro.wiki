@@ -11,13 +11,13 @@ The nRF5x-compatible nrf52 QMK fork is maintaned by [sekigon-gonnoc](https://git
 * https://github.com/joric/qmk/tree/nrf52-jorne (my fork, RGB sync and EEPROM, see [jorne_ble](https://github.com/joric/qmk/wiki/jorne_ble))
 there)
 
-**Other QMK forks**
+**Related repositories**
 * https://github.com/chie4hao/qmk_firmware_nrf52840 (I took [eeprom.c](https://github.com/joric/qmk/blob/nrf52-jorne/tmk_core/common/nrf/eeprom.c) from here)
 * https://github.com/Lenbok/qmk_firmware/ (integration, staging and features by Lenbok)
 * https://github.com/luantty2/qmk (more EEPROM fixes, haven't checked this one)
 * https://github.com/luantty2/nRF52840-instruction (some documentation and encoder support)
 * https://github.com/tsiank/dev_qmk_nrf52840_ciank (something qmk, also see other repositories)
-* https://github.com/Lotlab/nrf52-keyboard (just something to read)
+* https://github.com/Lotlab/nrf52-keyboard (TMK-based nRF52840 firmware)
 
 ## Bootloader
 
