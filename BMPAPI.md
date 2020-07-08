@@ -57,6 +57,7 @@ if you want to test it in real conditions (as a separate binary blob) you just h
 +  FLASH (rx) : ORIGIN = 0x26000+0x16000, LENGTH = 0xD2000-0x16000
 ```
 
+If you do that, don't forget to upload a separate launcher app at 0x26000 (max size 0x16000), either my test launcher or the BMPAPI QMK version.
 I haven't even tried calling BLE softdevice functions from the blob, it's very likely I would face the same problems as with USB.
 
 * 2020-06-25 Trying to run USB CDC in nrf5x (hangs in app_usbd_power_events_enable, only works as a single app)
