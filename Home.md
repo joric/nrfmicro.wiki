@@ -11,15 +11,15 @@ Current version is 1.1. See [[Hardware]] article for BOM and soldering. See [[So
 
 ## FAQ
 * **Do you sell them?**
-* No. It's a DIY project for kids. It's NOT suitable for mass production. See [[PCBA]].
+  * No. It's a DIY project for kids. It's NOT suitable for mass production. See [[PCBA]].
 * **What's the battery life?**
-* 2 weeks on a 100 mAh battery, a year on a 2500 mAh battery. Charger is built in.
+  * 2 weeks on a 100 mAh battery, a year on a 2500 mAh battery. Charger is built in.
 * **Do I still need TRRS cable for the wireless split keyboard?**
-* No. But it's supported in wired mode (no charging over TRRS though).
+  * No. But it's supported in wired mode (no charging over TRRS though).
 * **Is there a noticeable lag while typing?**
-* BLE latency is officially 1.3 ms, so no, there's virtually no lag.
+  * BLE latency is officially 1.3 ms, so no, there's virtually no lag.
 * **Can it switch between bluetooth devices?**
-* QMK firmware supports ADV_ID0 ... ADV_ID4 keycodes to switch between 5 host devices.
+  * QMK firmware supports ADV_ID0 ... ADV_ID4 keycodes to switch between 5 host devices.
 
 ## nRFMicro Features
 * Built in KiCad and fully autorouted with [Freerouting](https://freerouting.org) (shouldn't be a problem to modify)
