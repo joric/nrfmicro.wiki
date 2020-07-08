@@ -12,7 +12,7 @@ The nRF5x-compatible nrf52 QMK fork is maintaned by [sekigon-gonnoc](https://git
 * https://github.com/Lenbok/qmk_firmware/ (integration, staging and features by Lenbok)
 * https://github.com/chie4hao/qmk_firmware_nrf52840 (took [eeprom.c](https://github.com/joric/qmk/blob/nrf52-jorne/tmk_core/common/nrf/eeprom.c) from there)
 * https://github.com/tsiank/dev_qmk_nrf52840_ciank
-* https://github.com/luantty2/qmk
+* https://github.com/luantty2/nRF52840-instruction
 
 ## Bootloader
 
