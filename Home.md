@@ -16,7 +16,7 @@ Current version is 1.1. See [[Hardware]] article for BOM and soldering. See [[So
 * 2 weeks on a 100 mAh battery, a year on a 2500 mAh battery. Charger is built in.
 * **Do I still need TRRS cable for the wireless split keyboard?**
 * No. But it's supported in wired mode (no charging over TRRS though).
-* **Is there a noticeable lag while typing?**
+* **Is there a lag while typing?**
 * BLE latency is officially 1.3 ms, so no, there's virtually no lag.
 * **Can it switch between bluetooth devices?**
 * QMK firmware supports ADV_ID0 ... ADV_ID4 keycodes to switch between 5 host devices.
