@@ -163,7 +163,7 @@ How the RGB sync feature works basically: master is NUS (Nordic UART Service) ce
 [![](http://img.youtube.com/vi/db0lufQQNZY/maxresdefault.jpg)](https://youtu.be/db0lufQQNZY)
 
 
-### Power mosfet
+### Power Pin
 
 Power mosfet (pin 1.09, since version 1.0) disconnects external GND to improve battery life for power hungry switchboards such as HHKB and SK6812 RGB LEDs (each LED consumes ~1mA of current when OFF). Keyboard matrix still works no matter what, because matrix connects to GND internally via MCU. Usage:
 
