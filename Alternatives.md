@@ -2,7 +2,7 @@
 
 ### BLE-Micro-Pro
 
-A board that started it all. Runs QMK firmware (open source [nrf52 branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52)). Pro-Micro compatible. Uses [Lairdtech BL654](https://www.lairdconnect.com/bl654-ble-modules-and-development-kits) module, assembled board sells for about $36. Schematic is open, but no PCB gerbers available for this board. Currently uses [[BMPAPI]] based QMK firmware. Very hard to assemble at home (lots of underside pins on the module).
+A board that started it all. Runs QMK firmware (open source [nrf52 branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52)). Pro-Micro compatible. Uses [Lairdtech BL654](https://www.lairdconnect.com/bl654-ble-modules-and-development-kits) module, assembled board sells for about $36. Schematic is open, but no PCB gerbers available for this board. Currently uses [[BMPAPI]] based QMK firmware. Very hard to assemble at home, ([Lairdtech BL654](https://github.com/joric/nrfmicro/wiki/Alternatives#lairdtech-bl654)) module has a lot of underside pins.
 
 * https://nogikes.booth.pm (Online shop, sells for 4000 JPY, about $36)
 * https://yushakobo.jp/shop/ble-micro-pro (online shop, sells for 4000 JPY)
@@ -11,7 +11,7 @@ A board that started it all. Runs QMK firmware (open source [nrf52 branch](https
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52
 * https://discord.gg/MqufYtS (Ble-Micro-Pro Discord channel, ask @_gonnoc)
 
-Ships with midmount USB-C and a preinstalled bootloader (BLE-Micro-Pro Default Firmware) that allows editing keyboard layouts and keyboard options as easy as editing text files on the internal USB drive. The module it uses ([Lairdtech BL654](https://github.com/joric/nrfmicro/wiki/Alternatives#lairdtech-bl654)) is not for handsoldering (lots of underside pins).
+Ships with midmount USB-C and a preinstalled bootloader (BLE-Micro-Pro Default Firmware) that allows editing keyboard layouts and keyboard options as easy as editing text files on the internal USB drive.
 
 ![](https://i.imgur.com/NcWXZKb.jpg)
 
