@@ -42,6 +42,8 @@ Target 2 is protected and "mon erase_mass" is the only available command on targ
 
 ## Keyboard firmware
 
+* https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52
+
 After flashing the bootloader press reset button twice within 500ms interval to boot to the UF2 Mass Storage device. 
 
 To flash the keyboard firmware you have to convert standard .hex to the UF2 format, using [uf2conv.py](https://github.com/Microsoft/uf2/blob/master/utils/uf2conv.py):
