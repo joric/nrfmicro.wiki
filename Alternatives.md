@@ -8,7 +8,7 @@
   * [Particle.io Xenon](#particleio-xenon)
   * [Arduino Nano 33 BLE](#arduino-nano-33-ble)
   * [BlueDuino Rev2](#blueduino-rev2)
-  * [Micro with 2.4G (?)](#micro-with-24g----)
+  * [Micro with 2.4G](#micro-with-24g)
 - [DIY Boards](#diy-boards)
   * [BlueMicro](#bluemicro)
   * [nrfMicro V2](#nrfmicro-v2)
@@ -133,7 +133,7 @@ Probably fully Pro Micro compatible (slightly larger so you can't use it on Corn
 
 ![](https://i.imgur.com/YvAHaor.jpg)
 
-### Micro with 2.4G (?)
+### Micro with 2.4G
 
 * https://www.aliexpress.com/item/32849563958.html
 
