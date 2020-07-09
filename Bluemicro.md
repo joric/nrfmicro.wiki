@@ -4,7 +4,7 @@ This article is about (nRFMicro-compatible) Bluemicro _firmware_. Read about Blu
 
 This is Adafruit nRF52 Arduino package-based firmware. You can build it either with build script or with Arduino IDE.
 
-* https://github.com/jpconstantineau/BlueMicro_BLE (I used the recent OLED branch at the time)
+* https://github.com/jpconstantineau/BlueMicro_BLE (I used the recent OLED branch, it also supports RGB LEDs)
 
 There are usually three configurations in the keyboard folder: "master", "left" and "right".
 
