@@ -11,7 +11,7 @@
   * [Micro with 2.4G (?)](#micro-with-24g----)
 - [DIY Boards](#diy-boards)
   * [BlueMicro](#bluemicro)
-- [nrfMicro V2](#nrfmicro-v2)
+  * [nrfMicro V2](#nrfmicro-v2)
 - [Modules](#modules)
   * [E73-2G4M08S1C](#e73-2g4m08s1c)
   * [Raytac MDBT50Q](#raytac-mdbt50q)
@@ -156,7 +156,7 @@ There also new BlueNano boards in the repository but they still don't support US
 
 ![](https://i.imgur.com/rNmEYr4.jpg)
 
-## nrfMicro V2
+### nrfMicro V2
 
 Forked from nRFMicro design by [jpconstantineau](https://www.reddit.com/user/jpconstantineau). Adds a separate battery measuring circuit. Same set of pins. Same voltage regulator (no high voltage mode). Has 32kHz crystal on board. MicroUSB-only. Non-reversible.
 
