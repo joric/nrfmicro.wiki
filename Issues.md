@@ -13,6 +13,14 @@ I like how 1.3 turns out. really clean and short traces, 0.2 tolerance everywher
 * No more high voltage mode (caused a lot of problems)
 * Regulated 3.3V output for the VCC pin
 
+#### Unshielding the module
+
+1.2+ revisions are supposed to be unshielded. Shelding is soldered in 4 places and pretty hard to remove. You can try sticking tweezers into a corner and slightly pry the case open on one side so you could use tweezers as a tension wrench, then heat all the solder joints one by one and remove the shielding.
+
+Without the shielding the MCU is about flush with the midmount USB connector (3.2 mm). Ceramic antenna is a little bit higher (3.5 mm). Shielding adds up to 4.5 mm total, that's quite a lot.
+
+![](https://i.imgur.com/RJkMWJZ.jpg)
+
 #### Free pins
 
 There are 7 free pins only on the underside. You can also solder to some pins on the top of the module (at least XL1/XL2 are free). So 9 free pins overall, maybe more. See [[Pinout]] (there's no lack of free pins on that board).
@@ -70,7 +78,7 @@ The only requirement is that you also populate a 10µH and a 15nH inductor betwe
 
 * http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip
 
-### Onboard LED issues
+#### Onboard LED issues
 
 Due to the low 1.8V core voltage we can't use regular onboard LED, voltage drop is too high. Blue LEDs don't work, green LEDs are super-dim, the best brightness you get with the red onboard LED.
 
@@ -79,14 +87,13 @@ Due to the low 1.8V core voltage we can't use regular onboard LED, voltage drop 
 * https://www.circuitbread.com/ee-faq/the-forward-voltages-of-different-leds
 * https://www.petervis.com/electronics/led/led-resistor-calculator.html
 
-### Internal regulator issues
+#### Internal regulator issues
 
 The internal regulator power is up to 25 mA. If you use it as VCC for RGB keyboards (up to 500mA) it will probably burn. One could just pass through the lipo to the keyboard LEDs and OLED screens. 4.2-3.0V should be good.
 
 * https://devzone.nordicsemi.com/f/nordic-q-a/44051/nrf52840-internal-regulated-power-supply
 
-
-#### Power Switch
+#### Power Switch issues
 
 Power MOSFET can't close 5V output at 1.8V core (-3.2V base). Works with 3.3V core/3.8V battery.
 
@@ -167,15 +174,6 @@ Video:
 Aside from super-tight tolerances that need a fine soldering tip and soldering external 3.3V for flashing the bootloader, I somehow managed to fry the nRF52840 while testing the board (VCC is now shorted to GND). I blame High Voltage mode (maybe accidently shorted 5V to something). Large caps seem okay. Some of the smaller capacitors are shorted, not sure if it's caps or MCU, checking 0201 caps could be problematic because they're just so small. Second board worked okay though. Related issue:
 
 * https://devzone.nordicsemi.com/f/nordic-q-a/8520/nrf51822-showing-short-in-power-after-it-is-first-powered-on-a-custom-board
-
-#### Unshielding the module
-
-1.2+ revisions are supposed to be unshielded. Shelding is soldered in 4 places and pretty hard to remove. You can try sticking tweezers into a corner and slightly pry the case open on one side so you could use tweezers as a tension wrench, then heat all the solder joints one by one and remove the shielding.
-
-Without the shielding the MCU is about flush with the midmount USB connector (3.2 mm). Ceramic antenna is a little bit higher (3.5 mm). Shielding adds up to 4.5 mm total, that's quite a lot.
-
-![](https://i.imgur.com/RJkMWJZ.jpg)
-
 
 ### 1.1
 
