@@ -54,7 +54,7 @@ Target 2 is protected and "mon erase_mass" is the only available command on targ
 
 ## Keyboard firmware
 
-This section is mostly about segigon's QMK fork.
+This section is about sekigon's QMK fork.
 
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52
 
