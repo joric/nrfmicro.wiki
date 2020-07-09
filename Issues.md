@@ -13,6 +13,12 @@ I like how 1.3 turns out. really clean and short traces, 0.2 tolerance everywher
 * No more high voltage mode (caused a lot of problems)
 * Regulated 3.3V output for the VCC pin
 
+#### Soldering 1.3
+
+![](https://i.imgur.com/Pvq5TO2.jpg)
+
+All resistors and LEDs are in 0603 packages.
+
 #### Unshielding the module
 
 1.2+ revisions are supposed to be unshielded. Shelding is soldered in 4 places and pretty hard to remove. You can try sticking tweezers into a corner and slightly pry the case open on one side so you could use tweezers as a tension wrench, then heat all the solder joints one by one and remove the shielding.
@@ -32,12 +38,6 @@ There are 7 free pins only on the underside. You can also solder to some pins on
 front | back
 ---|---
 ![](https://github.com/joric/nrfmicro/raw/devel-1.3/hardware/plot/nrfmicro-Front.png)|![](https://github.com/joric/nrfmicro/raw/devel-1.3/hardware/plot/nrfmicro-Back.png)
-
-#### Soldering
-
-![](https://i.imgur.com/Pvq5TO2.jpg)
-
-All resistors and LEDs are in 0603 packages.
 
 #### Capacitors
 
