@@ -19,12 +19,12 @@
   * [Holyot YJ-18010](#holyot-yj-18010)
   * [SKYLAB SKB501](#skylab-skb501)
   * [NINA-B3](#nina-b3)
-  * [SparkFun Artemis Module](#sparkfun-artemis-module)
   * [MS88SF2](#ms88sf2)
   * [PTR9618](#ptr9618)
   * [PTR9813](#ptr9813)
 - [Misc](#misc)
   * [STM32WB55](#stm32wb55)
+  * [SparkFun Artemis Module](#sparkfun-artemis-module)
 - [Non-wireless boards](#non-wireless-boards)
   * [Elite-C](#elite-c)
   * [ShiroMicro](#shiromicro)
@@ -258,17 +258,6 @@ nRF52840-based, either 10.0 x 11.6 mm for B3x1 10.0 x 15.0 mm for B3x2 (either w
 
 ![](https://i.imgur.com/8cWgtxR.jpg)
 
-### SparkFun Artemis Module
-
-An interesting module by SparkFun (NOT nRF52840-based, just Cortex-M4F with BLE 5.0). No hardware USB (?) All breakout boards are UART/CH340-only.
-
-* https://www.sparkfun.com/news/3082
-* https://github.com/sparkfun/SparkFun_Artemis
-* https://cdn.sparkfun.com/assets/5/c/b/3/c/SparkFun_Artemis.pdf
-* https://learn.sparkfun.com/tutorials/designing-with-the-sparkfun-artemis/all
-
-![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/9/0/9/Artemis-Footprint.jpg)
-
 ### MS88SF2
 
 nRF52840-based, costs $3-$4. Too large for the Pro Micro footprint (17.4mm wide, need 13mm).
@@ -312,6 +301,17 @@ Not widely available but have a higher chance to be merged into QMK (better lice
  Not QMK firmware tested. (Upd. Nope, not gonna happen, firmware blob license appears to be even funkier than Nordic's).
 
 ![](https://media.digikey.com/Photos/STMicro%20Photos/MFG_P-NUCLEO-WB55.jpg)
+
+### SparkFun Artemis Module
+
+An interesting module by SparkFun (NOT nRF52840-based, just Cortex-M4F with BLE 5.0). No hardware USB (?) All breakout boards are UART/CH340-only.
+
+* https://www.sparkfun.com/news/3082
+* https://github.com/sparkfun/SparkFun_Artemis
+* https://cdn.sparkfun.com/assets/5/c/b/3/c/SparkFun_Artemis.pdf
+* https://learn.sparkfun.com/tutorials/designing-with-the-sparkfun-artemis/all
+
+![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/9/0/9/Artemis-Footprint.jpg)
 
 ## Non-wireless boards
 
