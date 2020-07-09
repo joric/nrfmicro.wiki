@@ -54,6 +54,8 @@ Target 2 is protected and "mon erase_mass" is the only available command on targ
 
 ## Keyboard firmware
 
+This section is mostly about segigon's QMK fork.
+
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52
 
 After flashing the bootloader press reset button twice within 500ms interval to boot to the UF2 Mass Storage device. 
