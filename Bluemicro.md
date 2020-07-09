@@ -46,7 +46,7 @@ Note that Adafruit UF2 bootloader also supports uploading via DFU (Device Firmwa
 
 #### Uploading (UF2)
 
-* There are upload scripts in: `AppData\Local\Arduino15\packages\adafruit\hardware\nrf52\0.20.1`: `boards.txt` and `platform.txt`. Modify them and add your upload scripts there somehow.
+* There are upload scripts in: `AppData\Local\Arduino15\packages\adafruit\hardware\nrf52\0.20.1`: `boards.txt` and `platform.txt`. Modify them and add your upload scripts there somehow (e.g. sendind "dfu" instead of double pressing reset).
 * Alternatively, use Sketch->Export compiled binary in Arduino IDE, it puts hex file into .ino directory. Convert it to UF2 with uf2conv.py, double press reset, and copy to the USB drive.
 
 ### Building from command line
