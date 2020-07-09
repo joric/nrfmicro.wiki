@@ -15,9 +15,9 @@ I like how 1.3 turns out. really clean and short traces, 0.2 tolerance everywher
 
 #### Soldering 1.3
 
-![](https://i.imgur.com/Pvq5TO2.jpg)
+(All resistors and LEDs are in 0603 packages.)
 
-All resistors and LEDs are in 0603 packages.
+![](https://i.imgur.com/Pvq5TO2.jpg)
 
 #### Unshielding the module
 
