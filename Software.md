@@ -11,20 +11,6 @@ The nRF5x-compatible nrf52 QMK fork is maintaned by [sekigon-gonnoc](https://git
 * https://github.com/joric/qmk/tree/nrf52-jorne (my fork, RGB sync and EEPROM, see [jorne_ble](https://github.com/joric/qmk/wiki/jorne_ble))
 there)
 
-### Misc
-
-* https://github.com/chie4hao/qmk_firmware_nrf52840 (I took [eeprom.c](https://github.com/joric/qmk/blob/nrf52-jorne/tmk_core/common/nrf/eeprom.c) from here)
-* https://github.com/Lenbok/qmk_firmware/ (integration, staging and features by Lenbok)
-* https://github.com/luantty2/qmk (more EEPROM fixes, haven't checked this one)
-* https://github.com/luantty2/nRF52840-instruction (some documentation and encoder support)
-* https://github.com/tsiank/dev_qmk_nrf52840_ciank (something qmk, also see other repositories)
-* https://github.com/Lotlab/nrf52-keyboard (TMK-based nRF52840 firmware)
-
-### Alternative Bluetooth stacks
-
-* https://www.zephyrproject.org (GPL2+ licensed Bluetooth platform, but it's not a library)
-* https://github.com/apache/mynewt-nimble (NimBLE - open source SoftDevice for Nordic). NimBLE (same license as ChibiOS) looks promising for [merging into QMK upstream](https://discord.com/channels/440868230475677696/568161140534935572/717858292445216820). Sadly up to date NimBLE lacks any keyboard-related samples or even [reference HID implementation](https://github.com/apache/mynewt-nimble/pull/37).
-
 ## Bootloader
 
 If you got your nRFMicro with a preinstalled bootloader you can skip to [Keyboard firmware](#keyboard-firmware).
@@ -243,6 +229,22 @@ nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_PULLDONW); // LIR2032 batteries (low-c
 ```
 
 ## References
+
+### Misc
+
+* https://github.com/chie4hao/qmk_firmware_nrf52840 (I took [eeprom.c](https://github.com/joric/qmk/blob/nrf52-jorne/tmk_core/common/nrf/eeprom.c) from here)
+* https://github.com/Lenbok/qmk_firmware/ (integration, staging and features by Lenbok)
+* https://github.com/luantty2/qmk (more EEPROM fixes, haven't checked this one)
+* https://github.com/luantty2/nRF52840-instruction (some documentation and encoder support)
+* https://github.com/tsiank/dev_qmk_nrf52840_ciank (something qmk, also see other repositories)
+* https://github.com/Lotlab/nrf52-keyboard (TMK-based nRF52840 firmware)
+
+### Alternative Bluetooth stacks
+
+* https://www.zephyrproject.org (GPL2+ licensed Bluetooth platform, but it's not a library)
+* https://github.com/apache/mynewt-nimble (NimBLE - open source SoftDevice for Nordic). NimBLE (same license as ChibiOS) looks promising for [merging into QMK upstream](https://discord.com/channels/440868230475677696/568161140534935572/717858292445216820). Sadly up to date NimBLE lacks any keyboard-related samples or even [reference HID implementation](https://github.com/apache/mynewt-nimble/pull/37).
+
+### Mentions
 
 * https://github.com/AndruPol/nrf52832-recover/issues/1 (nRF52 unlocking)
 * https://github.com/blacksphere/blackmagic/issues/230 (unlocking with BMP)
