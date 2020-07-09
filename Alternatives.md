@@ -200,6 +200,8 @@ Used in nRFMicro, nRF52840-based, 13x18mm (13mm is a borderline for Pro Micro), 
 * https://www.aliexpress.com/item/32906661666.html
 * https://www.aliexpress.com/item/32944356249.html
 
+![](https://ae01.alicdn.com/kf/H09583c8474e54e959f09f212612c8b7aa.jpg)
+
 ![](https://i.imgur.com/sP3oQI6.png)
 
 ![E73-2G4M08S1C Pinout](https://i.imgur.com/E21XkfW.jpg)
@@ -211,6 +213,7 @@ Used in Adafruit Feather nRF52840 Express, nRF52840-based, 10.5x15.5mm, sells fo
 * https://www.ebay.com/itm//173373877282
 * https://www.raytac.com/upload/download_files/1bca545683ea4caf48e1ec796c09b9d9.pdf
 
+![](https://i.ebayimg.com/images/g/X1MAAOSwgb1cGkPu/s-l1600.jpg)
 ![](https://i.imgur.com/545gZUj.png)
 
 ### Lairdtech BL654
