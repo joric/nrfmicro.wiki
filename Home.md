@@ -1,8 +1,7 @@
 Welcome to the nRFMicro hardware wiki! 
 
-* Read about current releases in the [Releases](https://github.com/joric/nrfmicro/releases) section.
+* Read about current releases in the [Releases](https://github.com/joric/nrfmicro/releases) section. See [[Status]] article for the recent updates.
 * Read about alternative and prebuilt boards in the [[Alternatives]] article ([**check out nice!nano**](https://github.com/joric/nrfmicro/wiki/Alternatives#nicenano)).
-* See [[Status]] article for the recent updates.
 * nRFMicro-based keyboards moved here: http://github.com/joric/qmk/wiki
 
 ## How to Build
