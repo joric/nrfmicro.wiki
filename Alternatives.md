@@ -225,6 +225,8 @@ Used in [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro), nRF528
 * https://www.mouser.com/datasheet/2/223/BL654_Datasheet_v1_2-1479813.pdf
 * https://www.mouser.com/Search/Refine?Keyword=bl654
 
+![](https://www.microcontrollertips.com/wp-content/uploads/2018/10/laird.png)
+
 ![](https://i.imgur.com/IB5wYVI.jpg)
 
 ### Holyot YJ-18010
