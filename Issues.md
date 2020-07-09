@@ -15,7 +15,7 @@ I like how 1.3 turns out. really clean and short traces, 0.2 tolerance everywher
 
 #### Soldering 1.3
 
-(All resistors and LEDs are in 0603 packages, diode is SOT-323, IC's are SOT-23-5.)
+(All resistors and LEDs are in 0603 packages, diode is SOT-323, IC's are SOT-23)
 
 ![](https://i.imgur.com/Pvq5TO2.jpg)
 
