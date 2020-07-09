@@ -58,11 +58,6 @@ This board uses high voltage mode (it is a Nordic term meaning we're using 5V di
 * Normal voltage mode - Powers the device through the VDD pin
 * High voltage mode - Powers the device through the VDDH pin
 
-Due to the low 1.8V core voltage we can't use regular onboard LED, voltage drop is too high. Blue LEDs don't work, green LEDs are super-dim, the best brightness you get with the red onboard LED. (see [picture](https://lednique.com/wp/wp-content/uploads/2016/09/IV-curves-all-colours.png)).
-
-* https://www.circuitbread.com/ee-faq/the-forward-voltages-of-different-leds
-* https://www.petervis.com/electronics/led/led-resistor-calculator.html
-
 #### Related topics
 
 * https://devzone.nordicsemi.com/f/nordic-q-a/19527/shall-i-leave-the-lc-filter-attached-to-dcch-pin-alone - 
@@ -74,6 +69,15 @@ The only requirement is that you also populate a 10µH and a 15nH inductor betwe
 #### Reference layouts
 
 * http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip
+
+### Onboard LED issues
+
+Due to the low 1.8V core voltage we can't use regular onboard LED, voltage drop is too high. Blue LEDs don't work, green LEDs are super-dim, the best brightness you get with the red onboard LED.
+
+![](https://lednique.com/wp/wp-content/uploads/2016/09/IV-curves-all-colours.png)
+
+* https://www.circuitbread.com/ee-faq/the-forward-voltages-of-different-leds
+* https://www.petervis.com/electronics/led/led-resistor-calculator.html
 
 ### Internal regulator issues
 
