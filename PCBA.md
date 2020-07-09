@@ -8,7 +8,9 @@ PCBA (Printed Circuit Board Assembly), or SMT assembly (Surface Mount Technology
 
 ### JLCPCB
 
-**As for now JLCPCB won't work, it doesn't have nRF52840 and USB connectors in their inventory.**
+** TL;DR: JLCPCB SMT assembly can't do shit. Tiny working inventory, that can't be expanded.**
+
+As for now JLCPCB won't work, it doesn't have nRF52840 and USB connectors in their inventory.
 
 Response from JLC about missing parts:
 
