@@ -20,7 +20,7 @@ there)
 * https://github.com/tsiank/dev_qmk_nrf52840_ciank (something qmk, also see other repositories)
 * https://github.com/Lotlab/nrf52-keyboard (TMK-based nRF52840 firmware)
 
-#### Alternative Bluetooth stacks
+### Alternative Bluetooth stacks
 
 * https://www.zephyrproject.org (GPL2+ licensed Bluetooth platform, but it's not a library)
 * https://github.com/apache/mynewt-nimble (NimBLE - open source SoftDevice for Nordic). NimBLE (same license as ChibiOS) looks promising for [merging into QMK upstream](https://discord.com/channels/440868230475677696/568161140534935572/717858292445216820). Sadly up to date NimBLE lacks any keyboard-related samples or even [reference HID implementation](https://github.com/apache/mynewt-nimble/pull/37).
