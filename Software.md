@@ -3,21 +3,25 @@ This article is about nrf52 QMK branch, the most mature software up to date. Key
 * There's an article about alternative firmware: [[Bluemicro]] (by [jpconstantineau](http://github.com/jpconstantineau)), it's much simpler than QMK (recommended!)
 * Also check out my take on open-sourcing the BLE-Micro-Pro "Default Firmware" bootloader: [[BMPAPI]] (doesn't work yet)
 
-## QMK
-
 The nRF5x-compatible nrf52 QMK fork is maintaned by [sekigon-gonnoc](https://github.com/sekigon-gonnoc). My copy is always a little bit outdated, so please base all your keyboards off his repository. You will also need my [custom_board.h](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/board/custom_board.h) for the nRFMicro pin definitions. Note that nrf52 fork will never be officially merged into QMK, because QMK apparently сonflicts with the Nordic licensing terms.
 
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52 (original fork by sekigon)
 * https://github.com/joric/qmk/tree/nrf52-jorne (my fork, RGB sync and EEPROM, see [jorne_ble](https://github.com/joric/qmk/wiki/jorne_ble))
 there)
 
-**Related repositories**
+### Related Firmware
+
 * https://github.com/chie4hao/qmk_firmware_nrf52840 (I took [eeprom.c](https://github.com/joric/qmk/blob/nrf52-jorne/tmk_core/common/nrf/eeprom.c) from here)
 * https://github.com/Lenbok/qmk_firmware/ (integration, staging and features by Lenbok)
 * https://github.com/luantty2/qmk (more EEPROM fixes, haven't checked this one)
 * https://github.com/luantty2/nRF52840-instruction (some documentation and encoder support)
 * https://github.com/tsiank/dev_qmk_nrf52840_ciank (something qmk, also see other repositories)
 * https://github.com/Lotlab/nrf52-keyboard (TMK-based nRF52840 firmware)
+
+### Alternative Bluetooth stacks
+
+* https://www.zephyrproject.org (GPL2+ licensed Bluetooth platform, but it's not a library)
+* https://github.com/apache/mynewt-nimble (NimBLE - open source SoftDevice for Nordic). NimBLE (same license as ChibiOS) looks promising for [merging into QMK upstream](https://discord.com/channels/440868230475677696/568161140534935572/717858292445216820). Sadly up to date NimBLE lacks any keyboard-related samples or even [reference HID implementation](https://github.com/apache/mynewt-nimble/pull/37).
 
 ## Bootloader
 
@@ -235,12 +239,6 @@ nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_NOPULL); // non-chargeable batteries (
 ...
 nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_PULLDONW); // LIR2032 batteries (low-current mode, 10K+13K ~= 43 mA)
 ```
-
-## Alternative Bluetooth stacks
-
-* https://www.zephyrproject.org (GPL2+ licensed Bluetooth platform, but it's not a library)
-* https://github.com/apache/mynewt-nimble (NimBLE - open source SoftDevice for Nordic). NimBLE (same license as ChibiOS) looks promising for [merging into QMK upstream](https://discord.com/channels/440868230475677696/568161140534935572/717858292445216820). Sadly up to date NimBLE lacks any keyboard-related samples or even [reference HID implementation](https://github.com/apache/mynewt-nimble/pull/37).
-
 
 ## References
 
