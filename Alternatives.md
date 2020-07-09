@@ -218,14 +218,14 @@ Used in Adafruit Feather nRF52840 Express, nRF52840-based, 10.5x15.5mm, sells fo
 
 ### Lairdtech BL654
 
-Used in [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro), nRF52840-based, 10x15mm, sells for $15.97
+Used in [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro), nRF52840-based, 10x15mm, sells for $15.97. There also BL651 modules without SMA socket.
 
 * https://fccid.io/SQGBL654/User-Manual/Users-Manual-3905952.pdf
 * https://www.lairdconnect.com/bl654-ble-modules-and-development-kits
 * https://www.mouser.com/datasheet/2/223/BL654_Datasheet_v1_2-1479813.pdf
 * https://www.mouser.com/Search/Refine?Keyword=bl654
 
-![](https://www.microcontrollertips.com/wp-content/uploads/2018/10/laird.png)
+![](https://connectivity-staging.s3.us-east-2.amazonaws.com/s3fs-public/2018-10/BL654SC.png)
 
 ![](https://i.imgur.com/IB5wYVI.jpg)
 
