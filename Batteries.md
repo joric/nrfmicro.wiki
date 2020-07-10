@@ -8,7 +8,7 @@ See [[Software#charger-pin]] about charger configuration.
 
 * https://www.aliexpress.com/item/32888288845.html (3.5mm sockets, a little bit shorter than needed for 1.3+)
 * https://www.aliexpress.com/item/32980406694.html (4.5mm sockets I'm using for the latest revisions to hide the battery)
-* https://www.aliexpress.com/item/32757090678.html (0.6mm wire for the 4.5mm sockets, cheaper than buying mill-max pins)
+* https://www.aliexpress.com/item/32757090678.html (0.6mm wire for the 4.5mm sockets, cheaper than mill-max pins)
 
 ## Video
 
