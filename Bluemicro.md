@@ -51,7 +51,7 @@ Note that Adafruit UF2 bootloader also supports uploading via DFU (Device Firmwa
 
 ### Building from command line
 
-This method does not require copying files, you're using use the keyboard folder. Just set keyboard name and role (left/right).
+This script is supposed to run from the Bluemicro root. You just have to specify keyboard folder and role (left/right).
 
 ```bat
 @echo off
