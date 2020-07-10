@@ -114,4 +114,4 @@ Building in Arduino IDE is a killer feature no doubt (also built in DFU uploadin
 //#define KEYBOARD_SIDE RIGHT
 ```
 
-Adding includes to `firmware.ino` probably could be better (could also select hardware configuration there). Maybe even use a local config.h so one could contribute keymaps and build things in IDE without altering the rest of the repository.
+Adding includes to `firmware.ino` probably could be better (could also select hardware configuration there). Maybe even use a local config.h so one could contribute keymaps and build things in IDE without altering the repository (not implemented).
