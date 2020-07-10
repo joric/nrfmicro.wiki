@@ -4,7 +4,7 @@ I'm using 301230 (3.0x12x30mm) Li-Po batteries, they sit flush and fit snugly be
 
 Battery uses B+ and B- (or RAW and GND) pins, check for 4.2V charging voltage after flashing. Avoid reverse polarity! 1N5819 or MCP73831 usually fry first. If you're using non-chargeable batteries such as CR2032, mind that newer versions can disable the charger in software, older versions need desoldering the PROG resistor. 
 
-See [[Software#charger-pin]] about charger configuration in the latest revisions.
+See [[Software#charger-pin]] about charger configuration.
 
 * https://www.aliexpress.com/item/32980406694.html (Sockets I'm using for the latest revisions of nRFMicro)
 * https://www.aliexpress.com/item/32757090678.html (Gold-plated 0.6mm wire, 5 meters, much cheaper than mill-max pins)
