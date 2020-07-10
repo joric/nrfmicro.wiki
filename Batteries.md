@@ -6,6 +6,9 @@ Battery uses B+ and B- (or RAW and GND) pins, check for 4.2V charging voltage af
 
 See [[Software#charger-pin]] about charger configuration in the latest revisions.
 
+* https://www.aliexpress.com/item/32980406694.html (Sockets I'm using for the latest revisions of nRFMicro)
+* https://www.aliexpress.com/item/32757090678.html (Gold-plated 0.6mm wire, 5 meters, much cheaper than mill-max pins)
+
 ## Video
 
 [![](https://i.imgur.com/ZJabnat.jpg)](https://youtu.be/CsANtp6a3YU?t=166)
