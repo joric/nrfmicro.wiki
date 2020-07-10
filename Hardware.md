@@ -72,7 +72,7 @@ The soldering scheme for 1.1 is the same as for 1.0. Previous versions moved to 
 
 * E73 modules are a little bit too [large](https://i.imgur.com/0ePD3N0.jpg) to fit between two hotswap headers when the board is flipped, so you might want to file the sides a little bit (~0.1mm) before soldering.
 
-* Pre-tin and flux inner pads (important). Use solder wick to make a thin layer to level the module. After soldering the outer pins, heat the pads from the other side and add more solder, if needed.
+* Pre-tin and flux inner pads. Use solder wick to level the module. After soldering the outer pads, heat inner pads from the other side. If there's no contact scrape them with a thin wire through the holes and add more solder, if needed.
 
 * Put some tape over MicroUSB pads before soldering the USB-C connector. It works fine without that (there's a small gap) but it's better to make sure that they are insulated.
 
