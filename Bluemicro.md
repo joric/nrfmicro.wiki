@@ -74,7 +74,7 @@ copy flash.uf2 e:\
 
 ## Misc
 
-To blink on start put this into `firmware_main.cpp`:
+To blink nRFMicro LED on start put this into `firmware_main.cpp`:
 
 ```cpp
 void setupMatrix(void) {
