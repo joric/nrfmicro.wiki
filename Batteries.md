@@ -6,7 +6,8 @@ Battery uses B+ and B- (or RAW and GND) pins, check for 4.2V charging voltage af
 
 See [[Software#charger-pin]] about charger configuration.
 
-* https://www.aliexpress.com/item/32980406694.html (Sockets I'm using for the latest revisions to hide the battery)
+* https://www.aliexpress.com/item/32888288845.html (3.5mm sockets, a little bit shorter than needed for 1.3+)
+* https://www.aliexpress.com/item/32980406694.html (4.5mm sockets I'm using for the latest revisions to hide the battery)
 * https://www.aliexpress.com/item/32757090678.html (Gold-plated 0.6mm wire, 5 meters, much cheaper than mill-max pins)
 
 ## Video
