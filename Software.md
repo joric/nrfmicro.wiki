@@ -129,9 +129,7 @@ Couldn't make it work but you could start from here:
 The easiest way is to install nRF52 boards from Arduino IDE and add toolchain to the path.
 "Bleeding edge" ARM toolchain also looks promising, but needs rebuilding.
 
-## Troubleshooting
-
-### Debugging
+## Debugging
 
 Every nrf52 keyboard automatically creates two virtual interfaces on a single USB port - USB HID and USB Serial for debugging. Use terminal at 115200 baud to debug. You can debug both Master and Slave using two USB cables and two ports.
 
@@ -152,7 +150,7 @@ Example debug string:
 NRF_LOG_INFO("process_record_user, keycode: %d\n", keycode);
 ```
 
-### Reception issues
+## Reception issues
 
 Stock QMK nrf52 is pretty laggy. Use these settings from [let's split BLE config.h](https://github.com/sekigon-gonnoc/qmk_firmware/blob/nrf52/keyboards/lets_split_ble/config.h) to make it better.
 
@@ -164,7 +162,7 @@ Stock QMK nrf52 is pretty laggy. Use these settings from [let's split BLE config
 ```
 It's all usually the smaller the faster, and bigger values save the battery life (e.g. use smaller `BLE_HID_SLAVE_LATENCY` if master-slave link lags). More info here https://github.com/sekigon-gonnoc/BLE-Micro-Pro (in Japanese). Also this guy talks about lags on QMK nrf52 (in Japanese): https://log.brdr.jp/post/395. Also follow this reddit thread: https://redd.it/brcxha. 
 
-### RGB sync
+## RGB sync
 
 How the RGB sync feature works basically: master is NUS (Nordic UART Service) central, slave is peripheral, the connection is bidirectional so along with receiving keystrokes from slave master also can send RGB sync packet to slave using `ble_nus_c_string_send` and slave can receive that data with `ble_nus_recv_bytes`. There's no much traffic, it doesn't affect the battery, it sends RGB config once when you change the mode. Related links (the commit adds reverse communication from master to slave and RGB sync, the eeprom file adds eeprom support because sekigon just used a stub):
 
@@ -172,6 +170,8 @@ How the RGB sync feature works basically: master is NUS (Nordic UART Service) ce
 * https://github.com/joric/qmk/commit/b6363608f97c91fdfb4b28cb1c48832b1bb8e9b2 (rgb sync commit)
 * https://github.com/joric/qmk/blob/nrf52-jorne/tmk_core/common/nrf/eeprom.c (eeprom)
 * https://youtu.be/db0lufQQNZY (video)
+
+## Pins
 
 ### Power Pin
 
