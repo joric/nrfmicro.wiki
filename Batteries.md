@@ -54,8 +54,8 @@ Icharge = 1000V/Rprog, so the best you can do considering 500 mA max current is 
 
 Software control adds more options if you use internal 13K input instead of shorting Rprog directly to GND:
 
-* 10K resistor is 100 mAh current (1000/(10K+13K) ~= 43 mA option with software pulldown)
-* 2K resistor is 500 mAh current (1000/(2K+13K) ~= 66 mA option with software pulldown)
+* fixed 10K resistor is 100 mAh current (1000/(10K+13K) ~= 43 mA option with software pulldown)
+* fixed 2K resistor is 500 mAh current (1000/(2K+13K) ~= 66 mA option with software pulldown)
 
 _Most LiPo batteries available required to be charged rather slowly as compared to other batteries. For instance, a LiPo battery of the 3000mAh capacity should be charged at no more than 3 amps. Similar to the C-rating of a battery helps to determine what the safe continuous discharge of the battery it, there is C-rating for charging too, as mentioned earlier. Most LiPo batteries have a charge rate - 1C. This equation works in a similar fashion as the previous discharge rating, where 1000 mAh = 1 A._
 
