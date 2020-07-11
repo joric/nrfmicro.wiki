@@ -48,7 +48,7 @@ According to tests both QMK and Bluemicro work for about 2 weeks on a 110 mAh 30
 
 ## Charging
 
-If you want to use 2500 mAh battery mind that with 10K Rprog and 100 mA current it takes up to 25 hours to charge. Charging current is also limited by the USB port (USB 2.0 is 500 mA peak current) and the charger (MCP73831 is rated for 500 mA as well).
+If you want to use 2500 mAh battery mind that at 100 mA current it takes up to 25 hours to charge. Charging current is also limited by the USB port (USB 2.0 is 500 mA peak current) and the charger (MCP73831 is rated for 500 mA as well).
 
 Icharge = 1000V/Rprog, so the best you can do considering 500 mA max current is replace 10K resistor with a 2K resistor.
 
