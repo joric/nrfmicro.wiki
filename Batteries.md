@@ -54,8 +54,10 @@ Icharge = 1000V/Rprog, so the best you can do considering 500 mA peak current is
 
 Software control can add 13K pulldown resistor so you could switch between 500 mA and 1000/(2+13) ~= 66 mA current in firwmare if you use fixed 2K resistor instead of 10K default (10K can provide switching between 100 mA and 1000/(10+13) ~= 43 mA current, for smaller LIR2032 batteries).
 
-Most LiPo batteries have a charge rate - 1C. Thus, for a battery with 3000 mAh capacity, you're supposed to charge at 3 A max. For a battery with 5000 mAh, you should charge at 5 A and so on.  In short, the safest charge rate for most LiPo batteries available in the market is 1C or 1 X battery capacity in amps.
+* https://www.large.net/news/8du43qb.html
 
-You have to match charging current with the battery current, smaller batteries need smaller current, the general rule is to use the nominal battery current per hour (or less), e.g. 100 mA for 100 mAh batteries.
+_Most LiPo batteries available required to be charged rather slowly as compared to other batteries. For instance, a LiPo battery of the 3000mAh capacity should be charged at no more than 3 amps. Similar to the C-rating of a battery helps to determine what the safe continuous discharge of the battery it, there is C-rating for charging too, as mentioned earlier. Most LiPo batteries have a charge rate - 1C. This equation works in a similar fashion as the previous discharge rating, where 1000 mAh = 1 A._
+
+_Thus, for a battery with 3000 mAh capacity, you should charge at 3 A. For a battery with 5000 mAh, you should charge at 5 A and so on.  In short, the safest charge rate for most LiPo batteries available in the market is 1C or 1 X battery capacity in amps._
 
 ![](https://i.imgur.com/COH40To.png)
