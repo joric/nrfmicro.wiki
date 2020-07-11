@@ -118,6 +118,8 @@ Adding includes to `firmware.ino` probably could be better (could also select ha
 
 ## Videos
 
-[![](http://img.youtube.com/vi/qi_OIDKrfWc/hqdefault.jpg)](https://youtu.be/qi_OIDKrfWc)
+**Installing and Testing Arduino IDE for BlueMicro Firmware**
+
+[![](http://img.youtube.com/vi/0skX6HPSZnU/hqdefault.jpg)](https://youtu.be/0skX6HPSZnU)
 
 Recent videos: https://www.youtube.com/channel/UCFpGp4hHe03nvF9c8_gF_jA
