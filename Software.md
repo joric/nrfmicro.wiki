@@ -135,7 +135,7 @@ Every nrf52 keyboard automatically creates two virtual interfaces on a single US
 
 All the nrf info messages are also redirected there. It's also bidirectional so it's a whole debug console. I'm using Putty serial at 115200 baud, you can try something like `screen /dev/ttyACM0 115200` on Linux.
 
-Example output (dfu command reboots into bootloader):
+Example output (send "dfu" to reboot into bootloader, send "help" for help):
 
 ```html
 <info> app: Erase all bonds!
