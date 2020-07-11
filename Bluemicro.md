@@ -115,3 +115,9 @@ Building in Arduino IDE is a killer feature no doubt (also built in DFU uploadin
 ```
 
 Adding includes to `firmware.ino` probably could be better (could also select hardware configuration there), maybe even use a local config.h so one could contribute keymaps and build things in IDE without altering the repository (not implemented).
+
+## Videos
+
+[![](http://img.youtube.com/vi/qi_OIDKrfWc/hqdefault.jpg)](https://youtu.be/qi_OIDKrfWc)
+
+Recent videos: https://www.youtube.com/channel/UCFpGp4hHe03nvF9c8_gF_jA
