@@ -143,6 +143,8 @@ Example output (dfu command reboots into bootloader):
 <info> app: Connected to the slave keyboard
 ```
 
+All the nrf debug (or info) messages are also redirected there. It's also bidirectional so it's a whole debug console. I'm using Putty serial at 115200 baud, you can try something like `screen /dev/ttyACM0 115200` on Linux.
+
 ### Reception issues
 
 Stock QMK nrf52 is pretty laggy. Use these settings from [let's split BLE config.h](https://github.com/sekigon-gonnoc/qmk_firmware/blob/nrf52/keyboards/lets_split_ble/config.h) to make it better.
