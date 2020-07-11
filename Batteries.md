@@ -21,6 +21,17 @@ Latest batches come without 110 mAh printing. I'm not sure if they are 110 mAh o
 
 ![](https://i.imgur.com/EnNckLC.jpg)
 
+## Charging
+
+Default charging current is 100 mA because safe charging current ([1C rate](https://www.large.net/news/8du43qb.html)) should be the same as battery capacity and default batteries are 100 mAh 301230. If you want 2500 mAh battery, mind that charging it at 100 mA current would take 25 hours.
+
+Charging current is also limited by the USB port (USB 2.0 is 500 mA) and the charger (TP4054/MCP73831 both rated for about 500 mA). `Icharge = 1000V/Rprog`, so the best you can do is replace 10K resistor with a 2K resistor for 500 mAh charging current.
+
+Software control adds more options if you're using internal 13K pull-down instead of putting the PROG pin directly to GND:
+
+* 10K resistor sets 100 mAh charging current (or 1000/26 ~= 43 mA option with software pulldown, e.g. for 40 mAh LIR2032)
+* 2K resistor sets 500 mAh charging current (or 1000/15 ~= 66 mA option with software pulldown)
+
 ## Battery Life
 
 ### QMK
@@ -45,14 +56,3 @@ _The high current peaks you see on the trace are when the radio of the nrf52 is 
 I don't think QMK is really better than [[Bluemicro]] firmware in terms of battery life, 0.3 mA peak current looks unrealistic, I'd say it's rather somewhere in the 1.5 mA range on data send.
 
 According to tests both QMK and Bluemicro work for about 2 weeks on a 110 mAh 301230 battery which averages to about 110/14*24 ~= 0.3 mA of constant current (2500 mAh battery could last for about a year).
-
-## Charging
-
-Default charging current is 100 mA because safe charging current ([1C rate](https://www.large.net/news/8du43qb.html)) should be the same as battery capacity and default batteries are 100 mAh 301230. If you want 2500 mAh battery, mind that charging it at 100 mA current would take 25 hours.
-
-Charging current is also limited by the USB port (USB 2.0 is 500 mA) and the charger (TP4054/MCP73831 both rated for about 500 mA). `Icharge = 1000V/Rprog`, so the best you can do is replace 10K resistor with a 2K resistor for 500 mAh charging current.
-
-Software control adds more options if you're using internal 13K pull-down instead of putting the PROG pin directly to GND:
-
-* 10K resistor sets 100 mAh charging current (or 1000/26 ~= 43 mA option with software pulldown, e.g. for 40 mAh LIR2032)
-* 2K resistor sets 500 mAh charging current (or 1000/15 ~= 66 mA option with software pulldown)
