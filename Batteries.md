@@ -42,4 +42,4 @@ _The high current peaks you see on the trace are when the radio of the nrf52 is 
 
 ### Summary
 
-I don't think QMK is really better than [[Bluemicro]] firmware in terms of battery life, 0.3 mA looks unrealistic, I'd say it's rather somewhere in the 1.5 mA range on data send. According to tests both QMK and Bluemicro work for about 2 weeks on a 301230 battery which averages to about 110/14*24 =~ 0.3 mA of constant current (the battery is super-small, almost a coin cell).
+I don't think QMK is really better than [[Bluemicro]] firmware in terms of battery life, 0.3 mA looks unrealistic, I'd say it's rather somewhere in the 1.5 mA range on data send. According to tests both QMK and Bluemicro work for about 2 weeks on a 301230 battery which averages to about 110/14*24 ~= 0.3 mA of constant current (the battery is super-small, almost a coin cell).
