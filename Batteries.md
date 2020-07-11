@@ -25,7 +25,7 @@ Latest batches come without 110 mAh printing. I'm not sure if they are 110 mAh o
 
 ## Charging
 
-Default charging current is 100 mA because safe charging current in mA equals battery capacity in mAh ([1C rate](https://www.large.net/news/8du43qb.html)) and default batteries are 110 mAh 301230. If you want 2500 mAh battery, mind that charging it at 100 mA would take 25 hours.
+Default charging current is 100 mA because safe charging current in mA roughly equals battery capacity in mAh ([1C rate](https://www.large.net/news/8du43qb.html)) and default batteries are 110 mAh 301230. If you want 2500 mAh battery, mind that charging it at 100 mA would take 25 hours.
 
 Charging current is also limited by the USB port (USB 2.0 is 500 mA) and the charger (TP4054/MCP73831 both rated for about 500 mA), so the best you can do is replace 10K resistor with a 2K resistor for 500 mAh (Icharge = 1000V/Rprog).
 
