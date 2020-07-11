@@ -6,7 +6,7 @@ I'm using 301230 (3.0x12x30mm) Li-Po batteries, they sit flush and fit snugly be
 
 ## Headers
 
-* https://www.aliexpress.com/item/32888288845.html (3.5mm sockets, a little bit too low-profile for the battery)
+* https://www.aliexpress.com/item/32888288845.html (3.5mm sockets, a little bit too low-profile for the 3.0mm battery)
 * https://www.aliexpress.com/item/32980406694.html (4.5mm sockets I'm using for the non-reversible versions)
 * https://www.aliexpress.com/item/32757090678.html (0.6mm wire for the 4.5mm sockets, cheaper than mill-max pins)
 
