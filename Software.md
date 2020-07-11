@@ -129,7 +129,9 @@ Couldn't make it work but you could start from here:
 The easiest way is to install nRF52 boards from Arduino IDE and add toolchain to the path.
 "Bleeding edge" ARM toolchain also looks promising, but needs rebuilding.
 
-## Debugging
+## Troubleshooting
+
+### Debugging
 
 Every nrf52 keyboard automatically creates two virtual interfaces on a single USB port - USB HID and USB Serial for debugging. Use terminal at 115200 baud to debug. You can debug both Master and Slave using two USB cables and two ports.
 
