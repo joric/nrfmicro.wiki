@@ -145,7 +145,7 @@ Example output (send "dfu" to reboot into bootloader, send "help" for help):
 <info> app: Connected to the slave keyboard
 ```
 
-Example debug command:
+Example debug string:
 ```cpp
 NRF_LOG_INFO("process_record_user, keycode: %d\n", keycode);
 ```
