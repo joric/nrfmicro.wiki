@@ -52,7 +52,7 @@ Default current is 100 mAh because of 301230 batteries, and charging current sho
 
 If you want to use 2500 mAh battery mind that at 100 mA current it takes up to 25 hours to charge. Charging current is also limited by the USB port (USB 2.0 is 500 mA peak current) and the charger (TP4054/MCP73831 are rated for about 500 mA as well).
 
-Icharge = 1000V/Rprog, So the best you can do is replace 10K resistor with a 2K resistor so it could take only 5 hours.
+Icharge = 1000V/Rprog, so the best you can do is replace 10K resistor with a 2K resistor so it could take only 5 hours.
 
 Software control adds more options if you use internal 13K input instead of shorting resistor directly to GND:
 
