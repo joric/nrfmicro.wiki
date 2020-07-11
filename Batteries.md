@@ -48,7 +48,7 @@ According to tests both QMK and Bluemicro work for about 2 weeks on a 110 mAh 30
 
 ## Charging
 
-Latest nRFMicro revision uses 10K Rprog (current limiting resistor) for the charger, so the peak charging current is 100 mA.
+Default current is 100 mAh because of 301230 batteries, and charging current should be about on par with mAh value.
 
 * Icharge = 1000V/Rprog
 
@@ -58,8 +58,6 @@ Software control adds more options if you use internal 13K input instead of shor
 
 * fixed 10K resistor is 100 mAh current (1000/26 ~= 43 mA option with software pulldown)
 * fixed 2K resistor is 500 mAh current (1000/15 ~= 66 mA option with software pulldown)
-
-Default current is 100 mAh because of 301230 batteries, and charging current should be about on par with mAh value.
 
 _for a battery with 3000 mAh capacity, you should charge at 3 A. For a battery with 5000 mAh, you should charge at 5 A and so on.  In short, the safest charge rate for most LiPo batteries available in the market is 1C or 1 X battery capacity in amps._
 
