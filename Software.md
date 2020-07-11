@@ -234,7 +234,7 @@ uint16_t get_vcc() {
 
 ### Charger Pins
 
-Versions 1.2+ can control PROG_PIN (it's connected via 10K resistor), it can be used for setting charger modes:
+Versions 1.2+ can control charger PROG pin (it's connected via 10K resistor), it can be used for setting charger modes:
 
 ```cpp
 #define PROG_PIN GPIO(0,5)
