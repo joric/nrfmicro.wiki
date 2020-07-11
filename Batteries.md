@@ -1,8 +1,8 @@
-Battery uses B+ and B- (or RAW and GND) pins, check for 4.2V charging voltage after flashing. If you're using non-chargeable batteries such as CR2032, mind that newer versions can disable the charger in software, older versions need desoldering the PROG resistor. See [[Software#charger-pin]] about charger configuration. Avoid reverse polarity! 1N5819 or MCP73831 fry first.
-
 I'm using 301230 (3.0x12x30mm) Li-Po batteries, they sit flush and fit snugly between two hotswap headers.
 
 * https://www.aliexpress.com/item/32831998939.html 301230, 80(110?) mAh, $8.81 for 10 pcs
+
+Battery uses B+ and B- (or RAW and GND) pins, check for 4.2V charging voltage after flashing. If you're using non-chargeable batteries such as CR2032, mind that newer versions can disable the charger in software, older versions need desoldering the PROG resistor. See [[Software#charger-pin]] about charger configuration. Avoid reverse polarity! 1N5819 or MCP73831 fry first.
 
 ## Headers
 
@@ -48,7 +48,7 @@ According to tests both QMK and Bluemicro work for about 2 weeks on a 110 mAh 30
 
 ## Charging
 
-Default charging current is 100 mA because safe charging current ([1C rate](https://www.large.net/news/8du43qb.html)) should be the same as battery capacity and we're using 100 mAh 301230 batteries. If you want 2500 mAh battery, mind that at 100 mA current charging would take 25 hours.
+Default charging current is 100 mA because safe charging current ([1C rate](https://www.large.net/news/8du43qb.html)) should be the same as battery capacity e.g. 100 mA for 100 mAh 301230 batteries. If you want 2500 mAh battery, mind that at 100 mA current charging would take 25 hours.
 
 Charging current is also limited by the USB port (USB 2.0 is 500 mA) and the charger (TP4054/MCP73831 both rated for about 500 mA). `Icharge = 1000V/Rprog`, so the best you can do is replace 10K resistor with a 2K resistor for 500 mAh charging current.
 
