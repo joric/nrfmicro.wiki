@@ -52,7 +52,8 @@ If you want to use 2500 mAh battery mind that at 100 mA current it takes up to 2
 
 Icharge = 1000V/Rprog, so the best you can do considering 500 mA max current is replace 10K resistor with a 2K resistor.
 
-Software control can add 13K pulldown resistor so you could switch between 500 mA and 1000/(2+13) ~= 66 mA current in firwmare if you use fixed 2K resistor instead of 10K default (10K can provide switching between 100 mA and 1000/(10+13) ~= 43 mA current, for smaller LIR2032 batteries).
+* 10K resistor is 100 mAh current (1000/(10K+13K) ~= 43 mA option with software pulldown)
+* 2K resistor is 500 mAh current (1000/(2K+13K) ~= 66 mA option with software pulldown)
 
 * https://www.large.net/news/8du43qb.html
 
