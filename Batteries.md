@@ -50,9 +50,9 @@ According to tests both QMK and Bluemicro work for about 2 weeks on a 110 mAh 30
 
 Default charging current is 100 mAh because safe charging current for 301230 batteries is about on par with their mAh value ([1C rate](https://www.large.net/news/8du43qb.html)). If you want to use 2500 mAh battery mind that at 100 mA current it takes up to 25 hours to charge.
 
-Charging current is also limited by the USB port (USB 2.0 is 500 mA) and the charger (TP4054/MCP73831 both rated for about 500 mA).
+Charging current is also limited by the USB port (USB 2.0 is 500 mA) and the charger (TP4054/MCP73831 both rated for about 500 mA). `Icharge = 1000V/Rprog`, so the best you can do is replace 10K resistor with a 2K resistor for 500 mAh charging current.
 
-`Icharge = 1000V/Rprog`, so the best you can do is replace 10K resistor with a 2K resistor for 500 mAh charging current. Software control adds more options if you use internal 13K input instead of shorting resistor directly to GND:
+Software control adds more options if you use internal 13K input instead of shorting resistor directly to GND:
 
 * fixed 10K resistor is 100 mAh current (1000/26 ~= 43 mA option with software pulldown)
 * fixed 2K resistor is 500 mAh current (1000/15 ~= 66 mA option with software pulldown)
