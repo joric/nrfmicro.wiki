@@ -34,7 +34,9 @@ So at 0.2mA average it discharges a 130 mAh battery in about 130/0.2 = 650 hours
 
 ### Bluemicro
 
-Check out this video by [jpconstantineau](https://github.com/jpconstantineau) (he got 1.2-1.5 mA average while typing): https://youtu.be/bMEYIw4oQrw
+Check out this video by [jpconstantineau](https://github.com/jpconstantineau) (he got 1.2-1.6 mA average while typing): https://youtu.be/bMEYIw4oQrw
+
+_When powered up, the keyboard uses an average current between 1.2 mA and 1.6 mA. The current varies depending on whether the keyboard is connected to a computer, broadcasts BLE and also depends on keys being pressed or not._
 
 ### Summary
 
