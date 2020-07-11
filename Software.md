@@ -246,6 +246,8 @@ nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_NOPULL); // non-chargeable batteries (
 nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_PULLDONW); // LIR2032 batteries (low-current mode, 10K+13K ~= 43 mA)
 ```
 
+Status pin (STAT) is not available in the latest revisions (there's red LED also) so you'd have to check for the battery voltage to display the status.
+
 ## Alternative Bluetooth stacks
 
 * https://www.zephyrproject.org (GPL2+ licensed Bluetooth platform, but it's not a library)
