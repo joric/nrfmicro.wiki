@@ -234,7 +234,7 @@ uint16_t get_vcc() {
 
 ### Charger Pins
 
-Version 1.3 has a software controllable charger (you DON't need to disable it if the battery is charged, it's for setting modes):
+Versions 1.2+ can control PROG_PIN (it's connected via 10K resistor), it can be used for setting charger modes:
 
 ```cpp
 #define PROG_PIN GPIO(0,5)
