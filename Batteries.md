@@ -31,8 +31,8 @@ Charging current is also limited by the USB port (USB 2.0 is 500 mA) and the cha
 
 Software control adds more options if you're using internal 13K pull-down instead of putting the PROG pin directly to GND:
 
-* 10K resistor sets 100 mAh charging current (or 1000/26 ~= 43 mA option with software pulldown, e.g. for 40 mAh LIR2032)
-* 2K resistor sets 500 mAh charging current (or 1000/15 ~= 66 mA option with software pulldown)
+* 10K resistor is 100 mAh charging current and 1000/(10+13) ~= 43 mA option with software pulldown, e.g. for 40 mAh LIR2032
+* 2K resistor is 500 mAh charging current and 1000/(2+13) ~= 67 mA option with software pulldown
 
 ## Battery Life
 
