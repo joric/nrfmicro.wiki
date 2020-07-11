@@ -136,13 +136,13 @@ Every nrf52 keyboard automatically creates two virtual interfaces on a single US
 All the nrf info messages are also redirected there. It's also bidirectional so it's a whole debug console. I'm using Putty serial at 115200 baud, you can try something like `screen /dev/ttyACM0 115200` on Linux.
 
 Example debug command:
-```
-  NRF_LOG_INFO("process_record_user, keycode: %d\n", keycode);
+```cpp
+NRF_LOG_INFO("process_record_user, keycode: %d\n", keycode);
 ```
 
 Example output (dfu command reboots into bootloader):
 
-```
+```html
 <info> app: Erase all bonds!
 <info> app: Fast advertising.
 <info> app: Slave keyboard is disconnected
