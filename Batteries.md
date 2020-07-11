@@ -57,10 +57,10 @@ Software control also adds options if you use 13K software resistor instaead of 
 * 10K resistor is 100 mAh current (1000/(10K+13K) ~= 43 mA option with software pulldown)
 * 2K resistor is 500 mAh current (1000/(2K+13K) ~= 66 mA option with software pulldown)
 
-* https://www.large.net/news/8du43qb.html
-
 _Most LiPo batteries available required to be charged rather slowly as compared to other batteries. For instance, a LiPo battery of the 3000mAh capacity should be charged at no more than 3 amps. Similar to the C-rating of a battery helps to determine what the safe continuous discharge of the battery it, there is C-rating for charging too, as mentioned earlier. Most LiPo batteries have a charge rate - 1C. This equation works in a similar fashion as the previous discharge rating, where 1000 mAh = 1 A._
 
 _Thus, for a battery with 3000 mAh capacity, you should charge at 3 A. For a battery with 5000 mAh, you should charge at 5 A and so on.  In short, the safest charge rate for most LiPo batteries available in the market is 1C or 1 X battery capacity in amps._
+
+* https://www.large.net/news/8du43qb.html
 
 ![](https://i.imgur.com/COH40To.png)
