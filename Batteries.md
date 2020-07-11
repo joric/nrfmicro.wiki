@@ -56,3 +56,5 @@ Charging current is also limited by the USB port (USB 2.0 is 500 mA) and the cha
 
 * fixed 10K resistor is 100 mAh current (1000/26 ~= 43 mA option with software pulldown)
 * fixed 2K resistor is 500 mAh current (1000/15 ~= 66 mA option with software pulldown)
+
+Charging 2500 mAh battery at 500 mAh charging rate would take about 5 hours.
