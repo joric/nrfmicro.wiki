@@ -52,7 +52,7 @@ Default charging current is 100 mA because safe charging current ([1C rate](http
 
 Charging current is also limited by the USB port (USB 2.0 is 500 mA) and the charger (TP4054/MCP73831 both rated for about 500 mA). `Icharge = 1000V/Rprog`, so the best you can do is replace 10K resistor with a 2K resistor for 500 mAh charging current.
 
-Software control adds more options if you use internal 13K input instead of putting the PROG pin directly to GND:
+Software control adds more options if you're using internal 13K input instead of putting the PROG pin directly to GND:
 
 * 10K resistor sets 100 mAh charging current (or 1000/26 ~= 43 mA option with software pulldown, e.g. for 40 mAh LIR2032)
 * 2K resistor sets 500 mAh charging current (or 1000/15 ~= 66 mA option with software pulldown)
