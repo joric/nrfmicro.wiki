@@ -246,7 +246,7 @@ nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_NOPULL); // non-chargeable batteries (
 nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_PULLDONW); // LIR2032 batteries (low-current mode, 10K+13K ~= 43 mA)
 ```
 
-Status pin (STAT) is not available in the latest nRFMicro revisions (there's no red LED also) so you'd have to check for the battery voltage to display the status (something around 4.2V means Li-Po battery is fully charged).
+Status pin (STAT) is not available in the latest nRFMicro revisions (there's no red LED also) so you'd have to check for the battery voltage to display the status (4.2V means Li-Po battery is fully charged).
 
 ## Alternative Bluetooth stacks
 
