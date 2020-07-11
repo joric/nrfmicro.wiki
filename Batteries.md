@@ -50,7 +50,7 @@ According to tests both QMK and Bluemicro work for about 2 weeks on a 110 mAh 30
 
 Latest nRFMicro revision uses 10K Rprog (current limiting resistor) for the charger, so the peak charging current is 100 mA.
 
-* Icharge = 1000V/Rprog
+`Icharge = 1000V/Rprog`
 
 If you want to use 2500 mAh battery mind that at 100 mA current it takes up to 25 hours to charge. Charging current is also limited by the USB port (USB 2.0 is 500 mA peak current) and the charger (TP4054/MCP73831 are rated for about 500 mA as well), so the best you can do is replace 10K resistor with a 2K resistor so it could take only 5 hours.
 
