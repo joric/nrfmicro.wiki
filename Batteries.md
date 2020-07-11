@@ -48,7 +48,7 @@ According to tests both QMK and Bluemicro work for about 2 weeks on a 110 mAh 30
 
 ## Charging
 
-Default current is 100 mAh because of 301230 batteries, and charging current should be about on par with mAh value.
+Default current is 100 mAh because of 301230 batteries, and safe charging current is about on par with mAh value.
 
 If you want to use 2500 mAh battery mind that at 100 mA current it takes up to 25 hours to charge. Charging current is also limited by the USB port (USB 2.0 is 500 mA) and the charger (TP4054/MCP73831 both rated for about 500 mA).
 
