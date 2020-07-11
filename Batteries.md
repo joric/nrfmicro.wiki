@@ -48,9 +48,9 @@ According to tests both QMK and Bluemicro work for about 2 weeks on a 110 mAh 30
 
 ## Charging
 
-If you decided to use larger batteries such as 2500 mAh mind that charger current is limited by the PROG resistor which is currently 10K by default. At 100 mA current It may take up to 25 hours to charge a 2500 mAh battery. Mind that charging current is limited by the USB port (USB 2.0 is 500 mA peak current) and the charger (MCP73831 is rated for 500 mA as well).
+If you want to use 2500 mAh battery mind that with 10K Rprog and 100 mA current it takes up to 25 hours to charge. Charging current is also limited by the USB port (USB 2.0 is 500 mA peak current) and the charger (MCP73831 is rated for 500 mA as well).
 
-Icharge = 1000V/Rprog, so the best you can do considering 500 mA peak current is use 2K resistor for large batteries (5 hours for 2500 mAh battery).
+Icharge = 1000V/Rprog, so the best you can do considering 500 mA max current is use 2K resistor for large batteries.
 
 Software control can add 13K pulldown resistor so you could switch between 500 mA and 1000/(2+13) ~= 66 mA current in firwmare if you use fixed 2K resistor instead of 10K default (10K can provide switching between 100 mA and 1000/(10+13) ~= 43 mA current, for smaller LIR2032 batteries).
 
