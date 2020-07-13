@@ -145,7 +145,7 @@ No specs and not QMK firmware tested. Looks like a regular Pro Micro with 2.4G N
 
 ### BlueMicro
 
-Does NOT support wired connection (uses nRF52832-based E73-2G4M04S1B module, so no hardware USB) but has Li-Po charger on board (USB is used only for charging). Runs its own firmware but it's possible to run full QMK (nrf52 branch) on it, see [jian_bm](https://github.com/joric/qmk_firmware/wiki/jian_bm). The board is much longer than a regular Pro Micro so it's not really suited for the small keyboards such as Corne and Jian (Iris is fine). No indicator LEDs.
+Does NOT support wired connection (uses nRF52832-based E73-2G4M04S1B module, so no hardware USB on the board but has Li-Po charger on board (USB is used only for charging). Runs its own firmware but it's possible to run full QMK (nrf52 branch) on it, see [jian_bm](https://github.com/joric/qmk_firmware/wiki/jian_bm). The board is much longer than a regular Pro Micro so it's not really suited for the small keyboards such as Corne and Jian (Iris is fine). No indicator LEDs.
 
 * https://github.com/jpconstantineau/NRF52-Board (hardware)
 * https://github.com/jpconstantineau/BlueMicro_BLE (firmware)
@@ -311,7 +311,7 @@ Not widely available but have a higher chance to be merged into QMK (better lice
 
 ### SparkFun Artemis Module
 
-An interesting module by SparkFun (NOT nRF52840-based, just Cortex-M4F with BLE 5.0). No hardware USB (?) All breakout boards are UART/CH340-only.
+An interesting module by SparkFun (NOT nRF52840-based, just Cortex-M4F with BLE 5.0). No hardware USB so it kind of sucks a little bit. All breakout boards are UART/CH340-only.
 
 _We did it, everyone! SparkFun’s Artemis Module has earned approval from the Federal Communications Commission (FCC) and Industry Canada (IC), making it the first open-source, US-manufactured, FCC/IC-certified BLE module on the market._
 
