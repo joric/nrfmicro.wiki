@@ -313,6 +313,8 @@ Not widely available but have a higher chance to be merged into QMK (better lice
 
 An interesting module by SparkFun (NOT nRF52840-based, just Cortex-M4F with BLE 5.0). No hardware USB (?) All breakout boards are UART/CH340-only.
 
+_the first open-source, US-manufactured, FCC/IC-certified BLE module on the market_
+
 * https://www.sparkfun.com/news/3082
 * https://github.com/sparkfun/SparkFun_Artemis
 * https://cdn.sparkfun.com/assets/5/c/b/3/c/SparkFun_Artemis.pdf
