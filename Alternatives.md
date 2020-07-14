@@ -37,7 +37,7 @@
 
 ### BLE-Micro-Pro
 
-A board that started it all. Runs QMK firmware (open source [nrf52 branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52)). Pro-Micro compatible. Uses [Lairdtech BL654](#lairdtech-bl654) module (no external XTAL), assembled board sells for about $36. Schematic is open, but no PCB gerbers available for this board. Currently uses [[BMPAPI]] based QMK firmware. Very hard to assemble at home, the module has a lot of small underside pins.
+A board that started it all. Runs QMK firmware (open source [nrf52 branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52)). Pro-Micro compatible. Uses [Lairdtech BL654](#lairdtech-bl654) module (no internal/external XTAL), assembled board sells for about $36. Schematic is open, but no PCB gerbers available for this board. Currently uses [[BMPAPI]] based QMK firmware. Very hard to assemble at home, the module has a lot of small underside pins.
 
 * https://nogikes.booth.pm (Online shop, sells for 4000 JPY, about $36)
 * https://yushakobo.jp/shop/ble-micro-pro (online shop, sells for 4000 JPY)
