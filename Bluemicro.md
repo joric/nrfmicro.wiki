@@ -76,7 +76,7 @@ copy flash.uf2 e:\
 
 * Edit keyboard configuration in `keyboard_config.h`: `#define HARDWARE_MAPPING  NRFMICROV0_3` if you use board flipped with solder jumpers, you have to edit pins in `breakout_mapping.h` (see [[Pinout]]), there's no flipped nRFMicro define just yet.
 
-To blink with nRFMicro's onboard LED on start put this into `firmware_main.cpp`:
+* To blink with nRFMicro's onboard LED on start put this into `firmware_main.cpp`:
 
 ```cpp
 void setupMatrix(void) {
@@ -87,7 +87,7 @@ void setupMatrix(void) {
     ...
 }
 ```
-Use this to enable charger in nRFMicro 1.3+ revisions (put it next to the code above):
+* Use this to enable charger in nRFMicro 1.3+ revisions (put it next to the code above):
 ```cpp
 #define PROG_PIN 5 // 0.05
 pinMode(PROG_PIN, OUTPUT);
