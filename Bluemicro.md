@@ -127,4 +127,4 @@ Adding includes to `firmware.ino` probably could be better (could also select ha
 
 [![](http://img.youtube.com/vi/0skX6HPSZnU/hqdefault.jpg)](https://youtu.be/0skX6HPSZnU)
 
-Recent videos: https://www.youtube.com/channel/UCFpGp4hHe03nvF9c8_gF_jA
+More videos: https://www.youtube.com/channel/UCFpGp4hHe03nvF9c8_gF_jA
