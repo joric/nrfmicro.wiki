@@ -3,7 +3,7 @@ See [Releases](https://github.com/joric/nrfmicro/releases) section for details a
 ## Versions
 
 See https://github.com/joric/nrfmicro/releases section for version descriptions.
-
+fre
 ### 1.3
 
 This section is about the [upcoming 1.3 revision](https://github.com/joric/nrfmicro/releases/tag/1.3).
@@ -33,7 +33,7 @@ Without the shielding the MCU is about flush with the midmount USB connector (3.
 
 There are 7 free pins only on the underside. You can also solder to some pins on the top of the module (at least XL1/XL2 are free). So 9 free pins overall, maybe more. See [[Pinout]] (there's no lack of free pins on that board).
 
-![](https://i.imgur.com/yOWrqIM.jpg)
+![](https://i.imgur.com/XEmUxWn.jpg)
 
 #### Traces
 
