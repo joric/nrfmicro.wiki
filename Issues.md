@@ -31,7 +31,7 @@ Without the shielding the MCU is about flush with the midmount USB connector (3.
 
 #### Free pins
 
-There are 7 free pins on the underside. You can also solder to some pins on the top of the module (at least XL1/XL2 are free). So 9 free pins overall, maybe more. See [[Pinout]] (there's no lack of free pins on that board).
+There are 7 free pins on the underside. You can also solder to some pins on the top of the module (at least XL1/XL2 are free). So 9 free pins overall, maybe more if you reuse some pins. See [[Pinout]] (there's no lack of free pins on that board).
 
 ![](https://i.imgur.com/XEmUxWn.jpg)
 
