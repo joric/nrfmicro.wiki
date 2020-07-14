@@ -21,6 +21,8 @@ I like how 1.3 turns out. really clean and short traces, 0.2 tolerance everywher
 
 #### Unshielding the module
 
+**There's no sense in unshielding 1.1 version, the topmount USB-C is much taller than the shielded module.**
+
 1.2+ revisions are supposed to be unshielded. Shelding is soldered in 4 places and pretty hard to remove. You can try sticking tweezers into a corner and slightly pry the case open on one side so you could use tweezers as a tension wrench, then heat all the solder joints one by one and remove the shielding.
 
 Without the shielding the MCU is about flush with the midmount USB connector (3.2 mm). Ceramic antenna is a little bit higher (3.5 mm). Shielding adds up to 4.5 mm total, that's quite a lot.
