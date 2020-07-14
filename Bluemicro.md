@@ -16,7 +16,7 @@ There are usually three configurations in the keyboard folder: "master", "left" 
 * Install and run Arduino IDE from https://www.arduino.cc/
 * Preferences->Additional Boards Manager URLs, paste url `https://www.adafruit.com/package_adafruit_index.json`
 * Tools->Board->Boards Manager, Search for "nrf", find "Adafruit nRF52 by Adafruit", hit "Install".
-(if not present, check that json above is not blocked by the provider, rehost if needed). Select `Nordic nRF52840DK (PC10056)` board.
+(if not present, check that json above is not blocked by the provider, rehost if needed). Select "Nordic nRF52840DK (PC10056)" board.
 * Edit keyboard configuration in `keyboard_config.h`: `#define HARDWARE_MAPPING  NRFMICROV0_3` if you use board flipped with solder jumpers, you have to edit pins in `breakout_mapping.h` (see [[Pinout]]), there's no flipped nRFMicro define just yet.
 * Switch to `USE_LFRC` in `%localappdata%\Arduino15\packages\adafruit\hardware\nrf52\0.20.1\variants\pca10056\variant.h`:
 ```cpp
