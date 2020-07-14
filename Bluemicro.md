@@ -66,9 +66,7 @@ timeout 1
 copy flash.uf2 e:\
 ```
 
-## Misc
-
-### nRFMicro configuration
+## nRFMicro configuration
 
 * Switch to `USE_LFRC` in `%localappdata%\Arduino15\packages\adafruit\hardware\nrf52\0.20.1\variants\pca10056\variant.h`:
 ```cpp
