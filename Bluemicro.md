@@ -51,6 +51,7 @@ cd %root%
 set file=%root%/output/crkbd/%keyboard%-%keymap%-%role%.hex
 python ./uf2conv.py %file% -c -f 0xADA52840 || exit
 echo Waiting for the UF2 drive. Press Reset twice...
+echo dfu| plink.exe -serial com9 > nul 2>&1
 :loop
 if not exist e:\ goto :loop
 timeout 1
