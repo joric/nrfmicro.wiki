@@ -15,7 +15,7 @@ There are usually three configurations in the keyboard folder: "master", "left" 
 
 ### Prerequisites 
 * Install and run Arduino IDE from https://www.arduino.cc/
-* Preferences->Additional Boards Manager URLs, paste url https://www.adafruit.com/package_adafruit_index.json
+* Preferences->Additional Boards Manager URLs, paste url: https://www.adafruit.com/package_adafruit_index.json
 * Tools->Board->Boards Manager, Search for "nrf", find "Adafruit nRF52 by Adafruit", hit "Install".
 (if not present, check that json above is not blocked by the provider, rehost if needed). Select Tools->Board->Nordic nRF52840DK (PC10056).
 
