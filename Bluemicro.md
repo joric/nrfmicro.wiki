@@ -60,6 +60,8 @@ copy flash.uf2 e:\
 
 ## nRFMicro configuration
 
+### Required
+
 * Switch to `USE_LFRC` in `%localappdata%\Arduino15\packages\adafruit\hardware\nrf52\0.20.1\variants\pca10056\variant.h`:
 ```cpp
 //#define USE_LFXO      // Board uses 32khz crystal for LF
@@ -67,6 +69,8 @@ copy flash.uf2 e:\
 ```
 
 * Edit keyboard configuration in `keyboard_config.h`: `#define HARDWARE_MAPPING  NRFMICROV0_3` if you use board flipped with solder jumpers, you have to edit pins in `breakout_mapping.h` (see [[Pinout]]), there's no flipped nRFMicro define just yet.
+
+### Misc
 
 * To blink with nRFMicro's onboard LED on start put this into `firmware_main.cpp`:
 
