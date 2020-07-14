@@ -32,7 +32,7 @@ Open the `BlueMicro_BLE\firmware\firmware.ino` file in Arduino IDE, then:
 * select your serial port where your board is connected (double press reset)
 * upload via Arduino IDE (press "upload" button)
 
-Uploading via serial port is possible because Adafruit bootloader also supports uploading via DFU (when you press reset twice there's DFU COM port arrives along with the USB drive). You can also export hex binary in Arduino IDE via Sketch->Export compiled binary, it puts hex file into .ino directory. Convert it to UF2 with uf2conv.py, double press reset, and copy to the USB drive. You can also modify upload scripts in: `AppData\Local\Arduino15\packages\adafruit\hardware\nrf52\0.20.1`: `boards.txt` and `platform.txt` (e.g. send "dfu" reset command to the debug port, etc.).
+Uploading via serial port is possible because Adafruit UF2 bootloader also supports uploading via DFU (when you press reset twice there's DFU COM port arrives along with the USB drive). You can also export hex binary in Arduino IDE via Sketch->Export compiled binary, it puts hex file into .ino directory. Convert it to UF2 with uf2conv.py, double press reset, and copy to the USB drive. You can also modify upload scripts in: `AppData\Local\Arduino15\packages\adafruit\hardware\nrf52\0.20.1`: `boards.txt` and `platform.txt` (e.g. send "dfu" reset command to the debug port, etc.).
 
 ### Building from command line
 
