@@ -158,11 +158,9 @@ There also new BlueNano boards in the repository but they still don't support US
 
 ### BlueMicro840
 
-(Formerly nrfMicro v2)
+Forked from nRFMicro design by [jpconstantineau](https://www.reddit.com/user/jpconstantineau) (Formerly nrfMicro v2). Adds a separate battery measuring circuit. Same set of pins. Same voltage regulator (no high voltage mode). Has 32kHz crystal on board. MicroUSB-only. Non-reversible.
 
-Forked from nRFMicro design by [jpconstantineau](https://www.reddit.com/user/jpconstantineau). Adds a separate battery measuring circuit. Same set of pins. Same voltage regulator (no high voltage mode). Has 32kHz crystal on board. MicroUSB-only. Non-reversible.
-
-* https://github.com/jpconstantineau/NRF52-Board (should appear here, follow the updates)
+* https://github.com/jpconstantineau/NRF52-Board (closed source for now, should appear here, follow the updates)
 * [Live Build: a nRF52840 with the form factor of a Pro Micro!](https://www.youtube.com/watch?v=ZUOJoJSWu-E) (Youtube)
 
 _I took Joric's first design of the nrfMicro and made my own adjustments to include the features of the BlueMicro.  I used 0402 components and a super tiny mosfet. It includes an on-board LiPo charger.  This is a simple two-sided board.  My next iteration for this board will replace the mosfet by a slightly larger one and all 0603 components and will probably use a 4 layer board._
