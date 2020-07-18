@@ -187,7 +187,7 @@ nrf_gpio_pin_set(POWER_PIN); // set power on (off with 1.2+)
 nrf_gpio_pin_clear(POWER_PIN); // set power off (on with 1.2+)
 ```
 
-Since versions 1.2+ it works in reverse (mosfet turns off VCC at logical 1).
+Since versions 1.2+ it works in reverse (mosfet turns off VCC at logical 1), MCU retains GPIO state in deep sleep so it's fine.
 
 ### Switch Pin
 
