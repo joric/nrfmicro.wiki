@@ -37,7 +37,7 @@
 
 ### BLE-Micro-Pro
 
-A board that started it all. Runs QMK firmware (open source [nrf52 branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52)). Pro-Micro compatible. Uses [Lairdtech BL654](#lairdtech-bl654) module, assembled board sells for about $36. Schematic is open, but no PCB gerbers available for this board. Currently uses [[BMPAPI]] based QMK firmware. Very hard to assemble at home, the module has a lot of small underside pins. Only one resonator on the module, no 32k crystal on board.
+A board that started it all. Runs QMK firmware (open source [nrf52 branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52)). Pro-Micro compatible. Uses [Lairdtech BL654](#lairdtech-bl654) module, assembled board sells for about $36. Schematic is open, but no PCB gerbers available for this board. Very hard to assemble at home, the module has a lot of small underside pins. Only one resonator on the module, no 32k crystal on board.
 
 * https://nogikes.booth.pm (Online shop, sells for 4000 JPY, about $36)
 * https://yushakobo.jp/shop/ble-micro-pro (online shop, sells for 4000 JPY)
@@ -46,7 +46,7 @@ A board that started it all. Runs QMK firmware (open source [nrf52 branch](https
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52
 * https://discord.gg/MqufYtS (Ble-Micro-Pro Discord channel, ask @_gonnoc)
 
-Ships with midmount USB-C and a preinstalled bootloader (BLE-Micro-Pro Default Firmware) that allows editing keyboard layouts and keyboard options as easy as editing text files on the internal USB drive.
+Currently ships with midmount USB-C and a preinstalled bootloader (BLE-Micro-Pro Default Firmware, see [[BMPAPI]]) that allows editing keyboard layouts and keyboard options as easy as editing text files on the internal USB drive.
 
 ![](https://i.imgur.com/NcWXZKb.jpg)
 
