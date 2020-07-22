@@ -18,7 +18,7 @@ If you're using non-chargeable batteries such as CR2032, mind that newer version
 * https://www.aliexpress.com/item/32980406694.html (4.5mm sockets I'm using for the non-reversible versions)
 * https://www.aliexpress.com/item/32757090678.html (0.6mm wire for the 4.5mm sockets, cheaper than mill-max pins)
 
-## 80 mAh vs 110 mAh controversy
+## Capacity
 
 Latest batches come without 110 mAh printing. I'm not sure if they are 110 mAh or 80 mAh (probably the latter, they are pretty small, but all the 301230 batteries, even declared as 110 mAh look precisely the same). New batch vs old batch, [same seller](https://www.aliexpress.com/item/32831998939.html):
 
