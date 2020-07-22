@@ -241,7 +241,7 @@ nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_PULLDONW); // LIR2032 batteries (low-c
 
 Status pin (STAT) is not available in the latest nRFMicro revisions (there's no red LED also) so you'd have to check for the battery voltage to display the status (4.2V means Li-Po battery is fully charged).
 
-### Misc
+## Misc
 
 * https://github.com/chie4hao/qmk_firmware_nrf52840 (I took [eeprom.c](https://github.com/joric/qmk/blob/nrf52-jorne/tmk_core/common/nrf/eeprom.c) from here)
 * https://github.com/Lenbok/qmk_firmware/ (integration, staging and features by Lenbok)
