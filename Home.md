@@ -36,11 +36,6 @@ Pro Micro | ATmega32u4 | 8-bit AVR | 8/16 Mhz (3.3V/5V) | 32 Kb | 2.5 Kb
 
 The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro) board and [nrf52 QMK firmware branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52) by [sekigon-gonnoc](https://github.com/sekigon-gonnoc). I've made my own version using E73 module and other cheap components instead of rare Japanese ones. I've also added Li-Po charger, USB Type-C and a physical ON/OFF switch on board. There's almost no wiggle room on a board this size so I had to remap GPIO pins to the closest positions (see [[Pinout]]). The rest is taken from the [Adafruit Feather schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png) almost verbatim (see [[Alternatives]]), considering E73-2G4M08S1C modules have different layout and lack a few pins.
 
-
-## Pictures
-
-* https://imgur.com/a/zUSlpPi
-
 ## Testimonials
 
 * [Stretching a single sculpted set to two keyboards, not a problem](https://www.reddit.com/r/ErgoMechKeyboards/comments/e2tokc/stretching_a_single_sculpted_set_to_two_keyboards/) (Reddit)
@@ -48,7 +43,7 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 * [Another BLE corne in the stable](https://www.reddit.com/r/ErgoMechKeyboards/comments/hs45rq/another_ble_corne_in_the_stable/) (A build by Lenbok, also [imgur album](https://imgur.com/a/IgRxhXj))
 
 ## References
-
+* https://imgur.com/a/zUSlpPi (my album of nRFMicro pictures)
 * [Adafruit Feather nRF52840 Express module reference hardware and schematics](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/downloads)
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52
 * https://github.com/sekigon-gonnoc/BLE-Micro-Pro (everything in Japanese, but check this out!)
