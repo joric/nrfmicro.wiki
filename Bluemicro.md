@@ -70,7 +70,7 @@ copy flash.uf2 e:\
 #define USE_LFRC    // Board uses RC for LF
 ```
 
-* Edit keyboard configuration in `keyboard_config.h`: `#define HARDWARE_MAPPING  NRFMICROV0_3` if you use board flipped with solder jumpers, you have to edit pins (see [[Pinout]]), there's no flipped nRFMicro define just yet. Current pinout mapping looks like so (see `breakout_mapping.h`):
+* Edit keyboard configuration in `keyboard_config.h`: `#define HARDWARE_MAPPING  NRFMICROV0_3` if you use board flipped with solder jumpers, you have to edit pins (see [[Pinout]]), there's no flipped nRFMicro define just yet. Current pinout mapping looks like so (the file is `breakout_mapping.h`):
 
 ```cpp
 ...
