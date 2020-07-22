@@ -9,17 +9,7 @@ The nRF5x-compatible nrf52 QMK fork is maintaned by [sekigon-gonnoc](https://git
 
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52 (original fork by sekigon)
 * https://github.com/joric/qmk/tree/nrf52-jorne (my fork, RGB sync and EEPROM, see [jorne_ble](https://github.com/joric/qmk/wiki/jorne_ble))
-
-### Misc
-
 * https://github.com/sekigon-gonnoc/qmk_firmware/issues (qmk nrf52 issue tracker)
-* https://github.com/chie4hao/qmk_firmware_nrf52840 (I took [eeprom.c](https://github.com/joric/qmk/blob/nrf52-jorne/tmk_core/common/nrf/eeprom.c) from here)
-* https://github.com/Lenbok/qmk_firmware/ (integration, staging and features by Lenbok)
-* https://github.com/jiaxin96/qmk/ (feature branches, such as nrf52-jiaxin-r2c)
-* https://github.com/luantty2/qmk (includes EEPROM support, maybe more, haven't really checked)
-* https://github.com/luantty2/nRF52840-instruction (some documentation and encoder support, in Chinese)
-* https://github.com/tsiank/dev_qmk_nrf52840_ciank (something QMK, also see other repositories)
-* https://github.com/Lotlab/nrf52-keyboard (TMK-based nRF52840 firmware)
 
 ## Bootloader
 
@@ -249,6 +239,16 @@ nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_PULLDONW); // LIR2032 batteries (low-c
 ```
 
 Status pin (STAT) is not available in the latest nRFMicro revisions (there's no red LED also) so you'd have to check for the battery voltage to display the status (4.2V means Li-Po battery is fully charged).
+
+### Misc
+
+* https://github.com/chie4hao/qmk_firmware_nrf52840 (I took [eeprom.c](https://github.com/joric/qmk/blob/nrf52-jorne/tmk_core/common/nrf/eeprom.c) from here)
+* https://github.com/Lenbok/qmk_firmware/ (integration, staging and features by Lenbok)
+* https://github.com/jiaxin96/qmk/ (feature branches, such as nrf52-jiaxin-r2c)
+* https://github.com/luantty2/qmk (includes EEPROM support, maybe more, haven't really checked)
+* https://github.com/luantty2/nRF52840-instruction (some documentation and encoder support, in Chinese)
+* https://github.com/tsiank/dev_qmk_nrf52840_ciank (something QMK, also see other repositories)
+* https://github.com/Lotlab/nrf52-keyboard (TMK-based nRF52840 firmware)
 
 ## Alternative Bluetooth stacks
 
