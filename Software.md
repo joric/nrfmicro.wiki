@@ -10,7 +10,7 @@ The nRF5x-compatible nrf52 QMK fork is maintaned by [sekigon-gonnoc](https://git
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52 (original fork by sekigon)
 * https://github.com/joric/qmk/tree/nrf52-jorne (my fork, RGB sync and EEPROM, see [jorne_ble](https://github.com/joric/qmk/wiki/jorne_ble))
 
-Also see feature branches in the issue tracker: https://github.com/sekigon-gonnoc/qmk_firmware/issues 
+Also see issue tracker: https://github.com/sekigon-gonnoc/qmk_firmware/issues 
 
 ## Bootloader
 
