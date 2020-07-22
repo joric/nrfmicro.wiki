@@ -17,6 +17,7 @@ The nRF5x-compatible nrf52 QMK fork is maintaned by [sekigon-gonnoc](https://git
 * https://github.com/luantty2/qmk (includes EEPROM support, maybe more, haven't really checked)
 * https://github.com/luantty2/nRF52840-instruction (some documentation and encoder support, in Chinese)
 * https://github.com/tsiank/dev_qmk_nrf52840_ciank (something QMK, also see other repositories)
+* https://github.com/jiaxin96/qmk/tree/nrf52-jiaxin-r2c (feature branches)
 * https://github.com/Lotlab/nrf52-keyboard (TMK-based nRF52840 firmware)
 
 
