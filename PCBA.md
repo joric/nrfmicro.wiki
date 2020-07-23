@@ -4,6 +4,10 @@ PCBA (Printed Circuit Board Assembly), or SMT assembly (Surface Mount Technology
 * There's a working board that's currently selling, see [nice!nano in the Alternatives article](https://github.com/joric/nrfmicro/wiki/Alternatives#nicenano).
 * A great starting point would be nRF52832-based [BlueNano 2.0](https://github.com/jpconstantineau/NRF52-Board/tree/master/BlueNano/BlueNano%202.0) (latest tested version) by [jpconstantineau](https://github.com/jpconstantineau). 
 
+## Schematic
+
+Schematic is mostly taken from the [reference layouts](http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip) (ver 4 with High Voltage mode, ver 5 with reg1/DCDC). I'm trying to use LCSC components only, so no prebuilt BT modules. PCB antenna is taken from [nRF52840-Dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle) Altium HW files.
+
 ## Manufacturers
 
 ### JLCPCB
@@ -58,10 +62,6 @@ Sourcing from LCSC and assembly in small batches would cost about $23 per board 
 * https://github.com/ai03-2725/Unified-Daughterboard (Elecrow example setup)
 
 Not checked, it could be $100 at small batches but it scales maybe down to $15 (can't really compete with PCBWay until getting into the 1000s). From June 1st 2020, they offer a 20%-50% discount for the PCB assembly cost.
-
-## Schematic
-
-Schematic is mostly taken from the [reference layouts](http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip) (ver 4 with High Voltage mode, ver 5 with reg1/DCDC). I'm trying to use LCSC components only, so no prebuilt BT modules. PCB antenna is taken from [nRF52840-Dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle) Altium HW files.
 
 ## Antenna design
 
