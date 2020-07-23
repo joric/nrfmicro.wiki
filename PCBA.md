@@ -6,7 +6,7 @@ PCBA (Printed Circuit Board Assembly), or SMT assembly (Surface Mount Technology
 
 ## Schematic
 
-Schematic is mostly taken from the [reference layouts](http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip) (ver 5 with reg1/DCDC, because ver. 4 with High Voltage mode has SWD issues). I'm trying to use LCSC components only, so no prebuilt BT modules. PCB antenna is taken from [nRF52840-Dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle) Altium HW files.
+Schematic is mostly taken from the [reference layouts](http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip) (ver 5 with 3.3V LDO, because ver. 4 with High Voltage mode has SWD issues). I'm trying to use LCSC components only, so no prebuilt BT modules. PCB antenna is taken from [nRF52840-Dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle) Altium HW files.
 
 ## Manufacturers
 
