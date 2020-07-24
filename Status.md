@@ -1,5 +1,5 @@
 ## Build log
-* 2020-07-24 - Etched handmade stencil for 1.3. [pic1](https://i.imgur.com/IMWqEPV.jpg) [pic2](https://i.imgur.com/wrh9dHV.jpg)
+* 2020-07-24 - Etched handmade stencil for 1.3 (aluminum can, laser printer, toner transfer, ferric chloride) [pic1](https://i.imgur.com/IMWqEPV.jpg) [pic2](https://i.imgur.com/wrh9dHV.jpg)
 * 2020-07-21 - Got 1.3 PCBs from PCBWay (took 1.5 months!), now up to soldering and some testing.
 * 2020-07-11 - A couple of 1.3 soldered by NOT ME, charger works, VCC switch works, master/slave work. [pic](https://i.imgur.com/DbEZXF5.jpg)
 * 2020-07-01 - First 1.3 soldered by NOT ME, USB works, advertises via Bluetooth. [pic.1](https://i.imgur.com/0R0EtCE.jpg) [pic.2](https://i.imgur.com/V8NAHbv.jpg) [pic.3](https://i.imgur.com/gVP20zi.jpg)
