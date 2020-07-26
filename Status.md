@@ -1,5 +1,5 @@
 ## Build log
-* 2020-07-26 - Soldered 1.3 - stencil, hot air, 4 TH for USB-C ([pic](https://i.imgur.com/gadjKW4.jpg)). Charger/radio/internal GPIOs work. Now testing.
+* 2020-07-26 - Soldered 1.3 - [stencil](https://github.com/joric/nrfmicro/releases/download/1.3/nrfmicro-1.3-stencil.svg), hot air, 4 TH for USB-C ([pic](https://i.imgur.com/gadjKW4.jpg)). Charger/radio/internal GPIOs work. Now testing.
 * 2020-07-24 - Etched stencil for 1.3 ([pic1](https://i.imgur.com/IMWqEPV.jpg), [pic2](https://i.imgur.com/wrh9dHV.jpg)) using laser printer, see this tutorial: https://youtu.be/JWUJtmgh55M.
 * 2020-07-21 - Got 1.3 PCBs from PCBWay (took 1.5 months!), now up to soldering and some testing.
 * 2020-07-11 - A couple of 1.3 soldered by NOT ME, charger works, VCC switch works, master/slave work. [pic](https://i.imgur.com/DbEZXF5.jpg)
