@@ -16,7 +16,6 @@ If you're using non-chargeable batteries such as CR2032, mind that newer version
 
 * https://www.aliexpress.com/item/32888288845.html (3.5mm sockets, a little bit too low-profile for the 3.0mm battery)
 * https://www.aliexpress.com/item/32980406694.html (4.5mm sockets I'm using for the non-reversible versions)
-* https://www.aliexpress.com/item/32757090678.html (0.6mm wire for the 4.5mm sockets, cheaper than mill-max pins)
 
 ## Capacity
 
