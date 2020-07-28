@@ -2,8 +2,6 @@ See [Releases](https://github.com/joric/nrfmicro/releases) section for details a
 
 ## Versions
 
-See https://github.com/joric/nrfmicro/releases section for version descriptions.
-fre
 ### 1.3
 
 This section is about the [upcoming 1.3 revision](https://github.com/joric/nrfmicro/releases/tag/1.3).
