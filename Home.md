@@ -1,6 +1,6 @@
 Welcome to the nRFMicro hardware wiki! 
 
-* Current version is 1.1. See [[Hardware]] article for BOM and soldering. See [[Software]] article for flashing.
+* See [[Hardware]] article for BOM and soldering. See [[Software]] article for flashing.
 * See [[Status]] article for the recent updates. Read about latest releases in the [Releases](https://github.com/joric/nrfmicro/releases) section.
 * Read about alternative and prebuilt boards in the [[Alternatives]] article ([**check out nice!nano**](https://github.com/joric/nrfmicro/wiki/Alternatives#nicenano)).
 * nRFMicro-based keyboards moved here: http://github.com/joric/qmk/wiki
