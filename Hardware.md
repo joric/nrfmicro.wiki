@@ -134,5 +134,3 @@ TL;DR: 1.1 is reversible and has an on/off switch on board. 1.3 is thinner but i
 
 It's currently in testing stage. Read more about 1.3 here https://github.com/joric/nrfmicro/wiki/Issues#13
 
-![](https://i.imgur.com/Pvq5TO2.jpg)
-
