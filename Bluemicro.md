@@ -36,7 +36,7 @@ Uploading via serial port is possible because Adafruit UF2 bootloader also suppo
 
 You can also export hex binary in Arduino IDE via Sketch->Export compiled binary, it saves (into the .ino directory) hex file that you may convert to UF2 with uf2conv.py. You can also modify upload scripts (boards.txt and platform.txt) in %localappdata%\Arduino15\packages\adafruit\hardware\nrf52 (e.g. send "dfu" reset command to the debug port, etc.).
 
-To make two separate firmwares for left and right halves you could just edit `keyboard_config.h` and rebild.
+To make firmwares for left and right halves just edit `keyboard_config.h` and rebild (master is "standalone" configuration).
 ```cpp
 #define KEYBOARD_SIDE LEFT
 //#define KEYBOARD_SIDE RIGHT
