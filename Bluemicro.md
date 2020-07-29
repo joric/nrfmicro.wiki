@@ -36,6 +36,13 @@ Uploading via serial port is possible because Adafruit UF2 bootloader also suppo
 
 You can also export hex binary in Arduino IDE via Sketch->Export compiled binary, it saves (into the .ino directory) hex file that you may convert to UF2 with uf2conv.py. You can also modify upload scripts (boards.txt and platform.txt) in %localappdata%\Arduino15\packages\adafruit\hardware\nrf52 (e.g. send "dfu" reset command to the debug port, etc.).
 
+To build separate firmware for left and right halves you could just copy files and build twice or edit `keyboard_config.h`.
+```
+#define KEYBOARD_SIDE LEFT
+//#define KEYBOARD_SIDE RIGHT
+// CHANGE THIS FOR THE KEYBOARD TO MATCH WHAT IS BEING FLASHED. OPTIONS: LEFT  RIGHT  MASTER
+```
+
 ### Building from command line
 
 This script is supposed to run from the Bluemicro root. You have to specify keyboard name and role (left/right).
