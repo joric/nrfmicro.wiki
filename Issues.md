@@ -11,11 +11,6 @@ I like how 1.3 turned out. really clean and short traces, 0.2 tolerance everywhe
 * No more high voltage mode (caused a lot of problems)
 * Regulated 3.3V output for the VCC pin
 
-#### Preliminary 1.3 testing
-
-* Crashes on RGB mode change (capacitors? software?)
-* One of the two modules has 3.3V on regulator but unreliable/1.3V on EXT_VCC (bad soldering?)
-
 #### Soldering 1.3
 
 (All resistors and LEDs are in 0603 packages, diode is SOD-323, IC's are SOT-23)
