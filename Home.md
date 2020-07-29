@@ -2,7 +2,7 @@ Welcome to the nRFMicro hardware wiki!
 
 * See [[Hardware]] article for BOM and soldering. See [[Software]] article for flashing.
 * Read about latest releases in the [Releases](https://github.com/joric/nrfmicro/releases) section. See [[Status]] article for the recent updates.
-* Check out alternative and prebuilt boards in the [[Alternatives]] article ([**check out nice!nano**](https://github.com/joric/nrfmicro/wiki/Alternatives#nicenano)).
+* See alternative and prebuilt boards in the [[Alternatives]] article ([**check out nice!nano**](https://github.com/joric/nrfmicro/wiki/Alternatives#nicenano)).
 * Join Discord chat (#nrfmicro channel): https://discord.gg/CHd6hUy
 
 ## Disclaimer
