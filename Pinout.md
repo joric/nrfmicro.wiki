@@ -2,8 +2,6 @@
 
 You can copy and paste values from this [custom_board.h](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/board/custom_board.h). Use regular 0.03 mapping for 1.2+ revisions (they can't be flipped).
 
-The pinout is the same for all the versions from 0.01 up to the latest revision.
-
 nRFMicro | ProMicro | Left | Right | ProMicro | nRFMicro
 :----:|:----:|:----:|:----:|:----:|:----:
 P0.6  |D3    |PIN1  |PIN24 |RAW   |RAW
