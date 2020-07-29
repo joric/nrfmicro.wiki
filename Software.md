@@ -1,9 +1,9 @@
 This article is about nrf52 QMK branch, the most mature software up to date.
 
 * There's an article about alternative firmware: [[Bluemicro]] (by [jpconstantineau](http://github.com/jpconstantineau)), it's much simpler than QMK (recommended!)
-* Also check out my take on open-sourcing the BLE-Micro-Pro "Default Firmware" bootloader: [[BMPAPI]] (doesn't work yet)
 * All nRFMicro-based keyboards moved here: http://github.com/joric/qmk/wiki
 * Jorne BLE gets the most updates: https://github.com/joric/qmk/wiki/jorne_ble
+* Also check out my take on open-sourcing the BLE-Micro-Pro "Default Firmware" bootloader: [[BMPAPI]] (doesn't work yet)
 
 ## Repositories
 
