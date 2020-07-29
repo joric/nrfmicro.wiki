@@ -1,5 +1,5 @@
 ## Build log
-* 2020-07-28 - Problems with 1.3 - reset on switching RGB modes (caps/software?), low voltage on EXT_VCC (fixed)
+* 2020-07-28 - Problems with 1.3 - reset on switching RGB modes (caps/software?), low voltage on EXT_VCC (fixed, pins)
 * 2020-07-26 - Soldered 1.3 - stencil, hot air, 4 TH for USB-C ([pic](https://i.imgur.com/UGl3VZ4.jpg)). Charger/radio/internal GPIOs work. Now testing.
 * 2020-07-24 - Etched [stencil](https://github.com/joric/nrfmicro/releases/download/1.3/nrfmicro-1.3-stencil.svg) for 1.3 ([pic1](https://i.imgur.com/IMWqEPV.jpg), [pic2](https://i.imgur.com/wrh9dHV.jpg), [pic3](https://i.imgur.com/iEoVpV7.jpg)), see this tutorial: https://youtu.be/JWUJtmgh55M.
 * 2020-07-21 - Got 1.3 PCBs from PCBWay (took 1.5 months!), now up to soldering and some testing.
