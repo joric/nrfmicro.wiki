@@ -34,7 +34,7 @@ Software control adds more options if you're using additional internal 13K pull-
 * 10K resistor: 100 mAh default with 43 mA option (e.g. for 40 mAh LIR2032 batteries)
 * 2K resistor: 500 mAh default with 67 mA option (e.g. for 85-110mA batteries)
 
-```
+```cpp
 nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_NOPULL); // charger disabled
 nrf_gpio_cfg_output(PROG_PIN); nrf_gpio_pin_write(PROG_PIN, 0); // just the onboard resistor
 nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_PULLDOWN); // option with resistor and 13K internal pulldown
