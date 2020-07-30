@@ -25,7 +25,7 @@ Latest batches come without 110 mAh printing. I'm not sure if they are 110 mAh o
 
 ## Charging
 
-Charging current is set by the PROG resistor, `Icharge = 1000V/Rprog`, e.g. 10K for 100 mAh charging current.
+Charging current is set by the PROG pull-down resistor, `Icharge = 1000V/Rprog`, e.g. 10K for 100 mAh charging current.
 
 ![](https://i.imgur.com/BFLW5bb.jpg)
 
