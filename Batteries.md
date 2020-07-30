@@ -27,8 +27,6 @@ Latest batches come without 110 mAh printing. I'm not sure if they are 110 mAh o
 
 Charging current is set by the PROG pull-down resistor, `Icharge = 1000V/Rprog`, e.g. 10K for 100 mAh charging current.
 
-![](https://i.imgur.com/BFLW5bb.jpg)
-
 Charging current is also limited by the USB port (USB 2.0 is 500 mA) and the charger (TP4054/MCP73831 both rated for about 500 mA), so the best you can do is replace 10K resistor with a 2K resistor for 500 mAh.
 
 Safe charging current in mA roughly equals battery capacity in mAh ([1C rate](https://www.large.net/news/8du43qb.html)) and default batteries are 100 mAh so default soldered resistor is 10K. If you want 2500 mAh battery, mind that charging it at 100 mA would take 25 hours.
@@ -37,6 +35,8 @@ Software control (with the PROG resistor wired to the GPIO pin) adds more option
 
 * 10K resistor: 100 mAh default with 43 mA option, e.g. for 40 mAh LIR2032 batteries, 1000/(10+13) ~= 43
 * 2K resistor: 500 mAh default with 67 mA option, e.g. for 85-110mA batteries, 1000/(2+13) ~= 67
+
+![](https://i.imgur.com/BFLW5bb.jpg)
 
 ```cpp
 nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_NOPULL); // charger disabled (PROG pin set to float)
