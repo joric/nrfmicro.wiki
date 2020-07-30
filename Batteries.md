@@ -31,8 +31,8 @@ Charging current is also limited by the USB port (USB 2.0 is 500 mA) and the cha
 
 Software control adds more options if you're using internal 13K pull-down instead of putting the PROG pin directly to GND:
 
-* 10K hardware and 13K software: 100 mAh default with 43 mA (1000/26K) option (e.g. for 40 mAh LIR2032 batteries)
-* 2K hardwarre and 13K software: 500 mAh default with 67 mA (1000/15K) option (e.g. for 85-110mA batteries)
+* 10K hardware and 13K software: 100 mAh default with 43 mA option (e.g. for 40 mAh LIR2032 batteries)
+* 2K hardwarre and 13K software: 500 mAh default with 67 mA option (e.g. for 85-110mA batteries)
 
 ## Battery Life
 
