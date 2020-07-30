@@ -33,8 +33,8 @@ Safe charging current in mA roughly equals battery capacity in mAh ([1C rate](ht
 
 Software control (with the PROG resistor wired to the GPIO pin) adds more options with 13K internal pull-down:
 
-* 10K resistor: 100 mAh default with 43 mA option (e.g. for 40 mAh LIR2032 batteries)
-* 2K resistor: 500 mAh default with 67 mA option (e.g. for 85-110mA batteries)
+* 10K resistor: 100 mAh default with 43 mA option, e.g. for 40 mAh LIR2032 batteries (1000/23 ~= 43)
+* 2K resistor: 500 mAh default with 67 mA option, e.g. for 85-110mA batterie (1000/15 ~= 67)
 
 ```cpp
 nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_NOPULL); // charger disabled (high impedance mode)
