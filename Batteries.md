@@ -35,13 +35,13 @@ Software control (with the PROG resistor wired to the GPIO pin) adds more option
 * 10K resistor: 100 mAh default with 43 mA option for 40 mAh LIR2032 batteries, 1000/(10+13) ~= 43
 * 2K resistor: 500 mAh default with 67 mA option for 85-110mA batteries, 1000/(2+13) ~= 67
 
-![](https://i.imgur.com/BFLW5bb.jpg)
-
 ```cpp
 nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_NOPULL); // charger disabled (PROG pin set to float)
 nrf_gpio_cfg_output(PROG_PIN); nrf_gpio_pin_write(PROG_PIN, 0); // just the onboard resistor
 nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_PULLDOWN); // onboard resistor and 13K internal pulldown
 ```
+
+![](https://i.imgur.com/BFLW5bb.jpg)
 
 ## Battery Life
 
