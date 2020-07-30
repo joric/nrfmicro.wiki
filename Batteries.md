@@ -25,7 +25,7 @@ Latest batches come without 110 mAh printing. I'm not sure if they are 110 mAh o
 
 ## Charging
 
-Charging current is set by the PROG resistor, Icharge = 1000V/Rprog, e.g. 10K for 100 mAh charging current.
+Charging current is set by the PROG resistor, `Icharge = 1000V/Rprog`, e.g. 10K for 100 mAh charging current.
 
 Charging current is also limited by the USB port (USB 2.0 is 500 mA) and the charger (TP4054/MCP73831 both rated for about 500 mA), so the best you can do is replace 10K resistor with a 2K resistor for 500 mAh.
 
