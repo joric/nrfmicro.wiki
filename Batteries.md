@@ -25,9 +25,11 @@ Latest batches come without 110 mAh printing. I'm not sure if they are 110 mAh o
 
 ## Charging
 
+Charging current is set by the PROG resistor, Icharge = 1000V/Rprog, e.g. 10K for 100 mAh charging current.
+
 Safe charging current in mA roughly equals battery capacity in mAh ([1C rate](https://www.large.net/news/8du43qb.html)) and default batteries are 110 mAh 301230 so default charging current is 100 mA. If you want 2500 mAh battery, mind that charging it at 100 mA would take 25 hours.
 
-Charging current is also limited by the USB port (USB 2.0 is 500 mA) and the charger (TP4054/MCP73831 both rated for about 500 mA), so the best you can do is replace 10K resistor with a 2K resistor for 500 mAh (Icharge = 1000V/Rprog).
+Charging current is also limited by the USB port (USB 2.0 is 500 mA) and the charger (TP4054/MCP73831 both rated for about 500 mA), so the best you can do is replace 10K resistor with a 2K resistor for 500 mAh.
 
 Software control adds more options if you're using additional internal 13K pull-down:
 
