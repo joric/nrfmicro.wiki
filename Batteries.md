@@ -37,7 +37,7 @@ Software control (with the PROG resistor wired to the GPIO pin) adds more option
 * 2K resistor: 500 mAh default with 67 mA option, e.g. for 85-110mA batteries, 1000/(2+13) ~= 67
 
 ```cpp
-nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_NOPULL); // charger disabled (high impedance mode)
+nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_NOPULL); // charger disabled (PROG pin floats)
 nrf_gpio_cfg_output(PROG_PIN); nrf_gpio_pin_write(PROG_PIN, 0); // just the onboard resistor
 nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_PULLDOWN); // onboard resistor and 13K internal pulldown
 ```
