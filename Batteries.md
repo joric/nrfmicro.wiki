@@ -31,7 +31,7 @@ Charging current is also limited by the USB port (USB 2.0 is 500 mA) and the cha
 
 Safe charging current in mA roughly equals battery capacity in mAh ([1C rate](https://www.large.net/news/8du43qb.html)) and default batteries are 110 mAh 301230 so default charging current is 100 mA. If you want 2500 mAh battery, mind that charging it at 100 mA would take 25 hours.
 
-Software control (with the PROG restor wired to the GPIO pin) adds more options with 13K internal pull-down:
+Software control (with the PROG resistor wired to the GPIO pin) adds more options with 13K internal pull-down:
 
 * 10K resistor: 100 mAh default with 43 mA option (e.g. for 40 mAh LIR2032 batteries)
 * 2K resistor: 500 mAh default with 67 mA option (e.g. for 85-110mA batteries)
