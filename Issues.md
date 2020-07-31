@@ -19,7 +19,7 @@ I like how 1.3 turned out. really clean and short traces, 0.2 tolerance everywhe
 
 #### Unshielding the module
 
-**Unshielding only makes sense for 1.2+ revisions, unshielding 1.1 doesn't work (topmount USB-C is about 0.3mm taller than the module).**
+**Unshielding only makes sense for 1.2+ revisions, because topmount USB-C on 1.1 is about 0.3mm taller than the module.**
 
 1.2+ revisions are supposed to be unshielded. Shelding is soldered in 4 places and pretty hard to remove. You can try sticking tweezers into a corner and slightly pry the case open on one side so you could use tweezers as a tension wrench, then heat all the solder joints one by one and remove the shielding.
 
