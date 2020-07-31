@@ -32,8 +32,8 @@ If you want 2500 mAh battery, mind that charging it at 100 mA would take 25 hour
 
 Software control (with the PROG resistor wired to the GPIO pin) adds more options with 13K internal pull-down:
 
-* 10K resistor: 100 mAh default, 1000/(10+13) ~= 43 mA option (for 40 mAh LIR2032 batteries)
-* 2K resistor: 500 mAh default, 1000/(2+13) ~= 67 mA option (for 85-110mA batteries)
+* 10K resistor: 100 mAh default battery, 1000/(10+13) ~= 43 mA option (for 40 mAh LIR2032 batteries)
+* 2K resistor: 500 mAh default battery, 1000/(2+13) ~= 67 mA option (for 85-110mA batteries)
 
 ```cpp
 nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_NOPULL); // charger disabled (PROG pin set to float)
