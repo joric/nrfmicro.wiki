@@ -28,7 +28,7 @@ Latest batches come without 110 mAh printing. I'm not sure if they are 110 mAh o
 Charging current is set by the PROG pull-down resistor, `Icharge = 1000V/Rprog`. Safe charging current in mA roughly equals battery capacity in mAh ([1C rate](https://www.large.net/news/8du43qb.html)) and default batteries are 100 mAh so default soldered PROG resistor is 10K. If you want 2500 mAh battery, mind that charging it at 100 mA would take 25 hours.
 
 
-Charging current is also limited by the USB port (USB 2.0 is 500 mA) and the charger (TP4054/MCP73831 both rated for about 500 mA), so the best you can do is replace 10K resistor with a 2K resistor for 500 mAh so it takes only 5 hours.
+Charging current is also limited by the USB port (USB 2.0 is 500 mA) and the charger (TP4054/MCP73831 both rated for about 500 mA), so the best you can do is replace 10K resistor with a 2K resistor for 500 mAh so 2500 mAh takes only 5 hours.
 
 Software control (with the PROG resistor wired to the GPIO pin) adds more options with 13K internal pull-down:
 
