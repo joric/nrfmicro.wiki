@@ -251,6 +251,7 @@ Status pin (STAT) is not available in the latest nRFMicro revisions (there's no 
 * https://github.com/luantty2/nRF52840-instruction (some documentation and encoder support, in Chinese)
 * https://github.com/tsiank/dev_qmk_nrf52840_ciank (something QMK, also see other repositories)
 * https://github.com/Lotlab/nrf52-keyboard (TMK-based nRF52840 firmware)
+* https://github.com/mrzealot/absolem-firmware (mrzealot's Absolem Firmware, might be interesting)
 
 ## Alternative Bluetooth stacks
 
