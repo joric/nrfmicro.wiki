@@ -171,7 +171,7 @@ Forked from nRFMicro design by [jpconstantineau](https://www.reddit.com/user/jpc
 
 * https://github.com/jpconstantineau/NRF52-Board (closed source for now, should appear here, follow the updates)
 * [Live Build: a nRF52840 with the form factor of a Pro Micro!](https://www.youtube.com/watch?v=ZUOJoJSWu-E) (Youtube)
-* https://store.jpconstantineau.com/#/item/BlueMicro840Panel8 *you can buy preassembled boards here* (new!!!)
+* https://store.jpconstantineau.com/#/item/BlueMicro840Panel8 **you can buy preassembled boards here** (new!!!)
 
 _I took Joric's first design of the nrfMicro and made my own adjustments to include the features of the BlueMicro.  I used 0402 components and a super tiny mosfet. It includes an on-board LiPo charger.  This is a simple two-sided board.  My next iteration for this board will replace the mosfet by a slightly larger one and all 0603 components and will probably use a 4 layer board._
 
