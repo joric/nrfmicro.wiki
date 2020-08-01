@@ -146,7 +146,7 @@ The board is also way too long to fit on Corne. I'm not 100% sure about schemati
 RF24 radio(7, 8); // CE, CSN
 ```
 
-It's also uses global 3.3V power and apparently overclocked at 16 MHz because NRF24L01 wants 3.3V and there's only one LDO on the board. From the [comment section](https://www.aliexpress.com/item/4000457007865.html): _The ATmega32U4 runs at 3.3V and 16MHz - that is like an overclocked 3V/8MHz pro micro, but its working perfectly fine so far._
+It's also uses global 3.3V power and apparently overclocked at 16 MHz because NRF24L01 wants 3.3V and there's only one LDO on the board. From the [Aliexpress customer reviews](https://www.aliexpress.com/item/4000457007865.html): _The ATmega32U4 runs at 3.3V and 16MHz - that is like an overclocked 3V/8MHz pro micro, but its working perfectly fine so far._
 
 ![](https://i.imgur.com/sM4uK9D.jpg)
 
