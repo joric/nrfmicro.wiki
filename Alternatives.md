@@ -142,7 +142,7 @@ I am not sure what pins it uses but with 32u4+BT combo boards it's usually RX an
 
 ![](https://ae01.alicdn.com/kf/Hea2053ebe0b2458fa1c792e625c9964ej/TENSTAR-ROBOT-Pro-Micro-With-the-bootloader-Black-Blue-ATmega32U4-5V-16MHz-Module-controller-Mega32U4-leonardo.jpg_640x640.jpg)
 
-I'm not 100% sure but it might be pins 7 and 8 (pin 7 is still used as ROW3 on Corne), so it would be:
+I'm not 100% sure but it might be pins 7 and 8 (pin 7 is used as ROW3 on Corne), those pins are used for 24L01 very often:
 
 ```cpp
 #include <RF24.h>
