@@ -137,6 +137,7 @@ Probably fully Pro Micro compatible (slightly larger so you can't use it on Corn
 
 * https://www.aliexpress.com/item/32849563958.html
 * https://www.aliexpress.com/item/4000457007865.html
+* https://www.aliexpress.com/item/4000467394501.html
 
 No specs and not QMK firmware tested. Looks like a regular Pro Micro with 2.4G NRF24L01 (non-bluetooth) radio on board. 
 The board is also way too long to fit on Corne. I'm not 100% sure about schematic but looks like 24L01 is hooked to pins 7 and 8 (pin 7 is used as ROW3 on Corne), those pins are used for 24L01 very often as so:
