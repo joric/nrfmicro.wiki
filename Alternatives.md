@@ -141,6 +141,8 @@ No specs and not QMK firmware tested. Looks like a regular Pro Micro with 2.4G N
 
 ![](https://ae01.alicdn.com/kf/Hea2053ebe0b2458fa1c792e625c9964ej/TENSTAR-ROBOT-Pro-Micro-With-the-bootloader-Black-Blue-ATmega32U4-5V-16MHz-Module-controller-Mega32U4-leonardo.jpg_640x640.jpg)
 
+I am not sure what pins it uses but with 32u4+BT combo boards it's usually RX and TX, and both those pins are used on split boards, at least on Corne RX is duplex serial, TX is RGB LEDs. maybe if you use I2C transport it could work. The board is also way too long to fit on Corne.
+
 ## DIY Boards
 
 ### BlueMicro
