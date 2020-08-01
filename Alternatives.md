@@ -9,7 +9,6 @@
   * [Arduino Nano 33 BLE](#arduino-nano-33-ble)
   * [BlueDuino Rev2](#blueduino-rev2)
   * [Micro with 2.4G](#micro-with-24g)
-- [DIY Boards](#diy-boards)
   * [BlueMicro](#bluemicro)
   * [BlueMicro840](#bluemicro840)
 - [Modules](#modules)
@@ -153,8 +152,6 @@ It's also uses global 3.3V power and apparently overclocked at 16 MHz because NR
 
 ![](https://ae01.alicdn.com/kf/Hea2053ebe0b2458fa1c792e625c9964ej/TENSTAR-ROBOT-Pro-Micro-With-the-bootloader-Black-Blue-ATmega32U4-5V-16MHz-Module-controller-Mega32U4-leonardo.jpg_640x640.jpg)
 
-## DIY Boards
-
 ### BlueMicro
 
 Does NOT support wired connection (uses nRF52832-based E73-2G4M04S1B module, so no hardware USB on the board but has Li-Po charger on board (USB is used only for charging). Runs its own firmware but it's possible to run full QMK (nrf52 branch) on it, see [jian_bm](https://github.com/joric/qmk_firmware/wiki/jian_bm). The board is much longer than a regular Pro Micro so it's not really suited for the small keyboards such as Corne and Jian (Iris is fine). No indicator LEDs.
@@ -169,6 +166,8 @@ There also new BlueNano boards in the repository but they still don't support US
 ![](https://i.imgur.com/rNmEYr4.jpg)
 
 ### BlueMicro840
+
+* https://store.jpconstantineau.com/#/item/BlueMicro840Panel8 you can buy preassembled boards here (new!)
 
 Forked from nRFMicro design by [jpconstantineau](https://www.reddit.com/user/jpconstantineau) (Formerly nrfMicro v2). Adds a separate battery measuring circuit. Same set of pins. Same voltage regulator (no high voltage mode). Has 32kHz crystal on board. MicroUSB-only. Non-reversible.
 
