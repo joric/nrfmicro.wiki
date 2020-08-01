@@ -1,6 +1,6 @@
 **Contents**
 
-- [Preassembled boards](#preassembled-boards)
+- [Boards](#boards)
   * [BLE-Micro-Pro](#ble-micro-pro)
   * [nice!nano](#nice-nano)
   * [Adafruit ItsyBitsy nRF52840 Express](#adafruit-itsybitsy-nrf52840-express)
@@ -32,7 +32,7 @@
 - [References](#references)
 
 
-## Preassembled boards
+## Boards
 
 ### BLE-Micro-Pro
 
