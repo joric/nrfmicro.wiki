@@ -136,6 +136,7 @@ Probably fully Pro Micro compatible (slightly larger so you can't use it on Corn
 ### Micro with 2.4G
 
 * https://www.aliexpress.com/item/32849563958.html
+* https://www.aliexpress.com/item/4000457007865.html
 
 No specs and not QMK firmware tested. Looks like a regular Pro Micro with 2.4G NRF24L01 (non-bluetooth) radio on board. 
 The board is also way too long to fit on Corne. I'm not 100% sure about schematic but looks like 24L01 is hooked to pins 7 and 8 (pin 7 is used as ROW3 on Corne), those pins are used for 24L01 very often as so:
@@ -145,7 +146,9 @@ The board is also way too long to fit on Corne. I'm not 100% sure about schemati
 RF24 radio(7, 8); // CE, CSN
 ```
 
-It's also uses global 3.3V power and apparently underclocked to 8 MHz because NRF24L01 wants 3.3V and there's only one LDO on the board.
+It's also uses global 3.3V power and apparently overclocked at 16 MHz because NRF24L01 wants 3.3V and there's only one LDO on the board.
+
+_The ATmega32U4 runs at 3.3V and 16MHz - that is like an overclocked 3V/8MHz pro micro, but its working perfectly fine so far._
 
 ![](https://i.imgur.com/sM4uK9D.jpg)
 
