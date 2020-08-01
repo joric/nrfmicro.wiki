@@ -149,6 +149,8 @@ I'm not 100% sure but it might be pins 7 and 8 (pin 7 is still used as ROW3 on C
 RF24 radio(7, 8); // CE, CSN
 ```
 
+It's also uses 3.3V power apparently because NRF24L01 wants 3.3V and there's only one LDO on the board.
+
 ![](https://i.imgur.com/sM4uK9D.jpg)
 
 ## DIY Boards
