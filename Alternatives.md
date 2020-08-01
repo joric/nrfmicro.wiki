@@ -144,7 +144,7 @@ I am not sure what pins it uses but with 32u4+BT combo boards it's usually RX an
 
 I'm not 100% sure but it might be pins 7 and 8 (pin 7 is still used for the keyboard matrix on Corne), so it would be:
 
-```
+```cpp
 #include <RF24.h>
 RF24 radio(7, 8); // CE, CSN
 ```
