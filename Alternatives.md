@@ -142,6 +142,15 @@ I am not sure what pins it uses but with 32u4+BT combo boards it's usually RX an
 
 ![](https://ae01.alicdn.com/kf/Hea2053ebe0b2458fa1c792e625c9964ej/TENSTAR-ROBOT-Pro-Micro-With-the-bootloader-Black-Blue-ATmega32U4-5V-16MHz-Module-controller-Mega32U4-leonardo.jpg_640x640.jpg)
 
+I'm not 100% sure but it might be pins 7 and 8 (pin 7 is still used for the keyboard matrix on Corne), so it would be:
+
+```
+#include <RF24.h>
+RF24 radio(7, 8); // CE, CSN
+```
+
+![](https://i.imgur.com/sM4uK9D.jpg)
+
 ## DIY Boards
 
 ### BlueMicro
