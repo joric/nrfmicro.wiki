@@ -76,6 +76,8 @@ Build log:
 
 Forked from nRFMicro design by [jpconstantineau](https://www.reddit.com/user/jpconstantineau) (Formerly nrfMicro v2). Adds a separate battery measuring circuit. Same set of pins. Same voltage regulator (no high voltage mode). Has 32kHz crystal on board. MicroUSB-only. Non-reversible.
 
+![](https://i.imgur.com/LsdHpVc.jpg)
+
 * https://store.jpconstantineau.com **you can buy preassembled boards here** (new!!!) 
 * https://github.com/jpconstantineau/NRF52-Board (closed source for now, should appear here, follow the updates)
 * [Live Build: a nRF52840 with the form factor of a Pro Micro!](https://www.youtube.com/watch?v=ZUOJoJSWu-E) (Youtube)
