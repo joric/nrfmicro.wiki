@@ -3,14 +3,13 @@
 - [Boards](#boards)
   * [BLE-Micro-Pro](#ble-micro-pro)
   * [nice!nano](#nice-nano)
+  * [BlueMicro](#bluemicro)
   * [Adafruit ItsyBitsy nRF52840 Express](#adafruit-itsybitsy-nrf52840-express)
   * [Adafruit Feather nRF52840 Express](#adafruit-feather-nrf52840-express)
   * [Particle.io Xenon](#particleio-xenon)
   * [Arduino Nano 33 BLE](#arduino-nano-33-ble)
   * [BlueDuino Rev2](#blueduino-rev2)
   * [Micro with 2.4G](#micro-with-24g)
-  * [BlueMicro](#bluemicro)
-  * [BlueMicro840](#bluemicro840)
 - [Modules](#modules)
   * [E73-2G4M08S1C](#e73-2g4m08s1c)
   * [Raytac MDBT50Q](#raytac-mdbt50q)
@@ -69,11 +68,56 @@ Build log:
 * 2020-05-29, the final, more public IC posted to r/mk and r/mm.
 * 2020-06-20, GB started and finished. 1000 boards sold in about 2 hours.
 
-
-
 ![](https://i.imgur.com/zwSb4ak.jpg)
 
 ![](https://i.imgur.com/rox9dad.png)
+
+## BlueMicro
+
+Forked from nRFMicro design by [jpconstantineau](https://www.reddit.com/user/jpconstantineau) (Formerly nrfMicro v2). Adds a separate battery measuring circuit. Same set of pins. Same voltage regulator (no high voltage mode). Has 32kHz crystal on board. MicroUSB-only. Non-reversible.
+
+* https://store.jpconstantineau.com **you can buy preassembled boards here** (new!!!) 
+* https://github.com/jpconstantineau/NRF52-Board (closed source for now, should appear here, follow the updates)
+* [Live Build: a nRF52840 with the form factor of a Pro Micro!](https://www.youtube.com/watch?v=ZUOJoJSWu-E) (Youtube)
+
+_I took Joric's first design of the nrfMicro and made my own adjustments to include the features of the BlueMicro.  I used 0402 components and a super tiny mosfet. It includes an on-board LiPo charger.  This is a simple two-sided board.  My next iteration for this board will replace the mosfet by a slightly larger one and all 0603 components and will probably use a 4 layer board._
+
+_I tested it with Adafruit's Arduino library and bootloader and it works.  Flashing to it once a program has been uploaded it tricky and best done by re-flashing the bootloader._
+
+* Voltage regulator: AP2112K-3.3V (SOT-23-5)
+* Power source selector mosfet: LP0404N3T5G (SOT-883)
+* Power source selector diode: B140WS-7 (SOD-323)
+* Battery management IC: TP4054ST (SOT-23-5)
+* Battery voltage divider: 800K/2M (0402)
+
+![](https://i.imgur.com/Z1mztTU.jpg)
+
+![](https://i.imgur.com/iKchMsk.jpg)
+
+![](https://i.imgur.com/W4JH1WF.jpg)
+
+Video about assembling those boards:
+
+[![](http://img.youtube.com/vi/ZUOJoJSWu-E/maxresdefault.jpg)](https://youtu.be/ZUOJoJSWu-E)
+
+Recent video about wireless Corne using those boards:
+
+[![](http://img.youtube.com/vi/CpmQc1aTDpA/maxresdefault.jpg)](https://youtu.be/CpmQc1aTDpA)
+
+Also check out recent videos: 
+
+* https://www.youtube.com/channel/UCFpGp4hHe03nvF9c8_gF_jA
+
+There are also old Bluemicros that do NOT support wired connection (uses nRF52832-based E73-2G4M04S1B module, so no hardware USB on the board but has Li-Po charger on board (USB is used only for charging). Runs its own firmware but it's possible to run full QMK (nrf52 branch) on it, see [jian_bm](https://github.com/joric/qmk_firmware/wiki/jian_bm). The board is much longer than a regular Pro Micro so it's not really suited for the small keyboards such as Corne and Jian (Iris is fine). No indicator LEDs.
+
+* https://github.com/jpconstantineau/NRF52-Board (hardware)
+* https://github.com/jpconstantineau/BlueMicro_BLE (firmware)
+* https://github.com/joric/BlueMicro_BLE/tree/joric-nyquist (my branch for Nyquist)
+* https://github.com/joric/qmk_firmware/wiki/jian_bm (alternative firmware)
+
+There also new BlueNano boards in the repository but they still don't support USB connectivity (nRF52832-based).
+
+![](https://i.imgur.com/rNmEYr4.jpg)
 
 ### Adafruit ItsyBitsy nRF52840 Express
 
@@ -151,55 +195,6 @@ It's also uses global 3.3V power and apparently overclocked at 16 MHz because NR
 ![](https://i.imgur.com/sM4uK9D.jpg)
 
 ![](https://ae01.alicdn.com/kf/Hea2053ebe0b2458fa1c792e625c9964ej/TENSTAR-ROBOT-Pro-Micro-With-the-bootloader-Black-Blue-ATmega32U4-5V-16MHz-Module-controller-Mega32U4-leonardo.jpg_640x640.jpg)
-
-### BlueMicro
-
-Does NOT support wired connection (uses nRF52832-based E73-2G4M04S1B module, so no hardware USB on the board but has Li-Po charger on board (USB is used only for charging). Runs its own firmware but it's possible to run full QMK (nrf52 branch) on it, see [jian_bm](https://github.com/joric/qmk_firmware/wiki/jian_bm). The board is much longer than a regular Pro Micro so it's not really suited for the small keyboards such as Corne and Jian (Iris is fine). No indicator LEDs.
-
-* https://github.com/jpconstantineau/NRF52-Board (hardware)
-* https://github.com/jpconstantineau/BlueMicro_BLE (firmware)
-* https://github.com/joric/BlueMicro_BLE/tree/joric-nyquist (my branch for Nyquist)
-* https://github.com/joric/qmk_firmware/wiki/jian_bm (alternative firmware)
-
-There also new BlueNano boards in the repository but they still don't support USB connectivity (nRF52832-based).
-
-![](https://i.imgur.com/rNmEYr4.jpg)
-
-### BlueMicro840
-
-Forked from nRFMicro design by [jpconstantineau](https://www.reddit.com/user/jpconstantineau) (Formerly nrfMicro v2). Adds a separate battery measuring circuit. Same set of pins. Same voltage regulator (no high voltage mode). Has 32kHz crystal on board. MicroUSB-only. Non-reversible.
-
-* https://github.com/jpconstantineau/NRF52-Board (closed source for now, should appear here, follow the updates)
-* [Live Build: a nRF52840 with the form factor of a Pro Micro!](https://www.youtube.com/watch?v=ZUOJoJSWu-E) (Youtube)
-* https://store.jpconstantineau.com/#/item/BlueMicro840Panel8 **you can buy preassembled boards here** (new!!!)
-
-_I took Joric's first design of the nrfMicro and made my own adjustments to include the features of the BlueMicro.  I used 0402 components and a super tiny mosfet. It includes an on-board LiPo charger.  This is a simple two-sided board.  My next iteration for this board will replace the mosfet by a slightly larger one and all 0603 components and will probably use a 4 layer board._
-
-_I tested it with Adafruit's Arduino library and bootloader and it works.  Flashing to it once a program has been uploaded it tricky and best done by re-flashing the bootloader._
-
-* Voltage regulator: AP2112K-3.3V (SOT-23-5)
-* Power source selector mosfet: LP0404N3T5G (SOT-883)
-* Power source selector diode: B140WS-7 (SOD-323)
-* Battery management IC: TP4054ST (SOT-23-5)
-* Battery voltage divider: 800K/2M (0402)
-
-![](https://i.imgur.com/Z1mztTU.jpg)
-
-![](https://i.imgur.com/iKchMsk.jpg)
-
-![](https://i.imgur.com/W4JH1WF.jpg)
-
-Video about assembling those boards:
-
-[![](http://img.youtube.com/vi/ZUOJoJSWu-E/maxresdefault.jpg)](https://youtu.be/ZUOJoJSWu-E)
-
-Recent video about wireless Corne using those boards:
-
-[![](http://img.youtube.com/vi/CpmQc1aTDpA/maxresdefault.jpg)](https://youtu.be/CpmQc1aTDpA)
-
-Also check out recent videos: 
-
-* https://www.youtube.com/channel/UCFpGp4hHe03nvF9c8_gF_jA
 
 ## Modules
 
