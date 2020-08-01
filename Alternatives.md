@@ -148,7 +148,7 @@ RF24 radio(7, 8); // CE, CSN
 
 It's also uses global 3.3V power and apparently overclocked at 16 MHz because NRF24L01 wants 3.3V and there's only one LDO on the board.
 
-_The ATmega32U4 runs at 3.3V and 16MHz - that is like an overclocked 3V/8MHz pro micro, but its working perfectly fine so far._ ([customer reviews section](https://www.aliexpress.com/item/4000457007865.html))
+[_The ATmega32U4 runs at 3.3V and 16MHz - that is like an overclocked 3V/8MHz pro micro, but its working perfectly fine so far._](https://www.aliexpress.com/item/4000457007865.html)
 
 ![](https://i.imgur.com/sM4uK9D.jpg)
 
