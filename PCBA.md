@@ -71,11 +71,11 @@ If you're designing a PCB antenna this is your bible (please read):
 
 Basic commandments:
 
-1. Thou shalt obey clearance area
-2. Thou shalt honor 50 Ohm impedance matching trace
-3. Thou shalt place components directly on the impedance matching trace without stubs
-4. Thou shalt connect VSS_PA capacitor separately from the common ground plane
-5. Thou shalt add ground vias for every ground pin of the remaining capacitors of the RF block
+1. Remember the keepout area, to keep it holy.
+2. Honour thy 50 Ohm impedance matching trace.
+3. Thou shalt place components directly on the impedance matching trace without stubs.
+4. Thou shalt keep VSS_PA capacitor separate from the common ground plane.
+5. Thou shalt have vias for every ground pin of the remaining capacitors of the RF block.
 
 ### Clearance area
 
