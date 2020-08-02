@@ -65,17 +65,17 @@ Not checked, it could be $100 at small batches but it scales maybe down to $15 (
 
 ## Antenna design
 
-If you're designing a PCB antenna that should help (please read):
+If you're designing a PCB antenna this is your bible (please read):
 
 * [AN91445 - Antenna Design and RF Layout Guidelines](https://www.cypress.com/file/136236/download)
 
-Basic checkpoints:
+Basic commandments:
 
-1. Clearance area
-2. 50 Ohm impedance matching trace
-3. Components placed directly on the impedance matching trace without stubs
-4. VSS_PA capacitor connected separately from the common ground plane
-5. Separate ground vias near every remaining capacitor of the RF block
+1. Thou shalt obey clearance area
+2. Thou shalt honor 50 Ohm impedance matching trace
+3. Thou shalt place components directly on the impedance matching trace without stubs
+4. Thou shalt connect VSS_PA capacitor separately from the common ground plane
+5. Thou shalt add ground vias for every ground pin of the remaining capacitors of the RF block
 
 ### Clearance area
 
