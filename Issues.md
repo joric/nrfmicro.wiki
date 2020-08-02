@@ -4,7 +4,7 @@ See [Releases](https://github.com/joric/nrfmicro/releases) section for details a
 
 ### 1.3
 
-This section is about the [upcoming 1.3 revision](https://github.com/joric/nrfmicro/releases/tag/1.3).
+This section is about the upcoming 1.3 revision. See [[Status]] article for the recent updates.
 
 I like how 1.3 turned out. really clean and short traces, 0.2 tolerance everywhere, all the features I wanted. Large cheap components. Software controllable charger. Will test in a few weeks.
 
