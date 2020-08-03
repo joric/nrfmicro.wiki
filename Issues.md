@@ -11,15 +11,28 @@ I like how 1.3 turned out. really clean and short traces, 0.2 tolerance everywhe
 * No more high voltage mode (caused a lot of problems)
 * Regulated 3.3V output for the VCC pin
 
-#### Current 1.3 issues
+#### Power mosfet issue
 
-Got weird parasitic capacitance issue, video: https://youtu.be/X0pHlg528f8 If I hold a pressed key and touch diode pads with bare fingers it presses random keys. Maybe it's the lack of capacitors on the charger comes into play.
+Note power mosfet gate is floating if POWER_PIN is unintialized. It needs to be set to 0/1 - enable/disable power or you get 1.7V that decreases with time.
 
-There's still internal 4.7uF capacitor on the VCC bus, but no caps on the battery and before AP2112K (could be important, see picture https://i.imgur.com/Q3JkA9T.png upd. that didn't help, see https://i.imgur.com/gGsFvIG.jpg literally nothing has changed after soldering all that). Either bad firmware or bad soldering/PCB. Nothing changed after desoldering TP4054 also.
+#### Capacitance issue
 
-I'm using schottky diodes, 1N5819 on the matrix. They work perfectly fine with Pro Micro on the very same board.
+Got weird parasitic capacitance issue, video: https://youtu.be/X0pHlg528f8 If I hold a pressed key and touch diode pads with bare fingers it presses random keys. Maybe it's the lack of capacitors on the 1.3 comes into play.
 
-Both QMK and Bluemicro firmwares are affected. I'm not sure what to do next.
+**Note it works perfectly fine with regular Pro Micro on the very same board (Jorne 2.1)**
+
+What have I tried to fix this issue (image: https://i.imgur.com/gGsFvIG.jpg):
+
+* Soldered 10uF before AP2112K (filters LDO input, LDO output is filtered with built in 4.7uF)
+* Soldered 10uF between RAW and GND (filters the battery)
+* Soldered 2M pull-down resistor for power output mosfet
+* Desoldered TP4054 altogether
+* Tried both QMK and Bluemicro firmware
+
+Not yet tried:
+
+* Checking all the pins for shorts or analog input/feedback (maybe same issue as with the floating power mosfet)
+* Replacing schottky diodes (1N5819) with 1n4148 (but it works fine with Pro Micro)
 
 #### Soldering 1.3
 
