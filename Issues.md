@@ -21,6 +21,7 @@ Got weird parasitic capacitance issue, video: https://youtu.be/X0pHlg528f8 If I 
 
 * Note the very same keyboard works perfectly fine with regular Pro Micro (Jorne 2.1)
 * It is a little bit less severe on battery power than on USB power (why?)
+* All firmware is affected (not a QMK issue, Bluemicro too).
 
 What have I tried to fix this issue (image: https://i.imgur.com/gGsFvIG.jpg):
 
@@ -28,12 +29,13 @@ What have I tried to fix this issue (image: https://i.imgur.com/gGsFvIG.jpg):
 * Soldered 10uF between RAW and GND (filters the battery)
 * Soldered 2M pull-down resistor for power output mosfet
 * Desoldered TP4054 altogether
-* Tried both QMK and Bluemicro firmware
 
 Not yet tried:
 
 * Checking all the pins for shorts/floating/feedback (maybe same issue as with the floating power mosfet)
 * Replacing schottky diodes (1N5819) with 1n4148 (but it works fine with Pro Micro)
+
+I have no idea why it happens. All modules are affected, all PCBs are from the same PCBWay batch.
 
 #### Soldering 1.3
 
