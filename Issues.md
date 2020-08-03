@@ -19,6 +19,8 @@ I'm getting all types of weird glitches on 1.3. Maybe it's the lack of capacitor
 
 There's still internal 4.7uF capacitor on the VCC bus, but no caps on the battery and before AP2112K (could be important, see picture https://i.imgur.com/Q3JkA9T.png upd. that didn't help, see https://i.imgur.com/gGsFvIG.jpg literally nothing has changed after soldering all that). Either bad firmware or bad soldering/PCB. Nothing changed after desoldering TP4054 also.
 
+Both QMK and Bluemicro firmwares are affected. I'm not sure what to do next.
+
 #### Soldering 1.3
 
 (All resistors and LEDs are in 0603 packages, diode is SOD-323, IC's are SOT-23)
