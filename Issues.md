@@ -30,7 +30,7 @@ What have I tried to fix this issue:
 * Soldered 2M pull-down resistor for power output mosfet
 * Desoldered TP4054 altogether
 
-I got absolutely no results with adding extra caps. Image: https://i.imgur.com/gGsFvIG.jpg
+I got absolutely no results whatsoever. Image: https://i.imgur.com/gGsFvIG.jpg
 
 Not yet tried:
 
