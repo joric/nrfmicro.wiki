@@ -13,7 +13,7 @@ I like how 1.3 turned out. really clean and short traces, 0.2 tolerance everywhe
 
 #### Power mosfet issue
 
-Note power mosfet gate is floating if POWER_PIN is unintialized. It needs to be set to 0/1 - enable/disable power or you get floating voltage (e.g 1.7V) on EXT_VCC that rapidly discharges to zero.
+Note power mosfet gate is floating if POWER_PIN is unintialized. It needs to be set to 0/1 - enable/disable power or you get random voltage (e.g 1.7V) on EXT_VCC that rapidly discharges to zero.
 
 #### Matrix capacitance issue (MAJOR ISSUE!)
 
