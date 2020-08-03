@@ -17,7 +17,7 @@ Note power mosfet gate is floating if POWER_PIN is unintialized. It needs to be 
 
 #### Matrix capacitance issue (MAJOR ISSUE!)
 
-Got weird parasitic capacitance issue, video: https://youtu.be/X0pHlg528f8 If I hold a pressed key and touch diode pads with bare fingers it presses random keys. Maybe it's the lack of capacitors on the 1.3 comes into play.
+Got weird parasitic capacitance issue, video: https://youtu.be/X0pHlg528f8 If I hold a pressed key and touch diode pads with bare fingers it presses random keys. Some neighbor keys are pressed simultaneously (e.g. RGB_MOD presses DELBNDS key). Maybe it's the lack of capacitors on the 1.3 comes into play.
 
 * Note the very same keyboard works perfectly fine with regular Pro Micro (Jorne 2.1)
 * It is a little bit less severe on battery power than on USB power (why?)
