@@ -127,7 +127,7 @@ pinMode(PROG_PIN, OUTPUT);
 digitalWrite(PROG_PIN, 0); // enable charger (set PROG to ground)
 ```
 
-* Use this to enable VCC power mosfet
+* Use this to enable VCC power mosfet:
 ```cpp
 #define POWER_PIN 32+9 // 1.09
 pinMode(POWER_PIN, OUTPUT);
