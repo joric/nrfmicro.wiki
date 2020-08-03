@@ -21,6 +21,8 @@ Got weird parasitic capacitance issue, video: https://youtu.be/X0pHlg528f8 If I 
 
 Note it works perfectly fine with regular Pro Micro on the very same board (Jorne 2.1)
 
+It is a little bit less severe on battery power than on USB power (why?)
+
 What have I tried to fix this issue (image: https://i.imgur.com/gGsFvIG.jpg):
 
 * Soldered 10uF before AP2112K (filters LDO input, LDO output is filtered with built in 4.7uF)
