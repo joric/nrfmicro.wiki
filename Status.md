@@ -15,7 +15,7 @@
 * 2020-05-14 - Drafted [1.2 pre-release](https://github.com/joric/nrfmicro/releases/tag/1.2) (high voltage mode, no AP2112K), ordered PCBs for testing.
 * 2020-05-09 - Ordered 1.2 alpha boards (sadly no 2-nd schottky for powering from TRRS)
 * 2020-05-07 - [RGB sync](https://youtu.be/db0lufQQNZY), eeprom.c from https://github.com/chie4hao/qmk_firmware_nrf52840
-* 2020-04-23 - expiremental 1.2 PCBs shipped out from PCBS.io
+* 2020-04-23 - experimental 1.2 PCBs shipped out from PCBS.io
 * 2020-04-13 - got PCBs version 1.1 from PCBS.io
 * 2020-03-16 - PCBS.io shipped PCB version 1.1 (4 pcs)
 * 2020-03-11 - ordered nRFMicro 1.2 ([devel branch](https://github.com/joric/nrfmicro/tree/devel)) on OSHPark (clear mask, black substrate)
