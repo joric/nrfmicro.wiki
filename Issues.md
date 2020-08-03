@@ -15,7 +15,7 @@ I like how 1.3 turned out. really clean and short traces, 0.2 tolerance everywhe
 
 Note power mosfet gate is floating if POWER_PIN is unintialized. It needs to be set to 0/1 - enable/disable power or you get 1.7V on EXT_VCC that decreases with time.
 
-#### Matrix capacitance issue
+#### Matrix capacitance issue (MAJOR ISSUE!)
 
 Got weird parasitic capacitance issue, video: https://youtu.be/X0pHlg528f8 If I hold a pressed key and touch diode pads with bare fingers it presses random keys. Maybe it's the lack of capacitors on the 1.3 comes into play.
 
