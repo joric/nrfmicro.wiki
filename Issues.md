@@ -34,9 +34,9 @@ What I tried to fix this issue:
 * Soldered 2M pull-down resistor for power output mosfet (pulls down floating pin)
 * Desoldered TP4054 entirely
 
-I got absolutely no results whatsoever.
-
 ![](https://i.imgur.com/gGsFvIG.jpg)
+
+That didn't help. I got absolutely no results whatsoever.
 
 Not yet tried:
 
