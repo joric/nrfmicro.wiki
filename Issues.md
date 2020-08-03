@@ -13,11 +13,11 @@ I like how 1.3 turned out. really clean and short traces, 0.2 tolerance everywhe
 
 #### Current 1.3 issues
 
-Got weird parasitic capacitance issue, video: https://youtu.be/X0pHlg528f8 If I hold a pressed key and touch diode pads with bare fingers it presses random keys. It doesn't happen with a regular Pro Micro on the same board. Maybe it's the lack of capacitors on the charger comes into play.
+Got weird parasitic capacitance issue, video: https://youtu.be/X0pHlg528f8 If I hold a pressed key and touch diode pads with bare fingers it presses random keys. Maybe it's the lack of capacitors on the charger comes into play.
 
 There's still internal 4.7uF capacitor on the VCC bus, but no caps on the battery and before AP2112K (could be important, see picture https://i.imgur.com/Q3JkA9T.png upd. that didn't help, see https://i.imgur.com/gGsFvIG.jpg literally nothing has changed after soldering all that). Either bad firmware or bad soldering/PCB. Nothing changed after desoldering TP4054 also.
 
-I'm using schottky diodes, 1N5819 on the matrix. They work perfectly fine with Pro Micro.
+I'm using schottky diodes, 1N5819 on the matrix. They work perfectly fine with Pro Micro on the very same board.
 
 Both QMK and Bluemicro firmwares are affected. I'm not sure what to do next.
 
