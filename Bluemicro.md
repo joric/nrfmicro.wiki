@@ -112,7 +112,7 @@ copy flash.uf2 e:\
 * To blink with nRFMicro's onboard LED on start put this into `firmware_main.cpp`:
 
 ```cpp
-void setupMatrix(void) {
+void setup() {
     ...
     #define LED_PIN (32+10) //1.10  = 32+10
     pinMode(LED_PIN, OUTPUT);
