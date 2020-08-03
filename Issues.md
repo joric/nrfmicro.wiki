@@ -41,9 +41,9 @@ That didn't help. I got absolutely no results whatsoever.
 Not yet tried:
 
 * Checking all the pins for shorts/floating/feedback (maybe same issue as with the floating power mosfet)
-* Replacing schottky diodes (1N5819) with 1n4148 (but it works fine with Pro Micro on the very same board)
 * Soldering back the shielding (doubt)
 * Desoldering RGB LEDs or trying a new keyboard without RGB (doubt)
+* Replacing schottky diodes (1N5819) with 1n4148 (but it works fine with Pro Micro on the very same board)
 
 #### Soldering 1.3
 
