@@ -38,7 +38,7 @@ What I tried to fix this issue:
 
 That didn't help. I got absolutely no results whatsoever.
 
-Not yet tried:
+Not yet tried (in no particular order):
 
 * Checking all the pins for shorts/floating/feedback (maybe same issue as with the floating power mosfet)
 * Soldering back the shielding (doubt)
