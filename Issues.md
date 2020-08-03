@@ -38,6 +38,7 @@ That didn't help. I got absolutely no results whatsoever. Related image: https:/
 
 Not yet tried (in no particular order):
 
+* Add even more caps? 3 caps perhaps, as in 1.1, including VCC cap?
 * Checking all the pins for shorts/floating/feedback (maybe same issue as with the floating power mosfet)
 * Soldering back the shielding (doubt)
 * Desoldering RGB LEDs or trying a new keyboard without RGB (doubt)
