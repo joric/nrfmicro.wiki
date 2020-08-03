@@ -11,6 +11,12 @@ I like how 1.3 turned out. really clean and short traces, 0.2 tolerance everywhe
 * No more high voltage mode (caused a lot of problems)
 * Regulated 3.3V output for the VCC pin
 
+#### Current 1.3 issues
+
+I'm getting all types of weird glitches on 1.3. Maybe it's the lack of capacitors on the charger comes into play. If I hold tilda key and touch diode pads with my bare fingers it presses random keys, looks like parasitic capacitance problem. I'm using schottky diodes, 1N5819 on the matrix. Still, doesn't happen with a regular Pro Micro. There's still internal 4.7uF capacitor on the VCC bus, but no caps on the battery and before AP2112K (could be important, see picture https://i.imgur.com/Q3JkA9T.png upd. that didn't help, see https://i.imgur.com/gGsFvIG.jpg literally nothing has changed after soldering all that). Either bad firmware or bad soldering/PCB. Nothing changed after desoldering TP4054 also.
+
+* Video of a problem: https://youtu.be/X0pHlg528f8 
+
 #### Soldering 1.3
 
 (All resistors and LEDs are in 0603 packages, diode is SOD-323, IC's are SOT-23)
