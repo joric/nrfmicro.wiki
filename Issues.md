@@ -31,7 +31,7 @@ What have I tried to fix this issue (image: https://i.imgur.com/gGsFvIG.jpg):
 
 Not yet tried:
 
-* Checking all the pins for shorts or analog input/feedback (maybe same issue as with the floating power mosfet)
+* Checking all the pins for shorts/floating/feedback (maybe same issue as with the floating power mosfet)
 * Replacing schottky diodes (1N5819) with 1n4148 (but it works fine with Pro Micro)
 
 #### Soldering 1.3
