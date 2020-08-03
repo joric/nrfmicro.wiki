@@ -23,12 +23,14 @@ Got weird parasitic capacitance issue, video: https://youtu.be/X0pHlg528f8 If I 
 * It is a little bit less severe on battery power than on USB power (why?)
 * All firmware is affected (not a QMK issue, Bluemicro too).
 
-What have I tried to fix this issue (image: https://i.imgur.com/gGsFvIG.jpg):
+What have I tried to fix this issue:
 
 * Soldered 10uF before AP2112K (filters LDO input, LDO output is filtered with built in 4.7uF)
 * Soldered 10uF between RAW and GND (filters the battery)
 * Soldered 2M pull-down resistor for power output mosfet
 * Desoldered TP4054 altogether
+
+I got absolutely no results with adding extra caps. Image: https://i.imgur.com/gGsFvIG.jpg
 
 Not yet tried:
 
