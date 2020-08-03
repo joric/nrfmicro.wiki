@@ -36,6 +36,7 @@ Not yet tried:
 
 * Checking all the pins for shorts/floating/feedback (maybe same issue as with the floating power mosfet)
 * Replacing schottky diodes (1N5819) with 1n4148 (but it works fine with Pro Micro)
+* Soldering back the shielding (i really doubt it helps)
 
 I have no idea why it happens. All modules are affected, all PCBs are from the same PCBWay batch.
 
