@@ -80,6 +80,12 @@ copy flash.uf2 e:\
 
 * Edit keyboard configuration in `keyboard_config.h`: `#define HARDWARE_MAPPING  NRFMICROV0_3` if you use board flipped with solder jumpers, you have to edit pins (see [[Pinout]]), there's no flipped nRFMicro yet. The file is `breakout_mapping.h`.
 
+```cpp
+    #elif HARDWARE_MAPPING == NRFMICROV0_3
+        #define BATTERY_TYPE BATT_UNKNOWN
+        #define VBAT_PIN  26
+```
+
 ### Misc
 
 * To blink with nRFMicro's onboard LED on start put this into `firmware_main.cpp`:
