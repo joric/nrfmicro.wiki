@@ -46,7 +46,7 @@ These pins are available on the top side of the module:
 
 So there are 9 free pins in 1.3 (including the top side)
 
-Some pins can be reserved by bootloaders as a DFU button upon reset/power, see:
+Some pins (0.12) can be reserved by bootloaders as a DFU button upon reset/power, see:
 
 * https://github.com/adafruit/Adafruit_nRF52_Bootloader#how-to-use
 
