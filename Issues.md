@@ -15,7 +15,7 @@ I like how 1.3 turned out. really clean and short traces, 0.2 tolerance everywhe
 
 Note power mosfet gate is floating if POWER_PIN is unintialized. It needs to be set to 0/1 - enable/disable power or you get random voltage (e.g 1.7V) on EXT_VCC that rapidly discharges to zero.
 
-#### Matrix capacitance issue (MAJOR ISSUE!)
+#### Matrix capacitance issue
 
 Got weird parasitic capacitance issue. If I hold a key and touch diode pads with bare fingers it presses random keys. Some neighbor keys are pressed simultaneously (e.g. RGB_MOD presses DELBNDS key). I have no idea why it happens. Maybe it's the lack of capacitors on the 1.3 comes into play. All soldered 1.3 modules are affected, all PCBs are from the same PCBWay batch.
 
@@ -40,7 +40,7 @@ Not yet tried (in no particular order):
 
 * Add even more caps? 3 caps perhaps, as in 1.1, including VCC cap?
 * Checking all the pins for shorts/floating/feedback (maybe same issue as with the floating power mosfet)
-* Soldering back the shielding (doubt)
+* Soldering back the shielding, maybe removing the shield somehow disconnected the ground (doubt)
 * Desoldering RGB LEDs or trying a new keyboard without RGB (doubt)
 * Replacing schottky diodes (1N5819) with 1n4148 (but it works fine with Pro Micro on the very same board)
 
