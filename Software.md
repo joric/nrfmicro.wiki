@@ -247,7 +247,7 @@ Status pin (STAT) is not available in the latest nRFMicro revisions (there's no 
 ## Alternative firmware
 
 * https://github.com/jpconstantineau/BlueMicro_BLE (BlueMicro firmware)
-* https://github.com/joric/bmpapi (bmpapi firmware, does not work yet)
+* https://github.com/joric/bmpapi (Open-source version of the BLE-Micro-Pro "Default Firmware" bootloader, does not work yet)
 * https://docs.nicekeyboards.com (Nice!nano documentation)
 * https://github.com/Lenbok/qmk_firmware/ (integration, staging and features by Lenbok)
 * https://github.com/chie4hao/qmk_firmware_nrf52840 (I took [eeprom.c](https://github.com/joric/qmk/blob/nrf52-jorne/tmk_core/common/nrf/eeprom.c) from here)
