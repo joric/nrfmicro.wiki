@@ -46,7 +46,9 @@ These pins are available on the top side of the module:
 
 So there are 9 free pins in 1.3 (including the top side)
 
-Some pins can be used by bootloaders as a DFU button, see https://github.com/adafruit/Adafruit_nRF52_Bootloader#how-to-use
+Some pins can be reserved by bootloaders as a DFU button upon reset/power, see:
+
+* https://github.com/adafruit/Adafruit_nRF52_Bootloader#how-to-use
 
 ### E73-2G4M08S1C Pinout
 
