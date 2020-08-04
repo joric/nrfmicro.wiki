@@ -1,5 +1,5 @@
 ## Build log
-* 2020-08-04 - Got 1.3 PCBs from PCBS.io (took 54 days overall)
+* 2020-08-04 - Got 1.3 PCBs from PCBS.io (took 54 days overall) https://i.imgur.com/SWukCEf.jpg
 * 2020-08-03 - Weird problem in 1.3, see [[Issues]]. Video: https://youtu.be/X0pHlg528f8. Don't know how to fix yet.
 * 2020-07-28 - Fixing [1.3 firmware](https://github.com/joric/qmk/wiki/jorne_ble) (RGB_MOD calls DELBNDS for some reason), floating EXT_VCC (fixed), [video](https://youtu.be/HHN1oMOVxyI).
 * 2020-07-26 - Soldered 1.3 - stencil, hot air, 4 TH for USB-C ([pic](https://i.imgur.com/UGl3VZ4.jpg)). Charger/radio/internal GPIOs work. Now testing.
