@@ -13,8 +13,9 @@ Issue tracker: https://github.com/sekigon-gonnoc/qmk_firmware/issues
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52 (original fork by sekigon)
 * https://github.com/joric/qmk/tree/nrf52-jorne (my fork, RGB sync and EEPROM, see [jorne_ble](https://github.com/joric/qmk/wiki/jorne_ble))
 
-Other repositories:
+Related links:
 
+* https://docs.nicekeyboards.com Nice!nano documentation
 * https://github.com/Lenbok/qmk_firmware/ (integration, staging and features by Lenbok)
 * https://github.com/chie4hao/qmk_firmware_nrf52840 (I took [eeprom.c](https://github.com/joric/qmk/blob/nrf52-jorne/tmk_core/common/nrf/eeprom.c) from here)
 * https://github.com/jiaxin96/qmk/ (feature branches, e.g. nrf52-jiaxin-r2c)
