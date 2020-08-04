@@ -46,7 +46,7 @@ These pins are available on the top side of the module:
 
 So there are 9 free pins in 1.3 (including the top side)
 
-The underside pin P0.12 apparently cannot be used for I2C comm which has pull down resistors. This pin is used by bootloader. Doing so results in continuous looping of dfu bootloader mode. You might need to choose the appropriate bootloader that doesn't use this pin as a DFU button.
+The underside pin P0.12 apparently cannot be used for I2C comm which has pull down resistors. This pin is used by bootloader. Doing so results in continuous looping of dfu bootloader mode. You might need to choose the appropriate bootloader that doesn't use this pin as a DFU or FRST button:
 
 * https://github.com/adafruit/Adafruit_nRF52_Bootloader#how-to-use
 
