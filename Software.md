@@ -13,7 +13,7 @@ The nRF5x-compatible nrf52 QMK fork is maintaned by [sekigon-gonnoc](https://git
 
 Issue tracker: https://github.com/sekigon-gonnoc/qmk_firmware/issues 
 
-## Misc
+Other repositories:
 
 * https://github.com/chie4hao/qmk_firmware_nrf52840 (I took [eeprom.c](https://github.com/joric/qmk/blob/nrf52-jorne/tmk_core/common/nrf/eeprom.c) from here)
 * https://github.com/Lenbok/qmk_firmware/ (integration, staging and features by Lenbok)
