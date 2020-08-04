@@ -17,7 +17,7 @@ Note power mosfet gate is floating if POWER_PIN is unintialized. It needs to be 
 
 #### Matrix capacitance issue (MAJOR ISSUE!)
 
-Got weird parasitic capacitance issue. If I hold a pressed key and touch diode pads with bare fingers it presses random keys. Some neighbor keys are pressed simultaneously (e.g. RGB_MOD presses DELBNDS key). I have no idea why it happens. Maybe it's the lack of capacitors on the 1.3 comes into play. All soldered 1.3 modules are affected, all PCBs are from the same PCBWay batch.
+Got weird parasitic capacitance issue. If I hold a key and touch diode pads with bare fingers it presses random keys. Some neighbor keys are pressed simultaneously (e.g. RGB_MOD presses DELBNDS key). I have no idea why it happens. Maybe it's the lack of capacitors on the 1.3 comes into play. All soldered 1.3 modules are affected, all PCBs are from the same PCBWay batch.
 
 Video: https://youtu.be/X0pHlg528f8
 
