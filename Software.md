@@ -24,6 +24,7 @@ Related links:
 * https://github.com/tsiank/dev_qmk_nrf52840_ciank (something QMK, also see other repositories)
 * https://github.com/Lotlab/nrf52-keyboard (TMK-based nRF52840 firmware)
 * https://github.com/mrzealot/absolem-firmware (mrzealot's Absolem Firmware for nRF52 and Arduino IDE)
+* https://github.com/zmkfirmware/zmk (Zephyr-based Mechanical Keyboard Firmware)
 
 ## Bootloader
 
