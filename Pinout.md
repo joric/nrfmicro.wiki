@@ -32,7 +32,7 @@ P1.6  |B5    |PIN12 |PIN13 |B6    |P1.11
 These pins are available on the back side via through hole pads:
 
 * P1.04
-* P1.02 (DFU pin, bootloader checks it upon reset/power)
+* P1.02 (DFU pin, Adafruit bootloader checks it upon reset/power)
 * P1.00
 * P0.22
 * P0.07 (not used since 1.3)
