@@ -31,7 +31,7 @@ What I tried to fix this issue:
 
 * Soldered 10uF before AP2112K (filters LDO input, LDO output is already filtered with built in 4.7uF)
 * Soldered 10uF between RAW and GND (filters the battery)
-* Soldered 2M pull-down resistor for power output mosfet (pulls down floating pin)
+* Soldered 2M pull-down resistor for power output mosfet (pulls down floating gate)
 * Desoldered TP4054 entirely
 
 That didn't help. I got absolutely no results whatsoever. Related image: https://i.imgur.com/gGsFvIG.jpg
