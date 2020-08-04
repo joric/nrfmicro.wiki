@@ -13,7 +13,7 @@ Issue tracker: https://github.com/sekigon-gonnoc/qmk_firmware/issues
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52 (original fork by sekigon)
 * https://github.com/joric/qmk/tree/nrf52-jorne (my fork, RGB sync and EEPROM, see [jorne_ble](https://github.com/joric/qmk/wiki/jorne_ble))
 
-See other repositories in the [related links](#related-links) section.
+See other repositories in the [Alternative firmware](#alternative-firmware) section.
 
 ## Bootloader
 
@@ -244,7 +244,7 @@ nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_PULLDONW); // LIR2032 batteries (low-c
 
 Status pin (STAT) is not available in the latest nRFMicro revisions (there's no red LED also) so you'd have to check for the battery voltage to display the status (4.2V means Li-Po battery is fully charged).
 
-## Related links
+## Alternative firmware
 
 * https://docs.nicekeyboards.com Nice!nano documentation
 * https://github.com/Lenbok/qmk_firmware/ (integration, staging and features by Lenbok)
