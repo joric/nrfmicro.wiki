@@ -381,3 +381,13 @@ SC1301A/B.
 Another possible solution (the best, IMO, and the cheapest one) is just using a 3.3V regulator for the output. So you get 3.3V regulated output AND a trigger (there's EN pin on the regulator) and the problem is solved! I'm using AP2112K-3.3-TRG1, they cost just $6 for 100 pcs, or 6 cents a piece:
 
 * https://www.aliexpress.com/item/32527338845.html (AP2112K-3.3-TRG1, $6 for 100 pcs)
+
+### AP2112K leak
+
+AP2112K LDO regulator has built in 3M pulldown resistor and leaks about 55 uA
+
+![](https://i.imgur.com/qM8Jbxk.png)
+
+If you're strapped on space/money you can use the xc6220, which pulls around 8uA when output is less than 10mA. Much better than the ~55uA of the ap2112k. xc6220 can also output more amperage.
+
+If you have the space and money, there's a big line of TI Buck and Buck/Boost switching regulators that have very low quiescient power 4-30uA, which means you keep low power use when sleeping, but when running, you get efficiency in the 90%s, which is quite good compared to the ap2112k/xc6220. Check TIs website or look for TPS62/TPS63 lines of products.
