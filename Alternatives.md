@@ -2,7 +2,7 @@
 
 - [Boards](#boards)
   * [BLE-Micro-Pro](#ble-micro-pro)
-  * [nice!nano](#nice-nano)
+  * [nice!nano](#nicenano)
   * [BlueMicro](#bluemicro)
   * [Adafruit ItsyBitsy nRF52840 Express](#adafruit-itsybitsy-nrf52840-express)
   * [Adafruit Feather nRF52840 Express](#adafruit-feather-nrf52840-express)
