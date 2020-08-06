@@ -34,9 +34,7 @@ What I tried to fix this issue (related image https://i.imgur.com/gGsFvIG.jpg):
 * Soldered 2M pull-down resistor for power output mosfet (pulls down floating gate)
 * Desoldered TP4054 entirely
 
-That didn't help. I got absolutely no results whatsoever.
-
-Not yet tried (in no particular order):
+That didn't help. I got absolutely no results whatsoever. Not yet tried (in no particular order):
 
 * Add even more caps? 3 caps perhaps, as in 1.1, including VCC cap?
 * Checking all the pins for shorts/floating/feedback (maybe same issue as with the floating power mosfet)
