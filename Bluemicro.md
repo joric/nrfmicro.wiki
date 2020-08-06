@@ -7,10 +7,7 @@ This is Adafruit nRF52 Arduino package-based firmware. You can build it either w
 * https://github.com/jpconstantineau/BlueMicro_BLE (I used the recent OLED branch, it also supports RGB LEDs)
 * https://github.com/joric/BlueMicro_BLE/tree/jorne (my branch, use keymap.cpp from the firmware.ino folder)
 
-There are usually three configurations in the keyboard folder: "master", "left" and "right".
-
-* The "master" is in fact "standalone", it's a single test layout with no layers or any special keys that's used to test that your hardware works fine (every key does register). For standard keyboards, like a 60%, "master" is just a regular layout.
-* For split keyboards just use "left" as master and "right" as slave.
+There are usually three configurations in the keyboard folder: "master", "left" and "right". The "master" is in fact "standalone", it's a single test layout with no layers or any special keys that's used to test that your hardware works fine (every key does register). For standard keyboards, like a 60%, "master" is just a regular layout. For split keyboards just use "left" as master and "right" as slave.
 
 ## Building
 
