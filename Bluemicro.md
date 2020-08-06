@@ -80,6 +80,7 @@ copy flash.uf2 e:\
     #elif HARDWARE_MAPPING == NRFMICROV0_3
         #define BATTERY_TYPE BATT_UNKNOWN
         #define VBAT_PIN  26
+    ...
 ```
 
 ### Misc
@@ -97,16 +98,16 @@ void setup() {
 ```
 * Use this to enable charger in nRFMicro 1.3+ revisions (put it next to the code above):
 ```cpp
-#define PROG_PIN 5 // 0.05
-pinMode(PROG_PIN, OUTPUT);
-digitalWrite(PROG_PIN, 0); // enable charger (set PROG to ground)
+    #define PROG_PIN 5 // 0.05
+    pinMode(PROG_PIN, OUTPUT);
+    digitalWrite(PROG_PIN, 0); // enable charger (set PROG to ground)
 ```
 
 * Use this to enable VCC power mosfet:
 ```cpp
-#define POWER_PIN 32+9 // 1.09
-pinMode(POWER_PIN, OUTPUT);
-digitalWrite(POWER_PIN, 0); // enable power (0-enable, 1-disable)
+    #define POWER_PIN 32+9 // 1.09
+    pinMode(POWER_PIN, OUTPUT);
+    digitalWrite(POWER_PIN, 0); // enable power (0-enable, 1-disable)
 ```
 
 ## Issues
