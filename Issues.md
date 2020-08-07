@@ -38,8 +38,8 @@ That didn't help. I got absolutely no results whatsoever. Not yet tried (in no p
 
 * Add even more caps? 3 caps perhaps, as in 1.1, including VCC cap?
 * Checking all the pins for shorts/floating/feedback (maybe same issue as with the floating power mosfet)
-* Soldering back the shielding, maybe removing the shield somehow disconnected the ground (doubt)
-* Desoldering RGB LEDs or trying a new keyboard without RGB (doubt)
+* Soldering back the shielding, maybe removing the shield somehow affects continuity of the ground plane
+* Desoldering RGB LEDs or trying a new keyboard without RGB (doesn't seem related)
 * Replacing schottky diodes (1N5819) with 1n4148 (but it works fine with Pro Micro on the very same board)
 
 #### Soldering 1.3
