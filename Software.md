@@ -262,7 +262,7 @@ Status pin (STAT) is not available in the latest nRFMicro revisions (there's no 
 ## Alternative Bluetooth stacks
 
 * https://www.zephyrproject.org (GPL2+ licensed Bluetooth platform, but it's not a library)
-* https://github.com/apache/mynewt-nimble (NimBLE - open source SoftDevice for Nordic). NimBLE (same license as ChibiOS) looks promising for [merging into QMK upstream](https://discord.com/channels/440868230475677696/568161140534935572/717858292445216820). Sadly up to date NimBLE lacks any keyboard-related samples or even [reference HID implementation](https://github.com/apache/mynewt-nimble/pull/37).
+* https://github.com/apache/mynewt-nimble (NimBLE - open source SoftDevice for Nordic, same license as ChibiOS) looks promising for [merging into QMK upstream](https://discord.com/channels/440868230475677696/568161140534935572/717858292445216820). Sadly up to date NimBLE lacks any keyboard-related samples or even [reference HID implementation](https://github.com/apache/mynewt-nimble/pull/37).
 
 ## References
 
