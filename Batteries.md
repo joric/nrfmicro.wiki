@@ -14,7 +14,7 @@ Avoid reverse polarity (charger ICs usually fry first). Mind that newer versions
 
 ## Headers
 
-* https://www.aliexpress.com/item/32980406694.html (4.5mm sockets I'm currently using for the non-reversible versions)
+* https://www.aliexpress.com/item/32980406694.html (4.5mm sockets I'm currently using for the latest versions)
 * https://www.aliexpress.com/item/32888288845.html (3.5mm sockets, too low-profile for the 3.0mm battery)
 
 ## Capacity
