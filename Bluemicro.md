@@ -5,7 +5,7 @@ This article is about (nRFMicro-compatible) Bluemicro _firmware_. Read about Blu
 This is Adafruit nRF52 Arduino package-based firmware. You can build it either with build script or with Arduino IDE.
 
 * https://github.com/jpconstantineau/BlueMicro_BLE (I used the recent OLED branch, it also supports RGB LEDs)
-* https://github.com/joric/BlueMicro_BLE/tree/jorne (my branch, you will need my [breakout_mapping.h](https://github.com/joric/BlueMicro_BLE/blob/jorne/firmware/breakout_mapping.h))
+* https://github.com/joric/BlueMicro_BLE/tree/jorne (my branch, you may also need my [breakout_mapping.h](https://github.com/joric/BlueMicro_BLE/blob/jorne/firmware/breakout_mapping.h))
 
 There are usually three configurations: "master", "left" and "right". For standard keyboards, like a 60%, "master" is just a regular layout. For split keyboards the "master" is in fact "standalone", it's a single test layout with no layers or any special keys that's used to test that your hardware works fine (every key does register), just use "left" as master and "right" as slave.
 
