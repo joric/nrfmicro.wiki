@@ -19,7 +19,7 @@ Note power mosfet gate is floating if POWER_PIN is unintialized. It needs to be 
 
 Got weird parasitic capacitance issue. If I hold a key and touch diode pads with bare fingers it presses random keys. Some neighbor keys are pressed simultaneously (e.g. RGB_MOD presses DELBNDS key). I have no idea why it happens. Maybe it's the lack of capacitors on the 1.3 comes into play. All soldered 1.3 modules are affected, all PCBs are from the same PCBWay batch.
 
-* **ONLY bare thingers and tweezers are affected (sic!)**
+* **ONLY bare thingers and tweezers are affected (discovered 2020-08-11)**
 * Note the very same keyboard works perfectly fine with regular Pro Micro (Jorne 2.1)
 * It is a little bit less severe on battery power than on USB power (why?)
 * All firmware is affected (not a QMK issue, Bluemicro too).
