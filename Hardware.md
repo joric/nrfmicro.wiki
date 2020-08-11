@@ -123,7 +123,7 @@ Youtube search:  https://www.youtube.com/results?search_query=nrfmicro
 
 ### Untested revisions
 
-TL;DR: 1.1 is reversible and has an on/off switch on board. 1.3 is thinner but its NOT fully tested, there are no working keyboard builds just yet. See [[Status]] article for the latest updates. You will need extra parts:
+Revision 1.3 is thinner but its NOT fully tested, there are no working keyboard builds just yet. See [[Status]] article for the latest updates. You will need extra parts:
 
 * https://pcbs.io/share/rb5Oj (1.3 PCBs, $3.77 for 4 pcs including shipping)
 * [Midmount USB-C connector for 1.6 mm PCBs](https://www.aliexpress.com/item/32998900371.html)
