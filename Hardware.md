@@ -123,7 +123,7 @@ Youtube search:  https://www.youtube.com/results?search_query=nrfmicro
 
 ### Untested revisions
 
-There's a new 1.3 revision that is single sided and much thinner than 1.1 (3.5mm vs 6.35mm) but it's not reversible and lacks the onboard ON/OFF switch. It is currently in a testing stage, but it seems mostly okay. You only need a few extra parts and 1.3 PCB to join the testing.
+There's a new 1.3 revision that is single sided and much thinner than 1.1 (3.5mm vs 6.35mm) but it's not reversible and lacks the onboard ON/OFF switch. It is currently in a testing stage, but it seems mostly okay. You only need a few extra parts and 1.3 PCBs.
 
 * https://github.com/joric/nrfmicro/releases/tag/1.3
 
