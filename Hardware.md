@@ -123,11 +123,9 @@ Youtube search:  https://www.youtube.com/results?search_query=nrfmicro
 
 ### Untested revisions
 
-Revision 1.3 is currently in a testing stage. There are no working keyboard builds just yet. Read more about 1.3 here https://github.com/joric/nrfmicro/wiki/Issues#13. You will need extra parts:
+Revision 1.3 is currently in a testing stage. There are no working keyboard builds just yet. 
 
-* https://pcbs.io/share/rb5Oj (1.3 PCBs, $3.77 for 4 pcs including shipping)
-* [Midmount USB-C connector for 1.6 mm PCBs](https://www.aliexpress.com/item/32998900371.html)
-* [820K and 2M resistors (0603 packages)](https://www.aliexpress.com/item/32847135098.html) for the battery voltage measuring circuit
-* [Schottky 1N5819 diode is now SOD-323](https://www.aliexpress.com/item/32849879904.html) (smaller)
+* Releases section: https://github.com/joric/nrfmicro/releases/tag/1.3
+* Related Issues: https://github.com/joric/nrfmicro/wiki/Issues#13
 
 
