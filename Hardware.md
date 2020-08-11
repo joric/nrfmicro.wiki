@@ -123,9 +123,5 @@ Youtube search:  https://www.youtube.com/results?search_query=nrfmicro
 
 ### Untested revisions
 
-Revision 1.3 is currently in a testing stage. There are no working keyboard builds just yet. 
-
-* Releases section: https://github.com/joric/nrfmicro/releases/tag/1.3
-* Related Issues: https://github.com/joric/nrfmicro/wiki/Issues#13
-
+There's a new [1.3 revision](https://github.com/joric/nrfmicro/releases/tag/1.3) that is single sided and much thinner than 1.1 (3.5mm vs 6.35mm) but lacks onboard ON/OFF switch. It is currently in a testing stage, but it seems mostly okay.
 
