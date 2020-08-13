@@ -6,7 +6,7 @@ There's also a cool feature for beginners (building via github actions):
 
 * https://zmkfirmware.dev/docs/user-setup (won't work with my fork, needs updated docker)
 
-My branch I use, added power on/OLED support for nRFMicro 1.3 and Corne:
+My branch for corne, added power on/OLED support for nRFMicro 1.3:
 
 * https://github.com/joric/zmk/tree/boards/nrfmicro-prep
 
