@@ -12,6 +12,8 @@ Build with:
 west build --force -b nrfmicro -- -DSHIELD=corne_left -DKEYMAP=default
 ```
 
+![](https://i.imgur.com/kXlH3sN.jpg)
+
 There's also a cool feature but it needs updating the docker container:
 
 * https://zmkfirmware.dev/docs/user-setup (github actions build, won't work with my fork)
