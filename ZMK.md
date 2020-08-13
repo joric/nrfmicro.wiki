@@ -35,11 +35,11 @@ nrfmicro_defconfig:
 ```cpp
 CONFIG_PINMUX=y
 ```
+* Copy OLED properties (&pro_micro_i2c) from lily58 to corne for 128x32 screen.
 
-Build with (cd to app directory first):
+* Build with this command line (cd to app directory first):
 
 ```
 west build --force -b nrfmicro -- -DSHIELD=corne_left -DKEYMAP=default
 ```
 
-Also copy OLED properties (&pro_micro_i2c) from lily58 to corne for 128x32 screen.
