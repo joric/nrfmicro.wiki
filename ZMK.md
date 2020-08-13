@@ -4,7 +4,7 @@ Follow the instructions here:
 
 nRFMicro changes:
 
-* app/boards/arm/nrfmicro/nrfmicro_defconfig:
+* Disable external XTAL in app/boards/arm/nrfmicro/nrfmicro_defconfig:
 ```diff
  CONFIG_FLASH_MAP=y
 +CONFIG_CLOCK_CONTROL_NRF=y
