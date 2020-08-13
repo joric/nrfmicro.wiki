@@ -19,7 +19,7 @@ Okke branch, you can learn from it:
 
 * https://github.com/okke-formsma/zmk/tree/nrfmicro/app/boards/arm 
 
-Build with:
+Build with (cd to app directory first):
 
 ```
 west build --force -b nrfmicro -- -DSHIELD=corne_left -DKEYMAP=default
