@@ -1,21 +1,16 @@
-Follow the instructions here:
+How it looks: https://i.imgur.com/EkePenk.jpg
 
-* https://zmkfirmware.dev/docs/dev-setup (developer setup)
+## Instructions
 
-There's also a cool feature for beginners (building via github actions):
+* https://zmkfirmware.dev/docs/user-setup (beginner's version, builds via github actions)
+* https://zmkfirmware.dev/docs/dev-setup (developer setup, use it for all new keyboards)
 
-* https://zmkfirmware.dev/docs/user-setup (won't work with my fork, needs updated docker)
+## Branches
 
-My branch for corne, added power on/OLED support for nRFMicro 1.3:
+* https://github.com/joric/zmk/tree/boards/nrfmicro-prep (my branch for Corne/nRFMicro 1.3)
+* https://github.com/okke-formsma/zmk/tree/nrfmicro (Okke's branch, you can learn from it)
 
-* https://github.com/joric/zmk/tree/boards/nrfmicro-prep
-
-
-Okke branch, you can learn from it:
-
-* https://github.com/okke-formsma/zmk/tree/nrfmicro/app/boards/arm 
-
-nRFMicro changes:
+## nRFMicro version
 
 * Disable external XTAL in app/boards/arm/nrfmicro/nrfmicro_defconfig:
 ```diff
@@ -47,28 +42,4 @@ Build with (cd to app directory first):
 west build --force -b nrfmicro -- -DSHIELD=corne_left -DKEYMAP=default
 ```
 
-Pictures:
-
-* https://i.imgur.com/EkePenk.jpg (fixed the screen, copied lily58 OLED section to corne)
-
-```cpp
-&pro_micro_i2c {
-	status = "okay";
-
-	ssd1306@3c {
-		compatible = "solomon,ssd1306fb";
-		reg = <0x3c>;
-		label = "DISPLAY";
-		width = <128>;
-		height = <32>;
-		segment-offset = <0>;
-		page-offset = <0>;
-		display-offset = <0>;
-		multiplex-ratio = <31>;
-		segment-remap;
-		com-invdir;
-		com-sequential;
-		prechargep = <0x22>;
-	};
-};
-```
+Also copy OLED properties (&pro_micro_i2c) from lily58 to corne for 128x32 screen.
