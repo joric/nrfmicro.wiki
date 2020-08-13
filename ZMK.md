@@ -46,7 +46,29 @@ west build --force -b nrfmicro -- -DSHIELD=corne_left -DKEYMAP=default
 
 Pictures:
 
-* https://i.imgur.com/EkePenk.jpg (fixed the screen, copied lily58 OLED config to corne)
+* https://i.imgur.com/EkePenk.jpg (fixed the screen, copied lily58 OLED section to corne)
+
+```cpp
+&pro_micro_i2c {
+	status = "okay";
+
+	ssd1306@3c {
+		compatible = "solomon,ssd1306fb";
+		reg = <0x3c>;
+		label = "DISPLAY";
+		width = <128>;
+		height = <32>;
+		segment-offset = <0>;
+		page-offset = <0>;
+		display-offset = <0>;
+		multiplex-ratio = <31>;
+		segment-remap;
+		com-invdir;
+		com-sequential;
+		prechargep = <0x22>;
+	};
+};
+```
 
 There's also a cool feature (github actions build):
 
