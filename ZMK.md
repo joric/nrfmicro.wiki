@@ -2,6 +2,16 @@ Follow the instructions here:
 
 * https://zmkfirmware.dev/docs/dev-setup (developer setup)
 
+
+My branch I use, added power on/OLED support for nRFMicro 1.3 and Corne:
+
+* https://github.com/joric/zmk/tree/boards/nrfmicro-prep
+
+
+Okke branch, you can learn from it:
+
+* https://github.com/okke-formsma/zmk/tree/nrfmicro/app/boards/arm 
+
 nRFMicro changes:
 
 * Disable external XTAL in app/boards/arm/nrfmicro/nrfmicro_defconfig:
@@ -27,15 +37,6 @@ nrfmicro_defconfig:
 ```cpp
 CONFIG_PINMUX=y
 ```
-
-
-My branch I use, added power on/OLED support for nRFMicro 1.3 and Corne:
-
-* https://github.com/joric/zmk/tree/boards/nrfmicro-prep
-
-Okke branch, you can learn from it:
-
-* https://github.com/okke-formsma/zmk/tree/nrfmicro/app/boards/arm 
 
 Build with (cd to app directory first):
 
