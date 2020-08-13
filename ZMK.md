@@ -15,6 +15,19 @@ nRFMicro changes:
 
 See https://github.com/joric/zmk/blob/boards/nrfmicro-prep/app/boards/arm/nrfmicro/pinmux.c
 
+CMakeLists.txt:
+```cpp
+if(CONFIG_PINMUX)
+zephyr_library()
+zephyr_library_sources(pinmux.c)
+zephyr_library_include_directories(${ZEPHYR_BASE}/drivers)
+endif()
+```
+nrfmicro_defconfig:
+```cpp
+CONFIG_PINMUX=y
+```
+
 
 My branch I use, added power on/OLED support for nRFMicro 1.3 and Corne:
 
