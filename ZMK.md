@@ -16,6 +16,6 @@ Picture:
 
 * https://i.imgur.com/kXlH3sN.jpg
 
-There's also a cool feature but it needs updating the docker container:
+There's also a cool feature (github actions build):
 
-* https://zmkfirmware.dev/docs/user-setup (github actions build, won't work with my fork)
+* https://zmkfirmware.dev/docs/user-setup (won't work with my fork, needs updated docker)
