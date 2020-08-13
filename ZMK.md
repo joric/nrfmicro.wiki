@@ -7,7 +7,7 @@ Modern, open source Zephyr-based wireless keyboard firmware.
 * https://zmkfirmware.dev/docs/user-setup (beginner's version, builds via github actions)
 * https://zmkfirmware.dev/docs/dev-setup (developer setup, use it for all new keyboards)
 
-## Repository
+## Repositories
 
 * https://github.com/zmkfirmware/zmk
 * https://github.com/joric/zmk/tree/boards/nrfmicro-prep (my branch for Corne/nRFMicro 1.3)
