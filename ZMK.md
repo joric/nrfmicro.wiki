@@ -2,7 +2,7 @@ Follow the instructions here:
 
 * https://zmkfirmware.dev/docs/dev-setup (developer setup)
 
-There's also a cool feature (github actions build):
+There's also a cool feature for beginners (building via github actions):
 
 * https://zmkfirmware.dev/docs/user-setup (won't work with my fork, needs updated docker)
 
