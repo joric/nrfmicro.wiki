@@ -11,6 +11,11 @@ nRFMicro changes:
 +CONFIG_CLOCK_CONTROL_NRF_K32SRC_RC=y
 ```
 
+* Enable EXT_VCC on startup:
+```
+see https://github.com/joric/zmk/blob/boards/nrfmicro-prep/app/boards/arm/nrfmicro/pinmux.c
+```
+
 My branch I use, added power on/OLED support for nRFMicro 1.3 and Corne:
 
 * https://github.com/joric/zmk/tree/boards/nrfmicro-prep
