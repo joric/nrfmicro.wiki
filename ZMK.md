@@ -2,6 +2,15 @@ Follow the instructions here:
 
 * https://zmkfirmware.dev/docs/dev-setup (developer setup)
 
+nRFMicro changes:
+
+* app/boards/arm/nrfmicro/nrfmicro_defconfig:
+```diff
+ CONFIG_FLASH_MAP=y
++CONFIG_CLOCK_CONTROL_NRF=y
++CONFIG_CLOCK_CONTROL_NRF_K32SRC_RC=y
+```
+
 My branch I use, added power on/OLED support for nRFMicro 1.3 and Corne:
 
 * https://github.com/joric/zmk/tree/boards/nrfmicro-prep
