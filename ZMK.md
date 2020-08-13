@@ -12,7 +12,7 @@ Build with:
 west build --force -b nrfmicro -- -DSHIELD=corne_left -DKEYMAP=default
 ```
 
-Picture:
+Pictures:
 
 * https://i.imgur.com/kXlH3sN.jpg (initial state)
 * https://i.imgur.com/EkePenk.jpg (fixed the screen, copied lily58 config to corne)
