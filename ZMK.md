@@ -1,5 +1,3 @@
-# ZMK Firmware
-
 Follow the instructions here:
 
 * https://zmkfirmware.dev/docs/dev-setup (developer setup)
