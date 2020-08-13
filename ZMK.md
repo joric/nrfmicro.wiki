@@ -2,9 +2,9 @@ Follow the instructions here:
 
 * https://zmkfirmware.dev/docs/dev-setup (developer setup)
 
-Added power on support for nRFMicro 1.3:
+Added power on/OLED support for nRFMicro 1.3 and corne:
 
-* https://github.com/joric/zmk/commit/7762e217bdb6eaa41e23961f7277f22701c23f21
+* https://github.com/joric/zmk/tree/boards/nrfmicro-prep
 
 Build with:
 
