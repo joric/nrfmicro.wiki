@@ -1,3 +1,5 @@
+Modern, open source keyboard firmware.
+
 How it looks: https://i.imgur.com/EkePenk.jpg
 
 ## Instructions
