@@ -14,7 +14,8 @@ west build --force -b nrfmicro -- -DSHIELD=corne_left -DKEYMAP=default
 
 Picture:
 
-* https://i.imgur.com/kXlH3sN.jpg
+* https://i.imgur.com/kXlH3sN.jpg (initial state)
+* https://i.imgur.com/EkePenk.jpg (fixed the screen, copied lily58 config to corne)
 
 There's also a cool feature (github actions build):
 
