@@ -25,7 +25,7 @@ See https://github.com/joric/zmk/tree/boards/nrfmicro-prep (already done there)
 +CONFIG_CLOCK_CONTROL_NRF_K32SRC_RC=y
 ```
 
-* Set mapping as so:
+* Set mapping as so (arduino_pro_micro_pins.dtsi):
 
 ```cpp
 	pro_micro_d: connector_d {
