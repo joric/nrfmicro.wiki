@@ -1,6 +1,6 @@
 Modern, open source Zephyr-based wireless keyboard firmware.
 
-* https://i.imgur.com/MejLW5f.jpg
+* https://i.imgur.com/MejLW5f.jpg (Picture)
 
 ## Repositories
 
