@@ -145,6 +145,57 @@ CONFIG_PINMUX=y
 
 ```
 
+* Enable RGB:
+
+corne/boards/nrfmicro.conf:
+```cpp
+CONFIG_SPI=y
+```
+
+corne/boards/nrfmicro.overlay:
+```cpp
+&spi1 {
+	compatible = "nordic,nrf-spi";
+	/* Cannot be used together with i2c0. */
+	status = "okay";
+	mosi-pin = <6>;
+
+	// Unused pins, needed for SPI definition, but not used by the ws2812 driver itself.
+	sck-pin = <7>;
+	miso-pin = <22>;
+
+	led_strip: ws2812@0 {
+		compatible = "worldsemi,ws2812-spi";
+		label = "WS2812";
+
+		/* SPI */
+		reg = <0>; /* ignored, but necessary for SPI bindings */
+		spi-max-frequency = <3333333>;
+
+		/* WS2812 */
+		chain-length = <6>; /* arbitrary; change at will */
+		spi-one-frame = <0x70>;
+		spi-zero-frame = <0x40>;
+	};
+};
+
+/ {
+	chosen {
+		zmk,underglow = &led_strip;
+	};
+};
+```
+
+corne/corne.conf:
+```cpp
+# Uncomment the following line to enable the Corne RGB Underglow
+CONFIG_ZMK_RGB_UNDERGLOW=y
+CONFIG_WS2812_STRIP=y
+
+# Uncomment the following line to enable the Corne OLED Display
+CONFIG_ZMK_DISPLAY=y
+```
+
 * Build with this command line (cd to app directory first):
 
 ```
