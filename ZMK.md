@@ -121,7 +121,29 @@ nrfmicro_defconfig:
 ```cpp
 CONFIG_PINMUX=y
 ```
-* Copy OLED properties (&pro_micro_i2c) from lily58 to corne for 128x32 screen.
+* Copy OLED properties (&pro_micro_i2c) from lily58 to corne for 128x32 screen (corne.dtsi file).
+```cpp
+&pro_micro_i2c {
+	status = "okay";
+
+	ssd1306@3c {
+		compatible = "solomon,ssd1306fb";
+		reg = <0x3c>;
+		label = "DISPLAY";
+		width = <128>;
+		height = <32>;
+		segment-offset = <0>;
+		page-offset = <0>;
+		display-offset = <0>;
+		multiplex-ratio = <31>;
+		segment-remap;
+		com-invdir;
+		com-sequential;
+		prechargep = <0x22>;
+	};
+};
+
+```
 
 * Build with this command line (cd to app directory first):
 
