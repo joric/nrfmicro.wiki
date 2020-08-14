@@ -16,6 +16,8 @@ Modern, open source Zephyr-based wireless keyboard firmware, https://zmkfirmware
 
 ## nRFMicro specific
 
+* See https://github.com/joric/zmk/tree/boards/nrfmicro-prep
+
 * Disable external XTAL in app/boards/arm/nrfmicro/nrfmicro_defconfig:
 ```diff
  CONFIG_FLASH_MAP=y
