@@ -3,6 +3,7 @@ BMPAPI stands for BLE-Micro-Pro API. My open source version doesn't really work 
 **Contents**
 
 - [Disclaimer](#disclaimer)
+- [Repositories](#repositories)
 - [BMPAPI](#bmpapi)
   * [Status](#status)
   * [Uploading](#uploading)
@@ -32,6 +33,9 @@ If you want it opensourced, bug @_gonnok here: https://discord.gg/MqufYtS.
 
 As of May 2020 I have no idea if he is going to opensource this closed source blob. I can't even tell if he has slightest intention to do so or not. Closed source aside, there's a duplication of so much stuff so it ends up with its own matrix, encoder, etc. implementation rather than implementing the current GPIO interface, so it still [won't get merged in its current form](https://discord.com/channels/440868230475677696/473506116718952450/689250971653636111).
 
+## Repositories
+
+* https://github.com/joric/bmpapi (my take on BMPAPI)
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro (QMK branch that uses BMPAPI)
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52 (nRF52 QMK branch)
 * https://github.com/sekigon-gonnoc/BLE-Micro-Pro (BLE Micro Pro "bootloader" releases and documentation)
