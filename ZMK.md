@@ -205,7 +205,7 @@ west build --force -b nrfmicro -- -DSHIELD=corne_left -DKEYMAP=default
 
 ## Issues
 
-* RGB LEDs flicker once in a while, maybe every few seconds, no sync also
+* RGB LEDs flicker once in a while (maybe every few seconds), also no sync beetween halves
 * zmk event handler says behavior returned error -35 from RGB_UNDERGLOW and RGB_TOG
 * no power saving handlers for EXT_VCC and charger, OLED is always on
 * bonds are not saving (at least at the time), needs reconnecting to computer every power on
