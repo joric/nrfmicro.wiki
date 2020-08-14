@@ -209,3 +209,4 @@ west build --force -b nrfmicro -- -DSHIELD=corne_left -DKEYMAP=default
 * RGB LEDs flicker once in a while, maybe every few seconds
 * zmk event handler says behavior returned error -35 from RGB_UNDERGLOW and RGB_TOG
 * no battery saving events for EXT_VCC and charger, OLED is always on
+* bonds are not saving (at least at the time), needs reconnecting to computer every power on
