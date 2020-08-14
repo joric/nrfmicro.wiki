@@ -47,3 +47,8 @@ CONFIG_PINMUX=y
 west build --force -b nrfmicro -- -DSHIELD=corne_left -DKEYMAP=default
 ```
 
+## Issues
+
+* Can't connect to BLE the second time, probably need to reset the bonds somehow
+* RGB LEDs flicker once in a while, maybe every few seconds
+* zmk event handler says behavior returned error -35 from RGB_UNDERGLOW and RGB_TOG
