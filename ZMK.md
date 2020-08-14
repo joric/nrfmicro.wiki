@@ -23,6 +23,52 @@ Modern, open source Zephyr-based wireless keyboard firmware, https://zmkfirmware
 +CONFIG_CLOCK_CONTROL_NRF_K32SRC_RC=y
 ```
 
+* Set mapping as so:
+
+```cpp
+	pro_micro_d: connector_d {
+		compatible = "arduino-pro-micro";
+		#gpio-cells = <2>;
+		gpio-map-mask = <0xffffffff 0xffffffc0>;
+		gpio-map-pass-thru = <0 0x3f>;
+		gpio-map
+			= <0 0 &gpio0 8 0>		/* D2 - 0 */
+			, <1 0 &gpio0 6 0>		/* D3 - 1 */
+			, <2 0 &gpio0 15 0>		/* D1 - 2 */
+			, <3 0 &gpio0 17 0>		/* D0 - 3 */
+			, <4 0 &gpio0 20 0>		/* D4 - 4/A6 */
+			, <5 0 &gpio0 13 0>		/* C6 - 5 */
+			, <6 0 &gpio0 24 0>		/* D7 - 6/A7 */
+			, <7 0 &gpio0 9 0>		/* E6 - 7 */
+			, <8 0 &gpio0 10 0>		/* B4 - 8/A8 */
+			, <9 0 &gpio1 6 0>		/* B5 - 9/A9 */
+			, <10 0 &gpio1 11 0>	/* B6 - 10/A10 */
+			, <16 0 &gpio0 28 0>	/* B2 - 16 */
+			, <14 0 &gpio0 3 0>		/* B3 - 14 */
+			, <15 0 &gpio1 13 0>	/* B1 - 15 */
+			;
+	};
+
+	pro_micro_a: connector_a {
+		compatible = "arduino-pro-micro";
+		#gpio-cells = <2>;
+		gpio-map-mask = <0xffffffff 0xffffffc0>;
+		gpio-map-pass-thru = <0 0x3f>;
+		gpio-map
+			= <0 0 &gpio0 2 0>	/* F7 - 18/A0 */
+			, <1 0 &gpio0 29 0>	/* F6 - 19/A1 */
+			, <2 0 &gpio0 31 0>	/* F5 - 20/A2 */
+			, <3 0 &gpio0 30 0>	/* F4 - 21/A3 */
+			, <6 0 &gpio0 20 0>	/* D4 - 4/A6 */
+			, <7 0 &gpio0 24 0>	/* D7 - 6/A7 */
+			, <8 0 &gpio0 10 0>	/* B4 - 8/A8 */
+			, <9 0 &gpio1 6 0>	/* B5 - 9/A9 */
+			, <10 0 &gpio1 11 0>/* B6 - 10/A10 */
+			;
+	};
+
+```
+
 * Enable EXT_VCC on startup:
 
 See https://github.com/joric/zmk/blob/boards/nrfmicro-prep/app/boards/arm/nrfmicro/pinmux.c
