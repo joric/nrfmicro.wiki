@@ -71,7 +71,7 @@ See https://github.com/joric/zmk/tree/boards/nrfmicro-prep (already done there)
 
 ```
 
-* Enable EXT_VCC on startup, enable charger (app/boards/arm/nrfmicro/pinmux.c):
+* Enable EXT_VCC and charger for nRFMicro 1.3 (app/boards/arm/nrfmicro/pinmux.c):
 
 ```cpp
 /*
