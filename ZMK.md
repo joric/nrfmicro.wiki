@@ -171,7 +171,7 @@ corne/boards/nrfmicro.overlay ("unused" SPI pins must be really unused [non low-
 
 		/* SPI */
 		reg = <0>; /* ignored, but necessary for SPI bindings */
-		spi-max-frequency = <3333333>;
+		spi-max-frequency = <4000000>;
 
 		/* WS2812 */
 		chain-length = <6>; /* arbitrary; change at will */
