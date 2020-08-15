@@ -111,7 +111,7 @@ SYS_INIT(pinmux_stm32_init, APPLICATION, CONFIG_APPLICATION_INIT_PRIORITY);
 ```
 
 CMakeLists.txt:
-```cpp
+```make
 if(CONFIG_PINMUX)
 zephyr_library()
 zephyr_library_sources(pinmux.c)
@@ -119,11 +119,11 @@ zephyr_library_include_directories(${ZEPHYR_BASE}/drivers)
 endif()
 ```
 nrfmicro_defconfig:
-```cpp
+```python
 CONFIG_PINMUX=y
 ```
 * Copy OLED properties (&pro_micro_i2c) from lily58 to corne for 128x32 screen (corne.dtsi file).
-```cpp
+```json
 &pro_micro_i2c {
 	status = "okay";
 
@@ -149,12 +149,12 @@ CONFIG_PINMUX=y
 * Enable RGB:
 
 corne/boards/nrfmicro.conf:
-```cpp
+```python
 CONFIG_SPI=y
 ```
 
 corne/boards/nrfmicro.overlay ("unused" SPI pins must be really unused [non low-frequency](https://infocenter.nordicsemi.com/index.jsp?topic=%2Fps_nrf52840%2Fpin.html&cp=4_0_0_6_0) pins):
-```cpp
+```json
 &spi1 {
 	compatible = "nordic,nrf-spi";
 	/* Cannot be used together with i2c0. */
@@ -188,7 +188,7 @@ corne/boards/nrfmicro.overlay ("unused" SPI pins must be really unused [non low-
 ```
 
 corne/corne.conf:
-```cpp
+```python
 # Uncomment the following line to enable the Corne RGB Underglow
 CONFIG_ZMK_RGB_UNDERGLOW=y
 CONFIG_WS2812_STRIP=y
@@ -199,7 +199,7 @@ CONFIG_ZMK_DISPLAY=y
 
 * Build with this command line (cd to app directory first):
 
-```
+```bash
 west build --force -b nrfmicro -- -DSHIELD=corne_left -DKEYMAP=default
 ```
 
