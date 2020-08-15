@@ -1,7 +1,7 @@
-Modern, open source Zephyr-based wireless keyboard firmware
+Modern, open source Zephyr-based wireless keyboard firmware.
 
 * https://zmkfirmware.dev (official site)
-* https://i.imgur.com/MejLW5f.jpg (picture of [Jorne keyboard](https://github.com/joric/jorne/wiki) running ZMK on nRFMicro 1.3)
+* https://i.imgur.com/MejLW5f.jpg ([Jorne keyboard](https://github.com/joric/jorne/wiki) running ZMK on nRFMicro 1.3)
 
 ## Repositories
 
