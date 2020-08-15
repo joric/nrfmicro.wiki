@@ -153,7 +153,7 @@ corne/boards/nrfmicro.conf:
 CONFIG_SPI=y
 ```
 
-corne/boards/nrfmicro.overlay ("unused" SPI pins must be really unused [non low-drive](https://infocenter.nordicsemi.com/index.jsp?topic=%2Fps_nrf52840%2Fpin.html&cp=4_0_0_6_0) pins):
+corne/boards/nrfmicro.overlay ("unused" SPI pins must be really unused [non low-frequency](https://infocenter.nordicsemi.com/index.jsp?topic=%2Fps_nrf52840%2Fpin.html&cp=4_0_0_6_0) pins):
 ```cpp
 &spi1 {
 	compatible = "nordic,nrf-spi";
