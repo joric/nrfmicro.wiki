@@ -20,10 +20,9 @@ Modern, open source Zephyr-based wireless keyboard firmware.
 See https://github.com/joric/zmk/tree/boards/nrfmicro-prep (already done there)
 
 * Disable external XTAL in app/boards/arm/nrfmicro/nrfmicro_defconfig:
-```diff
- CONFIG_FLASH_MAP=y
-+CONFIG_CLOCK_CONTROL_NRF=y
-+CONFIG_CLOCK_CONTROL_NRF_K32SRC_RC=y
+```python
+CONFIG_CLOCK_CONTROL_NRF=y
+CONFIG_CLOCK_CONTROL_NRF_K32SRC_RC=y
 ```
 
 * Set mapping as so (arduino_pro_micro_pins.dtsi):
