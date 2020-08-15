@@ -123,7 +123,7 @@ nrfmicro_defconfig:
 CONFIG_PINMUX=y
 ```
 * Copy OLED properties (&pro_micro_i2c) from lily58 to corne for 128x32 screen (corne.dtsi file).
-```json
+```cpp
 &pro_micro_i2c {
 	status = "okay";
 
@@ -154,7 +154,7 @@ CONFIG_SPI=y
 ```
 
 corne/boards/nrfmicro.overlay ("unused" SPI pins must be really unused [non low-frequency](https://infocenter.nordicsemi.com/index.jsp?topic=%2Fps_nrf52840%2Fpin.html&cp=4_0_0_6_0) pins):
-```json
+```cpp
 &spi1 {
 	compatible = "nordic,nrf-spi";
 	/* Cannot be used together with i2c0. */
