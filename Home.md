@@ -3,7 +3,7 @@ Welcome to the nRFMicro hardware wiki!
 * See [[Hardware]] article for BOM and soldering. See [[Software]] article for flashing.
 * Read about latest releases in the [Releases](https://github.com/joric/nrfmicro/releases) section. See [[Status]] article for the recent updates.
 * Check out alternative and prebuilt boards in the [[Alternatives]] article.
-* You can buy preassembled boards here https://nicekeyboards.com/ and here https://store.jpconstantineau.com
+* You can buy preassembled boards here https://nicekeyboards.com and here https://store.jpconstantineau.com
 * Join Discord chat (#nrfmicro channel): https://discord.gg/CHd6hUy
 
 ## Disclaimer
