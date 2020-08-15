@@ -2,8 +2,6 @@
 
 You can copy and paste values from this [custom_board.h](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/board/custom_board.h). Use regular 0.03 mapping for 1.2+ revisions (they can't be flipped).
 
-I can't really replicate [nice!nano](https://nicekeyboards.com) pinout with e73 module because it lacks pins 1.15, 0.11, 1.07 and 1.01.
-
 nRFMicro | ProMicro | Left | Right | ProMicro | nRFMicro
 :----:|:----:|:----:|:----:|:----:|:----:
 P0.6  |D3    |PIN1  |PIN24 |RAW   |RAW
@@ -51,6 +49,8 @@ So there are 9 free pins in 1.3 (including the top side)
 The underside pin P0.12 (apparently) cannot be used for I2C which has pull-down resistors. This pin is used by (PCA10056) bootloader. Doing so results in continuous looping of dfu bootloader mode. You might need to choose the appropriate bootloader that doesn't use this pin as a DFU or FRST button (or maybe just don't use pull-down resistors):
 
 * https://github.com/adafruit/Adafruit_nRF52_Bootloader#how-to-use
+
+Note I can't replicate [nice!nano](https://nicekeyboards.com) pinout with e73 module because it lacks pins 1.15, 0.11, 1.07 and 1.01.
 
 ### E73-2G4M08S1C Pinout
 
