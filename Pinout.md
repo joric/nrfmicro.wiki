@@ -2,7 +2,7 @@
 
 You can copy and paste values from this [custom_board.h](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/board/custom_board.h). Use regular 0.03 mapping for 1.2+ revisions (they can't be flipped).
 
-I can't really replicate [nice!nano](https://nicekeyboards.com) pinout with e73 module because it lacks pins '1.15', '0.11', '1.07', '1.01'.
+I can't really replicate [nice!nano](https://nicekeyboards.com) pinout with e73 module because it lacks pins 1.15, 0.11, 1.07 and 1.01.
 
 nRFMicro | ProMicro | Left | Right | ProMicro | nRFMicro
 :----:|:----:|:----:|:----:|:----:|:----:
