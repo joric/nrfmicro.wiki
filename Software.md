@@ -72,7 +72,7 @@ You will need nRF52 SDK (namely nRF5_SDK_15.0.0_a53641a) to build the firmware:
 
 * https://developer.nordicsemi.com/nRF5_SDK/nRF5_SDK_v15.x.x/
 
-#### Linux, Mac and Windows 10 with WSL 1
+#### Linux and Windows 10 (WSL 1)
 
 WSL1 is 10+ times faster than WSL2 if you work with NTFS partition. You will need following packages:
 
