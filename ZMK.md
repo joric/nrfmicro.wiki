@@ -12,7 +12,7 @@ Modern, open source [Zephyr](https://www.zephyrproject.org)-based wireless keybo
 ## Instructions
 
 * https://zmkfirmware.dev/docs (official documentation)
-* https://zmkfirmware.dev/docs/user-setup (beginner's setup, build a keyboard firmware online via github actions!)
+* https://zmkfirmware.dev/docs/user-setup (beginner's setup, how to build a keyboard firmware online via github actions!)
 * https://zmkfirmware.dev/docs/dev-setup (developer setup, use it to debug/build your hardware)
 
 ## nRFMicro configuration
