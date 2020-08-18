@@ -154,6 +154,10 @@ It does just a few very basic things (will be eventually deleted and merged into
 
 Figures the monolithic version can actually make USB work (can't make it work in split version so far).
 
+**New!**
+
+You can actually use redefine pins AND have text configs if you use my setup above (along with the nrf52 SDK) AND upload the sekigon's bootloader. Just use nrf_gpio_pin_read() instead of read_pin() and so on. Thus you will have both the standard bootloader AND redefine pins. Does not fix licensing issues and makes it partially closed source but you could use those text configs along with your custom hardware.
+
 ## Misc
 
 
