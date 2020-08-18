@@ -17,6 +17,12 @@ Avoid reverse polarity (charger ICs usually fry first). Mind that newer versions
 * https://www.aliexpress.com/item/32980406694.html (4.5mm sockets I'm currently using for the latest versions)
 * https://www.aliexpress.com/item/32888288845.html (3.5mm sockets, too low-profile for the 3.0mm battery)
 
+## Pins
+
+* https://www.aliexpress.com/item/4000062206610.html still cheaper than millmax sockets, see https://i.imgur.com/I1IknvY.jpg
+* https://www.aliexpress.com/item/32826904328.html 0.5-0.6 mm H62 wire (this one is good but most "gold" ones are lacquered, so beware)
+* https://www.aliexpress.com/item/32976271890.html phosphor bronze 0.5mm wire, this is probably the best one but pretty expensive
+
 ## Capacity
 
 Latest batches come without 110 mAh printing. I'm not sure if they are 110 mAh or 80 mAh (probably the latter, they are pretty small, but all the 301230 batteries, even declared as 110 mAh look precisely the same). New batch vs old batch, [same seller](https://www.aliexpress.com/item/32831998939.html):
