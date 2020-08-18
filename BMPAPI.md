@@ -49,6 +49,10 @@ It's possible to update bootloader from uf2 with rewriting fuses from the usersp
 
 The way I'm doing it now is just two userspace apps, a hardware layer (bmpapi.uf2), and a QMK app (ble_micro_pro_default.uf2) that I flash next to each other in arbitrary order (it's also really easy to merge them into a single uf2 file).
 
+**New!**
+
+You can actually redefine pins AND have text configs if you use my older setup below (QMK with the nrf52 SDK dependencies). Just use nrf_gpio_pin_read() instead of read_pin() and so on (in the matrix_basic.c file). Thus you will have both the standard BMP bootloader AND redefine pins. Does not fix licensing issues and makes it partially closed source but you could use those text configs along with your custom hardware.
+
 ### Status
 
 The main issue for now is that USB CDC doesn't work as two apps, it only works as a single app. I have no idea why it's happening, but USB only works in a monolithic firmware built with origin 0x26000. Tried to change the upload order but it doesn't help. Probably linker script issues.
@@ -153,10 +157,6 @@ It does just a few very basic things (will be eventually deleted and merged into
 * virtual COM port via USB, microshell and dfu handler
 
 Figures the monolithic version can actually make USB work (can't make it work in split version so far).
-
-**New!**
-
-You can actually redefine pins AND have text configs if you use my setup above (along with the nrf52 SDK) AND upload the sekigon's bootloader. Just use nrf_gpio_pin_read() instead of read_pin() and so on (in the matrix_basic.c file). Thus you will have both the standard BMP bootloader AND redefine pins. Does not fix licensing issues and makes it partially closed source but you could use those text configs along with your custom hardware.
 
 ## Misc
 
