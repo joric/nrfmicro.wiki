@@ -2,7 +2,7 @@ BMPAPI stands for BLE-Micro-Pro API. My open source version doesn't really work 
 
 **New!**
 
-You can actually redefine pins for you custom hardware using BMP bootloader if you just use nrf_gpio_pin_read() instead of read_pin() (see matrix_basic.c file). You can start from my "older version" setup below (QMK with the nrf52 SDK dependencies). It breaks licensing and makes it partially closed source but you will have those sweet text configs.
+You can actually redefine pins for you custom hardware and use BMP bootloader at the same time if you just use nrf_gpio_pin_read() instead of read_pin() (see matrix_basic.c file). You can start from my "older version" setup below (QMK with the nrf52 SDK dependencies). It breaks licensing and makes it partially closed source but you will have those sweet text configs.
 
 **Contents**
 
