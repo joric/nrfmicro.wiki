@@ -100,9 +100,7 @@ There's a new 1.3 revision that is single sided and much thinner than 1.1 (3.5mm
 
 * https://github.com/joric/nrfmicro/releases/tag/1.3
 
-
-
-### Versions
+# Older Versions
 
 Mind that there is [devel](https://github.com/joric/nrfmicro/tree/devel) branch that is yet untested.
 
