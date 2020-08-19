@@ -1,8 +1,6 @@
 See [Releases](https://github.com/joric/nrfmicro/releases) section for details and changelogs for specific revisions.
 
-## Versions
-
-### 1.3
+## nRFMicro 1.3
 
 This section is about the upcoming 1.3 revision. See [[Status]] article for the recent updates.
 
@@ -11,11 +9,11 @@ I like how 1.3 turned out. really clean and short traces, 0.2 tolerance everywhe
 * No more high voltage mode (caused a lot of problems)
 * Regulated 3.3V output for the VCC pin
 
-#### Power mosfet issue
+### Power mosfet issue
 
 Note power mosfet gate is floating if POWER_PIN is unintialized. It needs to be set to 0/1 - enable/disable EXT_VCC or you get random voltage (e.g 1.7V) on EXT_VCC that rapidly discharges to zero.
 
-#### Matrix capacitance issue
+### Matrix capacitance issue
 
 Got weird parasitic capacitance issue. If I hold a key with tweezers and touch diode pads with bare fingers it presses random keys. Some neighbor keys are pressed simultaneously (e.g. RGB_MOD presses DELBNDS key). I have no idea why it happens. Maybe it's the lack of capacitors on the 1.3 comes into play. All soldered 1.3 modules are affected (PCBWay batch).
 
@@ -43,24 +41,17 @@ That didn't help. I got absolutely no results whatsoever. Not yet tried (in no p
 * Desoldering RGB LEDs or trying a new keyboard without RGB (doesn't seem related)
 * Replacing schottky diodes (1N5819) with 1n4148 (but it works fine with Pro Micro on the very same board)
 
-#### Soldering 1.3
-
-(All resistors and LEDs are in 0603 packages, diode is SOD-323, IC's are SOT-23)
-
-![](https://i.imgur.com/Pvq5TO2.jpg)
-
-#### Capacitors
+### Capacitors
 
 There are no capacitors on the 1.3 board. E73 modules already has a few large 4.7uF inside the module, one is on the VDD pin. So all the regulated stuff on the output is covered with a large 4.7 uF cap.
 
 As for USB input for TP4054 (MCP73831) the reason for the input capacitor is to ensure that the chip is stable and doesn't oscillate. Those issues are commmon with bad switched mode PSUs but USB should be perfectly stable. Also the battery works as a capacitor, doesn't really need one.
 
-#### Overlapping courtyards
+### Overlapping courtyards
 
 1.3 footprints are kind of messed up for the JLCPCB SMT assembly I guess. Too much overlapping courtyards. Couldn't do it without overlapping. It's probably fixable with 0402 resistors, they have some 0402 parts in the basic catalog. They don't seem to have ANY SOT-23-5 P-MOSFETS in the basic catalog  though (https://jlcpcb.com/parts).
 
 ![](https://i.imgur.com/zwncX5b.png)
-
 
 ### Free pins
 
@@ -68,22 +59,22 @@ There are 7 free pins on the underside. You can also solder to some pins on the 
 
 ![](https://i.imgur.com/3Yoh5ml.jpg)
 
-### 1.2
+## nRFMicro 1.2
 
 This section is about [nRFMicro 1.2 Pre-Release](https://github.com/joric/nrfmicro/releases/tag/1.2) (this is the only board with the High Voltage mode).
 
-#### Schematic
+### Schematic
 
 ![](https://i.imgur.com/ANtTj1o.jpg)
 
-#### High Voltage mode in 1.2
+### High Voltage mode in 1.2
 
 This board uses high voltage mode (it is a Nordic term meaning we're using 5V directly from USB, without an external voltage regulator, there's an internal one in the MCU, usually set to 1.8V). There's no regulator on the board, meaning VCC output is unregulated 3-5V from the battery/USB selector. I can't use internal regulator for VCC output because it's only 25 mA and it won't fly with RGB LEDs.
 
 * Normal voltage mode - Powers the device through the VDD pin
 * High voltage mode - Powers the device through the VDDH pin and 10 uH inductor
 
-#### Related topics
+### Related topics
 
 * https://devzone.nordicsemi.com/f/nordic-q-a/19527/shall-i-leave-the-lc-filter-attached-to-dcch-pin-alone - 
 The nRF52840 has two voltage regulators, one for high voltage (2.5-5.5V) and one for low voltage (1.7-3.6V). These two regulators have two operation modes: LDO or DCDC. With the DCDC mode you need to add an external inductor (between DCCH and VDD). If your input voltage is lower than 3.6V you can skip regulator 0 and connect VDDH and VDD together (see figure 2). The reference layouts will also show you the different configurations. We strongly recommend that you follow the reference layout as much as possible.
@@ -91,11 +82,11 @@ The nRF52840 has two voltage regulators, one for high voltage (2.5-5.5V) and one
 *  https://devzone.nordicsemi.com/f/nordic-q-a/35178/dc-dc-converter-on-nrf52840 - 
 The only requirement is that you also populate a 10µH and a 15nH inductor between DCC and DEC4 pins (single 10µH for REG0 DC/DC). See the DC/DC option in the reference layout. Once populated the DC/DC converter is then enabled either by writing to NRF_POWER->DCDCEN if you are not using our Softdevice, or by calling sd_power_dcdc_mode_set() if you are using the Softdevice. Once enabled, the power management unit will lautomatically configure the power system for operation mode that is most efficient for the current load and active components.
 
-#### Reference layouts
+### Reference layouts
 
 * http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip
 
-#### Onboard LED issues
+### Onboard LED issues
 
 Due to the low 1.8V core voltage we can't use regular onboard LED, voltage drop is too high. Blue LEDs don't work, green LEDs are super-dim, the best brightness you get with the red onboard LED.
 
@@ -104,13 +95,13 @@ Due to the low 1.8V core voltage we can't use regular onboard LED, voltage drop 
 * https://www.circuitbread.com/ee-faq/the-forward-voltages-of-different-leds
 * https://www.petervis.com/electronics/led/led-resistor-calculator.html
 
-#### Internal regulator issues
+### Internal regulator issues
 
 The internal regulator power is up to 25 mA. If you use it as VCC for RGB keyboards (up to 500mA) it will probably burn. One could just pass through the lipo to the keyboard LEDs and OLED screens. 4.2-3.0V should be good.
 
 * https://devzone.nordicsemi.com/f/nordic-q-a/44051/nrf52840-internal-regulated-power-supply
 
-#### Power Switch issues
+### Power Switch issues
 
 Power MOSFET can't close 5V output at 1.8V core (-3.2V base). Works with 3.3V core/3.8V battery.
 
@@ -132,23 +123,23 @@ It only closes at about 3.8V on the battery and 3.3V core voltage. Video:
 
 [![](http://img.youtube.com/vi/_Vfgp7auMtI/maxresdefault.jpg)](https://youtu.be/_Vfgp7auMtI)
 
-#### Unregulated output
+### Unregulated output
 
 * Some keyboards (e.g. HHKB Pro 2, see [hhkb_ble](https://github.com/joric/qmk/wiki/hhkb_ble)) want regulated 3.3V for the peripherals to work reliably. That would need an LDO voltage regulator on the board. The advantage of LDO is that there's EN pin so you could get rid of the power mosfet, the disadvantage is that LDO doesn't work in reverse so you would need to add another schottky diode for the TRRS input.
 
 * Mind that LDO can't boost voltage up, it only pushes voltage down. So you can't get 5V from a 3.7V Li-Po battery without a step-up or boost converter. Those things usually include a coil inductor that's way too large for the Pro Micro-sized board and not very energy efficient.
 
-#### Charger
+### Charger
 
 Charger can be briefly switched off to read and display the Li-Po's actual value while charging. 
 
 Current 1.2 schematic uses MCP73811 charger by default - it has a separate EN pin and its PROG pin sets the charging current, 0 - 85 mA, 1 - 450 mA. You can also use MCP73831, which is disabled by setting PROG input to float (high-z) and 13K software pull-down on PROG sets ~77 mA current.
 
-##### MCP73811 issues
+### MCP73811 issues
 
 MCP78311 charger (marked KSB7) doesn't work as expected (see [jorne_ble.c](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/jorne_ble.c#L87)). Logical 1 on the PROG pin doesn't enable 450 mA charging current, but sets output to 0V, logical 0 sets output to 4.2V (tested without the battery). STAT pin (EN pin) doesn't seem to affect anything at all. Looks like it works similar to MCP3831 or TP4056 chargers (maybe part mismatch), so shorting PROG to ground might be bad (internal pulldown works fine, but I'm not sure about the charging current).
 
-##### Other chargers
+### Other chargers
 
 * There's a whole bunch of SOT-23-5 chargers it seems ([TP4054, TP4055, TP4065](https://www.aliexpress.com/item/4001017358928.html)), all SOT-23-5 all MCP73831 clones. Using MCP73831 at the time probably was a bad decision, it's just that Adafruit feather uses it. It's worth to go with TP4054 next time. The cheapest substitute with the english datasheet is LN2054Y42AMR.
 
@@ -164,7 +155,7 @@ MCP78311 charger (marked KSB7) doesn't work as expected (see [jorne_ble.c](https
 
 ![](https://devzone.nordicsemi.com/cfs-file/__key/communityserver-discussions-components-files/4/e3e3e3e3.png)
 
-#### Voltage drop from EXT_VCC source
+### Voltage drop from EXT_VCC source
 
 I'm using body diode of the P-MOSFET to power the keyboard from TRRS. Voltage drop is about the same 0.7-1V as on regular diodes (it is also fairly slow). Dedicated 1N5819 would be 0.6V max.
 
@@ -174,7 +165,7 @@ I'm using body diode of the P-MOSFET to power the keyboard from TRRS. Voltage dr
 
 Note that P-FET needs active pin high to disable EXT_VCC (opposite to N-FET and EXT_GND). MCU retains GPIO states in off mode, so it should be fine. Will also try internal pull-up/pull-down modes.
 
-#### Reversibility issues
+### Reversibility issues
 
 When the board is flipped upside down, reception issues aside, E73 modules are still a little bit too large to fit between two pin headers. I moved side holes 0.1mm apart in 1.2 but it could still not fit. 3.5mm headers I'm using are actually pretty slim, other headers are even worse.
 
@@ -186,15 +177,15 @@ Video:
 
 [![](http://img.youtube.com/vi/ckfX9zsFPag/maxresdefault.jpg)](https://youtu.be/ckfX9zsFPag)
 
-#### Soldering issues
+### Soldering issues
 
 Aside from super-tight tolerances that need a fine soldering tip and soldering external 3.3V for flashing the bootloader, I somehow managed to fry the nRF52840 while testing the board (VCC is now shorted to GND). I blame High Voltage mode (maybe accidently shorted 5V to something). Large caps seem okay. Some of the smaller capacitors are shorted, not sure if it's caps or MCU, checking 0201 caps could be problematic because they're just so small. Second board worked okay though. Related issue:
 
 * https://devzone.nordicsemi.com/f/nordic-q-a/8520/nrf51822-showing-short-in-power-after-it-is-first-powered-on-a-custom-board
 
-### 1.1
+## nRFMicro 1.1
 
-#### TRRS cable messes up the Switch pin on nRFMicro 1.1
+### TRRS cable messes up the Switch pin on nRFMicro 1.1
 
 nRFMicro powered directly from VCC pin (from TRRS) affects switch pin status.
 I have no idea why. Something to do with the software pulldown on 0.26 or the ADC PWM on 0.04, I guess.
@@ -206,10 +197,10 @@ The way it works now is there's always a wireless connection between the slave a
 
 Regarding TRRS vs TRS - not sure if 3-wire cable transport actually works now, the firmware seems to have 4-wire I2C-transport only, no serial duplex (I don't have an I2C-compatible keyboard at the moment). But it's a VCC-only issue so transport doesn't really matter.
 
-##### Video
+### Video
 [![](http://img.youtube.com/vi/RLjTftCp_GA/maxresdefault.jpg)](https://youtu.be/RLjTftCp_GA)
 
-#### Measuring battery voltage while charging
+### Measuring battery voltage while charging
 
 It's currently impossible to monitor battery voltage while charging, you will always get the charging voltage (4.2V) and the battery would always appear 100% charged when the USB is plugged in. You'd need to disable the charger to see the lipo's actual value.
 
@@ -228,7 +219,7 @@ Currently there's no place on the board for another SOT23 mosfet to cut power of
 
 If you're wondering what's MCP73812 it has CE pin but doesn't have digital power selector, it's Rprog-controlled.
 
-##### MCP73811
+### MCP73811
 
 * 3.1 Charge Enable Input (CE)
 A logic High enables battery charging. A logic Low
@@ -245,7 +236,7 @@ Sadly MCP73811 are kind of rare and expensive, the cheapest I could find cost $0
 
 * https://www.aliexpress.com/item/32977687533.html (MCP73811T-420IOT, $10 for 20 pcs)
 
-#### Battery leak via battery voltage measuring circuit
+### Battery leak via battery voltage measuring circuit
 
 Currently I'm worried about the battery leak through the 10K/13K (external pull up/internal pull-down) pair. That'd give us about 4.2 V / 26 K = 0.16 mA, however it can be controlled from firmware (internal pull down can be turned off). Also the battery can be disconnected through the physical on/off switch.
 
@@ -265,7 +256,7 @@ You can also try using a pfet controlled by a mcu pin with a capacitor in series
 
 ![](https://i.imgur.com/hNSugwp.png)
 
-#### Battery leak on RGB keyboards
+### Battery leak on RGB keyboards
 
 **Starting from 1.0 nRFMicro doesn't have this issue anymore (software controlled EXT_GND).**
 
@@ -277,7 +268,7 @@ All RGB Keyboards are affected (Corne, Helidox, etc.). According to specs, all s
 
 Possible solutions would be desoldering ALL LEDs OR cutting VCC line on the Corne/Helidox boards (and maybe adding a software-controllable switch).
 
-##### Disabling external GND
+### Disabling external GND
 
 I've added a global power mosfet that turns off external GND (since 1.0). The schematic (taken from Hasu Alt controller) is somewhat flawed, it leaks current if the pin is not in the Hi-Z state. You can significantly reduce battery leak with 100K or even 1M resistor, I'm leaning towards 1M.
 
@@ -296,13 +287,13 @@ We can replace R = 10K with R = 1M (gate charge q = 3nС max, at Vgs = 4.5V). Af
 
 Power saving should be fine, because you can keep LEDs turned off indefinitely and the matrix still works (it's connected to its own GND bus through the MCU). Also nRF52 GPIO state is [retained in deep sleep mode](https://devzone.nordicsemi.com/f/nordic-q-a/19942/gpio-state-during-deepest-sleep-mode) so it's possible to keep the LOW state on the power pin even during a deep sleep.
 
-##### Disabling external VCC
+### Disabling external VCC
 
 You could also try disabling VCC instead of GND (not both). Possible solution with a P-Mosfet and a logical 1 for disabling external VCC (instead of logical 0 for disabling external GND, which seems less convenient). nRF52840 retains logical levels in a deep sleep mode so that should work just fine (2M resistor should be fine, it only affects mosfet opening time, t = 3nC/3.3V*2M = ~1800uS):
 
 ![](https://i.imgur.com/x4iiw9G.jpg)
 
-##### Keyboard mods (new keyboards with old controllers)
+### Keyboard mods (new keyboards with old controllers)
 
 You can also try adding power switching circuit to the keyboard. It could be problematic but possible to cut through the VCC line for the LEDs on the keyboard and to add a digital switch. You can cut off the OLED screen as well.
 
