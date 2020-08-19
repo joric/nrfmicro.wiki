@@ -1,9 +1,11 @@
 The latest release is 1.3. Version 1.1 is obsolete and moved to [[Archive]].
 
+## PCBs
+
 * https://pcbs.io/share/rb5Oj ($3.77 for 4 pcs including shipping, ships from Miami, FL)
 * https://www.pcbway.com/project/shareproject/nRFMicro_1_3.html (PCBWay)
 
-Components are pretty similar to [1.2](https://github.com/joric/nrfmicro/releases/tag/1.2) except there's no inductor anymore, it was replaced with a voltage regulator. Schottky diode is in sod-323 package. Resistors are 0603. TP4054 can be replaced with MCP73831.
+## Bill of materials
 
 Name | LCSC PN | Qty | Package | Value | Description | Aliexpress
 ---|---|:-:|---|---|---|---
