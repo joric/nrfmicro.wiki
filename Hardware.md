@@ -26,7 +26,7 @@ U4   |C32574 |1|SOT-23-5|TP-4054|Li-Po Charger |[$0.78 / 10](https://www.aliexpr
 
 ## Soldering
 
-This board does not need a hot air station, and can be done entirely with a soldering iron. Inner module pins are through-hole, so you can pour solder from the other side to fill the gaps.
+This board does not need a hot air station, and can be done entirely with a soldering iron. Inner module pins are through-hole, so you can add solder from the other side.
 
 ![](https://i.imgur.com/Pvq5TO2.jpg)
 
