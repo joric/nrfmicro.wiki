@@ -1,6 +1,6 @@
 Current release is 1.3. Older revisions moved to [[Archive]]. Schematic and gerbers are available in the [releases](https://github.com/joric/nrfmicro/releases) section.
 
-## Version 1.3
+## nRFMicro 1.3 hardware
 
 ### PCBs
 
