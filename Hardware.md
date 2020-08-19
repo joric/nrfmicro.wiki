@@ -30,7 +30,7 @@ This board does not need a hot air station, and can be done entirely with a sold
 
 ![nRFMicro 1.3 soldering](https://i.imgur.com/Pvq5TO2.jpg)
 
-#### Unshielding the module
+## Unshielding the module
 
 **Unshielding only makes sense for 1.2+ revisions, because topmount USB-C on 1.1 is about 0.3mm taller than the module.**
 
