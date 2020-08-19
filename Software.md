@@ -27,7 +27,7 @@ I use a standard [Adafruit nRF52 Bootloader](https://github.com/adafruit/Adafrui
 You have to get SWD programmer to flash the bootloader. I use [Bluepill](https://www.aliexpress.com/item//32583160323.html) board with [Blackmagic](https://github.com/blacksphere/blackmagic) software but it's probably easier to use ST-LINK/V2 or J-Link (e.g. Segger clone). See Bluetosis [Uploading](https://github.com/joric/bluetosis/wiki/Uploading) article for example. 
 
 
-## SWD Programmer
+### SWD Programmer
 
 To flash the bootloader you may need either J-Link or ST-LINK/V2 or the Bluepill board. Original J-Link is pretty expensive, generic ST-LINK/V2 [can't unlock nRF52](https://stackoverflow.com/a/52723152/1191438) so the only option left is Bluepill. Bluepill needs a one-time upgrade with an external UART to the Blackmagic firmware, but it's cheap and provides an additional virtual COM port for debugging.
 
