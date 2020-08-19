@@ -21,7 +21,7 @@ Avoid reverse polarity (charger ICs usually fry first). Mind that newer versions
 
 * https://www.aliexpress.com/item/4000062206610.html still cheaper than millmax, good pins https://i.imgur.com/I1IknvY.jpg
 * https://www.aliexpress.com/item/32826904328.html good 0.5-0.6 mm H62 wire (most "gold" ones are lacquered)
-* https://www.aliexpress.com/item/32976271890.html phosphor bronze 0.5mm wire, best one but expensive
+* https://www.aliexpress.com/item/32976271890.html phosphor bronze 0.5mm wire, best one but super-expensive
 
 ## Capacity
 
