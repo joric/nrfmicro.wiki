@@ -33,8 +33,6 @@ This board does not need a hot air station, and can be done entirely with a sold
 
 ### Unshielding the module
 
-**Unshielding only makes sense for 1.2+ revisions, because topmount USB-C on 1.1 is about 0.3mm taller than the module.**
-
 1.2+ revisions are supposed to be unshielded. Shelding is soldered in 4 places and pretty hard to remove. You can try sticking tweezers into a corner and slightly pry the case open on one side so you could use tweezers as a tension wrench, then heat all the solder joints one by one and remove the shielding.
 
 Without the shielding the MCU is about flush with the midmount USB connector (3.2 mm). Ceramic antenna is a little bit higher (3.5 mm). Shielding adds up to 4.5 mm total, that's quite a lot.
