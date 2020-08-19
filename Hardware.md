@@ -1,4 +1,4 @@
-Current release is 1.3. Older revision moved to [[Archive]].
+Current release is 1.3. Older revisions moved to [[Archive]].
 
 ## PCBs
 
