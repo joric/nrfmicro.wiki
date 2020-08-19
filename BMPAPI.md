@@ -65,7 +65,7 @@ if you want to run it from the another launcher app you just have to set `bmpapi
 +  FLASH (rx) : ORIGIN = 0x26000+0x16000, LENGTH = 0xD2000-0x16000
 ```
 
-That would need a separate launcher app at 0x26000 (max size 0x16000), either my test launcher or the BMPAPI QMK version.
+That would need a separate launcher app at 0x26000 (max size 0x16000), either my test launcher from the launcher folder or the BMPAPI QMK version.
 I haven't even tried calling BLE softdevice functions from the blob, probably there would be the same problems as with USB CDC (init calls missing or something, not sure why it doesn't work, blinker app works just fine).
 
 * 2020-06-25 Trying to run USB CDC in nrf5x (hangs in app_usbd_power_events_enable, only works as a single app)
