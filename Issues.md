@@ -53,11 +53,7 @@ As for USB input for TP4054 (MCP73831) the reason for the input capacitor is to 
 
 ![](https://i.imgur.com/zwncX5b.png)
 
-### Free pins
 
-There are 7 free pins on the underside. You can also solder to some pins on the top of the module (at least XL1/XL2 are free). So 9 free pins overall, maybe more if you reuse some pins. See [[Pinout]] (there's no lack of free pins on that board).
-
-![](https://i.imgur.com/3Yoh5ml.jpg)
 
 ## nRFMicro 1.2
 
