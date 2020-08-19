@@ -33,9 +33,9 @@ This board does not need a hot air station, and can be done entirely with a sold
 
 ### Unshielding the module
 
-1.2+ revisions are supposed to be unshielded. Shelding is soldered in 4 places and pretty hard to remove. You can try sticking tweezers into a corner and slightly pry the case open on one side so you could use tweezers as a tension wrench, then heat all the solder joints one by one and remove the shielding.
+Without the shielding the board is about 3.5 mm, almost flush with the midmount USB connector. Shielding adds another 1 mm, that's quite a lot.
 
-Without the shielding the board is about flush with the midmount USB connector (3.5 mm max).
+1.2+ revisions are supposed to be unshielded. Shelding is soldered in 4 places and pretty hard to remove. You can try sticking tweezers into a corner and slightly pry the case open on one side so you could use tweezers as a tension wrench, then heat all the solder joints one by one and remove the shielding.
 
 ![](https://i.imgur.com/RJkMWJZ.jpg)
 
