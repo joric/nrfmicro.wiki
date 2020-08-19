@@ -31,12 +31,6 @@ This board does not need a hot air station, and can be done entirely with a sold
 
 ![nRFMicro 1.3 soldering](https://i.imgur.com/Pvq5TO2.jpg)
 
-### Unshielding the module
-
-Without the shielding the board is about 3.45 mm, almost flush with the midmount USB connector. Shielding adds another 1 mm, that's quite a lot. Shelding is soldered in 4 places and pretty hard to remove. You can try sticking tweezers into a corner and slightly pry the case open on one side so you could use tweezers as a tension wrench, then heat all the solder joints one by one and remove the shielding.
-
-![](https://i.imgur.com/RJkMWJZ.jpg)
-
 ### Free pins
 
 There are 7 free pins on the underside. You can also solder to some pins on the top of the module (at least XL1/XL2 are free). So 9 free pins overall, maybe more if you reuse some pins. See [[Pinout]] (there's no lack of free pins on that board).
@@ -71,3 +65,9 @@ You will need to flash the bootloader first, see [[Software]] article. Testing f
 * [blink.uf2](https://github.com/joric/qmk_firmware/raw/nrf52-jorne/keyboards/jorne_ble/precompiled/blink.uf2) (precompiled binary from [blink.c](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/slave/blink.c) source code)
 
 Use any spare through-hole LED for testing. Connect LED+ to VCC pin and test all the Pro Micro GPIO pins consequently with LED- via 1K resistor. LED should blink on all GPIO pins. If it doesn't blink, it's mostly bad soldering on the underside pins (maybe you forgot to pre-tin them), add more solder to the pads on the other side and heat them well to fill the gaps.
+
+### Unshielding the module
+
+Without the shielding the board is about 3.45 mm, almost flush with the midmount USB connector, thinner than the standard 3.75 mm Pro Micro. Shielding adds another 1.15 mm up to 4.6 mm, that's quite a lot. Shelding is soldered in 4 places and pretty hard to remove. You can try sticking tweezers into a corner and slightly pry the case open on one side so you could use tweezers as a tension wrench, then heat all the solder joints one by one and remove the shielding.
+
+![](https://i.imgur.com/RJkMWJZ.jpg)
