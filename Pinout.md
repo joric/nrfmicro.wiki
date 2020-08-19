@@ -1,6 +1,6 @@
 ## nRFMicro pinout
 
-This pinout works from 0.01 to 1.3. You can also copy values from [custom_board.h](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/board/custom_board.h) (see 1.1-specific flipped pinout there). 
+This pinout works from 0.01 to 1.3. You can also copy values from [custom_board.h](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/board/custom_board.h) (see flipped pinout there). 
 
 nRFMicro | ProMicro | Left | Right | ProMicro | nRFMicro
 :----:|:----:|:----:|:----:|:----:|:----:
