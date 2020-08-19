@@ -36,7 +36,7 @@ See [[Batteries]] article about the batteries and the battery life.
 
 ## Testing
 
-Testing firmware for nRFMicro (copy this file to the USB Mass Storage device):
+You will need to flash the bootloader first, see [[Software]] article. Testing firmware for nRFMicro (copy to USB drive):
 
 * [blink.uf2](https://github.com/joric/qmk_firmware/raw/nrf52-jorne/keyboards/jorne_ble/precompiled/blink.uf2) (precompiled binary from [blink.c](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/slave/blink.c) source code)
 
