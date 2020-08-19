@@ -46,6 +46,13 @@ There are 7 free pins on the underside. You can also solder to some pins on the 
 
 ![](https://i.imgur.com/3Yoh5ml.jpg)
 
+## Traces
+
+front | back
+---|---
+![](https://github.com/joric/nrfmicro/raw/masterhardware/plot/nrfmicro-Front.png)|![](https://github.com/joric/nrfmicro/raw/masterhardware/plot/nrfmicro-Back.png)
+
+
 ## Assembled board
 
 ![nRFMicro 1.3 view](https://i.imgur.com/98XdcMw.jpg)
