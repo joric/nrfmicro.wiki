@@ -30,9 +30,32 @@ This board does not need a hot air station, and can be done entirely with a sold
 
 ![nRFMicro 1.3 soldering](https://i.imgur.com/Pvq5TO2.jpg)
 
+#### Unshielding the module
+
+**Unshielding only makes sense for 1.2+ revisions, because topmount USB-C on 1.1 is about 0.3mm taller than the module.**
+
+1.2+ revisions are supposed to be unshielded. Shelding is soldered in 4 places and pretty hard to remove. You can try sticking tweezers into a corner and slightly pry the case open on one side so you could use tweezers as a tension wrench, then heat all the solder joints one by one and remove the shielding.
+
+Without the shielding the MCU is about flush with the midmount USB connector (3.2 mm). Ceramic antenna is a little bit higher (3.5 mm). Shielding adds up to 4.5 mm total, that's quite a lot.
+
+![](https://i.imgur.com/RJkMWJZ.jpg)
+
+#### Free pins
+
+There are 7 free pins on the underside. You can also solder to some pins on the top of the module (at least XL1/XL2 are free). So 9 free pins overall, maybe more if you reuse some pins. See [[Pinout]] (there's no lack of free pins on that board).
+
+![](https://i.imgur.com/3Yoh5ml.jpg)
+
+#### Traces
+
+front | back
+---|---
+![](https://github.com/joric/nrfmicro/raw/devel-1.3/hardware/plot/nrfmicro-Front.png)|![](https://github.com/joric/nrfmicro/raw/devel-1.3/hardware/plot/nrfmicro-Back.png)
+
 ## Assembled board
 
 ![nRFMicro 1.3 view](https://i.imgur.com/98XdcMw.jpg)
+
 
 ## Batteries
 
