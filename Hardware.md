@@ -40,7 +40,7 @@ front | back
 
 ### Unshielding the module
 
-Without the shielding the board is about 3.45 mm, almost flush with the midmount USB connector, thinner than the standard 3.75 mm Pro Micro. Shielding adds another 1.15 mm up to 4.6 mm, that's quite a lot. Shelding is soldered in 4 places and it's pretty hard to remove. You can try sticking tweezers into a corner and pry the case open on one side so you could use tweezers as a tension wrench, then heat all the solder joints one by one and remove the shielding.
+Without the shielding the board is about 3.45 mm, almost flush with the midmount USB connector, thinner than the standard 3.75 mm Pro Micro. Shielding adds another 1.15 mm up to 4.6 mm, that's quite a lot. Shelding is soldered in 4 places and it's pretty hard to remove. You can try sticking tweezers into a corner of the shield so you could use tweezers as a tension wrench, then heat all the solder joints one by one and remove the shielding.
 
 ![](https://i.imgur.com/RJkMWJZ.jpg)
 
