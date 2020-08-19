@@ -7,7 +7,7 @@ Welcome to the nRFMicro hardware wiki!
 
 ## Video
 
-[![](http://img.youtube.com/vi/CsANtp6a3YU/hqdefault.jpg)](https://youtu.be/CsANtp6a3YU)
+[![](http://img.youtube.com/vi/HHN1oMOVxyI/hqdefault.jpg)](https://youtu.be/HHN1oMOVxyI)
 
 ## Disclaimer
 
