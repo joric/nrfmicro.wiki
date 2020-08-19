@@ -5,7 +5,8 @@ Current release is 1.3. Older revisions moved to [[Archive]]. Schematic and gerb
 ### PCBs
 
 * https://pcbs.io/share/rb5Oj ($3.77 for 4 pcs including shipping, ships from Miami, FL)
-* https://www.pcbway.com/project/shareproject/nRFMicro_1_3.html (PCBWay)
+* https://www.pcbway.com/project/shareproject/nRFMicro_1_3.html (PCBWay, $11 for 10 pcs)
+* https://jlcpcb.com (you can order 30 boards for about $5 but shipping will cost another $7)
 
 ### Bill of materials
 
