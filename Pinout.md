@@ -1,6 +1,6 @@
 ## nRFMicro pinout
 
-You can copy and paste values from this [custom_board.h](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/board/custom_board.h). Use regular mapping newer revisions (they can't be flipped).
+You can copy and paste values from this [custom_board.h](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/board/custom_board.h). Use regular mapping for newer revisions (they can't be flipped).
 
 nRFMicro | ProMicro | Left | Right | ProMicro | nRFMicro
 :----:|:----:|:----:|:----:|:----:|:----:
