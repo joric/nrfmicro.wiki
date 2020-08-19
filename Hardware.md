@@ -26,6 +26,10 @@ Q1,Q2|C351408|2|SOT-23-3  | AO3407 | P-MOSFET   |[$0.95 / 50](https://www.aliexp
 U3   |C51118 |1|SOT-23-5|AP2112K-3.3|VCC Regulator|[$0.81 / 10](https://www.aliexpress.com/item//32884059737.html)
 U4   |C32574 |1|SOT-23-5|TP-4054|Li-Po Charger |[$0.78 / 10](https://www.aliexpress.com/item/32903061307.html)
 
+### Assembled board
+
+![nRFMicro 1.3 view](https://i.imgur.com/98XdcMw.jpg)
+
 ### Soldering
 
 This board does not need a hot air station, and can be done entirely with a soldering iron. Inner module pads are through-hole, so you can add solder from the other side.
@@ -49,10 +53,6 @@ Without the shielding the board is about 3.45 mm, almost flush with the midmount
 There are 7 free pins on the underside. You can also solder to some pins on the top of the module (at least XL1/XL2 are free). So 9 free pins overall, maybe more if you reuse some pins. See [[Pinout]] (there's no lack of free pins on that board).
 
 ![](https://i.imgur.com/3Yoh5ml.jpg)
-
-### Assembled board
-
-![nRFMicro 1.3 view](https://i.imgur.com/98XdcMw.jpg)
 
 ### Video
 
