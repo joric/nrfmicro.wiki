@@ -1,4 +1,4 @@
-The latest release is 1.3. Version 1.1 is obsolete and moved to [[Archive]].
+Current release is 1.3. Version 1.1 is obsolete and moved to [[Archive]].
 
 ## PCBs
 
