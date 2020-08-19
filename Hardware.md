@@ -1,4 +1,4 @@
-The latest tested version is 1.1. Schematic and gerbers are available in the [releases](https://github.com/joric/nrfmicro/releases/tag/1.1) section. You can also help testing [1.3](https://github.com/joric/nrfmicro/releases/tag/1.3).
+The latest tested version is 1.1. Schematic and gerbers are available in the [releases](https://github.com/joric/nrfmicro/releases/tag/1.1) section. You can also help testing the [1.3](https://github.com/joric/nrfmicro/releases/tag/1.3).
 
 ## PCBs
 
