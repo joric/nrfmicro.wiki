@@ -30,6 +30,8 @@ This board does not need a hot air station, and can be done entirely with a sold
 
 ![nRFMicro 1.3 soldering](https://i.imgur.com/Pvq5TO2.jpg)
 
+## Assembled board
+
 ![nRFMicro 1.3 view](https://i.imgur.com/98XdcMw.jpg)
 
 ## Batteries
