@@ -5,9 +5,6 @@ Welcome to the nRFMicro hardware wiki!
 * Check out alternative and prebuilt boards in the [[Alternatives]] article.
 * Join Discord chat (#nrfmicro channel): https://discord.gg/CHd6hUy
 
-## Video
-
-[![](http://img.youtube.com/vi/HHN1oMOVxyI/hqdefault.jpg)](https://youtu.be/HHN1oMOVxyI)
 
 ## Disclaimer
 
