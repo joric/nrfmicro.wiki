@@ -1,4 +1,5 @@
 ## Build log
+* 2020-08-19 - Went nRFMicro 1.3 because it's thinner and needs fewer parts and mostly works.
 * 2020-08-11 - Great success, figures there's no [matrix capacitance issue](https://github.com/joric/nrfmicro/wiki/Issues#matrix-capacitance-issue) in 1.3 if you don't use tweezers!
 * 2020-08-04 - Got 1.3 PCBs from PCBS.io (took 54 days overall) https://i.imgur.com/SWukCEf.jpg
 * 2020-08-03 - Weird problem in 1.3, see [[Issues]]. Video: https://youtu.be/X0pHlg528f8. Don't know how to fix yet.
