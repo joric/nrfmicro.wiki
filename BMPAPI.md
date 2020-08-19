@@ -40,11 +40,11 @@ As of May 2020 I have no idea if he is going to opensource this closed source bl
 ## Repositories
 
 * https://github.com/sekigon-gonnoc/BLE-Micro-Pro (BLE Micro Pro "bootloader" releases and documentation)
-* https://github.com/joric/bmpapi (my take on BMPAPI)
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro (QMK branch that uses BMPAPI)
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52 (nRF52 QMK branch)
 * https://sekigon-gonnoc.github.io/BLE-Micro-Pro-WebConfigurator (BLE Micro Pro Web Configurator)
 * https://sekigon-gonnoc.github.io/qmk_configurator (BLE Micro Pro QMK Configurator)
+* https://github.com/joric/bmpapi (my take on BMPAPI)
 
 ## BMPAPI
 I got API working at much higher address (0xA0000 instead of 0xFDE00). Looks like Adafruit bootloader is refusing to rewrite higher address which is of course reserved for bootloader itself. So it's either change the API address to a lower one in the QMK firmware or ditch Adafruit bootloader altogether which is kind of a major nuisance.
