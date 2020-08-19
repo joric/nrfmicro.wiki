@@ -32,12 +32,6 @@ This board does not need a hot air station, and can be done entirely with a sold
 
 ![nRFMicro 1.3 soldering](https://i.imgur.com/Pvq5TO2.jpg)
 
-### Free pins
-
-There are 7 free pins on the underside. You can also solder to some pins on the top of the module (at least XL1/XL2 are free). So 9 free pins overall, maybe more if you reuse some pins. See [[Pinout]] (there's no lack of free pins on that board).
-
-![](https://i.imgur.com/3Yoh5ml.jpg)
-
 ### Traces
 
 front | back
@@ -53,6 +47,12 @@ Without the shielding the board is about 3.45 mm, almost flush with the midmount
 ### Assembled board
 
 ![nRFMicro 1.3 view](https://i.imgur.com/98XdcMw.jpg)
+
+### Free pins
+
+There are 7 free pins on the underside. You can also solder to some pins on the top of the module (at least XL1/XL2 are free). So 9 free pins overall, maybe more if you reuse some pins. See [[Pinout]] (there's no lack of free pins on that board).
+
+![](https://i.imgur.com/3Yoh5ml.jpg)
 
 ### Video
 
