@@ -1,6 +1,6 @@
 ## nRFMicro pinout
 
-You can copy and paste values from this [custom_board.h](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/board/custom_board.h). 
+You can copy and paste values from this [custom_board.h](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/board/custom_board.h). This pinout works from from 0.01 to the latest 1.3.
 
 nRFMicro | ProMicro | Left | Right | ProMicro | nRFMicro
 :----:|:----:|:----:|:----:|:----:|:----:
