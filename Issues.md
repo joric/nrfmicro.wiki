@@ -119,7 +119,7 @@ It only closes at about 3.8V on the battery and 3.3V core voltage. Video:
 
 [![](http://img.youtube.com/vi/_Vfgp7auMtI/maxresdefault.jpg)](https://youtu.be/_Vfgp7auMtI)
 
-### Unregulated output
+### Unregulated output issues
 
 * Some keyboards (e.g. HHKB Pro 2, see [hhkb_ble](https://github.com/joric/qmk/wiki/hhkb_ble)) want regulated 3.3V for the peripherals to work reliably. That would need an LDO voltage regulator on the board. The advantage of LDO is that there's EN pin so you could get rid of the power mosfet, the disadvantage is that LDO doesn't work in reverse so you would need to add another schottky diode for the TRRS input.
 
