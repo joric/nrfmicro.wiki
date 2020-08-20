@@ -50,7 +50,7 @@ The underside pin P0.12 (apparently) cannot be used for I2C which has pull-down 
 
 * https://github.com/adafruit/Adafruit_nRF52_Bootloader#how-to-use
 
-Note you can't traceroute [nice!nano](https://docs.nicekeyboards.com/#/nice!nano/pinout_schematic) pinout because e73 module lacks 0.11, 1.15 (side pins), and 1.01, 1.07 (back pins).
+Note you can't traceroute [nice!nano](https://github.com/joric/nrfmicro/wiki/Alternatives#nicenano) pinout because e73 module lacks 0.11, 1.15 (side pins), and 1.01, 1.07 (back pins).
 
 ### E73-2G4M08S1C Pinout
 
