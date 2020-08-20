@@ -246,6 +246,8 @@ nRF52840-based, 18x13.5x1.6mm, sells for $10.11 ($5 on alibaba). Very interestin
 ![](https://ae01.alicdn.com/kf/HTB1t7QKXOfrK1RjSspbq6A4pFXa6/NRF52840-Bluetooth-5-0-4-2-Module-MESH-Networking-BLE-Smart-Small-Volume-Low-Power-Project.jpg)
 ![](https://i.imgur.com/UtDb5IB.jpg)
 
+![](https://i.imgur.com/LXunUEr.jpg)
+
 ### SKYLAB SKB501
 
 nRF52840-based, 13.7x14.7mm, sells for $8.53 ($6 in bulks)
