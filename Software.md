@@ -18,13 +18,11 @@ See other repositories in the [Alternative firmware](#alternative-firmware) sect
 
 ## Keyboard firmware
 
-If you got your nRFMicro without a preinstalled bootloader, read the [[Bootloader]] article first.
+Press reset button twice within 500ms interval to boot to the UF2 bootloader. If you got your nRFMicro without a preinstalled bootloader, read the [[Bootloader]] article first.
 
 This section is about sekigon's QMK fork.
 
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52
-
-After flashing the bootloader press reset button twice within 500ms interval to boot to the UF2 Mass Storage device. 
 
 To flash the keyboard firmware you have to convert standard .hex to the UF2 format, using [uf2conv.py](https://github.com/Microsoft/uf2/blob/master/utils/uf2conv.py):
 
