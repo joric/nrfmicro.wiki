@@ -18,6 +18,8 @@ See other repositories in the [Alternative firmware](#alternative-firmware) sect
 
 ## Keyboard firmware
 
+If you got your nRFMicro without a preinstalled bootloader, read the [[Bootloader]] article first.
+
 This section is about sekigon's QMK fork.
 
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52
