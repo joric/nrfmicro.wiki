@@ -8,9 +8,7 @@ Current release is 1.3. Older revisions moved to [[Archive]]. Schematic and gerb
 * https://www.pcbway.com/project/shareproject/nRFMicro_1_3.html ($5 + $5 coupon for 10 pcs)
 * https://jlcpcb.com (you can order 30 boards here for about $5 but shipping costs another $7)
 
-Direct link to gerbers:
-
-* [nrfmicro-1.3-gerbers.zip](https://github.com/joric/nrfmicro/releases/download/1.3/nrfmicro-1.3-gerbers.zip)
+Direct link to gerbers: [nrfmicro-1.3-gerbers.zip](https://github.com/joric/nrfmicro/releases/download/1.3/nrfmicro-1.3-gerbers.zip)
 
 ### Bill of materials
 
