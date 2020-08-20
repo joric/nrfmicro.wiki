@@ -21,8 +21,8 @@ P1.6  |B5    |PIN12 |PIN13 |B6    |P1.11
 
 * P0.18 - RESET
 * P1.10 - BLUE_LED
-* P0.26 - SWITCH_PIN (from 0.03 to 1.1)
 * P1.09 - POWER_PIN (since 1.0)
+* P0.26 - SWITCH_PIN (from 0.03 to 1.1)
 * P0.04 - BATTERY_PIN (since 1.1)
 * P0.07 - STAT (1.2 only)
 * P0.05 - PROG (since 1.2)
@@ -35,9 +35,9 @@ These pins are available on the back side via through hole pads:
 * P1.02
 * P1.00
 * P0.22
-* P0.07 (not used since 1.3)
 * P0.12
-* P0.26 (not used since 1.2)
+* P0.26 (free since 1.2)
+* P0.07 (free since 1.3)
 
 These pins are available on the top side of the module:
 
