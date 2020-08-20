@@ -18,8 +18,6 @@ See other repositories in the [Alternative firmware](#alternative-firmware) sect
 
 ## Keyboard firmware
 
-Press reset button twice within 500ms interval to boot to the UF2 bootloader. If you got your nRFMicro without a preinstalled bootloader, read the [[Bootloader]] article first.
-
 This section is about sekigon's QMK fork.
 
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52
@@ -27,6 +25,8 @@ This section is about sekigon's QMK fork.
 To flash the keyboard firmware you have to convert standard .hex to the UF2 format, using [uf2conv.py](https://github.com/Microsoft/uf2/blob/master/utils/uf2conv.py):
 
 `uf2conv.py firmware.hex -c -f 0xADA52840`
+
+Press reset button twice within 500ms interval to boot to the UF2 bootloader. If you got your nRFMicro without a preinstalled bootloader, read the [[Bootloader]] article first.
 
 Then just copy the resulting flash.uf2 file to the UF2 USB drive (split keyboards require either master or slave firmware file accordingly). The module will automatically reboot after firmware update. 
 
