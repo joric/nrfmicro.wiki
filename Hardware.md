@@ -69,7 +69,7 @@ See [[Batteries]] article about the batteries and the battery life.
 
 ### Testing
 
-You will need to flash the bootloader first, see [[Bootloader]] article. Use this firmware file to test continuity:
+You will need to flash the bootloader first, see [[Bootloader]] article. Then use this firmware file to check continuity:
 
 * [blink.uf2](https://github.com/joric/qmk_firmware/raw/nrf52-jorne/keyboards/jorne_ble/precompiled/blink.uf2) (precompiled binary from [blink.c](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/slave/blink.c) source code, copy to the USB drive)
 
