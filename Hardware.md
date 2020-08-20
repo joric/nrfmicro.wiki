@@ -1,4 +1,4 @@
-Current release is 1.3. Older revisions moved to [[Archive]]. Schematic and gerbers are available in the [releases](https://github.com/joric/nrfmicro/releases) section.
+Current release is 1.3. Older revisions moved to [[Archive]]. Schematic and gerbers available in the [releases](https://github.com/joric/nrfmicro/releases) section.
 
 ## nRFMicro 1.3
 
