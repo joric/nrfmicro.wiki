@@ -21,7 +21,7 @@ P1.6  |B5    |PIN12 |PIN13 |B6    |P1.11
 
 * P0.18 - RESET
 * P1.10 - BLUE_LED
-* P1.09 - POWER_PIN (power output control, since 1.0)
+* P1.09 - POWER_PIN (external power output control, since 1.0)
 * P0.26 - SWITCH_PIN (battery on/off state, from 0.03 to 1.1)
 * P0.04 - BATTERY_PIN (analog battery voltage, since 1.1)
 * P0.07 - STAT (digital charger control, 1.2 only)
