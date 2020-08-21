@@ -18,4 +18,4 @@ There are also Japanese spring pin headers. Shipping a small packet from [zenmar
 ## References
 
 * http://www.40percent.club/2018/03/sockets.html (article about sockets)
-* http://www.40percent.club/p/socketing-pro-micro.html (another article)
+* http://www.40percent.club/p/socketing-pro-micro.html (article about socketing a Pro Micro)
