@@ -1,8 +1,3 @@
-## References
-
-* http://www.40percent.club/2018/03/sockets.html (article about sockets)
-* http://www.40percent.club/p/socketing-pro-micro.html (another article)
-
 ## Headers
 
 * https://www.aliexpress.com/item/32980406694.html (4.5mm sockets I'm currently using for the latest versions)
@@ -20,3 +15,7 @@ There are also Japanese spring pin headers. Shipping a small packet from [zenmar
 * https://www.aliexpress.com/item/32826904328.html good 0.5-0.6 mm H62 wire (most "gold" ones are lacquered)
 * https://www.aliexpress.com/item/32976271890.html 0.5mm phosphor bronze wire, best one but super-expensive
 
+## References
+
+* http://www.40percent.club/2018/03/sockets.html (article about sockets)
+* http://www.40percent.club/p/socketing-pro-micro.html (another article)
