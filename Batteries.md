@@ -1,4 +1,4 @@
-I'm using 301230 (3.0x12x30mm) Li-Po batteries, they sit flush and fit snugly between two hotswap headers. Read [[Socketing]] article about hotswap headers.
+I'm using 301230 (3.0x12x30mm) Li-Po batteries, they sit flush and fit snugly between two hotswap headers (there's [[Socketing]] article about hotswap headers).
 
 * https://www.aliexpress.com/item/32831998939.html 301230, 80(110?) mAh, $8.81 for 10 pcs
 
