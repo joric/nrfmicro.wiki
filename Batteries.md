@@ -12,30 +12,6 @@ Avoid reverse polarity (charger ICs usually fry first). Mind that newer versions
 
 [![](https://i.imgur.com/ZJabnat.jpg)](https://youtu.be/CsANtp6a3YU?t=166)
 
-## Socketing
-
-* http://www.40percent.club/2018/03/sockets.html (article about sockets)
-* http://www.40percent.club/p/socketing-pro-micro.html (another article)
-
-### Headers
-
-* https://www.aliexpress.com/item/32980406694.html (4.5mm sockets I'm currently using for the latest versions)
-* https://www.aliexpress.com/item/32888288845.html (3.5mm sockets, too low-profile for the 3.0mm battery)
-
-### Pins
-
-* https://www.aliexpress.com/item/4000062206610.html still cheaper than millmax, good pins https://i.imgur.com/I1IknvY.jpg
-* https://www.aliexpress.com/item/32826904328.html good 0.5-0.6 mm H62 wire (most "gold" ones are lacquered)
-* https://www.aliexpress.com/item/32976271890.html 0.5mm phosphor bronze wire, best one but super-expensive
-
-### Misc
-
-There are also Japanese spring pin headers. Shipping a small packet from [zenmarket.jp](https://zenmarket.jp) costed 560 JPY ~ $5.22). They are 2.5mm tall and support 0.85 mm holes max, barely work with black Pro Micros, don't work with blue Pro Micros at all, but work very well with nRFMicro (and nice!nano as well).
-
-* https://yushakobo.jp/shop/a01mc-00 (yushakobo store, usually in stock)
-* https://talpkeyboard.stores.jp/items/5e056626d790db16e2889233 (no taxes here so they turn cheaper, recommended!)
-* https://keycapsss.com/keyboard-parts/parts/91/spring-loaded-pin-headers-12-pin-2pcs-conthrough (Germany)
-
 ## Capacity
 
 Latest batches come without 110 mAh printing. I'm not sure if they are 110 mAh or 80 mAh (probably the latter, they are pretty small, but all the 301230 batteries, even declared as 110 mAh look precisely the same). New batch vs old batch, [same seller](https://www.aliexpress.com/item/32831998939.html):
