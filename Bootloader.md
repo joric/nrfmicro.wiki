@@ -4,7 +4,7 @@ I use a standard [Adafruit nRF52 Bootloader](https://github.com/adafruit/Adafrui
 
 You have to get SWD programmer to flash the bootloader. I use [Bluepill](https://www.aliexpress.com/item//32583160323.html) board with [Blackmagic](https://github.com/blacksphere/blackmagic) software but it's probably easier to get ST-LINK/V2 or J-Link (e.g. Segger clone).
 
-With this bootloader you can press reset button twice (within 500ms interval) and just copy your firmware to the USB drive.
+After flashing the bootloader press reset button twice (within 500ms interval) and copy userspace firmware to the USB drive.
 
 ### SWD Programmer
 
