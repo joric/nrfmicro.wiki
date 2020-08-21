@@ -1,4 +1,4 @@
-I'm using 301230 (3.0x12x30mm) Li-Po batteries, they sit flush and fit snugly between two hotswap headers.
+I'm using 301230 (3.0x12x30mm) Li-Po batteries, they sit flush and fit snugly between two hotswap headers. Read [[Socketing]] article about hotswap headers.
 
 * https://www.aliexpress.com/item/32831998939.html 301230, 80(110?) mAh, $8.81 for 10 pcs
 
@@ -11,8 +11,6 @@ Avoid reverse polarity (charger ICs usually fry first). Mind that newer versions
 * https://youtu.be/CsANtp6a3YU?t=166
 
 [![](https://i.imgur.com/ZJabnat.jpg)](https://youtu.be/CsANtp6a3YU?t=166)
-
-Read [[Socketing]] article about hotswap headers.
 
 ## Capacity
 
