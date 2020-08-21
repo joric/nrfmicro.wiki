@@ -5,7 +5,7 @@ This article is about nrf52 QMK branch, the most mature software up to date.
 * Articles about nRFMicro-based keyboards moved here: http://github.com/joric/qmk/wiki ([Jorne BLE](https://github.com/joric/qmk/wiki/jorne_ble) gets latest updates)
 * Also read about my take on open-sourcing the BLE-Micro-Pro "Default Firmware" bootloader: [[BMPAPI]] (doesn't work yet)
 
-If you got your nRFMicro without a preinstalled bootloader (new modules also come without a bootloader), read the [[Bootloader]] article first.
+If you got your nRFMicro without a preinstalled bootloader or just've built it, read the [[Bootloader]] article first.
 
 ## Repositories
 
