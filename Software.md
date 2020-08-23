@@ -18,13 +18,13 @@ See other repositories in the [Alternative firmware](#alternative-firmware) sect
 
 ## Keyboard firmware
 
-If you got your nRFMicro without a preinstalled bootloader or just finished soldering, read the [[Bootloader]] article first.
-
 This section is about sekigon's QMK fork.
 
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52
 
-To flash the keyboard firmware you have to convert standard .hex to the UF2 format, using [uf2conv.py](https://github.com/Microsoft/uf2/blob/master/utils/uf2conv.py):
+If you got your nRFMicro without a preinstalled bootloader or just've finished soldering, read the [[Bootloader]] article first.
+
+To flash the keyboard firmware using a standard .uf2 bootloader you have to convert standard .hex to the UF2 format, using [uf2conv.py](https://github.com/Microsoft/uf2/blob/master/utils/uf2conv.py):
 
 `uf2conv.py firmware.hex -c -f 0xADA52840`
 
