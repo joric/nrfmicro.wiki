@@ -3,7 +3,7 @@
 * https://www.aliexpress.com/item/32980406694.html (4.5mm sockets I'm currently using for the latest versions)
 * https://www.aliexpress.com/item/32888288845.html (3.5mm sockets, too low-profile for the 3.0mm battery)
 
-There are also Japanese spring pin headers. Shipping a small packet from [zenmarket.jp](https://zenmarket.jp) costed 560 JPY ~ $5.22). They are 2.5mm tall and support 0.85 mm holes max, barely work with black Pro Micros, don't work with blue Pro Micros at all, but work very well with nRFMicro, BLE Micro Pro and nice!nano (you will also need PCB with 0.85mm holes, e.g. Helix or Corne).
+There are also Japanese spring pin headers. Shipping a small packet from [zenmarket.jp](https://zenmarket.jp) costed 560 JPY ~ $5.22). They are 2.5mm tall and support 0.85 mm holes max, barely work with black Pro Micros, don't work with blue Pro Micros at all, but work very well with nRFMicro, BLE Micro Pro and nice!nano (you will also need counterpart PCBs with 0.85mm holes, e.g. Helix or Corne).
 
 * https://yushakobo.jp/shop/a01mc-00 (yushakobo store, usually in stock)
 * https://talpkeyboard.stores.jp/items/5e056626d790db16e2889233 (no taxes here so they turn cheaper, recommended!)
