@@ -11,7 +11,7 @@
 
 * https://www.aliexpress.com/item/4000062206610.html still cheaper than millmax, good pins
 
-You can cut your own needle pins from the 0.5 - 0.6mm wire.
+You can also cut your own needle pins from the 0.5 - 0.6mm wire.
 
 * https://www.aliexpress.com/item/32826904328.html good 0.5-0.6 mm H62 wire (most "gold" ones are lacquered)
 * https://www.aliexpress.com/item/32976271890.html 0.5mm phosphor bronze wire, best one but super-expensive
