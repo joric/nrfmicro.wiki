@@ -2,7 +2,7 @@
 
 * https://www.aliexpress.com/item/32980406694.html (4.5mm sockets I'm currently using for the latest revisions)
 
-![](https://ae01.alicdn.com/kf/HLB1JNCNbsrrK1Rjy1zeq6xalFXav/Free-shipping-10pcs-1X40PIN-2-54MM-1x40-Pin-2-54-Round-Female-Pin-Header-connector.jpg)
+![](https://ae01.alicdn.com/kf/HTB1StOUJwHqK1RjSZJnq6zNLpXaO.jpg)
 
 * https://www.aliexpress.com/item/32888288845.html (3.5mm sockets, too low-profile for the 3.0mm battery)
 
