@@ -56,9 +56,6 @@ There are 7 free pins on the underside. You can also solder to some pins on the 
 
 ![](https://i.imgur.com/3Yoh5ml.jpg)
 
-### Video
-
-[![](http://img.youtube.com/vi/HHN1oMOVxyI/hqdefault.jpg)](https://youtu.be/HHN1oMOVxyI)
 
 ## Misc
 
