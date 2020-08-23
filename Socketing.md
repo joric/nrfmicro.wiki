@@ -8,8 +8,8 @@
 
 ![](https://ae01.alicdn.com/kf/HTB1_JLevbZnBKNjSZFhq6A.oXXa4/10PCS-2-54mm-1X40P-Female-Header-Single-Row-Straight-0-1-Pitch-40-Pin-3-5mm.jpg)
 
-* https://www.aliexpress.com/item/32888288845.html (3.5mm sockets, too low-profile for the 3.0mm battery)
-f
+* https://www.aliexpress.com/item/32888288845.html (3.5mm sockets that use regular square pegs, used them for Pro Micros)
+
 ## Japanese spring pin headers
 
 ![](https://yushakobo.jp/wp-content/uploads/2018/06/A01MC-0-600x600.jpg)
