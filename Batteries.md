@@ -3,7 +3,7 @@ I'm using 301230 (3.0x12x30mm) Li-Po batteries, they sit flush and fit snugly be
 * https://www.aliexpress.com/item/32831998939.html 301230, 80(110?) mAh, $8.81 for 10 pcs
 
 Battery uses B+ and B- (or RAW and GND) pins, check for 4.2V charging voltage after flashing. 
-Avoid reverse polarity (charger ICs usually fry first). Newer nRFMicro revisions can disable the charger in software, older need desoldering the PROG resistor.
+Avoid reverse polarity (charger ICs usually fry first).
 
 
 ## Video
@@ -22,7 +22,6 @@ Latest batches come without 110 mAh printing. I'm not sure if they are 110 mAh o
 
 Charging current is set by the PROG pull-down resistor, `Icharge = 1000V/Rprog`. Safe charging current in mA roughly equals battery capacity in mAh ([1C rate](https://www.large.net/news/8du43qb.html)) and default batteries are 100 mAh so default soldered PROG resistor is 10K. 
 
-
 If you want 2500 mAh battery, mind that charging it at 100 mA would take 25 hours. Charging current is also limited by the USB port (USB 2.0 is 500 mA) and the charger (TP4054/MCP73831 both rated for about 500 mA), so the best you can do is replace 10K resistor with a 2K resistor for 500 mAh so the least it would take is about 5 hours.
 
 Software control (with the PROG resistor wired to the GPIO pin) adds more options with 13K internal pull-down:
@@ -30,7 +29,7 @@ Software control (with the PROG resistor wired to the GPIO pin) adds more option
 * 10K resistor: 100 mAh default battery, 1000/(10+13) ~= 43 mA option (for 40 mAh LIR2032 batteries)
 * 2K resistor: 500 mAh default battery, 1000/(2+13) ~= 67 mA option (for 85-110mA batteries)
 
-You also could use non-chargeable batteries (setting PROG pin to float is the official way of disabling the charger).
+You also could use non-chargeable batteries (setting PROG pin to float is the official way of disabling the charger). Newer nRFMicro revisions can disable the charger in software, older versions need desoldering the PROG resistor.
 
 ```cpp
 nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_NOPULL); // charger disabled (PROG pin set to float)
