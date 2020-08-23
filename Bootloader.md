@@ -1,4 +1,4 @@
-New modules come without bootloader and with a write protection by default.
+New modules come locked and without any bootloader.
 
 I use a standard [Adafruit nRF52 Bootloader](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases). You don't need to flash Nordic softdevice, it's already merged into the .hex file:
 
