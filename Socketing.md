@@ -9,7 +9,7 @@
 ![](https://ae01.alicdn.com/kf/HTB1_JLevbZnBKNjSZFhq6A.oXXa4/10PCS-2-54mm-1X40P-Female-Header-Single-Row-Straight-0-1-Pitch-40-Pin-3-5mm.jpg)
 
 * https://www.aliexpress.com/item/32888288845.html (3.5mm sockets, too low-profile for the 3.0mm battery)
-
+f
 ## Japanese spring pin headers
 
 ![](https://yushakobo.jp/wp-content/uploads/2018/06/A01MC-0-600x600.jpg)
@@ -28,7 +28,7 @@ There are also Japanese spring pin headers. Shipping a small packet from [zenmar
 
 ## Brass wire
 
-You can cut your own pins from the 0.5 - 0.6mm wire.
+You can cut your own needle pins from the 0.5 - 0.6mm wire.
 
 * https://www.aliexpress.com/item/32826904328.html good 0.5-0.6 mm H62 wire (most "gold" ones are lacquered)
 * https://www.aliexpress.com/item/32976271890.html 0.5mm phosphor bronze wire, best one but super-expensive
