@@ -64,7 +64,7 @@ There are 7 free pins on the underside. You can also solder to some pins on the 
 
 ### Batteries
 
-See [[Batteries]] article about the batteries and the battery life.
+See [[Batteries]] article about the batteries, charger modes and the battery life.
 
 ### Testing
 
