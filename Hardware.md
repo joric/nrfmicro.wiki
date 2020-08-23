@@ -56,6 +56,9 @@ There are 7 free pins on the underside. You can also solder to some pins on the 
 
 ![](https://i.imgur.com/3Yoh5ml.jpg)
 
+## Control pins
+
+Note that with 1.3 you absolutely HAVE to init EXT_VCC pin explicitly because there's no pull-down and it just floats if uninitialized. Same with the charger PROG pin. Init and set both pins properly. See [[Software]] section for details.
 
 ## Misc
 
