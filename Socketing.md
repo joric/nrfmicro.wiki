@@ -16,6 +16,8 @@
 
 There are also Japanese spring pin headers. Shipping a small packet from [zenmarket.jp](https://zenmarket.jp) costed 560 JPY ~ $5.22). They are 2.5mm tall and support 0.85 mm holes max, barely work with black Pro Micros, don't work with blue Pro Micros at all, but work very well with nRFMicro, BLE Micro Pro and nice!nano (you will also need counterpart PCBs with 0.85mm holes, e.g. Helix or Corne).
 
+They DO NOT NEED SOLDERING, do not solder them, they're too expensive for that, they're fit-press only.
+
 * https://yushakobo.jp/shop/a01mc-00 (yushakobo store, usually in stock)
 * https://talpkeyboard.stores.jp/items/5e056626d790db16e2889233 (no taxes here so they turn cheaper, recommended!)
 * https://keycapsss.com/keyboard-parts/parts/91/spring-loaded-pin-headers-12-pin-2pcs-conthrough (from Germany)
