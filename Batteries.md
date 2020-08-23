@@ -40,6 +40,8 @@ nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_PULLDOWN); // onboard resistor and 13K
 
 ![](https://i.imgur.com/BFLW5bb.jpg)
 
+Also see [[Software]] article about charger configuration.
+
 ## Battery Life
 
 ### QMK
