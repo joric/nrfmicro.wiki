@@ -15,6 +15,19 @@ There are also Japanese spring pin headers. Shipping a small packet from [zenmar
 * https://www.aliexpress.com/item/32826904328.html good 0.5-0.6 mm H62 wire (most "gold" ones are lacquered)
 * https://www.aliexpress.com/item/32976271890.html 0.5mm phosphor bronze wire, best one but super-expensive
 
+## Sockets
+
+You can also use dirt-cheap rivets ($3 for 1000 pcs) instead of millmax/holtities for switches and controlles, see this post:
+
+* https://www.reddit.com/r/MechanicalKeyboards/comments/ib3a2a/rivets_are_the_new_holtites_hotswap_for_128th_the/
+
+They usually sell in large bulks, like 1000 pcs.
+
+* https://www.aliexpress.com/item/32784673985.html nainine raised the price, 100 pcs (1.3x3.5mm) for $1.39
+* https://www.aliexpress.com/item/33026899340.html another lot that sells 500 pcs (1.3x3.5mm) for $3.19
+* https://www.aliexpress.com/item/33062607708.html another that sells 1000 pcs (1.3x3mm ones) for $2.80
+* https://www.aliexpress.com/item/32760681240.html also works with EN0506 termnals (you can find cheaper ones)
+
 ## References
 
 * http://www.40percent.club/2018/03/sockets.html (article about sockets)
