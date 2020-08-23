@@ -4,6 +4,19 @@
 
 * https://www.aliexpress.com/item/32980406694.html (4.5mm sockets I'm currently using for the latest revisions)
 
+
+## Needle pins
+
+![](https://i.imgur.com/I1IknvY.jpg)
+
+* https://www.aliexpress.com/item/4000062206610.html still cheaper than millmax, good pins
+
+You can cut your own needle pins from the 0.5 - 0.6mm wire.
+
+* https://www.aliexpress.com/item/32826904328.html good 0.5-0.6 mm H62 wire (most "gold" ones are lacquered)
+* https://www.aliexpress.com/item/32976271890.html 0.5mm phosphor bronze wire, best one but super-expensive
+
+
 ## Dupont (PLS) headers
 
 ![](https://ae01.alicdn.com/kf/HTB1_JLevbZnBKNjSZFhq6A.oXXa4/10PCS-2-54mm-1X40P-Female-Header-Single-Row-Straight-0-1-Pitch-40-Pin-3-5mm.jpg)
@@ -21,19 +34,6 @@ They DO NOT NEED SOLDERING, do not solder them, they're too expensive for that, 
 * https://yushakobo.jp/shop/a01mc-00 (yushakobo store, usually in stock)
 * https://talpkeyboard.stores.jp/items/5e056626d790db16e2889233 (no taxes here so they turn cheaper, recommended!)
 * https://keycapsss.com/keyboard-parts/parts/91/spring-loaded-pin-headers-12-pin-2pcs-conthrough (from Germany)
-
-## Needle pins
-
-![](https://i.imgur.com/I1IknvY.jpg)
-
-* https://www.aliexpress.com/item/4000062206610.html still cheaper than millmax, good pins
-
-## Brass wire
-
-You can cut your own needle pins from the 0.5 - 0.6mm wire.
-
-* https://www.aliexpress.com/item/32826904328.html good 0.5-0.6 mm H62 wire (most "gold" ones are lacquered)
-* https://www.aliexpress.com/item/32976271890.html 0.5mm phosphor bronze wire, best one but super-expensive
 
 ## Rivets
 
