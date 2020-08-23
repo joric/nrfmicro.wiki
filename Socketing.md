@@ -48,7 +48,7 @@ They usually sell in large bulks.
 * https://www.aliexpress.com/item/32784673985.html nainine raised the price, 100 pcs (1.3x3.5mm) for $1.39
 * https://www.aliexpress.com/item/33026899340.html another lot that sells 500 pcs (1.3x3.5mm) for $3.19
 * https://www.aliexpress.com/item/33062607708.html another that sells 1000 pcs (1.3x3mm ones) for $2.80
-* https://www.aliexpress.com/item/32760681240.html also works with EN0506 termnals (you can find cheaper ones)
+* https://www.aliexpress.com/item/32760681240.html also works with EN0506 terminals (you can find cheaper ones)
 
 ## References
 
