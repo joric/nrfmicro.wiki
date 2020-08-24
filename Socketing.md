@@ -1,13 +1,11 @@
 ## Needle pin headers
 
-![](https://ae01.alicdn.com/kf/HTB1StOUJwHqK1RjSZJnq6zNLpXaO.jpg)
-
 * https://www.aliexpress.com/item/32980406694.html (4.5mm tall sockets I'm currently using for the latest revisions)
+
+![](https://ae01.alicdn.com/kf/HTB1StOUJwHqK1RjSZJnq6zNLpXaO.jpg)
 
 
 ## Needle pins
-
-![](https://i.imgur.com/I1IknvY.jpg)
 
 * https://www.aliexpress.com/item/4000062206610.html still cheaper than millmax, good pins. Can be cut in half.
 
@@ -16,18 +14,17 @@ You can also cut your own needle pins from the 0.5 - 0.6mm wire.
 * https://www.aliexpress.com/item/32826904328.html good 0.5-0.6 mm H62 wire (most "gold" ones are lacquered)
 * https://www.aliexpress.com/item/32976271890.html 0.5mm phosphor bronze wire, best one but super-expensive
 
+![](https://i.imgur.com/I1IknvY.jpg)
 
 ## Dupont (PBS) headers
-
-![](https://ae01.alicdn.com/kf/HTB1_JLevbZnBKNjSZFhq6A.oXXa4/10PCS-2-54mm-1X40P-Female-Header-Single-Row-Straight-0-1-Pitch-40-Pin-3-5mm.jpg)
 
 They are usually called PBS and work with PLS pins. There are also PBD/PLD (double row) and BLS/BLD (crimping) connectors.
 
 * https://www.aliexpress.com/item/32888288845.html (3.5mm sockets for regular PLS square pins, used them for ProMicros)
 
-## Japanese spring pin headers
+![](https://ae01.alicdn.com/kf/HTB1_JLevbZnBKNjSZFhq6A.oXXa4/10PCS-2-54mm-1X40P-Female-Header-Single-Row-Straight-0-1-Pitch-40-Pin-3-5mm.jpg)
 
-![](https://yushakobo.jp/wp-content/uploads/2018/06/A01MC-0-600x600.jpg)
+## Japanese spring pin headers
 
 They are called "Con-through" also known as "Spring pin header" by Mac8, it is a Japan company, they sell in Japan.
 
@@ -43,9 +40,9 @@ Specifications: https://www.mac8sdk.co.jp/uploads/entry_meta/file_value/1117/mac
 
 They DO NOT NEED SOLDERING, do not solder them, they're too expensive for that, they're press-fit only.
 
-## Rivets
+![](https://yushakobo.jp/wp-content/uploads/2018/06/A01MC-0-600x600.jpg)
 
-![](https://i.imgur.com/IQd2p52.jpg)
+## Rivets
 
 You can also use dirt-cheap rivets ($3 for 1000 pcs) instead of millmax/holtities for switches and controlles, see this post:
 
@@ -57,6 +54,8 @@ They usually sell in large bulks.
 * https://www.aliexpress.com/item/33026899340.html another lot that sells 500 pcs (1.3x3.5mm) for $3.19
 * https://www.aliexpress.com/item/33062607708.html another that sells 1000 pcs (1.3x3mm ones) for $2.80
 * https://www.aliexpress.com/item/32760681240.html also works with EN0506 terminals (you can find cheaper ones)
+
+![](https://i.imgur.com/IQd2p52.jpg)
 
 ## References
 
