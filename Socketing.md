@@ -37,9 +37,9 @@ They are called "Con-through" also known as "Spring pin header" by maceight, it 
 
 Shipping a small packet from [zenmarket.jp](https://zenmarket.jp) costed 560 JPY ~ $5.22).
 
-Specifications: https://www.mac8sdk.co.jp/uploads/entry_meta/file_value/1117/mac8_2018a_jp-xb2.pdf
-
 They are 2.5mm tall and support 0.85 mm holes max, barely work with black Pro Micros, don't work with blue Pro Micros at all, but work very well with nRFMicro, BLE Micro Pro and nice!nano (you will also need counterpart PCBs with 0.85mm holes, e.g. Helix or Corne).
+
+Specifications: https://www.mac8sdk.co.jp/uploads/entry_meta/file_value/1117/mac8_2018a_jp-xb2.pdf
 
 They DO NOT NEED SOLDERING, do not solder them, they're too expensive for that, they're press-fit only.
 
