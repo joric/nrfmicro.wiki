@@ -7,7 +7,7 @@
 
 ## Needle pins
 
-* https://www.aliexpress.com/item/4000062206610.html still cheaper than millmax, good pins. Can be cut in half.
+* https://www.aliexpress.com/item/4000062206610.html 5-pin headers, still cheaper than millmax. Can be cut in half.
 
 You can also cut your own needle pins from diode legs or 0.5-0.6mm brass wire.
 
