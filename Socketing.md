@@ -33,6 +33,8 @@ There are also Japanese spring pin headers. Shipping a small packet from [zenmar
 
 Specifications: https://www.mac8sdk.co.jp/uploads/entry_meta/file_value/1117/mac8_2018a_jp-xb2.pdf
 
+They are called "Con-through" also known as "Spring pin header" by maceight, it is Japan company.
+
 They DO NOT NEED SOLDERING, do not solder them, they're too expensive for that, they're press-fit only.
 
 * https://yushakobo.jp/shop/a01mc-00 (yushakobo store, usually in stock)
