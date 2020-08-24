@@ -2,7 +2,7 @@
 
 ![](https://ae01.alicdn.com/kf/HTB1StOUJwHqK1RjSZJnq6zNLpXaO.jpg)
 
-* https://www.aliexpress.com/item/32980406694.html (4.5mm sockets I'm currently using for the latest revisions)
+* https://www.aliexpress.com/item/32980406694.html (4.5mm tall sockets I'm currently using for the latest revisions)
 
 
 ## Needle pins
