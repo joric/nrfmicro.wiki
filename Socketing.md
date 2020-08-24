@@ -21,7 +21,7 @@ You can also cut your own needle pins from the 0.5 - 0.6mm wire.
 
 ![](https://ae01.alicdn.com/kf/HTB1_JLevbZnBKNjSZFhq6A.oXXa4/10PCS-2-54mm-1X40P-Female-Header-Single-Row-Straight-0-1-Pitch-40-Pin-3-5mm.jpg)
 
-They are usually called PBS/PBD, and work with PLS/PLD pins. (S/D suffix is Single/Double row, wire aglets are BLS/BLD.)
+They are usually called PBS, and work with PLS pins. (There are also PBD/PLD double row headers, and BLS/BLD aglets for the wire.)
 
 * https://www.aliexpress.com/item/32888288845.html (3.5mm sockets for regular PLS square pins, used them for ProMicros)
 
