@@ -9,7 +9,7 @@
 
 ![](https://i.imgur.com/I1IknvY.jpg)
 
-* https://www.aliexpress.com/item/4000062206610.html still cheaper than millmax, good pins
+* https://www.aliexpress.com/item/4000062206610.html still cheaper than millmax, good pins. Can be cut in half.
 
 You can also cut your own needle pins from the 0.5 - 0.6mm wire.
 
