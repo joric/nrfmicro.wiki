@@ -20,7 +20,7 @@ There are also those 5-pin headers (most other headers have thick machined profi
 
 ## Dupont (PBS) headers
 
-They are usually called PBS and work with square PLS pins. Similar to PBD/PLD (double row) and BLS/BLD (crimp) connectors.
+They are usually called PBS and work with square PLS pins. PBD/PLD (double row) and BLS/BLD (crimp) connectors compatible.
 
 * https://www.aliexpress.com/item/32888288845.html (3.5mm sockets for regular PLS square pins, used them for ProMicros)
 
