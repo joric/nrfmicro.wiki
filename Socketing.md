@@ -28,7 +28,7 @@ They are usually called PBS and work with square PLS pins. PBD/PLD (double row) 
 
 ## Japanese spring pin headers
 
-They are called "Con-through" also known as "Spring pin header" by Mac8, it is a Japan company, they sell in Japan.
+They are called "Con-through" also known as "Spring pin header", made by Mac8, a Japan company, they sell mostly in Japan.
 
 * https://yushakobo.jp/shop/a01mc-00 (yushakobo store, usually in stock)
 * https://talpkeyboard.stores.jp/items/5e056626d790db16e2889233 (no taxes here so they turn cheaper, recommended!)
