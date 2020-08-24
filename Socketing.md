@@ -35,11 +35,11 @@ Specifications: https://www.mac8sdk.co.jp/uploads/entry_meta/file_value/1117/mac
 
 They are called "Con-through" also known as "Spring pin header" by maceight, it is Japan company.
 
-They DO NOT NEED SOLDERING, do not solder them, they're too expensive for that, they're press-fit only.
-
 * https://yushakobo.jp/shop/a01mc-00 (yushakobo store, usually in stock)
 * https://talpkeyboard.stores.jp/items/5e056626d790db16e2889233 (no taxes here so they turn cheaper, recommended!)
 * https://keycapsss.com/keyboard-parts/parts/91/spring-loaded-pin-headers-12-pin-2pcs-conthrough (from Germany)
+
+They DO NOT NEED SOLDERING, do not solder them, they're too expensive for that, they're press-fit only.
 
 ## Rivets
 
