@@ -22,7 +22,7 @@ You can also cut your own needle pins from the 0.5 - 0.6mm wire.
 ![](https://ae01.alicdn.com/kf/HTB1_JLevbZnBKNjSZFhq6A.oXXa4/10PCS-2-54mm-1X40P-Female-Header-Single-Row-Straight-0-1-Pitch-40-Pin-3-5mm.jpg)
 
 Counterparts for regular PLS (1-row) and PLD (2-row) pin assembly, PCB-mount headers are called PBS (1-row) and PBD (2-row).
-There are also BLS (1-row) and BLD (2-row) headers that you crimp to the wires. P/L is a series code, L - "in-line", S/D means single/double respectively.
+There are also BLS (1-row) and BLD (2-row) headers that you crimp to the wires. P/B is a series code, L means "in-line", S/D means single/double respectively.
 
 * https://www.aliexpress.com/item/32888288845.html (3.5mm sockets for regular PLS square pins, used them for ProMicros)
 
