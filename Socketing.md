@@ -8,11 +8,10 @@
 ## Needle pins
 
 You can cut your own needle pins from diode legs or 0.5-0.6 mm brass wire (0.6mm pins hold a little bit better).
+Careful about buying the "Gold Color" wires (e.g. [these](https://www.aliexpress.com/item/32757090678.hktml)), they're non-conductive so you'd have to scrape the lacquer off.
 
 * https://www.aliexpress.com/item/32826904328.html good 0.5mm H62 brass wire (most "gold" ones are lacquered)
 * https://www.aliexpress.com/item/32976271890.html 0.5mm phosphor bronze wire, best one but super-expensive
-
-Careful about buying the "Gold Color" wires (e.g. [these](https://www.aliexpress.com/item/32757090678.html)), they're non-conductive so you'd have to scrape the lacquer off.
 
 There are also RGBW 5-pin headers (most 40-pin headers have thick barell-like profile machined pins so they don't fit):
 
