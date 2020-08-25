@@ -2,7 +2,7 @@ I'm using 301230 (3.0x12x30mm) Li-Po batteries, they sit flush and fit snugly be
 
 * https://www.aliexpress.com/item/32831998939.html 301230, 80(110?) mAh, $8.81 for 10 pcs
 
-Use RAW and GND or B+ and B- pins for the battery (those pairs of pins are internally connected). Avoid reverse polarity (charger ICs usually fry first)!
+Use RAW and GND or B+ and B- pins for the battery (those pairs of pins are internally connected so they are essentially the same). Avoid reverse polarity (charger ICs usually fry first)!
 
 Note that a couple of badly designed keyboards have RAW and VCC pins connected together (namely [Helix](https://github.com/MakotoKurauchi/helix) and [Gherkin](http://www.40percent.club/2016/11/gherkin.html)). You can skip connecting one of the pins to the keyboard as a workaround.
 
