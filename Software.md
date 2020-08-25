@@ -213,7 +213,7 @@ nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_NOPULL); // non-chargeable batteries (
 nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_PULLDONW); // LIR2032 batteries (low-current mode, 10K+13K ~= 43 mA)
 ```
 
-Don't disable the charger if the battery is full, charger IC has a built in control for that. Status pin (STAT) is not available in nRFMicro 1.3 revisions (there's no red LED also) but you can check the battery status from the battery voltage gauge (~4.2V means the battery is charged).
+Don't disable the charger if the battery is full, charger IC has a built in control for that. Status pin (STAT) is not available in nRFMicro 1.3 revisions (there's no red LED also) but you can check the battery voltage from the battery pin.
 
 ## Alternative firmware
 
