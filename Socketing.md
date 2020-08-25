@@ -46,6 +46,29 @@ They DO NOT NEED SOLDERING, do not solder them, they're too expensive for that, 
 
 ![](https://yushakobo.jp/wp-content/uploads/2018/06/A01MC-0-600x600.jpg)
 
+## Millmax
+
+Pretty expensive sockets for switches. Cost about the same as switches, usually even more.
+
+* https://keycapsss.com/keyboard-parts/parts/73/mill-max-0305-holtite-for-switches-hotswap-sockets
+
+There are 7305 and 0305 ones, 2.67mm and 3.94 mm tall respectively, outer diameter 1.55mm (fits 1.50mm holes).
+
+* https://www.mill-max.com/products/receptacle/0305 
+* https://www.mill-max.com/products/receptacle/7305
+
+![](https://i.imgur.com/Kag4DBE.jpg)
+
+## Holtities
+
+Generally all Chinese sockets are called holtities (sometimes Millmax are called holtities too). Part number 8134-HC-8P3.
+
+* https://keycapsss.com/keyboard-parts/parts/83/holtite-hotswap-sockets-for-pcb/switches-8134-hc?c=11
+
+They look like this:
+
+![](https://keycapsss.com/media/image/d0/5f/8f/holtite-hotswap-sockets-pcb-led-gold-lead-8134-hc-5p3-keyboard.jpg)
+
 ## Rivets
 
 You can also use dirt-cheap rivets ($3 for 1000 pcs) instead of millmax/holtities for switches and controlles, see this post:
