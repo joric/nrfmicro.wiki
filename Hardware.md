@@ -64,10 +64,6 @@ Note that with 1.3 you absolutely HAVE to init POWER_PIN (EXT_VCC pin) explicitl
 
 ### Batteries
 
-Use RAW and GND or B+ and B- pins for the battery (those pairs of pins are internally connected).
-
-Note that a couple of boards short RAW and VCC so be careful (namely [Helix](https://github.com/MakotoKurauchi/helix) and [Gherkin](http://www.40percent.club/2016/11/gherkin.html).
-
 See [[Batteries]] article about the batteries, charger modes and the battery life.
 
 ### Testing
