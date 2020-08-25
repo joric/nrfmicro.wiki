@@ -26,8 +26,8 @@ If you want 2500 mAh battery, mind that charging it at 100 mA would take 25 hour
 
 Software control (with the PROG resistor wired to the GPIO pin) adds more options with 13K internal pull-down:
 
-* 10K resistor: 100 mAh default battery, 1000/(10+13) ~= 43 mA option (for 40 mAh LIR2032 batteries)
-* 2K resistor: 500 mAh default battery, 1000/(2+13) ~= 67 mA option (for 85-110mA batteries)
+* 10K resistor with 13K pull-down option: 1000/(10+13) ~= 43 mA (for 40 mAh LIR2032 batteries), 100 mAh default
+* 2K resistor with 13K pull-down option: 1000/(2+13) ~= 67 mA (for 85-110mA batteries), 500 mAh default
 
 You also could use non-chargeable batteries (setting PROG pin to float is the official way of disabling the charger). Newer nRFMicro revisions can disable the charger in software, older versions need desoldering the PROG resistor.
 
