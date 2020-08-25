@@ -21,7 +21,7 @@ There are also RGBW 5-pin headers (most 40-pin headers have thick barell-like pr
 
 ## Dupont (PBS) headers
 
-They are usually called PBS and work with square PLS pins. PBD/PLD (double row) and BLS/BLD (crimp) connectors compatible.
+Those sockets work with square PLS pins. PBD/PLD (double row) and BLS/BLD (crimp) connectors compatible.
 
 * https://www.aliexpress.com/item/32888288845.html (3.5mm sockets for regular PLS square pins, used them for ProMicros)
 
