@@ -48,7 +48,7 @@ They DO NOT NEED SOLDERING, do not solder them, they're too expensive for that, 
 
 ## Millmax
 
-Pretty expensive sockets for switches. Cost about the same as switches, usually even more.
+Pretty expensive sockets for switches. Cost about the same as switches, usually even more (you need two per switch).
 
 * https://keycapsss.com/keyboard-parts/parts/73/mill-max-0305-holtite-for-switches-hotswap-sockets ($0.20 a pcs)
 
