@@ -12,7 +12,7 @@ You can cut your own needle pins from diode legs or 0.5-0.6mm brass wire.
 * https://www.aliexpress.com/item/32826904328.html good 0.5-0.6 mm H62 wire (most "gold" ones are lacquered)
 * https://www.aliexpress.com/item/32976271890.html 0.5mm phosphor bronze wire, best one but super-expensive
 
-There are also those RGBW 5-pin headers (most other headers have thick barell-like machined profile so they don't fit):
+There are also RGBW 5-pin headers (most 40-pin headers have thick barell-like machined profile so they don't fit):
 
 * https://www.aliexpress.com/item/4000062206610.html 5-pin headers, cheaper than millmax. Wire can be cut in half.
 * https://www.aliexpress.com/item/32858430771.html (cheaper ones, 4-pin cost $3.79 for 100 pcs, untested)
