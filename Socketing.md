@@ -7,7 +7,7 @@
 
 ## Needle pins
 
-You can cut your own needle pins from diode legs or 0.5-0.6 mm brass wire (0.6mm can be better, actually).
+You can cut your own needle pins from diode legs or 0.5-0.6 mm brass wire (0.6mm pins are supported too).
 
 * https://www.aliexpress.com/item/32826904328.html good 0.5mm H62 wire (most "gold" ones are lacquered)
 * https://www.aliexpress.com/item/32976271890.html 0.5mm phosphor bronze wire, best one but super-expensive
