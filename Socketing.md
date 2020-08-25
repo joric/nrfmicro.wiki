@@ -15,7 +15,7 @@ You can cut your own needle pins from diode legs or 0.5-0.6mm brass wire.
 There are also those 5-pin headers (most other headers have thick barell-like machined profile so they don't fit):
 
 * https://www.aliexpress.com/item/4000062206610.html 5-pin headers, cheaper than millmax. Wire can be cut in half.
-* https://www.aliexpress.com/item/32858430771.html (100 pcs for $4.74, NOT CHECKED)
+* https://www.aliexpress.com/item/32858430771.html (100 pcs for $3.79, NOT CHECKED)
 
 ![](https://i.imgur.com/I1IknvY.jpg)
 
