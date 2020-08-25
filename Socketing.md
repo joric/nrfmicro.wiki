@@ -65,7 +65,7 @@ Generally all Chinese sockets are called holtities (sometimes Millmax are called
 
 * https://keycapsss.com/keyboard-parts/parts/83/holtite-hotswap-sockets-for-pcb/switches-8134-hc?c=11
 
-They look like this:
+They are press-fit mounted to the same 1.5mm holes. Look like this:
 
 ![](https://geekhack.org/index.php?action=dlattach;topic=87127.0;attach=158141;image)
 
