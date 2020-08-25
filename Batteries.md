@@ -29,7 +29,7 @@ Software control (with the PROG resistor wired to the GPIO pin) adds more option
 * 10K resistor (100 mAh default) with 13K pull-down option: 1000/(10+13) ~= 43 mA (for LIR2032 coin cell batteries)
 * 2K resistor (500 mAh default) with 13K pull-down option: 1000/(2+13) ~= 67 mA (for small Li-Po batteries)
 
-You also could use non-chargeable batteries (setting PROG pin to float is the official way of disabling the charger). Newer nRFMicro revisions can disable the charger in software, older versions need desoldering the PROG resistor.
+You also could use non-chargeable batteries (setting PROG pin to float is the official way of disabling the charger). Thus, newer nRFMicro revisions can disable the charger in software, older versions need desoldering the PROG resistor.
 
 ```cpp
 nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_NOPULL); // charger disabled (PROG pin set to float)
