@@ -40,7 +40,7 @@ They are 2.5mm tall and support 0.85 mm holes max, won't hold in blue Pro Micros
 
 Specifications: https://www.mac8sdk.co.jp/uploads/entry_meta/file_value/1117/mac8_2018a_jp-xb2.pdf
 
-They DO NOT NEED SOLDERING, do not solder them, they're too expensive for that, they're press-fit only.
+They DO NOT NEED SOLDERING, do not solder them, they're too expensive for that, use them for press-fit only.
 
 ![](https://yushakobo.jp/wp-content/uploads/2018/06/A01MC-0-600x600.jpg)
 
