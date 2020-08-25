@@ -67,7 +67,7 @@ Generally all Chinese sockets are called holtities (sometimes Millmax are called
 
 They look like this:
 
-![](https://keycapsss.com/media/image/d0/5f/8f/holtite-hotswap-sockets-pcb-led-gold-lead-8134-hc-5p3-keyboard.jpg)
+![](https://geekhack.org/index.php?action=dlattach;topic=87127.0;attach=158141;image)
 
 ## Rivets
 
