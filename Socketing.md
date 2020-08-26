@@ -61,8 +61,8 @@ Pretty expensive sockets for switches. Cost about the same as switches, usually 
 
 There are 7305 and 0305 ones, 2.67mm and 3.94 mm tall respectively, outer diameter 1.55mm (fits 1.50mm holes).
 
-* https://www.mill-max.com/products/receptacle/0305 
-* https://www.mill-max.com/products/receptacle/7305
+* https://www.mill-max.com/products/receptacle/0305 (0305-2-15-80-47-80-10-0)
+* https://www.mill-max.com/products/receptacle/7305 (7305-0-15-15-47-27-10-0)
 
 ![](https://i.imgur.com/Kag4DBE.jpg)
 
