@@ -17,6 +17,7 @@ This article is about nRFMicro socketing. Read the [[Batteries]] article about s
 There are mill max pins that are very expensive (about $5 for 50 pins, shipping is not included)
 
 * https://www.digikey.com/product-detail/en/3320-0-00-15-00-00-03-0/ED1134-ND/4147392
+* https://splitkb.com/products/mill-max-low-profile-sockets
 
 ![](https://cdn.shopify.com/s/files/1/0227/9171/6941/products/With_Socket_Strip-00295_1000x1000.jpg)
 
