@@ -1,5 +1,10 @@
 This article is about nRFMicro socketing. Read the [[Batteries]] article about specific batteries.
 
+## References
+
+* http://www.40percent.club/2018/03/sockets.html (article about sockets)
+* http://www.40percent.club/p/socketing-pro-micro.html (article about socketing a Pro Micro)
+
 ## Needle pin headers
 
 * https://www.aliexpress.com/item/32980406694.html (4.5mm tall sockets I'm currently using for the latest revisions)
@@ -104,7 +109,3 @@ Despite the conical shape they work pretty unreliably, need switch plate and sli
 
 ![](https://i.imgur.com/IQd2p52.jpg)
 
-## References
-
-* http://www.40percent.club/2018/03/sockets.html (article about sockets)
-* http://www.40percent.club/p/socketing-pro-micro.html (article about socketing a Pro Micro)
