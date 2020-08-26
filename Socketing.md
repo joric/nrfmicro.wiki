@@ -55,7 +55,7 @@ Specifications: https://www.mac8sdk.co.jp/uploads/entry_meta/file_value/1117/mac
 
 They DO NOT NEED SOLDERING, do not solder them, they're too expensive for that, use them as press-fit headers only.
 
-![](https://yushakobo.jp/wp-content/uploads/2018/06/A01MC-0-600x600.jpg)
+![](https://keycapsss.com/media/image/59/6e/46/spring-loaded-pin-headers-12-pin-conthrough-1.jpg)
 
 ## Millmax
 
