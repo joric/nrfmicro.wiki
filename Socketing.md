@@ -15,6 +15,9 @@ Careful about buying the "Gold Color" wires (e.g. [these](https://www.aliexpress
 
 Most 40-pin headers have thick barrel-like profile machined pins (the thinnest part of the barrel is 1.5mm) so they don't fit:
 
+* https://www.aliexpress.com/item/32740192299.html (don't buy these
+* https://www.aliexpress.com/item/32803164240.html (don't buy these also)
+
 ![](https://i.imgur.com/5inXYDu.png)
 
 There are also RGBW 5-pin headers that work fine and they're relatively cheap:
