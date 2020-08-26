@@ -13,7 +13,11 @@ Careful about buying the "Gold Color" wires (e.g. [these](https://www.aliexpress
 * https://www.aliexpress.com/item/32826904328.html good 0.5mm H62 brass wire (most "gold" ones are lacquered)
 * https://www.aliexpress.com/item/32976271890.html 0.5mm phosphor bronze wire, best one but super-expensive
 
-There are also RGBW 5-pin headers (most 40-pin headers have thick barell-like profile machined pins so they don't fit):
+Most 40-pin headers have thick barrel-like profile machined pins so they don't fit:
+
+![](https://i.imgur.com/5inXYDu.png)
+
+There are also RGBW 5-pin headers that work fine and they're relatively cheap:
 
 * https://www.aliexpress.com/item/4000062206610.html 5-pin headers, cheaper than millmax. Wire can be cut in half.
 * https://www.aliexpress.com/item/32858430771.html (cheaper ones, 4-pin cost $3.79 for 100 pcs, untested)
