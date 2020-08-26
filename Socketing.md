@@ -65,6 +65,10 @@ There are 7305 and 0305 ones, 2.67mm and 3.94 mm tall respectively, outer diamet
 * https://www.mill-max.com/products/receptacle/7305 (7305-0-15-15-47-27-10-0)
 * https://www.mouser.com/datasheet/2/273/179-259776.pdf (datasheet)
 
+0305 | 7305
+---|---
+![](https://www.mill-max.com/sites/default/files/external/products/fullsize/2020-03/0305-x.svg)|https://www.mill-max.com/sites/default/files/external/products/fullsize/2020-03/7305.svg
+
 ![](https://i.imgur.com/Kag4DBE.jpg)
 
 ## Holtities
