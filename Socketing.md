@@ -7,6 +7,10 @@
 
 ## Needle pins
 
+There are mill max pins that are super expensive (about $5 for 50 pins plus shipping)
+
+* https://www.digikey.com/product-detail/en/3320-0-00-15-00-00-03-0/ED1134-ND/4147392
+
 You can cut your own needle pins from diode legs or 0.5-0.6 mm brass wire (0.6mm pins hold a little bit better).
 Careful about buying the "Gold Color" wires (e.g. [these](https://www.aliexpress.com/item/32757090678.hktml)), they're non-conductive so you'd have to scrape the lacquer off.
 
