@@ -13,7 +13,7 @@ Careful about buying the "Gold Color" wires (e.g. [these](https://www.aliexpress
 * https://www.aliexpress.com/item/32826904328.html good 0.5mm H62 brass wire (most "gold" ones are lacquered)
 * https://www.aliexpress.com/item/32976271890.html 0.5mm phosphor bronze wire, best one but super-expensive
 
-Most 40-pin headers have thick barrel-like profile machined pins so they don't fit:
+Most 40-pin headers have thick barrel-like profile machined pins (the thinnest part of the barrel is 1.5mm) so they don't fit:
 
 ![](https://i.imgur.com/5inXYDu.png)
 
