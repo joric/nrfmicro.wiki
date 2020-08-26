@@ -18,11 +18,15 @@ There are mill max pins that are very expensive (about $5 for 50 pins, shipping 
 
 * https://www.digikey.com/product-detail/en/3320-0-00-15-00-00-03-0/ED1134-ND/4147392
 
+![](https://cdn.shopify.com/s/files/1/0227/9171/6941/products/With_Socket_Strip-00295_1000x1000.jpg)
+
 You can cut your own needle pins from diode legs or 0.5-0.6 mm brass wire (0.6mm pins hold a little bit better).
 Careful about buying the "Gold Color" wires (e.g. [these](https://www.aliexpress.com/item/32757090678.hktml)), they're non-conductive so you'd have to scrape the lacquer off.
 
 * https://www.aliexpress.com/item/32826904328.html good 0.5mm H62 brass wire (most "gold" ones are lacquered)
 * https://www.aliexpress.com/item/32976271890.html 0.5mm phosphor bronze wire, best one but super-expensive
+
+![](https://ae01.alicdn.com/kf/HTB1c7AXa6LuK1Rjy0Fhq6xpdFXax/phosphor-bronze-spring-wire-copper-conductive-0-1mm-0-2mm-0-5mm-0-8mm-1-0mm.jpg)
 
 Most 40-pin headers have thick barrel-like profile machined pins (the thinnest part of the barrel is 1.5mm) so they don't fit:
 
