@@ -23,8 +23,8 @@ There are mill max pins that are very expensive (about $5 for 50 pins, shipping 
 You can cut your own needle pins from diode legs or 0.5-0.6 mm brass wire (0.6mm pins hold a little bit better).
 Careful about buying the "Gold Color" wires (e.g. [these](https://www.aliexpress.com/item/32757090678.hktml)), they're non-conductive so you'd have to scrape the lacquer off.
 
-* https://www.aliexpress.com/item/32826904328.html very good 0.5mm industrial H62 brass wire, $1 per meter
-* https://www.aliexpress.com/item/32976271890.html 0.5mm phosphor bronze, the hardest one but expensive ($7 per meter)
+* https://www.aliexpress.com/item/32826904328.html 0.5mm industrial H62 brass wire, good quality, $1 per meter
+* https://www.aliexpress.com/item/32976271890.html 0.5mm phosphor bronze, harder than brass but expensive ($15 for 2M)
 
 ![](https://ae01.alicdn.com/kf/HTB1c7AXa6LuK1Rjy0Fhq6xpdFXax/phosphor-bronze-spring-wire-copper-conductive-0-1mm-0-2mm-0-5mm-0-8mm-1-0mm.jpg)
 
