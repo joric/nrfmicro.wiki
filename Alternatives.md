@@ -110,7 +110,7 @@ Also check out recent videos:
 
 * https://www.youtube.com/channel/UCFpGp4hHe03nvF9c8_gF_jA
 
-There are also old Bluemicros that do NOT support wired connection (uses nRF52832-based E73-2G4M04S1B module, so no hardware USB on the board but has Li-Po charger on board (USB is used only for charging). Runs its own firmware but it's possible to run full QMK (nrf52 branch) on it, see [jian_bm](https://github.com/joric/qmk_firmware/wiki/jian_bm). The board is much longer than a regular Pro Micro so it's not really suited for the small keyboards such as Corne and Jian (Iris is fine). No indicator LEDs.
+There are also old Bluemicros that do NOT support wired connection (uses nRF52832-based E73-2G4M04S1B module, so no hardware USB on the board), but have Li-Po charger on board (USB is used only for charging). Runs its own firmware but it's possible to run full QMK (nrf52 branch) on it, see [jian_bm](https://github.com/joric/qmk_firmware/wiki/jian_bm). The board is much longer than a regular Pro Micro so it's not really suited for the small keyboards such as Corne and Jian (Iris is fine). No indicator LEDs.
 
 * https://github.com/jpconstantineau/NRF52-Board (hardware)
 * https://github.com/jpconstantineau/BlueMicro_BLE (firmware)
