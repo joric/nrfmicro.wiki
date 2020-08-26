@@ -69,7 +69,7 @@ They DO NOT NEED SOLDERING, do not solder them, they're too expensive for that, 
 
 ## Peel-A-Way
 
-Super-low-profile sockets for 0.5mm pins, outer diameter is about 1mm (won't fit Corne PCBs that use 0.85mm).
+Super-low-profile sockets for 0.5mm pins, outer diameter is about 1mm (Corne PCBs use 0.85mm, so they won't fit).
 
 * https://keeb.io/products/peel-a-way-sockets-for-pro-micros ($2.49 a strip of 82 pins)
 
