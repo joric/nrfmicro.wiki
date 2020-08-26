@@ -69,6 +69,10 @@ They DO NOT NEED SOLDERING, do not solder them, they're too expensive for that, 
 
 ## Millmax
 
+CAUTION! Millmax/Holtite/Rivets only work for holes >=1.5mm, corne uses 0.85mm for Pro Micro. Try Peel-A-Way sockets:
+
+* https://www.40percent.club/2018/10/peel-way-sockets-at-keebio.html
+
 Pretty expensive sockets mostly used for switches. Sometimes cost even more than switches (you need two per switch).
 
 * https://keycapsss.com/keyboard-parts/parts/73/mill-max-0305-holtite-for-switches-hotswap-sockets ($0.20 a pcs)
