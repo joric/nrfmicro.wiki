@@ -24,7 +24,7 @@ You can cut your own needle pins from diode legs or 0.5-0.6 mm brass wire (0.6mm
 Careful about buying the "Gold Color" wires (e.g. [these](https://www.aliexpress.com/item/32757090678.hktml)), they're non-conductive so you'd have to scrape the lacquer off.
 
 * https://www.aliexpress.com/item/32826904328.html good 0.5mm H62 brass wire (most "gold" ones are lacquered)
-* https://www.aliexpress.com/item/32976271890.html 0.5mm phosphor bronze, the hardest but super-expensive
+* https://www.aliexpress.com/item/32976271890.html 0.5mm phosphor bronze, the hardest one but super-expensive
 
 ![](https://ae01.alicdn.com/kf/HTB1c7AXa6LuK1Rjy0Fhq6xpdFXax/phosphor-bronze-spring-wire-copper-conductive-0-1mm-0-2mm-0-5mm-0-8mm-1-0mm.jpg)
 
