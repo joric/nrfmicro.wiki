@@ -26,8 +26,6 @@ Careful about buying the "Gold Color" wires (e.g. [these](https://www.aliexpress
 * https://www.aliexpress.com/item/32826904328.html 0.5mm industrial H62 brass wire, good quality, $1 per meter
 * https://www.aliexpress.com/item/32976271890.html 0.5mm phosphor bronze, harder than brass but expensive ($15 for 2M)
 
-![](https://ae01.alicdn.com/kf/HTB1c7AXa6LuK1Rjy0Fhq6xpdFXax/phosphor-bronze-spring-wire-copper-conductive-0-1mm-0-2mm-0-5mm-0-8mm-1-0mm.jpg)
-
 Most 40-pin headers have thick barrel-like profile machined pins (the thinnest part of the barrel is 1.5mm) so they don't fit:
 
 * https://www.aliexpress.com/item/32740192299.html (don't buy these
