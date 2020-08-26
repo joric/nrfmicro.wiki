@@ -71,10 +71,11 @@ There are 7305 and 0305 ones, 2.67mm and 3.94 mm tall respectively, outer diamet
 Generally all Chinese sockets are called holtities (sometimes Millmax are called holtities too). Part number 8134-HC-8P3.
 
 * https://keycapsss.com/keyboard-parts/parts/83/holtite-hotswap-sockets-for-pcb/switches-8134-hc ($0.26 a pcs)
+* https://www.digikey.com/product-detail/en/te-connectivity-amp-connectors/8134-HC-8P3/A114359-ND/1151726
 
 They are press-fit mounted to the 1.5mm holes on the keyboard PCB. Look like this:
 
-![](https://cdn.shopify.com/s/files/1/1799/1839/products/mehkee-holtite-sockets-LED-gold-1_1024x1024.jpg)
+![](https://media.digikey.com/photos/TE%20Connectivity/8134-HC-8P3.JPG)
 
 ## Rivets
 
