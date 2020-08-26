@@ -73,7 +73,7 @@ Generally all Chinese sockets are called holtities (sometimes Millmax are called
 * https://keycapsss.com/keyboard-parts/parts/83/holtite-hotswap-sockets-for-pcb/switches-8134-hc ($0.26 a pcs)
 * https://www.digikey.com/product-detail/en/te-connectivity-amp-connectors/8134-HC-8P3/A114359-ND/1151726
 
-They are press-fit mounted to the 1.5mm holes on the keyboard PCB. Look like this:
+They are press-fit mounted to the 1.5mm holes on the keyboard PCB. Outer diameter 1.50 mm. Height 3.45 mm. Look like this:
 
 ![](https://media.digikey.com/photos/TE%20Connectivity/8134-HC-8P3.JPG)
 
