@@ -7,7 +7,7 @@
 
 ## Needle pins
 
-There are mill max pins that are super expensive (about $5 for 50 pins, shipping is not included)
+There are mill max pins that are very expensive (about $5 for 50 pins, shipping is not included)
 
 * https://www.digikey.com/product-detail/en/3320-0-00-15-00-00-03-0/ED1134-ND/4147392
 
