@@ -99,7 +99,7 @@ They are press-fit mounted to the 1.5mm holes on the keyboard PCB. Outer diamete
 
 ## Rivets
 
-You can also use dirt-cheap rivets ($3 for 1000 pcs) instead of millmax/holtities for switches and controlles, see this post:
+You can also use dirt-cheap rivets ($3 for 1000 pcs) instead of millmax/holtities for switches and boards, see this post:
 
 * https://www.reddit.com/r/MechanicalKeyboards/comments/ib3a2a/rivets_are_the_new_holtites_hotswap_for_128th_the/
 
