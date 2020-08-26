@@ -75,6 +75,7 @@ There are 7305 and 0305 ones, 2.67mm and 3.94 mm tall respectively, outer diamet
 
 Generally all Chinese sockets are called holtities (sometimes Millmax are called holtites too). Part number 8134-HC-8P3.
 
+* https://deskthority.net/wiki/Holtite
 * https://keycapsss.com/keyboard-parts/parts/83/holtite-hotswap-sockets-for-pcb/switches-8134-hc ($0.26 a pcs)
 * https://www.digikey.com/product-detail/en/te-connectivity-amp-connectors/8134-HC-8P3/A114359-ND/1151726
 
