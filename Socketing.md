@@ -1,4 +1,4 @@
-This article is about nRFMicro socketing. Read the [[Battery]] article about specific batteries.
+This article is about nRFMicro socketing. Read the [[Batteries]] article about specific batteries.
 
 ## Needle pin headers
 
