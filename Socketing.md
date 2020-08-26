@@ -67,11 +67,17 @@ They DO NOT NEED SOLDERING, do not solder them, they're too expensive for that, 
 
 ![](https://keycapsss.com/media/image/59/6e/46/spring-loaded-pin-headers-12-pin-conthrough-1.jpg)
 
+## Peel-A-Way
+
+Super-low-profile sockets for 0.5mm pins, outer diameter is about 1mm (won't fit Corne PCBs that use 0.85mm).
+
+* https://keeb.io/products/peel-a-way-sockets-for-pro-micros ($2.49 a strip of 82 pins)
+
+![](https://cdn.shopify.com/s/files/1/1851/5125/products/image_7c7481c9-fce2-4f3f-9fc9-67f311ccc2cd_530x@2x.jpg)
+
 ## Millmax
 
-CAUTION! Millmax/Holtite/Rivets only work for holes >=1.5mm, corne uses 0.85mm for Pro Micro. Try Peel-A-Way sockets:
-
-* https://www.40percent.club/2018/10/peel-way-sockets-at-keebio.html
+CAUTION! Millmax/Holtite/Rivets only work for holes >=1.5mm, Corne uses just 0.85mm for Pro Micro.
 
 Millmax are expensive sockets mostly used for switches. Sometimes cost more than switches (you need two per switch).
 
