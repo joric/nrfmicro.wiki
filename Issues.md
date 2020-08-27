@@ -19,7 +19,7 @@ There's one of three possible states of PROG_PIN: 0 (GND) enables the charger, i
 
 ### Matrix capacitance issue
 
-Got weird parasitic capacitance issue. If I hold a key with tweezers and touch diode pads with bare fingers it presses random keys. Some neighbor keys are pressed simultaneously (e.g. RGB_MOD presses DELBNDS key). I have no idea why it happens. Maybe it's the lack of capacitors on the 1.3 comes into play. All soldered 1.3 modules are affected (PCBWay batch).
+If you hold a key with tweezers and touch diode pads with bare fingers it presses random keys. Some neighbor keys are pressed simultaneously (e.g. RGB_MOD presses DELBNDS key). I have no idea why it happens. Maybe it's the lack of capacitors on the 1.3 comes into play. All soldered 1.3 modules are affected (PCBWay batch).
 
 * **ONLY bare thingers and tweezers are affected (discovered 2020-08-11)**
 * Note the very same keyboard works perfectly fine with regular Pro Micro (Jorne 2.1)
