@@ -13,6 +13,10 @@ I like how 1.3 turned out. really clean and short traces, 0.2 tolerance everywhe
 
 Note power mosfet gate is floating if POWER_PIN is unintialized. It needs to be set to 0/1 - enable/disable EXT_VCC or you get random voltage (e.g 1.7V) on EXT_VCC that rapidly discharges to zero.
 
+### Charger control issue
+
+There's one of three possible states of PROG_PIN: 0 (GND) enables the charger, input with no pull (high-z) disables the charger, input with pull-down sets low current mode (adds internal 13K resistor to the 10K resistor on board). Make sure PROG_PIN is set to 0 by default. Never set PROG_PIN to 1 or pull-up that might damage the charger.
+
 ### Matrix capacitance issue
 
 Got weird parasitic capacitance issue. If I hold a key with tweezers and touch diode pads with bare fingers it presses random keys. Some neighbor keys are pressed simultaneously (e.g. RGB_MOD presses DELBNDS key). I have no idea why it happens. Maybe it's the lack of capacitors on the 1.3 comes into play. All soldered 1.3 modules are affected (PCBWay batch).
