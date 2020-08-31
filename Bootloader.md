@@ -2,7 +2,7 @@ New E73 modules come clean without any bootloader and also write-protection lock
 
 * [pca10056_bootloader-0.2.10_s140_6.1.1.hex](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.2.11/pca10056_bootloader-0.2.11_s140_6.1.1.hex) for nRFMicro 0.01+ (all nRF52840-based boards)
 
-You have to buy or make an SWD programmer to flash the bootloader. I use [Bluepill](https://www.aliexpress.com/item//32583160323.html) board with [Blackmagic](https://github.com/blacksphere/blackmagic) software but it's probably easier to get ST-LINK/V2 or J-Link (e.g. Segger clone).
+You have to buy or make an SWD programmer to flash the bootloader. I use [Bluepill](https://www.aliexpress.com/item//32583160323.html) board with [Blackmagic](https://github.com/blacksphere/blackmagic) software but it's probably easier to buy ST-LINK/V2 (needs upgrade) or J-Link (e.g. Segger clone).
 
 With this bootloader you can just press reset button twice (within 500ms interval), and copy firmware (.uf2) to the USB drive.
 
