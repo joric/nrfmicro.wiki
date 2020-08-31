@@ -4,9 +4,23 @@ BMPAPI stands for BLE-Micro-Pro API. My open source version doesn't really work 
 
 You can actually redefine pins for you custom hardware with the standard BMP bootloader if you use nrf_gpio_pin_read() instead of read_pin() in the QMK (see matrix_basic.c file). You can start from my "[Older version](#older-version)" setup below (dev/ble_micro_pro QMK branch with nRF52 SDK dependencies). It breaks licensing, but you get useful BMP features, such as JSON config files.
 
+## Disclaimer
+
+There's a QMK [dev/ble_micro_pro branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro) (based on the abandoned [nrf52 branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52))
+that can import JSON keyboard layouts from the USB drive. It needs a binary blob
+that exposes a set of nRF52-based API (BMPAPI) functions at address 0xFDE00 (see [apidef.h](https://github.com/sekigon-gonnoc/qmk_firmware/blob/4d087223b43653d2557e59f4afbc356201e9d2b9/tmk_core/protocol/nrf/sdk15/apidef.h#L379-L398)),
+that looks like an attempt to weasel out of the Nordic/QMK licensing issues (are there any?),
+so the BMPAPI-based QMK branch could be eventially merged into the QMK upstream.
+Looks like [it's totally one way to do it](https://discord.com/channels/440868230475677696/473506116718952450/689251337149481071).
+
+The binary blob is distributed as UF2 and it's called "[BLE Micro Pro Bootloader](https://github.com/sekigon-gonnoc/BLE-Micro-Pro/releases)".
+Unfortunately it was closed source last time I checked and it's impossible to proxy because it only gives access to a fixed set of [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro) pins, so you'd need to rewrite it from scratch.
+If you want it opensourced, bug @_gonnok here: https://discord.gg/MqufYtS.
+
+As of May 2020 I have no idea if he is going to opensource this closed source blob. I can't even tell if he has slightest intention to do so or not. Closed source aside, there's a duplication of so much stuff so it ends up with its own matrix, encoder, etc. implementation rather than implementing the current GPIO interface, so it still [won't get merged in its current form](https://discord.com/channels/440868230475677696/473506116718952450/689250971653636111).
+
 **Contents**
 
-- [Disclaimer](#disclaimer)
 - [Repositories](#repositories)
 - [BMPAPI](#bmpapi)
   * [Status](#status)
@@ -22,20 +36,7 @@ You can actually redefine pins for you custom hardware with the standard BMP boo
   * [QMK as a library](#qmk-as-a-library)
 - [References](#references)
 
-## Disclaimer
 
-There's a QMK [dev/ble_micro_pro branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro) (based on the abandoned [nrf52 branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52))
-that can import JSON keyboard layouts from the USB drive. It needs a binary blob
-that exposes a set of nRF52-based API (BMPAPI) functions at address 0xFDE00 (see [apidef.h](https://github.com/sekigon-gonnoc/qmk_firmware/blob/4d087223b43653d2557e59f4afbc356201e9d2b9/tmk_core/protocol/nrf/sdk15/apidef.h#L379-L398)),
-that looks like an attempt to weasel out of the Nordic/QMK licensing issues (are there any?),
-so the BMPAPI-based QMK branch could be eventially merged into the QMK upstream.
-Looks like [it's totally one way to do it](https://discord.com/channels/440868230475677696/473506116718952450/689251337149481071).
-
-The binary blob is distributed as UF2 and it's called "[BLE Micro Pro Bootloader](https://github.com/sekigon-gonnoc/BLE-Micro-Pro/releases)".
-Unfortunately it was closed source last time I checked and it's impossible to proxy because it only gives access to a fixed set of [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro) pins, so you'd need to rewrite it from scratch.
-If you want it opensourced, bug @_gonnok here: https://discord.gg/MqufYtS.
-
-As of May 2020 I have no idea if he is going to opensource this closed source blob. I can't even tell if he has slightest intention to do so or not. Closed source aside, there's a duplication of so much stuff so it ends up with its own matrix, encoder, etc. implementation rather than implementing the current GPIO interface, so it still [won't get merged in its current form](https://discord.com/channels/440868230475677696/473506116718952450/689250971653636111).
 
 ## Repositories
 
