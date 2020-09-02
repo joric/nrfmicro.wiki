@@ -34,7 +34,7 @@ SW1  |C16168 |1|SMD | MSK-12C02 | SPDT Switch   |[$1.31 / 10](https://www.aliexp
 Q2   |C88051|1|SOT-23-3 | AO3406 | N-MOSFET   |[$0.95 / 50](https://www.aliexpress.com/item/33020379198.html)
 
 * Blue LED comes with Red LED (5 colors 20 pcs each, you also get other colors)
-* The 32.768 kHz external crystal is optional (QMK firmware does not use it), also see [0603 ones](https://www.aliexpress.com/item/33012635917.html)
+* The 32.768 kHz external crystal is optional (QMK firmware does not use it), also see [1610 ones](https://www.aliexpress.com/item/33012635917.html)
 * MicroUSB is an option to replace USB-C (you can solder either of those)
 
 ### Soldering
