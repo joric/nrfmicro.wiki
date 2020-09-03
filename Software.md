@@ -142,7 +142,7 @@ How the RGB sync feature works basically: master is NUS (Nordic UART Service) ce
 
 ### Power Pin
 
-Power mosfet (pin 1.09, since version 1.0) disconnects external GND to improve battery life for power hungry switchboards such as HHKB and SK6812 RGB LEDs (each LED consumes ~1mA of current when OFF). Keyboard matrix still works no matter what, because matrix connects to GND internally via MCU. Note that in 1.3 you **absolutely have to init this pin** because mosfet gate is not pulled up. Usage:
+Power mosfet (pin 1.09, since version 1.0) disconnects external GND to improve battery life for power hungry switchboards such as HHKB and SK6812 RGB LEDs (each LED consumes ~1mA of current when OFF). Keyboard matrix still works no matter what, because matrix connects to GND internally via MCU. Note that in 1.3 you **have to** init this pin because mosfet gate is not pulled up. Usage:
 
 ```cpp
 #define POWER_PIN GPIO(1,9)
@@ -172,7 +172,7 @@ nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_PULLDONW); // PROG to GND via 10K+13K,
 
 Don't disable the charger if the battery is full, charger IC has a built in control for that. Status pin (STAT) is not available in nRFMicro 1.3 revisions (there's no red LED also) but you can check the battery voltage from the battery pin.
 
-In 1.3 you **have to** init and set this pin properly.
+Note that In 1.3 you absolutely **have to** init and set the PROG_PIN properly.
 
 ### Switch Pin
 
