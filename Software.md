@@ -149,12 +149,12 @@ Power mosfet (pin 1.09, since version 1.0) disconnects external GND to improve b
 ...
 nrf_gpio_cfg_output(POWER_PIN);
 ...
-nrf_gpio_pin_set(POWER_PIN); // set power on (off with 1.2+)
+nrf_gpio_pin_set(POWER_PIN); // set power off
 ...
-nrf_gpio_pin_clear(POWER_PIN); // set power off (on with 1.2+)
+nrf_gpio_pin_clear(POWER_PIN); // set power on
 ```
 
-Since versions 1.2+ it works in reverse (mosfet turns off VCC at logical 1), MCU retains GPIO state in deep sleep so it's fine.
+Note that in 1.1 it worked in reverse (mosfet turns off VCC at logical 0), MCU retains GPIO state in deep sleep so logical 1 is fine.
 
 ### Switch Pin
 
