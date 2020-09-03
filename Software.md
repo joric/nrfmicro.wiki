@@ -154,7 +154,7 @@ nrf_gpio_pin_set(POWER_PIN); // set power off
 nrf_gpio_pin_clear(POWER_PIN); // set power on
 ```
 
-Note that 1.2+ versions use logical 1 to turn the power off (1.1 worked in reverse). MCU retains GPIO state so is fine.
+Note that all the newer versions use logical 1 to turn the power off (1.1 worked in reverse). MCU retains GPIO state so is fine.
 
 ### Switch Pin
 
