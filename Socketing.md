@@ -122,5 +122,5 @@ Despite the semi-conical shape they work pretty unreliably, need switch plate an
 
 ![](https://i.imgur.com/IQd2p52.jpg)
 
-Upd. checked out 1.3x3.5mm rivets, they are loose and shitty. I don't know what the hell I was thinking. Maybe try shorter ones.
+Upd. checked out 1.3x3.5mm rivets, they are pretty shitty. I don't know what the hell I was thinking. Maybe try shorter ones.
 
