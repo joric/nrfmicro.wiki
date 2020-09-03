@@ -122,3 +122,5 @@ Despite the semi-conical shape they work pretty unreliably, need switch plate an
 
 ![](https://i.imgur.com/IQd2p52.jpg)
 
+Upd. checked out rivets, they are very loose. I don't know what the hell I was thinking. Maybe try 1.3x2.5mm.
+
