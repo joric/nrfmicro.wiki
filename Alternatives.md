@@ -341,7 +341,9 @@ Non-wireless, Atmega32u4 based. V4 version introduces midmount connector to make
 * https://deskthority.net/wiki/Elite-C
 * https://keeb.io/products/elite-c-usb-c-pro-micro-replacement-arduino-compatible-atmega32u4
 
-![](https://www.hidtech.ca/wp-content/uploads/2019/09/elite-c.18.jpg) ![](https://www.hidtech.ca/wp-content/uploads/2019/09/elite-c.19.jpg)
+Front | Back
+--|--
+![](https://www.hidtech.ca/wp-content/uploads/2019/09/elite-c.18.jpg) | ![](https://www.hidtech.ca/wp-content/uploads/2019/09/elite-c.19.jpg)
 
 ### ShiroMicro
 
@@ -351,7 +353,6 @@ Non-wireless, Atmega32u4 based. Also known as AoMicro but in blue (Ao in Japanes
 * https://www.reddit.com/r/crkbd/comments/gsomak/ao_blue_crkbd_with_aomicros/
 
 ![](https://i.redd.it/j62m322cun151.jpg)
-
 
 ### Proton-C
 
@@ -368,7 +369,9 @@ Non-wireless, Atmega32u4-based, uses midmount USB-C connector.
 * https://geekhack.org/index.php?topic=93571.0
 * https://github.com/Dr-Derivative/Goldfish
 
-![](https://i.imgur.com/NThQN4L.png) ![](https://i.imgur.com/WIE2VP1.png)
+Front | Back
+--|--
+![](https://i.imgur.com/NThQN4L.png) | ![](https://i.imgur.com/WIE2VP1.png)
 
 ## References
 
