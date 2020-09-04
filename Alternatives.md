@@ -360,7 +360,7 @@ Non-wireless, STM32-based. Official QMK hardware (split keyboard support has bee
 
 * https://qmk.fm/proton-c/
 
-![](https://i.imgur.com/GdsN1Rd.jpg)
+![](https://i.imgur.com/Gv56HCC.jpg)
 
 ### Goldfish
 
