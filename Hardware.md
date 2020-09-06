@@ -1,5 +1,5 @@
-Current release is 1.3. Older revisions including well tested 1.1 with reversible design moved to [[Archive]].
-Schematic and gerbers are available in the [releases](https://github.com/joric/nrfmicro/releases) section.
+Older revisions including well tested reversible 1.1 moved to [[Archive]].
+Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/releases) section.
 
 ## nRFMicro 1.3
 
