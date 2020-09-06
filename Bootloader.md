@@ -44,7 +44,3 @@ Some Blackmagic versions mess up targets, try "att 1" instead of "att 2".
 
 * Unlock: `arm-none-eabi-gdb --batch -ex "target extended-remote \\.\COM5" -ex "mon swdp_scan" -ex "att 2" -ex "mon erase_mass"`
 * Flash: `arm-none-eabi-gdb --batch -ex "target extended-remote \\.\COM5" -ex "mon swdp_scan" -ex "att 1" –ex "load bootloader.hex"`
-
-You can get arm-none-eabi-gdb from the gnu-rm toolchain:
-
-* https://developer.arm.com/tools-and-software/open-source-software/gnu-toolchain/gnu-rm/downloads
