@@ -6,7 +6,7 @@ With this bootloader you could just press reset button twice (within 500ms inter
 
 ### SWD Programmer
 
-To flash the bootloader you need either J-Link or ST-LINK/V2 or the Bluepill board. Original J-Link is pretty expensive, generic ST-LINK/V2 [need upgrade](https://stackoverflow.com/a/52723152/1191438) so the only option left is Bluepill. Bluepill needs a one-time upgrade to the Blackmagic firmware (needs an external UART for that), but it's cheap and provides an additional virtual COM port for debugging.
+To flash the bootloader you need either J-Link or ST-LINK/V2 or the Bluepill board. Original J-Link is pretty expensive, generic ST-LINK/V2 [need CMSIS-DAP upgrade](https://stackoverflow.com/a/52723152/1191438) so the only option left is Bluepill. Bluepill needs a one-time upgrade to the Blackmagic firmware (needs an external UART for that), but it's cheap and provides an additional virtual COM port for debugging.
 
 * [Bluepill - STM32F103C8T6 ARM STM32 Minimum System Development Board](https://www.aliexpress.com/wholesale?catId=0&SearchText=STM32F103C8T6+ARM+STM32+board) ($1.56)
 * [CP2102-based Micro USB to UART TTL Module](https://www.aliexpress.com/item//32650897782.html) ($0.98, if you don't have an UART adapter)
