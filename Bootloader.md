@@ -25,7 +25,7 @@ If it's not upgrading via UART it's probably board revision/resistor issues, fix
 
 Modules arrive factory-locked, you have to unlock them first (just once). After unlocking the module you can flash Adafruit bootloader the standard way (via SWD). You can also flash userspace firmware this way but bootloader enables easier USB updates. First line is unlock, second line is flash (ST-LINK/V2 needs [CMSIS-DAP firmware upgrade](https://mvdlande.wordpress.com/2015/10/05/cmsis-dap-on-a-cheap-st-link-v2-mini-adapter) to unlock):
 
-Power up nRFMicro from USB-C, press and hold SWD and SWC pins agains the pads on the back, then run those commands.
+Power up nRFMicro from USB-C, press and hold SWD and SWC pins (A5-SWC, B14-SWD on Bluepill) agains the pads on the back, then run those commands.
 
 #### J-Link
 
