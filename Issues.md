@@ -4,8 +4,11 @@ See [Releases](https://github.com/joric/nrfmicro/releases) section for details a
 
 This section is about the 1.3 revision. See [[Status]] article for the recent updates.
 
-I like how 1.3 turned out. really clean and short traces, 0.2 tolerance everywhere, all the features I wanted. Large cheap components. Software controllable charger.
+I like how 1.3 turned out. 
 
+* Really clean and short traces, 0.2 tolerance everywhere, all the features I wanted
+* Large cheap components
+* Software controllable charger
 * No more high voltage mode (caused a lot of problems)
 * Regulated 3.3V output for the VCC pin
 
