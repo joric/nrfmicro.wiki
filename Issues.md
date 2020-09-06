@@ -60,7 +60,7 @@ As for USB input for TP4054 (MCP73831) the reason for the input capacitor is to 
 
 ### LDO leak
 
-Figures 3.3V LDO has 3M internal pulldown that's always on. unexpected leak! So AP2112K leaks around 55uA.
+Figures 3.3V LDO has 3M internal pulldown that's always on. unexpected leak! So AP2112K leaks around 55uA (0.055mA).
 
 ![](https://i.imgur.com/al3XEEg.png)
 
