@@ -40,7 +40,7 @@ Power up nRFMicro from USB-C, plug in your selected programmer into the same com
 #### Blackmagic
 
 Target 1 is protected and "mon erase_mass" is the only available command on target 2. After erasing with "mon erase_mass" on target 2, the next scan should recognize target 1 as Nordic nRF52. COM5 in this example is the first virtual port in the device manager (the second port is UART for debugging).
-Some Blackmagic versions mess up targets, try "att 1" instead of "att 2".
+Some Blackmagic versions mess up targets, try "att 2" instead of "att 1".
 
-* Unlock: `arm-none-eabi-gdb --batch -ex "target extended-remote \\.\COM5" -ex "mon swdp_scan" -ex "att 2" -ex "mon erase_mass"`
+* Unlock: `arm-none-eabi-gdb --batch -ex "target extended-remote \\.\COM5" -ex "mon swdp_scan" -ex "att 1" -ex "mon erase_mass"`
 * Flash: `arm-none-eabi-gdb --batch -ex "target extended-remote \\.\COM5" -ex "mon swdp_scan" -ex "att 1" –ex "load bootloader.hex"`
