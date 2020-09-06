@@ -21,6 +21,8 @@ To upgrade Bluepill, hook up an UART adapter first (A9 - RX, A10 - TX). Set Blue
 
 If it's not upgrading via UART it's probably board revision/resistor issues, fix as here https://github.com/joric/bluetosis/issues/13. Read more about flashing the Bluepill here: https://github.com/joric/bluetosis/wiki/Uploading. 
 
+Power up nRFMicro from USB-C, press and hold SWD and SWC pins agains the pads on the back, then run those commands.
+
 ### Unlocking nRF52 and flashing bootloader
 
 Modules arrive factory-locked, you have to unlock them first (just once). After unlocking the module you can flash Adafruit bootloader the standard way (via SWD). You can also flash userspace firmware this way but bootloader enables easier USB updates. First line is unlock, second line is flash (ST-LINK/V2 needs [CMSIS-DAP firmware upgrade](https://mvdlande.wordpress.com/2015/10/05/cmsis-dap-on-a-cheap-st-link-v2-mini-adapter) to unlock):
