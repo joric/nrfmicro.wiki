@@ -55,7 +55,7 @@ They are called "Con-through" also known as "Spring pin header", made by Mac8, a
 
 * https://yushakobo.jp/shop/a01mc-00 (yushakobo store, usually in stock)
 * https://talpkeyboard.stores.jp/items/5e056626d790db16e2889233 (no taxes here so they turn cheaper, recommended!)
-* https://keycapsss.com/keyboard-parts/parts/91/spring-loaded-pin-headers-12-pin-2pcs-conthrough (from Germany)
+* https://keycapsss.com/keyboard-parts/parts/91/spring-loaded-pin-headers-12-pin-2pcs-conthrough (in Germany)
 
 Getting 4 pieces from yushakobo via [zenmarket.jp](https://zenmarket.jp) costed ~$20 (220*4+300+300+560=2040 JPY) including fees and shipping.
 
