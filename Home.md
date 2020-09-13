@@ -1,7 +1,7 @@
 Welcome to the nRFMicro hardware wiki! 
 
 * See [[Hardware]] article for soldering. See [[Software]] article for flashing. See [[Alternatives]] article for alternatives.
-* You can buy preassembled boards here https://nicekeyboards.com and here https://store.jpconstantineau.com
+* You can buy preassembled boards here [https://nicekeyboards.com](https://nicekeyboards.com/products/nice-nano-v1-0) and here https://store.jpconstantineau.com
 * Read about latest releases in the [Releases](https://github.com/joric/nrfmicro/releases) section. See [[Status]] article for the recent updates.
 * Join Discord chat (#nrfmicro channel): https://discord.gg/CHd6hUy
 
