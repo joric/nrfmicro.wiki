@@ -1,6 +1,6 @@
 BMPAPI stands for BLE-Micro-Pro API. My open source version doesn't really work for now, see [[Software]] for working stuff.
 
-**New!**
+**News**
 
 _You can actually redefine pins for you custom hardware with the standard BMP bootloader if you use nrf_gpio_pin_read() instead of read_pin() in the QMK (see matrix_basic.c file). You can start from my "[Older version](#older-version)" setup below (dev/ble_micro_pro QMK branch with nRF52 SDK dependencies). It breaks licensing, but you get useful BMP features, such as JSON config files._
 
