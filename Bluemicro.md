@@ -26,7 +26,7 @@ Open the `BlueMicro_BLE\firmware\firmware.ino` file in Arduino IDE, then:
   - keymap.h
 * choose the correct board: "Nordic nRF52840DK (PCA10056)". Don't choose nrf52840 feather - they mix GPIO/Pin numbers...
 * compile
-* select your serial port where your board is connected (double press reset)
+* select your serial port where your board is connected (double press reset to see the port)
 * upload via Arduino IDE (press "upload" button)
 
 Uploading via serial port is possible because Adafruit UF2 bootloader also supports uploading via DFU (when you press reset twice there's an extra COM port that arrives along with the USB drive).
