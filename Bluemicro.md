@@ -118,7 +118,7 @@ void setup() {
 
 ### Bluetooth
 
-If the board doesn't connect you need to disable external crystal (XTAL, see above).
+If the board doesn't connect you probably need to disable external crystal (XTAL, see nRFMicro configuration).
 
 ### Build system
 
