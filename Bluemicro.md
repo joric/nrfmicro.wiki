@@ -123,6 +123,8 @@ This firmware uses XTAL (external 32.768 KHz crystal) by default. If you don't h
 
 You can't just replace `pca10056` with `feather52840sense`, `cplaynrf52840` or `cluenrf52840` in the build script, these boards don't use XTAL but they are not supported by this firmware (it uses `pca10056` pin definitions).
 
+All config files related to pca10056 are usually in `%localappdata%\Arduino15\packages\adafruit\hardware\nrf52\`.
+
 ### Build system
 
 Building in Arduino IDE is a killer feature no doubt (also built in DFU uploading), but if you're using Arduino IDE, you have to copy  keyboard files to the main folder (this the official way for now, so don't blame me on that). Copying doesn't seem too convenient, you also have to compile twice, for left and right halves, use this define in `keyboard_config.h`:
