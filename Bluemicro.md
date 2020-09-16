@@ -74,6 +74,10 @@ copy flash.uf2 e:\
 #define USE_LFRC    // Board uses RC for LF
 ```
 
+This firmware uses XTAL (external 32.768 KHz crystal) by default. If you don't have it on the board it can advertise via Bluetooth but would not be able to connect. Since there's no XTAL on the lastest revisions of nRFMicro, you need to edit `pca10056\variant.h` in the board package and set `USE_LFRC` as default:
+
+You can't just replace `pca10056` with `feather52840sense`, `cplaynrf52840` or `cluenrf52840` in the build script, these boards don't use XTAL but they are not supported by this firmware (it uses `pca10056` pin definitions).
+
 * Edit keyboard configuration in `keyboard_config.h`: `#define HARDWARE_MAPPING  NRFMICROV0_3` if you use board flipped with solder jumpers, you have to edit pins (see [[Pinout]]), there's no flipped nRFMicro yet. The file is `breakout_mapping.h`.
 
 ```cpp
@@ -112,18 +116,9 @@ void setup() {
 
 ## Issues
 
-### External crystal
+### Bluetooth
 
-This firmware uses XTAL (external 32.768 KHz crystal) by default. If you don't have it on the board it can advertise via Bluetooth but would not be able to connect. Since there's no XTAL on the lastest revisions of nRFMicro, you need to edit `pca10056\variant.h` in the board package and set `USE_LFRC` as default:
-
-```cpp
-//#define USE_LFXO      // Board uses 32khz crystal for LF
-#define USE_LFRC    // Board uses RC for LF
-```
-
-You can't just replace `pca10056` with `feather52840sense`, `cplaynrf52840` or `cluenrf52840` in the build script, these boards don't use XTAL but they are not supported by this firmware (it uses `pca10056` pin definitions).
-
-All config files related to pca10056 are usually in `%localappdata%\Arduino15\packages\adafruit\hardware\nrf52\`.
+If the board doesn't connect you need to disable external crystal (see above).
 
 ### Build system
 
