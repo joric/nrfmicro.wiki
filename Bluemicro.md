@@ -118,7 +118,7 @@ void setup() {
 
 ### Bluetooth
 
-If the board doesn't connect you need to disable external crystal (see above).
+If the board doesn't connect you need to disable external crystal (XTAL, see above).
 
 ### Build system
 
