@@ -45,6 +45,8 @@ The pins are 10.0 x 0.6mm, gold plated, very strurdy and fit snugly. Sadly they'
 
 ![](https://i.imgur.com/kOk95gV.jpg)
 
+There also these 0.5 mm pins on TaoBao (haven't tried): https://item.taobao.com/item.htm?id=589838076159
+
 ## Dupont (PBS) headers
 
 Those sockets work with square PLS pins. PBS also compatible with PBD/PLD (double row) and BLS/BLD (crimping) connectors.
