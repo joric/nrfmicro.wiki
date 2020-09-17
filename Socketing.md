@@ -34,6 +34,8 @@ Most 40-pin headers have thick barrel-like profile machined pins (the thinnest p
 
 ![](https://i.imgur.com/LBjWf2R.jpg)
 
+There are also these 0.5 mm pins on TaoBao (haven't tried): https://item.taobao.com/item.htm?id=589838076159
+
 There are also RGBW 5-pin headers that you can loot for pins and they're relatively cheap:
 
 * https://www.aliexpress.com/item/4000062206610.html 5-pin headers, cheaper than millmax. Wire can be cut in half.
@@ -44,8 +46,6 @@ There are also RGBW 5-pin headers that you can loot for pins and they're relativ
 The pins are 10.0 x 0.6mm, gold plated, very strurdy and fit snugly. Sadly they're too thick for peel-a-way sockets.
 
 ![](https://i.imgur.com/kOk95gV.jpg)
-
-There are also these 0.5 mm pins on TaoBao (haven't tried): https://item.taobao.com/item.htm?id=589838076159
 
 ## Dupont (PBS) headers
 
