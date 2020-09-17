@@ -41,7 +41,7 @@ There are also RGBW 5-pin headers that you can loot for pins and they're relativ
 
 ![](https://i.imgur.com/I1IknvY.jpg)
 
-The pins are 10.0 x 0.6mm, gold plated, very strurdy (possibly bronze) and fit very nice and snugly, better than 0.5 mm ones.
+The pins are 10.0 x 0.6mm, gold plated, very strurdy and hold better than 0.5 mm ones. Also work for peel-a-way sockets.
 
 ![](https://i.imgur.com/kOk95gV.jpg)
 
