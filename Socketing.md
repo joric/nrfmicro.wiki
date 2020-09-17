@@ -21,7 +21,9 @@ There are mill max pins that are very expensive (about $5 for 50 pins, shipping 
 
 ![](https://cdn.shopify.com/s/files/1/0227/9171/6941/products/With_Socket_Strip-00295_1000x1000.jpg)
 
-There are also 0.5 mm pins on TaoBao (haven't tried): https://item.taobao.com/item.htm?id=589838076159
+There are also 0.5 mm pins on TaoBao (haven't tried):
+
+* https://item.taobao.com/item.htm?id=589838076159
 
 You can cut your own needle pins from diode legs or 0.5-0.6 mm brass wire (0.6mm pins hold a little bit better).
 Careful about buying the "Gold Color" decorative wire ([this one](https://www.aliexpress.com/item/32757090678.html)), it's lacquered and non-conductive until you scrape the gold paint off it.
