@@ -72,7 +72,7 @@ XC6220 seems promising. Haven't tried it yet. It's SOT-23-5 with the same pinout
 
 ## nRFMicro 1.2
 
-This section is about [nRFMicro 1.2 Pre-Release](https://github.com/joric/nrfmicro/releases/tag/1.2) (this is the only board with the High Voltage mode).
+This section is about [nRFMicro 1.2 Pre-Release](https://github.com/joric/nrfmicro/releases/tag/1.2) (this is the only board with the High Voltage mode aka internal LDO).
 
 ### Schematic
 
