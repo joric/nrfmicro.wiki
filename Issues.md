@@ -374,7 +374,7 @@ Another possible solution (the best, IMO, and the cheapest one) is just using a 
 
 ### AP2112K leak
 
-AP2112K LDO regulator has built in 3M pulldown resistor and also leaks about 55 uA overall ()
+AP2112K LDO regulator has built in 3M pulldown resistor (~1.5 uA leak) and leaks about 55 uA overall in work mode.
 
 ![](https://i.imgur.com/qM8Jbxk.png)
 
