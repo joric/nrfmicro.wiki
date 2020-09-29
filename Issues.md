@@ -16,7 +16,9 @@ Note power mosfet gate is floating if POWER_PIN is unintialized. It needs to be 
 
 ### Diode overheating issue
 
-Schottky diode 1N5819 SOD-323 is rated 350 mA, full LED matrix that can draw up to 900 mA so overheating has been reported. Most SOD-323 seem to have 350 mA continiuous forward current. Maybe try 0.5 mA B0540WS-7 or 3A BAT60A. Also SOD-323F is better for SMD soldering (flatter).
+Schottky diode 1N5819 SOD-323 is rated 350 mA, full LED matrix that can draw up to 900 mA so overheating has been reported. Most SOD-323 seem to have 350 mA continiuous forward current. Maybe try 0.5 mA B0540WS-7 or 3A BAT60A or Also SOD-323F is better for SMD soldering (flatter). 3A in SOD-323:
+
+* https://www.aliexpress.com/item/1005001498312983.html
 
 ### Charger control issue
 
