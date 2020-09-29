@@ -16,10 +16,7 @@ Note power mosfet gate is floating if POWER_PIN is unintialized. It needs to be 
 
 ### Diode overheating issue
 
-Schottky diode 1N5819 SOD-323 is rated 350 mA but the full LED matrix that can draw all the 900 mA from the USB so overheating has been reported.
-
-* SOD-323 1N5819 is 350 mA http://file1.dzsc.com/product/15/01/15/802604_112237021.pdf
-* SOD-323 BAT48 is 2A/40V, maybe use that one https://www.st.com/resource/en/datasheet/bat48.pdf
+Schottky diode 1N5819 SOD-323 is rated 350 mA but the full LED matrix that can draw all the 900 mA from the USB so overheating has been reported. All SOD-323 seem to have 350 mA continiuous forward current, 1N5819, BAT48, etc. There's currently no space on the board for the larger diode. 
 
 ### Charger control issue
 
