@@ -17,6 +17,7 @@ Note power mosfet gate is floating if POWER_PIN is unintialized. It needs to be 
 ### Diode overheating issue
 
 1N5819 SOD-323 is rated 350 mA that's too little for the full LED matrix that can draw all the 900 mA from the USB so overheating has been reported.
+There's currently no space on the board for the larger diode.
 
 ### Charger control issue
 
