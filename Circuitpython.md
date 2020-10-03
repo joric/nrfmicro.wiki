@@ -32,7 +32,7 @@ RuntimeError: SDA or SCL needs a pull up
 ```bash
 git clone https://github.com/adafruit/circuitpython.git
 cd circuitpython
-git co master
+git checkout master
 git submodule sync
 git submodule update --init
 sudo apt install gettext
@@ -49,7 +49,7 @@ I forked the repository but haven't submitted the PR just yet, so download the b
 Building is the same except
 ```bash
 git clone https://github.com/joric/circuitpython
-git co nrfmicro
+git checkout nrfmicro
 ...
 make BOARD=nrfmicro
 ```
