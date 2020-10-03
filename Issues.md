@@ -22,7 +22,9 @@ Schottky diode 1N5819 SOD-323 is rated 350 mA, full LED matrix that can draw up 
 
 ### Charger control issue
 
-There's one of three possible states of PROG_PIN: 0 (GND) enables the charger, input with no pull (high-z) disables the charger, input with pull-down sets low current mode (adds internal 13K resistor to the 10K on board). Make sure PROG_PIN is set to 0 by default. Never set PROG_PIN to pull-up or 1, that might probably damage the charger.
+Make sure PROG_PIN is set to 0 by default. Never set PROG_PIN to pull-up or 1, that might probably damage the charger. 
+
+Possible states are: output with LOW (GND, enables the charger), input with NOPULL (high-z, disables the charger), input with PULLDOWN (adds internal 13K resistor, sets current to about ~45 mA).
 
 ### Matrix capacitance issue
 
