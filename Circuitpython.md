@@ -117,6 +117,10 @@ Looks like nicenano circuitpython version is hardwired to its pins:
 ```
 
 Also the pinout is slightly different (see [[Pinout]]) e.g. SCL and SDA pins are 17/20 not 15/17 as on nRFMicro and LED is not 1.10.
+You may compare configurations side by side here:
+
+* https://github.com/adafruit/circuitpython/blob/master/ports/nrf/boards/nice_nano/pins.c
+* https://github.com/joric/circuitpython/blob/nrfmicro/ports/nrf/boards/nrfmicro/pins.c
 
 ## References
 
