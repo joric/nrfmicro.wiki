@@ -1,4 +1,4 @@
-You can use this binary for circuitpython https://circuitpython.org/board/nice_nano/
+You can use this binary for circuitpython (taken from https://circuitpython.org/board/nice_nano):
 
 * https://downloads.circuitpython.org/bin/nice_nano/en_US/adafruit-circuitpython-nice_nano-en_US-6.0.0-beta.1.uf2
 
