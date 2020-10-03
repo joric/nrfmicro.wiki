@@ -89,9 +89,13 @@ while True:
 
 ### OLED
 
-To add modules to your board, download 6.x release bundle from https://github.com/adafruit/Adafruit_CircuitPython_Bundle/releases
-and copy adafruit_ssd1306.mpy, adafruit_framebuf.py and adafruit_bus_device folder to the lib directory of your USB drive.
-You will also need to put font5x8.bin from the bundle examples folder next to your code.py.
+To add modules to your board, download 6.x release bundle from https://github.com/adafruit/Adafruit_CircuitPython_Bundle/releases.
+
+* /lib/adafruit_bus_device
+* /lib/adafruit_displayio_ssd1306.mpy
+* /lib/adafruit_framebuf.mpy
+* /lib/adafruit_ssd1306.mpy
+* /font5x8.bin
 
 ```python
 import adafruit_ssd1306
@@ -105,6 +109,10 @@ oled.fill(0)
 oled.text("hello world", 0, 0, 1)
 oled.show()
 ```
+
+### RGB
+
+
 
 ## References
 
