@@ -211,6 +211,12 @@ class KMKKeyboard(_KMKKeyboard):
     coord_mapping.extend(ic(3, x) for x in range(3, 9))
 ```
 
+It still doesn't work. Maybe you get luckier.
+
+To debug output and see error messages just connect via uart and press Ctrl+D to refresh as you edit through the firmware.
+
+If you see `maximum recursion depth exceeded` that means you ran out of RAM. Try editing boot.py or something (e.g 2048+2048).
+
 ## References
 
 * https://github.com/adafruit/circuitpython/
