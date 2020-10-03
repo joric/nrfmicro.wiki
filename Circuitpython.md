@@ -126,38 +126,55 @@ from kmk.keys import KC
 
 keyboard = KMKKeyboard()
 
+# RGB Config (underglow)
+keyboard.rgb_config['num_pixels'] = 12
+keyboard.rgb_config['val_limit'] = 150
+keyboard.rgb_config['hue_step'] = 10
+keyboard.rgb_config['sat_step'] = 5
+keyboard.rgb_config['val_step'] = 5
+keyboard.rgb_config['hue_default'] = 260
+keyboard.rgb_config['sat_default'] = 100
+keyboard.rgb_config['val_default'] = 40
+keyboard.rgb_config['knight_effect_length'] = 4
+keyboard.rgb_config['animation_mode'] = 'static'
+keyboard.rgb_config['animation_speed'] = 1
+keyboard.debug_enabled = False
+
+
 _______ = KC.TRNS
 XXXXXXX = KC.NO
 
-LOWER = KC.MO(3)
-RAISE = KC.MO(4)
-ADJUST = KC.MO(5)
+LOWER = KC.MO(2)
+RAISE = KC.MO(3)
+ADJUST = KC.MO(4)
+
+RGB_MOD = KC.RGB_MODE_KNIGHT
+#RGB_MOD = KC.RGB_MODE_SWIRL
 
 keyboard.keymap = [
-
   [  #QWERTY
-       KC.TAB,    KC.Q,    KC.W,    KC.E,    KC.R,    KC.T,                         KC.Y,    KC.U,    KC.I,    KC.O,   KC.P,  KC.BSPC,\
+      KC.RGB_TOG, KC.Q,    KC.W,    KC.E,    KC.R,    KC.T,                         KC.Y,    KC.U,    KC.I,    KC.O,   KC.P,  KC.BSPC,\
       KC.LCTL,    KC.A,    KC.S,    KC.D,    KC.F,    KC.G,                         KC.H,    KC.J,    KC.K,    KC.L, KC.SCLN, KC.QUOT,\
-      KC.LSFT,    KC.Z,    KC.X,    KC.C,    KC.V,    KC.B,                         KC.N,    KC.M, KC.COMM,  KC.DOT, KC.SLSH, KC.RSFT,\
-                                         KC.LGUI,   LOWER,  KC.SPC,     KC.ENT,  RAISE,  KC.RALT,
+      RGB_MOD,    KC.Z,    KC.X,    KC.C,    KC.V,    KC.B,                         KC.N,    KC.M, KC.COMM,  KC.DOT, KC.SLSH, KC.RSFT,\
+                                             RAISE,   KC.SPC,  LOWER,     KC.ENT,  RAISE,  KC.RALT,
   ],
   [  #LOWER
        KC.ESC,   KC.N1,   KC.N2,   KC.N3,   KC.N4,   KC.N5,                        KC.N6,   KC.N7,   KC.N8,   KC.N9,   KC.N0, KC.BSPC,\
       KC.LCTL, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,                      KC.LEFT, KC.DOWN,   KC.UP,KC.RIGHT, XXXXXXX, XXXXXXX,\
       KC.LSFT, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,                      XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,\
-                                          KC.LGUI,   LOWER,  KC.SPC,     KC.ENT,   RAISE, KC.RALT,
+                                          RAISE,   KC.SPC,  LOWER,        KC.ENT,   RAISE, KC.RALT,
   ],
   [  #RAISE
        KC.ESC, KC.EXLM,   KC.AT, KC.HASH,  KC.DLR, KC.PERC,                      KC.CIRC, KC.AMPR, KC.ASTR, KC.LPRN, KC.RPRN, KC.BSPC,\
       KC.LCTL, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,                      KC.MINS,  KC.EQL, KC.LCBR, KC.RCBR, KC.PIPE,  KC.GRV,\
       KC.LSFT, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,                      KC.UNDS, KC.PLUS, KC.LBRC, KC.RBRC, KC.BSLS, KC.TILD,\
-                                          KC.LGUI,   LOWER,  KC.SPC,     KC.ENT,   RAISE, KC.RALT,
+                                          RAISE,   KC.SPC,  LOWER,        KC.ENT,   RAISE, KC.RALT,
   ],
   [  #ADJUST
-      XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,                      XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,\
-      XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,                      XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,\
-      XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,                      XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,\
-                                          KC.LGUI,   LOWER,  KC.SPC,     KC.ENT,   RAISE, KC.RALT,
+      KC.RGB_TOG, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,                      XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,\
+      KC.RGB_TOG, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,                      XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,\
+      RGB_MOD,    XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,                      XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,\
+                                             RAISE,   KC.SPC,  LOWER,     KC.ENT,   RAISE, KC.RALT,
   ]
 
 ]
@@ -165,8 +182,16 @@ keyboard.keymap = [
 import adafruit_ssd1306
 import board
 import busio as io
+import time
+from digitalio import DigitalInOut, Direction, Pull
 
 if __name__ == '__main__':
+
+    led = DigitalInOut(board.P1_10) # blue led
+    led.direction = Direction.OUTPUT
+    for i in range(4):
+        led.value = False if i%2 else True
+        time.sleep(0.2)
 
     i2c = io.I2C(board.SCL, board.SDA)
     oled = adafruit_ssd1306.SSD1306_I2C(128, 32, i2c)
@@ -212,8 +237,9 @@ class KMKKeyboard(_KMKKeyboard):
 
     # And now, to handle R3, which at this point is down to just six keys
     coord_mapping.extend(ic(3, x) for x in range(3, 9))
-
 ```
+
+![](https://i.imgur.com/4VwBCxg.jpg)
 
 ## References
 
