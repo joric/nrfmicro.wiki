@@ -27,6 +27,8 @@ RuntimeError: SDA or SCL needs a pull up
 
 ## Building
 
+### nice!nano
+
 ```bash
 git clone https://github.com/adafruit/circuitpython.git
 cd circuitpython
@@ -38,6 +40,20 @@ make -C mpy-cross
 cd ports/nrf
 make BOARD=nice_nano
 ```
+### nrfmicro
+
+I forked the repository but haven't submitted the PR just yet, so download the binary here:
+
+* https://github.com/joric/circuitpython/releases/download/nrfmicro/adafruit-circuitpython-nrfmicro-en_US-6.0.0-beta.1.uf2
+
+Building is the same except
+```bash
+git clone https://github.com/joric/circuitpython
+git co nrfmicro
+...
+make BOARD=nrfmicro
+```
+Binary is saved to ports/nrf/build-nrfmicro/firmware.uf2
 
 ## References
 
