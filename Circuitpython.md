@@ -65,7 +65,26 @@ Configuration is in ports/nrf/boards/nrfmicro (I added more pins and removed XTA
 'P0_28', 'P0_29', 'P0_30', 'P0_31', 'P1_00', 'P1_01', 'P1_02', 'P1_03', 'P1_04', 'P1_05', 'P1_06', 'P1_07',
 'P1_08', 'P1_09', 'P1_10', 'P1_11', 'P1_12', 'P1_13', 'P1_14', 'P1_15', 'RX', 'SCK', 'SCL', 'SDA', 'SPI',
 'TX', 'UART', 'VCC_OFF', 'VOLTAGE_MONITOR']
+```
 
+## Examples
+
+You just edit file and put it on USB drive as code.py.
+
+### Blink
+```python
+import time
+import board
+from digitalio import DigitalInOut, Direction, Pull
+
+led = DigitalInOut(board.P1_10) # blue led
+led.direction = Direction.OUTPUT
+
+while True:
+    led.value = False
+    time.sleep(0.5)
+    led.value = True
+    time.sleep(0.5)
 ```
 
 ## References
