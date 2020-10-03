@@ -89,7 +89,7 @@ oled.show()
 
 ### RGB
 
-You will need neopixel.mpy from the bundle, put it to the lib folder.
+You will need neopixel.mpy from the Adafruit mpy bundle, put it to the lib folder.
 
 ```python
 import neopixel
