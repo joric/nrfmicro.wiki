@@ -122,7 +122,7 @@ You can try the following /main.py (you will need OLED libraries in your /lib di
 
 ```python
 from jorne import KMKKeyboard
-from kmk.keys import KC
+from kmk.keys import KC, make_key
 
 keyboard = KMKKeyboard()
 
@@ -148,33 +148,44 @@ LOWER = KC.MO(2)
 RAISE = KC.MO(3)
 ADJUST = KC.MO(4)
 
-RGB_MOD = KC.RGB_MODE_KNIGHT
-#RGB_MOD = KC.RGB_MODE_SWIRL
+
+RGB_RST = KC.RGB_TOG
+RGB_TOG = KC.RGB_TOG
+
+rgb_modes = ['static','breathing','breathing_rainbow','rainbow','swirl','knight']
+rgb_mode = 0
+
+def next_rgb_mode(*args, **kwargs):
+    global rgb_mode
+    keyboard.pixels.animation_mode = rgb_modes[rgb_mode]
+    rgb_mode = (rgb_mode + 1) % len(rgb_modes)
+
+RGB_MOD = make_key(on_press=next_rgb_mode)
 
 keyboard.keymap = [
   [  #QWERTY
-      KC.RGB_TOG, KC.Q,    KC.W,    KC.E,    KC.R,    KC.T,                         KC.Y,    KC.U,    KC.I,    KC.O,   KC.P,  KC.BSPC,\
-      KC.LCTL,    KC.A,    KC.S,    KC.D,    KC.F,    KC.G,                         KC.H,    KC.J,    KC.K,    KC.L, KC.SCLN, KC.QUOT,\
-      RGB_MOD,    KC.Z,    KC.X,    KC.C,    KC.V,    KC.B,                         KC.N,    KC.M, KC.COMM,  KC.DOT, KC.SLSH, KC.RSFT,\
-                                             RAISE,   KC.SPC,  LOWER,     KC.ENT,  RAISE,  KC.RALT,
+      KC.TAB,  KC.Q,    KC.W,    KC.E,    KC.R,    KC.T,                         KC.Y,    KC.U,    KC.I,    KC.O,   KC.P,  KC.BSPC,\
+      KC.LCTL, KC.A,    KC.S,    KC.D,    KC.F,    KC.G,                         KC.H,    KC.J,    KC.K,    KC.L, KC.SCLN, KC.QUOT,\
+      KC.LSFT, KC.Z,    KC.X,    KC.C,    KC.V,    KC.B,                         KC.N,    KC.M, KC.COMM,  KC.DOT, KC.SLSH, KC.RSFT,\
+                                          RAISE,   KC.SPC,  LOWER,      KC.ENT,  RAISE,  KC.RALT,
   ],
   [  #LOWER
-       KC.ESC,   KC.N1,   KC.N2,   KC.N3,   KC.N4,   KC.N5,                        KC.N6,   KC.N7,   KC.N8,   KC.N9,   KC.N0, KC.BSPC,\
+      KC.ESC,  KC.N1,   KC.N2,   KC.N3,   KC.N4,   KC.N5,                        KC.N6,   KC.N7,   KC.N8,   KC.N9,   KC.N0, KC.BSPC,\
       KC.LCTL, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,                      KC.LEFT, KC.DOWN,   KC.UP,KC.RIGHT, XXXXXXX, XXXXXXX,\
       KC.LSFT, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,                      XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,\
-                                          RAISE,   KC.SPC,  LOWER,        KC.ENT,   RAISE, KC.RALT,
+                                          RAISE,   KC.SPC,  LOWER,      KC.ENT,  RAISE, KC.RALT,
   ],
   [  #RAISE
-       KC.ESC, KC.EXLM,   KC.AT, KC.HASH,  KC.DLR, KC.PERC,                      KC.CIRC, KC.AMPR, KC.ASTR, KC.LPRN, KC.RPRN, KC.BSPC,\
+      KC.ESC,  KC.EXLM,   KC.AT, KC.HASH,  KC.DLR, KC.PERC,                      KC.CIRC, KC.AMPR, KC.ASTR, KC.LPRN, KC.RPRN, KC.BSPC,\
       KC.LCTL, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,                      KC.MINS,  KC.EQL, KC.LCBR, KC.RCBR, KC.PIPE,  KC.GRV,\
       KC.LSFT, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,                      KC.UNDS, KC.PLUS, KC.LBRC, KC.RBRC, KC.BSLS, KC.TILD,\
-                                          RAISE,   KC.SPC,  LOWER,        KC.ENT,   RAISE, KC.RALT,
+                                          RAISE,   KC.SPC,  LOWER,      KC.ENT,  RAISE, KC.RALT,
   ],
   [  #ADJUST
-      KC.RGB_TOG, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,                      XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,\
-      KC.RGB_TOG, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,                      XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,\
-      RGB_MOD,    XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,                      XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,\
-                                             RAISE,   KC.SPC,  LOWER,     KC.ENT,   RAISE, KC.RALT,
+      RGB_RST, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,                      XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,\
+      RGB_TOG, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,                      XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,\
+      RGB_MOD, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,                      XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,\
+                                             RAISE,   KC.SPC,  LOWER,   KC.ENT,  RAISE, KC.RALT,
   ]
 
 ]
