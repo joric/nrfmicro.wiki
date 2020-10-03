@@ -87,6 +87,25 @@ while True:
     time.sleep(0.5)
 ```
 
+### OLED
+
+To add modules to your board, download 6.x release bundle from https://github.com/adafruit/Adafruit_CircuitPython_Bundle/releases
+and copy adafruit_ssd1306.mpy, adafruit_framebuf.py and adafruit_bus_device folder to the lib directory of your USB drive.
+You will also need to put font5x8.bin from the bundle examples folder next to your code.py.
+
+```python
+import adafruit_ssd1306
+import board
+import busio as io
+
+i2c = io.I2C(board.SCL, board.SDA)
+oled = adafruit_ssd1306.SSD1306_I2C(128, 32, i2c)
+
+oled.fill(0)
+oled.text("hello world", 0, 0, 1)
+oled.show()
+```
+
 ## References
 
 * https://circuitpython.org/board/nice_nano/
