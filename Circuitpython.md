@@ -4,11 +4,21 @@ There's no working keyboard firmware yet.
 
 ## Downloads
 
-I forked the repository but haven't submitted the PR just yet, so download the binary here:
+Download nRFMicro binary here (I forked the repository but haven't submitted the PR just yet):
 
 * https://github.com/joric/circuitpython/releases/download/nrfmicro/adafruit-circuitpython-nrfmicro-en_US-6.0.0-beta.1.uf2
 
 (Just drag and drop the .uf2 file on the USB drive.)
+
+Nicenano has its own binary hosted here: https://circuitpython.org/board/nice_nano (see [PR #3017](https://github.com/adafruit/circuitpython/pull/3017)):
+
+* https://downloads.circuitpython.org/bin/nice_nano/en_US/adafruit-circuitpython-nice_nano-en_US-6.0.0-beta.1.uf2
+
+Nicenano pinout is slightly different (see [[Pinout]]) e.g. SCL and SDA pins are 17/20 not 15/17 as on nRFMicro and LED is not 1.10.
+You may compare configurations side by side here:
+
+* https://github.com/adafruit/circuitpython/blob/master/ports/nrf/boards/nice_nano/pins.c
+* https://github.com/joric/circuitpython/blob/nrfmicro/ports/nrf/boards/nrfmicro/pins.c
 
 ## Building
 
@@ -98,31 +108,6 @@ for i in range(leds):
     time.sleep(0.1)
     pixels.show()
 ```
-
-## nice!nano
-
-Nicenano has its own binary hosted here: https://circuitpython.org/board/nice_nano (see [PR #3017](https://github.com/adafruit/circuitpython/pull/3017)):
-
-* https://downloads.circuitpython.org/bin/nice_nano/en_US/adafruit-circuitpython-nice_nano-en_US-6.0.0-beta.1.uf2
-
-Everything seem to work, USB drive appears fine and so on. Not sure it works without external XTAL I only used it with a crystal. I tried other precompiled versions (DK and Feather) with no luck. You can also open python console at CDC port at 115200 baud:
-
-Looks like nicenano circuitpython version is hardwired to its pins:
-
-```python
->>> import board
->>> dir(board)
-['__class__', 'AIN0', 'AIN2', 'AIN5', 'AIN7', 'BAT_VOLT', 'I2C', 'LED', 'MISO', 'MOSI', 'NFC1', 'NFC2', 'P0_02',
-'P0_04', 'P0_06', 'P0_08', 'P0_09', 'P0_10', 'P0_11', 'P0_12', 'P0_13', 'P0_15', 'P0_17', 'P0_20', 'P0_22',
-'P0_24', 'P0_26', 'P0_29', 'P0_31', 'P1_00', 'P1_01', 'P1_02', 'P1_04', 'P1_06', 'P1_07', 'P1_11', 'P1_13',
-'P1_15', 'RX', 'SCK', 'SCL', 'SDA', 'SPI', 'TX', 'UART', 'VCC_OFF']
-```
-
-Also the pinout is slightly different (see [[Pinout]]) e.g. SCL and SDA pins are 17/20 not 15/17 as on nRFMicro and LED is not 1.10.
-You may compare configurations side by side here:
-
-* https://github.com/adafruit/circuitpython/blob/master/ports/nrf/boards/nice_nano/pins.c
-* https://github.com/joric/circuitpython/blob/nrfmicro/ports/nrf/boards/nrfmicro/pins.c
 
 ## Keyboard firmware
 
