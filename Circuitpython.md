@@ -248,6 +248,12 @@ class KMKKeyboard(_KMKKeyboard):
 
 ![](https://i.imgur.com/4VwBCxg.jpg)
 
+## Python-keyboard
+
+There's an alternative firmware that probably boots a little bit faster:
+
+* https://github.com/makerdiary/python-keyboard
+
 ## References
 
 * https://github.com/adafruit/circuitpython/
