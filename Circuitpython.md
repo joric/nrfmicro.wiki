@@ -116,6 +116,10 @@ There's a keyboard firmware in development:
 Unfortunately it eats through 256K of RAM now and doesn't seem to work. You can try editing it as is but it's better to compile.
 Use `make compile` to build it (you will need circuitpython compiler from circuitpython package, built in the make -C mpy-cross stage).
 
+To debug output and see error messages just connect via uart and press Ctrl+D to refresh as you edit through the firmware.
+
+If you see `maximum recursion depth exceeded` that means you ran out of RAM. Try editing boot.py or something (e.g 2048+2048).
+
 You can try the following /main.py:
 
 ```python
@@ -212,12 +216,6 @@ class KMKKeyboard(_KMKKeyboard):
     coord_mapping.extend(ic(3, x) for x in range(3, 9))
 
 ```
-
-It still doesn't work. Maybe you get luckier.
-
-To debug output and see error messages just connect via uart and press Ctrl+D to refresh as you edit through the firmware.
-
-If you see `maximum recursion depth exceeded` that means you ran out of RAM. Try editing boot.py or something (e.g 2048+2048).
 
 ## References
 
