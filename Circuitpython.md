@@ -111,7 +111,7 @@ for i in range(leds):
     pixels.show()
 ```
 
-## Firmware
+## KMK Firmware
 
 There's keyboard firmware (in progress) that uses Circuitpython (no BLE support at the moment, just USB and UART via TRRS):
 
