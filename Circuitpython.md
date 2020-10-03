@@ -33,6 +33,7 @@ cd circuitpython
 git co master
 git submodule sync
 git submodule update --init
+sudo apt install gettext
 make -C mpy-cross
 cd ports/nrf
 make BOARD=nice_nano
