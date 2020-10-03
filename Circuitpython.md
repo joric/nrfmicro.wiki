@@ -1,12 +1,14 @@
 With circuitpython it's possible to make a wireless split without recompiling anything, only editing text configs on the USB drive.
 
-## Building
-
-### nrfmicro
+## Downloads
 
 I forked the repository but haven't submitted the PR just yet, so download the binary here:
 
 * https://github.com/joric/circuitpython/releases/download/nrfmicro/adafruit-circuitpython-nrfmicro-en_US-6.0.0-beta.1.uf2
+
+(Just drag and drop the .uf2 file on the USB drive.)
+
+## Building
 
 ```bash
 git clone https://github.com/joric/circuitpython
