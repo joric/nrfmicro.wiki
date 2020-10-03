@@ -130,21 +130,7 @@ from jorne import KMKKeyboard
 from kmk.keys import KC, make_key
 
 keyboard = KMKKeyboard()
-
-# RGB Config (underglow)
-keyboard.rgb_config['num_pixels'] = 12
-keyboard.rgb_config['val_limit'] = 150
-keyboard.rgb_config['hue_step'] = 10
-keyboard.rgb_config['sat_step'] = 5
-keyboard.rgb_config['val_step'] = 5
-keyboard.rgb_config['hue_default'] = 260
-keyboard.rgb_config['sat_default'] = 100
-keyboard.rgb_config['val_default'] = 40
-keyboard.rgb_config['knight_effect_length'] = 4
-keyboard.rgb_config['animation_mode'] = 'static'
-keyboard.rgb_config['animation_speed'] = 1
-keyboard.debug_enabled = False
-
+keyboard.rgb_config['num_pixels'] = 6
 
 _______ = KC.TRNS
 XXXXXXX = KC.NO
