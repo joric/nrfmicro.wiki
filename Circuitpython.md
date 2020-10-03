@@ -111,7 +111,7 @@ for i in range(leds):
     pixels.show()
 ```
 
-## KMK Firmware
+## KMK firmware
 
 There's keyboard firmware (in progress) that uses Circuitpython (no BLE support at the moment, just USB and UART via TRRS):
 
@@ -248,7 +248,7 @@ class KMKKeyboard(_KMKKeyboard):
 
 ![](https://i.imgur.com/4VwBCxg.jpg)
 
-## Python-keyboard
+## python-keyboard firmware
 
 There's an alternative firmware that probably boots a little bit faster:
 
