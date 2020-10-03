@@ -105,7 +105,7 @@ Nicenano has its own binary hosted here: https://circuitpython.org/board/nice_na
 
 Everything seem to work, USB drive appears fine and so on. Not sure it works without external XTAL I only used it with a crystal. I tried other precompiled versions (DK and Feather) with no luck. You can also open python console at CDC port at 115200 baud:
 
-Looks like nicenano circuitpython is hardwired to its pins:
+Looks like nicenano circuitpython version is hardwired to its pins:
 
 ```python
 >>> import board
@@ -116,15 +116,7 @@ Looks like nicenano circuitpython is hardwired to its pins:
 'P1_15', 'RX', 'SCK', 'SCL', 'SDA', 'SPI', 'TX', 'UART', 'VCC_OFF']
 ```
 
-Also looks python somehow knows if I2C has pullup resistors (most keebs don't have resistors there):
-
-```python
->>> import board, busio
->>> i2c = busio.I2C(board.SCL, board.SDA)
-Traceback (most recent call last):
-  File "<stdin>", line 1, in <module>
-RuntimeError: SDA or SCL needs a pull up
-```
+Also the pinout is slightly different (see [[Pinout]]) e.g. SCL and SDA pins are 17/20 not 15/17 as on nRFMicro.
 
 ## References
 
