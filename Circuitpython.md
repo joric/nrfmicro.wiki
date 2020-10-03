@@ -1,6 +1,8 @@
 With Circuitpython it's possible to edit keyboard configuration without recompiling, only with editing text files on the USB drive.
 
-There's keyboard firmware (in progress) that uses Circuitpython: https://github.com/KMKfw/kmk_firmware (no BLE support at the moment, just TRRS).
+There's keyboard firmware (in progress) that uses Circuitpython (no BLE support at the moment, just USB and UART via TRRS).
+
+* https://github.com/KMKfw/kmk_firmware
 
 ## Downloads
 
