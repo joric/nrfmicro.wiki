@@ -111,7 +111,7 @@ for i in range(leds):
 
 There's a keyboard firmware in development:
 
-* https://github.com/KMKfw/kmk_firmware
+* https://github.com/KMKfw/kmk_firmware (just copy the kmk folder, preferably compiled, to your USB drive)
 
 Unfortunately it eats through 256K of RAM now and doesn't seem to work. You can try editing it as is but it's better to compile.
 Use `make compile` to build it (you will need circuitpython compiler from circuitpython package, built in the make -C mpy-cross stage).
