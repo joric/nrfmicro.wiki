@@ -52,13 +52,13 @@ That didn't help. I got absolutely no results whatsoever. Not yet tried (in no p
 * Desoldering RGB LEDs or trying a new keyboard without RGB (doesn't seem related)
 * Replacing schottky diodes (1N5819) with 1n4148 (but it works fine with Pro Micro on the very same board)
 
-### Capacitors
+### Lack of capacitors issue
 
 There are no capacitors on the 1.3 board. E73 modules already has a few large 4.7uF inside the module, one is on the VDD pin. So all the regulated stuff on the output is covered with a large 4.7 uF cap.
 
 As for USB input for TP4054 (MCP73831) the reason for the input capacitor is to ensure that the chip is stable and doesn't oscillate. Those issues are commmon with bad switched mode PSUs but USB should be perfectly stable. Also the battery works as a capacitor, doesn't really need one.
 
-### Overlapping courtyards
+### Overlapping courtyards issue
 
 1.3 footprints are kind of messed up for the JLCPCB SMT assembly I guess. Too much overlapping courtyards. Couldn't do it without overlapping. It's probably fixable with 0402 resistors, they have some 0402 parts in the basic catalog. They don't seem to have ANY SOT-23-5 P-MOSFETS in the basic catalog  though (https://jlcpcb.com/parts).
 
