@@ -25,6 +25,19 @@ Traceback (most recent call last):
 RuntimeError: SDA or SCL needs a pull up
 ```
 
+## Building
+
+```bash
+git clone https://github.com/adafruit/circuitpython.git
+cd circuitpython
+git co master
+git submodule sync
+git submodule update --init
+make -C mpy-cross
+cd ports/nrf
+make BOARD=nice_nano
+```
+
 ## References
 
 * https://circuitpython.org/board/nice_nano/
