@@ -254,3 +254,4 @@ class KMKKeyboard(_KMKKeyboard):
 * https://github.com/adafruit/Adafruit_CircuitPython_Bundle/releases
 * https://circuitpython.org/board/nice_nano/
 * https://github.com/KMKfw/kmk_firmware
+* https://github.com/makerdiary/python-keyboard
