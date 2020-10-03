@@ -2,7 +2,7 @@ You can use this binary for circuitpython (taken from https://circuitpython.org/
 
 * https://downloads.circuitpython.org/bin/nice_nano/en_US/adafruit-circuitpython-nice_nano-en_US-6.0.0-beta.1.uf2
 
-Everything seem to work, USB drive appears fine and so on. Not sure it works without external XTAL I only used it with a crystal. I tried other precompiled versions (DK and Feather) with no luck.
+Everything seem to work, USB drive appears fine and so on. Not sure it works without external XTAL I only used it with a crystal. I tried other precompiled versions (DK and Feather) with no luck. You can also open python console at CDC port at 115200 baud:
 
 Looks like nicenano circuitpython is hardwired to its pins:
 
