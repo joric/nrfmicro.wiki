@@ -4,7 +4,7 @@ There's no working keyboard firmware yet.
 
 ## Downloads
 
-Download nRFMicro binary here (I forked the repository but haven't submitted the PR just yet), just drop the file to the USB drive:
+Download nRFMicro binary here (I forked the repository but haven't submitted the PR just yet), just drop it to the USB drive:
 
 * https://github.com/joric/circuitpython/releases/download/nrfmicro/adafruit-circuitpython-nrfmicro-en_US-6.0.0-beta.1.uf2
 
