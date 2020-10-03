@@ -1,16 +1,22 @@
 With Circuitpython it's possible to edit keyboard configuration without recompiling, only with editing text files on the USB drive.
 
+There's keyboard firmware (in progress) that uses Circuitpython: https://github.com/KMKfw/kmk_firmware (no BLE support at the moment, just TRRS).
+
 ## Downloads
+
+### nRFMicro
 
 Download nRFMicro binary here (I forked the repository but haven't submitted the PR just yet), just drop it to the USB drive:
 
 * https://github.com/joric/circuitpython/releases/download/nrfmicro/adafruit-circuitpython-nrfmicro-en_US-6.0.0-beta.1.uf2
 
-Nicenano has its own binary hosted here: https://circuitpython.org/board/nice_nano (see [PR #3017](https://github.com/adafruit/circuitpython/pull/3017)):
+### nice!nano
+
+nice!nano has its own binary hosted here: https://circuitpython.org/board/nice_nano (see [PR #3017](https://github.com/adafruit/circuitpython/pull/3017)):
 
 * https://downloads.circuitpython.org/bin/nice_nano/en_US/adafruit-circuitpython-nice_nano-en_US-6.0.0-beta.1.uf2
 
-Nicenano pinout is slightly different (see [[Pinout]]) e.g. SCL and SDA pins are 17/20 not 15/17 as on nRFMicro and LED is not 1.10.
+The pinout is slightly different (see [[Pinout]]) e.g. SCL and SDA pins are 17/20 not 15/17 as on nRFMicro and LED is not 1.10.
 You may compare configurations side by side here:
 
 * https://github.com/adafruit/circuitpython/blob/master/ports/nrf/boards/nice_nano/pins.c
