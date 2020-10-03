@@ -1,5 +1,7 @@
 With Circuitpython it's possible to edit keyboard configuration without recompiling, only with editing text files on the USB drive.
 
+There's no working keyboard firmware yet.
+
 ## Downloads
 
 I forked the repository but haven't submitted the PR just yet, so download the binary here:
