@@ -120,5 +120,7 @@ Also the pinout is slightly different (see [[Pinout]]) e.g. SCL and SDA pins are
 
 ## References
 
+* https://github.com/adafruit/circuitpython/
+* https://github.com/adafruit/Adafruit_CircuitPython_Bundle/releases
 * https://circuitpython.org/board/nice_nano/
 * https://github.com/KMKfw/kmk_firmware
