@@ -89,7 +89,7 @@ while True:
 
 ### OLED
 
-To add modules to your board, download 6.x release bundle from https://github.com/adafruit/Adafruit_CircuitPython_Bundle/releases.
+To add modules to your board, download 6.x release bundle from https://github.com/adafruit/Adafruit_CircuitPython_Bundle/releases and put files to your USB drive (you can find font5x8.bin in the examples folder).
 
 * /lib/adafruit_bus_device
 * /lib/adafruit_displayio_ssd1306.mpy
