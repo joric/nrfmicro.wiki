@@ -12,7 +12,7 @@ This section is about the 1.3 revision. See [[Status]] article for the recent up
 
 ### Power mosfet issue
 
-Note power mosfet gate is floating if POWER_PIN is unintialized, so you can get random voltage (e.g 1.7V) on EXT_VCC, that rapidly discharges to zero. You need explicitly set POWER pin to 0 or 1 to enable or disable EXT_VCC.
+Note power mosfet gate is floating if POWER_PIN is unintialized, so you can get random voltage (e.g 1.7V) on EXT_VCC, that rapidly discharges to zero. You need explicitly set POWER_PIN to 0 or 1 to enable or disable EXT_VCC.
 
 ### Diode overheating issue
 
