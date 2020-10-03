@@ -177,8 +177,22 @@ keyboard.keymap = [
 
 ]
 
+import adafruit_ssd1306
+import board
+import busio as io
+
 if __name__ == '__main__':
+
+    i2c = io.I2C(board.SCL, board.SDA)
+    oled = adafruit_ssd1306.SSD1306_I2C(128, 32, i2c)
+
+    oled.fill(0)
+    oled.text("Hello from KMK!", 0, 0, 1)
+    oled.show()
+
     keyboard.go()
+
+
 ```
 
 put jorne.py next to the main.py
@@ -191,8 +205,12 @@ from kmk.matrix import DiodeOrientation
 from kmk.matrix import intify_coordinate as ic
 
 class KMKKeyboard(_KMKKeyboard):
-    col_pins = (board.P0_31, board.P0_29, board.P0_02, board.P1_15, board.P1_13, board.P1_11)
-    row_pins = (board.P0_22, board.P0_24, board.P1_00, board.P0_11)
+    #col_pins = (board.P0_31, board.P0_29, board.P0_02, board.P1_15, board.P1_13, board.P1_11)
+    #row_pins = (board.P0_22, board.P0_24, board.P1_00, board.P0_11)
+
+    col_pins = (board.P0_30, board.P0_31, board.P0_29, board.P0_02, board.P1_13, board.P0_03)
+    row_pins = (board.P0_20, board.P0_13, board.P0_24, board.P0_09)
+
     diode_orientation = DiodeOrientation.COLUMNS
 
     split_type = 'UART'  #TODO add bluetooth support as well
@@ -209,6 +227,7 @@ class KMKKeyboard(_KMKKeyboard):
 
     # And now, to handle R3, which at this point is down to just six keys
     coord_mapping.extend(ic(3, x) for x in range(3, 9))
+
 ```
 
 It still doesn't work. Maybe you get luckier.
