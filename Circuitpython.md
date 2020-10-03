@@ -1,7 +1,5 @@
 With Circuitpython it's possible to edit keyboard configuration without recompiling, only with editing text files on the USB drive.
 
-There's no working keyboard firmware yet.
-
 ## Downloads
 
 Download nRFMicro binary here (I forked the repository but haven't submitted the PR just yet), just drop it to the USB drive:
