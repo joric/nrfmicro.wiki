@@ -111,7 +111,23 @@ oled.show()
 
 ### RGB
 
+You will need neopixel.mpy from the bundle, put it to the lib folder.
 
+```python
+import neopixel
+import time
+
+leds = 6
+pixels = neopixel.NeoPixel(board.P0_06, leds, auto_write=False)
+for i in range(leds):
+    pixels[i] = (0, 0, 32)
+    time.sleep(0.1)
+    pixels.show()
+for i in range(leds):
+    pixels[i] = (0, 0, 0)
+    time.sleep(0.1)
+    pixels.show()
+```
 
 ## References
 
