@@ -120,6 +120,9 @@ You can try the following (you will need OLED libraries in your /lib directory, 
 
 Mind that the firmware is super slow (needs 10 seconds to boot) so you need to be patient.
 
+/kmk:
+Put (compiled) kmk firmware files there in the kmk folder.
+
 /main.py:
 
 ```python
