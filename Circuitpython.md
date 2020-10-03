@@ -114,7 +114,7 @@ There's a keyboard firmware in development:
 Unfortunately bluetooth version eats through 256K of RAM now and doesn't seem to work. You can try editing .py files on the USB drive but it's better to compile to save some RAM. Use `make compile` to build it (you will need circuitpython compiler from circuitpython package, built in the make -C mpy-cross stage). If you see `maximum recursion depth exceeded` that means you ran out of RAM. Try editing boot.py or something (e.g 2048+2048).
 To debug output and see error messages just connect via uart and press Ctrl+D to refresh as you edit through the firmware.
 
-You can try the following /main.py (you will need OLED libraries, see examples above):
+You can try the following /main.py (you will need OLED libraries in your /lib directory, see examples above):
 
 ```python
 from jorne import KMKKeyboard
