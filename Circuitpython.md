@@ -37,7 +37,7 @@ Binary is saved to ports/nrf/build-nrfmicro/firmware.uf2. Configuration is in po
 
 ## Examples
 
-You just edit `code.py` file and put it on USB drive. All changes run instantly after saving the file, no reset needed.
+You just edit `code.py` file on the USB drive. All changes apply instantly after saving the file, no reset needed.
 
 ### Blink
 ```python
