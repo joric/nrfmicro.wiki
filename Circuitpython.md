@@ -123,7 +123,7 @@ To debug output and see error messages just connect via uart and press Ctrl+D to
 
 You can try the following (you will need OLED libraries in your /lib directory, see examples above).
 
-Mind that the firmware is super slow (needs 10 seconds to boot) so you need to be patient.
+Mind that the firmware is super slow (needs 10 seconds to boot) so be patient.
 
 /kmk:
 Put (compiled) kmk firmware files there in the kmk folder.
