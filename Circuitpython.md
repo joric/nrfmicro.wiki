@@ -54,6 +54,7 @@ git checkout nrfmicro
 make BOARD=nrfmicro
 ```
 Binary is saved to ports/nrf/build-nrfmicro/firmware.uf2
+Configuration is in ports/nrf/boards/nrfmicro (I added more pins and removed XTAL requirement).
 
 ## References
 
