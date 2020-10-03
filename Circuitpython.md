@@ -1,4 +1,4 @@
-With circuitpython it's possible to make a wireless split without recompiling anything, only editing text configs on the USB drive.
+With Circuitpython it's possible to make a wireless split without recompiling anything, only with editing text files on the USB drive.
 
 ## Downloads
 
