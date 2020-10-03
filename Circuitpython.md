@@ -4,11 +4,9 @@ There's no working keyboard firmware yet.
 
 ## Downloads
 
-Download nRFMicro binary here (I forked the repository but haven't submitted the PR just yet):
+Download nRFMicro binary here (I forked the repository but haven't submitted the PR just yet), just drop the file to the USB drive:
 
 * https://github.com/joric/circuitpython/releases/download/nrfmicro/adafruit-circuitpython-nrfmicro-en_US-6.0.0-beta.1.uf2
-
-(Just drag and drop the .uf2 file on the USB drive.)
 
 Nicenano has its own binary hosted here: https://circuitpython.org/board/nice_nano (see [PR #3017](https://github.com/adafruit/circuitpython/pull/3017)):
 
