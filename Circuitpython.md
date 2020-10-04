@@ -18,7 +18,7 @@ You may compare configurations side by side here:
 
 ## Building
 
-(You don't really need to build anything, you can just download the circuitpython binary above.)
+(You don't really need to build anything, just download the circuitpython binary above.)
 
 ```bash
 git clone https://github.com/joric/circuitpython
