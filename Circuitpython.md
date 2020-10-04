@@ -16,6 +16,17 @@ You may compare configurations side by side here:
 * https://github.com/adafruit/circuitpython/blob/master/ports/nrf/boards/nice_nano/pins.c
 * https://github.com/joric/circuitpython/blob/nrfmicro/ports/nrf/boards/nrfmicro/pins.c
 
+## Modules
+
+To add modules to your board, download 5.x bundle from https://github.com/adafruit/Adafruit_CircuitPython_Bundle/releases and put files to your USB drive (you can find font5x8.bin in the examples folder). You will need a basic set of files (copy to the USB root):
+
+* /lib/adafruit_ble
+* /lib/adafruit_hid
+* /lib/adafruit_bus_device
+* /lib/adafruit_framebuf.mpy
+* /lib/adafruit_ssd1306.mpy
+* /font5x8.bin
+
 ## Keyboard example
 
 A minimal code that runs OLED, RGB, BLE, USB and key matrix and doesn't weight a ton:
@@ -73,13 +84,6 @@ while True:
 ```
 
 ### OLED
-
-To add modules to your board, download 5.x bundle from https://github.com/adafruit/Adafruit_CircuitPython_Bundle/releases and put files to your USB drive (you can find font5x8.bin in the examples folder).
-
-* /lib/adafruit_bus_device
-* /lib/adafruit_framebuf.mpy
-* /lib/adafruit_ssd1306.mpy
-* /font5x8.bin
 
 ```python
 import adafruit_ssd1306
