@@ -254,6 +254,10 @@ I've made a branch that runs on nrfmicro, working on it:
 
 * https://github.com/joric/python-keyboard/tree/nrfmicro
 
+A minimal code that runs OLED, RGB, BLE, USB and key matrix and doesn't weight a ton:
+
+* https://gist.github.com/joric/327fafcf40a8a8ccb93c9b7eb631100b
+
 ## References
 
 * https://github.com/adafruit/circuitpython/
