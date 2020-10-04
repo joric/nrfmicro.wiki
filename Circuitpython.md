@@ -18,7 +18,7 @@ You may compare configurations side by side here:
 
 ## Building
 
-(You don't really need to build it, just download the binary above.)
+(You don't really need to build the core, just download the binary above.)
 
 ```bash
 git clone https://github.com/joric/circuitpython
