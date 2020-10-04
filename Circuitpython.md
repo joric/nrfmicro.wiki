@@ -57,6 +57,11 @@ To add modules, download 5.x bundle from https://github.com/adafruit/Adafruit_Ci
 * /lib/neopixel.mpy
 * /font5x8.bin
 
+## Debugging
+
+Put the main code into `code.py` file on the USB drive root. All changes apply instantly after saving the file, no reset needed.
+To debug you just connect via UART, in that mode you can use Ctrl+C to break and/or Ctrl+D to reload and read the messages.
+
 ## Examples
 
 ### Keyboard example
@@ -64,9 +69,6 @@ To add modules, download 5.x bundle from https://github.com/adafruit/Adafruit_Ci
 A minimal code that runs OLED, RGB, BLE, USB and key matrix and doesn't weight a ton:
 
 * https://gist.github.com/joric/327fafcf40a8a8ccb93c9b7eb631100b
-
-Put it into the `code.py` file on the USB drive root. All changes apply instantly after saving the file, no reset needed.
-To see error messages just connect via UART, in that mode you can use Ctrl+C to break and/or Ctrl+D to reload and read the messages.
 
 ### Blink
 ```python
