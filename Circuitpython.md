@@ -47,7 +47,7 @@ Binary is saved to ports/nrf/build-nrfmicro/firmware.uf2. Configuration is in po
 
 ## Modules
 
-To add modules, download 5.x bundle from https://github.com/adafruit/Adafruit_CircuitPython_Bundle/releases and put files to internal USB drive (you can find font5x8.bin in the examples folder). Keyboard firmware usually needs a basic set of files:
+To add modules, download 5.x bundle from https://github.com/adafruit/Adafruit_CircuitPython_Bundle/releases and copy files to internal USB drive (you can find font5x8.bin in the examples folder). Keyboard firmware usually needs a basic set of modules:
 
 * /lib/adafruit_ble
 * /lib/adafruit_hid
