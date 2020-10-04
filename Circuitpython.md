@@ -2,13 +2,9 @@ With Circuitpython it's possible to make your keyboard configuration without rec
 
 ## Downloads
 
-### nRFMicro
-
 Download nRFMicro binary here (I forked the repository but haven't submitted the PR just yet), just drop it to the USB drive:
 
 * https://github.com/joric/circuitpython/releases/download/nrfmicro/adafruit-circuitpython-nrfmicro-en_US-6.0.0-beta.1.uf2
-
-### nice!nano
 
 nice!nano has its own binary hosted here: https://circuitpython.org/board/nice_nano (see [PR #3017](https://github.com/adafruit/circuitpython/pull/3017)):
 
