@@ -1,5 +1,7 @@
 With Circuitpython it's possible to make your keyboard configuration without recompiling, by editing text files on the USB drive.
 
+You just edit `code.py` file on the USB drive. All changes apply instantly after saving the file, no reset needed.
+
 ## Downloads
 
 Download nRFMicro binary here (I forked the repository but haven't submitted the PR just yet), just drop it to the USB drive:
@@ -24,7 +26,7 @@ A minimal code that runs OLED, RGB, BLE, USB and key matrix and doesn't weight a
 
 ## Building
 
-(You don't really need to build anything, you can just download the binary above.)
+(You don't really need to build anything, you can just download the circuitpython binary above.)
 
 ```bash
 git clone https://github.com/joric/circuitpython
@@ -52,8 +54,6 @@ Binary is saved to ports/nrf/build-nrfmicro/firmware.uf2. Configuration is in po
 ```
 
 ## Examples
-
-You just edit `code.py` file on the USB drive. All changes apply instantly after saving the file, no reset needed.
 
 ### Blink
 ```python
