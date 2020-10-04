@@ -25,6 +25,7 @@ To add modules, download 5.x bundle from https://github.com/adafruit/Adafruit_Ci
 * /lib/adafruit_bus_device
 * /lib/adafruit_framebuf.mpy
 * /lib/adafruit_ssd1306.mpy
+* /lib/neopixel.mpy
 * /font5x8.bin
 
 ## Keyboard example
@@ -99,9 +100,6 @@ oled.show()
 ```
 
 ### RGB
-
-You will need neopixel.mpy from the Adafruit mpy bundle, put it to the lib folder.
-
 ```python
 import neopixel
 import time
