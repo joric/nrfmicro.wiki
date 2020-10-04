@@ -18,7 +18,7 @@ You may compare configurations side by side here:
 
 ## Modules
 
-To add modules to your board, download 5.x bundle from https://github.com/adafruit/Adafruit_CircuitPython_Bundle/releases and put files to your USB drive (you can find font5x8.bin in the examples folder). You will need a basic set of files (copy to the USB root):
+To add modules, download 5.x bundle from https://github.com/adafruit/Adafruit_CircuitPython_Bundle/releases and put files to your USB drive (you can find font5x8.bin in the examples folder). You will need a basic set of files:
 
 * /lib/adafruit_ble
 * /lib/adafruit_hid
