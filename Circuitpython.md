@@ -250,9 +250,13 @@ class KMKKeyboard(_KMKKeyboard):
 
 ## python-keyboard firmware
 
-There's an alternative firmware that probably boots a little bit faster:
+There's an alternative firmware that boots a little bit faster:
 
 * https://github.com/makerdiary/python-keyboard
+
+I've made a branch that runs on nrfmicro, working on it:
+
+* https://github.com/joric/python-keyboard/tree/nrfmicro
 
 ## References
 
