@@ -115,8 +115,17 @@ for i in range(leds):
     pixels.show()
 ```
 
-
 ## Keyboard firmware
+
+### python-keyboard firmware
+
+There's a lightweight firmware that boots relatively fast:
+
+* https://github.com/makerdiary/python-keyboard
+
+I've made a branch that runs on nrfmicro, working on it (you can copypaste pieces from there):
+
+* https://github.com/joric/python-keyboard/tree/nrfmicro
 
 ### KMK firmware
 
@@ -252,16 +261,6 @@ class KMKKeyboard(_KMKKeyboard):
 ```
 
 ![](https://i.imgur.com/4VwBCxg.jpg)
-
-### python-keyboard firmware
-
-There's an alternative firmware that boots a little bit faster:
-
-* https://github.com/makerdiary/python-keyboard
-
-I've made a branch that runs on nrfmicro, working on it:
-
-* https://github.com/joric/python-keyboard/tree/nrfmicro
 
 ## References
 
