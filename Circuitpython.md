@@ -1,7 +1,5 @@
 With Circuitpython it's possible to make your keyboard configuration without recompiling, by editing text files on the USB drive.
 
-You just edit `code.py` file on the USB drive. All changes apply instantly after saving the file, no reset needed.
-
 ## Downloads
 
 Download nRFMicro binary here (I forked the repository but haven't submitted the PR just yet), just drop it to the USB drive:
@@ -23,6 +21,9 @@ You may compare configurations side by side here:
 A minimal code that runs OLED, RGB, BLE, USB and key matrix and doesn't weight a ton:
 
 * https://gist.github.com/joric/327fafcf40a8a8ccb93c9b7eb631100b
+
+Put it into the `code.py` file on the USB drive. All changes apply instantly after saving the file, no reset needed.
+To debug output and see error messages just connect via uart and press Ctrl+C to break and Ctrl+D to refresh as you edit through the firmware.
 
 ## Building
 
@@ -120,8 +121,6 @@ There's keyboard firmware (in progress) that uses Circuitpython (no BLE support 
 * https://github.com/KMKfw/kmk_firmware
 
 Unfortunately bluetooth version eats through 256K of RAM now and doesn't seem to work. You can try editing .py files on the USB drive but it's better to compile to save some RAM. Use `make compile` to build it (you will need circuitpython compiler from circuitpython package, built in the make -C mpy-cross stage). If you see `maximum recursion depth exceeded` that means you ran out of RAM. Try editing boot.py or something (e.g 2048+2048).
-
-To debug output and see error messages just connect via uart and press Ctrl+D to refresh as you edit through the firmware.
 
 You can try the following (you will need OLED libraries in your /lib directory, see examples above).
 
