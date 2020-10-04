@@ -4,7 +4,7 @@ This article is about nrf52 QMK branch, the most mature software up to date.
 * There's also an article about the new Zephyr-based ZMK firmware, it's work in progress but it's already functional: [[ZMK]]
 * Articles about QMK-based keyboards moved here: http://github.com/joric/qmk/wiki ([Jorne BLE](https://github.com/joric/qmk/wiki/jorne_ble) gets latest updates)
 * Also read about my take on open-sourcing the BLE-Micro-Pro "Default Firmware" bootloader: [[BMPAPI]] (doesn't work yet)
-* Also check out [[Circuitpython]] article, it's a new hip thing.
+* Also check out [[Circuitpython]] article, it's a new hip thing that already kind of works.
 
 If you got your nRFMicro without a preinstalled bootloader, read the [[Bootloader]] article first.
 
