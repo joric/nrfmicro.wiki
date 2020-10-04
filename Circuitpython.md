@@ -16,6 +16,12 @@ You may compare configurations side by side here:
 * https://github.com/adafruit/circuitpython/blob/master/ports/nrf/boards/nice_nano/pins.c
 * https://github.com/joric/circuitpython/blob/nrfmicro/ports/nrf/boards/nrfmicro/pins.c
 
+## Keyboard example
+
+A minimal code that runs OLED, RGB, BLE, USB and key matrix and doesn't weight a ton:
+
+* https://gist.github.com/joric/327fafcf40a8a8ccb93c9b7eb631100b
+
 ## Building
 
 (You don't really need to build anything, you can just download the binary above.)
@@ -253,10 +259,6 @@ There's an alternative firmware that boots a little bit faster:
 I've made a branch that runs on nrfmicro, working on it:
 
 * https://github.com/joric/python-keyboard/tree/nrfmicro
-
-A minimal code that runs OLED, RGB, BLE, USB and key matrix and doesn't weight a ton:
-
-* https://gist.github.com/joric/327fafcf40a8a8ccb93c9b7eb631100b
 
 ## References
 
