@@ -66,7 +66,7 @@ A minimal code that runs OLED, RGB, BLE, USB and key matrix and doesn't weight a
 * https://gist.github.com/joric/327fafcf40a8a8ccb93c9b7eb631100b
 
 Put it into the `code.py` file on the USB drive root. All changes apply instantly after saving the file, no reset needed.
-To see error messages just connect via UART, press Ctrl+C to break and Ctrl+D to reload as you edit through the firmware.
+To see error messages just connect via UART, press Ctrl+C to break execution and Ctrl+D to reload as you edit through the firmware.
 ### Blink
 ```python
 import time
