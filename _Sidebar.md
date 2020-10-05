@@ -1,7 +1,7 @@
 * [[Home]]
 * [[Alternatives]]
 * Hardware
-  * [[Soldering|Hardware]]
+  * [[Soldering]]
   * [[Pinout]]
   * [[Batteries]]
   * [[Socketing]]
@@ -9,7 +9,7 @@
   * [[PCBA]]
 * Software
   * [[Bootloader]]
-  * [[QMK|Software]]
+  * [[QMK]]
   * [[Bluemicro]]
   * [[BMPAPI]]
   * [[Circuitpython]]
