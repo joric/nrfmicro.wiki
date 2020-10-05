@@ -4,7 +4,7 @@ This article is about [nRFMicro 1.2](https://github.com/joric/nrfmicro/releases/
 
 * [Midmount USB-C connector for 1.6 mm PCBs](https://www.aliexpress.com/item/32998900371.html)
 * [10 uH inductor (0603 package)](https://www.aliexpress.com/item/32954292248.html)
-* [MCP73811](https://www.aliexpress.com/item/32977687533.html) (should also work with an old MCP73821, with 10K software PROG pulldown for 100 mA)
+* [MCP73811](https://www.aliexpress.com/item/32977687533.html) (should also work with an old MCP73821, with software PROG pulldown for 100 mA)
 * [Schottky 1N5819 diode is now SOD-323](https://www.aliexpress.com/item/32849879904.html) (smaller)
 * [820K and 2M resistors (0603 packages)](https://www.aliexpress.com/item/32847135098.html) for the battery voltage measuring circuit
 
