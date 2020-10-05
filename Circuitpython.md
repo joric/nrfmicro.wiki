@@ -59,14 +59,14 @@ To add modules, download 5.x bundle from https://github.com/adafruit/Adafruit_Ci
 * /lib/neopixel.mpy
 * /font5x8.bin
 
-![disk structure](https://i.imgur.com/wNM4q9C.jpg)
+![disk structure](https://i.imgur.com/MIyjgGA.png)
 
 ## Debugging
 
 Put the main code into `code.py` file on the USB drive root. All changes apply instantly after saving the file, no reset needed.
 To debug you just connect via UART, in that mode you can use Ctrl+C to break and/or Ctrl+D to reload and read the messages.
 
-![debugging](https://i.imgur.com/dR5yw2C.jpg)
+![debugging](https://i.imgur.com/dR5yw2C.png)
 
 ## Examples
 
