@@ -2,13 +2,15 @@
 * [[Alternatives]]
 * [[Archive]]
 * [[Status]]
-* [[Hardware]]
+* Hardware
+  * [[Hardware]]
   * [[Pinout]]
   * [[Batteries]]
   * [[Socketing]]
   * [[Issues]]
   * [[PCBA]]
-* [[Software]]
+* Software
+  * [[Software]]
   * [[Bootloader]]
   * [[Bluemicro]]
   * [[BMPAPI]]
