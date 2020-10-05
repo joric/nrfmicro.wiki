@@ -8,7 +8,7 @@
   * [[Batteries]]
   * [[Socketing]]
   * [[PCBA]]
-* **Software**
+* Software
   * [[Bootloader]]
   * [[QMK]]
   * [[Bluemicro]]
