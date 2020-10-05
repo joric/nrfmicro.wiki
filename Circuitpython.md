@@ -54,7 +54,7 @@ To debug you just connect via UART, in that mode you can use Ctrl+C to break and
 
 ## Modules
 
-To add modules, download 5.x bundle from https://github.com/adafruit/Adafruit_CircuitPython_Bundle/releases and copy files to internal USB drive (you can find font5x8.bin in the examples folder). Keyboard firmware usually needs a basic set of modules:
+To add modules, download 5.x bundle from https://github.com/adafruit/Adafruit_CircuitPython_Bundle/releases and copy files to internal USB drive (you can find font5x8.bin in the examples folder). Keyboard firmware needs basic set of modules:
 
 * /lib/adafruit_ble
 * /lib/adafruit_hid
