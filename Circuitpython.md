@@ -59,7 +59,7 @@ To add modules, download 5.x bundle from https://github.com/adafruit/Adafruit_Ci
 * /lib/neopixel.mpy
 * /font5x8.bin
 
-![disk structure](https://i.imgur.com/0rqZnKl.png)
+![disk structure](https://i.imgur.com/bLOzAnF.png)
 
 ## Debugging
 
