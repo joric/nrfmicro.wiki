@@ -1,6 +1,6 @@
 With Circuitpython it's possible to make your keyboard configuration without recompiling, by editing text files on the USB drive.
 
-Keyboard firmware is still in very early stages, there's no wireless split support just yet. Hope someone bridges this gap soon.
+Keyboard firmware is still in very early stages, there's no wireless split support just yet. Hope someone bridges this gap.
 
 ## Downloads
 
