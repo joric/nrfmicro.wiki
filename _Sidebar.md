@@ -12,8 +12,8 @@
 * Software
   * [[Bootloader]]
   * [[QMK]]
+    * [[BMPAPI]]
   * [[Bluemicro]]
   * [[ZMK]]
   * [[Circuitpython]]
-  * [[BMPAPI]]
 * [[Status]]
