@@ -26,7 +26,7 @@ cd ports/nrf
 make BOARD=nrfmicro
 ```
 
-Binary is saved to ports/nrf/build-nrfmicro/firmware.uf2. Configuration is in ports/nrf/boards/nrfmicro (I added more pins and removed XTAL requirement).
+Binary is saved to ports/nrf/build-nrfmicro/firmware.uf2. Configuration is in ports/nrf/boards/nrfmicro (I added more pins and removed XTAL requirement). This binary is basically chip-agnostic you may use it on all nRF52840-based boards, all pins are exposed.
 
 ```python
 >>> import board
