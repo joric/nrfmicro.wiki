@@ -2,6 +2,7 @@
 * [[Alternatives]]
 * Hardware
   * [[nRFMicro 1.3]]
+  * [[nRFMicro 1.1]]
   * [[Pinout]]
   * [[Batteries]]
   * [[Socketing]]
