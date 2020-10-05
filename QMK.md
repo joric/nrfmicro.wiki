@@ -218,6 +218,16 @@ uint16_t get_vcc() {
 }
 ```
 
+## Bluetooth pairing
+
+One could experience problems with Bluetooth pairing between the halves or to the computer.
+
+### Slave to Master
+Hardware shortcut that resets bonds on the slave keyboard could be hard to find. Check out the code, it's usually first 3 keys on the row0 (hold while powering on).
+
+### Master to computer
+Note that in the old version to reconnect master to the computer you had to restart advertising without whitelist yet again, it did not connect automatically (new define `ENABLE_STARTUP_ADV_NOLIST` fixes that issue). You also need to reset the bonds beforehand (it's easier on master, usually defined in the keymap).
+
 
 ## Alternative firmware
 
