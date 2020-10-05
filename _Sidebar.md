@@ -3,14 +3,14 @@
 * [[Archive]]
 * [[Status]]
 * Hardware
-  * [[Hardware|Soldering]]
+  * [[Soldering|Hardware]]
   * [[Pinout]]
   * [[Batteries]]
   * [[Socketing]]
   * [[Issues]]
   * [[PCBA]]
 * Software
-  * [[Software]]
+  * [[QMK|Software]]
   * [[Bootloader]]
   * [[Bluemicro]]
   * [[BMPAPI]]
