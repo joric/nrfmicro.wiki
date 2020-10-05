@@ -1,7 +1,8 @@
-* [[Home]]
-* [[Alternatives]]
-* [[Archive]]
-* [[Status]]
+* nRFMicro
+  * [[Home]]
+  * [[Alternatives]]
+  * [[Archive]]
+  * [[Status]]
 * Hardware
   * [[Soldering|Hardware]]
   * [[Pinout]]
