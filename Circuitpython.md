@@ -47,11 +47,6 @@ Binary is saved to ports/nrf/build-nrfmicro/firmware.uf2. Configuration is in po
 'TX', 'UART', 'VCC_OFF', 'VOLTAGE_MONITOR']
 ```
 
-## Debugging
-
-Put the main code into `code.py` file on the USB drive root. All changes apply instantly after saving the file, no reset needed.
-To debug you just connect via UART, in that mode you can use Ctrl+C to break and/or Ctrl+D to reload and read the messages.
-
 ## Modules
 
 To add modules, download 5.x bundle from https://github.com/adafruit/Adafruit_CircuitPython_Bundle/releases and copy files to internal USB drive (you can find font5x8.bin in the examples folder). Keyboard firmware needs basic set of modules:
@@ -63,6 +58,15 @@ To add modules, download 5.x bundle from https://github.com/adafruit/Adafruit_Ci
 * /lib/adafruit_ssd1306.mpy
 * /lib/neopixel.mpy
 * /font5x8.bin
+
+![disk structure](https://i.imgur.com/wNM4q9C.jpg)
+
+## Debugging
+
+Put the main code into `code.py` file on the USB drive root. All changes apply instantly after saving the file, no reset needed.
+To debug you just connect via UART, in that mode you can use Ctrl+C to break and/or Ctrl+D to reload and read the messages.
+
+![debugging](https://i.imgur.com/dR5yw2C.jpg)
 
 ## Examples
 
