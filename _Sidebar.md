@@ -1,8 +1,7 @@
-* nRFMicro
-  * [[Home]]
-  * [[Alternatives]]
-  * [[Archive]]
-  * [[Status]]
+* [[Home]]
+* [[Alternatives]]
+* [[Archive]]
+* [[Status]]
 * Hardware
   * [[Soldering|Hardware]]
   * [[Pinout]]
@@ -11,8 +10,8 @@
   * [[Issues]]
   * [[PCBA]]
 * Software
-  * [[QMK|Software]]
   * [[Bootloader]]
+  * [[QMK|Software]]
   * [[Bluemicro]]
   * [[BMPAPI]]
   * [[Circuitpython]]
