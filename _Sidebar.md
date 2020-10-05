@@ -1,7 +1,7 @@
 * [[Home]]
 * [[Alternatives]]
 * Hardware
-  * [[Soldering]]
+  * [[nRFMicro 1.3]]
   * [[Pinout]]
   * [[Batteries]]
   * [[Socketing]]
