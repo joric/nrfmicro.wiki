@@ -1,7 +1,5 @@
 ## Older Versions
 
-Mind that there is [devel](https://github.com/joric/nrfmicro/tree/devel) branch that is yet untested.
-
 #### 1.0
 
 * https://oshpark.com/shared_projects/qKXfBu0d
