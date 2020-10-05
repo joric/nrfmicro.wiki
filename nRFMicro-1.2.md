@@ -1,6 +1,6 @@
 Soldering is about the same as 1.1.
 
-This section is about [nRFMicro 1.2 Pre-Release](https://github.com/joric/nrfmicro/releases/tag/1.2) (this is the only board with the High Voltage mode aka internal LDO).
+This section is about [nRFMicro 1.2](https://github.com/joric/nrfmicro/releases/tag/1.2) (this is the only board with the High Voltage mode aka internal LDO).
 
 ![](https://camo.githubusercontent.com/ae36ecea435a864daee34be44c385d545a2e4400/68747470733a2f2f692e696d6775722e636f6d2f4c6e41757077342e6a7067)
 
