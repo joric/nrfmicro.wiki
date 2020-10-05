@@ -56,7 +56,7 @@ To add modules, download 5.x bundle from https://github.com/adafruit/Adafruit_Ci
 ## Debugging
 
 Put the main code into `code.py` file on the USB drive root. All changes apply instantly after saving the file, no reset needed.
-To debug you just connect via UART, in that mode you can use Ctrl+C to break and/or Ctrl+D to reload and read the messages.
+To debug you just connect to debugging console UART, then you can use Ctrl+C to break and/or Ctrl+D to reload and read the messages.
 
 ![debugging](https://i.imgur.com/dR5yw2C.png)
 
