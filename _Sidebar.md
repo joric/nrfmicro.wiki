@@ -3,7 +3,7 @@
 * [[Archive]]
 * [[Status]]
 * Hardware
-  * [[Hardware]]
+  * [[Hardware|Soldering]]
   * [[Pinout]]
   * [[Batteries]]
   * [[Socketing]]
