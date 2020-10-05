@@ -1,4 +1,4 @@
-This article is about [nRFMicro 1.2](https://github.com/joric/nrfmicro/releases/tag/1.2) (this is the only board with the High Voltage mode aka internal LDO).
+This article is about [nRFMicro 1.2](https://github.com/joric/nrfmicro/releases/tag/1.2) (this is the only board with the High Voltage mode that doesn't use external voltage regulator).
 
 ### Partlist update for 1.2
 
