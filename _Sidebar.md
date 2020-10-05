@@ -6,7 +6,6 @@
   * [[nRFMicro 1.1]]
   * [[Batteries]]
   * [[Socketing]]
-  * [[Issues]]
   * [[PCBA]]
 * Software
   * [[Bootloader]]
