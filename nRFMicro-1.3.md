@@ -1,8 +1,6 @@
 Older revisions including well tested and reversible 1.1 moved to [[Archive]].
 Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/releases) section.
 
-## nRFMicro 1.3
-
 ### PCBs
 
 * https://pcbs.io/share/rb5Oj ($3.77 for 4 pcs including international shipping from Miami, recommended)
