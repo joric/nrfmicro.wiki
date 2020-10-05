@@ -1,6 +1,5 @@
 * [[Home]]
 * [[Alternatives]]
-* [[Archive]]
 * Hardware
   * [[Soldering|Hardware]]
   * [[Pinout]]
@@ -15,4 +14,5 @@
   * [[BMPAPI]]
   * [[Circuitpython]]
   * [[ZMK]]
+* [[Archive]]
 * [[Status]]
