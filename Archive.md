@@ -69,16 +69,6 @@ Item | Pcs | Total | Paid | Shipped | Received | Days
 * Maybe remap pins the way it would not need to solder underside pins at all? There would be 18 GPIOs on the outer edge if we reuse XL1/XL2 and P0.18 (RESET) pins (see [[Pinout]]). Reusing RESET might be impossible though.
 
 
-## Bluetooth pairing
-
-One could experience problems with Bluetooth pairing between the halves or to the computer.
-
-### Slave to Master
-Hardware shortcut that resets bonds on the slave keyboard could be hard to find. Check out the code, it's usually first 3 keys on the row0 (hold while powering on).
-
-### Master to computer
-Note that in the old version to reconnect master to the computer you had to restart advertising without whitelist yet again, it did not connect automatically (new define `ENABLE_STARTUP_ADV_NOLIST` fixes that issue). You also need to reset the bonds beforehand (it's easier on master, usually defined in the keymap).
-
 
 ## Misc
 
