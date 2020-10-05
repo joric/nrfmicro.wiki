@@ -4,6 +4,7 @@
   * [[nRFMicro 1.3]]
   * [[nRFMicro 1.2]]
   * [[nRFMicro 1.1]]
+  * [[Archive]]
   * [[Pinout]]
   * [[Batteries]]
   * [[Socketing]]
@@ -15,5 +16,4 @@
   * [[ZMK]]
   * [[Circuitpython]]
   * [[BMPAPI]]
-* [[Archive]]
 * [[Status]]
