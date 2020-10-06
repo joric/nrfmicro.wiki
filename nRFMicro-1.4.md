@@ -6,10 +6,10 @@ This article is about the upcoming 1.4 revision. This revision is NOT TESTED.
 
 There are a few changes from 1.3:
 
-* Added pull-down resistor to output MOSFET so the gate is not floating.
-* Added status LED for charger
-* Removed PROG control from the charger, so it's not floating
 * Added USB and SWD headers
+* Added status LED for charger
+* Added pull-down resistor to output MOSFET so the gate is not floating.
+* Removed PROG control from the charger, so it's not floating too
 * Added XTAL footprint for 32768 Hz crystal (package 1610 package).
 
 All the details are the same as in 1.3 but you can also solder external crystal.
