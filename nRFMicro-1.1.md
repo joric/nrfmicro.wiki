@@ -255,6 +255,11 @@ Making wireless Jorne Classic 2.1 with nRFMicro 1.1:
 
 [![](http://img.youtube.com/vi/CsANtp6a3YU/hqdefault.jpg)](https://youtu.be/CsANtp6a3YU)
 
+nRFMicro 1.1 vs QMK nrf52 - RGB Sync
+
+[![](http://img.youtube.com/vi/db0lufQQNZY/hqdefault.jpg)](https://youtu.be/db0lufQQNZY)
+
+
 * https://youtu.be/ZUOJoJSWu-E video from [jpconstantineau](https://www.reddit.com/user/jpconstantineau) about E73 soldering
 * https://youtu.be/3ojTlSJr4NA another video from [jpconstantineau](https://www.reddit.com/user/jpconstantineau)
 * https://youtu.be/7bNX6ZIGcIc assembling nRFMicro 1.1
