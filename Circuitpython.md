@@ -272,3 +272,4 @@ class KMKKeyboard(_KMKKeyboard):
 * https://github.com/makerdiary/python-keyboard
 * https://forums.adafruit.com/viewtopic.php?f=60&t=163825 (how to hide msc on boot)
 * https://learn.adafruit.com/circuitpython-essentials/circuitpython-storage (how to use boot.py)
+* https://github.com/adafruit/circuitpython/issues/1015 (enable/disable msc on boot, in progress)
