@@ -1,5 +1,4 @@
-Older revisions including well tested and reversible 1.1 moved to [[Archive]].
-Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/releases) section.
+Schematic and gerbers are available in the [releases](https://github.com/joric/nrfmicro/releases) section.
 
 ### PCBs
 
