@@ -25,7 +25,11 @@ You can buy XTAL here:
 
 * https://www.aliexpress.com/item/33012635917.html
 
-### Pictures
+### Schematic
+
+![](https://i.imgur.com/ehomDg1.jpg)
+
+### PCB
 
 front|back
 ---|---
