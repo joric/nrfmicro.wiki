@@ -2,6 +2,10 @@ This article is about the upcoming 1.4 revision. This revision is NOT TESTED. Yo
 
 * https://github.com/joric/nrfmicro/tree/devel-1.4
 
+Direct link to gerbers:
+
+* https://github.com/joric/nrfmicro/raw/devel-1.4/hardware/nRFMicro1.4-Gerbers/nRFMicro1.4-Gerbers.rar
+
 ### Changes
 
 There are a few changes from 1.3:
@@ -29,10 +33,6 @@ You can buy XTAL here:
 ![](https://i.imgur.com/ehomDg1.jpg)
 
 ### PCB
-
-Direct link to gerbers:
-
-* https://github.com/joric/nrfmicro/raw/devel-1.4/hardware/nRFMicro1.4-Gerbers/nRFMicro1.4-Gerbers.rar
 
 front|back
 ---|---
