@@ -24,6 +24,8 @@ You can buy XTAL here:
 
 * https://www.aliexpress.com/item/33012635917.html
 
+### Pictures
+
 front|back
 ---|---
 ![](https://github.com/joric/nrfmicro/raw/devel-1.4/hardware/plot/nrfmicro-Front.png) | ![](https://github.com/joric/nrfmicro/raw/devel-1.4/hardware/plot/nrfmicro-Back.png)
