@@ -77,23 +77,6 @@ The 32.768 kHz external crystal (xtal) could improve battery life (just a tad, [
 
 There's an issue with Reset because GND is off by default, use tweezers on B- and RST instead of GND and RST to reset the module (double reset to open the USB drive). Software solution would be checking if usb is USB plugged in and enabling the power automatically (fixed in latest firmware). You can also send "dfu" to the serial port. Affected revisions are 1.0 and 1.1.
 
-### Videos
-
-Soldering and flashing nRFMicro 0.03 (https://youtu.be/hTTLyR1nII0):
-
-[![](http://img.youtube.com/vi/hTTLyR1nII0/hqdefault.jpg)](https://youtu.be/hTTLyR1nII0)
-
-Making wireless Jorne Classic 2.1 with nRFMicro 1.1:
-
-[![](http://img.youtube.com/vi/CsANtp6a3YU/hqdefault.jpg)](https://youtu.be/CsANtp6a3YU)
-
-* https://youtu.be/ZUOJoJSWu-E video from [jpconstantineau](https://www.reddit.com/user/jpconstantineau) about E73 soldering
-* https://youtu.be/3ojTlSJr4NA another video from [jpconstantineau](https://www.reddit.com/user/jpconstantineau)
-* https://youtu.be/7bNX6ZIGcIc assembling nRFMicro 1.1
-* https://youtu.be/CsANtp6a3YU assembling a wireless keyboard
-
-Youtube search:  https://www.youtube.com/results?search_query=nrfmicro
-
 ### TRRS cable messes up the Switch pin on nRFMicro 1.1
 
 nRFMicro powered directly from VCC pin (from TRRS) affects switch pin status.
@@ -265,3 +248,20 @@ SC1301A/B.
 Another possible solution (the best, IMO, and the cheapest one) is just using a 3.3V regulator for the output. So you get 3.3V regulated output AND a trigger (there's EN pin on the regulator) and the problem is solved! I'm using AP2112K-3.3-TRG1, they cost just $6 for 100 pcs, or 6 cents a piece:
 
 * https://www.aliexpress.com/item/32527338845.html (AP2112K-3.3-TRG1, $6 for 100 pcs)
+
+### Videos
+
+Soldering and flashing nRFMicro 0.03 (https://youtu.be/hTTLyR1nII0):
+
+[![](http://img.youtube.com/vi/hTTLyR1nII0/hqdefault.jpg)](https://youtu.be/hTTLyR1nII0)
+
+Making wireless Jorne Classic 2.1 with nRFMicro 1.1:
+
+[![](http://img.youtube.com/vi/CsANtp6a3YU/hqdefault.jpg)](https://youtu.be/CsANtp6a3YU)
+
+* https://youtu.be/ZUOJoJSWu-E video from [jpconstantineau](https://www.reddit.com/user/jpconstantineau) about E73 soldering
+* https://youtu.be/3ojTlSJr4NA another video from [jpconstantineau](https://www.reddit.com/user/jpconstantineau)
+* https://youtu.be/7bNX6ZIGcIc assembling nRFMicro 1.1
+* https://youtu.be/CsANtp6a3YU assembling a wireless keyboard
+
+Youtube search:  https://www.youtube.com/results?search_query=nrfmicro
