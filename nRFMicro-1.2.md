@@ -1,5 +1,9 @@
 This article is about [nRFMicro 1.2](https://github.com/joric/nrfmicro/releases/tag/1.2) (this is the only board that doesn't use voltage regulator).
 
+Downloads:
+
+* https://github.com/joric/nrfmicro/releases/tag/1.2
+
 ### Partlist update for 1.2
 
 * [Midmount USB-C connector for 1.6 mm PCBs](https://www.aliexpress.com/item/32998900371.html)
