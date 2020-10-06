@@ -1,0 +1,32 @@
+This article is about the upcoming 1.4 revision. This version is NOT TESTED.
+
+* https://github.com/joric/nrfmicro/tree/devel-1.4
+
+### Changes
+
+There are a few changes from 1.3:
+
+* Added pull-down resistor to output MOSFET so the gate is not floating.
+* Added status LED for charger
+* Removed PROG control from the charger, so it's fixed 10K now.
+* Added XTAL footprint for 32768 Hz crystal (package 1610 package).
+
+All the details are the same but you can also solder external crystal.
+
+* TP4054 can be replaced with XC6220B331MR-G (less leakage)
+* 1N5819 (350 mA schottky diode) can be replaced with [BAT60A (SOD-323), rated current is 3A](https://www.aliexpress.com/item/1005001498312983.html)
+
+### External crystal
+
+There are small crystals in 1610 package, similar to 0603 (1610 is 1.6 x 1.0mm, 0603 is 1.55 x 0.85 mm). They also can be soldered directly to the module.
+
+You can buy XTAL here:
+
+* https://www.aliexpress.com/item/33012635917.html
+
+front|back
+---|---
+![](https://github.com/joric/nrfmicro/raw/devel-1.4/hardware/plot/nrfmicro-Front.png) | ![](https://github.com/joric/nrfmicro/raw/devel-1.4/hardware/plot/nrfmicro-Back.png)
+
+
+
