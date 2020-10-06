@@ -251,10 +251,6 @@ Another possible solution (the best, IMO, and the cheapest one) is just using a 
 
 ### Videos
 
-Soldering and flashing nRFMicro 0.03 (https://youtu.be/hTTLyR1nII0):
-
-[![](http://img.youtube.com/vi/hTTLyR1nII0/hqdefault.jpg)](https://youtu.be/hTTLyR1nII0)
-
 Making wireless Jorne Classic 2.1 with nRFMicro 1.1:
 
 [![](http://img.youtube.com/vi/CsANtp6a3YU/hqdefault.jpg)](https://youtu.be/CsANtp6a3YU)
