@@ -1,10 +1,11 @@
 * [[Home]]
 * [[Alternatives]]
 * Hardware
+  * [[Upcoming revisions|nRFMicro 1.4]]
   * [[nRFMicro 1.3]]
   * [[nRFMicro 1.2]]
   * [[nRFMicro 1.1]]
-  * [[Older versions|Archive]]
+  * [[Older revisions|Archive]]
   * [[Pinout]]
   * [[Batteries]]
   * [[Socketing]]
