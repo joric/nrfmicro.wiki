@@ -35,5 +35,8 @@ front|back
 ---|---
 ![](https://github.com/joric/nrfmicro/raw/devel-1.4/hardware/plot/nrfmicro-Front.png) | ![](https://github.com/joric/nrfmicro/raw/devel-1.4/hardware/plot/nrfmicro-Back.png)
 
+Direct link to gerbers:
+
+* https://github.com/joric/nrfmicro/blob/devel-1.4/hardware/nRFMicro1.4-Gerbers/nRFMicro1.4-Gerbers.rar
 
 
