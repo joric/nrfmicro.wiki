@@ -1,4 +1,4 @@
-This article is about the upcoming 1.4 revision. This revision is NOT TESTED.
+This article is about the upcoming 1.4 revision. This revision is NOT TESTED. You're welcome to test it.
 
 * https://github.com/joric/nrfmicro/tree/devel-1.4
 
