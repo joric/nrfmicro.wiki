@@ -11,7 +11,7 @@ There are a few changes from 1.3:
 * Removed PROG control from the charger, so it's fixed 10K now.
 * Added XTAL footprint for 32768 Hz crystal (package 1610 package).
 
-All the details are the same but you can also solder external crystal.
+All the details are the same as in 1.3 but you can also solder external crystal.
 
 * TP4054 can be replaced with XC6220B331MR-G (less leakage)
 * 1N5819 (350 mA schottky diode) can be replaced with [BAT60A (SOD-323), rated current is 3A](https://www.aliexpress.com/item/1005001498312983.html)
