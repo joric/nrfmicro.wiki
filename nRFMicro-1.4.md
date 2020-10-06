@@ -14,7 +14,7 @@ There are a few changes from 1.3:
 * Added USB and SWD headers
 * Added status LED for charger
 * Added pull-down resistor to output MOSFET so the gate is not floating
-* Removed PROG control from the charger, so the charger pin is not floating
+* Charger PROG hardwired to GND via 10K, so the PROG pin is not floating
 * Added XTAL footprint for 32768 Hz crystal (1610 package).
 
 All the components are the same as in 1.3 but you can also solder external crystal.
