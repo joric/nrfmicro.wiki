@@ -33,7 +33,7 @@ You can buy XTAL here:
 
 Direct link to gerbers:
 
-* https://github.com/joric/nrfmicro/blob/devel-1.4/hardware/nRFMicro1.4-Gerbers/nRFMicro1.4-Gerbers.rar
+* https://github.com/joric/nrfmicro/raw/devel-1.4/hardware/nRFMicro1.4-Gerbers/nRFMicro1.4-Gerbers.rar
 
 front|back
 ---|---
