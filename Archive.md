@@ -84,3 +84,8 @@ Item | Pcs | Total | Paid | Shipped | Received | Days
 
 As of 2020-02-27 PCBS.io supports edge cuts but I'm still not getting proper oval slots, they must be properly pre-drilled.
 
+### Videos
+
+Soldering and flashing nRFMicro 0.03 (https://youtu.be/hTTLyR1nII0):
+
+[![](http://img.youtube.com/vi/hTTLyR1nII0/hqdefault.jpg)](https://youtu.be/hTTLyR1nII0)
