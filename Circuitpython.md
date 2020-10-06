@@ -270,3 +270,4 @@ class KMKKeyboard(_KMKKeyboard):
 * https://circuitpython.org/board/nice_nano/
 * https://github.com/KMKfw/kmk_firmware
 * https://github.com/makerdiary/python-keyboard
+* https://forums.adafruit.com/viewtopic.php?f=60&t=163825 (how to hide msc on boot)
