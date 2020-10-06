@@ -6,6 +6,7 @@ This article is about the upcoming 1.4 revision. This revision is NOT TESTED. Yo
 
 There are a few changes from 1.3:
 
+* USB-C shifted about 1mm forward
 * Added USB and SWD headers
 * Added status LED for charger
 * Added pull-down resistor to output MOSFET so the gate is not floating.
