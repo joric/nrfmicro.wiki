@@ -13,7 +13,7 @@ There are a few changes from 1.3:
 * USB-C shifted about 1mm forward
 * Added USB and SWD headers
 * Added pull-down resistor to output MOSFET so the gate is not floating
-* Added status LED and its resistor to indicate charging progress
+* Added status LED and its current limiting resistor to indicate charging
 * Charger PROG hardwired to GND via 10K, so the PROG pin is not floating
 * Added XTAL footprint for 32768 Hz crystal (1610 package).
 
