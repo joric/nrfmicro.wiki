@@ -19,7 +19,7 @@ All the details are the same as in 1.3 but you can also solder external crystal.
 
 ### External crystal
 
-There are small crystals in 1610 package, similar to 0603 (1610 is 1.6 x 1.0mm, 0603 is 1.55 x 0.85 mm). They also can be soldered directly to the module.
+There are small crystals in 1610 package, similar to 0603 (1610 is 1.6 x 1.0mm, 0603 is 1.55 x 0.85 mm). They also can be soldered directly to the module. There's a dedicated footprint now (Y1).
 
 You can buy XTAL here:
 
