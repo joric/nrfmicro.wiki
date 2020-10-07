@@ -22,7 +22,7 @@ All the components are the same as in 1.3 but you can also solder external cryst
 * TP4054 can be replaced with XC6220B331MR-G (less leakage)
 * 1N5819 (350 mA) may be replaced with 3A BAT60A: https://www.aliexpress.com/item/1005001498312983.html
 * Added crystal in 1610 package, similar to 0603: https://www.aliexpress.com/item/33012635917.html
-(1610 is 1.6 x 1.0mm, 0603 is 1.55 x 0.85 mm). There is a dedicated footprint (Y1). They also can be soldered directly to the module in the older revisions.
+(1610 is 1.6 x 1.0mm, 0603 is 1.55 x 0.85 mm). There is a dedicated footprint (Y1). They can be soldered directly to the module in the older revisions.
 
 ### Schematic
 
