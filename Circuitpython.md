@@ -274,6 +274,8 @@ pyb.usb_mode('VCP+HID') # act as a serial device and a mouse
 ```
 But Circuitpython has no pyb module, doesn't have machine module either.
 
+This feature while useful is not critical because wireless keyboards are usually not connected to USB.
+
 * https://github.com/adafruit/circuitpython/issues/1015 (enable/disable msc on boot, in progress)
 * https://learn.adafruit.com/circuitpython-essentials/circuitpython-storage (how to use boot.py)
 * https://forums.adafruit.com/viewtopic.php?f=60&t=163825 (how to hide msc on boot)
