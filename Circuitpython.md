@@ -265,16 +265,15 @@ class KMKKeyboard(_KMKKeyboard):
 
 ## Hiding USB drive on boot
 
-Looks like it's still a feature in progress. Micropython has pyb module for that that you can use in `boot.py`:
+Looks like it's still a feature in progress. Micropython has pyb module for that that you can use in `boot.py` to hide MSC:
 
 ```python
 import pyb
-pyb.usb_mode('VCP+MSC') # act as a serial and a storage device
+#pyb.usb_mode('VCP+MSC') # act as a serial and a storage device
 pyb.usb_mode('VCP+HID') # act as a serial device and a mouse
 ```
-But Circuitpython has no pyb module, doesn't have machine module either.
 
-This feature while useful is not critical because wireless keyboards are usually not connected to USB.
+Circuitpython has no pyb or machine modules. This feature while useful is not critical because wireless keyboards are usually not connected to USB.
 
 * https://github.com/adafruit/circuitpython/issues/1015 (enable/disable msc on boot, in progress)
 * https://learn.adafruit.com/circuitpython-essentials/circuitpython-storage (how to use boot.py)
