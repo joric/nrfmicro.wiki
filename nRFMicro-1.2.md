@@ -128,7 +128,7 @@ You might need to file the sides of the E73 module a little bit (it needs to be 
 
 Video:
 
-[![](http://img.youtube.com/vi/ckfX9zsFPag/maxresdefault.jpg)](https://youtu.be/ckfX9zsFPag)
+[![](http://img.youtube.com/vi/ckfX9zsFPag/hqdefault.jpg)](https://youtu.be/ckfX9zsFPag)
 
 ### Soldering issues
 
