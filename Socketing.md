@@ -60,7 +60,7 @@ Those sockets work with square PLS pins. PBS also compatible with PBD/PLD (doubl
 
 They are called "Con-through" also known as "Spring pin header", made by Mac8, a Japan company, they sell mostly in Japan.
 
-* https://keycapsss.com/keyboard-parts/parts/91/spring-loaded-pin-headers-12-pin-2pcs-conthrough (cheapest option)
+* https://keycapsss.com/keyboard-parts/parts/91/spring-loaded-pin-headers-12-pin-2pcs-conthrough (cheapest with shipping)
 * https://yushakobo.jp/shop/a01mc-00 (yushakobo store, usually in stock)
 * https://talpkeyboard.stores.jp/items/5e056626d790db16e2889233 (less taxes than on yushakobo)
 
