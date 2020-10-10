@@ -52,6 +52,16 @@ The pins are 10.0 x 0.6mm, gold plated, very strurdy and fit snugly. They're too
 
 ![](https://i.imgur.com/kOk95gV.jpg)
 
+
+## Peel-A-Way
+
+Super-low-profile sockets for 0.45 - 0.5mm pins, outer diameter is about 1mm (Corne PCBs use 0.85mm, so they won't fit).
+
+* https://keeb.io/products/peel-a-way-sockets-for-pro-micros ($2.49 a strip of 82 pins)
+
+![](https://cdn.shopify.com/s/files/1/1851/5125/products/image_7c7481c9-fce2-4f3f-9fc9-67f311ccc2cd_530x@2x.jpg)
+
+
 ## Dupont (PBS) headers
 
 Those sockets work with square PLS pins. PBS also compatible with PBD/PLD (double row) and BLS/BLD (crimping) connectors.
@@ -77,14 +87,6 @@ Specifications: https://www.mac8sdk.co.jp/uploads/entry_meta/file_value/1117/mac
 They DO NOT NEED SOLDERING, do not solder them, they're too expensive for that, use them as press-fit headers only.
 
 ![](https://keycapsss.com/media/image/59/6e/46/spring-loaded-pin-headers-12-pin-conthrough-1.jpg)
-
-## Peel-A-Way
-
-Super-low-profile sockets for 0.45 - 0.5mm pins, outer diameter is about 1mm (Corne PCBs use 0.85mm, so they won't fit).
-
-* https://keeb.io/products/peel-a-way-sockets-for-pro-micros ($2.49 a strip of 82 pins)
-
-![](https://cdn.shopify.com/s/files/1/1851/5125/products/image_7c7481c9-fce2-4f3f-9fc9-67f311ccc2cd_530x@2x.jpg)
 
 ## Millmax
 
