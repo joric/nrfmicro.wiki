@@ -87,7 +87,6 @@ TL;DR install msys2, read (or run) [qmk/util/msys2_install.sh](https://github.co
 
 #### Windows and ARM toolchain
 
-
 Couldn't make it work but you could start from here:
 
 * https://distortos.org/documentation/arm-toolchain-windows/
@@ -96,6 +95,52 @@ Couldn't make it work but you could start from here:
 
 The easiest way is to install nRF52 boards from Arduino IDE and add toolchain to the path.
 "Bleeding edge" ARM toolchain also looks promising, but needs rebuilding.
+
+#### Mac OS X
+
+##### Equipment
+- MacOS Mojave 10.14.4
+- MacBook Pro (Retina, 13-inch, Late 2012)
+- nRF52-DK (PCA10040)
+
+##### Toolchain Setup
+1. Install GCC
+  ```
+  brew tap PX4/homebrew-px4
+  brew update
+  brew install gcc-arm-none-eabi
+  ```
+
+2. Download and unzip inside ```~/Development/nRF52/```
+  - [nRF5-SDK 15.3.0](https://www.nordicsemi.com/-/media/Software-and-other-downloads/SDKs/nRF5/Binaries/nRF5SDK153059ac345.zip) in ```SDK_15.3.0``` folder
+  - [nRF5 Command Line Tools 9.8.1](https://www.nordicsemi.com/-/media/Software-and-other-downloads/Desktop-software/nRF5-command-line-tools/sw/nRF-Command-Line-Tools_9_8_1_OSX.tar) in ```CLT_9.8.1``` folder
+
+3. Symlink command line tools
+  ```
+  ln -s ~/Development/nRF52/CLT_9.8.1/nrfjprog/nrfjprog /usr/local/bin/nrfjprog
+  ln -s ~/Development/nRF52/CLT_9.8.1/mergehex/mergehex /usr/local/bin/mergehex
+  ```
+
+4. Change the nRF SDK to use my version of arm-gcc changing the file ```~/Development/nRF52/SDK_15.3.0/components/toolchain/gcc/Makefile.posix``` to reflect the location of my homebrew installed version
+  ```
+  GNU_INSTALL_ROOT := /usr/local/Cellar/gcc-arm-none-eabi/20180627/bin
+  GNU_VERSION := 7.3.1
+  GNU_PREFIX := arm-none-eabi
+  ```
+
+5. Install [J-Link Software and Documentation pack for MacOSX 6.44e](https://www.segger.com/downloads/jlink/JLink_MacOSX.pkg)
+
+##### Testing
+```
+cd ~/Development/nRF52/SDK_15.3.0/examples/peripheral/blinky/pca10040/blank/armgcc
+make
+make flash
+```
+
+##### Credits
+A concise version of Aaron Eiche's [Programming an nRF52 on a Mac](https://aaroneiche.com/2016/06/01/programming-an-nrf52-on-a-mac/)
+
+(Mac OS guide taken from [here](https://gist.github.com/cheburashka/c74840823cde609a5ec379c9440fc0fe).)
 
 ## Debugging
 
