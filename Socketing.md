@@ -14,7 +14,11 @@ This article is about nRFMicro socketing. Read the [[Batteries]] article about s
 
 ## Needle pins
 
-There are mill max pins that are very expensive (about $5 for 50 pins, shipping is not included). Pins are 0.51 x 6.35 mm.
+There are mill max pins that are very expensive (about $5 for 50 pins, shipping is not included). Pins are 0.51 x 6.35 mm:
+
+* https://www.digikey.com/product-detail/en/3320-0-00-15-00-00-03-0/ED1134-ND/4147392
+
+You can also buy pins along with millmax low profile sockets:
 
 * https://keycapsss.com/keyboard-parts/parts/100/single-row-socket-headers-pins-mill-max-series-315
 
