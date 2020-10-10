@@ -48,7 +48,7 @@ There are also RGBW 5-pin headers that you can loot for pins and they're relativ
 
 ![](https://i.imgur.com/I1IknvY.jpg)
 
-The pins are 10.0 x 0.6mm, gold plated, very strurdy and fit snugly. Sadly they're too thick for peel-a-way sockets.
+The pins are 10.0 x 0.6mm, gold plated, very strurdy and fit snugly. They're too thick for peel-a-way sockets (need 0.5mm).
 
 ![](https://i.imgur.com/kOk95gV.jpg)
 
