@@ -1,4 +1,4 @@
-This article is about nrf52 QMK branch, the most mature wireless software up to date.
+This article is about nrf52 QMK branch, the most mature wireless keyboard firmware up to date.
 
 * There's an article about alternative firmware by [jpconstantineau](https://github.com/jpconstantineau), it's much simpler than QMK (recommended!): [[Bluemicro]]
 * There's also an article about the new Zephyr-based ZMK firmware, it's work in progress but it's already functional: [[ZMK]]
