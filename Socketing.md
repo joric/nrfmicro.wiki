@@ -16,10 +16,9 @@ This article is about nRFMicro socketing. Read the [[Batteries]] article about s
 
 There are mill max pins that are very expensive (about $5 for 50 pins, shipping is not included). Pins are 0.51 x 6.35 mm.
 
-* https://www.digikey.com/product-detail/en/3320-0-00-15-00-00-03-0/ED1134-ND/4147392
-* https://splitkb.com/products/mill-max-low-profile-sockets
+* https://keycapsss.com/keyboard-parts/parts/100/single-row-socket-headers-pins-mill-max-series-315
 
-![](https://cdn.shopify.com/s/files/1/0227/9171/6941/products/With_Socket_Strip-00295_1000x1000.jpg)
+![](https://keycapsss.com/media/image/53/3e/23/through-hole-connector-single-row-socket-headers-series-315-0.jpg)
 
 There are also 0.5 mm pins on TaoBao (haven't tried):
 
