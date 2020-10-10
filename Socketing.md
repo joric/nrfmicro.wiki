@@ -64,7 +64,7 @@ They are called "Con-through" also known as "Spring pin header", made by Mac8, a
 * https://yushakobo.jp/shop/a01mc-00 (yushakobo store, usually in stock)
 * https://talpkeyboard.stores.jp/items/5e056626d790db16e2889233 (less taxes than on yushakobo)
 
-Getting 4 pieces from yushakobo via [zenmarket.jp](https://zenmarket.jp) costed ~$20 (220*4+300+300+560=2040 JPY) including fees and shipping.
+Getting 4 pieces from yushakobo via [zenmarket.jp](https://zenmarket.jp) costed ~$20 (220*4+300+300+560=2040 JPY), it's about $30 now.
 
 They are 2.5mm tall and support 0.85 mm holes max, won't hold in blue Pro Micros, barely hold in black Pro Micros, but work well with nRFMicro, BLE Micro Pro and nice!nano (you will also need counterpart PCBs with 0.85mm holes, i.e. Corne).
 
