@@ -14,7 +14,7 @@ Downloads:
 
 ![](https://camo.githubusercontent.com/ae36ecea435a864daee34be44c385d545a2e4400/68747470733a2f2f692e696d6775722e636f6d2f4c6e41757077342e6a7067)
 
-![](https://i.imgur.com/YmXBpLk.jpg)
+![](https://i.imgur.com/3ejd8QC.jpg)
 
 ### Schematic
 
