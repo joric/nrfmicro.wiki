@@ -4,7 +4,7 @@ This article is about the upcoming 1.4 revision by [Ariamelon](https://github.co
 
 PCBS.io:
 
-https://pcbs.io/share/zk3qx
+* https://pcbs.io/share/zk3qx
 
 Gerbers:
 
