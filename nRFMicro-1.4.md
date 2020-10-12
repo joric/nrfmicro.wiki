@@ -2,6 +2,10 @@ This article is about the upcoming 1.4 revision by [Ariamelon](https://github.co
 
 * https://github.com/joric/nrfmicro/tree/devel-1.4
 
+PCBS.io:
+
+https://pcbs.io/share/zk3qx
+
 Gerbers:
 
 * https://github.com/joric/nrfmicro/raw/devel-1.4/hardware/plot/nrfmicro_gerbers_20201012_101356.zip
