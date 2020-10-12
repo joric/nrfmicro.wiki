@@ -2,10 +2,6 @@ This article is about the upcoming 1.4 revision by [Ariamelon](https://github.co
 
 * https://github.com/joric/nrfmicro/tree/devel-1.4
 
-Direct link to gerbers:
-
-* https://github.com/joric/nrfmicro/raw/devel-1.4/hardware/nRFMicro1.4-Gerbers/nRFMicro1.4-Gerbers.rar
-
 ### Changes
 
 There are a few changes from 1.3:
