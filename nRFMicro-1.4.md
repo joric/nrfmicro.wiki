@@ -2,6 +2,10 @@ This article is about the upcoming 1.4 revision by [Ariamelon](https://github.co
 
 * https://github.com/joric/nrfmicro/tree/devel-1.4
 
+Gerbers:
+
+* https://github.com/joric/nrfmicro/blob/devel-1.4/hardware/plot/nrfmicro_gerbers_20201012_101356.zip
+
 ### Changes
 
 There are a few changes from 1.3:
