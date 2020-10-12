@@ -15,6 +15,8 @@ If you want it opensourced, bug @_gonnok here: https://discord.gg/MqufYtS.
 
 As of May 2020 I have no idea if he is going to opensource this closed source blob. I can't even tell if he has slightest intention to do so or not. Closed source aside, there's a duplication of so much stuff so it ends up with its own matrix, encoder, etc. implementation rather than implementing the current GPIO interface, so it still [won't get merged in its current form](https://discord.com/channels/440868230475677696/473506116718952450/689250971653636111).
 
+_You can actually redefine pins for you custom hardware with the standard BMP bootloader if you use nrf_gpio_pin_read() instead of read_pin() in the QMK (see matrix_basic.c file). You can start from my "[Older version](#older-version)" setup below (dev/ble_micro_pro QMK branch with nRF52 SDK dependencies). It breaks licensing, but you get useful BMP features, such as JSON config files._
+
 **Contents**
 
 - [Repositories](#repositories)
@@ -67,8 +69,6 @@ I haven't even tried calling BLE softdevice functions from the blob, probably th
 
 * 2020-06-25 Trying to run USB CDC in nrf5x (hangs in app_usbd_power_events_enable, only works as a single app)
 * 2020-06-24 Created launcher, QMK, nrf5x and minimal configurations (exported at 0xA0000), calls API, blinks.
-
-_You can actually redefine pins for you custom hardware with the standard BMP bootloader if you use nrf_gpio_pin_read() instead of read_pin() in the QMK (see matrix_basic.c file). You can start from my "[Older version](#older-version)" setup below (dev/ble_micro_pro QMK branch with nRF52 SDK dependencies). It breaks licensing, but you get useful BMP features, such as JSON config files._
 
 ### Uploading
 
