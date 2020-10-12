@@ -1,9 +1,5 @@
 BMPAPI stands for BLE-Micro-Pro API. My open source version doesn't really work for now, see [[QMK]] for working stuff.
 
-**News**
-
-_You can actually redefine pins for you custom hardware with the standard BMP bootloader if you use nrf_gpio_pin_read() instead of read_pin() in the QMK (see matrix_basic.c file). You can start from my "[Older version](#older-version)" setup below (dev/ble_micro_pro QMK branch with nRF52 SDK dependencies). It breaks licensing, but you get useful BMP features, such as JSON config files._
-
 ## Disclaimer
 
 There's a QMK [dev/ble_micro_pro branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro) (based on the abandoned [nrf52 branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52))
@@ -71,6 +67,8 @@ I haven't even tried calling BLE softdevice functions from the blob, probably th
 
 * 2020-06-25 Trying to run USB CDC in nrf5x (hangs in app_usbd_power_events_enable, only works as a single app)
 * 2020-06-24 Created launcher, QMK, nrf5x and minimal configurations (exported at 0xA0000), calls API, blinks.
+
+_You can actually redefine pins for you custom hardware with the standard BMP bootloader if you use nrf_gpio_pin_read() instead of read_pin() in the QMK (see matrix_basic.c file). You can start from my "[Older version](#older-version)" setup below (dev/ble_micro_pro QMK branch with nRF52 SDK dependencies). It breaks licensing, but you get useful BMP features, such as JSON config files._
 
 ### Uploading
 
