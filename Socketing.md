@@ -1,16 +1,10 @@
 This article is about nRFMicro socketing. Read the [[Batteries]] article about specific batteries.
 
-## References
-
-* http://www.40percent.club/2018/03/sockets.html (article about sockets)
-* http://www.40percent.club/p/socketing-pro-micro.html (article about socketing a Pro Micro)
-
 ## Needle pin headers
 
 * https://www.aliexpress.com/item/32980406694.html (4.5mm tall sockets I'm currently using with 301230 batteries)
 
 ![](https://ae01.alicdn.com/kf/HTB1StOUJwHqK1RjSZJnq6zNLpXaO.jpg)
-
 
 ## Needle pins
 
@@ -139,3 +133,8 @@ Despite the semi-conical shape they work pretty unreliably, need switch plate an
 
 Upd. checked out 1.3x3.5mm rivets, they are pretty loose. I don't know what the hell I was thinking. Maybe try shorter ones.
 
+
+## References
+
+* http://www.40percent.club/2018/03/sockets.html (article about sockets)
+* http://www.40percent.club/p/socketing-pro-micro.html (article about socketing a Pro Micro)
