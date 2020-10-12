@@ -25,7 +25,7 @@ All the components are the same as in 1.3 but you can also solder external cryst
 
 * XC6220B331MR-G (less leakage) can be replaced with a regular TP4054 
 * 1N5819 (350 mA) may be replaced with 3A BAT60A: https://www.aliexpress.com/item/1005001498312983.html
-* Board supports 32.768K crystal in 1610 package: https://www.aliexpress.com/item/33012635917.html, 1610 (1.6x1.0mm) is similar to 0603 (1.55x0.85mm),  They also can be soldered directly on top of the wireless module in the older revisions.
+* Board supports 32.768K crystal in 1610 package: https://www.aliexpress.com/item/33012635917.html, 1610 (1.6x1.0mm) is similar to 0603 (1.55x0.85mm),  they also can be soldered directly on top of the wireless module in the older revisions.
 
 ### Schematic
 
