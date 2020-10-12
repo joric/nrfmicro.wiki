@@ -265,7 +265,7 @@ class KMKKeyboard(_KMKKeyboard):
 
 ## Hiding USB drive on boot
 
-Looks like it's still a feature in progress. Micropython has pyb module for that that you can use in `boot.py` to hide MSC:
+Looks like it's still a feature in progress. Micropython has pyb module that you can use in `boot.py` to hide MSC:
 
 ```python
 import pyb
