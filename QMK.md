@@ -49,14 +49,7 @@ WSL1 is 10+ times faster than WSL2 if you work with NTFS partition. You will nee
 
 `sudo apt-get install make gcc unzip wget zip gcc-avr binutils-avr avr-libc dfu-programmer dfu-util gcc-arm-none-eabi binutils-arm-none-eabi libnewlib-arm-none-eabi`
 
-You can build nrf52 QMK fork as so (paths are WSL-compatible):
-
-```
-make git-submodule
-export NRFSDK15_ROOT=/mnt/c/SDK/nRF5_SDK_15.0.0_a53641a
-make ergo42_ble/master
-make ergo42_ble/slave
-```
+Make sure that arm-gcc --version is at least 5.4.0 (I'm using WSL on Windows 10 with Ubuntu 18.04).
 
 You might need to patch the makefile tmk_core/nrf.mk beforehand if you're using WSL.
 
@@ -73,7 +66,14 @@ You might need to patch the makefile tmk_core/nrf.mk beforehand if you're using 
 + LDFLAGS += -Wl,--no-wchar-size-warning
 ```
 
-Also make sure that arm-gcc --version is at least 5.4.0 (I'm using WSL on Windows 10 with Ubuntu 18.04).
+You can build nrf52 QMK fork as so (paths are WSL-compatible):
+
+```
+make git-submodule
+export NRFSDK15_ROOT=/mnt/c/SDK/nRF5_SDK_15.0.0_a53641a
+make ergo42_ble/master
+make ergo42_ble/slave
+```
 
 You have to flash Master and Slave firmwares separately, there's no unified firmware for both halves.
 
