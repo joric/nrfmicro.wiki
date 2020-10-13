@@ -1,6 +1,6 @@
 This board does not need a hot air station, and can be done entirely with a soldering iron.
 
-## Misc
+### Misc
 
 The soldering scheme for all the boards is about the same as for 1.0. Previous versions moved to [[Archive]].
 
