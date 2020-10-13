@@ -23,7 +23,7 @@ Use any spare through-hole LED for testing. Connect LED+ to VCC pin and test all
 
 ### Solder Jumpers
 
-Revisions 0.03 to 1.1 use 16 solder jumpers to keep the antenna side up. This is useful to maximize drop-in compatibility (many split keyboards use upside down mounted Pro Micros) especially if hotswap headers are already soldered.
+Revisions 0.03 to 1.1 use 16 solder jumpers to keep the antenna side up. This is useful to maximize drop-in compatibility (many split keyboards use upside down mounted Pro Micros) especially if hotswap headers are already pre-soldered.
 
 * regular Pro Micro - solder jumpers on the antenna side (bluetooth module side)
 * flipped Pro Micro - solder jumpers on the on/off switch side (keeps antenna side up) 
