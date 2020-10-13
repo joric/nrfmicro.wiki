@@ -39,6 +39,8 @@ Q2   |C88051|1|SOT-23-3 | AO3406 | N-MOSFET   |[$0.95 / 50](https://www.aliexpre
 
 ![](https://i.imgur.com/yiNclo1.jpg)
 
+Put some kapton tape over MicroUSB pads before soldering top-mount USB-C (revisions 0.01 to 1.1). It works fine without that (there's a small gap) but it's better to make sure that they are insulated.
+
 There are 16 solder jumpers that are responsible for which side is up (see the [[Soldering]] article).
 
 ### Indicator LEDs
