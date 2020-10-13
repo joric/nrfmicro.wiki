@@ -2,16 +2,16 @@ These boards do not need a hot air station and may be done entirely with a solde
 
 ### USB connector
 
+Put some kapton tape over MicroUSB pads before soldering top-mount USB-C (revisions 0.01 to 1.1). It works fine without that (there's a small gap) but it's better to make sure that they are insulated.
+
 USB connectors solder just fine with a drag-soldering technique. Spread a small amount of flux paste over the pins and slowly drag the solder tip with a small amound of solder over them left to right (you don't even really need to drag, just touch them up a little).
 Remove solder bridges if any. Solder the connector mounts the usual way.
 
-Put some kapton tape over MicroUSB pads before soldering top-mount USB-C (revisions 0.01 to 1.1). It works fine without that (there's a small gap) but it's better to make sure that they are insulated.
-
 ### Bluetooth module
 
-All inner pads are through-hole (0.4 mm) to support hand-soldering. Pre-tin and flux all the inner pads both on the module and the PCB. Use solder wick to level the module. After soldering the outer pads, reheat and add solder to the inner pads from the other side. If there's no connection, scrape the pads with a thin wire through the holes and add more solder if needed.
-
 E73 modules are a little bit too [large](https://i.imgur.com/0ePD3N0.jpg) to fit between two PLC headers when the board is flipped, so you might want to file the sides a little bit (~0.1mm) before soldering.
+
+All inner pads are through-hole (0.4 mm) to support hand-soldering. Pre-tin and flux all the inner pads both on the module and the PCB. Use solder wick to level the module. After soldering the outer pads, reheat and add solder to the inner pads from the other side. If there's no connection, scrape the pads with a thin wire through the holes and add more solder if needed.
 
 For testing you will need to flash the bootloader first, see [[Bootloader]] article. Then use this firmware file to check continuity:
 
