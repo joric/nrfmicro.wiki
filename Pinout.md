@@ -52,7 +52,7 @@ The underside pin P0.12 (apparently) cannot be used for I2C which has pull-down 
 
 Note you can't traceroute [[nice!nano|Alternatives#nicenano]] pinout because e73 module lacks 0.11, 1.15 (side pins), and 1.01, 1.07 (back pins).
 
-There are 7 free pins on the underside. You can also solder to some pins on the top of the module (at least XL1/XL2 are free). So 9 free pins overall, maybe more if you reuse some pins. See [[Pinout]] (there's no lack of free pins on that board).
+There are 7 free pins on the underside. You can also solder to some pins on the top of the module (at least XL1/XL2 are free). So 9 free pins overall, maybe more if you reuse some pins (there's no lack of free pins on this board).
 
 ![](https://i.imgur.com/3Yoh5ml.jpg)
 
