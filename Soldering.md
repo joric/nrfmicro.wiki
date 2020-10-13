@@ -1,12 +1,12 @@
 These boards do not need a hot air station and may be done entirely with a soldering iron.
 
-### USB connector
+### Soldering USB connector
 
 Put some tape over MicroUSB pads before soldering the top mount USB-C connector for the combo USB-C/MicroUSB footprints. It works fine without that (there's a small gap) but it's better to make sure that they are insulated.
 
 USB connector pins solder just fine using a drag-soldering technique. Spread a small amount of flux paste over the pins and slowly drag the solder tip with a small amound of solder over them left to right. Remove excess solder with a soldering iron.
 
-### Module
+### Soldering the module
 
 E73 modules are a little bit too [large](https://i.imgur.com/0ePD3N0.jpg) to fit between two PLC headers when the board is flipped, so you might want to file the sides a little bit (~0.1mm) before soldering.
 
