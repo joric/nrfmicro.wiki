@@ -13,6 +13,8 @@ E73 modules are a little bit too wide ([picture](https://i.imgur.com/0ePD3N0.jpg
 
 All inner pads are through-hole (0.4 mm) to support hand-soldering. Pre-tin and flux all the inner pads both on the module and the PCB. Use solder wick to remove excess solder and level the module. After soldering the outer pads, reheat and add solder to the inner pads from the other side. If there's no connection, scrape the pads with a thin wire through the holes and add more solder if needed.
 
+### Testing
+
 For testing you will need to flash the bootloader first, see [[Bootloader]] article. Then use this firmware file to check continuity:
 
 * [blink.uf2](https://github.com/joric/qmk_firmware/raw/nrf52-jorne/keyboards/jorne_ble/precompiled/blink.uf2) (precompiled binary from [blink.c](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/slave/blink.c) source code, copy to the USB drive)
