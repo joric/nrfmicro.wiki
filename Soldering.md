@@ -30,6 +30,7 @@ Revisions 0.03 to 1.1 use 16 solder jumpers to keep the antenna side up. This is
 
 Top 4 rows of pins can be flipped by those jumpers, bottom 8 rows of pins could be just remapped, see [custom_board.h](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/board/custom_board.h) (build with `CFLAGS +=-DFLIPPED_NRFMICRO`).
 
+Newer revisions don't have those jumpers and supposed to be installed antenna side down.
 
 ### Unshielding the module
 
