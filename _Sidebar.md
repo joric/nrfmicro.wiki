@@ -6,9 +6,9 @@
   * [[nRFMicro 1.2]]
   * [[nRFMicro 1.1]]
   * [[Archive]]
-  * [[Soldering]]
   * [[Pinout]]
   * [[Batteries]]
+  * [[Soldering]]
   * [[Socketing]]
   * [[PCBA]]
 * Software
