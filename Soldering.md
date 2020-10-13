@@ -7,7 +7,7 @@ Remove solder bridges if any. Then solder the connector mounts the usual way.
 
 Put some kapton tape over MicroUSB pads before soldering top-mount USB-C (revisions 0.01 to 1.1). It works fine without that (there's a small gap) but it's better to make sure that they are insulated.
 
-### Soldering the module
+### Soldering Bluetooth module
 
 All inner pads are through-hole (0.4 mm) to support hand-soldering. Pre-tin and flux all the inner pads both on the module and the PCB. Use solder wick to remove excess solder and level the module. After soldering the outer pads, add more solder to the inner pads from the other side. If there's no connection, reheat and scrape the pads with a thin wire through the holes.
 
