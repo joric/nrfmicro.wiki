@@ -1,13 +1,13 @@
 These boards do not need a hot air station and may be done entirely with a soldering iron.
 
-### Soldering USB connector
+### USB connector
 
 USB connectors solder just fine with a drag-soldering technique. Spread a small amount of flux paste over the pins and slowly drag the solder tip with a small amound of solder over them left to right (you don't even really need to drag, just touch them up a little).
 Remove solder bridges if any. Solder the connector mounts the usual way.
 
 Put some kapton tape over MicroUSB pads before soldering top-mount USB-C (revisions 0.01 to 1.1). It works fine without that (there's a small gap) but it's better to make sure that they are insulated.
 
-### Soldering Bluetooth module
+### Bluetooth module
 
 All inner pads are through-hole (0.4 mm) to support hand-soldering. Pre-tin and flux all the inner pads both on the module and the PCB. Use solder wick to remove excess solder and level the module. After soldering the outer pads, add more solder to the inner pads from the other side. If there's no connection, reheat and scrape the pads with a thin wire through the holes.
 
