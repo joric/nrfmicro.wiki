@@ -14,6 +14,14 @@ The soldering scheme for all the boards is about the same as for 1.0. Previous v
 
 * Version 1.0 needs bridging 0.26 to analog pin (0.04/AIN2) to read the actual battery voltage (version 1.1 already has this bridge).
 
+
+### Solder Jumpers
+
+Revisions 1.0 and 1.1 have 16 solder jumpers for setting which side is up. Many split keyboards use upside down mounted Pro Micros. You can use solder jumpers to keep the antenna side up. top 4 rows of pins can be flipped by those jumpers, bottom 8 rows of pins could be just remapped, see [custom_board.h](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/board/custom_board.h) (build with `CFLAGS +=-DFLIPPED_NRFMICRO`).
+
+* regular Pro Micro - solder jumpers on the antenna side (bluetooth module side)
+* flipped Pro Micro - solder jumpers on the on/off switch side (keeps antenna side up) 
+
 ### Testing
 
 You will need to flash the bootloader first, see [[Bootloader]] article. Then use this firmware file to check continuity:
