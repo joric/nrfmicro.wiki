@@ -10,7 +10,7 @@ The soldering scheme for all the boards is about the same as for 1.0. Previous v
 
 * Pre-tin and flux inner pads. Use solder wick to level the module. After soldering the outer pads, heat inner pads from the other side. If there's no contact scrape them with a thin wire through the holes and add more solder, if needed.
 
-* Put some tape over MicroUSB pads before soldering the USB-C connector. It works fine without that (there's a small gap) but it's better to make sure that they are insulated.
+* Put some tape over MicroUSB pads before soldering the top mount USB-C connector for the combo USB-C/MicroUSB footprints. It works fine without that (there's a small gap) but it's better to make sure that they are insulated.
 
 * Version 1.0 needs bridging 0.26 to analog pin (0.04/AIN2) to read the actual battery voltage (version 1.1 already has this bridge).
 
