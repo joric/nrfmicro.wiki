@@ -121,6 +121,8 @@ Note that P-FET needs active pin high to disable EXT_VCC (opposite to N-FET and 
 
 ### Reversibility issues
 
+E73 modules are a little bit too wide ([picture](https://i.imgur.com/0ePD3N0.jpg)) to fit between two PLC headers when the board is flipped, so you might want to file the sides a little bit (~0.1mm) before soldering if you're using PLC headers (millmax are fine).
+
 When the board is flipped upside down, reception issues aside, E73 modules are still a little bit too large to fit between two pin headers. I moved side holes 0.1mm apart in 1.2 but it could still not fit. 3.5mm headers I'm using are actually pretty slim, other headers are even worse.
 
 ![](https://i.imgur.com/0ePD3N0.jpg)
