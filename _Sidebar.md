@@ -1,16 +1,16 @@
 * [[Home]]
 * [[Alternatives]]
 * Hardware
-  * [[nRFMicro 1.4]] (untested)
+  * [[Upcoming revisions|nRFMicro 1.4]]
   * [[nRFMicro 1.3]]
   * [[nRFMicro 1.2]]
   * [[nRFMicro 1.1]]
+  * [[Older revisions|Archive]]
   * [[Soldering]]
   * [[Pinout]]
   * [[Batteries]]
   * [[Socketing]]
   * [[PCBA]]
-  * [[Archive]]
 * Software
   * [[Bootloader]]
   * [[QMK]]
