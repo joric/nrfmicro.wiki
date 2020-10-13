@@ -1,8 +1,6 @@
-This board does not need a hot air station, and can be done entirely with a soldering iron.
+This board does not need a hot air station, and can be done entirely with a soldering iron. See [[Archive]] for older boards.
 
 ### Misc
-
-The soldering scheme for all the boards is about the same. Previous versions moved to [[Archive]].
 
 * The charging (4.7K) resistor sets Li-Po charging current (1000/Rprog, so 1000/4.7 ~= 212 mA). Replaced with 10K so it could charge 100 mA batteries at 1C rate (Icharge = 1000V/Rprog). You can use 5.1K for large batteries (1000/5.1K ~= 196 mA).
 
