@@ -4,7 +4,7 @@ These boards do not need a hot air station and may be done entirely with a solde
 
 Put some kapton tape over MicroUSB pads before soldering top-mount USB-C (revisions 0.01 to 1.1). It works fine without that (there's a small gap) but it's better to make sure that they are insulated.
 
-USB connectors solder just fine with drag-soldering. Spread a small amount of flux paste over the pins and slowly drag the solder tip with a small amount of solder over them left to right (you don't even really need to drag, just touch them up a little).
+USB connectors solder just fine with drag-soldering. Spread a small amount of flux paste over the pins and slowly drag the solder tip with a small amount of solder over them left to right (you don't even really need to drag, just touch them up a little, do not apply any pressure).
 Remove solder bridges if any. Solder the connector mounts the usual way.
 
 ### Bluetooth module
