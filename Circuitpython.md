@@ -263,7 +263,7 @@ class KMKKeyboard(_KMKKeyboard):
 
 ![](https://i.imgur.com/4VwBCxg.jpg)
 
-Upd. As of 12 Oct. 2020 there's a branch that runs wireless split halves (connected with TRRS cable) over bluetooth HID:
+Upd. As of 12 Oct. 2020 there's a branch that runs wireless split keyboards over a single bluetooth HID:
 
 * https://github.com/KMKfw/kmk_firmware/tree/topic-splits
 
