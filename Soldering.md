@@ -35,14 +35,3 @@ Shelding is soldered in four points and it's pretty tricky to remove. The best w
 
 ![](https://i.imgur.com/RJkMWJZ.jpg)
 
-### Reversibility issues
-
-When the board is flipped upside down, reception issues aside, E73 modules are still a little bit too large to fit between two pin headers. I moved side holes 0.1mm apart in 1.2 but it could still not fit. 3.5mm headers I'm using are actually pretty slim, other headers are even worse.
-
-![](https://i.imgur.com/0ePD3N0.jpg)
-
-You might need to file the sides of the E73 module a little bit (it needs to be done before soldering).
-
-Video:
-
-[![](http://img.youtube.com/vi/ckfX9zsFPag/hqdefault.jpg)](https://youtu.be/ckfX9zsFPag)
