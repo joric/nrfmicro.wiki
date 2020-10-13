@@ -13,9 +13,7 @@ All inner pads are through-hole (0.4 mm) to support hand-soldering. Pre-tin and 
 
 E73 modules are a little bit too [large](https://i.imgur.com/0ePD3N0.jpg) to fit between two PLC headers when the board is flipped, so you might want to file the sides a little bit (~0.1mm) before soldering.
 
-### Testing
-
-You will need to flash the bootloader first, see [[Bootloader]] article. Then use this firmware file to check continuity:
+For testing you will need to flash the bootloader first, see [[Bootloader]] article. Then use this firmware file to check continuity:
 
 * [blink.uf2](https://github.com/joric/qmk_firmware/raw/nrf52-jorne/keyboards/jorne_ble/precompiled/blink.uf2) (precompiled binary from [blink.c](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/slave/blink.c) source code, copy to the USB drive)
 
