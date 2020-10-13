@@ -39,14 +39,6 @@ Q2   |C88051|1|SOT-23-3 | AO3406 | N-MOSFET   |[$0.95 / 50](https://www.aliexpre
 
 ![](https://i.imgur.com/yiNclo1.jpg)
 
-### Solder Jumpers
-
-Many split keyboards use upside down mounted Pro Micros. Revisions 0.03 to 1.1 have 16 solder jumpers for setting which side is up. You can use solder jumpers to keep the antenna side up.
-
-* regular Pro Micro - solder jumpers on the antenna side (bluetooth module side)
-* flipped Pro Micro - solder jumpers on the on/off switch side (keeps antenna side up) 
-
-Top 4 rows of pins can be flipped by those jumpers, bottom 8 rows of pins could be just remapped, see [custom_board.h](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/board/custom_board.h) (build with `CFLAGS +=-DFLIPPED_NRFMICRO`).
 
 
 ### Indicator LEDs
