@@ -1,4 +1,4 @@
-This article is about [nRFMicro 1.2](https://github.com/joric/nrfmicro/releases/tag/1.2) (this is the only board that uses internal nRF5x voltage regulator).
+This article is about [nRFMicro 1.2](https://github.com/joric/nrfmicro/releases/tag/1.2) (this is the only board that uses internal nRF5x voltage regulator and unregulated output).
 
 Downloads:
 
