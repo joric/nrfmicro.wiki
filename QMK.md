@@ -2,7 +2,7 @@ This article is about nrf52 QMK branch, the most mature wireless keyboard firmwa
 
 * There's an article about alternative firmware by [jpconstantineau](https://github.com/jpconstantineau), it's much simpler than QMK (recommended!): [[Bluemicro]]
 * There's also an article about the new Zephyr-based ZMK firmware, it's work in progress but it's already functional: [[ZMK]]
-* Articles about QMK-based keyboards moved here: http://github.com/joric/qmk/wiki ([Jorne BLE](https://github.com/joric/qmk/wiki/jorne_ble) gets latest updates)
+* Certain QMK-based keyboards moved here: http://github.com/joric/qmk/wiki ([Jorne BLE](https://github.com/joric/qmk/wiki/jorne_ble) gets latest updates)
 * Also read about my take on open-sourcing the BLE-Micro-Pro "Default Firmware" bootloader: [[BMPAPI]] (doesn't work yet)
 * Also check out [[Circuitpython]] article, it's a new hip thing that already kind of works (needs more people!)
 
