@@ -2,7 +2,7 @@ These boards do not need a hot air station and may be done entirely with a solde
 
 ### USB connector
 
-USB connectors solder just fine with drag-soldering. Spread a small amount of flux paste over the pins and slowly drag the solder tip with a small amount of solder over them left to right. You don't even really need to drag, just touch them up a little, do not apply pressure, USB-C pins are very flimsy you can easily bend them.
+USB connectors solder just fine with drag-soldering. Spread a small amount of flux paste over the pins and slowly drag the solder tip with a small amount of solder over them left to right. You don't even really need to drag, just touch them up a little, do not apply pressure (USB-C pins are very flimsy, try to not bend them).
 
 ### Bluetooth module
 
