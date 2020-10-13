@@ -39,7 +39,7 @@ Q2   |C88051|1|SOT-23-3 | AO3406 | N-MOSFET   |[$0.95 / 50](https://www.aliexpre
 
 ![](https://i.imgur.com/yiNclo1.jpg)
 
-
+There are 16 solder jumpers that are responsible for which side is up (see the [[Soldering]] article).
 
 ### Indicator LEDs
 
