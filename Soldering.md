@@ -1,5 +1,7 @@
 This board does not need a hot air station, and can be done entirely with a soldering iron.
 
+## Misc
+
 The soldering scheme for all the board is the same as for 1.0. Previous versions moved to [[Archive]].
 
 * The charging (4.7K) resistor sets Li-Po charging current (1000/Rprog, so 1000/4.7 ~= 212 mA). Replaced with 10K so it could charge 100 mA batteries at 1C rate (Icharge = 1000V/Rprog). You can use 5.1K for large batteries (1000/5.1K ~= 196 mA).
@@ -11,6 +13,13 @@ The soldering scheme for all the board is the same as for 1.0. Previous versions
 * Put some tape over MicroUSB pads before soldering the USB-C connector. It works fine without that (there's a small gap) but it's better to make sure that they are insulated.
 
 * Version 1.0 needs bridging 0.26 to analog pin (0.04/AIN2) to read the actual battery voltage (version 1.1 already has this bridge).
+
+### Solder Jumpers
+
+Many split keyboards use upside down mounted Pro Micros. You can use solder jumpers to keep the antenna side up. top 4 rows of pins can be flipped by those jumpers, bottom 8 rows of pins could be just remapped, see [custom_board.h](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/board/custom_board.h) (build with `CFLAGS +=-DFLIPPED_NRFMICRO`).
+
+* regular Pro Micro - solder jumpers on the antenna side (bluetooth module side)
+* flipped Pro Micro - solder jumpers on the on/off switch side (keeps antenna side up) 
 
 ### Unshielding the module
 
