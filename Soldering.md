@@ -10,6 +10,15 @@ These boards do not need a hot air station and may be done entirely with a solde
 
 * E73 modules are a little bit too [large](https://i.imgur.com/0ePD3N0.jpg) to fit between two PLC headers when the board is flipped, so you might want to file the sides a little bit (~0.1mm) before soldering.
 
+
+### Testing
+
+You will need to flash the bootloader first, see [[Bootloader]] article. Then use this firmware file to check continuity:
+
+* [blink.uf2](https://github.com/joric/qmk_firmware/raw/nrf52-jorne/keyboards/jorne_ble/precompiled/blink.uf2) (precompiled binary from [blink.c](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/slave/blink.c) source code, copy to the USB drive)
+
+Use any spare through-hole LED for testing. Connect LED+ to VCC pin and test all the Pro Micro GPIO pins consequently via 1K resistor. If it doesn't blink, it's mostly bad soldering on the underside pads. To fix underside pads, scrape them with a thin wire via the hole on the other side, add more flux, add more solder and heat them well to fill the gaps.
+
 ### Solder Jumpers
 
 Many split keyboards use upside down mounted Pro Micros. Revisions 0.03 to 1.1 have 16 solder jumpers for setting which side is up. You can use solder jumpers to keep the antenna side up.
@@ -19,13 +28,6 @@ Many split keyboards use upside down mounted Pro Micros. Revisions 0.03 to 1.1 h
 
 Top 4 rows of pins can be flipped by those jumpers, bottom 8 rows of pins could be just remapped, see [custom_board.h](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/board/custom_board.h) (build with `CFLAGS +=-DFLIPPED_NRFMICRO`).
 
-### Testing
-
-You will need to flash the bootloader first, see [[Bootloader]] article. Then use this firmware file to check continuity:
-
-* [blink.uf2](https://github.com/joric/qmk_firmware/raw/nrf52-jorne/keyboards/jorne_ble/precompiled/blink.uf2) (precompiled binary from [blink.c](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/slave/blink.c) source code, copy to the USB drive)
-
-Use any spare through-hole LED for testing. Connect LED+ to VCC pin and test all the Pro Micro GPIO pins consequently via 1K resistor. If it doesn't blink, it's mostly bad soldering on the underside pads. To fix underside pads, scrape them with a thin wire via the hole on the other side, add more flux, add more solder and heat them well to fill the gaps.
 
 ### Unshielding the module
 
