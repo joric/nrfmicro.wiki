@@ -2,9 +2,9 @@ These boards do not need a hot air station and may be done entirely with a solde
 
 ### Soldering USB connector
 
-Put some tape over MicroUSB pads before soldering the top mount USB-C connector for the combo USB-C/MicroUSB footprints. It works fine without that (there's a small gap) but it's better to make sure that they are insulated.
-
 USB connector pins solder just fine using a drag-soldering technique. Spread a small amount of flux paste over the pins and slowly drag the solder tip with a small amound of solder over them left to right. Remove excess solder with a soldering iron.
+
+Put some tape over MicroUSB pads before soldering the top mount USB-C connector for the combo USB-C/MicroUSB footprints in 0.01 to 1.1 revisions. It works fine without that (there's a small gap) but it's better to make sure that they are insulated.
 
 ### Soldering the module
 
