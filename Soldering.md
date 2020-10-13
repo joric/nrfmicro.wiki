@@ -1,4 +1,4 @@
-This board does not need a hot air station, and can be done entirely with a soldering iron.
+These boards do not need a hot air station and may be done entirely with a soldering iron.
 
 ### Misc
 
