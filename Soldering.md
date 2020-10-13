@@ -4,12 +4,13 @@ These boards do not need a hot air station and may be done entirely with a solde
 
 * The charging (4.7K) resistor sets Li-Po charging current (1000/Rprog, so 1000/4.7 ~= 212 mA). Replaced with 10K so it could charge 100 mA batteries at 1C rate (Icharge = 1000V/Rprog). You can use 5.1K for large batteries (1000/5.1K ~= 196 mA).
 
-* Pre-tin and flux all the inner pads both on the module and the PCB. Use solder wick to remove excess solder and level the module. After soldering the outer pads, heat inner pads from the other side. If there's no connection scrape them with a thin wire through the holes and add more solder, if needed.
-
 * Put some tape over MicroUSB pads before soldering the top mount USB-C connector for the combo USB-C/MicroUSB footprints. It works fine without that (there's a small gap) but it's better to make sure that they are insulated.
 
 * E73 modules are a little bit too [large](https://i.imgur.com/0ePD3N0.jpg) to fit between two PLC headers when the board is flipped, so you might want to file the sides a little bit (~0.1mm) before soldering.
 
+### Soldering the module
+
+Pre-tin and flux all the inner pads both on the module and the PCB. Use solder wick to remove excess solder and level the module. After soldering the outer pads, heat inner pads from the other side. If there's no connection scrape them with a thin wire through the holes and add more solder, if needed.
 
 ### Testing
 
