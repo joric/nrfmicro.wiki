@@ -40,19 +40,7 @@ front | back
 
 ![nRFMicro 1.3 view](https://i.imgur.com/98XdcMw.jpg)
 
-### Unshielding the module
 
-Without the shielding the board is about 3.45 mm, almost flush with the midmount USB connector, thinner than the standard 3.75 mm Pro Micro. Shielding adds another 1.15 mm up to 4.6 mm, that's quite a lot (double-sided nRFMicro 1.1 with the top mount USB-C connector is even taller, about 6.35 mm total). 
-
-Shelding is soldered in four points and it's pretty tricky to remove. The best way to do it is to stick tweezers into a corner of the shield and use them as a tension wrench while heating all the solder joints one by one and removing the shielding.
-
-![](https://i.imgur.com/RJkMWJZ.jpg)
-
-### Free pins
-
-There are 7 free pins on the underside. You can also solder to some pins on the top of the module (at least XL1/XL2 are free). So 9 free pins overall, maybe more if you reuse some pins. See [[Pinout]] (there's no lack of free pins on that board).
-
-![](https://i.imgur.com/3Yoh5ml.jpg)
 
 ## Control pins
 
@@ -64,13 +52,8 @@ Note that with 1.3 you absolutely HAVE to init POWER_PIN (EXT_VCC pin) explicitl
 
 See [[Batteries]] article about the batteries, charger modes and the battery life.
 
-### Testing
 
-You will need to flash the bootloader first, see [[Bootloader]] article. Then use this firmware file to check continuity:
 
-* [blink.uf2](https://github.com/joric/qmk_firmware/raw/nrf52-jorne/keyboards/jorne_ble/precompiled/blink.uf2) (precompiled binary from [blink.c](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/slave/blink.c) source code, copy to the USB drive)
-
-Use any spare through-hole LED for testing. Connect LED+ to VCC pin and test all the Pro Micro GPIO pins consequently via 1K resistor. If it doesn't blink, it's mostly bad soldering on the underside pads. To fix underside pads, scrape them with a thin wire via the hole on the other side, add more flux, add more solder and heat them well to fill the gaps.
 
 ## Issues
 
