@@ -10,7 +10,7 @@ All inner pads are through-hole (0.4 mm) to support hand-soldering. Pre-tin and 
 
 ### Testing
 
-For testing you will need to flash the bootloader first, see [[Bootloader]] article. Then use this firmware file to check continuity:
+You need to flash the bootloader first, see [[Bootloader]] article. Then use this firmware file to check continuity:
 
 * [blink.uf2](https://github.com/joric/qmk_firmware/raw/nrf52-jorne/keyboards/jorne_ble/precompiled/blink.uf2) (precompiled binary from [blink.c](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/slave/blink.c) source code, copy to the internal USB drive)
 
