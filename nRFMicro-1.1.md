@@ -39,6 +39,13 @@ Q2   |C88051|1|SOT-23-3 | AO3406 | N-MOSFET   |[$0.95 / 50](https://www.aliexpre
 
 ![](https://i.imgur.com/yiNclo1.jpg)
 
+### Solder Jumpers
+
+Many split keyboards use upside down mounted Pro Micros. You can use solder jumpers to keep the antenna side up. top 4 rows of pins can be flipped by those jumpers, bottom 8 rows of pins could be just remapped, see [custom_board.h](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/board/custom_board.h) (build with `CFLAGS +=-DFLIPPED_NRFMICRO`).
+
+* regular Pro Micro - solder jumpers on the antenna side (bluetooth module side)
+* flipped Pro Micro - solder jumpers on the on/off switch side (keeps antenna side up) 
+
 ### Indicator LEDs
 
 Onboard Red LED should blink if battery is not connected or the power switch is off, it's normal (it's wired directly to the charger). Onboard Blue LED is internally connected to the unused pin (P1.10) and controlled from firmware.
