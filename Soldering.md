@@ -11,7 +11,7 @@ Remove solder bridges if any. Solder the connector mounts the usual way.
 
 E73 modules are a little bit too wide ([picture](https://i.imgur.com/0ePD3N0.jpg)) to fit between two PLC headers when the board is flipped, so you might want to file the sides a little bit (~0.1mm) before soldering if you're using PLC headers (millmax are fine).
 
-All inner pads are through-hole (0.4 mm) to support hand-soldering. Pre-tin and flux all the inner pads both on the module and the PCB. Use solder wick to level the module. After soldering the outer pads, reheat and add solder to the inner pads from the other side. If there's no connection, scrape the pads with a thin wire through the holes and add more solder if needed.
+All inner pads are through-hole (0.4 mm) to support hand-soldering. Pre-tin and flux all the inner pads both on the module and the PCB. Use solder wick to remove excess solder and level the module. After soldering the outer pads, reheat and add solder to the inner pads from the other side. If there's no connection, scrape the pads with a thin wire through the holes and add more solder if needed.
 
 For testing you will need to flash the bootloader first, see [[Bootloader]] article. Then use this firmware file to check continuity:
 
