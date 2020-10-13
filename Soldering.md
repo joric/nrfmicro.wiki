@@ -9,7 +9,7 @@ Put some kapton tape over MicroUSB pads before soldering top-mount USB-C (revisi
 
 ### Soldering the module
 
-All inner pads are through-hole (0.4 mm) to support hand-soldering. Pre-tin and flux all the inner pads both on the module and the PCB. Use solder wick to remove excess solder and level the module. After soldering the outer pads, heat inner pads and add more solder from the other side. If there's no connection, reheat them and scrape them with a thin wire through the holes.
+All inner pads are through-hole (0.4 mm) to support hand-soldering. Pre-tin and flux all the inner pads both on the module and the PCB. Use solder wick to remove excess solder and level the module. After soldering the outer pads, heat inner pads and add more solder from the other side. If there's no connection, reheat them from the back side and scrape them with a thin wire.
 
 E73 modules are a little bit too [large](https://i.imgur.com/0ePD3N0.jpg) to fit between two PLC headers when the board is flipped, so you might want to file the sides a little bit (~0.1mm) before soldering.
 
