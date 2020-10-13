@@ -2,7 +2,7 @@ These boards do not need a hot air station and may be done entirely with a solde
 
 ### Soldering USB connector
 
-USB connectors solder just fine using a drag-soldering technique. Spread a small amount of flux paste over the pins and slowly drag the solder tip with a small amound of solder over them left to right. Remove solder bridges if any.
+USB connectors solder just fine with a drag-soldering technique. Spread a small amount of flux paste over the pins and slowly drag the solder tip with a small amound of solder over them left to right. Remove solder bridges if any.
 
 Put some tape over MicroUSB pads before soldering top-mount USB-C (revisions 0.01 to 1.1). It works fine without that (there's a small gap) but it's better to make sure that they are insulated.
 
