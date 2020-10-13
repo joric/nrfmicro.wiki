@@ -1,7 +1,7 @@
 * [[Home]]
 * [[Alternatives]]
 * Hardware
-  * [[Upcoming revisions|nRFMicro 1.4]]
+  * [[nRFMicro 1.4]] (untested)
   * [[nRFMicro 1.3]]
   * [[nRFMicro 1.2]]
   * [[nRFMicro 1.1]]
