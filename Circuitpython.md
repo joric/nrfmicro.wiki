@@ -1,7 +1,5 @@
 With Circuitpython it's possible to make your keyboard configuration without recompiling, by editing text files on the USB drive.
 
-Keyboard firmware is still in very early stages, there's no wireless split support just yet. Hope someone bridges the gap.
-
 ## Downloads
 
 Download nRFMicro binary here (I [forked](https://github.com/joric/circuitpython) the repository but haven't submitted the PR just yet), just drop it to the USB drive:
