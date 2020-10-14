@@ -78,7 +78,7 @@ Then build as usual and you would have a build that doesn't need external module
 
 ## Modules
 
-To add external modules, download 5.x bundle from https://github.com/adafruit/Adafruit_CircuitPython_Bundle/releases and copy files to internal USB drive (you can find font5x8.bin in the examples folder). Keyboard firmware needs a basic set of modules:
+To add external modules, download 5.x bundle from https://github.com/adafruit/Adafruit_CircuitPython_Bundle/releases and copy files to internal USB drive (you can find font5x8.bin in the examples folder). Keyboard firmware needs a few modules:
 
 * /lib/adafruit_ble
 * /lib/adafruit_hid
