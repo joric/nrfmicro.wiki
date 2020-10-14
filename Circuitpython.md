@@ -53,6 +53,14 @@ To add modules, download 5.x bundle from https://github.com/adafruit/Adafruit_Ci
 
 ![disk structure](https://i.imgur.com/VszhdzD.png)
 
+## Frozen modules
+
+You can link the modules to the circuitpython binary to save some RAM:
+
+* https://learn.adafruit.com/building-circuitpython/adding-frozen-modules
+
+It's probably worth to make a Circuitpython build that includes adafruit BLE, HID, OLED and Neopixel modules.
+
 ## Debugging
 
 Put the main code into `code.py` file on the USB drive root. All changes apply instantly after saving the file, no reset needed.
