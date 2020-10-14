@@ -70,8 +70,8 @@ And cloned a couple of missing repositories into the /frozen folder:
 
 ```bash
 cd ~/circuitpython/frozen
-git clone https://github.com/adafruit/Adafruit_CircuitPython_SSD1306
-git clone https://github.com/adafruit/Adafruit_CircuitPython_framebuf
+git submodule add https://github.com/adafruit/Adafruit_CircuitPython_SSD1306
+git submodule add https://github.com/adafruit/Adafruit_CircuitPython_framebuf
 ```
 Then build as usual and you would have a build that doesn't need external modules.
 
