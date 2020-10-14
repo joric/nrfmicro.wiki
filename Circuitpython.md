@@ -64,7 +64,8 @@ They also need less RAM.
 * https://learn.adafruit.com/building-circuitpython/adding-frozen-modules
 
 Basically what I did is modified `mpconfigboard.mk`:
-```mk
+
+```cmake
 USB_VID = 0x239A
 USB_PID = 0x80B4
 USB_PRODUCT = "nrfmicro"
