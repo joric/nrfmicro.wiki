@@ -101,8 +101,8 @@ Plus any modules on the filesystem
 
 ### Frozen modules
 
-It's MUCH faster to run your modules from the Circuitpython binary rather than from the filesystem.
-They also require MUCH less RAM.
+It's much faster to run modules from the Circuitpython binary rather than from the filesystem.
+They also need less RAM.
 
 * https://learn.adafruit.com/building-circuitpython/adding-frozen-modules
 
