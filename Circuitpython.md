@@ -65,7 +65,7 @@ They also need less RAM.
 
 Basically what I did is modified `mpconfigboard.mk`:
 
-```cmake
+```make
 USB_VID = 0x239A
 USB_PID = 0x80B4
 USB_PRODUCT = "nrfmicro"
