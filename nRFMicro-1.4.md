@@ -38,5 +38,8 @@ front|back
 ---|---
 ![](https://github.com/joric/nrfmicro/raw/devel-1.4/hardware/plot/nrfmicro-Front.png) | ![](https://github.com/joric/nrfmicro/raw/devel-1.4/hardware/plot/nrfmicro-Back.png)
 
+### Pictures
+
+![](https://i.imgur.com/cPLwbXK.jpg)
 
 
