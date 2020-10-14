@@ -101,7 +101,8 @@ Plus any modules on the filesystem
 
 ### Frozen modules
 
-You can link the modules to the circuitpython binary to save some RAM:
+It's MUCH faster to run your modules from the Circuitpython binary rather than from the filesystem.
+They also require MUCH less RAM.
 
 * https://learn.adafruit.com/building-circuitpython/adding-frozen-modules
 
