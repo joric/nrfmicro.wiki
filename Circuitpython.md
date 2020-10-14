@@ -92,6 +92,9 @@ Then build as usual and you would have a build that doesn't need external module
 You can also precompile your keyboard-related code this way (KMK firmware does that already).
 
 ## Modules
+
+You can use `help('modules')` in the python prompt to list all the available modules.
+
 To add external modules, download 6.x bundle from https://github.com/adafruit/Adafruit_CircuitPython_Bundle/releases and copy files to internal USB drive (you can find font5x8.bin in the examples folder). You could also use [Circup](https://github.com/adafruit/circup).
 
 (nRFMicro build already includes those modules, no need to add them.)
