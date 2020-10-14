@@ -1,5 +1,5 @@
 ## Build log
-* 2020-10-14 - First 1.4 soldered and checked by [Ariamelon](https://github.com/Ariamelon), seems to work fine, now in testing stage.
+* 2020-10-14 - First [[nRFMicro-1.4]] soldered and checked by [Ariamelon](https://github.com/Ariamelon), seems to work fine, now in testing stage.
 * 2020-10-12 - 1.4 PCBs ordered from PCBS.io
 * 2020-09-29 - Created [devel-1.4](https://github.com/joric/nrfmicro/tree/devel-1.4) branch, based on PR [#28](https://github.com/joric/nrfmicro/pull/28) by [Ariamelon](https://github.com/Ariamelon) (thanks, man!) lots of good changes, still untested.
 * 2020-08-19 - Rolled out nRFMicro 1.3 as default release because it's thinner and needs fewer parts and mostly works.
