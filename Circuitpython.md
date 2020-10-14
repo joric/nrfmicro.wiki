@@ -93,7 +93,9 @@ You can also precompile your keyboard-related code this way (KMK firmware does t
 
 ## Modules
 
-To add external modules, download 5.x bundle from https://github.com/adafruit/Adafruit_CircuitPython_Bundle/releases and copy files to internal USB drive (you can find font5x8.bin in the examples folder). Keyboard firmware needs a few modules:
+(nRFMicro build already includes those modules, no need to add them.)
+
+To add external modules, download 6.x bundle from https://github.com/adafruit/Adafruit_CircuitPython_Bundle/releases and copy files to internal USB drive (you can find font5x8.bin in the examples folder). Keyboard firmware needs a few modules:
 
 * /lib/adafruit_ble
 * /lib/adafruit_hid
