@@ -31,7 +31,7 @@ make BOARD=nrfmicro
 Binary is saved to `ports/nrf/build-nrfmicro/firmware.uf2`. Configuration is in `ports/nrf/boards/nrfmicro` (I added more pins and removed XTAL requirement). This binary is basically chip-agnostic for all nRF52840-based boards, all pins are available.
 
 ```python
-Adafruit CircuitPython 5.4.0-beta.1-9-g87cd1d696-dirty on 2020-10-14; nrfmicro with nRF52840
+Adafruit CircuitPython 6.0.0-beta.2-dirty on 2020-10-14; nrfmicro with nRF52840
 >>> import board
 >>> dir(board)
 ['__class__', 'AIN0', 'AIN2', 'AIN5', 'AIN7', 'I2C', 'LED', 'MISO', 'MOSI', 'NFC1', 'NFC2', 'P0_01', 'P0_02',
