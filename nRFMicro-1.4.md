@@ -40,7 +40,7 @@ front|back
 
 ### Pictures
 
-This PCB is 0.8 mm. Mind that it would need a 0.8 mm midmount connector which is different from 1.6 mm midmount connector.
+This PCB is 0.8 mm so antenna sits flush with USB-C. Mind that it would need a 0.8 mm midmount USB-C connector.
 
 ![](https://i.imgur.com/Aq4ipJs.jpg)
 
