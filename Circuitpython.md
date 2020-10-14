@@ -41,6 +41,35 @@ Adafruit CircuitPython 6.0.0-beta.2-dirty on 2020-10-14; nrfmicro with nRF52840
 'P1_08', 'P1_09', 'P1_10', 'P1_11', 'P1_12', 'P1_13', 'P1_14', 'P1_15', 'RX', 'SCK', 'SCL', 'SDA', 'SPI',
 'TX', 'UART', 'VCC_OFF', 'VOLTAGE_MONITOR']
 ```
+You can use `help(modules)` to list modules.
+
+```python
+>>> help('modules')
+__main__          adafruit_ble/services/standard/device_info            audiopwmio        pwmio
+_bleio            adafruit_ble/services/standard/hid  binascii          random
+_os               adafruit_ble/uuid/__init__          bitbangio         re
+_pixelbuf         adafruit_bus_device/__init__        board             rgbmatrix
+_time             adafruit_bus_device/i2c_device      builtins          rotaryio
+adafruit_ble/__init__               adafruit_bus_device/spi_device      busio             rtc
+adafruit_ble/advertising/__init__   adafruit_framebuf collections       sdcardio
+adafruit_ble/advertising/adafruit   adafruit_hid/__init__               digitalio         sharpdisplay
+adafruit_ble/advertising/apple      adafruit_hid/consumer_control       displayio         storage
+adafruit_ble/advertising/standard   adafruit_hid/consumer_control_code  errno             struct
+adafruit_ble/attributes/__init__    adafruit_hid/gamepad                fontio            supervisor
+adafruit_ble/characteristics/__init__                 adafruit_hid/keyboard               framebufferio     sys
+adafruit_ble/characteristics/float  adafruit_hid/keyboard_layout_us     gamepad           terminalio
+adafruit_ble/characteristics/int    adafruit_hid/keycode                gc                time
+adafruit_ble/characteristics/stream adafruit_hid/mouse                  io                touchio
+adafruit_ble/characteristics/string adafruit_ssd1306  json              ulab
+adafruit_ble/services/__init__      aesio             math              usb_hid
+adafruit_ble/services/circuitpython analogio          microcontroller   usb_midi
+adafruit_ble/services/microbit      array             micropython       utils/font_to_bin
+adafruit_ble/services/midi          audiobusio        neopixel          vectorio
+adafruit_ble/services/nordic        audiocore         neopixel_write    watchdog
+adafruit_ble/services/sphero        audiomixer        os
+adafruit_ble/services/standard/__init__               audiomp3          pulseio
+Plus any modules on the filesystem
+```
 
 ### nice!nano
 
