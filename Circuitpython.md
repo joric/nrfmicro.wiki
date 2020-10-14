@@ -31,6 +31,7 @@ make BOARD=nrfmicro
 Binary is saved to `ports/nrf/build-nrfmicro/firmware.uf2`. Configuration is in `ports/nrf/boards/nrfmicro` (I added more pins and removed XTAL requirement). This binary is basically chip-agnostic for all nRF52840-based boards, all pins are available.
 
 ```python
+Adafruit CircuitPython 5.4.0-beta.1-9-g87cd1d696-dirty on 2020-10-14; nrfmicro with nRF52840
 >>> import board
 >>> dir(board)
 ['__class__', 'AIN0', 'AIN2', 'AIN5', 'AIN7', 'I2C', 'LED', 'MISO', 'MOSI', 'NFC1', 'NFC2', 'P0_01', 'P0_02',
@@ -39,6 +40,20 @@ Binary is saved to `ports/nrf/build-nrfmicro/firmware.uf2`. Configuration is in 
 'P0_28', 'P0_29', 'P0_30', 'P0_31', 'P1_00', 'P1_01', 'P1_02', 'P1_03', 'P1_04', 'P1_05', 'P1_06', 'P1_07',
 'P1_08', 'P1_09', 'P1_10', 'P1_11', 'P1_12', 'P1_13', 'P1_14', 'P1_15', 'RX', 'SCK', 'SCL', 'SDA', 'SPI',
 'TX', 'UART', 'VCC_OFF', 'VOLTAGE_MONITOR']
+```
+
+### nice!nano
+
+Note that nice!nano already has its own binary hosted here: https://circuitpython.org/board/nice_nano (see [PR #3017](https://github.com/adafruit/circuitpython/pull/3017)), it was used as a base. The pinout is slightly different (see [[Pinout]]) e.g. SCL and SDA pins are 17/20 not 15/17 as on nRFMicro and LED is not 1.10. You may compare configurations side by side in pins.c files: [nice_nano/pins.c](https://github.com/adafruit/circuitpython/blob/master/ports/nrf/boards/nice_nano/pins.c), [nrfmicro/pins.c](https://github.com/joric/circuitpython/blob/nrfmicro/ports/nrf/boards/nrfmicro/pins.c).
+
+```python
+Adafruit CircuitPython 6.0.0-beta.2 on 2020-10-05; nice!nano with nRF52840
+>>> import board
+>>> dir(board)
+['__class__', 'AIN0', 'AIN2', 'AIN5', 'AIN7', 'BAT_VOLT', 'I2C', 'LED', 'MISO', 'MOSI', 'NFC1', 'NFC2', 'P0_02',
+'P0_04', 'P0_06', 'P0_08', 'P0_09', 'P0_10', 'P0_11', 'P0_12', 'P0_13', 'P0_15', 'P0_17', 'P0_20', 'P0_22', 'P0_24',
+'P0_26', 'P0_29', 'P0_31', 'P1_00', 'P1_01', 'P1_02', 'P1_04', 'P1_06', 'P1_07', 'P1_11', 'P1_13', 'P1_15',
+'RX', 'SCK', 'SCL', 'SDA', 'SPI', 'TX', 'UART', 'VCC_OFF']
 ```
 
 ### Frozen modules
