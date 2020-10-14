@@ -8,7 +8,7 @@ Download nRFMicro binary here (I [forked](https://github.com/joric/circuitpython
 
 You will also need the font file for the OLED screen (put it into the root directory after the firmware update):
 
-* [font5x8.bin](https://github.com/joric/circuitpython/releases/download/nrfmicro/font5x8.bin)
+* https://github.com/adafruit/Adafruit_CircuitPython_framebuf/raw/master/examples/font5x8.bin
 
 ## Building
 
