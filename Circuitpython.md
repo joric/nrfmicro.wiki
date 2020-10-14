@@ -188,11 +188,11 @@ I've made a branch that runs on nrfmicro, working on it (you can copypaste piece
 
 ### KMK firmware
 
-There's keyboard firmware (in progress) that uses Circuitpython (no BLE support at the moment, just USB and UART via TRRS):
+There's keyboard firmware (in progress) that uses Circuitpython (no BLE support at master, just USB and UART via TRRS):
 
 * https://github.com/KMKfw/kmk_firmware
 
-There's a new branch that runs wireless split keyboards over a single bluetooth HID:
+There's an experimental branch that runs wireless split keyboards over a single bluetooth HID:
 
 * https://github.com/KMKfw/kmk_firmware/tree/topic-splits
 
