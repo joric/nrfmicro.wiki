@@ -62,8 +62,6 @@ You can link the modules to the circuitpython binary to save some RAM:
 
 * https://learn.adafruit.com/building-circuitpython/adding-frozen-modules
 
-It's probably worth to make a Circuitpython build that includes adafruit BLE, HID, OLED and Neopixel modules.
-
 Basically what I did is modified `mpconfigboard.mk`:
 ```mk
 USB_VID = 0x239A
