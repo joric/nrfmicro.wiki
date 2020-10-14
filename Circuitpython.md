@@ -5,7 +5,7 @@ With Circuitpython it's possible to make your keyboard configuration without rec
 Download nRFMicro binary here (I [forked](https://github.com/joric/circuitpython) the repository but haven't submitted the PR just yet), just drop it to the USB drive:
 
 * [adafruit-circuitpython-nrfmicro-en_US-6.0.0-beta.2.uf2](https://github.com/joric/circuitpython/releases/download/nrfmicro/adafruit-circuitpython-nrfmicro-en_US-6.0.0-beta.2.uf2) (includes precompiled BLE/HID/OLED/Neopixel modules)
-* [font5x8.bin](https://github.com/joric/circuitpython/releases/download/nrfmicro/font5x8.bin) you still need the font for the OLED screen (put it into the root directory)
+* [font5x8.bin](https://github.com/joric/circuitpython/releases/download/nrfmicro/font5x8.bin) you will also need the font for the OLED screen (put it into the root directory)
 
 
 ## Building
