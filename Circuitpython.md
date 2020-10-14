@@ -7,7 +7,7 @@ Keyboard firmware is still in very early stages, there's no wireless split suppo
 Download nRFMicro binary here (I forked the repository but haven't submitted the PR just yet), just drop it to the USB drive:
 
 * [adafruit-circuitpython-nrfmicro-en_US-5.4.0-beta.1.uf2](https://github.com/joric/circuitpython/releases/download/nrfmicro/adafruit-circuitpython-nrfmicro-en_US-5.4.0-beta.1.uf2) (basic Circuitpython build)
-* [adafruit-circuitpython-nrfmicro_full-en_US-5.4.0-beta.1.uf2](https://github.com/joric/circuitpython/releases/download/nrfmicro/adafruit-circuitpython-nrfmicro_with_modules-en_US-5.4.0-beta.1.uf2) (includes BLE/OLED/Neopixel modules)
+* [adafruit-circuitpython-nrfmicro_full-en_US-5.4.0-beta.1.uf2](https://github.com/joric/circuitpython/releases/download/nrfmicro/adafruit-circuitpython-nrfmicro_with_modules-en_US-5.4.0-beta.1.uf2) (includes precompiled BLE/OLED/Neopixel modules)
 
 Note that nice!nano already has its own binary hosted here: https://circuitpython.org/board/nice_nano (see [PR #3017](https://github.com/adafruit/circuitpython/pull/3017)), it was used as a base. The pinout is slightly different (see [[Pinout]]) e.g. SCL and SDA pins are 17/20 not 15/17 as on nRFMicro and LED is not 1.10. You may compare configurations side by side in pins.c files: [nice_nano/pins.c](https://github.com/adafruit/circuitpython/blob/master/ports/nrf/boards/nice_nano/pins.c), [nrfmicro/pins.c](https://github.com/joric/circuitpython/blob/nrfmicro/ports/nrf/boards/nrfmicro/pins.c).
 
