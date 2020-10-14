@@ -140,9 +140,9 @@ You can try the following (you will need OLED libraries in your /lib directory, 
 
 Mind that the firmware is super slow (needs 10 seconds to boot) so be patient.
 
-* /kmk (put compiled kmk firmware files there in the kmk folder)
-* [/main.py](https://gist.github.com/joric/ee3e218332378fcde17bace25f0a78a7) (put to the root folder)
-* [/jorne.py](https://gist.github.com/joric/62ebb43e18a79edde545121d669130aa) (put to the root folder)
+* kmk (put compiled kmk firmware files from the repository to the kmk folder)
+* [main.py](https://gist.github.com/joric/ee3e218332378fcde17bace25f0a78a7) (put to the root folder)
+* [jorne.py](https://gist.github.com/joric/62ebb43e18a79edde545121d669130aa) (put to the root folder)
 
 The result looks like this:
 
