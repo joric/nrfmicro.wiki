@@ -40,32 +40,6 @@ Adafruit CircuitPython 6.0.0-beta.2-dirty on 2020-10-14; nrfmicro with nRF52840
 'P0_28', 'P0_29', 'P0_30', 'P0_31', 'P1_00', 'P1_01', 'P1_02', 'P1_03', 'P1_04', 'P1_05', 'P1_06', 'P1_07',
 'P1_08', 'P1_09', 'P1_10', 'P1_11', 'P1_12', 'P1_13', 'P1_14', 'P1_15', 'RX', 'SCK', 'SCL', 'SDA', 'SPI',
 'TX', 'UART', 'VCC_OFF', 'VOLTAGE_MONITOR']
-
->>> help('modules')
-__main__          adafruit_ble/services/standard/device_info            audiopwmio        pwmio
-_bleio            adafruit_ble/services/standard/hid  binascii          random
-_os               adafruit_ble/uuid/__init__          bitbangio         re
-_pixelbuf         adafruit_bus_device/__init__        board             rgbmatrix
-_time             adafruit_bus_device/i2c_device      builtins          rotaryio
-adafruit_ble/__init__               adafruit_bus_device/spi_device      busio             rtc
-adafruit_ble/advertising/__init__   adafruit_framebuf collections       sdcardio
-adafruit_ble/advertising/adafruit   adafruit_hid/__init__               digitalio         sharpdisplay
-adafruit_ble/advertising/apple      adafruit_hid/consumer_control       displayio         storage
-adafruit_ble/advertising/standard   adafruit_hid/consumer_control_code  errno             struct
-adafruit_ble/attributes/__init__    adafruit_hid/gamepad                fontio            supervisor
-adafruit_ble/characteristics/__init__                 adafruit_hid/keyboard               framebufferio     sys
-adafruit_ble/characteristics/float  adafruit_hid/keyboard_layout_us     gamepad           terminalio
-adafruit_ble/characteristics/int    adafruit_hid/keycode                gc                time
-adafruit_ble/characteristics/stream adafruit_hid/mouse                  io                touchio
-adafruit_ble/characteristics/string adafruit_ssd1306  json              ulab
-adafruit_ble/services/__init__      aesio             math              usb_hid
-adafruit_ble/services/circuitpython analogio          microcontroller   usb_midi
-adafruit_ble/services/microbit      array             micropython       utils/font_to_bin
-adafruit_ble/services/midi          audiobusio        neopixel          vectorio
-adafruit_ble/services/nordic        audiocore         neopixel_write    watchdog
-adafruit_ble/services/sphero        audiomixer        os
-adafruit_ble/services/standard/__init__               audiomp3          pulseio
-Plus any modules on the filesystem
 ```
 
 ### nice!nano
@@ -80,23 +54,6 @@ Adafruit CircuitPython 6.0.0-beta.2 on 2020-10-05; nice!nano with nRF52840
 'P0_04', 'P0_06', 'P0_08', 'P0_09', 'P0_10', 'P0_11', 'P0_12', 'P0_13', 'P0_15', 'P0_17', 'P0_20', 'P0_22', 'P0_24',
 'P0_26', 'P0_29', 'P0_31', 'P1_00', 'P1_01', 'P1_02', 'P1_04', 'P1_06', 'P1_07', 'P1_11', 'P1_13', 'P1_15',
 'RX', 'SCK', 'SCL', 'SDA', 'SPI', 'TX', 'UART', 'VCC_OFF']
-
->>> help('modules')
-__main__          bitbangio         math              storage
-_bleio            board             microcontroller   struct
-_os               builtins          micropython       supervisor
-_pixelbuf         busio             neopixel_write    sys
-_time             collections       os                terminalio
-aesio             digitalio         pulseio           time
-analogio          displayio         pwmio             touchio
-array             errno             random            ulab
-audiobusio        fontio            re                usb_hid
-audiocore         framebufferio     rgbmatrix         usb_midi
-audiomixer        gamepad           rotaryio          vectorio
-audiomp3          gc                rtc               watchdog
-audiopwmio        io                sdcardio
-binascii          json              sharpdisplay
-Plus any modules on the filesystem
 ```
 
 ### Frozen modules
