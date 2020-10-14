@@ -192,7 +192,7 @@ There's keyboard firmware (in progress) that uses Circuitpython (no BLE support 
 
 * https://github.com/KMKfw/kmk_firmware
 
-There's an experimental branch that runs wireless split keyboards over a single bluetooth HID:
+There's an experimental branch that runs wireless split keyboards:
 
 * https://github.com/KMKfw/kmk_firmware/tree/topic-splits
 
