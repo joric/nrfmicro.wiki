@@ -6,7 +6,7 @@ Keyboard firmware is still in very early stages, there's no wireless split suppo
 
 Download nRFMicro binary here (I forked the repository but haven't submitted the PR just yet), just drop it to the USB drive:
 
-* [adafruit-circuitpython-nrfmicro-en_US-6.0.0-beta.2.uf2](https://github.com/joric/circuitpython/releases/download/nrfmicro/https://github.com/joric/circuitpython/releases/download/nrfmicro/adafruit-circuitpython-nrfmicro-en_US-6.0.0-beta.2.uf2) (includes precompiled BLE/OLED/Neopixel modules)
+* [adafruit-circuitpython-nrfmicro-en_US-6.0.0-beta.2.uf2](https://github.com/joric/circuitpython/releases/download/nrfmicro/adafruit-circuitpython-nrfmicro-en_US-6.0.0-beta.2.uf2) (includes precompiled BLE/OLED/Neopixel modules)
 * [font5x8.bin](https://github.com/joric/circuitpython/releases/download/nrfmicro/font5x8.bin) you still need the font for the OLED screen (put it into the root directory)
 
 
