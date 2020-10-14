@@ -39,6 +39,14 @@ Binary is saved to `ports/nrf/build-nrfmicro/firmware.uf2`. Configuration is in 
 'TX', 'UART', 'VCC_OFF', 'VOLTAGE_MONITOR']
 ```
 
+## Frozen modules
+
+You can link the modules to the circuitpython binary to save some RAM:
+
+* https://learn.adafruit.com/building-circuitpython/adding-frozen-modules
+
+It's probably worth to make a Circuitpython build that includes adafruit BLE, HID, OLED and Neopixel modules.
+
 ## Modules
 
 To add modules, download 5.x bundle from https://github.com/adafruit/Adafruit_CircuitPython_Bundle/releases and copy files to internal USB drive (you can find font5x8.bin in the examples folder). Keyboard firmware needs a basic set of modules:
@@ -52,14 +60,6 @@ To add modules, download 5.x bundle from https://github.com/adafruit/Adafruit_Ci
 * /font5x8.bin
 
 ![disk structure](https://i.imgur.com/VszhdzD.png)
-
-## Frozen modules
-
-You can link the modules to the circuitpython binary to save some RAM:
-
-* https://learn.adafruit.com/building-circuitpython/adding-frozen-modules
-
-It's probably worth to make a Circuitpython build that includes adafruit BLE, HID, OLED and Neopixel modules.
 
 ## Debugging
 
