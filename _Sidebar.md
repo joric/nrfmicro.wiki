@@ -1,5 +1,6 @@
 * [[Home]]
 * [[Alternatives]]
+* [[Status]]
 * Hardware
   * [[nRFMicro 1.4]] (untested)
   * [[nRFMicro 1.3]]
@@ -18,4 +19,3 @@
   * [[ZMK]]
   * [[Circuitpython]]
   * [[BMPAPI]]
-* [[Status]]
