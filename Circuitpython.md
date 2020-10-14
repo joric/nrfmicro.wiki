@@ -200,7 +200,7 @@ There's a new branch that runs wireless split keyboards over a single bluetooth 
 
 You can also try the following (you will need OLED libraries in your /lib directory, see examples above).
 
-Mind that the firmware is super slow (needs 10 seconds to boot) so be patient.
+Mind that the firmware is super slow (needs 5 seconds to boot) so be patient.
 
 * kmk (put compiled kmk firmware files from the repository to the kmk folder)
 * [main.py](https://gist.github.com/joric/ee3e218332378fcde17bace25f0a78a7) (put to the root folder)
