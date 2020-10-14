@@ -14,7 +14,7 @@ Download nRFMicro binary here (I [forked](https://github.com/joric/circuitpython
 
 ### nRFMicro
 
-(You don't really need to build anything, just download the appropriate circuitpython binary above.)
+(You don't really need to build anything, just download the circuitpython binary above.)
 
 ```bash
 git clone https://github.com/joric/circuitpython
