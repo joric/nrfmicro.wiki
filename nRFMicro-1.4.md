@@ -31,9 +31,6 @@ All the components are the same as in 1.3 but you can also solder external cryst
 
 ![](https://i.imgur.com/ehomDg1.jpg)
 
-### Pictures
-
-![](https://i.imgur.com/Vkxv3uB.jpg)
 
 ### PCB
 
