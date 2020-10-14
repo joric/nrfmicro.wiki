@@ -204,7 +204,7 @@ You can also try the following (you will need OLED libraries in your /lib direct
 * [main.py](https://gist.github.com/joric/ee3e218332378fcde17bace25f0a78a7) - put to the root folder
 * [jorne.py](https://gist.github.com/joric/62ebb43e18a79edde545121d669130aa) - put to the root folder
 
-The result looks like this:
+The result looks like this (matrix works, keymap works):
 
 ![](https://i.imgur.com/4VwBCxg.jpg)
 
