@@ -196,7 +196,7 @@ There's an experimental branch that runs wireless split keyboards:
 
 * https://github.com/KMKfw/kmk_firmware/tree/topic-splits
 
-It's better to compile KMK to save some RAM. Use `make compile` to build it (you will need circuitpython compiler from circuitpython package, built in the make -C mpy-cross stage). If you see `maximum recursion depth exceeded` that means you ran out of RAM. Try editing boot.py or something (e.g 4096+2048).
+You can just copy .py files along with the KMK folder to disk but It's better to compile KMK to save some RAM. Use `make compile` to build it (you will need circuitpython compiler from circuitpython package, built in the make -C mpy-cross stage). If you see `maximum recursion depth exceeded` that means you ran out of RAM. Try editing boot.py or something (e.g 4096+2048).
 
 You can also try the following (you will need OLED libraries in your /lib directory, see examples above).
 
