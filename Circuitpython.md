@@ -39,13 +39,40 @@ Binary is saved to `ports/nrf/build-nrfmicro/firmware.uf2`. Configuration is in 
 'TX', 'UART', 'VCC_OFF', 'VOLTAGE_MONITOR']
 ```
 
-## Frozen modules
+### Frozen modules
 
 You can link the modules to the circuitpython binary to save some RAM:
 
 * https://learn.adafruit.com/building-circuitpython/adding-frozen-modules
 
 It's probably worth to make a Circuitpython build that includes adafruit BLE, HID, OLED and Neopixel modules.
+
+Basically what I did is modified `mpconfigboard.mk`:
+```mk
+USB_VID = 0x239A
+USB_PID = 0x80B4
+USB_PRODUCT = "nrfmicro"
+USB_MANUFACTURER = "joric"
+
+MCU_CHIP = nrf52840
+
+INTERNAL_FLASH_FILESYSTEM = 1
+
+FROZEN_MPY_DIRS += $(TOP)/frozen/Adafruit_CircuitPython_BLE
+FROZEN_MPY_DIRS += $(TOP)/frozen/Adafruit_CircuitPython_HID
+FROZEN_MPY_DIRS += $(TOP)/frozen/Adafruit_CircuitPython_BusDevice
+FROZEN_MPY_DIRS += $(TOP)/frozen/Adafruit_CircuitPython_NeoPixel
+FROZEN_MPY_DIRS += $(TOP)/frozen/Adafruit_CircuitPython_SSD1306
+FROZEN_MPY_DIRS += $(TOP)/frozen/Adafruit_CircuitPython_framebuf
+```
+And cloned a couple of missing repositories into the /frozen folder:
+
+```bash
+cd ~/circuitpython/frozen
+git clone https://github.com/adafruit/Adafruit_CircuitPython_SSD1306
+git clone https://github.com/adafruit/Adafruit_CircuitPython_framebuf
+```
+Then build as usual and you would have a build that doesn't need external modules.
 
 ## Modules
 
