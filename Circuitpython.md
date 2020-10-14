@@ -56,7 +56,7 @@ Adafruit CircuitPython 6.0.0-beta.2 on 2020-10-05; nice!nano with nRF52840
 'RX', 'SCK', 'SCL', 'SDA', 'SPI', 'TX', 'UART', 'VCC_OFF']
 ```
 
-### Frozen modules
+## Internal modules
 
 It's much faster to run modules from the Circuitpython binary rather than from the filesystem.
 They also need less RAM.
@@ -92,7 +92,7 @@ Then build as usual and you would have a build that doesn't need external module
 
 You can also precompile your keyboard-related code this way (KMK firmware does that already).
 
-## Modules
+## External modules
 
 You can use `help('modules')` in the python prompt to list all the available modules.
 
