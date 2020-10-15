@@ -91,7 +91,7 @@ git submodule add https://github.com/adafruit/Adafruit_CircuitPython_framebuf
 ```
 Then build as usual and you would have a binary that doesn't need external modules.
 
-You can also precompile your keyboard-related code this way (KMK firmware does that already).
+You can also precompile your custom keyboard-related modules this way (KMK firmware does that already).
 
 ## External modules
 
