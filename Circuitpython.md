@@ -82,7 +82,7 @@ FROZEN_MPY_DIRS += $(TOP)/frozen/Adafruit_CircuitPython_NeoPixel
 FROZEN_MPY_DIRS += $(TOP)/frozen/Adafruit_CircuitPython_SSD1306
 FROZEN_MPY_DIRS += $(TOP)/frozen/Adafruit_CircuitPython_framebuf
 ```
-And cloned a couple of missing repositories into the /frozen folder:
+And added a couple of missing repositories into the /frozen folder (use git submodule add):
 
 ```bash
 cd ~/circuitpython/frozen
