@@ -1,4 +1,4 @@
-With Circuitpython it's possible to modify your keyboard configuration without recompiling by editing text files on the USB drive.
+With Circuitpython it's possible to modify keyboard configuration without recompiling by editing text files on the USB drive.
 
 ## Downloads
 
