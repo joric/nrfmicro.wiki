@@ -30,11 +30,6 @@ This board does not need a hot air station, and can be done entirely with a sold
 
 ![nRFMicro 1.3 soldering](https://i.imgur.com/Pvq5TO2.jpg)
 
-### Traces
-
-front | back
----|---
-![](https://github.com/joric/nrfmicro/raw/master/hardware/plot/nrfmicro-Front.png)|![](https://github.com/joric/nrfmicro/raw/master/hardware/plot/nrfmicro-Back.png)
 
 ### Assembled board
 
