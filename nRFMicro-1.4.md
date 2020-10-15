@@ -1,4 +1,4 @@
-This article is about the upcoming 1.4 revision by [Ariamelon](https://github.com/Ariamelon). This revision is untested.
+This article is about the upcoming 1.4 revision by [Ariamelon](https://github.com/Ariamelon). This revision is in testing stage.
 
 * https://github.com/joric/nrfmicro/tree/devel-1.4
 
