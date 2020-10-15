@@ -40,7 +40,7 @@ front|back
 
 ### Pictures
 
-PCB below is 0.8 mm (needs 0.8 mm USB-C connector) so antenna sits flush with USB-C. It's a little bit less durable than 1.6mm.
+PCB below is 0.8 mm (needs [0.8 mm USB-C connector](https://www.aliexpress.com/item/32998900371.html)) so antenna sits flush with USB-C. It's less durable than 1.6mm.
 
 ![](https://i.imgur.com/Aq4ipJs.jpg)
 
