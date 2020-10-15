@@ -1,4 +1,4 @@
-This article is about the upcoming 1.4 revision by [Ariamelon](https://github.com/Ariamelon). This board is fully operational.
+This article is about the 1.4 revision by [Ariamelon](https://github.com/Ariamelon). This board is fully operational.
 
 Schematic and gerbers are available in the [releases](https://github.com/joric/nrfmicro/releases/tag/1.4) section.
 
