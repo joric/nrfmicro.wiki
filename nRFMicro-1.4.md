@@ -8,7 +8,7 @@ PCBS.io:
 
 Gerbers:
 
-* https://github.com/joric/nrfmicro/raw/devel-1.4/hardware/plot/nrfmicro_gerbers_20201012_101356.zip
+* https://github.com/joric/nrfmicro/raw/master/hardware/plot/nrfmicro_gerbers_20201012_101356.zip
 
 ### Changes
 
