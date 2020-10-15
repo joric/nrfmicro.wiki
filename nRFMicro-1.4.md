@@ -1,14 +1,8 @@
-This article is about the upcoming 1.4 revision by [Ariamelon](https://github.com/Ariamelon). This revision is in testing stage.
+This article is about the upcoming 1.4 revision by [Ariamelon](https://github.com/Ariamelon). This board is fully operational.
 
-* https://github.com/joric/nrfmicro/tree/devel-1.4
+Schematic and gerbers are available in the [releases](https://github.com/joric/nrfmicro/releases/tag/1.4) section.
 
-PCBS.io:
-
-* https://pcbs.io/share/zk3qx
-
-Gerbers:
-
-* https://github.com/joric/nrfmicro/raw/master/hardware/plot/nrfmicro_gerbers_20201012_101356.zip
+* https://pcbs.io/share/zk3qx (PCBS.io)
 
 ### Changes
 
