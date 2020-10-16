@@ -38,7 +38,7 @@ Most 40-pin headers have thick barrel-like profile machined pins (the thinnest p
 There are also RGBW 5-pin headers that you can loot for pins and they're relatively cheap:
 
 * https://www.aliexpress.com/item/4000062206610.html 5-pin headers, cheaper than millmax. Wire can be cut in half.
-* https://www.aliexpress.com/item/32858430771.html (cheaper ones, 4-pin cost $3.79 for 100 pcs, untested)
+* https://www.aliexpress.com/item/32858430771.html (cheaper ones, 4-pin cost $3.79 for 100 pcs, well tested)
 
 ![](https://i.imgur.com/I1IknvY.jpg)
 
