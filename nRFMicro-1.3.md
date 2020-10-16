@@ -30,12 +30,16 @@ This board does not need a hot air station, and can be done entirely with a sold
 
 ![nRFMicro 1.3 soldering](https://i.imgur.com/Pvq5TO2.jpg)
 
+### PCBs
+
+front|back
+---|---
+![](https://github.com/joric/nrfmicro/raw/1.3/hardware/plot/nrfmicro-Front.png) | ![](https://github.com/joric/nrfmicro/raw/1.3/hardware/plot/nrfmicro-Back.png)
+
 
 ### Assembled board
 
 ![nRFMicro 1.3 view](https://i.imgur.com/98XdcMw.jpg)
-
-
 
 ## Control pins
 
@@ -46,9 +50,6 @@ Note that with 1.3 you absolutely HAVE to init POWER_PIN (EXT_VCC pin) explicitl
 ### Batteries
 
 See [[Batteries]] article about the batteries, charger modes and the battery life.
-
-
-
 
 ## Issues
 
