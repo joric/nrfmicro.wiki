@@ -209,7 +209,7 @@ The result looks like this (matrix works, keymap works):
 ![](https://i.imgur.com/4VwBCxg.jpg)
 
 
-## Speed up boot time
+## Speeding up boot time
 
 Looks like Circuitpython boot time is affected by the startup LED that just stalls the entire startup for 700 ms to blink.
 
