@@ -209,6 +209,18 @@ The result looks like this (matrix works, keymap works):
 ![](https://i.imgur.com/4VwBCxg.jpg)
 
 
+## Speed up boot time
+
+Looks like Circuitpython boot time is affected by the startup LED that just stalls the entire startup for 700 ms to blink.
+
+* https://github.com/adafruit/circuitpython/blob/main/supervisor/shared/safe_mode.c#L70 (code in question)
+* https://youtu.be/RkmZ7mdLf14 (video)
+
+Use this build to boot faster (I've just commented out wait_for_safe_mode_reset in `main.c`), it's near instant now:
+
+* [adafruit-circuitpython-nrfmicro_nosafe-en_US-6.0.0-beta.2.uf2](https://github.com/joric/circuitpython/releases/download/nrfmicro/adafruit-circuitpython-nrfmicro_nosafe-en_US-6.0.0-beta.2.uf2)
+
+Also make sure your firmware has no gc calls and all the modules are either compiled or built (frozen) into the .uf2 file.
 
 ## Hiding USB drive on boot
 
