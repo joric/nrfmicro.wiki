@@ -45,7 +45,9 @@ These pins are available on the top side of the module:
 * P0.00 (XL1)
 * P0.01 (XL2)
 
-So there are 10 free pins in 1.4 (including the top side).
+So there are 9 free pins in 1.3 (including the top side).
+
+Revision 1.4 frees PROG pin (0.05) but occupies XL1 and XL2 with the crystal (you may ditch it though in favor of pins).
 
 The underside pin P0.12 (apparently) cannot be used for I2C which has pull-down resistors. This pin is used by (PCA10056) bootloader. Doing so results in continuous looping of dfu bootloader mode. You might need to choose the appropriate bootloader that doesn't use this pin as a DFU or FRST button (or maybe just don't use pull-down resistors):
 
