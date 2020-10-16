@@ -2,7 +2,7 @@ This article is about nRFMicro socketing. Read the [[Batteries]] article about s
 
 ## Needle pin headers
 
-* https://www.aliexpress.com/item/32980406694.html (4.5mm tall sockets I'm currently using with 301230 batteries)
+* https://www.aliexpress.com/item/32980406694.html (4.5mm tall sockets I'm currently using with [[301230 batteries|Batteries]])
 
 ![](https://ae01.alicdn.com/kf/HTB1StOUJwHqK1RjSZJnq6zNLpXaO.jpg)
 
