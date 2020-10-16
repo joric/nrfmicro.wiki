@@ -5,7 +5,7 @@ With Circuitpython it's possible to modify keyboard configuration without recomp
 Download nRFMicro binary here (I [forked](https://github.com/joric/circuitpython) the repository but haven't submitted the PR just yet), just drop it to the USB drive:
 
 * [adafruit-circuitpython-nrfmicro-en_US-6.0.0-beta.2.uf2](https://github.com/joric/circuitpython/releases/download/nrfmicro/adafruit-circuitpython-nrfmicro-en_US-6.0.0-beta.2.uf2) (includes precompiled BLE/HID/OLED/Neopixel modules)
-* [adafruit-circuitpython-nrfmicro_nosafe-en_US-6.0.0-beta.2.uf2](https://github.com/joric/circuitpython/releases/download/nrfmicro/adafruit-circuitpython-nrfmicro_nosafe-en_US-6.0.0-beta.2.uf2) (disabled `wait_for_safe_mode_reset`, boots faster)
+* [adafruit-circuitpython-nrfmicro_nosafe-en_US-6.0.0-beta.2.uf2](https://github.com/joric/circuitpython/releases/download/nrfmicro/adafruit-circuitpython-nrfmicro_nosafe-en_US-6.0.0-beta.2.uf2) (also disabled `wait_for_safe_mode_reset`, boots faster)
 
 You will also need the font file for the OLED screen (put it into the root directory after the firmware update):
 
