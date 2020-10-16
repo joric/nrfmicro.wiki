@@ -220,7 +220,7 @@ Use this build to boot faster (I've just commented out `wait_for_safe_mode_reset
 
 * [adafruit-circuitpython-nrfmicro_nosafe-en_US-6.0.0-beta.2.uf2](https://github.com/joric/circuitpython/releases/download/nrfmicro/adafruit-circuitpython-nrfmicro_nosafe-en_US-6.0.0-beta.2.uf2)
 
-Also make sure your pyhon has no `gc.collect()` calls and modules are either compiled or built (frozen) into the .uf2 file.
+Also make sure your python has no `gc.collect()` calls and modules are either compiled or built (frozen) into the .uf2 file.
 
 ## Hiding USB drive on boot
 
