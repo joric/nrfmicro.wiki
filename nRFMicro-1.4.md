@@ -30,7 +30,7 @@ All the components are the same as in 1.3 but you can also solder external cryst
 
 front|back
 ---|---
-![](https://github.com/joric/nrfmicro/raw/master/hardware/plot/nrfmicro-Front.png) | ![](https://github.com/joric/nrfmicro/raw/master/hardware/plot/nrfmicro-Back.png)
+![](https://github.com/joric/nrfmicro/raw/1.4/hardware/plot/nrfmicro-Front.png) | ![](https://github.com/joric/nrfmicro/raw/1.4/hardware/plot/nrfmicro-Back.png)
 
 ### Pictures
 
