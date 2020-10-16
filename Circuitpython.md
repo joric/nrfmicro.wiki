@@ -219,7 +219,7 @@ Use this build to boot faster (I've just commented out `MICROPY_HW_LED_STATUS` i
 
 * [adafruit-circuitpython-nrfmicro_noled-en_US-6.0.0-beta.2.uf2](https://github.com/joric/circuitpython/releases/download/nrfmicro/adafruit-circuitpython-nrfmicro_noled-en_US-6.0.0-beta.2.uf2)
 
-Also make sure your firmware has no gc calls and all the modules are either compiled or built (frozen) into the firmware.
+Also make sure your firmware has no gc calls and all the modules are either compiled or built (frozen) into the .uf2 file.
 
 ## Hiding USB drive on boot
 
