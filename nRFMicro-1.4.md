@@ -8,12 +8,12 @@ PCBs are available for ordering on PCBS.io:
 
 There are a few changes from 1.3:
 
-* USB-C shifted about 1mm forward
-* Added USB and SWD headers
-* Added pull-down resistor to output MOSFET so the gate is not floating
-* Charger PROG hardwired to GND via 10K, so the PROG pin is not floating
-* Added charging indicator LED
-* Added XTAL footprint for 32768 Hz crystal (1610 package).
+* USB connector shifted up to allow for another row of 0603 devices.
+* Prog pin pulled down to ground again.
+* Red charging LED and resistor added again.
+* Capacitor between 3v3 regulator and ground added.
+* 2M pulldown resistor to ground for VCC transistor added.
+* Full SWD and USB breakouts added.
 
 All the components are the same as in 1.3 but you can also solder external crystal.
 
