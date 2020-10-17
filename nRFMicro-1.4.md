@@ -1,6 +1,6 @@
 This article is about the 1.4 revision in collaboration with [Ariamelon](https://github.com/Ariamelon). Schematic and gerbers are available in the [releases](https://github.com/joric/nrfmicro/releases/tag/1.4) section.
 
-PCBs are also available for ordering on PCBS.io:
+PCBs are available for ordering on PCBS.io:
 
 * https://pcbs.io/share/zk3qx ($3.77 for 4 pcs, including shipping from Miami, US)
 
