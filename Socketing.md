@@ -33,6 +33,8 @@ Most 40-pin headers have thick barrel-like profile machined pins (the thinnest p
 * https://www.aliexpress.com/item/32740192299.html (don't buy these
 * https://www.aliexpress.com/item/32803164240.html (don't buy these also)
 
+**DO NOT BUY THESE**
+
 ![](https://i.imgur.com/LBjWf2R.jpg)
 
 There are also RGBW 5-pin headers that you can loot for pins and they're relatively cheap:
