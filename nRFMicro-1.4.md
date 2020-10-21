@@ -22,6 +22,8 @@ All the components are about the same as in 1.3 but you can also solder external
 
 ### Schematic
 
+* [nrfmicro-1.4-schematic.pdf](https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro-1.4-schematic.pdf)
+
 ![](https://i.imgur.com/ehomDg1.jpg)
 
 
