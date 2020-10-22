@@ -49,8 +49,6 @@ So there are 9 free pins in 1.3 (including the top side).
 
 Revision 1.4 has another free pin (PROG, 0.05) but occupies XL1 and XL2 with the crystal (you can desolder the crystal).
 
-There are 7 free pins on the underside. You can also solder to some pins on the top of the module (at least XL1/XL2 are free). So 9 free pins overall, maybe more if you reuse some pins (there's no lack of free pins on this board).
-
 ![](https://i.imgur.com/3Yoh5ml.jpg)
 
 ### Pin 0.12
