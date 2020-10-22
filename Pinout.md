@@ -49,15 +49,15 @@ So there are 9 free pins in 1.3 (including the top side).
 
 Revision 1.4 has another free pin (PROG, 0.05) but occupies XL1 and XL2 with the crystal (you can desolder the crystal).
 
-The underside pin P0.12 (apparently) cannot be used for I2C which has pull-down resistors. This pin is used by (PCA10056) bootloader. Doing so results in continuous looping of dfu bootloader mode. You might need to choose the appropriate bootloader that doesn't use this pin as a DFU or FRST button (or maybe just don't use pull-down resistors):
-
-* https://github.com/adafruit/Adafruit_nRF52_Bootloader#how-to-use
-
-Note you can't traceroute [[nice!nano|Alternatives#nicenano]] pinout because e73 module lacks 0.11, 1.15 (side pins), and 1.01, 1.07 (back pins).
-
 There are 7 free pins on the underside. You can also solder to some pins on the top of the module (at least XL1/XL2 are free). So 9 free pins overall, maybe more if you reuse some pins (there's no lack of free pins on this board).
 
 ![](https://i.imgur.com/3Yoh5ml.jpg)
+
+### Pin 0.12
+
+The underside pin P0.12 (apparently) cannot be used for I2C which has pull-down resistors. This pin is used by (PCA10056) bootloader. Doing so results in continuous looping of dfu bootloader mode. You might need to choose the appropriate bootloader that doesn't use this pin as a DFU or FRST button (or maybe just don't use pull-down resistors):
+
+* https://github.com/adafruit/Adafruit_nRF52_Bootloader#how-to-use
 
 ### E73-2G4M08S1C Pinout
 
