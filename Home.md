@@ -30,6 +30,14 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 * **What are you using to render pictures for GitHub?**
 * I am using [kicadScripts](https://github.com/gregdavill/kicadScripts) both for pictures and for gerbers.
 
+### Comparison table
+
+Board | MCU | Architecture | Clock | Flash | RAM
+---|---|---|---|---|---
+nRFMicro | nRF52840 | 32-bit Cortex M4 | 64 Mhz | 1 Mb | 256 Kb
+Pro Micro | ATmega32u4 | 8-bit AVR | 8/16 Mhz (3.3V/5V) | 32 Kb | 2.5 Kb
+Bluepill | STM32F103C8T6 |32-bit ARM| 72 Mhz (48 MHz USB) | 64 Kb | 20 Kb
+
 ## Testimonials
 
 * [Stretching a single sculpted set to two keyboards, not a problem](https://www.reddit.com/r/ErgoMechKeyboards/comments/e2tokc/stretching_a_single_sculpted_set_to_two_keyboards/) (reddit)
