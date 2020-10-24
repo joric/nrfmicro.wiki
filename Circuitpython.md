@@ -209,7 +209,7 @@ The result looks like this (matrix works, keymap works):
 ![](https://i.imgur.com/4VwBCxg.jpg)
 
 
-## Status LED
+## Status LED and Safe Mode
 
 Looks like Circuitpython boot time is affected by the startup LED that just stalls the entire startup for 700 ms to blink.
 
