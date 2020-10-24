@@ -214,7 +214,7 @@ The result looks like this (matrix works, keymap works):
 Looks like Circuitpython boot time is affected by the startup LED that just stalls the entire startup for 700 ms to blink.
 
 * https://github.com/adafruit/circuitpython/blob/main/supervisor/shared/safe_mode.c#L70 (code in question)
-* https://github.com/adafruit/circuitpython/blob/main/main.c#L461 (comment out this line in main.c)
+* https://github.com/adafruit/circuitpython/blob/main/main.c#L461 (comment out wait_for_safe_mode_reset in main.c)
 * https://youtu.be/RkmZ7mdLf14 (video)
 
 Use this build to boot faster (I've just commented out `wait_for_safe_mode_reset` call in `main.c`), it's near instant now:
