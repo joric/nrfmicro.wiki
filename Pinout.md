@@ -38,12 +38,12 @@ These pins are available on the back side via through hole pads:
 * P0.12
 * P0.26 (free since 1.2)
 * P0.07 (free since 1.3)
-* P0.05 (free since 1.4)
 
 These pins are available on the top side of the module:
 
 * P0.00 (XL1)
 * P0.01 (XL2)
+* P0.05 (free since 1.4)
 
 So there are 9 free pins in 1.3 (including the top side).
 
