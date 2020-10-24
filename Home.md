@@ -32,13 +32,13 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 
 ### Comparison table
 
-**Mind that nRFMicro DOES NOT USE Atmega32u4 AT ALL, it only uses nRF52480**
-
 Board | MCU | Architecture | Clock | Flash | RAM
 ---|---|---|---|---|---
 nRFMicro | nRF52840 | 32-bit Cortex M4 | 64 Mhz | 1 Mb | 256 Kb
 Pro Micro | ATmega32u4 | 8-bit AVR | 8/16 Mhz (3.3V/5V) | 32 Kb | 2.5 Kb
 Bluepill | STM32F103C8T6 |32-bit ARM| 72 Mhz (48 MHz USB) | 64 Kb | 20 Kb
+
+**Mind that nRFMicro DOES NOT USE Atmega32u4 AT ALL, it only uses nRF52480!**
 
 ## Testimonials
 
