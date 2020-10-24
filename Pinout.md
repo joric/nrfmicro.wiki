@@ -24,7 +24,7 @@ P1.6  |B5    |PIN12 |PIN13 |B6    |P1.11
 * P1.09 - POWER_PIN (external power output control, since 1.0)
 * P0.26 - SWITCH_PIN (battery on/off state, from 0.03 to 1.1)
 * P0.04 - BATTERY_PIN (analog battery voltage, since 1.1)
-* P0.07 - STAT_PIN (MCP73811 digital control, 1.2 only)
+* P0.07 - STAT_PIN (digital charger control, 1.2 and MCP73811 only)
 * P0.05 - PROG_PIN (charging current control, 1.2-1.3)
 
 ### nRFMicro unassigned (free) pins
