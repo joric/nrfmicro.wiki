@@ -40,7 +40,7 @@ Bluepill | STM32F103C8T6 | 32-bit Cortex M4 | 72/48 Mhz (w/USB) | 64 Kb | 20 Kb
 Proton-C | STM32F303CCT6 | 32-bit Cortex M4 | 72 Mhz | 256 Kb | 40 Kb
 
 * nRFMicro does not have or need Atmega32u4, it only uses a single nRF52480 both for BLE and USB.
-* Bluepill needs global 48 Mhz for USB because STM32 can't set 48 Mhz on the USB bus without XTAL.
+* Bluepill needs global 48 Mhz for USB because STM32 can't get 48 Mhz for USB without XTAL.
 
 ## Testimonials
 
