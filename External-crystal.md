@@ -1,6 +1,4 @@
-The 32.768 kHz external crystal (XTAL) could improve battery life (just a tad - about 0.008 mA, so it's practically useless). It also can help running precompiled 3-rd party firmware. You can switch to the external crystal by setting source to `NRF_CLOCK_LF_SRC_XTAL` in `custom_board.h` (default QMK firmware does not use it).
-
-See [What's the benefit of having an external 32 kHz crystal?](https://devzone.nordicsemi.com/f/nordic-q-a/19/what-s-the-benefit-of-having-an-external-32-khz-crystal)
+You can switch to the external crystal by setting source to `NRF_CLOCK_LF_SRC_XTAL` in `custom_board.h` (default QMK firmware does not use it).
 
 An external 32 kHz crystal will give lower average current consumption than using the RC oscillator, at the expense of cost and board space. There are primarily 3 reasons the current consumption is lower.
 
@@ -9,6 +7,8 @@ An external 32 kHz crystal will give lower average current consumption than usin
 * The run current or the RC is 0.8 µA instead of 0.4 µA for a typical crystal.
 
 In total, this gives 8-10 µA extra average current consumption. Depending on application, this may be enough to justify the cost and board space for a crystal.
+
+See [What's the benefit of having an external 32 kHz crystal?](https://devzone.nordicsemi.com/f/nordic-q-a/19/what-s-the-benefit-of-having-an-external-32-khz-crystal)
 
 ## 1610 Package
 
