@@ -8,7 +8,7 @@
   * [[Older revisions|Archive]]
   * [[Soldering]]
   * [[Pinout]]
-  * [[External Crystal]]
+  * [[Crystal]]
   * [[Batteries]]
   * [[Socketing]]
   * [[PCBA]]
