@@ -17,7 +17,7 @@ All the components are about the same as in 1.3 but you can also solder external
 
 * https://www.aliexpress.com/item/33012635917.html 32.768K crystal in 1610 package (see [[External Crystal]] article).
 * https://www.aliexpress.com/item/4000687565438.html XC6220B331MR-G, TP4054 substitute with smaller leak (8 vs 55 uA).
-* https://www.aliexpress.com/item/1005001498312983.html BAT60B (3A) schottky diode, 1N5819 (350 mA) substitute.
+* https://www.aliexpress.com/item/1005001498312983.html BAT60B schottky diode, 1N5819 substitute (3A vs 350 mA)
 
 ### PCB
 
