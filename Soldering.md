@@ -27,6 +27,8 @@ Top 4 rows of pins can be flipped by those jumpers, bottom 8 rows of pins could 
 
 Newer revisions don't have those jumpers and supposed to be installed antenna side down.
 
+Closed (soldered) solder jumpers match pin legends on the side where you have them soldered.
+
 ### Unshielding the module
 
 Without the shielding the board is about 3.45 mm ([picture](https://i.imgur.com/RJkMWJZ.jpg)), almost flush with the midmount USB connector, thinner than the standard 3.75 mm Pro Micro. Shielding adds another 1.15 mm up to 4.6 mm, that's quite a lot (double-sided nRFMicro 1.1 with the top mount USB-C connector is even taller, about 6.35 mm total). 
