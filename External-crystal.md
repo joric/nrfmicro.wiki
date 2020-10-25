@@ -6,7 +6,7 @@ Revision 1.4 uses small crystal in 1610 package, similar to 0603 (1610 is 1.6 x 
 
 * https://www.aliexpress.com/item/33012635917.html, 1610 package (1.6x1.0mm) is similar to 0603 (1.55x0.85mm).
 
-## Cylindrical 2*6mm package
+## Cylindrical package
 
 There are larger 2*6mm crystals, you can also solder them directly to the module (just two pins - XL1/XL2, no capacitors, and no grounding needed). 
 
