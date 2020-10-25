@@ -12,12 +12,9 @@ There are larger 2*6mm crystals, you can also solder them directly to the module
 
 * https://www.aliexpress.com/item/32833684573.html (32.768 Khz crystal in cylindrical 2*6 mm package)
 
-![](https://i.imgur.com/pX2y39k.jpg)
-
-See [Zigbee coordinator production configuration missing or invalid](https://devzone.nordicsemi.com/f/nordic-q-a/40627/zigbee-coordinator-production-configuration-missing-or-invalid/158061).
-
 ![](https://i.imgur.com/YwX41jq.jpg)
 
+See [Zigbee coordinator production configuration missing or invalid](https://devzone.nordicsemi.com/f/nordic-q-a/40627/zigbee-coordinator-production-configuration-missing-or-invalid/158061).
 
 
 
