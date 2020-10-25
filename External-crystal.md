@@ -10,7 +10,7 @@ Revision 1.4 uses small crystal in 1610 package, similar to 0603 (1610 is 1.6 x 
 
 There are larger 2*6mm crystals, you can also solder them directly to the module (just two pins - XL1/XL2, also no capacitors, and no grounding needed). 
 
-* https://www.aliexpress.com/item/32833684573.html
+* https://www.aliexpress.com/item/32833684573.html (Cylindrical 2*6 mm 32.768 Khz crystal)
 
 ![](https://i.imgur.com/pX2y39k.jpg)
 
