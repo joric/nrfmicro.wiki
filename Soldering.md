@@ -27,7 +27,7 @@ Top 4 rows of pins can be flipped by those jumpers, bottom 8 rows of pins could 
 
 Newer revisions don't have those jumpers and supposed to be installed antenna side down.
 
-Closed (soldered) solder jumpers match pin legends on the side where you have them soldered.
+Closed (soldered) solder jumpers match pin legends only on the side where you have them soldered.
 
 ### Unshielding the module
 
