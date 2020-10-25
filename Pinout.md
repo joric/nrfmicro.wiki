@@ -49,7 +49,7 @@ So there are 10 free pins (including top side). Revision 1.4 may use XL1 and XL2
 
 ### Pin 0.12
 
-The underside unused pin P0.12 (apparently) cannot be used for I2C which has pull-down resistors. This pin is used by (PCA10056) bootloader. Doing so results in continuous looping of dfu bootloader mode. You might need to choose the appropriate bootloader that doesn't use this pin as a DFU or FRST button (or maybe just don't use pull-down resistors):
+The underside unused pin P0.12 (apparently) cannot be used for I2C which has pull-down resistors. This pin is used by (PCA10056) bootloader. Doing so results in continuous looping of dfu bootloader mode. You might need to choose the appropriate bootloader that doesn't use this pin as a DFU button (or maybe just don't use pull-down resistors):
 
 * https://github.com/adafruit/Adafruit_nRF52_Bootloader#how-to-use
 
