@@ -17,6 +17,9 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 * Supports wired split keyboards via USB-C, MicroUSB and I2C/Serial extension cables
 
 ## FAQ
+
+![](https://external-preview.redd.it/oaDEC_k2cZXxXpI77q8ZX-slx-BKltYytxA7DfjbgqA.jpg?width=357&auto=webp&s=13361523cf943a2fe76a07e605a19a7dbe22ca88)
+
 * **Do you sell them?**
 * No. It's a DIY project for kids. It's NOT suitable for mass production. See [[PCBA]].
 * **What's the battery life?**
