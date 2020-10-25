@@ -1,11 +1,11 @@
 * [[Home]]
 * Hardware
-  * [[Alternatives]]
   * [[nRFMicro 1.4]]
   * [[nRFMicro 1.3]]
   * [[nRFMicro 1.2]]
   * [[nRFMicro 1.1]]
   * [[Older revisions|Archive]]
+  * [[Alternatives]]
   * [[Soldering]]
   * [[Pinout]]
   * [[Crystal]]
