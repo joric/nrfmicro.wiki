@@ -40,8 +40,6 @@ Pro Micro | ATmega32u4 | 8-bit AVR | 16 Mhz | 32 Kb | 2.5 Kb
 Bluepill | STM32F103C8T6 | 32-bit Cortex M4 | 72 Mhz | 64 Kb | 20 Kb
 Proton-C | STM32F303CCT6 | 32-bit Cortex M4 | 72 Mhz | 256 Kb | 40 Kb
 
-* nRFMicro does not have or need Atmega32u4, it uses a single nRF52480 MCU both for BLE and USB.
-
 ## Testimonials
 
 * [Stretching a single sculpted set to two keyboards, not a problem](https://www.reddit.com/r/ErgoMechKeyboards/comments/e2tokc/stretching_a_single_sculpted_set_to_two_keyboards/) (reddit)
