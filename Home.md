@@ -29,7 +29,7 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 * **Can it switch between bluetooth devices?**
 * QMK firmware supports ADV_ID0 ... ADV_ID4 keycodes to switch between 5 host devices.
 * **What are you using to render pictures for GitHub?**
-* I am using [kicadScripts](https://github.com/gregdavill/kicadScripts) both for pictures and for gerbers.
+* I am using [kicadScripts](https://github.com/gregdavill/kicadScripts) both for pictures and gerbers.
 
 ### Comparison table
 
