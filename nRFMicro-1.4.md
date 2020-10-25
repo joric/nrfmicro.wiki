@@ -9,7 +9,6 @@ There are a few changes from 1.3:
 * USB connector shifted up to allow for another row of 0603 devices.
 * Prog pin pulled down to ground again.
 * Red charging LED and resistor added again.
-* Capacitor between 3v3 regulator and ground added.
 * 2M pulldown resistor to ground for VCC transistor added.
 * Full SWD and USB breakouts added.
 * XTAL footprint for 32768 Hz crystal (1610 package) added.
