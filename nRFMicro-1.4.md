@@ -18,7 +18,7 @@ All the components are about the same as in 1.3 but you can also solder external
 
 * XC6220B331MR-G (less leakage) can be replaced with a regular TP4054 
 * 1N5819 (350 mA) may be replaced with BAT60B (3A): https://www.aliexpress.com/item/1005001498312983.html
-* Board supports 32.768K crystal (Y1): https://www.aliexpress.com/item/33012635917.html, 1610 package (1.6x1.0mm) is similar to 0603 (1.55x0.85mm). It also can be handsoldered on top of the module in older revisions.
+* Board supports 32.768K crystal (Y1), see the [[External Crystal]] article.
 
 ### PCB
 
