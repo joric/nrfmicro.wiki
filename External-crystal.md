@@ -1,6 +1,6 @@
 The 32.768 kHz external crystal (XTAL) could improve battery life (not for much, the difference is just about 0.008 mA, so it's practically useless). It also can help running precompiled 3-rd party firmware. You can switch to the external crystal by setting source to `NRF_CLOCK_LF_SRC_XTAL` in `custom_board.h` (default QMK firmware does not use it).
 
-* See [What's the benefit of having an external 32 kHz crystal?](https://devzone.nordicsemi.com/f/nordic-q-a/19/what-s-the-benefit-of-having-an-external-32-khz-crystal)
+See [What's the benefit of having an external 32 kHz crystal?](https://devzone.nordicsemi.com/f/nordic-q-a/19/what-s-the-benefit-of-having-an-external-32-khz-crystal)
 
 _An external 32 kHz crystal will give lower average current consumption than using the RC oscillator, at the expense of cost and board space. There are primarily 3 reasons the current consumption is lower:_
 
@@ -26,7 +26,7 @@ There are larger 2*6mm crystals, you can also solder them directly to the module
 
 ![](https://i.imgur.com/YwX41jq.jpg)
 
-* See [Zigbee coordinator production configuration missing or invalid](https://devzone.nordicsemi.com/f/nordic-q-a/40627/zigbee-coordinator-production-configuration-missing-or-invalid/158061).
+See [Zigbee coordinator production configuration missing or invalid](https://devzone.nordicsemi.com/f/nordic-q-a/40627/zigbee-coordinator-production-configuration-missing-or-invalid/158061).
 
 
 
