@@ -39,11 +39,17 @@ Q2   |C88051|1|SOT-23-3 | AO3406 | N-MOSFET   |[$0.95 / 50](https://www.aliexpre
 
 ### Board
 
+#### Revision 1.1
+
 ![](https://camo.githubusercontent.com/b1a0917eefd68e4c39a7a39e212043a3a8d40bb4/68747470733a2f2f692e696d6775722e636f6d2f6b385647354f542e6a7067)
+
+Revision 1.1 is precisely the same as 1.0 but 0.26 is internally connected to 0.04 (analog pin) to read battery voltage.
+
+#### Revision 1.0
 
 ![](https://i.imgur.com/yiNclo1.jpg)
 
-Revision 1.1 is precisely the same as 1.0 but 0.26 is internally connected to 0.04 (analog pin) to read battery voltage.
+### Soldering
 
 Put some kapton tape over MicroUSB pads before soldering top-mount USB-C (revisions 0.01 to 1.1). It works fine without that (there's a small gap) but it's better to make sure that they are insulated.
 
