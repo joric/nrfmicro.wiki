@@ -40,7 +40,7 @@
 
 
 * Version 1.0 needs bridging 0.26 to analog pin (0.04/AIN2) to read the actual battery voltage (versions 1.1+ already use 0.04).
-
+* See [[Soldering]] article about solder jumpers.
 
 ### Shipping log for 0.01
 
