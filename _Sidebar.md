@@ -1,6 +1,6 @@
 * [[Home]]
-* [[Alternatives]]
 * Hardware
+  * [[Alternatives]]
   * [[nRFMicro 1.4]]
   * [[nRFMicro 1.3]]
   * [[nRFMicro 1.2]]
