@@ -21,7 +21,7 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 * **Do you sell them?**
 * No. It's a DIY project for kids. It's NOT suitable for mass production. See [[PCBA]].
 * **Do I still need TRRS cable for the wireless split keyboard?**
-* No, it uses wireless serial. TRRS is suported in wired mode (no charging over TRRS though).
+* It uses wireless serial. The whole purpose was to get rid of the cables, what's wrong with you?
 * **What's the battery life?**
 * 2 weeks on a 100 mAh battery, a year on a 2500 mAh battery. Charger is built in.
 * **Is there a lag while typing?**
