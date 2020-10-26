@@ -35,7 +35,16 @@ See the [[Crystal]] article.
 
 ### Unshielding the module
 
-Without the shielding the board is about 3.45 mm tall ([picture](https://i.imgur.com/RJkMWJZ.jpg)), almost flush with the midmount USB connector, thinner than the standard 3.75 mm Pro Micro. Shielding adds another 1.15 mm up to 4.6 mm, that's quite a lot (double-sided nRFMicro 1.1 with the top mount USB-C connector is even taller, about 6.35 mm total). 
+Shielding adds 1.15 mm, that's quite a lot ([picture](https://i.imgur.com/RJkMWJZ.jpg)). Comparison table:
+
+Board| Height | Comment
+---|---|---
+Pro Micro (Micro USB): 
+nRFMicro 1.1 | 6.35mm | topmount USB-C, double-sided, limited by shielding
+nRFMicro 1.3 | 3.45mm | no shielding, limited by ceramic antenna 
+nRFMicro 1.4 | 3.2mm | 0.8 mm PCB, limited by USB-C
+nice!nano | 3.2 mm | limited by USB-C
+
 
 Shelding is soldered in four points and it's pretty tricky to desolder. The best way to do it is to stick tweezers into a corner of the shield and use them as a tension wrench, heat all the solder joints one by one and remove the shielding.
 
