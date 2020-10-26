@@ -35,7 +35,7 @@ See the [[Crystal]] article.
 
 ### Unshielding the module
 
-Even with the midmount USB-C, shielding adds about 1.15 mm overall, that's quite a lot ([picture](https://i.imgur.com/RJkMWJZ.jpg)):
+Even with the midmount USB-C, shielding adds about 1.15 mm overall, that's quite a lot ([picture](https://i.imgur.com/RJkMWJZ.jpg)).
 
 Board| Height| Comment
 ---|--:|---
