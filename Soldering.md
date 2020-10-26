@@ -37,13 +37,13 @@ See the [[Crystal]] article.
 
 Shielding adds 1.15 mm, that's quite a lot ([picture](https://i.imgur.com/RJkMWJZ.jpg)). Comparison table:
 
-Board| Height | Comment
----|---|---
+Board| Height (mm) | Comment
+---|--:|---
 Pro Micro (Micro USB): 
-nRFMicro 1.1 | 6.35mm | topmount USB-C, double-sided, limited by shielding
-nRFMicro 1.3 | 3.45mm | no shielding, limited by ceramic antenna 
-nRFMicro 1.4 | 3.2mm | 0.8 mm PCB, limited by USB-C
-nice!nano | 3.2 mm | limited by USB-C
+nRFMicro 1.1 | 6.35 | topmount USB-C, double-sided, limited by shielding
+nRFMicro 1.3 | 3.45 | no shielding, limited by ceramic antenna 
+nRFMicro 1.4 | 3.15 | 0.8 mm PCB, limited by USB-C
+nice!nano | 3.15 | limited by USB-C
 
 
 Shelding is soldered in four points and it's pretty tricky to desolder. The best way to do it is to stick tweezers into a corner of the shield and use them as a tension wrench, heat all the solder joints one by one and remove the shielding.
