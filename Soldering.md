@@ -35,7 +35,7 @@ See the [[Crystal]] article.
 
 ### Unshielding the module
 
-Shielding adds 1.15 mm, that's quite a lot ([picture](https://i.imgur.com/RJkMWJZ.jpg)). Comparison table:
+Shielding adds about 1.15 mm overall, that's quite a lot ([picture](https://i.imgur.com/RJkMWJZ.jpg)). Comparison table:
 
 Board| Height| Comment
 ---|--:|---
