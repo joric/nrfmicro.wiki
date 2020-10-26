@@ -48,7 +48,7 @@ Due to the low 1.8V core voltage we can't use regular onboard LED, voltage drop 
 * https://www.circuitbread.com/ee-faq/the-forward-voltages-of-different-leds
 * https://www.petervis.com/electronics/led/led-resistor-calculator.html
 
-*Upd. 0603 blue LED consumes 0.694 mA via 1K resistor with 3.3V core voltage.*
+**Upd. 0603 blue LED consumes 0.694 mA via 1K resistor with 3.3V core voltage.**
 
 ### Internal regulator issues
 
