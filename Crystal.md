@@ -20,7 +20,7 @@ You can use small crystals in 1610 package, similar to 0603 (1610 is 1.6 x 1.0mm
 
 ## Cylindrical package
 
-There are larger 2*6mm crystals, you can also solder them directly to the module (just two pins - XL1/XL2, also no capacitors, and no grounding needed). 
+There are larger 2*6mm crystals, you can also solder them directly to the module (just two pins - XL1/XL2, also no polarity, no capacitors, and no grounding needed). 
 
 * https://www.aliexpress.com/item/32833684573.html (32.768 Khz crystal in cylindrical 2*6 mm package)
 
