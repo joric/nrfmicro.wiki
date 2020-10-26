@@ -41,9 +41,9 @@ Board| Height| Comment
 ---|--:|---
 Pro Micro | 3.75 mm | limited by topmount Micro USB
 nRFMicro 1.0 | 6.35 mm | double-sided, limited by shielding
-nRFMicro 1.1 | 5.25 mm | double-sided, no shielding, limited by topmount USB-C
-nRFMicro 1.3 | 3.45 mm | single-sided, limited by ceramic antenna and 1.6 mm PCB
-nRFMicro 1.4 | 3.20 mm | single-sided, 0.8 mm PCB, limited by midmount USB-C for 0.8 mm PCBs
+nRFMicro 1.1 | 5.25 mm | no shielding, double-sided, limited by topmount USB-C
+nRFMicro 1.3 | 3.45 mm | no shielding, single-sided, limited by ceramic antenna and 1.6 mm PCB
+nRFMicro 1.4 | 3.20 mm | no shielding, single-sided, 0.8 mm PCB, limited by midmount USB-C for 0.8 mm PCBs
 nice!nano | 3.20 mm | single-sided, limited by midmount USB-C for 1.6 mm PCBs
 
 
