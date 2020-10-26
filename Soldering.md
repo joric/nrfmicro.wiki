@@ -40,6 +40,7 @@ Shielding adds 1.15 mm, that's quite a lot ([picture](https://i.imgur.com/RJkMWJ
 Board| Height| Comment
 ---|--:|---
 nRFMicro 1.0 | 6.35 mm | limited by double-sided SMT and topmount USB-C
+Proton-C | 4.80 mm | limited by topmount USB-C
 nRFMicro 1.2 | 4.50 mm | midmount USB-C, limited by shielding
 Pro Micro | 3.75 mm | limited by topmount Micro USB
 nRFMicro 1.3 | 3.45 mm | no shielding, limited by ceramic antenna and 1.6 mm PCB
