@@ -123,6 +123,8 @@ A minimal code that runs OLED, RGB, BLE, USB and key matrix and doesn't weight a
 
 * https://gist.github.com/joric/327fafcf40a8a8ccb93c9b7eb631100b
 
+You will also need the [font5x8.bin](https://github.com/adafruit/Adafruit_CircuitPython_framebuf/raw/master/examples/font5x8.bin) font file from Adafruit examples (put it into the root directory after the firmware update).
+
 ### Blink
 ```python
 import time
