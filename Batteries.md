@@ -18,10 +18,6 @@ Latest batches come without 110 mAh printing. I'm not sure if they are 110 mAh o
 
 ![](https://i.imgur.com/EnNckLC.jpg)
 
-## Non-chargeable batteries
-
-You also could use non-chargeable batteries (setting PROG pin to float is the official way of disabling the charger). Thus, newer nRFMicro revisions can disable the charger in software (except 1.4), older versions need desoldering the PROG resistor.
-
 ## Charging
 
 Charging current is set by the PROG pull-down resistor, `Icharge = 1000V/Rprog`. Safe charging current in mA roughly equals battery capacity in mAh ([1C rate](https://www.large.net/news/8du43qb.html)) and default batteries are about 100 mAh so default soldered PROG resistor is 10K. 
@@ -41,6 +37,10 @@ nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_PULLDOWN); // onboard resistor and 13K
 ```
 
 ![](https://i.imgur.com/BFLW5bb.jpg)
+
+## Non-chargeable batteries
+
+You also could use non-chargeable batteries (setting PROG pin to float is the official way of disabling the charger). Thus, newer nRFMicro revisions can disable the charger in software (except 1.4), older versions need desoldering the PROG resistor.
 
 Also see [[Software]] article about charger configuration.
 
