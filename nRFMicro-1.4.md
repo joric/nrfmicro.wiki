@@ -2,8 +2,8 @@ This article is about the 1.4 revision (in collaboration with [Ariamelon](https:
 
 PCBs are also available on PCBS.io and OSHPark:
 
-* https://pcbs.io/share/zk3qx ($3.77 for 4 pcs, including shipping from Miami, US)
-* https://oshpark.com/shared_projects/iwQFDmp2 ($4.70 for 3 pcs with shipping, you can try 0.8mm there)
+* https://pcbs.io/share/zk3qx ($3.77 for 4 pcs, including shipping from Miami, US, 1.6 mm PCBs, black mask)
+* https://oshpark.com/shared_projects/iwQFDmp2 ($4.70 for 3 pcs with shipping, you can get 0.8mm there)
 
 ### Changes
 
