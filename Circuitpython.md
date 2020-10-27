@@ -6,8 +6,6 @@ Download nRFMicro binary here (I [forked](https://github.com/joric/circuitpython
 
 * [adafruit-circuitpython-nrfmicro-en_US-6.0.0-beta.2.uf2](https://github.com/joric/circuitpython/releases/download/nrfmicro/adafruit-circuitpython-nrfmicro-en_US-6.0.0-beta.2.uf2) (includes precompiled BLE/HID/OLED/Neopixel modules)
 
-You will also need the [font5x8.bin](https://github.com/adafruit/Adafruit_CircuitPython_framebuf/raw/master/examples/font5x8.bin) font file from Adafruit examples (put it into the root directory after the firmware update).
-
 ## Building
 
 ### nRFMicro
@@ -117,6 +115,8 @@ To debug you just connect to virtual COM port at 115200, and use Ctrl+C to break
 ![debugging](https://i.imgur.com/dR5yw2C.png)
 
 ## Examples
+
+You will need the [font5x8.bin](https://github.com/adafruit/Adafruit_CircuitPython_framebuf/raw/master/examples/font5x8.bin) font file for OLED examples (put it into the root directory after the firmware update).
 
 ### Keyboard example
 
