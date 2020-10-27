@@ -45,5 +45,5 @@ Another possible solution is using a single 3.3V or 5V regulator. There's EN pin
 
 ### Keyboard mods (new keyboards with old controllers)
 
-You can also try adding power switching circuit to the keyboard. It could be problematic but possible to cut through the VCC line for the LEDs on the keyboard and to add a digital switch. You can cut off the OLED screen as well.
+You can also try adding power switching circuit to the keyboard. It could be problematic but possible to cut through the VCC line for the LEDs on the keyboard and to add a digital switch.
 
