@@ -37,10 +37,13 @@ You could also try disabling VCC instead of GND (not both). Possible solution wi
 
 Note that you can keep LEDs turned off indefinitely and the matrix still works (it's connected to its own GND bus through the MCU). The GPIO state is [retained in deep sleep mode](https://devzone.nordicsemi.com/f/nordic-q-a/19942/gpio-state-during-deepest-sleep-mode) so it's possible to keep the High state on the power pin even during a deep sleep.
 
+### Using voltage regulator
+
+Another possible solution (one the best, and the cheapest one) is just using a 3.3V or 5V regulator. So you get regulated output AND a trigger (there's EN pin on the regulator). You can use AP2112K-3.3-TRG1 in SOT-23-5 package, they cost just $6 for 100 pcs, or 6 cents a piece:
+
+* https://www.aliexpress.com/item/32527338845.html (AP2112K-3.3-TRG1, $6 for 100 pcs)
+
 ### Keyboard mods (new keyboards with old controllers)
 
 You can also try adding power switching circuit to the keyboard. It could be problematic but possible to cut through the VCC line for the LEDs on the keyboard and to add a digital switch. You can cut off the OLED screen as well.
 
-Another possible solution (the best, IMO, and the cheapest one) is just using a 3.3V or 5V regulator for the output. So you get 3.3V regulated output AND a trigger (there's EN pin on the regulator) and the problem is solved! I'm using AP2112K-3.3-TRG1, they cost just $6 for 100 pcs, or 6 cents a piece:
-
-* https://www.aliexpress.com/item/32527338845.html (AP2112K-3.3-TRG1, $6 for 100 pcs)
