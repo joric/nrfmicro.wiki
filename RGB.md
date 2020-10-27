@@ -1,8 +1,8 @@
 nRFMicro supports RGB and RGB sync (see Software section). The main issue is that RGB LEDs consume up to 1 mA when off.
 
-Note that starting from 1.0 nRFMicro doesn't have this issue anymore (software controlled EXT_GND).
+Note that starting from 1.0 nRFMicro doesn't have this issue anymore (software controlled EXT_GND, then EXT_VCC since 1.2).
 
-You don't actually have to do anything, software EXT_VCC switch is supported out of the box in all the nRFMicro revisions.
+You don't actually have to do anything, this anti-leaking feature is supported out of the box in all the latest nRFMicro revisions.
 
 ### Battery leak on RGB keyboards
 
