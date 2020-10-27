@@ -79,9 +79,9 @@ The way it works now is there's always a wireless connection between the slave a
 
 Regarding TRRS vs TRS - not sure if 3-wire cable transport actually works now, the firmware seems to have 4-wire I2C-transport only, no serial duplex (I don't have an I2C-compatible keyboard at the moment). But it's a VCC-only issue so transport doesn't really matter.
 
-### Videos
+* Video about switch pin: https://youtu.be/RLjTftCp_GA
 
-[![](http://img.youtube.com/vi/RLjTftCp_GA/maxresdefault.jpg)](https://youtu.be/RLjTftCp_GA)
+### Videos
 
 Making wireless Jorne Classic 2.1 with nRFMicro 1.1:
 
