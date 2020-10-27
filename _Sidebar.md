@@ -9,10 +9,10 @@
   * [[Soldering]]
   * [[Pinout]]
   * [[Batteries]]
-  * [[Socketing]]
   * [[Crystal]]
-  * [[PCBA]]
   * [[RGB]]
+  * [[Socketing]]
+  * [[PCBA]]
 * Software
   * [[Bootloader]]
   * [[QMK]]
