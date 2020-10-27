@@ -9,6 +9,7 @@
   * [[Soldering]]
   * [[Pinout]]
   * [[Batteries]]
+  * [[RGB]]
   * [[Socketing]]
   * [[Crystal]]
   * [[PCBA]]
