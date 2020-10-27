@@ -60,6 +60,64 @@ _When powered up, the keyboard uses an average current between 1.2 mA and 1.6 mA
 
 _The high current peaks you see on the trace are when the radio of the nrf52 is broadcasting.  What has the most impact on current between the peaks is whether the processor in the nrf52 goes in low power mode until the next timer interrupt.  If the processor never goes in low power mode, the average current of 1.2-1.5 mA can go as high as 7.5mA!_
 
+## Misc
+
+### Measuring battery voltage while charging
+
+It's currently impossible to monitor battery voltage while charging, you will always get the charging voltage (4.2V) and the battery would always appear 100% charged when the USB is plugged in. You'd need to disable the charger to see the lipo's actual value.
+
+_you will need to occasionally stop the charge current to read the battery voltage at open load. This will help you correctly find the actual State Of Charge (SOC)_
+
+* https://electronics.stackexchange.com/questions/428217/how-to-measure-the-battery-voltage-while-charging
+
+Currently there's no place on the board for another SOT23 mosfet to cut power off the charger.  Possible solution could be using MCP73811, which has enable pin (CE) and also can digitally switch between 85 mA and 450 mA, that could be useful for handling different batteries (recommended charging current is at most 1x capacity, e.g. 100 mA for 100 mAh battery).
+
+**WARNING: MCP73811 is not MCP73831 compatible, the pinout is different, they work differently!**
+
+* http://ww1.microchip.com/downloads/en/DeviceDoc/22036b.pdf (MCP73811 datasheet)
+* http://ww1.microchip.com/downloads/en/DeviceDoc/20001984g.pdf (MCP73831 datasheet)
+
+![](https://i.imgur.com/iWEuzSE.png)
+
+If you're wondering what's MCP73812 it has CE pin but doesn't have digital power selector, it's Rprog-controlled.
+
+### MCP73811
+
+* 3.1 Charge Enable Input (CE)
+A logic High enables battery charging. A logic Low
+disables battery charging. The charge enable input is
+compatible with 1.8V logic.
+
+* 3.5 Current Regulation Set (PROG)
+For the MCP73811, the current regulation set input
+(PROG) functions as a digital input selection. A logic
+Low selects a 85 mA charge current; a logic High
+selects a 450 mA charge current.
+
+Sadly MCP73811 are kind of rare and expensive, the cheapest I could find cost $0.50 a piece:
+
+* https://www.aliexpress.com/item/32977687533.html (MCP73811T-420IOT, $10 for 20 pcs)
+
+### Battery voltage measuring circuit
+
+Currently I'm worried about the battery leak through the 10K/13K (external pull up/internal pull-down) pair. That'd give us about 4.2 V / 26 K = 0.16 mA, however it can be controlled from firmware (internal pull down can be turned off). Also the battery can be disconnected through the physical on/off switch.
+
+There are two other versions of the battery voltage measuring circuit pointed out here:
+
+* https://devzone.nordicsemi.com/nordic/nordic-blog/b/blog/posts/measuring-lithium-battery-voltage-with-nrf52
+
+![](https://devzone.nordicsemi.com/cfs-file/__key/communityserver-blogs-components-weblogfiles/00-00-00-00-04-DZ-943/5086.schemeit_2D00_project-_2800_7_2900_.png)
+
+(Leakage current 4.2 V / 2.8 MΩ = 1.5 uA)
+
+![](https://devzone.nordicsemi.com/cfs-file/__key/communityserver-blogs-components-weblogfiles/00-00-00-00-04-DZ-943/0172.schemeit_2D00_project-_2800_8_2900_.png)
+
+(Leakage current 4.2V / (10MOhm + 4MOhm) = 300nA)
+
+You can also try using a pfet controlled by a mcu pin with a capacitor in series, that way there's no leakage, apart from the iq from the pfet (via @gms):
+
+![](https://i.imgur.com/hNSugwp.png)
+
 ### Summary
 
 I don't think QMK is really better than [[Bluemicro]] firmware in terms of battery life, 0.3 mA peak current looks unrealistic, I'd say it's rather somewhere in the 1.5 mA range.
