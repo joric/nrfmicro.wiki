@@ -2,7 +2,7 @@ nRFMicro supports RGB and RGB sync (see Software section). The main issue is tha
 
 Note that starting from 1.0 nRFMicro doesn't have this issue anymore (software controlled EXT_GND).
 
-You don't actually have to do anything, software EXT_VCC switch is supported out of the box.
+You don't actually have to do anything, software EXT_VCC switch is supported out of the box in all the nRFMicro revisions.
 
 ### Battery leak on RGB keyboards
 
