@@ -1,6 +1,9 @@
 This article is about the 1.4 revision (in collaboration with [Ariamelon](https://github.com/Ariamelon)). Schematic and gerbers in the [releases](https://github.com/joric/nrfmicro/releases/tag/1.4) section.
 
-* PCBs are available on PCBS.io: https://pcbs.io/share/zk3qx ($3.77 for 4 pcs, including shipping from Miami, US)
+PCBs are also available on PCBS.io and OSHPark:
+
+* https://pcbs.io/share/zk3qx ($3.77 for 4 pcs, including shipping from Miami, US)
+* https://oshpark.com/shared_projects/iwQFDmp2 ($4.70 for 3 pcs with shipping, you can try 0.8mm there)
 
 ### Changes
 
