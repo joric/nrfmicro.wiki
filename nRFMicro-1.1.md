@@ -63,11 +63,11 @@ Onboard Red LED should blink if battery is not connected or the power switch is 
 
 ### Issues
 
-* Double reset doesn't work
+#### Double reset doesn't work
 
 There's an issue with Reset because GND is off by default, use tweezers on B- and RST instead of GND and RST to reset the module (double reset to open the USB drive). Software solution would be checking if usb is USB plugged in and enabling the power automatically (fixed in latest firmware). You can also send "dfu" to the serial port. Affected revisions are 1.0 and 1.1.
 
-### TRRS cable messes up the Switch pin on nRFMicro 1.1
+#### TRRS cable messes up the Switch pin on nRFMicro 1.1
 
 nRFMicro powered directly from VCC pin (from TRRS) affects switch pin status.
 I have no idea why. Something to do with the software pulldown on 0.26 or the ADC PWM on 0.04, I guess.
