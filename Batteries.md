@@ -118,6 +118,22 @@ You can also try using a pfet controlled by a mcu pin with a capacitor in series
 
 ![](https://i.imgur.com/hNSugwp.png)
 
+### Other chargers
+
+* There's a whole bunch of SOT-23-5 chargers it seems ([TP4054, TP4055, TP4065](https://www.aliexpress.com/item/4001017358928.html)), all SOT-23-5 all MCP73831 clones. Using MCP73831 at the time probably was a bad decision, it's just that Adafruit feather uses it. It's worth to go with TP4054 next time. The cheapest substitute with the english datasheet is LN2054Y42AMR.
+
+* For the future builds, note that disabling a charger that uses a pre-defined current set with a PROG resistor (such as TP4054 and MCP73831) is super easy, you don't need MCP73811 with EN pin. Just cut the line after the resistor and put a pin there. Set it to 0 to enable, set it to input (default high-z state) to disable. It's the official documented way to disable a charger.
+
+![](https://i.imgur.com/jSSHjzq.png)
+
+* It's probably even better when the charger is disabled by default, people using non-chargeable batteries all the time, getting a Li-Po is somewhat more complicated.
+
+* You could try to get rid of the battery measuring voltage divider altogether (minus 2 resistors) and use internal input [VDDHDIV5](https://devzone.nordicsemi.com/f/nordic-q-a/46513/how-to-measure-battery-voltage-4-2v-3-0v-without-external-resistors-on-nrf52840) of SAADC (still needs 10 uH inductor for the high voltage mode). Sadly, without the divider you can't measure the battery when the USB is on.
+
+* It's probably worth considering using a smarter charger, like STC3100 with a built in battery gauge (current in/current out over time), but it's controlled via I2C, so that might be too complicated and it's pretty expensive overall: STC3100 costs $1-$1.5 while SOT-23-5 TP4054 or TP4055 cost like $0.05. Current gives way more accurate measurement in terms of battery capacity though, voltage is superflat almost the entire discharge time.
+
+![](https://devzone.nordicsemi.com/cfs-file/__key/communityserver-discussions-components-files/4/e3e3e3e3.png)
+
 ### Battery leak on RGB keyboards
 
 **Starting from 1.0 nRFMicro doesn't have this issue anymore (software controlled EXT_GND).**
@@ -218,7 +234,6 @@ SC1301A/B.
 Another possible solution (the best, IMO, and the cheapest one) is just using a 3.3V regulator for the output. So you get 3.3V regulated output AND a trigger (there's EN pin on the regulator) and the problem is solved! I'm using AP2112K-3.3-TRG1, they cost just $6 for 100 pcs, or 6 cents a piece:
 
 * https://www.aliexpress.com/item/32527338845.html (AP2112K-3.3-TRG1, $6 for 100 pcs)
-
 
 ### Summary
 
