@@ -116,7 +116,7 @@ To debug you just connect to virtual COM port at 115200, and use Ctrl+C to break
 
 ## Examples
 
-You will need the [font5x8.bin](https://github.com/adafruit/Adafruit_CircuitPython_framebuf/raw/master/examples/font5x8.bin) font file for OLED examples (put it into the root directory after the firmware update).
+You will need the [font5x8.bin](https://github.com/adafruit/Adafruit_CircuitPython_framebuf/raw/master/examples/font5x8.bin) font file for OLED (put it into the root directory after the firmware update).
 
 ### Keyboard example
 
