@@ -71,15 +71,13 @@ There's an issue with Reset because GND is off by default, use tweezers on B- an
 
 nRFMicro powered directly from VCC pin (from TRRS) affects switch pin status.
 I have no idea why. Something to do with the software pulldown on 0.26 or the ADC PWM on 0.04, I guess.
-Kind of a serious issue, because switch pin is responsible for switching between USB/BT modes. Possible solution would be reading analog ADC data from pin 0.04 (check if it's more than 1V).
+Kind of a serious issue, because switch pin is responsible for switching between USB/BT modes. Possible solution would be reading analog ADC data from pin 0.04 (check if it's more than 1V). Video: https://youtu.be/RLjTftCp_GA
 
 ![](https://i.imgur.com/nXk1p7F.png)
 
 The way it works now is there's always a wireless connection between the slave and the master even if the master is in USB mode and both batteries are off. I just can't determine if battery is off because switch pin (aka battery presence pin) on the slave half is always 1. I'll fix that in the upcoming 1.2.
 
 Regarding TRRS vs TRS - not sure if 3-wire cable transport actually works now, the firmware seems to have 4-wire I2C-transport only, no serial duplex (I don't have an I2C-compatible keyboard at the moment). But it's a VCC-only issue so transport doesn't really matter.
-
-* Video about switch pin: https://youtu.be/RLjTftCp_GA
 
 ### Videos
 
