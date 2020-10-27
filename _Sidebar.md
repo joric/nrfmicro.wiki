@@ -8,9 +8,9 @@
   * [[Alternatives]]
   * [[Soldering]]
   * [[Pinout]]
-  * [[Crystal]]
   * [[Batteries]]
   * [[Socketing]]
+  * [[Crystal]]
   * [[PCBA]]
 * Software
   * [[Bootloader]]
