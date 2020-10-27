@@ -20,7 +20,7 @@ Latest batches come without 110 mAh printing. I'm not sure if they are 110 mAh o
 
 ## Non-chargeable batteries
 
-You also could use non-chargeable batteries (setting PROG pin to float is the official way of disabling the charger). Thus, newer nRFMicro revisions can disable the charger in software, older versions need desoldering the PROG resistor.
+You also could use non-chargeable batteries (setting PROG pin to float is the official way of disabling the charger). Thus, newer nRFMicro revisions can disable the charger in software (except 1.4), older versions need desoldering the PROG resistor.
 
 ## Charging
 
