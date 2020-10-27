@@ -1,7 +1,5 @@
 The 32.768 kHz external crystal (XTAL) could improve battery life (not much, the gain is just about 0.008 mA, so it's practically useless in that sense) and also can help running precompiled 3-rd party firmware. You can switch to the external crystal by setting source to `NRF_CLOCK_LF_SRC_XTAL` in `custom_board.h` (default QMK firmware does not use it).
 
-## Benefits of having an external 32 kHz crystal
-
 An external 32 kHz crystal will give lower average current consumption than using the RC oscillator, at the expense of cost and board space. There are primarily 3 reasons the current consumption is lower:
 
 * The RC oscillator must be calibrated every 4 seconds to be accurate enough. Calibration normally takes about 17 ms, and requires the 16 MHz to be running, giving an average current consumption increase of about 6-7 µA.
