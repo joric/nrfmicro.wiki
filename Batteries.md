@@ -64,7 +64,7 @@ _The high current peaks you see on the trace are when the radio of the nrf52 is 
 
 ### Measuring battery voltage while charging
 
-It's currently impossible to monitor battery voltage while charging, you will always get the charging voltage (4.2V) and the battery would always appear 100% charged when the USB is plugged in. You'd need to disable the charger to see the lipo's actual value.
+It's possible to monitor battery voltage accurately while charging. You'd need to disable the charger to see the lipo's actual value.
 
 _you will need to occasionally stop the charge current to read the battery voltage at open load. This will help you correctly find the actual State Of Charge (SOC)_
 
