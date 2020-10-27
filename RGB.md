@@ -95,7 +95,7 @@ AAT4614
 R5523N
 SC1301A/B.
 
-**You can also just use a voltage regulator such as AP2112K, there's EN pin.**
+### Using voltage regulator as a switch
 
 Another possible solution (the best, IMO, and the cheapest one) is just using a 3.3V regulator for the output. So you get 3.3V regulated output AND a trigger (there's EN pin on the regulator) and the problem is solved! I'm using AP2112K-3.3-TRG1, they cost just $6 for 100 pcs, or 6 cents a piece:
 
