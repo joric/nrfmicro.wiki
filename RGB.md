@@ -1,6 +1,8 @@
+nRFMicro supports RGB and RGB sync (see Software section). The main issue is that RGB LEDs consume up to 1 mA when off.
+
 ### Battery leak on RGB keyboards
 
-**Starting from 1.0 nRFMicro doesn't have this issue anymore (software controlled EXT_GND).**
+Note that starting from 1.0 nRFMicro doesn't have this issue anymore (software controlled EXT_GND).
 
 It's been discovered that battery could leak from LEDs (apparently there's still current when LEDs are off).
 All RGB Keyboards are affected (Corne, Helidox, etc.). According to specs, all sk6812 or ws2812 LEDs draw 1mA of current when off (see "Static power consumption" in the pdf):
