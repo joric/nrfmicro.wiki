@@ -31,10 +31,11 @@ We can replace R = 10K with R = 1M (gate charge q = 3nС max, at Vgs = 4.5V). Af
 
 ### Disabling external VCC
 
-You could also try disabling VCC instead of GND (not both). Possible solution with a P-Mosfet and a logical 1 for disabling external VCC (instead of logical 0 for disabling external GND, which seems less convenient). nRF52840 retains logical levels in a deep sleep mode so that should work just fine (2M resistor should be fine, it only affects mosfet opening time, t = 3nC/3.3V*2M = ~1800uS). This circuit works in reverse: High - Off, Normally On (low is also On). Power saving should be fine, because you can keep LEDs turned off indefinitely and the matrix still works (it's connected to its own GND bus through the MCU). The GPIO state is [retained in deep sleep mode](https://devzone.nordicsemi.com/f/nordic-q-a/19942/gpio-state-during-deepest-sleep-mode) so it's possible to keep the High state on the power pin even during a deep sleep.
+You could also try disabling VCC instead of GND (not both). Possible solution with a P-Mosfet and a logical 1 for disabling external VCC (instead of logical 0 for disabling external GND, which seems less convenient). nRF52840 retains logical levels in a deep sleep mode so that should work just fine (2M resistor should be fine, it only affects mosfet opening time, t = 3nC/3.3V*2M = ~1800uS). This circuit works in reverse: High - Off, Normally On (low is also On). 
 
 ![](https://i.imgur.com/x4iiw9G.jpg)
 
+Note that you can keep LEDs turned off indefinitely and the matrix still works (it's connected to its own GND bus through the MCU). The GPIO state is [retained in deep sleep mode](https://devzone.nordicsemi.com/f/nordic-q-a/19942/gpio-state-during-deepest-sleep-mode) so it's possible to keep the High state on the power pin even during a deep sleep.
 
 ### Keyboard mods (new keyboards with old controllers)
 
