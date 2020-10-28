@@ -133,6 +133,8 @@ All RGB Keyboards are affected (Corne, Helidox, etc.). According to specs, all s
 Possible solutions would be desoldering ALL LEDs or cutting VCC line on the Corne/Helidox boards or/and adding a software-controllable
 switch to the power bus.
 
+The only source of power on the keyboard is the keyboard controller so if we cut off VCC or GND pins we completely fix the battery leak.
+
 ### P-MOSFET-based switch (disabling external VCC)
 
 You could try disabling external VCC bus with a P-MOSFET. The 2M pull-up resistor keeps the switch open if the control pin is floating, there's a tradeoff between battery leak (I = 3.3V/2M = ~1.65 uA) and mosfet opening time (t = 3nC/3.3V*2M = ~1800uS).
