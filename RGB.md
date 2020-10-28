@@ -11,7 +11,7 @@ All RGB Keyboards are affected (Corne, Helidox, etc.). According to specs, all s
 * https://cdn-shop.adafruit.com/product-files/1138/SK6812+LED+datasheet+.pdf (see "Static power consumption")
 * https://www.pjrc.com/how-much-current-do-ws2812-neopixel-leds-really-use/
 
-Possible solutions would be desoldering ALL LEDs OR cutting VCC line on the Corne/Helidox boards OR adding a software-controllable
+Possible solutions would be desoldering ALL LEDs OR cutting VCC line on the Corne/Helidox boards OR/AND adding a software-controllable
 switch to the VCC or the GND bus.
 
 ### P-MOSFET-based switch (disabling external VCC)
