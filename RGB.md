@@ -43,6 +43,8 @@ Another possible solution is using a single 3.3V or 5V regulator. There's EN pin
 
 * https://www.aliexpress.com/item/32527338845.html (AP2112K-3.3-TRG1, $6 for 100 pcs)
 
+The problem is you would either need two regulators on board or use a built in internal LDO of the MCU.
+
 ### Other methods
 
 You can also try adding power switching circuit to the keyboard. It could be problematic but possible to cut through the VCC line for the LEDs on the keyboard and to add a digital switch. You can cut off the OLED screen as well.
