@@ -37,7 +37,7 @@ You could also try disabling VCC instead of GND (not both). Possible solution wi
 
 Note that you can keep LEDs turned off indefinitely and the matrix still works (it's connected to its own GND bus through the MCU). The GPIO state is [retained in deep sleep mode](https://devzone.nordicsemi.com/f/nordic-q-a/19942/gpio-state-during-deepest-sleep-mode) so it's possible to keep the High state on the power pin even during a deep sleep preserving the battery.
 
-### LDO solution (EN pin of the voltage regulator)
+### LDO solution (EN pin)
 
 Another possible solution is using a single 3.3V or 5V regulator. There's EN pin on the regulator that enables output voltage on a logical High, so you get both regulated output and a trigger. You can use AP2112K-3.3-TRG1 in SOT-23-5 package, they cost just $6 for 100 pcs, or 6 cents a piece:
 
