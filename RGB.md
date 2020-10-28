@@ -35,7 +35,7 @@ You could also try disabling VCC instead of GND (not both). Possible solution wi
 
 ![](https://i.imgur.com/x4iiw9G.jpg)
 
-Note that you can keep LEDs turned off indefinitely and the matrix still works (it's connected to its own GND bus through the MCU). The GPIO state is [retained in deep sleep mode](https://devzone.nordicsemi.com/f/nordic-q-a/19942/gpio-state-during-deepest-sleep-mode) so it's possible to keep the High state on the power pin even during a deep sleep, thus preserving the battery.
+Note that you can keep LEDs turned off indefinitely and the matrix still works (it's connected to its own GND bus through the MCU). The GPIO state is [retained in deep sleep mode](https://devzone.nordicsemi.com/f/nordic-q-a/19942/gpio-state-during-deepest-sleep-mode) so it's possible to keep the High state on the power pin even during a deep sleep, thus preserving the battery. All the latest editions of nRFMicro use this method.
 
 ### LDO-based switch (EN pin)
 
