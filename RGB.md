@@ -1,6 +1,6 @@
-This article is about battery leaking issue on RGB keyboards (RGB LEDs consume up to 1 mA each when off).
+This article is about adding RGB backlighting to wireless keyboards (RGB LEDs consume up to 1 mA each when off).
 
-Note that nRFMicro doesn't have this issue anymore (software controlled EXT_GND since 1.0, EXT_VCC since 1.2).
+Note that nRFMicro doesn't have the battery leak issue anymore (software controlled EXT_GND since 1.0, EXT_VCC since 1.2).
 
 
 ## Battery leak issue
