@@ -120,8 +120,6 @@ You can also try using a pfet controlled by a mcu pin with a capacitor in series
 
 ![](https://i.imgur.com/hNSugwp.png)
 
-This article is about adding RGB backlighting to wireless keyboards (RGB LEDs consume up to 1 mA each when off).
-
 
 ## Battery Life
 
