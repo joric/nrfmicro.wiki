@@ -2,11 +2,6 @@ This article is about battery leaking issue on RGB keyboards (RGB LEDs consume u
 
 Note that nRFMicro doesn't have this issue anymore (software controlled EXT_GND since 1.0, EXT_VCC since 1.2).
 
-## Diode overheating issue
-
-Schottky diode on the USB input (1N5819 in SOD-323 package) rated 350 mA, full LED matrix that can draw up to 900 mA so it can lead to overheating. Most SOD-323 diodes seem to have 350 mA continiuous forward current. There are rare power diodes such as 0.5 mA B0540WS-7 or 3A BAT60B. Also SOD-323F package is better for SMD soldering (flatter).
-
-* https://www.aliexpress.com/item/1005001498312983.html BAT60B (SOD-323), rated current is 3A
 
 ## Battery leak issue
 
@@ -113,3 +108,10 @@ R5523N
 SC1301A/B.
 
 Possible LDO solution in SOT-23-5: AP2112K-3.3-TRG1, XC6220B331MR-G, generally all the LDO regulators with the EN pin.
+
+
+## Diode overheating issue
+
+Schottky diode on the USB input (1N5819 in SOD-323 package) rated 350 mA, full LED matrix that can draw up to 900 mA so it can lead to overheating. Most SOD-323 diodes seem to have 350 mA continiuous forward current. There are rare power diodes such as 0.5 mA B0540WS-7 or 3A BAT60B. Also SOD-323F package is better for SMD soldering (flatter).
+
+* https://www.aliexpress.com/item/1005001498312983.html BAT60B (SOD-323), rated current is 3A
