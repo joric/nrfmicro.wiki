@@ -72,7 +72,7 @@ Possible 2 mosfet solution (LVCC is LED VCC line, digital POWER_PIN turns LVCC o
 
 ![](https://i.imgur.com/fe5iJWG.jpg)
 
-Possible single SOT-23 package solution: [G5243A](https://www.aliexpress.com/item/32906275427.html) ([Vanxy store](https://vanxy888.aliexpress.com/store/1911309)).
+Possible electronic key solution in SOT-23-5: [G5243A](https://www.aliexpress.com/item/32906275427.html) ([Vanxy store](https://vanxy888.aliexpress.com/store/1911309)).
 
 ![](http://images.vfl.ru/ii/1513688180/e318d121/19850638_m.png)
 
@@ -102,4 +102,4 @@ AAT4614
 R5523N
 SC1301A/B.
 
-Possible LDO solution: AP2112K-3.3-TRG1, XC6220B331MR-G, generally all the LDO regulators with the EN pin.
+Possible LDO solution in SOT-23-5: AP2112K-3.3-TRG1, XC6220B331MR-G, generally all the LDO regulators with the EN pin.
