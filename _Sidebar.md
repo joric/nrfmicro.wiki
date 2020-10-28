@@ -10,7 +10,6 @@
   * [[Pinout]]
   * [[Batteries]]
   * [[Crystal]]
-  * [[RGB]]
   * [[Socketing]]
   * [[PCBA]]
 * Software
