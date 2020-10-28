@@ -43,7 +43,7 @@ Another possible solution is using a single 3.3V or 5V regulator. There's EN pin
 
 * https://www.aliexpress.com/item/32527338845.html (AP2112K-3.3-TRG1, $6 for 100 pcs)
 
-### Misc
+### Other methods
 
 You can also try adding power switching circuit to the keyboard. It could be problematic but possible to cut through the VCC line for the LEDs on the keyboard and to add a digital switch. You can cut off the OLED screen as well.
 
@@ -73,10 +73,8 @@ Possible 2 mosfet solution (LVCC is LED VCC line, digital POWER_PIN turns LVCC o
 Note that you can keep LEDs turned off indefinitely and the matrix still works (it's connected to its own GND bus through the MCU). The GPIO state is [retained in deep sleep mode](https://devzone.nordicsemi.com/f/nordic-q-a/19942/gpio-state-during-deepest-sleep-mode) so it's possible to keep the High state on the power pin even during a deep sleep preserving the battery.
 
 Possible single SOT-23 package solution: [G5243A](https://www.aliexpress.com/item/32906275427.html) ([Vanxy store](https://vanxy888.aliexpress.com/store/1911309)).
-### Voltage regulator
 
 ![](http://images.vfl.ru/ii/1513688180/e318d121/19850638_m.png)
-Another possible solution is using a single 3.3V or 5V regulator. There's EN pin on the regulator that enables output voltage on a logical High, so you get both regulated output and a trigger. You can use AP2112K-3.3-TRG1 in SOT-23-5 package, they cost just $6 for 100 pcs, or 6 cents a piece:
 
 Wire POWER_PIN to EN, GND to GND, VCC to IN, LVCC to OUT. Capacitors are not necessary.
 
