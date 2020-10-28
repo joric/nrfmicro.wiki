@@ -1,1 +1,1 @@
-This article is a stub, see [[Batteries]].
+This article is a stub, see RGB-related section in the [[Batteries]] article.
