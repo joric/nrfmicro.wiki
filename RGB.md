@@ -37,10 +37,69 @@ You could also try disabling VCC instead of GND (not both). Possible solution wi
 
 Note that you can keep LEDs turned off indefinitely and the matrix still works (it's connected to its own GND bus through the MCU). The GPIO state is [retained in deep sleep mode](https://devzone.nordicsemi.com/f/nordic-q-a/19942/gpio-state-during-deepest-sleep-mode) so it's possible to keep the High state on the power pin even during a deep sleep preserving the battery.
 
-### Voltage regulator
+### Voltage regulator (EN pin)
 
 Another possible solution is using a single 3.3V or 5V regulator. There's EN pin on the regulator that enables output voltage on a logical High, so you get both regulated output and a trigger. You can use AP2112K-3.3-TRG1 in SOT-23-5 package, they cost just $6 for 100 pcs, or 6 cents a piece:
 
 * https://www.aliexpress.com/item/32527338845.html (AP2112K-3.3-TRG1, $6 for 100 pcs)
 
+### Misc
 
+You can also try adding power switching circuit to the keyboard. It could be problematic but possible to cut through the VCC line for the LEDs on the keyboard and to add a digital switch. You can cut off the OLED screen as well.
+
+Circuitjs simulation for the power switch: https://tinyurl.com/t9ayker
+
+[![](https://i.imgur.com/eMkYgma.jpg)](https://tinyurl.com/t9ayker)
+
+The "Hasu scheme" (see [HHKB_controller_revG.pdf](https://github.com/tmk/HHKB_controller/blob/master/schematic/HHKB_controller_revG.pdf)) sets power pin (PORTD) to low to disable switchboard ("input with pull-up" is not related to the power switch, it's another circuit, matrix output, PORTB). See [hhkb_avr.h](https://github.com/tmk/tmk_keyboard/blob/master/keyboard/hhkb/hhkb_avr.h#L51). For the power switch we just set mosfet pin to High for ON and set it Low for OFF.
+
+```cpp
+static inline void KEY_POWER_OFF(void) {
+    /* input with pull-up consumes less than without it when pin is open. */
+    DDRB = 0x00; PORTB = 0xFF;          // change pins input with pull-up
+    DDRD |= (1<<4); PORTD &= ~(1<<4);   // MOS FET switch off
+}
+```
+
+So the options are:
+
+1. Single N-MOSFET (Si2036) disconnects GND, usually there's no room for the second GND net.
+2. Single P-MOSFET (AO3047) disconnects VCC at 1, interferes with deep sleep on some MCUs
+3. Two mosfets and a resitor, as in high-side switch with active-high enable pin.
+
+Possible 2 mosfet solution (LVCC is LED VCC line, digital POWER_PIN turns LVCC on with the logical 1):
+
+![](https://i.imgur.com/fe5iJWG.jpg)
+Note that you can keep LEDs turned off indefinitely and the matrix still works (it's connected to its own GND bus through the MCU). The GPIO state is [retained in deep sleep mode](https://devzone.nordicsemi.com/f/nordic-q-a/19942/gpio-state-during-deepest-sleep-mode) so it's possible to keep the High state on the power pin even during a deep sleep preserving the battery.
+
+Possible single SOT-23 package solution: [G5243A](https://www.aliexpress.com/item/32906275427.html) ([Vanxy store](https://vanxy888.aliexpress.com/store/1911309)).
+### Voltage regulator
+
+![](http://images.vfl.ru/ii/1513688180/e318d121/19850638_m.png)
+Another possible solution is using a single 3.3V or 5V regulator. There's EN pin on the regulator that enables output voltage on a logical High, so you get both regulated output and a trigger. You can use AP2112K-3.3-TRG1 in SOT-23-5 package, they cost just $6 for 100 pcs, or 6 cents a piece:
+
+Wire POWER_PIN to EN, GND to GND, VCC to IN, LVCC to OUT. Capacitors are not necessary.
+
+* G5243A substitutes (high-side switch with active-high enable pin): AP2821, RT9724.
+* Other possible substitutes (different pinout):
+RT9711
+NCP380
+FP6861
+RT9706
+AAT4612
+AAT4250
+AAT4610
+AAT4618
+NCT3521U
+MIC5214
+RT9702
+PI5PD2051B, 41B
+PI5PD2061, 65
+R5524N
+LN9701
+AOZ1310
+YF9001
+SiP4610
+AAT4614
+R5523N
+SC1301A/B.
