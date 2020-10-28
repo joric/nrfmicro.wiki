@@ -43,7 +43,7 @@ Another possible solution is using a single 3.3V or 5V LDO (Low Dropout Regulato
 
 * https://www.aliexpress.com/item/32527338845.html (AP2112K-3.3-TRG1, $6 for 100 pcs)
 
-The problem is to use it you would need a second LDO for MCU power (or use an internal LDO of the MCU, if any).
+The problem is to use it you would need a second LDO for MCU power (or use an internal LDO of the MCU).
 
 ### Other methods
 
