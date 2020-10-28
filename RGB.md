@@ -112,6 +112,6 @@ Possible LDO solution in SOT-23-5: AP2112K-3.3-TRG1, XC6220B331MR-G, generally a
 
 ## Diode overheating issue
 
-Schottky diode on the USB input (1N5819 in SOD-323 package) rated 350 mA, full LED matrix that can draw up to 900 mA so it can lead to overheating. Most SOD-323 diodes seem to have 350 mA continiuous forward current. There are rare power diodes such as 0.5 mA B0540WS-7 or 3A BAT60B. Also SOD-323F package is better for SMD soldering (flatter).
+Schottky diode on the USB input (1N5819 in SOD-323 package) rated 350 mA, full LED matrix that can draw up to 900 mA so it can lead to overheating. Most SOD-323 diodes seem to have 350 mA continiuous forward current. There are rare power diodes such as 0.5 mA B0540WS-7 or 3A BAT60B. Note that SOD-323F package is sligthly better for SMD soldering (flatter).
 
 * https://www.aliexpress.com/item/1005001498312983.html BAT60B (SOD-323), rated current is 3A
