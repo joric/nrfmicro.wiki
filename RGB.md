@@ -43,7 +43,7 @@ Another possible solution is using a single 3.3V or 5V regulator. There's EN pin
 
 * https://www.aliexpress.com/item/32527338845.html (AP2112K-3.3-TRG1, $6 for 100 pcs)
 
-The problem is to switch it off you would need a second LDO to power MCU or use an internal LDO, considering MCU supports that.
+The problem is to use it you would need a second LDO for MCU power (or an internal LDO if MCU supports that).
 
 ### Other methods
 
