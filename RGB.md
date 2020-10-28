@@ -101,3 +101,5 @@ SiP4610
 AAT4614
 R5523N
 SC1301A/B.
+
+Possible LDO solution: AP2112K-3.3-TRG1, XC6220B331MR-G, generally all the LDO regulators with the EN pin.
