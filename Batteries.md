@@ -163,7 +163,7 @@ You can replace R = 10K with R = 1M (gate charge q = 3nС max, at Vgs = 4.5V). A
 
 ### LDO-based switch (EN pin)
 
-Another possible solution is to use a single 3.3V or 5V LDO (Low Dropout Regulator). There's EN pin on the regulator that enables output voltage at a logical High, so you get both regulated output and a trigger without pull-up resistors. You can use AP2112K-3.3-TRG1 in SOT-23-5 package, they cost just $6 for 100 pcs, or 6 cents a piece:
+Another possible solution is to use a single 3.3V or 5V LDO (Low Dropout Regulator) to control VCC output. There's EN pin on the regulator that enables output voltage at a logical High, so you get both regulated output and a trigger without pull-up resistors. You can use AP2112K-3.3-TRG1 in SOT-23-5 package, they cost just $6 for 100 pcs, or 6 cents a piece:
 
 * https://www.aliexpress.com/item/32527338845.html (AP2112K-3.3-TRG1, $6 for 100 pcs)
 
