@@ -20,7 +20,7 @@ You could try disabling external VCC bus with a P-MOSFET. The 2M pull-up resisto
 
 The GPIO state is [retained in deep sleep mode](https://devzone.nordicsemi.com/f/nordic-q-a/19942/gpio-state-during-deepest-sleep-mode) so it's possible to keep the High state on the power pin even during a deep sleep, thus preserving the battery. All the latest editions of nRFMicro use this method.
 
-This circuit works in reverse: High - Off, Normally On (low is also On). High level on the POWER_PIN cuts off VCC.
+Note this circuit works in reverse: High - Off, Normally On (low is also On). High level on the POWER_PIN cuts off VCC.
 
 ![](https://i.imgur.com/x4iiw9G.jpg)
 
