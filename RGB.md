@@ -16,7 +16,7 @@ switch to the power bus.
 
 ### P-MOSFET-based switch (disabling external VCC)
 
-You could try disabling external VCC bus with a P-MOSFET with a logical High on the gate (as opposed to using N-MOSFET to disable external GND, which seems less convenient). The 2M pull-up resistor keeps the switch open if the control pin is floating (high resistance only affects mosfet opening time, t = 3nC/3.3V*2M = ~1800uS). This circuit works in reverse: High - Off, Normally On (low is also On). 
+You could try disabling external VCC bus with a P-MOSFET with a logical High on the gate (as opposed to using N-MOSFET to disable external GND, which seems less convenient). The 2M pull-up resistor keeps the switch open if the control pin is floating (higher resistance can affect mosfet opening time, t = 3nC/3.3V*2M = ~1800uS). This circuit works in reverse: High - Off, Normally On (low is also On). 
 
 ![](https://i.imgur.com/x4iiw9G.jpg)
 
