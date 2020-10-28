@@ -4,7 +4,7 @@ Note that nRFMicro doesn't have this issue anymore (software controlled EXT_GND 
 
 ## Diode overheating issue
 
-Schottky diode on the USB input (1N5819 in SOD-323 package) rated 350 mA, full LED matrix that can draw up to 900 mA so it can lead to overheating. Most SOD-323 seem to have 350 mA continiuous forward current. There are power diodes such as 0.5 mA B0540WS-7 or 3A BAT60B. Also SOD-323F package is better for SMD soldering (flatter).
+Schottky diode on the USB input (1N5819 in SOD-323 package) rated 350 mA, full LED matrix that can draw up to 900 mA so it can lead to overheating. Most SOD-323 diodes seem to have 350 mA continiuous forward current. There are power diodes such as 0.5 mA B0540WS-7 or 3A BAT60B. Also SOD-323F package is better for SMD soldering (flatter).
 
 * https://www.aliexpress.com/item/1005001498312983.html BAT60B (SOD-323), rated current is 3A
 
