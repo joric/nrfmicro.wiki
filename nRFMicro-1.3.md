@@ -4,7 +4,8 @@ Schematic and gerbers are available in the [releases](https://github.com/joric/n
 
 * https://pcbs.io/share/rb5Oj ($3.77 for 4 pcs including international shipping from Miami, recommended)
 * https://www.pcbway.com/project/shareproject/nRFMicro_1_3.html ($5 + $5 coupon for 10 pcs)
-* https://jlcpcb.com (you can order 30 boards here for about $5 but shipping costs another $7)
+
+You can also order 30 boards on https://jlcpcb.com for about $5 but shipping costs at least another $7.
 
 ### Bill of materials
 
