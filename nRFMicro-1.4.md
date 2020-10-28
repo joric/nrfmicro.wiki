@@ -16,7 +16,7 @@ There are a few changes from 1.3:
 * Full SWD and USB breakouts added.
 * XTAL footprint for 32768 Hz crystal (1610 package) added.
 
-All the components are about the same as in 1.3 but you can also solder external crystal. Direct links:
+All the components are about the same as in 1.3 but you can also solder external crystal. Optional components:
 
 * https://www.aliexpress.com/item/33012635917.html 32.768K crystal in 1610 package (see [[Crystal]] article).
 * https://www.aliexpress.com/item/4000271612572.html XC6220B331MR-G, TP4054 substitute (leaks 8uA vs 55uA).
