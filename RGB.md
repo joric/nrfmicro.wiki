@@ -28,7 +28,7 @@ Note that you can keep LEDs turned off indefinitely and the matrix still works (
 
 ### N-MOSFET-based switch (disabling external GND)
 
-Most nRFMicro boards prior to 1.2 were cutting off external GND (not VCC). The schematic (taken from Hasu Alt controller) is somewhat flawed, it leaks current if the pin is not in the Hi-Z state. You can significantly reduce battery leak with 100K or even 1M resistor.
+nRFMicro boards prior to 1.2 were cutting off external GND (not VCC). The schematic (taken from Hasu Alt controller) is somewhat flawed, it leaks current if the pin is not in the Hi-Z state. You can significantly reduce battery leak with 100K or even 1M resistor.
 
 ```
 <Joric> hasuTMK, can you please elaborate about power control from Alt controller?
