@@ -131,7 +131,7 @@ All RGB Keyboards are affected (Corne, Helidox, etc.). According to specs, all s
 * https://www.pjrc.com/how-much-current-do-ws2812-neopixel-leds-really-use/
 
 Possible solutions would be desoldering ALL LEDs or cutting VCC line on the Corne/Helidox boards or/and adding a software-controllable
-switch to the power bus. The only source of power on the keyboard is the keyboard controller so if we disconnect off VCC or GND pins internally,
+switch to the power bus. The only source of power on the keyboard is the keyboard controller so if we disconnect VCC or GND pins internally,
 we completely prevent the battery leak.
 
 ### P-MOSFET-based switch (disabling external VCC)
