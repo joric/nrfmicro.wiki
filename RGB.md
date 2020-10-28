@@ -2,6 +2,12 @@ This article is about battery leaking issue on RGB keyboards (RGB LEDs consume u
 
 Note that nRFMicro doesn't have this issue anymore (software controlled EXT_GND since 1.0, EXT_VCC since 1.2).
 
+## Diode overheating issue
+
+Schottky diode 1N5819 SOD-323 is rated 350 mA, full LED matrix that can draw up to 900 mA so overheating has been reported. Most SOD-323 seem to have 350 mA continiuous forward current. Maybe try 0.5 mA B0540WS-7 or 3A BAT60A or Also SOD-323F is better for SMD soldering (flatter).
+
+* https://www.aliexpress.com/item/1005001498312983.html BAT60A (SOD-323), rated current is 3A
+
 ## Battery leak on RGB keyboards
 
 It's been discovered that battery could leak from LEDs (apparently there's still current when LEDs are off).
