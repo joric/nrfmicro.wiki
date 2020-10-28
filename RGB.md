@@ -39,7 +39,7 @@ Note that you can keep LEDs turned off indefinitely and the matrix still works (
 
 ### LDO-based switch (EN pin)
 
-Another possible solution is using a single 3.3V or 5V regulator. There's EN pin on the regulator that enables output voltage on a logical High, so you get both regulated output and a trigger. You can use AP2112K-3.3-TRG1 in SOT-23-5 package, they cost just $6 for 100 pcs, or 6 cents a piece:
+Another possible solution is using a single 3.3V or 5V LDO (Low Dropout Regulator). There's EN pin on the regulator that enables output voltage on a logical High, so you get both regulated output and a trigger. You can use AP2112K-3.3-TRG1 in SOT-23-5 package, they cost just $6 for 100 pcs, or 6 cents a piece:
 
 * https://www.aliexpress.com/item/32527338845.html (AP2112K-3.3-TRG1, $6 for 100 pcs)
 
