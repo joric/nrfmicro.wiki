@@ -16,7 +16,9 @@ switch to the power bus.
 
 ### P-MOSFET-based switch (disabling external VCC)
 
-You could try disabling external VCC bus with a P-MOSFET. The 2M pull-up resistor keeps the switch open if the control pin is floating, there's a tradeoff between battery leak (I = 3.3V/2M = ~1.65 uA) and mosfet opening time (t = 3nC/3.3V*2M = ~1800uS). Note that you can keep LEDs turned off indefinitely and the keyboard matrix still works (it's connected to its own bus through the MCU). The GPIO state is [retained in deep sleep mode](https://devzone.nordicsemi.com/f/nordic-q-a/19942/gpio-state-during-deepest-sleep-mode) so it's possible to keep the High state on the power pin even during a deep sleep, thus preserving the battery. All the latest editions of nRFMicro use this method.
+You could try disabling external VCC bus with a P-MOSFET. The 2M pull-up resistor keeps the switch open if the control pin is floating, there's a tradeoff between battery leak (I = 3.3V/2M = ~1.65 uA) and mosfet opening time (t = 3nC/3.3V*2M = ~1800uS).
+
+You can keep LEDs turned off indefinitely and the keyboard matrix still works (it's connected to its own bus through the MCU). The GPIO state is [retained in deep sleep mode](https://devzone.nordicsemi.com/f/nordic-q-a/19942/gpio-state-during-deepest-sleep-mode) so it's possible to keep the High state on the power pin even during a deep sleep, thus preserving the battery. All the latest editions of nRFMicro use this method.
 
 Note this circuit works in reverse: High - Off, Normally On (low is also On). High level on the POWER_PIN cuts off VCC.
 
