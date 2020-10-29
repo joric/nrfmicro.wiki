@@ -6,9 +6,7 @@ PCBs are also available here:
 * https://oshpark.com/shared_projects/iwQFDmp2 ($4.70 for 3 pcs with shipping, they also make 0.8 mm PCBs)
 * https://www.pcbway.com/project/shareproject/nRFMicro_1_4.html (PCBWay, $5 + $5 shipping for 10 pcs)
 
-### Bill of materials
-
-You can use BOM from [[nRFMicro 1.3]]. There are a few changes:
+### Changes
 
 * USB connector shifted up to allow for another row of 0603 devices.
 * Prog pin pulled down to ground again.
@@ -17,7 +15,9 @@ You can use BOM from [[nRFMicro 1.3]]. There are a few changes:
 * Full SWD and USB breakouts added.
 * XTAL footprint for 32768 Hz crystal (1610 package) added.
 
-You will need a red LED, an extra 1K and 2M resistors, and (optionally) a crystal. That's all the difference from 1.3.
+### Bill of materials
+
+You can use BOM from [[nRFMicro 1.3]]. You will need a red LED, an extra 1K and 2M resistors, and (optionally) a crystal.
 
 Optional components (substitutes):
 
