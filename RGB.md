@@ -18,7 +18,7 @@ we completely prevent the battery leak.
 
 You could try disabling external VCC bus with a P-MOSFET. The 2M pull-up resistor keeps the switch open if the control pin is floating, there's a tradeoff in battery leak (I = 3.3V/2M = ~1.65 uA) vs mosfet opening time (t = 3nC/3.3V*2M = ~1800uS).
 
-You can keep LEDs turned off indefinitely and the keyboard matrix still works (it's connected to its own bus through the MCU). The GPIO state is [retained in deep sleep mode](https://devzone.nordicsemi.com/f/nordic-q-a/19942/gpio-state-during-deepest-sleep-mode) so it's possible to keep the High state on the power pin even during a deep sleep, thus preserving the battery.
+You can keep LEDs turned off indefinitely and the keyboard matrix still works (it's connected to its own bus through the MCU). The GPIO state is [retained in deep sleep mode](https://devzone.nordicsemi.com/f/nordic-q-a/19942/gpio-state-during-deepest-sleep-mode) so it's possible to keep the High state on the power pin even during a deep sleep, preserving the battery.
 
 This circuit works in reverse: High - Off, Normally On (low is also On). High level on the POWER_PIN cuts off EXT_VCC output.
 
