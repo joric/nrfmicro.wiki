@@ -21,7 +21,7 @@ This revision uses BOM from [[nRFMicro 1.3]]. You will also need a red LED, extr
 
 * https://www.aliexpress.com/item/33012635917.html 32.768K crystal in 1610 package (see [[Crystal]] article).
 
-If you're ordering 0.8 mm PCBs to make the board a little bit (0.25 mm) thinner, you will need another USB-C:
+If you're ordering 0.8 mm PCBs to make the board a little bit (0.25 mm) thinner, you will need 0.8 mm USB-C:
 
 * https://www.aliexpress.com/item/32998900371.html Mid-mount USB-C for 0.8 mm PCBs.
 
