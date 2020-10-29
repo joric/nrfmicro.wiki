@@ -21,14 +21,14 @@ You can use BOM from [[nRFMicro 1.3]]. You will also need a red LED, extra 1K an
 
 * https://www.aliexpress.com/item/33012635917.html 32.768K crystal in 1610 package (see [[Crystal]] article).
 
+You can try ordering 0.8 mm PCBs to make the board a little bit thinner but it's far less durable than 1.6 mm.
+
+* https://www.aliexpress.com/item/32998900371.html Mid-mount USB-C for 0.8 mm PCBs.
+
 These optional parts that supposedly fix a couple of minor issues:
 
 * https://www.aliexpress.com/item/4000271612572.html XC6220B331MR-G, AP2112K substitute (leaks 8uA vs 55uA).
 * https://www.aliexpress.com/item/1005001498312983.html BAT60B schottky diode, 1N5819 substitute (3A vs 350mA).
-
-You can try ordering 0.8 mm PCBs to make the board a little bit thinner but it's far less durable than 1.6 mm.
-
-* https://www.aliexpress.com/item/32998900371.html Mid-mount USB-C for 0.8 mm PCBs.
 
 ### PCB
 
