@@ -23,7 +23,7 @@ You will also need a red LED, extra 1K and 2M resistors, and (optionally) a crys
 
 * https://www.aliexpress.com/item/33012635917.html 32.768K crystal in 1610 package (see [[Crystal]] article).
 
-If you're ordering 0.8 mm PCBs to make the board 0.25 mm thinner, you will need another USB-C:
+If you're ordering 0.8 mm PCBs to make the board a little bit (0.25 mm) thinner, you will need another USB-C:
 
 * https://www.aliexpress.com/item/32998900371.html Mid-mount USB-C for 0.8 mm PCBs.
 
