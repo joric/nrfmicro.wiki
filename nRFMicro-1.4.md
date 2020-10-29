@@ -19,7 +19,7 @@ There are a few changes from 1.3:
 All the components are about the same as in 1.3 but you can also solder external crystal. Optional components:
 
 * https://www.aliexpress.com/item/33012635917.html 32.768K crystal in 1610 package (see [[Crystal]] article).
-* https://www.aliexpress.com/item/4000271612572.html XC6220B331MR-G, TP4054 substitute (leaks 8uA vs 55uA).
+* https://www.aliexpress.com/item/4000271612572.html XC6220B331MR-G, AP2112K substitute (leaks 8uA vs 55uA).
 * https://www.aliexpress.com/item/1005001498312983.html BAT60B schottky diode, 1N5819 substitute (3A vs 350mA).
 * https://www.aliexpress.com/item/32998900371.html Mid-mount USB-C for 0.8 mm PCBs.
 
