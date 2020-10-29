@@ -4,6 +4,7 @@ PCBs are also available on PCBS.io and OSHPark:
 
 * https://pcbs.io/share/zk3qx ($3.77 for 4 pcs, including shipping from Miami, US, 1.6 mm PCBs, black mask)
 * https://oshpark.com/shared_projects/iwQFDmp2 ($4.70 for 3 pcs with shipping, they also make 0.8 mm PCBs)
+* https://www.pcbway.com/project/shareproject/nRFMicro_1_4.html (PCBWay, $5 + $5 shipping for 10 pcs)
 
 ### Changes
 
