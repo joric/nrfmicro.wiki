@@ -17,9 +17,9 @@ You can use BOM from [[nRFMicro 1.3]]. There are a few changes:
 * Full SWD and USB breakouts added.
 * XTAL footprint for 32768 Hz crystal (1610 package) added.
 
-All the components are about the same as in 1.3 but you can also solder external crystal.
+You will need a red LED, an extra 1K and 2M resistors, and (optionally) a crystal. That's about it.
 
-Optional components:
+Optional components (substitutes):
 
 * https://www.aliexpress.com/item/33012635917.html 32.768K crystal in 1610 package (see [[Crystal]] article).
 * https://www.aliexpress.com/item/4000271612572.html XC6220B331MR-G, AP2112K substitute (leaks 8uA vs 55uA).
