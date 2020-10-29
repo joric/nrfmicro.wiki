@@ -128,7 +128,7 @@ If you're strapped on space/money you can use the xc6220, which pulls around 8uA
 
 If you have the space and money, there's a big line of TI Buck and Buck/Boost switching regulators that have very low quiescient power 4-30uA, which means you keep low power use when sleeping, but when running, you get efficiency in the 90%s, which is quite good compared to the ap2112k/xc6220. Check TIs website or look for TPS62/TPS63 lines of products.
 
-XC6220 seems promising. Haven't tried it yet. It's SOT-23-5 with the same pinout. It supports HS (High Speed) and PS (Power Saving, ~0.1..10mA range) modes.
+XC6220 seems promising. Haven't tried it yet. It's SOT-23-5 with the same pinout. It supports HS (High Speed) and PS (Power Saving, ~1-10mA range) modes.
 
 ![](https://i.imgur.com/DCtBgaC.png)
 
