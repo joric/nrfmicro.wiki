@@ -26,6 +26,8 @@ Optional components (substitutes):
 * https://www.aliexpress.com/item/1005001498312983.html BAT60B schottky diode, 1N5819 substitute (3A vs 350mA).
 * https://www.aliexpress.com/item/32998900371.html Mid-mount USB-C for 0.8 mm PCBs.
 
+You can try ordering 0.8 mm PCBs to make the board a little bit thinner but it's far less durable than 1.6 mm.
+
 ### PCB
 
 front|back
