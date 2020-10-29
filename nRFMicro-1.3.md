@@ -124,7 +124,7 @@ Note the internal 3M pulldown that is responsible for about 1.5 uA of the overal
 
 ![](https://i.imgur.com/al3XEEg.png)
 
-If you're strapped on space/money you can use the xc6220, which pulls around 8uA when output is less than 10mA. Much better than the ~55uA of the ap2112k. xc6220 can also output more amperage.
+If you're strapped on space/money you can use the xc6220, which pulls around 8uA in PS (Power Saving) mode. Much better than the ~55uA of the ap2112k. xc6220 can also output more amperage.
 
 If you have the space and money, there's a big line of TI Buck and Buck/Boost switching regulators that have very low quiescient power 4-30uA, which means you keep low power use when sleeping, but when running, you get efficiency in the 90%s, which is quite good compared to the ap2112k/xc6220. Check TIs website or look for TPS62/TPS63 lines of products.
 
