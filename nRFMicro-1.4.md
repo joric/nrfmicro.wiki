@@ -17,7 +17,7 @@ You can use BOM from [[nRFMicro 1.3]]. There are a few changes:
 * Full SWD and USB breakouts added.
 * XTAL footprint for 32768 Hz crystal (1610 package) added.
 
-You will need a red LED, an extra 1K and 2M resistors, and (optionally) a crystal. That's all the changes from 1.3.
+You will need a red LED, an extra 1K and 2M resistors, and (optionally) a crystal. That's all the difference from 1.3.
 
 Optional components (substitutes):
 
