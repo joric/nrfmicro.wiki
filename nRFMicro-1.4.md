@@ -21,7 +21,7 @@ You can use BOM from [[nRFMicro 1.3]]. You will also need a red LED, extra 1K an
 
 * https://www.aliexpress.com/item/33012635917.html 32.768K crystal in 1610 package (see [[Crystal]] article).
 
-You can also try ordering these substitutes but they are pretty pricey comparing with standard BOM:
+These optional parts that supposedly fix a couple of minor issues:
 
 * https://www.aliexpress.com/item/4000271612572.html XC6220B331MR-G, AP2112K substitute (leaks 8uA vs 55uA).
 * https://www.aliexpress.com/item/1005001498312983.html BAT60B schottky diode, 1N5819 substitute (3A vs 350mA).
