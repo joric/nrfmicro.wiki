@@ -17,9 +17,7 @@ PCBs are also available here:
 
 ### Bill of materials
 
-You can use BOM from [[nRFMicro 1.3]] for starters.
-
-You will also need a red LED, extra 1K and 2M resistors, and (optionally) a crystal:
+You can use BOM from [[nRFMicro 1.3]]. You will also need a red LED, extra 1K and 2M resistors, and (optionally) a crystal:
 
 * https://www.aliexpress.com/item/33012635917.html 32.768K crystal in 1610 package (see [[Crystal]] article).
 
