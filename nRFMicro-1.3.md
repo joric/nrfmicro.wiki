@@ -131,6 +131,8 @@ If you have the space and money, there's a big line of TI Buck and Buck/Boost sw
 XC6220 seems promising. Haven't tried it yet. It's SOT-23-5 with the same pinout.
 
 
+[![](https://i.imgur.com/K5XUQ1o.png)](https://www.torexsemi.com/products/single-type-voltage-regulators/series/?name=xc6220)
+
 ### Video
 
 [![](http://img.youtube.com/vi/HHN1oMOVxyI/hqdefault.jpg)](https://youtu.be/HHN1oMOVxyI)
