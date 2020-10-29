@@ -130,8 +130,6 @@ If you have the space and money, there's a big line of TI Buck and Buck/Boost sw
 
 XC6220 seems promising. Haven't tried it yet. It's SOT-23-5 with the same pinout. It supports HS (High Speed) and PS (Power Saving, <10mA range) modes.
 
-[![](https://i.imgur.com/K5XUQ1o.png)](https://www.torexsemi.com/products/single-type-voltage-regulators/series/?name=xc6220)
-
 * https://www.torexsemi.com/file/xc6220/XC6220.pdf
 
 ### Video
