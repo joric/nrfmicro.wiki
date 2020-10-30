@@ -17,7 +17,7 @@ PCBs are also available here:
 
 ### Firmware changes
 
-Works fine with unmodified 1.3 firmware (PROG_PIN P0.05 is unused and POWER_PIN 1.09 is pulled down by default).
+Works fine with unmodified 1.3 firmware (note PROG_PIN is unused and POWER_PIN is pulled down by default).
 
 ### Bill of materials
 
