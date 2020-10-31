@@ -6,19 +6,6 @@ PCBs are also available here:
 * https://oshpark.com/shared_projects/iwQFDmp2 ($4.70 for 3 pcs with shipping, they also make 0.8 mm PCBs)
 * https://www.pcbway.com/project/shareproject/nRFMicro_1_4.html (PCBWay, $5 + $5 shipping for 10 pcs)
 
-### Hardware changes
-
-* USB connector shifted up to allow for another row of 0603 devices.
-* Prog pin pulled down to ground again.
-* Red charging LED and resistor added again.
-* 2M pulldown resistor to ground for VCC transistor added.
-* Full SWD and USB breakouts added.
-* XTAL footprint for 32768 Hz crystal (1610 package) added.
-
-### Firmware changes
-
-Works fine with unmodified 1.3 firmware (note PROG_PIN is unused and POWER_PIN is pulled down by default).
-
 ### Bill of materials
 
 This revision uses BOM from [[nRFMicro 1.3]]. You will also need a red LED, 1K and 2M resistors, and (optionally) a crystal:
@@ -33,6 +20,20 @@ You can also order a few substitute parts that supposedly fix a couple of minor 
 
 * https://www.aliexpress.com/item/4000271612572.html XC6220B331MR-G, AP2112K substitute (leaks 8uA vs 55uA).
 * https://www.aliexpress.com/item/1005001498312983.html BAT60B schottky diode, 1N5819 substitute (3A vs 350mA).
+
+
+### Hardware changes
+
+* USB connector shifted up to allow for another row of 0603 devices.
+* Prog pin pulled down to ground again.
+* Red charging LED and resistor added again.
+* 2M pulldown resistor to ground for VCC transistor added.
+* Full SWD and USB breakouts added.
+* XTAL footprint for 32768 Hz crystal (1610 package) added.
+
+### Firmware changes
+
+Works fine with unmodified 1.3 firmware (note PROG_PIN is unused and POWER_PIN is pulled down by default).
 
 ### PCB
 
