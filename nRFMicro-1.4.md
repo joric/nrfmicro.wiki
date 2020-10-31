@@ -12,7 +12,7 @@ This revision uses BOM from [[nRFMicro 1.3]]. You will also need a red LED, 1K a
 
 * https://www.aliexpress.com/item/33012635917.html 32.768K crystal in 1610 package (see [[Crystal]] article).
 
-You can also order a few substitute parts that supposedly fix a couple of minor issues (not important):
+You can also order a few substitute parts that fix a couple of minor issues (not important):
 
 * https://www.aliexpress.com/item/32998900371.html Mid-mount USB-C for 0.8 mm PCBs (3.20mm vs 3.45mm tall).
 * https://www.aliexpress.com/item/4000271612572.html XC6220B331MR-G, AP2112K substitute (leaks 8uA vs 55uA).
