@@ -72,6 +72,8 @@ Build log:
 
 ![](https://i.imgur.com/rox9dad.png)
 
+![](https://i.imgur.com/YtlqYUY.png)
+
 ## BlueMicro
 
 Forked from nRFMicro design by [jpconstantineau](https://www.reddit.com/user/jpconstantineau) (formerly nrfMicro v2). Adds a separate battery measuring circuit. Same set of pins. Same voltage regulator (no high voltage mode). Has 32kHz crystal on board. Non-reversible.
