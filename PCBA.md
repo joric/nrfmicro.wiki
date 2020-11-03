@@ -13,9 +13,7 @@ Schematic is mostly taken from the [reference layouts](http://infocenter.nordics
 
 **TL;DR: JLCPCB SMT assembly can't do shit. Super limited inventory that you can't expand, sourcing is impossible.**
 
-As for now JLCPCB won't work, it doesn't have nRF52840 and USB connectors in their inventory.
-
-JLCPCB on missing parts:
+As for now JLCPCB won't work, it doesn't have nRF52840 and USB connectors in their inventory. JLCPCB on missing parts:
 
 _For the components that not in JLCPCB library, I am sorry that we don't support to assemble them.
 Maybe you can find replaceable parts in library, if there is no replaceable parts, eithter, then you only can make SMT order without the parts._
