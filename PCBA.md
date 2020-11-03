@@ -15,10 +15,10 @@ Schematic is mostly taken from the [reference layouts](http://infocenter.nordics
 
 As for now JLCPCB won't work, it doesn't have nRF52840 and USB connectors in their inventory.
 
-Response from JLC about missing parts:
+JLC on missing parts:
 
-**For the components that not in JLCPCB library, I am sorry that we don't support to assemble them.
-Maybe you can find replaceable parts in library, if there is no replaceable parts, eithter, then you only can make SMT order without the parts.**
+_For the components that not in JLCPCB library, I am sorry that we don't support to assemble them.
+Maybe you can find replaceable parts in library, if there is no replaceable parts, eithter, then you only can make SMT order without the parts._
 
 JLCPCB only does surface mount parts within a [tiny subset](https://jlcpcb.com/parts) of [LCSC](https://lcsc.com) (only common and in-demand parts), they manage to hold fast turnaround and dirt cheap price by limiting the parts subset, but it's mostly for prototypes (not production) and you're expected to solder on missing parts. Benefit is dirt cheap assembly if you optimize for it but you'd have to solder USB connectors yourself.
 
