@@ -147,4 +147,4 @@ Could be much better to use Arduino code to parse JSON configs. My take on that 
 
 * https://gist.github.com/joric/d04f43a42ad788fde368b36181be3977
 
-I was under impression I could just implement write/read memory location in msc handlers but apparently there's much more than that. It kind of works though (saves and loads data from the internal filesystem). but doesn't modify FAT entries properly. Still could work with a couple of predefined filenames.
+I was under impression I could just implement write/read memory location in msc handlers but apparently there's much more than that. It kind of works though (saves and loads data from the internal filesystem) but it doesn't modify FAT entries properly. Still could work with a couple of predefined filenames.
