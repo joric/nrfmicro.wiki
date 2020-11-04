@@ -65,7 +65,7 @@ Chargers such as MCP73831 or TP4054 can be disabled by setting PROG ping to floa
 
 ![](https://i.imgur.com/iWEuzSE.png)
 
-If you're wondering what's MCP73812 it has CE pin but doesn't have digital power selector, it's Rprog-controlled.
+* There's also MCP73812 charger, it has CE pin but doesn't have digital power selector (charging current is Rprog-controlled).
 
 ### MCP73811
 
