@@ -65,8 +65,6 @@ Chargers such as MCP73831 or TP4054 can be disabled by setting PROG ping to floa
 
 ![](https://i.imgur.com/iWEuzSE.png)
 
-* There's also MCP73812 charger, it has CE pin but doesn't have digital power selector (charging current is Rprog-controlled).
-
 ### MCP73811
 
 * 3.1 Charge Enable Input (CE)
@@ -85,6 +83,8 @@ Sadly MCP73811 are kind of rare and expensive, the cheapest I could find cost $0
 * https://www.aliexpress.com/item/32977687533.html (MCP73811T-420IOT, $10 for 20 pcs)
 
 ### Other chargers
+
+* There's also MCP73812, it has CE pin but doesn't have digital power selector (charging current is Rprog-controlled).
 
 * There's a whole bunch of SOT-23-5 chargers it seems ([TP4054, TP4055, TP4065](https://www.aliexpress.com/item/4001017358928.html)), all SOT-23-5 all MCP73831 clones. Using MCP73831 at the time probably was a bad decision, it's just that Adafruit feather uses it. It's worth to go with TP4054 next time. The cheapest substitute with the english datasheet is LN2054Y42AMR.
 
