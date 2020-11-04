@@ -140,3 +140,9 @@ Adding includes to `firmware.ino` probably could be better (could also select ha
 [![](http://img.youtube.com/vi/0skX6HPSZnU/hqdefault.jpg)](https://youtu.be/0skX6HPSZnU)
 
 More videos: https://www.youtube.com/channel/UCFpGp4hHe03nvF9c8_gF_jA
+
+## Misc
+
+Could be much better to use Arduino code to parse JSON configs. My take on that (in progress):
+
+* https://gist.github.com/joric/d04f43a42ad788fde368b36181be3977
