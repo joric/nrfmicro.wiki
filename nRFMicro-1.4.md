@@ -14,7 +14,7 @@ This revision uses BOM from [[nRFMicro 1.3]]. You will also need a red LED, 1K a
 
 You can also order a few substitute parts that fix a couple of minor issues (not important):
 
-* https://www.aliexpress.com/item/32998900371.html 0.8 mm USB-C (**1.6 mm USB-C is incompatible with 0.8 mm PCB**).
+* https://www.aliexpress.com/item/32998900371.html 0.8 mm USB-C (1.6 mm USB-C is incompatible with 0.8 mm PCB).
 * https://www.aliexpress.com/item/4000271612572.html XC6220B331MR-G, AP2112K substitute (leaks 8uA vs 55uA).
 * https://www.aliexpress.com/item/1005001498312983.html BAT60B schottky diode, 1N5819 substitute (3A vs 350mA).
 
