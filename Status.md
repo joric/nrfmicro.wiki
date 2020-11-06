@@ -1,5 +1,5 @@
 ## Build log
-* 2020-11-07 - Figures OSHPark messes up round drills in series ([picture](https://i.imgur.com/cmGBpKO.png)) so I had to fix oshpark and release gerbers.
+* 2020-11-07 - Figures OSHPark messes up round drills in [[nRFMicro-1.4]] ([picture](https://i.imgur.com/cmGBpKO.png)) so I had to fix oshpark and release gerbers.
 * 2020-10-15 - [[nRFMicro-1.4]] is fully operational and pushed to master
 * 2020-10-14 - First [[nRFMicro-1.4]] soldered and checked by [Ariamelon](https://github.com/Ariamelon), seems to work fine, now in testing stage.
 * 2020-10-12 - 1.4 PCBs ordered from PCBS.io
