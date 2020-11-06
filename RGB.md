@@ -12,7 +12,7 @@ All RGB Keyboards are affected (Corne, Helidox, etc.). According to specs, all s
 
 Possible solutions would be desoldering ALL LEDs or cutting VCC line on the Corne/Helidox boards or/and adding a software-controllable
 switch to the power bus. The only source of power on the keyboard is the keyboard controller so if we disconnect VCC or GND pins internally
-(on the controller), we completely prevent the battery leak.
+(on the controller) during the deep sleep mode, we completely prevent the battery leak.
 
 ### P-MOSFET-based switch (disabling external VCC)
 
