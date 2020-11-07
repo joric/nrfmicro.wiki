@@ -18,7 +18,7 @@ You can try ordering 0.8 mm PCBs, it makes the board 0.25mm thinner but it's far
 
 You can also order a few substitute parts that fix a couple of minor issues (not important):
 
-* https://www.aliexpress.com/item/4000271612572.html XC6220B331MR-G, AP2112K substitute (leaks 8uA vs 55uA).
+* https://www.aliexpress.com/item/4000271612572.html XC6220B331MR-G, AP2112K substitute (8uA vs 55uA leak).
 * https://www.aliexpress.com/item/1005001498312983.html BAT60B diode, 1N5819 substitute (3A vs 350mA for RGB).
 
 
