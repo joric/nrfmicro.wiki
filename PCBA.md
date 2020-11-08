@@ -124,7 +124,7 @@ Note **the C3 capacitor should be connected separately from the common ground** 
 
 ![](https://i.imgur.com/1jE5SVE.png)
 
-I don't know how that matters (it's still connected to the GND plane on the opposite end), but it is somehow important. See nRF52840 datasheet, page 542:
+I don't know how that matters (something to do with harmonic filtering, apparently), but it is somehow important. See nRF52840 datasheet, page 542:
 
 * https://infocenter.nordicsemi.com/pdf/nRF52840_PS_v1.0.pdf
 
