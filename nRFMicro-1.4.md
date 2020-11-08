@@ -1,6 +1,6 @@
-This article is about the 1.4 revision (in collaboration with [Ariamelon](https://github.com/Ariamelon)). 
+This article is about the 1.4 revision (in collaboration with [Ariamelon](https://github.com/Ariamelon)). Schematic and gerbers in the [releases](https://github.com/joric/nrfmicro/releases/tag/1.4) section.
 
-You can download schematic and gerbers in the [releases](https://github.com/joric/nrfmicro/releases/tag/1.4) section. PCBs are also available here:
+PCBs are also available here:
 
 * https://pcbs.io/share/zk3qx ($3.77 for 4 pcs, including shipping from Miami, US, 1.6 mm PCBs, black mask)
 * https://oshpark.com/shared_projects/MsFuBBFT ($4.70 for 3 pcs with shipping, they also make 0.8 mm PCBs)
