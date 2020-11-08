@@ -143,7 +143,7 @@ More videos: https://www.youtube.com/channel/UCFpGp4hHe03nvF9c8_gF_jA
 
 ## Misc
 
-Could be much better to use Arduino code to parse JSON configs. My take on that (in progress):
+It would be cool to use Arduino code to parse JSON configs. My take on that (in progress):
 
 * https://gist.github.com/joric/d04f43a42ad788fde368b36181be3977
 
