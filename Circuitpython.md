@@ -2,7 +2,7 @@ With Circuitpython it's possible to modify keyboard configuration without recomp
 
 ## Downloads
 
-Download nRFMicro binary here (I [forked](https://github.com/joric/circuitpython) the repository but haven't submitted the PR just yet), just drop it to the USB drive:
+Download nRFMicro binary here (I [forked](https://github.com/joric/circuitpython/tree/nrfmicro) the repository but haven't submitted the PR just yet), just drop it to the USB drive:
 
 * [adafruit-circuitpython-nrfmicro-en_US-6.0.0-beta.2.uf2](https://github.com/joric/circuitpython/releases/download/nrfmicro/adafruit-circuitpython-nrfmicro-en_US-6.0.0-beta.2.uf2) (includes precompiled BLE/HID/OLED/Neopixel modules)
 
