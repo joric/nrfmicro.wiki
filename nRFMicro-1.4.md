@@ -14,7 +14,7 @@ This revision uses BOM from [[nRFMicro 1.3]]. You will also need a red LED, 1K a
 
 If you got 0.8 mm PCBs you'll need compatible USB-C (0.8 mm PCB makes the board 0.25 mm thinner but very fragile):
 
-* https://www.aliexpress.com/item/32998900371.html (you can buy 0.8 mm compatible mid-mount USB-C here)
+* https://www.aliexpress.com/item/32998900371.html (you can buy both 0.8 mm and 1.6 mm compatible USB-C here)
 
 You can also order a few substitute parts that fix a couple of minor issues (not important):
 
