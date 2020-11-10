@@ -74,7 +74,7 @@ See [[RGB]] article.
 
 Make sure PROG_PIN is set to LOW by default. Never set PROG_PIN to HIGH, that might probably damage the charger.  Possible states are: output with LOW (10K resistor to GND, enables the charger), input with NOPULL (high-z, disables the charger), input with PULLDOWN (adds internal 13K resistor to the onboard 10K resistor, sets current to about 45 mA).
 
-### Matrix capacitance issue
+### False triggering issue
 
 If you hold a key with tweezers and touch diode pads with bare fingers it presses random keys. Some neighbor keys are pressed simultaneously (e.g. RGB_MOD presses DELBNDS key). I have no idea why it happens. Maybe it's the lack of capacitors on the 1.3 comes into play. All soldered 1.3 modules are affected (PCBWay batch).
 
@@ -102,7 +102,7 @@ That didn't help. I got absolutely no results whatsoever. Not yet tried (in no p
 * Desoldering RGB LEDs or trying a new keyboard without RGB (doesn't seem related)
 * Replacing schottky diodes (1N5819) with 1n4148 (but it works fine with Pro Micro on the very same board)
 
-### Lack of capacitors issue
+### Capacitors issue
 
 There are no capacitors on the 1.3 board. E73 modules already has a few large 4.7uF inside the module, one is on the VDD pin. So all the regulated stuff on the output is covered with a large 4.7 uF cap.
 
