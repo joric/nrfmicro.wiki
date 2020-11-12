@@ -49,4 +49,4 @@ PCB below is 0.8 mm (needs [0.8 mm USB-C connector](https://www.aliexpress.com/i
 
 ### Issues
 
-An overlapping courtyards issue was inherited from the previous version (see [[nRFMicro 1.3]]). Could be fixed with 0402 components instead of 0603.
+* Overlapping courtyards issue inherited from [[nRFMicro 1.3]] (fixable with 0402 components).
