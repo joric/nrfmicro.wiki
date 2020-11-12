@@ -49,4 +49,4 @@ PCB below is 0.8 mm (needs [0.8 mm USB-C connector](https://www.aliexpress.com/i
 
 ### Issues
 
-An abundant amount of issues was mostly inherited from the previous version. See [[nRFMicro 1.3]].
+Issues were mostly inherited from the previous version. See [[nRFMicro 1.3]].
