@@ -16,7 +16,7 @@ A minimal code that runs OLED, RGB, BLE, USB and key matrix and doesn't weight a
 
 ### nRFMicro
 
-(You don't really need to build anything, just download the circuitpython binary above.)
+(You don't really need to build anything, just download the circuitpython .uf2 binary above.)
 
 ```bash
 git clone https://github.com/joric/circuitpython
