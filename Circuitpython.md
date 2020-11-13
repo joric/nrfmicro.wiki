@@ -200,8 +200,8 @@ The result looks like this (matrix works, keymap works):
 
 ![](https://i.imgur.com/4VwBCxg.jpg)
 
-
-## Status LED and Safe Mode
+## Misc
+### Status LED and Safe Mode
 
 Looks like Circuitpython boot time is affected by the startup LED that just stalls the entire startup for 700 ms to blink.
 
@@ -215,7 +215,7 @@ Use this build to boot faster (I've just commented out `wait_for_safe_mode_reset
 
 Also make sure your python has no `gc.collect()` calls and modules are either compiled or built (frozen) into the .uf2 file.
 
-## Hiding USB drive on boot
+### Hiding USB drive on boot
 
 Looks like it's still a feature in progress. Micropython has pyb module that you can use in `boot.py` to hide MSC:
 
@@ -230,8 +230,6 @@ Circuitpython has no pyb or machine modules. This feature while useful is not cr
 * https://github.com/adafruit/circuitpython/issues/1015 (enable/disable msc on boot, in progress)
 * https://learn.adafruit.com/circuitpython-essentials/circuitpython-storage (how to use boot.py)
 * https://forums.adafruit.com/viewtopic.php?f=60&t=163825 (how to hide msc on boot)
-
-## Misc
 
 ### Keyboard example
 
