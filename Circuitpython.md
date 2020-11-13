@@ -231,6 +231,8 @@ Circuitpython has no pyb or machine modules. This feature while useful is not cr
 * https://learn.adafruit.com/circuitpython-essentials/circuitpython-storage (how to use boot.py)
 * https://forums.adafruit.com/viewtopic.php?f=60&t=163825 (how to hide msc on boot)
 
+## Misc
+
 ### Keyboard example
 
 A minimal code that runs OLED, RGB, BLE, USB and key matrix and doesn't weight a ton:
