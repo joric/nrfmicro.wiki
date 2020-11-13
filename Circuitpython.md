@@ -118,12 +118,6 @@ To debug you just connect to virtual COM port at 115200, and use Ctrl+C to break
 
 You will need the [font5x8.bin](https://github.com/adafruit/Adafruit_CircuitPython_framebuf/raw/master/examples/font5x8.bin) font file for OLED (put it into the root directory after the firmware update).
 
-### Keyboard example
-
-A minimal code that runs OLED, RGB, BLE, USB and key matrix and doesn't weight a ton:
-
-* https://gist.github.com/joric/327fafcf40a8a8ccb93c9b7eb631100b
-
 ### Blink
 ```python
 import time
@@ -236,6 +230,12 @@ Circuitpython has no pyb or machine modules. This feature while useful is not cr
 * https://github.com/adafruit/circuitpython/issues/1015 (enable/disable msc on boot, in progress)
 * https://learn.adafruit.com/circuitpython-essentials/circuitpython-storage (how to use boot.py)
 * https://forums.adafruit.com/viewtopic.php?f=60&t=163825 (how to hide msc on boot)
+
+### Keyboard example
+
+A minimal code that runs OLED, RGB, BLE, USB and key matrix and doesn't weight a ton:
+
+* https://gist.github.com/joric/327fafcf40a8a8ccb93c9b7eb631100b
 
 ## References
 
