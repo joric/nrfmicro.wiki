@@ -6,7 +6,7 @@ Download nRFMicro binary here (I [forked](https://github.com/joric/circuitpython
 
 * [adafruit-circuitpython-nrfmicro-en_US-6.0.0-beta.2.uf2](https://github.com/joric/circuitpython/releases/download/nrfmicro/adafruit-circuitpython-nrfmicro-en_US-6.0.0-beta.2.uf2) (includes precompiled BLE/HID/OLED/Neopixel modules)
 
-### TL;DR
+## Keyboard example
 
 A minimal code that runs OLED, RGB, BLE, USB and key matrix and doesn't weight a ton (copy to Python USB drive):
 
