@@ -6,6 +6,12 @@ Download nRFMicro binary here (I [forked](https://github.com/joric/circuitpython
 
 * [adafruit-circuitpython-nrfmicro-en_US-6.0.0-beta.2.uf2](https://github.com/joric/circuitpython/releases/download/nrfmicro/adafruit-circuitpython-nrfmicro-en_US-6.0.0-beta.2.uf2) (includes precompiled BLE/HID/OLED/Neopixel modules)
 
+### TL;DR
+
+A minimal code that runs OLED, RGB, BLE, USB and key matrix and doesn't weight a ton:
+
+* https://gist.github.com/joric/327fafcf40a8a8ccb93c9b7eb631100b
+
 ## Building
 
 ### nRFMicro
@@ -230,12 +236,6 @@ Circuitpython has no pyb or machine modules. This feature while useful is not cr
 * https://github.com/adafruit/circuitpython/issues/1015 (enable/disable msc on boot, in progress)
 * https://learn.adafruit.com/circuitpython-essentials/circuitpython-storage (how to use boot.py)
 * https://forums.adafruit.com/viewtopic.php?f=60&t=163825 (how to hide msc on boot)
-
-### Keyboard example
-
-A minimal code that runs OLED, RGB, BLE, USB and key matrix and doesn't weight a ton:
-
-* https://gist.github.com/joric/327fafcf40a8a8ccb93c9b7eb631100b
 
 ## References
 
