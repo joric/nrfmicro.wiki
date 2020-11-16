@@ -15,7 +15,7 @@ To flash the bootloader you need either J-Link or ST-LINK/V2 or the Bluepill boa
 
 ### Bluepill upgrade
 
-* Hook up an UART adapter first (A9 - RX, A10 - TX).
+* Hook up an UART adapter to Bluepill (A9 - RX, A10 - TX).
 * Set Bluepill jumpers to bootloader mode (BOOT0 jumper=1, BOOT1 jumper=0).
 * Plug in UART adapter to the computer via USB.
 * Run STM32 Flash loader demonstrator.
