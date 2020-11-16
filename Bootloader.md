@@ -17,17 +17,11 @@ To flash the bootloader you need either J-Link or ST-LINK/V2 or the Bluepill boa
 
 * Hook up an UART adapter to Bluepill (A9 - RX, A10 - TX).
 * Set Bluepill jumpers to bootloader mode (BOOT0 jumper=1, BOOT1 jumper=0).
-* Plug in UART adapter to the computer via USB and run STM32 Flash loader demonstrator.
-* Flash blackmagic_dfu.bin at offset 0x08000000 with "Erase all" option.
-* Flash blackmagic.bin at 0x08002000 with "Erase necessary pages" option.
+* Plug in UART adapter to the computer via USB and run [STM32 Flash loader demonstrator](https://www.st.com/en/development-tools/flasher-stm32.html).
+* Flash [blackmagic_dfu.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic_dfu.bin) at offset 0x08000000 with "Erase all" option.
+* Flash [blackmagic.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic.bin) at 0x08002000 with "Erase necessary pages" option.
 * Plug in Bluepill via USB. Don't forget to put jumpers back (BOOT0 jumper=0, BOOT1 jumper=0).
 * Update USB drivers with libusb from [Zadig](https://zadig.akeo.ie/) to get the ID mapped to the USB driver.
-
-### Downloads
-
-* [STM32 Flash loader demonstrator](https://www.st.com/en/development-tools/flasher-stm32.html) (official STM32 firmware flasher)
-* [blackmagic_dfu.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic_dfu.bin) (blackmagic bootloader)
-* [blackmagic.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic.bin) (stripped down to 57kb as written [here](https://primalcortex.wordpress.com/2017/06/13/building-a-black-magic-debug-probe/), only stm32f1 and nrf5x supported)
 
 ### Issues
 
