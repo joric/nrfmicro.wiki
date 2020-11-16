@@ -46,6 +46,26 @@ Also see [[QMK]] article about charger configuration.
 
 ## Misc
 
+### Battery voltage measuring circuit
+
+I worried about the battery leak through the 10K/13K on nRFMicro 1.1 (external pull up/internal pull-down) pair. That'd give us about 4.2 V / 26 K = 0.16 mA, however it can be controlled from firmware (internal pull down can be turned off). Also the battery can be disconnected through the physical on/off switch.
+
+There are two other versions of the battery voltage measuring circuit pointed out here:
+
+* https://devzone.nordicsemi.com/nordic/nordic-blog/b/blog/posts/measuring-lithium-battery-voltage-with-nrf52
+
+![](https://devzone.nordicsemi.com/cfs-file/__key/communityserver-blogs-components-weblogfiles/00-00-00-00-04-DZ-943/5086.schemeit_2D00_project-_2800_7_2900_.png)
+
+(Leakage current 4.2 V / 2.8 MΩ = 1.5 uA)
+
+![](https://devzone.nordicsemi.com/cfs-file/__key/communityserver-blogs-components-weblogfiles/00-00-00-00-04-DZ-943/0172.schemeit_2D00_project-_2800_8_2900_.png)
+
+(Leakage current 4.2V / (10MOhm + 4MOhm) = 300nA)
+
+You can also try using a pfet controlled by a mcu pin with a capacitor in series, that way there's no leakage, apart from the iq from the pfet (via @gms):
+
+![](https://i.imgur.com/hNSugwp.png)
+
 ### Measuring battery voltage while charging
 
 It's possible to monitor battery voltage accurately while charging. You'd need to disable the charger to see the lipo's actual value.
@@ -100,25 +120,7 @@ Sadly MCP73811 are kind of rare and expensive, the cheapest I could find cost $0
 
 ![](https://devzone.nordicsemi.com/cfs-file/__key/communityserver-discussions-components-files/4/e3e3e3e3.png)
 
-### Battery voltage measuring circuit
 
-I worried about the battery leak through the 10K/13K on nRFMicro 1.1 (external pull up/internal pull-down) pair. That'd give us about 4.2 V / 26 K = 0.16 mA, however it can be controlled from firmware (internal pull down can be turned off). Also the battery can be disconnected through the physical on/off switch.
-
-There are two other versions of the battery voltage measuring circuit pointed out here:
-
-* https://devzone.nordicsemi.com/nordic/nordic-blog/b/blog/posts/measuring-lithium-battery-voltage-with-nrf52
-
-![](https://devzone.nordicsemi.com/cfs-file/__key/communityserver-blogs-components-weblogfiles/00-00-00-00-04-DZ-943/5086.schemeit_2D00_project-_2800_7_2900_.png)
-
-(Leakage current 4.2 V / 2.8 MΩ = 1.5 uA)
-
-![](https://devzone.nordicsemi.com/cfs-file/__key/communityserver-blogs-components-weblogfiles/00-00-00-00-04-DZ-943/0172.schemeit_2D00_project-_2800_8_2900_.png)
-
-(Leakage current 4.2V / (10MOhm + 4MOhm) = 300nA)
-
-You can also try using a pfet controlled by a mcu pin with a capacitor in series, that way there's no leakage, apart from the iq from the pfet (via @gms):
-
-![](https://i.imgur.com/hNSugwp.png)
 
 ## Charger leak issue
 
