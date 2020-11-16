@@ -9,12 +9,7 @@
 
 ## RGB leak issue
 
-RGB LEDs consume up to 1 mA each when off.
-
-Note that nRFMicro doesn't have the RGB leak issue anymore (software controlled EXT_GND since 1.0, EXT_VCC since 1.2).
-
-It's been discovered that battery could leak from LEDs (apparently there's still current when LEDs are off).
-All RGB Keyboards are affected (Corne, Helidox, etc.). According to specs, all sk6812 or ws2812 LEDs draw 1mA of current when off.
+RGB LEDs draw up to 1 mA each when off. Note that nRFMicro doesn't have the RGB leak issue anymore (software controlled EXT_GND since 1.0, EXT_VCC since 1.2).
 
 * https://cdn-shop.adafruit.com/product-files/1138/SK6812+LED+datasheet+.pdf (see "Static power consumption")
 * https://www.pjrc.com/how-much-current-do-ws2812-neopixel-leds-really-use
