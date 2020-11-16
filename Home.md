@@ -31,7 +31,7 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 * **What are you using to render pictures for GitHub?**
 * I am using [kicadScripts](https://github.com/gregdavill/kicadScripts) both for pictures and gerbers.
 
-### MCU comparison
+### Capabilities comparison
 
 Board | MCU | Architecture | Clock | Flash | RAM
 ---|---|---|---|---|---
