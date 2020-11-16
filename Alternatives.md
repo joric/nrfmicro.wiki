@@ -62,9 +62,9 @@ Pro-Micro compatible. Uses midmount USB-C connector. Has nRF52840 soldered on bo
 
 Revision 1.0:
 
-* Schottky diode: PMEG4010ESBYL (1A)
-* Charger: LN2054Y42AMR (up to 500 mA)
-* Regulator: AP2112K
+* Schottky diode: PMEG4010ESBYL (up to 1A)
+* Charger: LN2054Y42AMR (up to 500 mA charging current)
+* Regulator: AP2112K (up to 650 mA)
 
 Build log:
 
