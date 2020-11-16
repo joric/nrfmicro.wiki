@@ -45,7 +45,7 @@ Works fine with unmodified 1.3 firmware (note PROG_PIN is unused and POWER_PIN i
 
 This board does not need a hot air station, and can be done entirely with a soldering iron. Inner module pads are through-hole, so you can solder from the other side. See the [[Soldering]] article.
 
-![](https://i.imgur.com/9Txi8Wh.jpg)
+![](https://i.imgur.com/WNB0CAw.jpg)
 
 ### PCB
 
