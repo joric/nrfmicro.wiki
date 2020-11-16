@@ -9,13 +9,15 @@
 
 ## RGB leak issue
 
-RGB LEDs draw up to 1 mA each when off. Note that nRFMicro doesn't have the RGB leak issue anymore (software controlled EXT_GND since 1.0, EXT_VCC since 1.2).
+RGB LEDs draw up to 1 mA each when off. 
 
 * https://cdn-shop.adafruit.com/product-files/1138/SK6812+LED+datasheet+.pdf (see "Static power consumption")
 * https://www.pjrc.com/how-much-current-do-ws2812-neopixel-leds-really-use
 
 Possible solutions would be desoldering ALL LEDs or cutting VCC line on the Corne/Helidox boards or/and adding a software-controllable
 switch to the power bus. The only source of power on the keyboard is the keyboard controller so if we disconnect VCC or GND pins internally, we completely prevent the battery leak.
+
+Note that nRFMicro doesn't have the RGB leak issue anymore (software controlled EXT_GND since 1.0, EXT_VCC since 1.2).
 
 ### P-MOSFET-based switch on VCC
 
