@@ -1,6 +1,6 @@
 **Contents**
 
-- [Batteries](#chargeable-batteries)
+- [Chargeable batteries](#chargeable-batteries)
   * [Video](#video)
   * [Capacity](#capacity)
   * [Charging](#charging)
