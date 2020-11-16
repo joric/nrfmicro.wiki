@@ -24,7 +24,7 @@ D3   |C84266 |1|0603|Red LED| SMD LED            |[$0.87 / 100](https://www.alie
 Q1,Q2|C351408|2|SOT-23-3  | AO3407 | P-MOSFET   |[$0.95 / 50](https://www.aliexpress.com/item/32491247912.html)
 U3   |C51118 |1|SOT-23-5|AP2112K-3.3|VCC Regulator|[$0.81 / 10](https://www.aliexpress.com/item/32884059737.html)
 U4   |C32574 |1|SOT-23-5|TP-4054|Li-Po Charger |[$0.78 / 10](https://www.aliexpress.com/item/32903061307.html)
-X1   ||1|1610|32.768 kHz|Crystal|[$3.37 / 10](https://www.aliexpress.com/item/33012635917.html)
+X1   |C93230|1|1610|32.768 kHz|Crystal|[$3.37 / 10](https://www.aliexpress.com/item/33012635917.html)
 
 If you want 0.8 mm PCBs you need 0.8 mm USB-C (0.8 mm PCB makes the board 0.25 mm thinner but it's very fragile).
 
