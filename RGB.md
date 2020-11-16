@@ -8,11 +8,6 @@ Schottky diode in the power selector circuit (1N5819 in SOD-323 package) is rate
 
 * https://www.aliexpress.com/item/1005001498312983.html BAT60B diode, 1N5819 substitute (3A vs 350mA for RGB).
 
-## Charger leak issue
-
-
-* https://www.aliexpress.com/item/4000271612572.html XC6220B331MR-G, AP2112K-3.3 substitute (8uA vs 55uA leak).
-
 ## RGB leak issue
 
 It's been discovered that battery could leak from LEDs (apparently there's still current when LEDs are off).
