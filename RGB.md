@@ -6,9 +6,14 @@ Note that nRFMicro doesn't have the battery leak issue anymore (software control
 
 Schottky diode in the power selector circuit (1N5819 in SOD-323 package) is rated 350 mA, full LED matrix that can draw up to 900 mA (60 LEDs at 15 mA each) so it can lead to overheating of the diode (only when powered from USB). Most SOD-323 diodes seem to have 350 mA continiuous forward current. There are rare power diodes such as 0.5 mA B0540WS-7 or 3A BAT60B. Note that SOD-323F package is sligthly better for SMD soldering (flatter).
 
-* https://www.aliexpress.com/item/1005001498312983.html BAT60B (SOD-323), rated current is 3A
+* https://www.aliexpress.com/item/1005001498312983.html BAT60B diode, 1N5819 substitute (3A vs 350mA for RGB).
 
-## Battery leak issue
+## Charger leak issue
+
+
+* https://www.aliexpress.com/item/4000271612572.html XC6220B331MR-G, AP2112K-3.3 substitute (8uA vs 55uA leak).
+
+## RGB leak issue
 
 It's been discovered that battery could leak from LEDs (apparently there's still current when LEDs are off).
 All RGB Keyboards are affected (Corne, Helidox, etc.). According to specs, all sk6812 or ws2812 LEDs draw 1mA of current when off.
