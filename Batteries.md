@@ -6,6 +6,10 @@ Use RAW and GND or B+ and B- pins for the battery (those pairs of pins are inter
 
 Note that a few keyboards have RAW and VCC pins connected together (namely [Helix](https://github.com/MakotoKurauchi/helix) and [Gherkin](http://www.40percent.club/2016/11/gherkin.html)). You may just not solder RAW pin to the keyboard as a workaround.
 
+## Charger leak issue
+
+* https://www.aliexpress.com/item/4000271612572.html XC6220B331MR-G, AP2112K-3.3 substitute (8uA vs 55uA leak).
+
 ## Video
 
 * https://youtu.be/CsANtp6a3YU?t=166
