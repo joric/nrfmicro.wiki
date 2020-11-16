@@ -28,19 +28,6 @@ U3   |C51118 |1|SOT-23-5|AP2112K-3.3|VCC Regulator|[$0.81 / 10](https://www.alie
 U4   |C32574 |1|SOT-23-5|TP4054|Li-Po Charger |[$0.78 / 10](https://www.aliexpress.com/item/32903061307.html)
 X1   |C93230|1|1610|32.768 kHz|Crystal (opt.)|[$3.37 / 10](https://www.aliexpress.com/item/33012635917.html)
 
-### Hardware changes
-
-* USB connector shifted up to allow for another row of 0603 devices.
-* Prog pin pulled down to ground again.
-* Red charging LED and resistor added again.
-* 2M pulldown resistor to ground for VCC transistor added.
-* Full SWD and USB breakouts added.
-* XTAL footprint for 32768 Hz crystal (1610 package) added.
-
-### Firmware changes
-
-Works fine with unmodified 1.3 firmware (note PROG_PIN is unused and POWER_PIN is pulled down by default).
-
 ### Soldering
 
 This board does not need a hot air station, and can be done entirely with a soldering iron. Inner module pads are through-hole, so you can solder from the other side. See the [[Soldering]] article.
