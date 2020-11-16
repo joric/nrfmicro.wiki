@@ -2,20 +2,12 @@ This article is about adding RGB backlighting to wireless keyboards (RGB LEDs co
 
 **Contents**
 
-- [Diode overheating issue](#diode-overheating-issue)
 - [RGB leak issue](#rgb-leak-issue)
   * [P-MOSFET-based switch (disabling external VCC)](#p-mosfet-based-switch--disabling-external-vcc-)
   * [N-MOSFET-based switch (disabling external GND)](#n-mosfet-based-switch--disabling-external-gnd-)
   * [LDO-based switch (EN pin)](#ldo-based-switch--en-pin-)
   * [Other methods](#other-methods)
-
-## Diode overheating issue
-
-Schottky diode in the power selector circuit (1N5819 in SOD-323 package) is rated 350 mA, full LED matrix that can draw up to 900 mA (60 LEDs at 15 mA each) so it can lead to overheating of the diode (only when powered from USB). Most SOD-323 diodes seem to have 350 mA continiuous forward current. There are rare power diodes such as 0.5 mA B0540WS-7 or 3A BAT60B. Note that SOD-323F package is sligthly better for SMD soldering (flatter) but it's hard to find.
-
-* https://www.aliexpress.com/item/1005001498312983.html BAT60B diode, 1N5819 substitute (3A vs 350mA for RGB).
-
-Note that in reality current is limited to 500 mA (900 mA would need USB3.0 negotiation and unsupported by hardware).
+- [Diode overheating issue](#diode-overheating-issue)
 
 ## RGB leak issue
 Note that nRFMicro doesn't have the RGB leak issue anymore (software controlled EXT_GND since 1.0, EXT_VCC since 1.2).
@@ -127,3 +119,10 @@ SC1301A/B.
 
 Possible LDO solution in SOT-23-5: AP2112K-3.3-TRG1, XC6220B331MR-G, generally all the LDO regulators with the EN pin.
 
+## Diode overheating issue
+
+Schottky diode in the power selector circuit (1N5819 in SOD-323 package) is rated 350 mA, full LED matrix that can draw up to 900 mA (60 LEDs at 15 mA each) so it can lead to overheating of the diode (only when powered from USB). Most SOD-323 diodes seem to have 350 mA continiuous forward current. There are rare power diodes such as 0.5 mA B0540WS-7 or 3A BAT60B. Note that SOD-323F package is sligthly better for SMD soldering (flatter) but it's hard to find.
+
+* https://www.aliexpress.com/item/1005001498312983.html BAT60B diode, 1N5819 substitute (3A vs 350mA for RGB).
+
+Note that in reality current is limited to 500 mA (900 mA would need USB3.0 negotiation and unsupported by hardware).
