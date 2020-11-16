@@ -18,17 +18,17 @@ R4,R8|C22548 |1|0603|1K   | SMD Resistor         |[$0.61 / 100](https://www.alie
 R5   |C98220 |1|0603|10K  | SMD Resistor        |[$0.61 / 100](https://www.aliexpress.com/item/32847135098.html)
 R6   |C23252 |1|0603|820K | SMD Resistor        |[$0.61 / 100](https://www.aliexpress.com/item/32847135098.html)
 R7,R9|C177282|1|0603|2M   | SMD Resistor        |[$0.61 / 100](https://www.aliexpress.com/item/32847135098.html)
-D1   |C489147|1|SOD-323   |1N5819| Schottky Diode|[$0.84 / 100](https://www.aliexpress.com/item/32849879904.html)
+D1   |C489147|1|SOD-323   |1N5819 (BAT60B)| Schottky Diode|[$0.84 / 100](https://www.aliexpress.com/item/32849879904.html)
 D2   |C84266 |1|0603|Blue LED  | SMD LED            |[$0.87 / 100](https://www.aliexpress.com/item/32798686869.html)
 D3   |C84263 |1|0603|Red LED  | SMD LED            |[$0.87 / 100](https://www.aliexpress.com/item/32798686869.html)
 Q1,Q2|C351408|2|SOT-23-3  | AO3407 | P-MOSFET   |[$0.95 / 50](https://www.aliexpress.com/item/32491247912.html)
-U3   |C51118 |1|SOT-23-5|AP2112K-3.3|VCC Regulator|[$0.81 / 10](https://www.aliexpress.com/item/32884059737.html)
-U4   |C32574 |1|SOT-23-5|TP-4054|Li-Po Charger |[$0.78 / 10](https://www.aliexpress.com/item/32903061307.html)
+U3   |C51118 |1|SOT-23-5|AP2112K-3.3 (XC6220)|VCC Regulator|[$0.81 / 10](https://www.aliexpress.com/item/32884059737.html)
+U4   |C32574 |1|SOT-23-5|TP4054|Li-Po Charger |[$0.78 / 10](https://www.aliexpress.com/item/32903061307.html)
 X1   |C93230|1|1610|32.768 kHz|Crystal|[$3.37 / 10](https://www.aliexpress.com/item/33012635917.html)
 
 If you want 0.8 mm PCBs you need 0.8 mm USB-C (0.8 mm PCB makes the board 0.25 mm thinner but it's very fragile).
 
-You can also order a few substitute parts that fix a couple of minor issues (not important):
+Substitute parts that fix a couple of minor issues (not important):
 
 * https://www.aliexpress.com/item/4000271612572.html XC6220B331MR-G, AP2112K substitute (8uA vs 55uA leak).
 * https://www.aliexpress.com/item/1005001498312983.html BAT60B diode, 1N5819 substitute (3A vs 350mA for RGB).
