@@ -24,7 +24,7 @@ To flash the bootloader you need either J-Link or ST-LINK/V2 or the Bluepill boa
 * Remove UART adapter, plug in Bluepill to the computer via its own onboard USB.
 * Update USB drivers with libusb from [Zadig](https://zadig.akeo.ie/) to get the ID mapped to the USB driver.
 
-Possible issues on upgrade:
+#### Possible issues
 
 * https://github.com/joric/bluetosis/issues/13 (Bluepill is not accesible via UART, revision/resistor issue)
 * https://github.com/joric/bluetosis/wiki/Uploading (MacOS/Linux setup and other SWD programmers)
