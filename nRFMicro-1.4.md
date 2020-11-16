@@ -35,6 +35,10 @@ You can also order a few substitute parts that fix a couple of minor issues (not
 
 Works fine with unmodified 1.3 firmware (note PROG_PIN is unused and POWER_PIN is pulled down by default).
 
+### Soldering
+
+![](https://i.imgur.com/pvCt5GS.jpg)
+
 ### PCB
 
 front|back
