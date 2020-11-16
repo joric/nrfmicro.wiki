@@ -64,7 +64,7 @@ Revision 1.0:
 
 * Schottky diode: PMEG4010ESBYL (up to 1A)
 * Charger: LN2054Y42AMR (up to 500 mA charging current)
-* Regulator: AP2112K (up to 650 mA)
+* Regulator: AP2112K (up to 650 mA), you can replace it with XC6220 (up to 1A)
 
 Build log:
 
