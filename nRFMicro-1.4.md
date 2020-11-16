@@ -28,7 +28,7 @@ X1   |C93230|1|1610|32.768 kHz|Crystal|[$3.37 / 10](https://www.aliexpress.com/i
 
 You can also order a few substitute parts that fix a couple of minor issues (recommended):
 
-* https://www.aliexpress.com/item/4000271612572.html XC6220B331MR-G, AP2112K substitute (8uA vs 55uA leak).
+* https://www.aliexpress.com/item/4000271612572.html XC6220B331MR-G, AP2112K-3.3 substitute (8uA vs 55uA leak).
 * https://www.aliexpress.com/item/1005001498312983.html BAT60B diode, 1N5819 substitute (3A vs 350mA for RGB).
 
 Note 0.8 mm PCBs need 0.8 mm USB-C (0.8 mm PCB makes the board 0.25 mm thinner but very fragile, not recommended).
