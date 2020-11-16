@@ -64,6 +64,3 @@ PCB below is 0.8 mm (needs [0.8 mm USB-C connector](https://www.aliexpress.com/i
 
 ![](https://i.imgur.com/Aq4ipJs.jpg)
 
-### Issues
-
-* Overlapping courtyards issue left from [[nRFMicro 1.3]] (fixable with 0402, see [BlueMicro](https://github.com/jpconstantineau/NRF52-Board) for JLCPCB SMT-compatible board).
