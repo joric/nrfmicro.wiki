@@ -40,17 +40,17 @@ Pro Micro | ATmega32u4 | 8-bit AVR | 16 Mhz | 32 kB | 2.5 kB
 Bluepill | STM32F103C8T6 | 32-bit Cortex M4 | 72 Mhz | 64 kB | 20 kB
 Proton-C | STM32F303CCT6 | 32-bit Cortex M4 | 72 Mhz | 256 kB | 40 kB
 
-### Height comparison
+### Size comparison
 
 Board| Height| Comment
 ---|--:|---
-nRFMicro 1.1 | 6.35 mm | height is limited by double-sided SMT and topmount USB-C
-Proton-C | 4.80 mm | limited by topmount USB-C
-nRFMicro 1.2 | 4.50 mm | midmount USB-C, limited by shielding
-Pro Micro | 3.75 mm | limited by topmount Micro USB
-nRFMicro 1.3 | 3.45 mm | no shielding, limited by ceramic antenna and 1.6 mm PCB
-nice!nano | 3.20 mm | limited by midmount USB-C for 1.6 mm PCBs
-nRFMicro 1.4 | 3.20 mm | no shielding, 0.8 mm PCB, limited by midmount USB-C for 0.8 mm PCBs
+nRFMicro 1.1 | 18x33x6.35 mm | height is limited by double-sided SMT and topmount USB-C
+Proton-C | 18x33x4.80 mm | limited by topmount USB-C
+nRFMicro 1.2 | 18x33x4.50 mm | midmount USB-C, limited by shielding
+Pro Micro | 18x35x3.75 mm | limited by topmount Micro USB
+nRFMicro 1.3 | 18x33x3.45 mm | no shielding, limited by ceramic antenna and 1.6 mm PCB
+nice!nano | 18x33x3.20 mm | limited by midmount USB-C for 1.6 mm PCBs
+nRFMicro 1.4 | 18x34x3.20 mm | no shielding, 0.8 mm PCB, limited by midmount USB-C for 0.8 mm PCBs
 
 ## Testimonials
 
