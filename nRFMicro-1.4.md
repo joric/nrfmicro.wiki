@@ -8,6 +8,8 @@ PCBs are also available here:
 
 ### Bill of materials
 
+Note 0.8 mm PCB (needs 0.8 mm USB-C) makes the board 0.25 mm thinner but it's a little bit more fragile.
+
 Name | LCSC PN | Qty | Package | Value | Description | Aliexpress
 ---|---|:-:|---|---|---|---
 U1   |C356849|1|SMD|2G4M08S1C|E73 nRF52840|[$3-$5 / 1](https://www.aliexpress.com/wholesale?catId=0&SearchText=E73%202G4M08S1C)
@@ -30,8 +32,6 @@ You can also order a few substitute parts that fix a couple of minor issues (rec
 
 * https://www.aliexpress.com/item/4000271612572.html XC6220B331MR-G, AP2112K-3.3 substitute (8uA vs 55uA leak).
 * https://www.aliexpress.com/item/1005001498312983.html BAT60B diode, 1N5819 substitute (3A vs 350mA for RGB).
-
-Note 0.8 mm PCB (needs 0.8 mm USB-C) makes the board 0.25 mm thinner but it's a little bit more fragile.
 
 ### Hardware changes
 
