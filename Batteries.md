@@ -1,15 +1,7 @@
-I'm using 301230 (301230 means 3.0 x 12 x 30 mm) Li-Po batteries, they sit flush and fit snugly between two hotswap headers (read the [[Socketing]] article about the hotswap headers).
-
-* https://www.aliexpress.com/item/32831998939.html 301230 batteries, 80(110?) mAh, $8.81 for 10 pcs
-
-Use RAW and GND or B+ and B- pins for the battery (those pairs of pins are internally connected so they are essentially the same). Avoid reverse polarity (charger ICs usually fry first)!
-
-Note that a few keyboards have RAW and VCC pins connected together (namely [Helix](https://github.com/MakotoKurauchi/helix) and [Gherkin](http://www.40percent.club/2016/11/gherkin.html)). You may just not solder RAW pin to the keyboard as a workaround.
-
-* https://youtu.be/CsANtp6a3YU?t=166
-
 **Contents**
 
+- [Batteries](#batteries)
+- [Video](#video)
 - [Capacity](#capacity)
 - [Charging](#charging)
 - [Non-chargeable batteries](#non-chargeable-batteries)
@@ -23,6 +15,21 @@ Note that a few keyboards have RAW and VCC pins connected together (namely [Heli
   * [QMK](#qmk)
   * [Bluemicro](#bluemicro)
   * [Summary](#summary)
+
+
+## Batteries
+
+I'm using 301230 (301230 means 3.0 x 12 x 30 mm) Li-Po batteries, they sit flush and fit snugly between two hotswap headers (read the [[Socketing]] article about the hotswap headers).
+
+* https://www.aliexpress.com/item/32831998939.html 301230 batteries, 80(110?) mAh, $8.81 for 10 pcs
+
+Use RAW and GND or B+ and B- pins for the battery (those pairs of pins are internally connected so they are essentially the same). Avoid reverse polarity (charger ICs usually fry first)!
+
+Note that a few keyboards have RAW and VCC pins connected together (namely [Helix](https://github.com/MakotoKurauchi/helix) and [Gherkin](http://www.40percent.club/2016/11/gherkin.html)). You may just not solder RAW pin to the keyboard as a workaround.
+
+* https://youtu.be/CsANtp6a3YU?t=166
+
+## Video
 
 [![](https://i.imgur.com/ZJabnat.jpg)](https://youtu.be/CsANtp6a3YU?t=166)
 
