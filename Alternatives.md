@@ -60,6 +60,12 @@ Pro-Micro compatible. Uses midmount USB-C connector. Has nRF52840 soldered on bo
 * https://nicekeyboards.com (shop)
 * https://docs.nicekeyboards.com (documentation)
 
+Revision 1.0:
+
+* Schottky diode: PMEG4010ESBYL (1A)
+* Charger: LN2054Y42AMR (up to 500 mA)
+* Regulator: AP2112K
+
 Build log:
 
 * [2020-04-12](https://discord.gg/CHd6hUy), _I just ordered v0.2 with a fixed power system from my PCB maker. I expect to get them in a month... Maybe. I'm currently using two of these to type on a split Lily58 Pro wirelessly-sort of. The firmware I'm using is a modified version of QMK that has a lot of shortfalls. If v0.2 turns out good, and I have a base level firmware working, I will start a group buy._
