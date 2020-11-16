@@ -43,7 +43,7 @@ Proton-C | STM32F303CCT6 | 32-bit Cortex M4 | 72 Mhz | 256 kB | 40 kB
 ### Size comparison
 
 Board| Height| Comment
----|--:|---
+---|---|---
 nRFMicro 1.1 | 18x33x6.35 mm | height is limited by double-sided SMT and topmount USB-C
 Proton-C | 18x33x4.80 mm | limited by topmount USB-C
 nRFMicro 1.2 | 18x33x4.50 mm | midmount USB-C, limited by shielding
