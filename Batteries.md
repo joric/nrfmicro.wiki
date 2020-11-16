@@ -8,7 +8,6 @@
 - [Misc](#misc)
   * [Battery voltage measuring circuit](#battery-voltage-measuring-circuit)
   * [Measuring battery voltage while charging](#measuring-battery-voltage-while-charging)
-  * [MCP73811](#mcp73811)
   * [Other chargers](#other-chargers)
   * [LDO leak issue](#ldo-leak-issue)
 - [Battery Life](#battery-life)
