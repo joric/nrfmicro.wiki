@@ -1,7 +1,7 @@
 This article is about the 1.4 revision (in collaboration with [Ariamelon](https://github.com/Ariamelon)). Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/releases/tag/1.4) section.
 
-* https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro-1.4-schematic.pdf
-* https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro-1.4-gerbers.zip
+* [nrfmicro-1.4-schematic.pdf](https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro-1.4-schematic.pdf)
+* [nrfmicro-1.4-gerbers.zip](https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro-1.4-gerbers.zip)
 
 PCBs are also available here:
 
