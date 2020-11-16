@@ -1,9 +1,9 @@
 **Contents**
 
-- [Batteries](#batteries)
-- [Video](#video)
-- [Capacity](#capacity)
-- [Charging](#charging)
+- [Batteries](#chargeable-batteries)
+  * [Video](#video)
+  * [Capacity](#capacity)
+  * [Charging](#charging)
 - [Non-chargeable batteries](#non-chargeable-batteries)
 - [Misc](#misc)
   * [Battery voltage measuring circuit](#battery-voltage-measuring-circuit)
@@ -16,8 +16,7 @@
   * [Bluemicro](#bluemicro)
   * [Summary](#summary)
 
-
-## Batteries
+## Chargeable batteries
 
 I'm using 301230 (301230 means 3.0 x 12 x 30 mm) Li-Po batteries, they sit flush and fit snugly between two hotswap headers (read the [[Socketing]] article about the hotswap headers).
 
@@ -29,17 +28,17 @@ Note that a few keyboards have RAW and VCC pins connected together (namely [Heli
 
 * https://youtu.be/CsANtp6a3YU?t=166
 
-## Video
+### Video
 
 [![](https://i.imgur.com/ZJabnat.jpg)](https://youtu.be/CsANtp6a3YU?t=166)
 
-## Capacity
+### Capacity
 
 Latest batches come without 110 mAh printing. I'm not sure if they are 110 mAh or 80 mAh (probably the latter, they are pretty small, but all the 301230 batteries, even declared as 110 mAh look precisely the same). New batch vs old batch, [same seller](https://www.aliexpress.com/item/32831998939.html):
 
 ![](https://i.imgur.com/EnNckLC.jpg)
 
-## Charging
+### Charging
 
 Charging current is set by the PROG pull-down resistor, `Icharge = 1000V/Rprog`. Safe charging current in mA roughly equals battery capacity in mAh ([1C rate](https://www.large.net/news/8du43qb.html)) and default batteries are about 100 mAh so default soldered PROG resistor is 10K. 
 
