@@ -8,7 +8,7 @@ PCBs are also available here:
 
 ### Bill of materials
 
-Note optional 0.8 mm PCB (needs 0.8 mm USB-C) makes the board 0.25 mm thinner but it's a bit more fragile.
+Note optional 0.8 mm PCB (needs 0.8 mm USB-C) makes the board 0.25 mm thinner but it's a bit fragile.
 
 Name | LCSC PN | Qty | Package | Value | Description | Aliexpress
 ---|---|:-:|---|---|---|---
