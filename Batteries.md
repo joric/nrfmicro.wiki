@@ -120,6 +120,27 @@ You can also try using a pfet controlled by a mcu pin with a capacitor in series
 
 ![](https://i.imgur.com/hNSugwp.png)
 
+## Charger leak issue
+
+AP2112K 3.3V LDO leaks around 55uA in work load (0.055mA, 100 mAh in 2.5 months):
+
+![](https://i.imgur.com/s5Yrfge.jpg)
+
+Note the internal 3M pulldown that is responsible for about 1.5 uA of the overall 55uA leak:
+
+![](https://i.imgur.com/al3XEEg.png)
+
+If you're strapped on space/money you can use the xc6220, which pulls around 8uA in PS (Power Saving) mode. Much better than the ~55uA of the ap2112k. xc6220 can also output more amperage.
+
+If you have the space and money, there's a big line of TI Buck and Buck/Boost switching regulators that have very low quiescient power 4-30uA, which means you keep low power use when sleeping, but when running, you get efficiency in the 90%s, which is quite good compared to the ap2112k/xc6220. Check TIs website or look for TPS62/TPS63 lines of products.
+
+XC6220 seems promising. Haven't tried it yet. It's SOT-23-5 with the same pinout. It supports HS (High Speed) and PS (Power Saving, ~1-10mA range) modes.
+
+* https://www.torexsemi.com/file/xc6220/XC6220.pdf
+
+![](https://i.imgur.com/DCtBgaC.png)
+
+* https://www.aliexpress.com/item/4000271612572.html XC6220B331MR-G, AP2112K-3.3 substitute (8uA vs 55uA leak).
 
 ## Battery Life
 
@@ -139,28 +160,6 @@ Check out this video by [jpconstantineau](https://github.com/jpconstantineau) (h
 _When powered up, the keyboard uses an average current between 1.2 mA and 1.6 mA. The current varies depending on whether the keyboard is connected to a computer, broadcasts BLE and also depends on keys being pressed or not._
 
 _The high current peaks you see on the trace are when the radio of the nrf52 is broadcasting.  What has the most impact on current between the peaks is whether the processor in the nrf52 goes in low power mode until the next timer interrupt.  If the processor never goes in low power mode, the average current of 1.2-1.5 mA can go as high as 7.5mA!_
-
-## Charger leak issue
-
-AP2112K 3.3V LDO leaks around 55uA in work load (0.055mA, 100 mAh in 2.5 months):
-
-![](https://i.imgur.com/s5Yrfge.jpg)
-
-Note the internal 3M pulldown that is responsible for about 1.5 uA of the overall 55uA leak:
-
-![](https://i.imgur.com/al3XEEg.png)
-
-If you're strapped on space/money you can use the xc6220, which pulls around 8uA in PS (Power Saving) mode. Much better than the ~55uA of the ap2112k. xc6220 can also output more amperage.
-
-If you have the space and money, there's a big line of TI Buck and Buck/Boost switching regulators that have very low quiescient power 4-30uA, which means you keep low power use when sleeping, but when running, you get efficiency in the 90%s, which is quite good compared to the ap2112k/xc6220. Check TIs website or look for TPS62/TPS63 lines of products.
-
-XC6220 seems promising. Haven't tried it yet. It's SOT-23-5 with the same pinout. It supports HS (High Speed) and PS (Power Saving, ~1-10mA range) modes.
-
-![](https://i.imgur.com/DCtBgaC.png)
-
-* https://www.torexsemi.com/file/xc6220/XC6220.pdf
-
-* https://www.aliexpress.com/item/4000271612572.html XC6220B331MR-G, AP2112K-3.3 substitute (8uA vs 55uA leak).
 
 ### Summary
 
