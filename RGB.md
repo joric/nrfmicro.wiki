@@ -8,7 +8,7 @@ Schottky diode in the power selector circuit (1N5819 in SOD-323 package) is rate
 
 * https://www.aliexpress.com/item/1005001498312983.html BAT60B diode, 1N5819 substitute (3A vs 350mA for RGB).
 
-Note that in reality we're limited to 500 mA (900 mA would need USB3.0 negotiation and currently unsupported).
+Note that in reality nRF52840 is limited to 500 mA (900 mA would need USB3.0 negotiation and unsupported by hardware).
 
 ## RGB leak issue
 
