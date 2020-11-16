@@ -9,7 +9,7 @@
 
 ## RGB leak issue
 
-RGB LEDs draw up to 1 mA each when off.
+Addressable RGB LEDs draw up to 1 mA each when off.
 
 * https://cdn-shop.adafruit.com/product-files/1138/SK6812+LED+datasheet+.pdf (see "Static power consumption")
 * https://www.pjrc.com/how-much-current-do-ws2812-neopixel-leds-really-use
