@@ -31,7 +31,7 @@ You can also order a few substitute parts that fix a couple of minor issues (not
 * https://www.aliexpress.com/item/4000271612572.html XC6220B331MR-G, AP2112K substitute (8uA vs 55uA leak).
 * https://www.aliexpress.com/item/1005001498312983.html BAT60B diode, 1N5819 substitute (3A vs 350mA for RGB).
 
-If you want 0.8 mm PCBs buy 0.8 mm USB-C (0.8 mm PCB makes the board 0.25 mm thinner but it's very fragile).
+Note 0.8 mm PCBs need 0.8 mm USB-C (0.8 mm PCB makes the board 0.25 mm thinner but it's very fragile).
 
 ### Hardware changes
 
