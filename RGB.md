@@ -1,5 +1,3 @@
-This article is about adding RGB backlighting to wireless keyboards (RGB LEDs consume up to 1 mA each when off).
-
 **Contents**
 
 - [Diode overheating issue](#diode-overheating-issue)
