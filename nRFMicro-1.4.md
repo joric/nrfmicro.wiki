@@ -33,8 +33,6 @@ You can also order a few substitute parts that fix a couple of minor issues (not
 * https://www.aliexpress.com/item/4000271612572.html XC6220B331MR-G, AP2112K substitute (8uA vs 55uA leak).
 * https://www.aliexpress.com/item/1005001498312983.html BAT60B diode, 1N5819 substitute (3A vs 350mA for RGB).
 
-I'm not putting them in the BOM to make clear that you can reuse all the parts from 1.3.
-
 ### Hardware changes
 
 * USB connector shifted up to allow for another row of 0603 devices.
