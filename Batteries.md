@@ -6,9 +6,23 @@ Use RAW and GND or B+ and B- pins for the battery (those pairs of pins are inter
 
 Note that a few keyboards have RAW and VCC pins connected together (namely [Helix](https://github.com/MakotoKurauchi/helix) and [Gherkin](http://www.40percent.club/2016/11/gherkin.html)). You may just not solder RAW pin to the keyboard as a workaround.
 
-## Video
-
 * https://youtu.be/CsANtp6a3YU?t=166
+
+**Contents**
+
+- [Capacity](#capacity)
+- [Charging](#charging)
+- [Non-chargeable batteries](#non-chargeable-batteries)
+- [Misc](#misc)
+  * [Battery voltage measuring circuit](#battery-voltage-measuring-circuit)
+  * [Measuring battery voltage while charging](#measuring-battery-voltage-while-charging)
+  * [MCP73811](#mcp73811)
+  * [Other chargers](#other-chargers)
+  * [LDO leak issue](#ldo-leak-issue)
+- [Battery Life](#battery-life)
+  * [QMK](#qmk)
+  * [Bluemicro](#bluemicro)
+  * [Summary](#summary)
 
 [![](https://i.imgur.com/ZJabnat.jpg)](https://youtu.be/CsANtp6a3YU?t=166)
 
@@ -120,9 +134,7 @@ Sadly MCP73811 are kind of rare and expensive, the cheapest I could find cost $0
 
 ![](https://devzone.nordicsemi.com/cfs-file/__key/communityserver-discussions-components-files/4/e3e3e3e3.png)
 
-
-
-## Charger leak issue
+### LDO leak issue
 
 AP2112K 3.3V LDO leaks around 55uA in work load (0.055mA, 100 mAh in 2.5 months):
 
