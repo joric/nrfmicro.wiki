@@ -3,8 +3,8 @@ This article is about adding RGB backlighting to wireless keyboards (RGB LEDs co
 **Contents**
 
 - [RGB leak issue](#rgb-leak-issue)
-  * [P-MOSFET-based switch, external VCC](#p-mosfet-based-switch-external-vcc)
-  * [N-MOSFET-based switch, external GND](#n-mosfet-based-switch-external-gnd)
+  * [P-MOSFET-based switch on VCC](#p-mosfet-based-switch-on-vcc)
+  * [N-MOSFET-based switch on GND](#n-mosfet-based-switch-on-gnd)
   * [LDO-based switch (EN pin)](#ldo-based-switch--en-pin-)
   * [Other methods](#other-methods)
 - [Diode overheating issue](#diode-overheating-issue)
@@ -21,7 +21,7 @@ All RGB Keyboards are affected (Corne, Helidox, etc.). According to specs, all s
 Possible solutions would be desoldering ALL LEDs or cutting VCC line on the Corne/Helidox boards or/and adding a software-controllable
 switch to the power bus. The only source of power on the keyboard is the keyboard controller so if we disconnect VCC or GND pins internally, we completely prevent the battery leak.
 
-### P-MOSFET-based switch, external VCC
+### P-MOSFET-based switch on VCC
 
 You could try disabling external VCC bus with a P-MOSFET. The 2M pull-up resistor keeps the switch open if the control pin is floating, there's a tradeoff in battery leak (I = 3.3V/2M = ~1.65 uA) vs mosfet opening time (t = 3nC/3.3V*2M = ~1800uS).
 
@@ -31,7 +31,7 @@ This switch works in reverse, high level on the POWER_PIN sets low level on EXT_
 
 ![](https://i.imgur.com/x4iiw9G.jpg)
 
-### N-MOSFET-based switch, external GND
+### N-MOSFET-based switch on GND
 
 nRFMicro boards prior to 1.2 were cutting off external GND (not VCC). The schematic (taken from Hasu Alt controller) is somewhat flawed, it leaks current if the pin is not in the Hi-Z state (set the pin to input to save power). You can significantly reduce battery leak with 100K, 1M or 2M resistor.
 
