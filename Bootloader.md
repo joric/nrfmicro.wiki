@@ -16,11 +16,11 @@ To flash the bootloader you need either J-Link or ST-LINK/V2 or the Bluepill boa
 ### Bluepill upgrade
 
 * Hook up an UART adapter to Bluepill (A9 - RX pin, A10 - TX pin).
-* Set Bluepill jumpers to the bootloader mode (BOOT0 jumper=1, BOOT1 jumper=0). Plug in UART adapter.
-* Download and run [STM32 Flash loader demonstrator](https://www.st.com/en/development-tools/flasher-stm32.html).
+* Set Bluepill jumpers to the bootloader mode (BOOT0 jumper=1, BOOT1 jumper=0).
+* Download and run [STM32 Flash loader demonstrator](https://www.st.com/en/development-tools/flasher-stm32.html). Plug in UART adapter to the computer.
 * Flash [blackmagic_dfu.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic_dfu.bin) at offset 0x08000000 with "Erase all" option.
 * Flash [blackmagic.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic.bin) at 0x08002000 with "Erase necessary pages" option.
-* Remove UART adapter, put jumpers back to the operational mode (BOOT0 jumper=0, BOOT1 jumper=0).
+* Remove UART adapter, put Bluepill jumpers back to the operational mode (BOOT0 jumper=0, BOOT1 jumper=0).
 * Plug in Bluepill, update USB drivers with libusb from [Zadig](https://zadig.akeo.ie/) to get the ID mapped to the USB driver.
 
 ### Issues
