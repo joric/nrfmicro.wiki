@@ -105,7 +105,7 @@ Chargers such as MCP73831 or TP4054 can be disabled by setting PROG ping to floa
 
 ![](https://i.imgur.com/iWEuzSE.png)
 
-### MCP73811
+**MCP73811**
 
 * 3.1 Charge Enable Input (CE)
 A logic High enables battery charging. A logic Low
