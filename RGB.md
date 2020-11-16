@@ -1,6 +1,13 @@
 This article is about adding RGB backlighting to wireless keyboards (RGB LEDs consume up to 1 mA each when off).
 
-Note that nRFMicro doesn't have the battery leak issue anymore (software controlled EXT_GND since 1.0, EXT_VCC since 1.2).
+**Contents**
+
+- [Diode overheating issue](#diode-overheating-issue)
+- [RGB leak issue](#rgb-leak-issue)
+  * [P-MOSFET-based switch (disabling external VCC)](#p-mosfet-based-switch--disabling-external-vcc-)
+  * [N-MOSFET-based switch (disabling external GND)](#n-mosfet-based-switch--disabling-external-gnd-)
+  * [LDO-based switch (EN pin)](#ldo-based-switch--en-pin-)
+  * [Other methods](#other-methods)
 
 ## Diode overheating issue
 
@@ -11,6 +18,8 @@ Schottky diode in the power selector circuit (1N5819 in SOD-323 package) is rate
 Note that in reality current is limited to 500 mA (900 mA would need USB3.0 negotiation and unsupported by hardware).
 
 ## RGB leak issue
+
+* Note that nRFMicro doesn't have the RGB leak issue anymore (software controlled EXT_GND since 1.0, EXT_VCC since 1.2).
 
 It's been discovered that battery could leak from LEDs (apparently there's still current when LEDs are off).
 All RGB Keyboards are affected (Corne, Helidox, etc.). According to specs, all sk6812 or ws2812 LEDs draw 1mA of current when off.
