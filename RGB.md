@@ -8,6 +8,9 @@
 - [Diode overheating issue](#diode-overheating-issue)
 
 ## RGB leak issue
+
+RGB LEDs consume up to 1 mA each when off.
+
 Note that nRFMicro doesn't have the RGB leak issue anymore (software controlled EXT_GND since 1.0, EXT_VCC since 1.2).
 
 It's been discovered that battery could leak from LEDs (apparently there's still current when LEDs are off).
