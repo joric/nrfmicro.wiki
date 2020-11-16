@@ -26,7 +26,7 @@ To flash the bootloader you need either J-Link or ST-LINK/V2 or the Bluepill boa
 
 ### Issues
 
-If Bluepill is not upgrading via UART it's probably board revision/resistor issues:
+If Bluepill is not upgrading via UART it's probably board revision/resistor issues, fix as here:
 
 * https://github.com/joric/bluetosis/issues/13
 * https://github.com/joric/bluetosis/wiki/Uploading
