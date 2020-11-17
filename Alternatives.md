@@ -345,12 +345,13 @@ This section is for reference
 ### Pro Micro
 
 Non-wireless, single-sided, Atmega32u4 based. Uses Micro USB connector. Usually cheap replicas of the original Sparkfun Pro Micro.
+MicroUSB connector is surface mounted and prone to breaking off.
 
 * https://www.sparkfun.com/products/12640
 
 ![](https://wiki.keyestudio.com/images/thumb/c/ce/Ks0249_size.jpg/500px-Ks0249_size.jpg)
 
-I like black ones more, you can buy them here: https://www.aliexpress.com/item/32849563958.html 
+Black ones have tougher connector, you can buy them here: https://www.aliexpress.com/item/32849563958.html 
 
 ![](https://i.imgur.com/OKET3Tf.png)
 
