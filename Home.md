@@ -30,6 +30,12 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 * QMK firmware supports ADV_ID0 ... ADV_ID4 keycodes to switch between 5 host devices.
 * **What are you using to render pictures for GitHub?**
 * I am using [kicadScripts](https://github.com/gregdavill/kicadScripts) both for pictures and gerbers.
+* **Why there are no capacitors on the board the latest revisions?**
+* No room. I'm reusing capacitors from the bluetooth module (there are two 4.7uF ones).
+* **Why the board is single sided, is it for the automated assembly?**
+* It's NOT automated assembly-compatible at all. I've just tried to make it as thin as a Pro Micro.
+* **Where are footprints so I could design my keyboard specifically for your board?**
+* Please stop. Its only purpose is a drop-in Pro Micro replacement for the existing keyboards.
 
 ### Capabilities comparison
 
