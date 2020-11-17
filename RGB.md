@@ -1,8 +1,8 @@
 **Contents**
 
 - [RGB leak issue](#rgb-leak-issue)
-  * [P-MOSFET-based switch on VCC](#p-mosfet-based-switch-on-vcc)
-  * [N-MOSFET-based switch on GND](#n-mosfet-based-switch-on-gnd)
+  * [P-MOSFET-based switch for EXT_VCC](#p-mosfet-based-switch-for-ext-vcc)
+  * [N-MOSFET-based switch for EXT_GND](#n-mosfet-based-switch-for-ext-gnd)
   * [LDO-based switch (EN pin)](#ldo-based-switch--en-pin-)
   * [Other methods](#other-methods)
 - [Diode overheating issue](#diode-overheating-issue)
@@ -22,9 +22,9 @@ Note that nRFMicro doesn't have the RGB leak issue anymore (software controlled 
 * ЕXT_VCC - software-controlled VCC output from the controller
 * EXT_GND - software-controlled GND output from the controller
 
-Keyswitch matrix usually wired directly to the gpio pins and doesn't need neither VCC nor GND to work.
+It's either EXT_VCC or EXT_GND, not both. Keyswitch matrix usually wired directly to the gpio pins and doesn't need them to work.
 
-### P-MOSFET-based switch on VCC
+### P-MOSFET-based switch for EXT_VCC
 
 You could try disabling external VCC bus with a P-MOSFET. The 2M pull-up resistor keeps the switch open if the control pin is floating, there's a tradeoff in battery leak (I = 3.3V/2M = ~1.65 uA) vs mosfet opening time (t = 3nC/3.3V*2M = ~1800uS).
 
@@ -34,7 +34,7 @@ This switch works in reverse, high level on the POWER_PIN sets low level on EXT_
 
 ![](https://i.imgur.com/x4iiw9G.jpg)
 
-### N-MOSFET-based switch on GND
+### N-MOSFET-based switch for EXT_GND
 
 nRFMicro boards prior to 1.2 were cutting off external GND (not VCC). The schematic (taken from Hasu Alt controller) is somewhat flawed, it leaks current if the pin is not in the Hi-Z state (set the pin to input to save power). You can significantly reduce battery leak with 100K, 1M or 2M resistor.
 
