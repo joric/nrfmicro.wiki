@@ -46,3 +46,6 @@ PCB below is 0.8 mm (needs [0.8 mm USB-C connector](https://www.aliexpress.com/i
 
 ![](https://i.imgur.com/Aq4ipJs.jpg)
 
+### Firmware changes
+
+Works fine with unmodified 1.3 firmware (note PROG_PIN is unused and POWER_PIN is pulled down by default).
