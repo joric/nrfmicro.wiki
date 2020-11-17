@@ -24,6 +24,7 @@
   * [STM32WB55](#stm32wb55)
   * [SparkFun Artemis Module](#sparkfun-artemis-module)
 - [Non-wireless boards](#non-wireless-boards)
+  * [Pro Micro](#pro-micro)
   * [Elite-C](#elite-c)
   * [ShiroMicro](#shiromicro)
   * [Proton-C](#proton-c)
@@ -340,6 +341,16 @@ _We did it, everyone! SparkFun’s Artemis Module has earned approval from the F
 ## Non-wireless boards
 
 This section is for reference
+
+### Pro Micro
+
+Non-wireless, Atmega32u4 based. Uses Micro USB connector. Usually cheap replicas of an original Sparkfun Pro Micro.
+
+![](https://wiki.keyestudio.com/images/thumb/c/ce/Ks0249_size.jpg/500px-Ks0249_size.jpg)
+
+I like black ones more, you can buy them here: https://www.aliexpress.com/item/32849563958.html 
+
+![](https://i.imgur.com/OKET3Tf.png)
 
 ### Elite-C
 
