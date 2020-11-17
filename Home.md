@@ -28,6 +28,9 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 * BLE latency is officially 1.3 ms, so no, there's virtually no lag.
 * **Can it switch between bluetooth devices?**
 * QMK firmware supports ADV_ID0 ... ADV_ID4 keycodes to switch between 5 host devices.
+
+## Advanced FAQ
+
 * **Why there are no capacitors on the board (in the latest revisions)?**
 * No room. I'm reusing capacitors from the bluetooth module (there are two large 4.7uF ones).
 * **Why the board is single sided, is it for the automated assembly?**
