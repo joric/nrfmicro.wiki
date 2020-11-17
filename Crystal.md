@@ -11,7 +11,7 @@ In total, this gives 8-10 µA extra average current consumption. Depending on ap
 
 ## 1610 Package
 
-You can use small crystals in 1610 package, similar to 0603 (1610 is 1.6 x 1.0mm, 0603 is 1.55 x 0.85 mm). They can be soldered directly to the top of the Bluetooth module (polarity doesn't matter).
+You can use small crystals in 1610 package, similar to 0603 (1610 is 1.6 x 1.0mm, 0603 is 1.55 x 0.85 mm). They can be soldered directly to the top of the Bluetooth module (polarity doesn't matter). Later revisions have dedicated footprint.
 
 * https://www.aliexpress.com/item/33012635917.html (32.768 Khz crystal in 1610 package)
 
