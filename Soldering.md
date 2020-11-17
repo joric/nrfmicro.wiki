@@ -16,6 +16,15 @@ You need to flash the bootloader first, see [[Bootloader]] article. Then use thi
 
 Use any spare through-hole LED for testing. Connect LED+ to VCC pin and test all the Pro Micro GPIO pins consequently via 1K resistor. If it doesn't blink, it's mostly bad soldering on the underside pads. To fix underside pads, scrape them with a thin wire via the hole on the other side, add more flux, add more solder and heat them well to fill the gaps.
 
+### External Crystal
+
+See the [[Crystal]] article.
+
+### Unshielding the module
+
+Even with the midmount USB-C, shielding adds about 1.15 mm overall, that's quite a lot ([picture](https://i.imgur.com/RJkMWJZ.jpg)). Shelding is soldered in four points and it's pretty tricky to desolder. The best way to do it is to stick tweezers into a corner of the shield and use them as a tension wrench, heat all the solder joints one by one and remove the shielding. See [[Home]] for height comparison.
+
+
 ### Solder Jumpers (older revisions)
 
 Revisions 0.03 to 1.1 use 16 solder jumpers to keep the antenna side up. This is used to maximize drop-in compatibility (many split keyboards use upside down mounted Pro Micros) especially if hotswap headers are already pre-soldered.
@@ -28,13 +37,3 @@ Top 4 rows of pins can be flipped by those jumpers, bottom 8 rows of pins could 
 Newer revisions don't have those jumpers and supposed to be installed antenna side down.
 
 Pin legends match pins only on the side where you have those solder jumpers soldered.
-
-### External Crystal
-
-See the [[Crystal]] article.
-
-### Unshielding the module
-
-Even with the midmount USB-C, shielding adds about 1.15 mm overall, that's quite a lot ([picture](https://i.imgur.com/RJkMWJZ.jpg)). Shelding is soldered in four points and it's pretty tricky to desolder. The best way to do it is to stick tweezers into a corner of the shield and use them as a tension wrench, heat all the solder joints one by one and remove the shielding. See [[Home]] for height comparison.
-
-
