@@ -36,7 +36,7 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 * **Why the board is single sided, is it for the automated assembly?**
 * It's NOT automated assembly compatible at all. It's just trying to be as thin as Pro Micro.
 * **Where are footprints so I could design my keyboard specifically for your controller?**
-* Use Pro Micro footprints. The only purpose of this controller is a drop-in Pro Micro replacement.
+* Use Pro Micro footprints only. Its only purpose is a drop-in Pro Micro replacement.
 * **What are you using to render pictures for GitHub?**
 * I am using [kicadScripts](https://github.com/gregdavill/kicadScripts) both for pictures and gerbers.
 
