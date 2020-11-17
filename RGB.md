@@ -19,6 +19,11 @@ switch to the power bus. The only source of power on the keyboard is the keyboar
 
 Note that nRFMicro doesn't have the RGB leak issue anymore (software controlled EXT_GND since 1.0, EXT_VCC since 1.2).
 
+* ЕXT_VCC - software-controlled VCC output from the controller
+* EXT_GND - software-controlled GND output from the controller
+
+Keyswitch matrix usually wired directly to the gpio pins and doesn't need neither VCC nor GND to work.
+
 ### P-MOSFET-based switch on VCC
 
 You could try disabling external VCC bus with a P-MOSFET. The 2M pull-up resistor keeps the switch open if the control pin is floating, there's a tradeoff in battery leak (I = 3.3V/2M = ~1.65 uA) vs mosfet opening time (t = 3nC/3.3V*2M = ~1800uS).
