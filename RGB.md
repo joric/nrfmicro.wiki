@@ -22,7 +22,7 @@ Note that nRFMicro doesn't have the RGB leak issue anymore (software controlled 
 * ЕXT_VCC - software-controlled VCC output from the controller
 * EXT_GND - software-controlled GND output from the controller
 
-It's either EXT_VCC or EXT_GND, not both. Note keyswitch matrix works separately (it's wired directly to gpio pins).
+It's either EXT_VCC or EXT_GND, not both. Note keyswitch matrix works no matter what, because it's wired directly to gpio pins.
 
 ### P-MOSFET-based switch for EXT_VCC
 
