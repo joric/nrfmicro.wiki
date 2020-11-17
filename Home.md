@@ -33,7 +33,7 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 * **Why the board is single sided, is it for the automated assembly?**
 * It's NOT automated assembly-compatible at all. I've just tried to make it as thin as a Pro Micro.
 * **Where are footprints so I could design my keyboard specifically for your board?**
-* Please stop. Its only purpose is a drop-in Pro Micro replacement for the existing keyboards.
+* Please stop. Its only purpose is a drop-in Pro Micro replacement, there are plenty of [[Alternatives]].
 * **What are you using to render pictures for GitHub?**
 * I am using [kicadScripts](https://github.com/gregdavill/kicadScripts) both for pictures and gerbers.
 
