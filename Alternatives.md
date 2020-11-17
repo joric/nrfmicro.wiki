@@ -344,7 +344,9 @@ This section is for reference
 
 ### Pro Micro
 
-Non-wireless, Atmega32u4 based. Uses Micro USB connector. Usually cheap replicas of an original Sparkfun Pro Micro.
+Non-wireless, single-sided, Atmega32u4 based. Uses Micro USB connector. Usually cheap replicas of an original Sparkfun Pro Micro.
+
+* https://www.sparkfun.com/products/12640
 
 ![](https://wiki.keyestudio.com/images/thumb/c/ce/Ks0249_size.jpg/500px-Ks0249_size.jpg)
 
