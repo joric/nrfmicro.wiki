@@ -9,7 +9,7 @@
 
 ## RGB leak issue
 
-Note that nRFMicro doesn't have the RGB leak issue anymore (software controlled EXT_GND since 1.0, EXT_VCC since 1.2).
+**Note that nRFMicro doesn't have the RGB leak issue anymore (software controlled EXT_GND since 1.0, EXT_VCC since 1.2).**
 
 The problem is that addressable RGB LEDs draw up to 1 mA each when off.
 
