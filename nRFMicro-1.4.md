@@ -28,7 +28,7 @@ U3   |C51118 |1|SOT-23-5|AP2112K-3.3|VCC Regulator|[$0.81 / 10](https://www.alie
 U4   |C32574 |1|SOT-23-5|TP4054|Li-Po Charger |[$0.78 / 10](https://www.aliexpress.com/item/32903061307.html)
 X1   |C93230|1|1610|32.768 kHz|Crystal (opt.)|[$3.37 / 10](https://www.aliexpress.com/item/33012635917.html)
 
-As you can see this revision essentially uses components from [[nRFMicro 1.3]] (plus optional Crystal).
+As you can see this revision essentially uses [[nRFMicro 1.3]] components only (crystal is optional).
 
 ## Soldering
 
