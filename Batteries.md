@@ -188,9 +188,12 @@ _The high current peaks you see on the trace are when the radio of the nrf52 is 
 Check out this patch to KMK docs that adds power profiler:
 
 * https://github.com/zmkfirmware/zmk/pull/312 (patch)
-* https://deploy-preview-312--zmk.netlify.app/power-profiler/ (online demo)
 
 ![](https://i.imgur.com/g53wjzw.png)
+
+You can play with battery capacity and parameters:
+
+* https://deploy-preview-312--zmk.netlify.app/power-profiler/ (online demo)
 
 ### Summary
 
