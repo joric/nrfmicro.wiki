@@ -42,7 +42,7 @@ Pin legends match pins only on the side where you have those solder jumpers sold
 
 Part | Code | Package | Description | Comment
 ---|:-:|---|---|---
-1N5819 | S4 | SOD-323 | Schottky diode | 350 mA
+1N5819 | S4 | SOD-323 | Schottky diode | 20V, 350 mA
 BAT60B | SL | SOD-323 | Schottky diode | 10V, 3A
 AO3407 | A79T | SOT-23-3 | P-MOSFET | 30V, 4.1A
 TP4054 | LTH7 | SOT-23-5 | Charger IC | up to 800 mA charging current
