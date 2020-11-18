@@ -204,4 +204,13 @@ west build --force -b nrfmicro -- -DSHIELD=corne_left -DKEYMAP=default
 * RGB LEDs flicker once in a while (maybe every few seconds), also no sync beetween halves
 * zmk event handler says behavior returned error -35 from RGB_UNDERGLOW and RGB_TOG
 * no power saving handlers for EXT_VCC and charger, OLED is always on
-* bonds are not saving (at least at the time), needs reconnecting to computer every power on
+* bonds are not saving (at least at the time), needs reconnecting to computer every power on (FIXED!)
+
+## Power profiler
+
+This patch adds power profiler:
+
+* https://github.com/zmkfirmware/zmk/pull/312
+* https://deploy-preview-312--zmk.netlify.app/power-profiler/
+
+![](https://i.imgur.com/g53wjzw.png)
