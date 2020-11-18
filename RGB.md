@@ -58,7 +58,7 @@ Another possible solution is to use a single 3.3V or 5V LDO (Low Dropout Regulat
 
 You can use AP2112K-3.3-TRG1 in SOT-23-5 package, they cost just $6 for 100 pcs, or 6 cents a piece:
 
-* https://www.aliexpress.com/item/32527338845.html (AP2112K-3.3, $6 for 100 pcs, marked 4A2D, so they're probably XC6204)
+* https://www.aliexpress.com/item/32527338845.html (AP2112K-3.3, $6 for 100 pcs, marked 4A2D, probably XC6204)
 
 ### Other methods
 
