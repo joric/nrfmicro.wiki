@@ -42,5 +42,6 @@ Pin legends match pins only on the side where you have those solder jumpers sold
 
 * AO3407 is marked A79T
 * TP4054 is marked LTH7
-* AP2112K-3.3 is marked 4A2D or G3P
+* AP2112K-3.3 is marked G3P
+* XC6204 (AP2112K substitute) is marked 4A2D
 
