@@ -4,7 +4,7 @@ New E73 modules sell clean without any bootloader and also write-protection lock
 
 If you install this bootloader you would be able to just press reset twice and drop .uf2 firmware to the USB disk.
 
-## SWD Programmer
+## Bluepill
 
 To flash the bootloader you need either J-Link or ST-LINK/V2 or the Bluepill board. Original J-Link is pretty expensive, generic ST-LINK/V2 needs [CMSIS-DAP](https://stackoverflow.com/a/52723152/1191438) patch so the only cheap option left is Bluepill. It needs a one-time upgrade to the Blackmagic probe via UART adapter, but doesn't need OpenOCD and provides an extra virtual COM port for debugging.
 
