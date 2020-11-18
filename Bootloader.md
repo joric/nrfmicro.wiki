@@ -4,16 +4,20 @@ New E73 modules sell clean without any bootloader and also write-protection lock
 
 If you install this bootloader you would be able to just press reset twice and drop .uf2 firmware to the USB disk.
 
-## Bluepill
+## SWD Programmers
 
-To flash the bootloader you need either J-Link or ST-LINK/V2 or the Bluepill board. Original J-Link is pretty expensive, generic ST-LINK/V2 needs [CMSIS-DAP](https://stackoverflow.com/a/52723152/1191438) patch so the only cheap option left is Bluepill. It needs a one-time upgrade to the Blackmagic probe via UART adapter, but doesn't need OpenOCD and provides an extra virtual COM port for debugging.
+To flash the bootloader you need either J-Link or ST-LINK/V2 or the Bluepill board. Original J-Link is pretty expensive, generic ST-LINK/V2 needs [CMSIS-DAP](https://stackoverflow.com/a/52723152/1191438) patch so the only cheap option left is Bluepill.
+
+### Bluepill
+
+Bluepill needs a one-time upgrade to the Blackmagic probe via UART adapter, but doesn't need OpenOCD and provides an extra virtual COM port for debugging.
 
 * [Bluepill - STM32F103C8T6 ARM STM32 Minimum System Development Board](https://www.aliexpress.com/wholesale?catId=0&SearchText=STM32F103C8T6+ARM+STM32+board) ($1.56)
 * [CP2102-based Micro USB to UART TTL Module](https://www.aliexpress.com/item//32650897782.html) ($0.98, if you don't have an UART adapter)
 
 ![](https://i.imgur.com/ds9N8w1.jpg)
 
-### Bluepill upgrade
+#### Bluepill upgrade
 
 * Hook up an UART adapter to Bluepill (A9 - RX pin, A10 - TX pin).
 * Set Bluepill jumpers to the bootloader mode (BOOT0 jumper=1, BOOT1 jumper=0).
@@ -24,7 +28,7 @@ To flash the bootloader you need either J-Link or ST-LINK/V2 or the Bluepill boa
 * Remove UART adapter, plug in Bluepill to the computer via its own onboard USB.
 * Update USB drivers with libusb from [Zadig](https://zadig.akeo.ie/) to get the ID mapped to the USB driver.
 
-#### Possible issues
+##### Possible issues
 
 * https://github.com/joric/bluetosis/issues/13 (Bluepill is not accesible via UART, revision/resistor issue)
 * https://github.com/joric/bluetosis/wiki/Uploading (MacOS/Linux setup and other SWD programmers)
