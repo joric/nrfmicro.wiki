@@ -8,7 +8,7 @@ This article is about the 1.4 revision (in collaboration with [Ariamelon](https:
 
 ## Bill of materials
 
-This revision uses components from [[nRFMicro 1.3]] (plus optional Crystal) and works just fine with nRFMicro 1.3 firmware (note PROG_PIN is unused and POWER_PIN is pulled down by default).
+Note 0.8 mm PCB option (requires 0.8 mm USB-C) makes the board 0.25 mm thinner but more fragile.
 
 Name | LCSC PN | Qty | Package | Value | Description | Aliexpress
 ---|---|:-:|---|---|---|---
@@ -28,7 +28,7 @@ U3   |C51118 |1|SOT-23-5|AP2112K-3.3|VCC Regulator|[$0.81 / 10](https://www.alie
 U4   |C32574 |1|SOT-23-5|TP4054|Li-Po Charger |[$0.78 / 10](https://www.aliexpress.com/item/32903061307.html)
 X1   |C93230|1|1610|32.768 kHz|Crystal (opt.)|[$3.37 / 10](https://www.aliexpress.com/item/33012635917.html)
 
-Note 0.8 mm PCB option (requires 0.8 mm USB-C) makes the board 0.25 mm thinner but more fragile.
+As you can see this revision uses components from [[nRFMicro 1.3]] (plus optional Crystal) and works just fine with nRFMicro 1.3 firmware (note PROG_PIN is unused and POWER_PIN is pulled down by default).
 
 ## Soldering
 
