@@ -23,9 +23,9 @@ R7,R9|C177282|2|0603|2M   | SMD Resistor        |[$0.61 / 100](https://www.aliex
 D1   |C489147|1|SOD-323   |1N5819| Schottky Diode|[$0.84 / 100](https://www.aliexpress.com/item/32849879904.html)
 D2   |C84266 |1|0603|Blue LED  | SMD LED            |[$0.87 / 100](https://www.aliexpress.com/item/32798686869.html)
 D3   |C84263 |1|0603|Red LED  | SMD LED            |[$0.87 / 100](https://www.aliexpress.com/item/32798686869.html)
-Q1,Q2|C351408|2|SOT-23-3  | AO3407 | P-MOSFET   |[$0.95 / 50](https://www.aliexpress.com/item/32491247912.html)
+Q1,Q2|C351408|2|SOT-23-3  |AO3407 A79T| P-MOSFET   |[$0.95 / 50](https://www.aliexpress.com/item/32491247912.html)
 U3   |C51118 |1|SOT-23-5|AP2112K-3.3|VCC Regulator|[$0.81 / 10](https://www.aliexpress.com/item/32884059737.html)
-U4   |C32574 |1|SOT-23-5|TP4054|Li-Po Charger |[$0.78 / 10](https://www.aliexpress.com/item/32903061307.html)
+U4   |C32574 |1|SOT-23-5|TP4054 LTH7|Li-Po Charger |[$0.78 / 10](https://www.aliexpress.com/item/32903061307.html)
 X1   |C93230|1|1610|32.768 kHz|Crystal (opt.)|[$3.37 / 10](https://www.aliexpress.com/item/33012635917.html)
 
 ### Soldering
