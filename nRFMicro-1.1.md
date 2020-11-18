@@ -53,9 +53,18 @@ Revision 1.1 is precisely the same as 1.0 but 0.26 is internally connected to 0.
 
 Put some kapton tape over MicroUSB pads before soldering top-mount USB-C (revisions 0.01 to 1.1). It works fine without that (there's a small gap) but it's better to make sure that they are insulated.
 
-### Solder jumpers
+## Solder Jumpers 
 
-There are 16 solder jumpers that are responsible for which side is up (see the [[Soldering]] article).
+Revisions 0.03 to 1.1 use 16 solder jumpers to keep the antenna side up. This is used to maximize drop-in compatibility (many split keyboards use upside down mounted Pro Micros) especially if hotswap headers are already pre-soldered.
+
+* regular Pro Micro - solder jumpers on the antenna side (bluetooth module side)
+* flipped Pro Micro - solder jumpers on the on/off switch side (keeps antenna side up) 
+
+Top 4 rows of pins can be flipped by those jumpers, bottom 8 rows of pins could be just remapped, see [custom_board.h](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/board/custom_board.h) (build with `CFLAGS +=-DFLIPPED_NRFMICRO`).
+
+Newer revisions don't have those jumpers and supposed to be installed antenna side down.
+
+Pin legends match pins only on the side where you have those solder jumpers soldered.
 
 ### Indicator LEDs
 
