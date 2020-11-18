@@ -8,10 +8,10 @@
   * [[Alternatives]]
   * [[Soldering]]
   * [[Pinout]]
-  * [[Socketing]]
   * [[Batteries]]
   * [[RGB]]
   * [[Crystal]]
+  * [[Socketing]]
   * [[PCBA]]
 * Software
   * [[Bootloader]]
