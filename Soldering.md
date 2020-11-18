@@ -40,8 +40,13 @@ Pin legends match pins only on the side where you have those solder jumpers sold
 
 ## Part codes
 
-* AO3407 is marked A79T
-* TP4054 is marked LTH7
-* AP2112K-3.3 is marked G3P
-* XC6204 (AP2112K substitute) is marked 4A2D
+Part | Marked | Description | Comment
+---|---|---|---
+AO3407 | A79T |  | 
+TP4054 | LTH7 | Charger IC |
+MCP73831 | KD25 | Charger IC | 
+AP2112K-3.3 | G3P | 3.3V LDO Regulator | leaks 55 uA
+XC6204 |  4A2D  | 3.3V LDO Regulator | leaks 70 uA
+XC6220 |  H633P | 3.3V LDO Regulator | leaks 8 uA
+
 
