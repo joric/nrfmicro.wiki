@@ -401,7 +401,6 @@ Front | Back
 [Nicell](https://github.com/Nicell) recently announced Nuvoton m4521-based board (@a_p_u_r_o from Japanese discord was the one who discovered those Nuvoton MCU's) that has a few SMD components and it's cheap to produce. It is NOT wireless. The board is intended to be opensource.
 
 * https://www.nuvoton.com/products/microcontrollers/arm-cortex-m4-mcus/m4521-usb-series
-
 * ARM® Cortex®-M4 with DSP and FPU
 * Max frequency of 72 MHz
 * 128 KB of Flash Memory
