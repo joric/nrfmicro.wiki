@@ -6,7 +6,7 @@ If you install this bootloader you would be able to just press reset twice and d
 
 ## SWD Programmers
 
-To flash the bootloader you need either J-Link or ST-LINK/V2 or the Bluepill board. Original J-Link is pretty expensive, generic ST-LINK/V2 needs [CMSIS-DAP](https://stackoverflow.com/a/52723152/1191438) patch so the only cheap option left is Bluepill.
+To flash the bootloader you need either J-Link or ST-LINK/V2 or the Bluepill board. Original J-Link is pretty expensive, generic ST-LINK/V2 needs [CMSIS-DAP](https://stackoverflow.com/a/52723152/1191438) patch so the only cheap option left is Bluepill with Blackmagic probe firmware.
 
 ### Blackmagic
 
