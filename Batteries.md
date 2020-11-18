@@ -13,7 +13,7 @@
 - [Battery Life](#battery-life)
   * [QMK](#qmk)
   * [Bluemicro](#bluemicro)
-  * [KMK](#kmk)
+  * [ZMK](#kmk)
   * [Summary](#summary)
 
 ## Chargeable batteries
@@ -183,9 +183,9 @@ _When powered up, the keyboard uses an average current between 1.2 mA and 1.6 mA
 
 _The high current peaks you see on the trace are when the radio of the nrf52 is broadcasting.  What has the most impact on current between the peaks is whether the processor in the nrf52 goes in low power mode until the next timer interrupt.  If the processor never goes in low power mode, the average current of 1.2-1.5 mA can go as high as 7.5mA!_
 
-### KMK
+### ZMK
 
-Check out this patch to KMK docs that adds power profiler:
+Check out this patch to ZMK docs that adds power profiler:
 
 * https://github.com/zmkfirmware/zmk/pull/312 (patch)
 
