@@ -41,7 +41,7 @@ Pin legends match pins only on the side where you have those solder jumpers sold
 ## Part codes
 
 Part | Code | Package | Description | Comment
----|---|:-:|---|---
+---|:-:|---|---|---
 1N5819 | S4 | SOD-323 | Schottky diode | 350 mA
 BAT60B | 5 | SOD-323 | Schottky diode | 3 mA
 AO3407 | A79T | SOT-23-3 | P-MOSFET | 30V, 4.1A
