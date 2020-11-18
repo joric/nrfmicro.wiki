@@ -1,6 +1,4 @@
-This article is about the 1.4 revision (in collaboration with [Ariamelon](https://github.com/Ariamelon)). Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/releases/tag/1.4) section.
-
-This revision Works fine with 1.3 firmware (note PROG_PIN is unused and POWER_PIN is pulled down by default).
+This article is about the 1.4 revision (in collaboration with [Ariamelon](https://github.com/Ariamelon)). Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/releases/tag/1.4) section. This revision works fine with 1.3 firmware (note PROG_PIN is unused and POWER_PIN is pulled down by default).
 
 ## PCBs
 
