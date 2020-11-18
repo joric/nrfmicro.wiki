@@ -38,7 +38,7 @@ Newer revisions don't have those jumpers and supposed to be installed antenna si
 
 Pin legends match pins only on the side where you have those solder jumpers soldered.
 
-## Substitutes
+## Part substitutes
 
 Part | Code | Package | Description | Comment
 ---|:-:|---|---|---
