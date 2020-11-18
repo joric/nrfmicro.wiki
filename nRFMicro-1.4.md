@@ -1,12 +1,12 @@
 This article is about the 1.4 revision (in collaboration with [Ariamelon](https://github.com/Ariamelon)). Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/releases/tag/1.4) section.
 
-PCBs are also available here:
+## PCBs
 
 * https://pcbs.io/share/zk3qx ($3.77 for 4 pcs including shipping from Miami, US, 1.6 mm PCBs, black mask)
 * https://oshpark.com/shared_projects/MsFuBBFT ($4.70 for 3 pcs with shipping, they also make 0.8 mm PCBs)
 * https://www.pcbway.com/project/shareproject/nRFMicro_1_4.html (PCBWay, $5 + $5 shipping for 10 pcs)
 
-### Bill of materials
+## Bill of materials
 
 Note 0.8 mm PCB option (requires 0.8 mm USB-C) makes the board 0.25 mm thinner but more fragile.
 
@@ -28,24 +28,24 @@ U3   |C51118 |1|SOT-23-5|AP2112K-3.3|VCC Regulator|[$0.81 / 10](https://www.alie
 U4   |C32574 |1|SOT-23-5|TP4054|Li-Po Charger |[$0.78 / 10](https://www.aliexpress.com/item/32903061307.html)
 X1   |C93230|1|1610|32.768 kHz|Crystal (opt.)|[$3.37 / 10](https://www.aliexpress.com/item/33012635917.html)
 
-### Soldering
+## Soldering
 
 This board does not need a hot air station, and can be done entirely with a soldering iron. Inner module pads are through-hole, so you can solder from the other side. Read the [[Soldering]] article about assembly, testing and unshielding the module.
 
 ![](https://i.imgur.com/WNB0CAw.jpg)
 
-### PCB
+## PCB
 
 front|back
 ---|---
 ![](https://github.com/joric/nrfmicro/raw/1.4/hardware/plot/nrfmicro-Front.png) | ![](https://github.com/joric/nrfmicro/raw/1.4/hardware/plot/nrfmicro-Back.png)
 
-### Assembled board
+## Assembled board
 
 PCB below is 0.8 mm (needs [0.8 mm USB-C connector](https://www.aliexpress.com/item/32998900371.html)) so antenna sits flush with USB-C (1.6 mm PCB version is 0.25 mm taller).
 
 ![](https://i.imgur.com/Aq4ipJs.jpg)
 
-### Firmware changes
+## Firmware changes
 
 Works fine with unmodified 1.3 firmware (note PROG_PIN is unused and POWER_PIN is pulled down by default).
