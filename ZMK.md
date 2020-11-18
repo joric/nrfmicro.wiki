@@ -208,9 +208,4 @@ west build --force -b nrfmicro -- -DSHIELD=corne_left -DKEYMAP=default
 
 ## Power profiler
 
-This patch adds power profiler:
-
-* https://github.com/zmkfirmware/zmk/pull/312
-* https://deploy-preview-312--zmk.netlify.app/power-profiler/
-
-![](https://i.imgur.com/g53wjzw.png)
+See https://github.com/joric/nrfmicro/wiki/Batteries#zmk
