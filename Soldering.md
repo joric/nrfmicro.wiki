@@ -43,8 +43,8 @@ Pin legends match pins only on the side where you have those solder jumpers sold
 Part | Code | Description | Comment
 ---|:-:|---|---
 AO3407 | A79T | P-MOSFET | 30V, 3A
-TP4054 | LTH7 | Charger IC | 800 mA charging current
-MCP73831 | KD25 | Charger IC | 500 mA charging current
+TP4054 | LTH7 | Charger IC | up to 800 mA charging current
+MCP73831 | KD25 | Charger IC | up to 500 mA charging current
 AP2112K | G3P | LDO Regulator | 600 mA max, leaks 55 uA
 XC6220 | H633P | LDO Regulator | 1A max, leaks 8 uA
 XC6204 | 4A2D  | LDO Regulator | 150 or 300 mA, leaks 70 uA
