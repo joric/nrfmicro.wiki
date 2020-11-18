@@ -1,4 +1,4 @@
-This article is about the 1.4 revision (in collaboration with [Ariamelon](https://github.com/Ariamelon)). This revision is fully compatible with [[nRFMicro 1.3]] firmware. See schematic, gerbers and changelog in the [releases](https://github.com/joric/nrfmicro/releases/tag/1.4) section.
+This article is about the 1.4 revision (in collaboration with [Ariamelon](https://github.com/Ariamelon)). This revision is fully compatible with [[nRFMicro 1.3]] firmware. Schematic, gerbers and changelog are in the [releases](https://github.com/joric/nrfmicro/releases/tag/1.4) section.
 
 ## PCBs
 
