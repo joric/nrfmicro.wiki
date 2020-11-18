@@ -40,7 +40,7 @@ Pin legends match pins only on the side where you have those solder jumpers sold
 
 ## Part codes
 
-This table helps to check if you got cheaper substitute parts (e.g. LD3985 instead of AP2112K).
+This table helps to check if you got cheaper or fake substitute parts (e.g. LD3985 instead of AP2112K).
 
 Part | Code | Package | Description | Comment
 ---|:-:|---|---|---
