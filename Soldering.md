@@ -45,8 +45,8 @@ Part | Marked | Description | Comment
 AO3407 | A79T |  | 
 TP4054 | LTH7 | Charger IC |
 MCP73831 | KD25 | Charger IC | 
-AP2112K-3.3 | G3P | 3.3V LDO Regulator | leaks 55 uA
-XC6204 |  4A2D  | 3.3V LDO Regulator | leaks 70 uA
-XC6220 |  H633P | 3.3V LDO Regulator | leaks 8 uA
+AP2112K | G3P | LDO Regulator | leaks 55 uA
+XC6204 |  4A2D  | LDO Regulator | leaks 70 uA
+XC6220 |  H633P | LDO Regulator | leaks 8 uA
 
 
