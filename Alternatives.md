@@ -398,7 +398,14 @@ Front | Back
 
 ### Nuvoton-based
 
+* https://www.nuvoton.com/products/microcontrollers/arm-cortex-m4-mcus/m4521-usb-series/
+
 Nicell recently announced Nuvoton m4521-based board (@a_p_u_r_o from Japanese discord was the one who discovered those Nuvoton MCU's) that only has 5 SMD components and a single MCU and it's cheap to produce. It is NOT wireless.
+
+* ARM® Cortex®-M4 with DSP and FPU
+* Max frequency of 72 MHz
+* 128 KB of Flash Memory
+* 32 KB of SRAM
 
 _[2020-11-12](https://discord.com/channels/719497620560543766/763848253996793856/776196609369047071) Disclaimer: I have no clue if this works. It's called an m4521 from Nuvoton. Not a lot of software support, but I'm hoping to at least get Zephyr support for it.
 They're extremely cheap to produce. Let me see how much it's cost me to produce 5... One sec.
