@@ -1,4 +1,4 @@
-This article is about the 1.4 revision (in collaboration with [Ariamelon](https://github.com/Ariamelon)). Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/releases/tag/1.4) section. This revision works fine with 1.3 firmware (note PROG_PIN is unused and POWER_PIN is pulled down by default).
+This article is about the 1.4 revision (in collaboration with [Ariamelon](https://github.com/Ariamelon)). Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/releases/tag/1.4) section.
 
 ## PCBs
 
@@ -8,7 +8,7 @@ This article is about the 1.4 revision (in collaboration with [Ariamelon](https:
 
 ## Bill of materials
 
-Note 0.8 mm PCB option (requires 0.8 mm USB-C) makes the board 0.25 mm thinner but more fragile.
+This revision uses components from [[nRFMicro 1.3]] (plus optional Crystal) and works just fine with nRFMicro 1.3 firmware (note PROG_PIN is unused and POWER_PIN is pulled down by default).
 
 Name | LCSC PN | Qty | Package | Value | Description | Aliexpress
 ---|---|:-:|---|---|---|---
@@ -27,6 +27,8 @@ Q1,Q2|C351408|2|SOT-23-3  |AO3407| P-MOSFET   |[$0.95 / 50](https://www.aliexpre
 U3   |C51118 |1|SOT-23-5|AP2112K-3.3|VCC Regulator|[$0.81 / 10](https://www.aliexpress.com/item/32884059737.html)
 U4   |C32574 |1|SOT-23-5|TP4054|Li-Po Charger |[$0.78 / 10](https://www.aliexpress.com/item/32903061307.html)
 X1   |C93230|1|1610|32.768 kHz|Crystal (opt.)|[$3.37 / 10](https://www.aliexpress.com/item/33012635917.html)
+
+Note 0.8 mm PCB option (requires 0.8 mm USB-C) makes the board 0.25 mm thinner but more fragile.
 
 ## Soldering
 
