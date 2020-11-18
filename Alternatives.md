@@ -29,6 +29,7 @@
   * [ShiroMicro](#shiromicro)
   * [Proton-C](#proton-c)
   * [Goldfish](#goldfish)
+  * [Nuvoton-based](#nuvoton-based)
 - [References](#references)
 
 
@@ -395,15 +396,15 @@ Front | Back
 --|--
 ![](https://i.imgur.com/NThQN4L.png) | ![](https://i.imgur.com/WIE2VP1.png)
 
-### Nuvoton m4521-based board
+### Nuvoton-based
 
 * https://discord.com/channels/719497620560543766/763848253996793856/776196609369047071
 
 ```
-Nicell: Disclaimer: I have no clue if this works @KemoNine
-Nicell: It's called an m4521 from Nuvoton. Not a lot of software support, but I'm hoping to at least get Zephyr support for it.
-Nicell: They're extremely cheap to produce. Let me see how much it's cost me to produce 5... One sec.
-Nicell: $6 a piece including shipping/fees from 3 different vendors. Not bad.
+Disclaimer: I have no clue if this works @KemoNine
+It's called an m4521 from Nuvoton. Not a lot of software support, but I'm hoping to at least get Zephyr support for it.
+They're extremely cheap to produce. Let me see how much it's cost me to produce 5... One sec.
+$6 a piece including shipping/fees from 3 different vendors. Not bad.
 ```
 
 ![](https://i.imgur.com/733E2yO.jpg)
