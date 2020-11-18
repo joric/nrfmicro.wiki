@@ -182,8 +182,18 @@ _When powered up, the keyboard uses an average current between 1.2 mA and 1.6 mA
 
 _The high current peaks you see on the trace are when the radio of the nrf52 is broadcasting.  What has the most impact on current between the peaks is whether the processor in the nrf52 goes in low power mode until the next timer interrupt.  If the processor never goes in low power mode, the average current of 1.2-1.5 mA can go as high as 7.5mA!_
 
+### KMK
+
+Check out this patch to KMK adds power profiler:
+
+* https://github.com/zmkfirmware/zmk/pull/312
+* https://deploy-preview-312--zmk.netlify.app/power-profiler/
+
+![](https://i.imgur.com/g53wjzw.png)
+
 ### Summary
 
 I don't think QMK is really better than [[Bluemicro]] firmware in terms of battery life, 0.3 mA peak current looks unrealistic, I'd say it's rather somewhere in the 1.5 mA range.
 
 Both QMK and Bluemicro work for about 2 weeks on a 110 mAh 301230 battery which averages to about 110/(14*24) ~= 0.3 mA of constant current (2500 mAh battery could last for about a year).
+
