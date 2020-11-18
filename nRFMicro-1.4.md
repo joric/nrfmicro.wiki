@@ -1,5 +1,7 @@
 This article is about the 1.4 revision (in collaboration with [Ariamelon](https://github.com/Ariamelon)). Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/releases/tag/1.4) section.
 
+This version Works fine with unmodified 1.3 firmware (note PROG_PIN is unused and POWER_PIN is pulled down by default).
+
 ## PCBs
 
 * https://pcbs.io/share/zk3qx ($3.77 for 4 pcs including shipping from Miami, US, 1.6 mm PCBs, black mask)
@@ -46,6 +48,4 @@ PCB below is 0.8 mm (needs [0.8 mm USB-C connector](https://www.aliexpress.com/i
 
 ![](https://i.imgur.com/Aq4ipJs.jpg)
 
-## Firmware changes
 
-Works fine with unmodified 1.3 firmware (note PROG_PIN is unused and POWER_PIN is pulled down by default).
