@@ -42,11 +42,11 @@ Pin legends match pins only on the side where you have those solder jumpers sold
 
 Part | Code | Description | Comment
 ---|:-:|---|---
-AO3407 | A79T |  | 
+AO3407 | A79T | P-MOSFET | 
 TP4054 | LTH7 | Charger IC |
 MCP73831 | KD25 | Charger IC | 
 AP2112K | G3P | LDO Regulator | 600 mA, leaks 55 uA
 XC6220 | H633P | LDO Regulator | 1A, leaks 8 uA
-XC6204  | 4A2D  | LDO Regulator | 150/300 mA, leaks 70 uA
+XC6204 | 4A2D  | LDO Regulator | 150/300 mA, leaks 70 uA
 
 
