@@ -46,6 +46,7 @@ Part | Code | Package | Description | Comment
 ---|:-:|---|---|---
 1N5819 | S4 | SOD-323 | Schottky diode | 20V, 350 mA
 BAT60B | SL | SOD-323 | Schottky diode | 10V, 3A
+AO3406 | A69T | SOT-23-3 | N-MOSFET | 30V, 4.1A
 AO3407 | A79T | SOT-23-3 | P-MOSFET | 30V, 4.1A
 TP4054 | LTH7 | SOT-23-5 | Charger IC | up to 800 mA
 MCP73831 | KD25 | SOT-23-5 | Charger IC | up to 500 mA
