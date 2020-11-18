@@ -40,13 +40,13 @@ Pin legends match pins only on the side where you have those solder jumpers sold
 
 ## Part codes
 
-Part | Package | Code | Description | Comment
+Part | Code | Package | Description | Comment
 ---|---|:-:|---|---
-AO3407 | SOT-23-3 | A79T | P-MOSFET | 30V, 4.1A
-TP4054 | SOT-23-5 | LTH7 | Charger IC | up to 800 mA charging current
-MCP73831 | SOT-23-5 | KD25 | Charger IC | up to 500 mA charging current
-AP2112K-3.3 | SOT-23-5 | G3P | LDO Regulator | 600 mA max, leaks 55 uA
-XC6220 | SOT-23-5 | H633P | LDO Regulator | 1A max, leaks 8 uA
-XC6204 | SOT-23-5 | 4A2D  | LDO Regulator | 150 or 300 mA, leaks 70 uA
+AO3407 | A79T | SOT-23-3 | P-MOSFET | 30V, 4.1A
+TP4054 | LTH7 | SOT-23-5 | Charger IC | up to 800 mA charging current
+MCP73831 | KD25 | SOT-23-5 | Charger IC | up to 500 mA charging current
+AP2112K-3.3 | G3P | SOT-23-5 | LDO Regulator | 600 mA max, leaks 55 uA
+XC6220 | H633P | SOT-23-5 | LDO Regulator | 1A max, leaks 8 uA
+XC6204 | 4A2D  | SOT-23-5 | LDO Regulator | 150 or 300 mA, leaks 70 uA
 
 
