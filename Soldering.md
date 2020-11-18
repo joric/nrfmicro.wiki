@@ -40,7 +40,7 @@ Pin legends match pins only on the side where you have those solder jumpers sold
 
 ## Part codes
 
-Part | Marked | Description | Comment
+Part | Legend | Description | Comment
 ---|---|---|---
 AO3407 | A79T |  | 
 TP4054 | LTH7 | Charger IC |
