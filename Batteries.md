@@ -13,6 +13,7 @@
 - [Battery Life](#battery-life)
   * [QMK](#qmk)
   * [Bluemicro](#bluemicro)
+  * [KMK](#kmk)
   * [Summary](#summary)
 
 ## Chargeable batteries
