@@ -1,4 +1,4 @@
-This table helps to check part codes and spot a cheap substitute. Matching packages and descriptions are compatible.
+This table helps to check part codes and spot a substitute. Matching packages and descriptions define compatibility.
 
 Part | Code | Package | Description | Comment | Aliexpress | nRFMicro
 ---|:-:|---|---|---|---|---
