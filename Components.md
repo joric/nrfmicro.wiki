@@ -1,4 +1,4 @@
-This table helps to check part codes and make sure you didn't get a cheaper substitute (e.g. LD3985 instead of AP2112K).
+This table helps to check part codes and recognize a cheaper substitute (e.g. LD3985 instead of AP2112K).
 
 Part | Code | Package | Description | Comment
 ---|:-:|---|---|---
