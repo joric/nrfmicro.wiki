@@ -7,6 +7,7 @@
   * [[Older revisions|Archive]]
   * [[Alternatives]]
   * [[Soldering]]
+  * [[Components]]
   * [[Pinout]]
   * [[Batteries]]
   * [[RGB]]
