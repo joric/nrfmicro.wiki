@@ -1,4 +1,4 @@
-This table helps to check part codes and spot a cheaper substitute.
+This table helps to check part codes and spot a cheap substitute.
 
 Part | Code | Package | Description | Comment | Aliexpress
 ---|:-:|---|---|---|---
