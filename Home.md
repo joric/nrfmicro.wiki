@@ -37,7 +37,7 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 * It's NOT automated assembly compatible at all. It's just trying to be as thin as Pro Micro.
 * **I'm designing my keyboard specifically for your controller, where to get footprints?**
 * Please stop. Use Pro Micro footprints. Its only purpose is a drop-in Pro Micro replacement.
-* **What are the EXT_VCC and EXT_GND outputs? Are they the same pins as VCC and GND?**
+* **What are the EXT_VCC and EXT_GND? Are they the same pins as VCC and GND?**
 * Yes. Power output is sofware-controlled to save battery (RGB LEDs draw up to 1 mA each when off).
 * **What are you using to render pictures for GitHub?**
 * I am using [kicadScripts](https://github.com/gregdavill/kicadScripts) both for pictures and gerbers.
