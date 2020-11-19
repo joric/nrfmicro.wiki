@@ -25,7 +25,7 @@ D2   |C84266 |1|0603|Blue LED  | SMD LED            |[$0.87 / 100](https://www.a
 D3   |C84263 |1|0603|Red LED  | SMD LED            |[$0.87 / 100](https://www.aliexpress.com/item/32798686869.html)
 Q1,Q2|C351408|2|SOT-23-3  |AO3407| P-MOSFET   |[$0.95 / 50](https://www.aliexpress.com/item/32491247912.html)
 U3   |C51118 |1|SOT-23-5|AP2112K-3.3|VCC Regulator|[$0.81 / 10](https://www.aliexpress.com/item/32884059737.html)
-U4   |C32574 |1|SOT-23-5|TP4054|Li-Po Charger |[$0.78 / 10](https://www.aliexpress.com/item/32903061307.html)
+U4   |C32574 |1|SOT-23-5|LTC4054|Li-Po Charger |[$0.60 / 20](https://www.aliexpress.com/item/32714940184.html)
 X1   |C93230|1|1610|32.768 kHz|Crystal (opt.)|[$3.37 / 10](https://www.aliexpress.com/item/33012635917.html)
 
 As you can see this revision essentially uses [[nRFMicro 1.3]] components only (crystal is optional).
