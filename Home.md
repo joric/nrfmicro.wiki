@@ -35,7 +35,7 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 * No room. It reuses capacitors from the bluetooth module (there are two large 4.7uF ones).
 * **Why the board is single sided, is it for the automated assembly?**
 * It's NOT automated assembly compatible at all. It's just trying to be as thin as Pro Micro.
-* **Where are the footprints so I could design my keyboard specifically for your controller?**
+* **I'm designing my keyboard specifically for your controller, where I can download footprints?**
 * Please stop. Use Pro Micro footprints only. Its only purpose is a drop-in Pro Micro replacement.
 * **What are the EXT_VCC and EXT_GND outputs? Are they the same pins as VCC and GND?**
 * Yes. Power output is sofware-controlled to save battery (RGB LEDs draw up to 1 mA each when off).
