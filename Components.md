@@ -1,7 +1,7 @@
 This table helps to check part codes and recognize a cheaper substitute (e.g. LD3985 instead of AP2112K).
 
 Part | Code | Package | Description | Comment | Aliexpress
----|:-:|---|---|---
+---|:-:|---|---|---|---
 1N5819 | S4 | SOD-323 | Schottky diode | 20V, 350 mA | [$0.84 / 100](https://www.aliexpress.com/item/32849879904.html)
 BAT60B | SL | SOD-323 | Schottky diode | 10V, 3A | [$0.94 / 20](https://www.aliexpress.com/item/1005001498312983.html)
 AO3406 | A69T | SOT-23-3 | N-MOSFET | 30V, 4.1A | [$0.95 / 50](https://www.aliexpress.com/item/32491247912.html)
