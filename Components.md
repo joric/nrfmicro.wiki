@@ -14,4 +14,4 @@ AP2112K | G3P | SOT-23-5 | LDO Regulator | 3.3V 600 mA max, quiescent current 55
 LD3985 | 4A2D  | SOT-23-5 | LDO Regulator | 3.3V 150 mA max, quiescent current 70 uA
 XC6220 | H633P | SOT-23-5 | LDO Regulator | 3.3V 1A max, quiescent current 8 uA
 
-Note that getting parts with current more than 500 mA is pretty much pointless. nRFMicro uses for USB-C 2.0 connector, nRF52840 is USB 2.0 and we're not negotiating for 900 mA as in USB 3.1.
+Note that getting parts with current more than 500 mA is pretty much pointless. nRFMicro uses for USB-C 2.0 connector, nRF52840 is USB 2.0 and we're not negotiating for 900 mA as in USB 3.1. Sub-500 mA components, on the other hand, should be avoided.
