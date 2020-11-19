@@ -16,5 +16,5 @@ LD3985 | 4A2D  | SOT-23-5 | LDO Regulator | 3.3V 150 mA max, quiescent current 7
 XC6220 | H633P | SOT-23-5 | LDO Regulator | 3.3V 1A max, quiescent current 8 uA | [$4.00 / 30](https://www.aliexpress.com/item/4000271612572.html)
 
 * Vanxy store often ships LTC4054 as TP4054.
-* nRFMicro can't negotiate 900 mA (USB 3.1) so you don't really need parts rated more than 500 mA (USB 2.0).
+* nRFMicro can't negotiate 900 mA (USB 3.1) but you certainly can get more than 500 mA (USB 2.0) from the battery.
 * Sub-500 mA components are not too good either.
