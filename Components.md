@@ -13,3 +13,5 @@ MCP73811 | KSB7 | SOT-23-5 | Charger IC | 85/450 mA charging current (digital pr
 AP2112K | G3P | SOT-23-5 | LDO Regulator | 3.3V 600 mA max, quiescent current 55 uA
 LD3985 | 4A2D  | SOT-23-5 | LDO Regulator | 3.3V 150 mA max, quiescent current 70 uA
 XC6220 | H633P | SOT-23-5 | LDO Regulator | 3.3V 1A max, quiescent current 8 uA
+
+Note that current over 500 mA is pretty much pointless for USB-C 2.0 connector. nRF52840 is USB 2.0 and we're not negotiating for 900 mA as in USB 3.1.
