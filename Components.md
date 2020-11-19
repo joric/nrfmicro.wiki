@@ -1,4 +1,4 @@
-This table helps to check part codes and spot a cheap substitute (e.g. 150 mA LD3985 instead of AP2112K).
+This table helps to check part codes and spot a cheaper substitute.
 
 Part | Code | Package | Description | Comment | Aliexpress
 ---|:-:|---|---|---|---
