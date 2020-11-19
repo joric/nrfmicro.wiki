@@ -1,6 +1,6 @@
 This table helps to check part codes and spot a cheap substitute.
 
-Part | Code | Package | Description | Comment | Aliexpress | nRFMicro
+Part | Code | Package | Description | Comment | Aliexpress | rev.
 ---|:-:|---|---|---|---|---
 1N5819 | S4 | SOD-323 | Schottky diode | 20V, 350 mA | [$0.84 / 100](https://www.aliexpress.com/item/32849879904.html) | >=1.2
 BAT60B | SL | SOD-323 | Schottky diode | 10V, 3A | [$0.94 / 20](https://www.aliexpress.com/item/1005001498312983.html) | >=1.2
