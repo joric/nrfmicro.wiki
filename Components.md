@@ -1,3 +1,5 @@
+This article is about nRFMicro components and their substitutes.
+
 ## Parts codes
 
 This table helps to check part codes and make sure you didn't get a cheaper substitute (e.g. LD3985 instead of AP2112K).
