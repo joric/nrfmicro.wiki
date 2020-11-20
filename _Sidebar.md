@@ -1,4 +1,5 @@
 * [[Home]]
+  * [[Status]]
 * Hardware
   * [[nRFMicro 1.4]]
   * [[nRFMicro 1.3]]
@@ -14,7 +15,6 @@
   * [[Crystal]]
   * [[Socketing]]
   * [[PCBA]]
-  * [[Status]]
 * Software
   * [[Bootloader]]
   * [[QMK]]
