@@ -1,5 +1,5 @@
 ## Build log
-* 2020-11-20 - Updated [[nRFMicro 1.4]] OSHPark and gerbers because JLCPCB cuts oval drills (down 0.15mm) ([not my picture](https://i.imgur.com/QrqCVrc.png)).
+* 2020-11-20 - Updated [[nRFMicro 1.4]] OSHPark and gerbers because JLCPCB cuts through drills (down 0.15mm) ([not my picture](https://i.imgur.com/QrqCVrc.png)).
 * 2020-11-07 - Updated [[nRFMicro 1.4]] OSHPark and gerbers because OSHPark messes up oval drills ([not my picture](https://i.imgur.com/oxkVnTr.jpg)).
 * 2020-10-15 - Looks like [[nRFMicro 1.4]] is fully operational, pushed to master (I haven't tested them personally).
 * 2020-10-14 - First [[nRFMicro 1.4]] soldered and checked by [Ariamelon](https://github.com/Ariamelon), seems to work fine, now in testing stage.
