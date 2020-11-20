@@ -20,6 +20,3 @@ Part | Code | Package | Description | Comment | Aliexpress | nRFMicro
 
 * Vanxy store often ships LTC4054 as TP4054.
 * You only get 500 mA from USB 2.0 (nRFMicro can't negotiate 900 mA) but batteries can go over that (25C to 40C rate).
-
-## References
-* [SMD Codebook](http://r1zh.ru/smd/select.htm)
