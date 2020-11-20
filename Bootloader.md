@@ -65,8 +65,6 @@ To flash nrfmicro chips, you can use a bluepill with blackmagic installed.
 
 The bluepill has some issues with wrong resistors (I had to change R3 on the bluepill from 100k to 10k ohm). The blackpill with stm32f103 processor does not have this problem, and is recommended. (Black Magic is not supported on blackpill 1.2 (stm32f401) or blackpill 2.0 (stm32f411) at this time.
 
-There's an excellent article on flashing blackmagic firmware onto a bluepill by joric. Here are some the steps I went through to make it work on ubuntu.
-
 Connect the usb-to-uart converter to the bluemicro and set the bluemicro boot0 jumper to 1.
 
 Find the usb port that the converter is attached to
