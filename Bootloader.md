@@ -57,4 +57,7 @@ Some Blackmagic versions mess up targets, try "att 2" instead of "att 1".
 * Unlock: `arm-none-eabi-gdb --batch -ex "target extended-remote \\.\COM5" -ex "mon swdp_scan" -ex "att 1" -ex "mon erase_mass"`
 * Flash: `arm-none-eabi-gdb --batch -ex "target extended-remote \\.\COM5" -ex "mon swdp_scan" -ex "file bootloader.hex" -ex "att 1" -ex "mon erase" -ex load`
 
+## References
+
+* https://okke-formsma.github.io/blackmagic-on-a-bluepill.html
 
