@@ -16,4 +16,4 @@ LD3985 | 4A2D  | SOT-23-5 | LDO Regulator | 3.3V 150 mA, QC 70 uA | [$0.82 / 10]
 XC6220 | H633P | SOT-23-5 | LDO Regulator | 3.3V 1A max, QC 8 uA | [$4.00 / 30](https://www.aliexpress.com/item/4000271612572.html) | All versions
 
 * Vanxy store often ships LTC4054 as TP4054.
-* You only get 500 mA from USB 2.0 (nRFMicro can't negotiate 900 mA) but batteries can discharge more (25C to 40C rate).
+* You only get 500 mA from USB 2.0 (nRFMicro can't negotiate 900 mA) but batteries give way more (25C to 40C rate).
