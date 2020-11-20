@@ -3,7 +3,7 @@ This article is about the 1.4 revision (in collaboration with [Ariamelon](https:
 ## PCBs
 
 * https://pcbs.io/share/zk3qx ($3.77 for 4 pcs including shipping from Miami, US, 1.6 mm PCBs, black mask)
-* https://oshpark.com/shared_projects/MsFuBBFT ($4.70 for 3 pcs with shipping, they also make 0.8 mm PCBs)
+* https://oshpark.com/shared_projects/nhKgl5ud ($4.70 for 3 pcs with shipping, they also make 0.8 mm PCBs)
 * https://www.pcbway.com/project/shareproject/nRFMicro_1_4.html (PCBWay, $5 + $5 shipping for 10 pcs)
 
 ## Bill of materials
