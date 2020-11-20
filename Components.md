@@ -20,4 +20,4 @@ Part | Code | Package | Description | Comment | Aliexpress | nRFMicro
 [XC6220](https://www.torexsemi.com/file/xc6220/XC6220.pdf) | H633P | SOT-23-5 | LDO Regulator | 3.3V 1A max, QC 8 uA | [$4.00 / 30](https://www.aliexpress.com/item/4000271612572.html) | All versions
 
 * Aliexpress is mostly Vanxy store because of combined shipping (beware, he often ships LTC4054 as TP4054).
-* There's no sense in over 500 mA charger because it's limited to USB 2.0 (USB 3.1 needs PD IC for 900 mA).
+* There's no sense in over 500 mA charger because it's limited to USB 2.0 (900 mA needs hardware USB 3.1 support).
