@@ -1,4 +1,4 @@
-This table helps to check part codes and spot a substitute.
+This table helps to check part codes and spot a substitute part.
 
 Part | Code | Package | Description | Comment | Aliexpress | nRFMicro
 ---|:-:|---|---|---|---|---
