@@ -8,7 +8,7 @@ This article is about the 1.4 revision (in collaboration with [Ariamelon](https:
 
 ## Bill of materials
 
-This revision uses [[nRFMicro 1.3]] components only plus a single red LED (crystal is purely optional).
+This revision uses [[nRFMicro 1.3]] components only plus a single red LED (crystal is very optional).
 
 Name | LCSC PN | Qty | Package | Value | Description | Aliexpress
 ---|---|:-:|---|---|---|---
