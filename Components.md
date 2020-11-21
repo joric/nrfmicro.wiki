@@ -1,4 +1,4 @@
-This article is about availability of components and design ideas.
+This article is about availability of components and future design ideas.
 
 ## Part codes
 
