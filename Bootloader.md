@@ -78,3 +78,9 @@ The bluepill has some issues with wrong resistors (I had to change R3 on the blu
   `stm32flash -w blackmagic.bin /dev/ttyUSB0 -S 0x08002000`
 * Set the jumper back to 0, disconnect the uart adapter, connect the bluepill to usb.
 *Check if the blackmagic probe is recognized with lsusb.
+
+## References
+* https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases
+* https://mvdlande.wordpress.com/2015/10/05/cmsis-dap-on-a-cheap-st-link-v2-mini-adapter
+* https://okke-formsma.github.io/blackmagic-on-a-bluepill.html
+* https://devzone.nordicsemi.com/nordic/nordic-blog/b/blog/posts/flashing-and-debugging-nrf5152-with-a-cheap-blackm
