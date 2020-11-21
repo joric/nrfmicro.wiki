@@ -1,4 +1,4 @@
-Welcome to the nRFMicro hardware wiki! 
+Welcome to the nRFMicro wiki! 
 
 * See articles in the sidebar about hardware and software. Read about releases in the [Releases](https://github.com/joric/nrfmicro/releases) section.
 * See [[Status]] article for the recent updates. Read [[Alternatives]] article about alternatives and preassembled boards.
