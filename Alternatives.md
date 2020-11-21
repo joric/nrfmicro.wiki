@@ -314,7 +314,7 @@ nRF52822-based, no shielding. Too large for the Pro Micro footprint (Size: 24.3 
 
 ### Comparison table
 
-A brief comparison of nRF52840 modules from Alibaba sorted by the width of their smallest module with antenna and certs (smw), ssmw is the same but with side pins.
+A brief comparison of nRF52840 modules from Alibaba sorted by the width of their smallest module with antenna and certs (smw), ssmw is the same but with side pins (taken from [here](https://discord.com/channels/719497620560543766/763848253996793856/778238401324908574)).
 
 company	| volume_usd | volume_count | ratings | rating | response_rate | smw | ssmw
 ---|---|---|---|---|---|---|---
