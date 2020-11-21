@@ -220,6 +220,16 @@ X2|[C99009](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Seiko-Epson-F
 
 * Winsource quoted nRF52840-QIAA-R $2.65 for 19+ pcs, but I haven't checked the reliability of this source: https://www.win-source.net/search?q=nrf52840
 
+
+## Design ideas
+
+The design was mostly about easy soldering and cheap components. Moving towards PCBA could change a few things.
+
+A few ideas (in no particular order, no ETA):
+
+* Use a combined (anode anode cathode) schottky diode such as BAT54C to do usb/battery switching rather than the schottky/mosfet/pull resistor combination favored by adafruit/nicenano.
+* Use a smarter charger such as MAX17055 (low 7μA operating current fuel gauge that provides precision measurements of current, voltage, and temperature). It costs $2 on lcsc.
+
 ## References
 
 * https://jlcpcb.com/smt-assembly
