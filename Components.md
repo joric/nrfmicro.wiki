@@ -1,3 +1,7 @@
+This article is about availability of components and design ideas.
+
+## Part codes
+
 This table helps to check part codes and spot a substitute part. Make sure that both package and description match.
 
 Part | Code | Package | Description | Comment | Aliexpress | nRFMicro
@@ -21,3 +25,12 @@ Part | Code | Package | Description | Comment | Aliexpress | nRFMicro
 
 * Aliexpress is mostly Vanxy store because of combined shipping (beware, he often ships LTC4054 as TP4054).
 * There's usually no sense in over 500 mA charger, you can get 1A via USB 2.0 (checked) but that may damage the port.
+
+## Design ideas
+
+The design was mostly about easy soldering and cheap components. Moving towards PCBA could change a few things.
+
+A few ideas (in no particular order, no ETA):
+
+* Use a combined (anode anode cathode) schottky diode such as BAT54C to do usb/battery switching rather than the schottky/mosfet/pull resistor combination favored by adafruit/nicenano.
+* Use a smarter charger such as MAX17055 (low 7μA operating current fuel gauge that provides precision measurements of current, voltage, and temperature). It costs $2 on lcsc.
