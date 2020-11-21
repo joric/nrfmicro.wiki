@@ -20,6 +20,7 @@
   * [MS88SF2](#ms88sf2)
   * [PTR9618](#ptr9618)
   * [PTR9813](#ptr9813)
+  * [Comparison table](#comparison-table)
 - [Misc](#misc)
   * [STM32WB55](#stm32wb55)
   * [SparkFun Artemis Module](#sparkfun-artemis-module)
@@ -309,6 +310,25 @@ nRF52822-based, no shielding. Too large for the Pro Micro footprint (Size: 24.3 
 * https://www.aliexpress.com/item/4000712170592.html ($11.23 for 2 pcs)
 
 ![](https://i.imgur.com/NSQgCma.jpg)
+
+
+### Comparison table
+
+A brief comparison of nRF52840 modules from Alibaba sorted by the width of their smallest module with antenna and certs (smw), ssmw is the same but with side pins.
+
+company	| volume_usd | volume_count | ratings | rating | response_rate | smw | ssmw
+---|---|---|---|---|---|---|---
+Holyiot|5000	|34	|7	|5	|95.2	|13.5	|13.5
+Skylab	|270000	|74	|0	|0	|90	|13.7	|13.7
+Minew	|110000	|172	|48	|4.8	|93.9	|17	|17
+Thingo	|50000	|89	|21	|5	|86.9	|12	|12
+Feasycom|120000	|74	|0	|0	|90	|10	|10
+Ebyte	|410000	|247	|40	|4.8	|94.4	|13	|13
+RF-star	|4000	|35	|4	|5	|100	|15	|15
+Dingcheng|50000	|96	|39	|4.9	|96.5	|13	|13
+Raytac	|-	|-	|-	|-	|-	|10.5	|-
+ShenzhenWireless-Tag|3000|9|2|5|96.2	        |18.4   |18.4
+
 
 ## Misc
 
