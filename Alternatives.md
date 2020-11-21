@@ -432,6 +432,9 @@ $6 a piece including shipping/fees from 3 different vendors. Not bad._
 
 ![](https://i.imgur.com/733E2yO.jpg)
 
+
+You could also try STM32F030F4P6 and related MCUs, they cost about $0.4 a pcs.
+
 ## References
 
 * https://www.nordicsemi.com/Software-and-tools/3rd-Party/3rd-party-modules
