@@ -433,7 +433,7 @@ $6 a piece including shipping/fees from 3 different vendors. Not bad._
 ![](https://i.imgur.com/733E2yO.jpg)
 
 
-You could also try STM32F030F4P6 and related MCUs, they cost about $0.4 a pcs.
+You could also try [STM32F030F4P6](https://www.aliexpress.com/item/1005001394707028.html), [CKS32F030F4P6](https://www.aliexpress.com/item/4001111127571.html) and related MCUs, they cost about $0.4 a pcs.
 
 ## References
 
