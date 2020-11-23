@@ -162,5 +162,7 @@ AD23|VDD|Power||Power supply|
 
 ## References
 
+* https://infocenter.nordicsemi.com/pdf/nRF52840_PS_v1.1.pdf (nRF52840 Product Specification)
 * http://www.ebyte.com/en/downpdf.aspx?id=445 (E73-2G4M08S1C schematic and notes)
+
 
