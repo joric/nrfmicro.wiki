@@ -73,7 +73,7 @@ Low drive (low frequency) pins are:
 
 ### nRF52840 pin assignments
 
-Pin|Name|Function|Description|Recommended usage|Alt. Name|Function|Description
+Pin|Name|Function|Description|Recommended usage|Alt. Name|Alt. Function|Alt. Description
 --|--|--|--|--|--|--|--
 A8|P0.31|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|AIN7|Analog input|Analog input||
 A10|P0.29|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|AIN5|Analog input|Analog input||
