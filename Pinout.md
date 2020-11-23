@@ -49,7 +49,7 @@ The underside unused pin P0.12 (apparently) cannot be used for I2C which has pul
 
 So there are 10 free pins (including top side). Revision 1.4 may use XL1 and XL2 with the [[Crystal]] (you can desolder it).
 
-![](https://i.imgur.com/3Yoh5ml.jpg)
+![](https://i.imgur.com/yMsEpR5.jpg)
 
 ### Low-drive pins
 
