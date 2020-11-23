@@ -59,15 +59,15 @@ They are actually "standard drive, low frequency pins". They can be found here (
 
 * https://infocenter.nordicsemi.com/pdf/nRF52840_PS_v1.1.pdf
 
-You're not supposed to use them for I2C protocol and RGB control.
-
-Low drive pins are:
-
-* P0.31, P0.29, P0.02, P1.15, P1.13, P1.10, P0.30, P0.28, P0.03, P1.14, P1.12, P1.11, P0.10, P0.09, P1.07, P1.06, P1.05, P1.04, P1.03, P1.02, P1.01
+You're not supposed to use low drive pins for I2C protocol and RGB control.
 
 Normal (high frequency) pins are:
 
 * P0.00, P0.01, P0.26, P0.27, P0.04, P0.05, P0.06, P0.07, P0.08, P1.08, P1.09, P0.11, P0.12, P0.14, P0.16, P0.18, P0.19, P0.21, P0.23, P0.25, P0.13, P0.15, P0.17, P0.20, P0.22, P0.24, P1.00
+
+Low drive (low frequency) pins are:
+
+* P0.31, P0.29, P0.02, P1.15, P1.13, P1.10, P0.30, P0.28, P0.03, P1.14, P1.12, P1.11, P0.10, P0.09, P1.07, P1.06, P1.05, P1.04, P1.03, P1.02, P1.01
 
 ### E73-2G4M08S1C Pinout
 
