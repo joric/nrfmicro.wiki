@@ -45,7 +45,7 @@ These pins are available on the top side of the module:
 * P0.01 (XL2)
 * P0.05 (free since 1.4)
 
-So there are 10 free pins (including top side). Revision 1.4 may use XL1 and XL2 with the [[Crystal]] (you can desolder it).
+So there are 10 free pins (including top side). Revision 1.4 may use P0.00 and P0.01 with the [[Crystal]] (you can desolder it).
 
 ![](https://i.imgur.com/yMsEpR5.jpg)
 
