@@ -57,7 +57,7 @@ The underside unused pin P0.12 (apparently) cannot be used for I2C which has pul
 
 ### Low-drive pins
 
-They are actually "standard drive, low frequency pins". They can be found here (page 576):
+They are actually "standard drive, low frequency pins". They can be found in the nRF52840 Product Specification (page 576):
 
 * https://infocenter.nordicsemi.com/pdf/nRF52840_PS_v1.1.pdf
 
