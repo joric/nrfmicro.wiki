@@ -25,7 +25,7 @@ Part | Code | Package | Description | Comment | Aliexpress | nRFMicro
 
 Things you can salvage from the old computer motherboards:
 
-* Resistors (very few good ones, mostly 22 Ohm resistor arrays)
+* Resistors (very few useful ones, mostly 22 Ohm resistor arrays)
 * 15 uF ceramic capacitors under the CPU, mostly 0.1 uF elsewhere
 * 2n7002 N-MOSFETS marked 7E or 702, a few or no P-MOSFETS marked TR7
 * Shottky diodes marked SL or S4 (rarely, mostly Schottky diode pairs in SOT-23 - KJE or 65s)
