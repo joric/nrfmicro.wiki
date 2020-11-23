@@ -29,7 +29,7 @@ Things you can salvage from the old computer motherboards:
 * 15 uF ceramic capacitors under the CPU, mostly 0.1 uF elsewhere
 * 2n7002 N-MOSFETS marked 7E or 702, lots of NPN/PNP transistors, a few or no P-MOSFETS marked TR7
 * Shottky diodes marked SL or S4 (rarely, mostly Schottky diode pairs in SOT-23 - KJE or 65s)
-* 32.768 kHz crystal in a cylindrical or SMD package
+* 32.768 kHz crystal in a cylindrical package, 25 MHz system crystal in SMD package
 
 ## References
 
