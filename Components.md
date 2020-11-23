@@ -33,4 +33,4 @@ Things you can salvage from the old computer motherboards:
 
 ## References
 
-* http://www.smdmark.com (probably the best SMD codes lookup site, in Chinese)
+* http://www.smdmark.com (probably the best SMD codes lookup site, in Chinese, understands ABxx notation)
