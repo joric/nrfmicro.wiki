@@ -25,7 +25,7 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 * **What's the battery life?**
 * 2 weeks on a 100 mAh battery, a year on a 2500 mAh battery. Charger is built in.
 * **Is there a lag while typing?**
-* For devices with HID services BLE latency is 11.25 ms, so no, there's virtually no lag.
+* BLE latency is officially 1.3 ms, so no, there's virtually no lag.
 * **Can it switch between bluetooth devices?**
 * QMK firmware supports ADV_ID0 ... ADV_ID4 keycodes to switch between 5 host devices.
 
