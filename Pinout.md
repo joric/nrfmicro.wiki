@@ -38,9 +38,12 @@ These pins are available on the back side via through hole pads:
 * P0.12
 * P0.26 (free since 1.2)
 * P0.07 (free since 1.3)
-* P0.00 (XL1, top side)
-* P0.01 (XL2, top side)
-* P0.05 (free since 1.4, top side)
+
+These pins are on the top side of the module:
+
+* P0.00 (XL1)
+* P0.01 (XL2)
+* P0.05 (free since 1.4)
 
 So there are 10 free pins (including top side). Revision 1.4 may use P0.00 and P0.01 with the [[Crystal]] (you can desolder it).
 
