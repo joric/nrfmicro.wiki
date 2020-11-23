@@ -47,6 +47,8 @@ These pins are available on the top side of the module:
 
 So there are 10 free pins (including top side). Revision 1.4 may use XL1 and XL2 with the [[Crystal]] (you can desolder it).
 
+![](https://i.imgur.com/3Yoh5ml.jpg)
+
 ### Pin 0.12
 
 The underside unused pin P0.12 (apparently) cannot be used for I2C which has pull-down resistors. This pin is used by (PCA10056) bootloader. Doing so results in continuous looping of dfu bootloader mode. You might need to choose the appropriate bootloader that doesn't use this pin as a DFU button (or maybe just don't use pull-down resistors):
@@ -157,10 +159,6 @@ AD23|VDD|Power||Power supply|
 ## E73-2G4M08S1C Schematic
 
 ![](https://i.imgur.com/RRqmXEO.jpg)
-
-## Pictures
-
-![](https://i.imgur.com/3Yoh5ml.jpg)
 
 ## References
 
