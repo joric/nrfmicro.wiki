@@ -17,44 +17,6 @@ P0.09  |E6    |PIN10 |PIN15 |B3    |P0.03
 P0.10 |B4    |PIN11 |PIN14 |B2    |P0.28
 P1.06  |B5    |PIN12 |PIN13 |B6    |P1.11
 
-### nRFMicro service pins
-
-* P0.18 - RESET
-* P1.10 - BLUE_LED
-* P1.09 - POWER_PIN (external power output control, since 1.0)
-* P0.26 - SWITCH_PIN (battery on/off state, from 0.03 to 1.1)
-* P0.04 - BATTERY_PIN (analog battery voltage, since 1.1)
-* P0.07 - STAT_PIN (digital charger control, 1.2 only)
-* P0.05 - PROG_PIN (charging current control, 1.2-1.3 only)
-
-### nRFMicro unassigned (free) pins
-
-These pins are available on the back side via through hole pads:
-
-* P1.04
-* P1.02
-* P1.00
-* P0.22
-* P0.12
-* P0.26 (free since 1.2)
-* P0.07 (free since 1.3)
-
-These pins are available on the top side of the module:
-
-* P0.00 (XL1)
-* P0.01 (XL2)
-* P0.05 (free since 1.4)
-
-So there are 10 free pins (including top side). Revision 1.4 may use XL1 and XL2 with the [[Crystal]] (you can desolder it).
-
-![](https://i.imgur.com/3Yoh5ml.jpg)
-
-### Pin 0.12
-
-The underside unused pin P0.12 (apparently) cannot be used for I2C which has pull-down resistors. This pin is used by (PCA10056) bootloader. Doing so results in continuous looping of dfu bootloader mode. You might need to choose the appropriate bootloader that doesn't use this pin as a DFU button (or maybe just don't use pull-down resistors):
-
-* https://github.com/adafruit/Adafruit_nRF52_Bootloader#how-to-use
-
 ### Low-drive pins
 
 You're not supposed to use low drive pins for I2C protocol and RGB data.
@@ -150,6 +112,43 @@ AD18|P0.22 (AD20)|Digital I/O|General purpose I/O|QSPI|AD20|P0.24|Digital I/O|Ge
 AD22|P1.00|Digital I/O|General purpose I/O|QSPI|
 AD23|VDD|Power||Power supply|
 
+### nRFMicro service pins
+
+* P0.18 - RESET
+* P1.10 - BLUE_LED
+* P1.09 - POWER_PIN (external power output control, since 1.0)
+* P0.26 - SWITCH_PIN (battery on/off state, from 0.03 to 1.1)
+* P0.04 - BATTERY_PIN (analog battery voltage, since 1.1)
+* P0.07 - STAT_PIN (digital charger control, 1.2 only)
+* P0.05 - PROG_PIN (charging current control, 1.2-1.3 only)
+
+### nRFMicro unassigned (free) pins
+
+These pins are available on the back side via through hole pads:
+
+* P1.04
+* P1.02
+* P1.00
+* P0.22
+* P0.12
+* P0.26 (free since 1.2)
+* P0.07 (free since 1.3)
+
+These pins are available on the top side of the module:
+
+* P0.00 (XL1)
+* P0.01 (XL2)
+* P0.05 (free since 1.4)
+
+So there are 10 free pins (including top side). Revision 1.4 may use XL1 and XL2 with the [[Crystal]] (you can desolder it).
+
+![](https://i.imgur.com/3Yoh5ml.jpg)
+
+### Pin 0.12
+
+The underside unused pin P0.12 (apparently) cannot be used for I2C which has pull-down resistors. This pin is used by (PCA10056) bootloader. Doing so results in continuous looping of dfu bootloader mode. You might need to choose the appropriate bootloader that doesn't use this pin as a DFU button (or maybe just don't use pull-down resistors):
+
+* https://github.com/adafruit/Adafruit_nRF52_Bootloader#how-to-use
 
 
 ### E73-2G4M08S1C Pinout
