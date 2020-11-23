@@ -30,3 +30,7 @@ Things you can salvage from the old computer motherboards:
 * 2n7002 N-MOSFETS marked 7E or 702 (lots of them, lots of NPN/PNP transistors, sadly no P-MOSFETS)
 * SOD-123 shottky diodes (S4), combined schottky diodes in SOT-23 (KJE or 65s)
 * 32.768 kHz crystal in a cylindrical or SMD package
+
+## References
+
+* http://www.smdmark.com (probably best SMD lookup site, in Chinese)
