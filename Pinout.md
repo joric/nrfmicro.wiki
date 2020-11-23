@@ -53,8 +53,6 @@ The underside unused pin P0.12 (apparently) cannot be used for I2C which has pul
 
 * https://github.com/adafruit/Adafruit_nRF52_Bootloader#how-to-use
 
-![](https://i.imgur.com/3Yoh5ml.jpg)
-
 ### Low-drive pins
 
 They are actually "standard drive, low frequency pins". They can be found here (page 576):
@@ -72,7 +70,6 @@ High drive pins are:
 
 P0.00, P0.01, P0.26, P0.27, P0.04, P0.05, P0.07, P1.08, P1.09, P0.11, P0.12, P0.14, P0.16, P0.18, P0.19, P0.21, P0.23, P0.25, P0.13, P0.15, P0.17, P0.20, P0.22, P0.24, P1.00
 
-
 ### E73-2G4M08S1C Pinout
 
 ![E73-2G4M08S1C Pinout](https://i.imgur.com/E21XkfW.jpg)
@@ -84,6 +81,11 @@ P0.00, P0.01, P0.26, P0.27, P0.04, P0.05, P0.07, P1.08, P1.09, P0.11, P0.12, P0.
 ## E73-2G4M08S1C Schematic
 
 ![](https://i.imgur.com/RRqmXEO.jpg)
+
+## Pictures
+
+![](https://i.imgur.com/3Yoh5ml.jpg)
+
 
 ## References
 
