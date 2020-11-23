@@ -25,7 +25,8 @@ Part | Code | Package | Description | Comment | Aliexpress | nRFMicro
 
 Things you can salvage from the old computer motherboards:
 
-* 10-15 uF ceramic capacitors (under the CPU)
-* N-MOSFETS (lots of them), usually 2n7002, sadly mostly there's no P-MOSFETS
+* Resistors (very few good ones, mostly 22 Ohm resistor arrays)
+* 15 uF ceramic capacitors under the CPU, mostly 0.1 uF elsewhere
+* N-MOSFETS, usually 2n7002 (lots of them), NPN/PNP transistors (even more), sadly no or few P-MOSFETS
 * 32.768 kHz crystal in cylindrical or SMD package
 
