@@ -59,7 +59,7 @@ They are actually "standard drive, low frequency pins". They can be found here (
 
 * https://infocenter.nordicsemi.com/pdf/nRF52840_PS_v1.1.pdf
 
-You're not supposed to use them for I2C protocol and RGB drive control.
+You're not supposed to use them for I2C protocol and RGB control.
 
 Low drive pins are:
 
