@@ -122,10 +122,6 @@ AD18|P0.22 (AD20)|Digital I/O|General purpose I/O|QSPI|AD20|P0.24|Digital I/O|Ge
 AD22|P1.00|Digital I/O|General purpose I/O|QSPI|
 AD23|VDD|Power||Power supply|
 
-### Pin 0.12
-
-The underside unused pin P0.12 (apparently) cannot be used for I2C which has pull-down resistors. This pin is used by (PCA10056) bootloader. Doing so results in continuous looping of dfu bootloader mode. You might need to choose the appropriate bootloader that doesn't use this pin as a DFU button (or maybe just don't use pull-down resistors):
-
 * https://github.com/adafruit/Adafruit_nRF52_Bootloader#how-to-use
 
 ### nRFMicro unassigned (free) pins
@@ -150,7 +146,9 @@ So there are 10 free pins (including top side). Revision 1.4 may use XL1 and XL2
 
 ![](https://i.imgur.com/3Yoh5ml.jpg)
 
+#### Pin 0.12
 
+The underside unused pin P0.12 (apparently) cannot be used for I2C which has pull-down resistors. This pin is used by (PCA10056) bootloader. Doing so results in continuous looping of dfu bootloader mode. You might need to choose the appropriate bootloader that doesn't use this pin as a DFU button (or maybe just don't use pull-down resistors):
 
 ### E73-2G4M08S1C Pinout
 
