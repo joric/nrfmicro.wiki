@@ -17,7 +17,7 @@ Bluepill needs a one-time upgrade to the Blackmagic probe via UART adapter, but 
 
 ![](https://i.imgur.com/ds9N8w1.jpg)
 
-#### Bluepill upgrade
+#### Bluepill upgrade on Windows
 
 * Hook up an UART adapter to Bluepill (A9 - RX pin, A10 - TX pin).
 * Set Bluepill jumpers to the bootloader mode (BOOT0 jumper=1, BOOT1 jumper=0).
