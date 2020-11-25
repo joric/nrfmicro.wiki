@@ -31,6 +31,16 @@ What you can salvage from the old computer motherboards:
 * Shottky diodes marked SL or S4 (mostly Schottky diode pairs in SOT-23 - KJE or 65s).
 * 32.768 kHz crystal in a cylindrical package, 25 MHz chip crystal in SMD package.
 
+
+## Design ideas
+
+The design was mostly about easy soldering and cheap components. Moving towards PCBA could change a few things.
+
+A few ideas (in no particular order, no ETA):
+
+* Use a combined (anode anode cathode) schottky diode such as BAT54C to do usb/battery switching rather than the schottky/mosfet/pull resistor combination favored by adafruit/nicenano.
+* Use a smarter charger such as MAX17055 (low 7μA operating current fuel gauge that provides precision measurements of current, voltage, and temperature). It costs $2 on lcsc.
+
 ## References
 
 * http://www.smdmark.com (probably the best SMD codes lookup site, in Chinese, understands ABx notation)
