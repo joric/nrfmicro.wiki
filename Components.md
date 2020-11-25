@@ -23,7 +23,7 @@ Part | Code | Package | Description | Comment | Aliexpress | nRFMicro
 * There's usually no sense in over 500 mA charger, you can get 1A via USB 2.0 (checked) but that may damage the port.
 * Low current LDO Regulator will burn if you use RGB backlighting (27 LEDs consume about 1A at full brightness).
 
-Things you can salvage from the old computer motherboards:
+What you can salvage from the old computer motherboards:
 
 * Resistors (very few useful ones, mostly 22 Ohm and/or resistor arrays).
 * A few 10 uF or 15 uF ceramic capacitors under the CPU, mostly 0.1 uF elsewhere.
