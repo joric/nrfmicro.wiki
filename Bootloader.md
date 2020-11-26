@@ -35,7 +35,7 @@ Bluepill needs a one-time upgrade to the Blackmagic probe via UART adapter, but 
 
 ## Unlocking nRF52 and flashing bootloader
 
-Power up nRFMicro from USB-C, plug in your selected programmer into the same computer (you need common ground), press and hold SWD and SWC pins (A5 is SWC, B14 is SWD on Bluepill) against the pads on the back, then run commands (it only takes a second to flash).
+Power up nRFMicro from USB-C, plug in your selected programmer into the same computer (you need common ground), press and hold SWD and SWC pins (A5 is SWC, B14 is SWD on Bluepill) against the pads on the back, then run commands. It only takes a couple of seconds.
 
 First line is unlock, second line is flash (ST-LINK/V2 needs [CMSIS-DAP firmware upgrade](https://mvdlande.wordpress.com/2015/10/05/cmsis-dap-on-a-cheap-st-link-v2-mini-adapter) to unlock):
 
