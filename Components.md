@@ -15,9 +15,9 @@ Code | Name | Package | Description | Comment | Aliexpress | nRFMicro
  KD25 | [MCP73831](https://ww1.microchip.com/downloads/en/DeviceDoc/MCP73831-Family-Data-Sheet-DS20001984H.pdf) |SOT-23-5 | Charger IC | up to 500 mA| [$1.02 / 10](https://www.aliexpress.com/item//32714249253.html) | All versions
  KSB7 | [MCP73811](http://ww1.microchip.com/downloads/en/devicedoc/22036b.pdf) |SOT-23-5 | Charger IC | 85/450 mA (digital) | [$10.34 / 20](https://www.aliexpress.com/item/32977687533.html) | 1.2
  G3P | [AP2112K-3.3](https://www.diodes.com/assets/Datasheets/AP2112.pdf) |SOT-23-5 | LDO Regulator | 3.3V 600 mA, QC 55 uA | [$0.92 / 10](https://www.aliexpress.com/item/32884059737.html) | All versions
-[LD3985](https://www.st.com/resource/en/datasheet/ld3985.pdf) |SOT-23-5 | LDO Regulator | 3.3V 150 mA, QC 70 uA | [$0.82 / 10](https://www.aliexpress.com/item/4000046333275.html) | All versions
-[XC6206](https://ru.mouser.com/ProductDetail/Torex-Semiconductor/XC6206P332MR-G?qs=AsjdqWjXhJ%2FXxNpRY3zZ8g%3D%3D) | 662K | SOT-23-5 | LDO Regulator | 3.3V 200 mA, QC 1 uA |[$1.05 / 100](https://www.aliexpress.com/item/32495070813.html) | All versions
-[XC6220](https://www.torexsemi.com/file/xc6220/XC6220.pdf) | H633P | SOT-23-5 | LDO Regulator | 3.3V 1A max, QC 8 uA | [$4.00 / 30](https://www.aliexpress.com/item/4000271612572.html) | All versions
+ 4A2D  | [LD3985](https://www.st.com/resource/en/datasheet/ld3985.pdf) |SOT-23-5 | LDO Regulator | 3.3V 150 mA, QC 70 uA | [$0.82 / 10](https://www.aliexpress.com/item/4000046333275.html) | All versions
+ 662K | [XC6206](https://ru.mouser.com/ProductDetail/Torex-Semiconductor/XC6206P332MR-G?qs=AsjdqWjXhJ%2FXxNpRY3zZ8g%3D%3D) |SOT-23-5 | LDO Regulator | 3.3V 200 mA, QC 1 uA |[$1.05 / 100](https://www.aliexpress.com/item/32495070813.html) | All versions
+ H633P | [XC6220](https://www.torexsemi.com/file/xc6220/XC6220.pdf) |SOT-23-5 | LDO Regulator | 3.3V 1A max, QC 8 uA | [$4.00 / 30](https://www.aliexpress.com/item/4000271612572.html) | All versions
 
 * Aliexpress is mostly Vanxy store because of combined shipping (beware, he often ships LTC4054 as TP4054).
 * There's usually no sense in over 500 mA charger, you can get 1A via USB 2.0 (checked) but that may damage the port.
