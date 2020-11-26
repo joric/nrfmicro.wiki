@@ -80,4 +80,3 @@ nice!nano | 18x33x3.20 | limited by midmount USB-C for 1.6 mm PCBs
 * [Adafruit Feather nRF52840 Express pinout (read carefully)](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/pinouts)
 * https://redd.it/bby5y4 (Reddit post about nRFMicro)
 * https://github.com/joric/qmk_firmware/wiki (keyboard firmware that uses nRFMicro)
-* [ShiroMicro - ProMicro clone with Mid-Mount USB Type-C connector](https://github.com/elfmimi/MMCProMicro)
