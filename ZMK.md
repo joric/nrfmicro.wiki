@@ -5,7 +5,7 @@ Modern, open source [Zephyr](https://www.zephyrproject.org)-based wireless keybo
 
 ## Repositories
 
-* https://github.com/zmkfirmware/zmk (official ZMK repository, nRFMicro and Jorne are officially supported)
+* https://github.com/zmkfirmware/zmk (official ZMK repository, nRFMicro and Jorne are officially supported now)
 
 ## Instructions
 
