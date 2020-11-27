@@ -55,7 +55,7 @@ First line is unlock, second line is flash (ST-LINK/V2 needs [CMSIS-DAP firmware
 * Flash: `arm-none-eabi-gdb --batch -ex "target extended-remote \\.\COM5" -ex "mon swdp_scan" -ex "file bootloader.hex" -ex "att 1" -ex "mon erase" -ex load`
 
 Target 2 is protected and "mon erase_mass" is the only available command on target 1. After erasing with "mon erase_mass" on target 1, the next scan should recognize target 1 as Nordic nRF52. COM5 in this example is the first virtual port in the device manager (the second port is UART for debugging).
-Some Blackmagic versions mess up targets, try "att 2" instead of "att 1".
+Some Blackmagic versions mix targets up, try "att 2" instead of "att 1".
 
 ## Linux guide
 
