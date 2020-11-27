@@ -5,15 +5,15 @@ Modern, open source [Zephyr](https://www.zephyrproject.org)-based wireless keybo
 
 ## Repositories
 
-* https://github.com/zmkfirmware/zmk (official ZMK repository, nRFMicro and Jorne are officially supported now)
+* https://github.com/zmkfirmware/zmk (official ZMK repository)
 
-## Instructions
+## Building
 
-* https://zmkfirmware.dev/docs (official documentation)
-* https://zmkfirmware.dev/docs/user-setup (beginner's setup, how to build a keyboard firmware online via github actions!)
-* https://zmkfirmware.dev/docs/dev-setup (developer setup, use it to debug/build your hardware)
+Note that nRFMicro and Jorne are officially supported now. Read official documentation on how to build and upload ZMK for the supported firmware.
 
-## nRFMicro configuration
+* https://zmkfirmware.dev/docs
+
+## Adding nRFMicro
 
 See https://github.com/joric/zmk/tree/boards/nrfmicro-prep (already done there)
 
