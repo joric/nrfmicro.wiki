@@ -21,7 +21,7 @@ Code | Name | Package | Description | Comment | Aliexpress | nRFMicro
 
 * Aliexpress is mostly Vanxy store because of combined shipping (beware, he often ships LTC4054 as TP4054).
 * USB 2.0 is normally capped at 500 mA (there's no 900 mA USB 3.0 negotiation), so 500 mA charger is fine.
-* Battery power is not capped at all, so it needs proper LDO Regulator (27 RGB LEDs consume about 1A).
+* Battery current is not capped at all, so it needs proper LDO Regulator (27 RGB LEDs consume about 1A).
 
 What you can salvage from the old computer motherboards:
 
