@@ -17,8 +17,8 @@
   * [[PCBA]]
 * Software
   * [[Bootloader]]
-  * [[QMK]]
-  * [[Bluemicro]]
   * [[ZMK]]
+  * [[Bluemicro]]
+  * [[QMK]]
   * [[Circuitpython]]
   * [[BMPAPI]]
