@@ -13,6 +13,11 @@ Note that nRFMicro and Jorne are officially supported now. Read official documen
 
 * https://zmkfirmware.dev/docs
 
+There are some issues up to date
+
+* Flipped nRFMicro configuration doesn't seem to work, needs copying to the default definition file
+* OLED screen in Jorne needs to be explicitly enabled with CONFIG_ZMK_DISPLAY=y
+
 ## Power profiler
 
 See https://github.com/joric/nrfmicro/wiki/Batteries#zmk
