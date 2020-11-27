@@ -9,7 +9,7 @@ Modern, open source [Zephyr](https://www.zephyrproject.org)-based wireless keybo
 
 ## Building
 
-Note that nRFMicro and Jorne are officially supported now. Read official documentation on how to build and upload ZMK for the supported firmware.
+Note that nRFMicro and Jorne are officially supported now. Read official documentation here:
 
 * https://zmkfirmware.dev/docs
 
