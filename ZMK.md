@@ -23,7 +23,7 @@ CONFIG_CLOCK_CONTROL_NRF=y
 CONFIG_CLOCK_CONTROL_NRF_K32SRC_RC=y
 ```
 
-* Set mapping as so (arduino_pro_micro_pins.dtsi):
+* Set mapping as so (arduino_pro_micro_pins.dtsi, the flipped version is different, see [custom_board.h](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/board/custom_board.h)):
 
 ```cpp
 	pro_micro_d: connector_d {
