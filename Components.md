@@ -20,7 +20,7 @@ Code | Name | Package | Description | Comment | Aliexpress | nRFMicro
  H633P | [XC6220](https://www.torexsemi.com/file/xc6220/XC6220.pdf) |SOT-23-5 | LDO Regulator | 3.3V 1A max, QC 8 uA | [$4.00 / 30](https://www.aliexpress.com/item/4000271612572.html) | All versions
 
 * Aliexpress is mostly Vanxy store because of combined shipping (beware, he often ships LTC4054 as TP4054).
-* There's usually no sense in over 500 mA charger, you can get 1A via USB 2.0 (checked) but that may damage the port.
+* There's usually no sense in over 500 mA charger, some USB 2.0 can go over 500 mA but that may damage the port.
 * Low current LDO Regulator will burn if you use RGB backlighting (27 LEDs consume about 1A at full brightness).
 
 What you can salvage from the old computer motherboards:
