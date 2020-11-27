@@ -20,7 +20,7 @@ Code | Name | Package | Description | Comment | Aliexpress | nRFMicro
  H633P | [XC6220](https://www.torexsemi.com/file/xc6220/XC6220.pdf) |SOT-23-5 | LDO Regulator | 3.3V 1A max, QC 8 uA | [$4.00 / 30](https://www.aliexpress.com/item/4000271612572.html) | All versions
 
 * Aliexpress is mostly Vanxy store because of combined shipping (beware, he often ships LTC4054 as TP4054).
-* We normally can't get over 500 mA from USB (there's no USB 3.0 negotiation), so 500 mA charger is fine.
+* We normally can't get 900 mA from USB 2.0 (there's no USB 3.0 negotiation), so 500 mA charger is fine.
 * It's still nice to have 1A Schottky diode and 1A LDO Regulator, just in case (27 RGB LEDs consume about 1A).
 
 What you can salvage from the old computer motherboards:
