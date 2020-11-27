@@ -20,8 +20,8 @@ Code | Name | Package | Description | Comment | Aliexpress | nRFMicro
  H633P | [XC6220](https://www.torexsemi.com/file/xc6220/XC6220.pdf) |SOT-23-5 | LDO Regulator | 3.3V 1A max, QC 8 uA | [$4.00 / 30](https://www.aliexpress.com/item/4000271612572.html) | All versions
 
 * Aliexpress is mostly Vanxy store because of combined shipping (beware, he often ships LTC4054 as TP4054).
-* USB 2.0 is normally capped at 500 mA (there's no 900 mA USB 3.0 negotiation), so 500 mA charger is fine.
-* Battery current is not capped at all, so it needs proper LDO Regulator (27 RGB LEDs consume about 1A).
+* USB 2.0 ports are normally capped at 500 mA (there's no 900 mA USB 3.0 negotiation), so 500 mA charger is fine.
+* Battery current is not limited at all, so it needs proper LDO Regulator (27 RGB LEDs consume about 1A).
 
 What you can salvage from the old computer motherboards:
 
