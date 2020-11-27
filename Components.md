@@ -21,7 +21,7 @@ Code | Name | Package | Description | Comment | Aliexpress | nRFMicro
 
 * Aliexpress is mostly Vanxy store because of combined shipping (beware, he often ships LTC4054 as TP4054).
 * We normally can't get over 500 mA from USB (there's no 900 mA USB 3.0 negotiation), so 500 mA charger is fine.
-* We still can get over 500 mA from the battery (27 RGB LEDs consume about 1A) so low current LDO is not fine.
+* We still can get over 500 mA from the battery (27 RGB LEDs consume about 1A) so LDO Regulator has to handle that.
 
 What you can salvage from the old computer motherboards:
 
