@@ -1,5 +1,5 @@
 ## Build log
-* 2020-11-28 - Another failed PCB from OSHPark (fixed now). Not critical. Not my picture: https://i.imgur.com/99t82Xc.jpg
+* 2020-11-28 - Another failed PCB from OSHPark (old batch, fixed now). Not my picture: https://i.imgur.com/99t82Xc.jpg
 * 2020-11-20 - Updated [[nRFMicro 1.4]] OSHPark and gerbers because JLCPCB cuts through drills (-0.15mm) ([not my picture](https://i.imgur.com/QrqCVrc.png)).
 * 2020-11-07 - Updated [[nRFMicro 1.4]] OSHPark and gerbers because OSHPark messes up multiple drills ([not my picture](https://i.imgur.com/oxkVnTr.jpg)).
 * 2020-10-29 - 1.4 PCBs ordered from PCBWay, https://www.pcbway.com/project/shareproject/nRFMicro_1_4.html
