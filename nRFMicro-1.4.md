@@ -1,4 +1,4 @@
-This article is about the 1.4 revision (in collaboration with [Ariamelon](https://github.com/Ariamelon)). Schematics and gerbers are in the [releases](https://github.com/joric/nrfmicro/releases/tag/1.4) section. It is compatible with [[nRFMicro 1.3]] firmware, but both the charger pin and the power pin are pulled down to avoid floating. Also this revision doesn't use charger pin (see [[Pinout]]) so there is lower risk of damaging the charger by setting the pin to high.
+This article is about the 1.4 revision (in collaboration with [Ariamelon](https://github.com/Ariamelon)). Schematics and gerbers are in the [releases](https://github.com/joric/nrfmicro/releases/tag/1.4) section. It is compatible with [[nRFMicro 1.3]] firmware, but both the charger pin and the power pin are pulled down to avoid floating. Also this revision doesn't use charger pin (see [[Pinout]]) so there is no risk of damaging the charger by setting the pin to high.
 
 ## PCBs
 
