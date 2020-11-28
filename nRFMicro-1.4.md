@@ -29,7 +29,7 @@ U4   |C32574 |1|SOT-23-5|TP4054|Li-Po Charger |[$0.60 / 20](https://www.aliexpre
 X1   |C93230|1|1610|32.768 kHz|Crystal (opt.)|[$3.37 / 10](https://www.aliexpress.com/item/33012635917.html)
 
 * Note the 0.8 mm PCB option (requires 0.8 mm USB-C) makes the board 0.25 mm thinner but more fragile.
-* Read [[Components]] article about substitutes.
+* You may improve the board with BAT60B and XC6220. Read [[Components]] article about substitute parts.
 
 ## Soldering
 
