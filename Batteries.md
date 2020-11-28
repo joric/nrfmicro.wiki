@@ -140,7 +140,13 @@ Sadly MCP73811 are kind of rare and expensive, the cheapest I could find cost $0
 
 * There are also other dedicated ICs, like MAX17055 (The MAX17055 is a low 7μA operating current fuel gauge which implements Maxim ModelGauge™ m5 EZ algorithm. The MAX17055 provides precision measurements of current, voltage, and temperature). It costs $2 on lcsc.
 
+Discharge rates can be superflat almost the entire time (nordic forum):
+
 ![](https://devzone.nordicsemi.com/cfs-file/__key/communityserver-discussions-components-files/4/e3e3e3e3.png)
+
+More realistic charge for RC batteries (from http://learningrc.com/lipo-battery):
+
+![](https://i.imgur.com/Qd6xtjB.png)
 
 ### LDO leak issue
 
