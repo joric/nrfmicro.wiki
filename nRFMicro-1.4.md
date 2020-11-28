@@ -35,7 +35,7 @@ X1   |C93230|1|1610|32.768 kHz|Crystal (opt.)|[$3.37 / 10](https://www.aliexpres
 
 This board does not need a hot air station, and can be done entirely with a soldering iron. Inner module pads are through-hole, so you can solder from the other side. Read the [[Soldering]] article about assembly, testing and unshielding the module.
 
-![](https://i.imgur.com/WNB0CAw.jpg)
+![](https://i.imgur.com/ZDrD2An.png)
 
 ## PCB
 
