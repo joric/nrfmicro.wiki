@@ -70,7 +70,11 @@ Also see [[QMK]] article about charger configuration.
 
 I worried about the battery leak through the 10K/13K on nRFMicro 1.1 (external pull up/internal pull-down) pair. That'd give us about 4.2 V / 26 K = 0.16 mA, however it can be controlled from firmware (internal pull down can be turned off). Also the battery can be disconnected through the physical on/off switch.
 
-There are two other versions of the battery voltage measuring circuit pointed out here:
+Mind that ADC divider needs about 800K at the pull up to comply with 40us acquisition time and ADC is capped to 3V so choose resistors wisely.
+
+![](https://i.imgur.com/ypOCCZv.png)
+
+There are two versions of the battery voltage measuring circuit pointed out here:
 
 * https://devzone.nordicsemi.com/nordic/nordic-blog/b/blog/posts/measuring-lithium-battery-voltage-with-nrf52
 
