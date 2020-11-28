@@ -25,7 +25,7 @@ Name | Code | Package | Description | Comment | Aliexpress | nRFMicro
 
 ## Looting
 
-There are a few parts that you can salvage from the old computer motherboards:
+You can salvage a few useful components from the old computer motherboards:
 
 * Resistors (very few useful ones, mostly 22 Ohm and/or resistor arrays).
 * A few 10 uF or 15 uF ceramic capacitors under the CPU, mostly 0.1 uF elsewhere.
