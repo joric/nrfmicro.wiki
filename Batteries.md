@@ -70,9 +70,27 @@ Also see [[QMK]] article about charger configuration.
 
 I worried about the battery leak through the 10K/13K on nRFMicro 1.1 (external pull up/internal pull-down) pair. That'd give us about 4.2 V / 26 K = 0.16 mA, however it can be controlled from firmware (internal pull down can be turned off). Also the battery can be disconnected through the physical on/off switch.
 
-Mind that ADC divider needs about 800K at the pull up to comply with 40us acquisition time and ADC is capped to 3V so choose resistors wisely.
+#### Voltage divider
 
-![](https://i.imgur.com/ypOCCZv.png)
+To reduce the leakage current through the voltage divider to the minimum, we want the total resistance to be as high as possible. Therefore, we choose R1 to be 800 KΩ. This is the maximum source resistance we can have if we use an acquisition time of 40 us, see here.
+
+We also want R2 to be large. R2 should be chosen such that the input voltage does not exceed Vdd when the battery is full (4.2 V). In this example Vdd is 3.3 V, so we choose R2 to be 2 MΩ which will give 3 V at AIN when battery is 4.2 V. With a gain of 1/5 we can use the internal reference at 0.6 V.
+
+The leakage current with this configuration will be:
+
+4.2 V / 2.8 MΩ = 1.5 uA
+If you are using lower Vdd, R2 will have to be smaller and the leakage current will increase.
+
+##### Usable ADC resolution
+
+If we assume that the voltage range of the Lithium battery is 2.7 V - 4.2 V, i.e. 2.7 V when empty and 4.2 V when fully charged, then the voltage range on the ADC AIN input pin is:
+
+* Maximum voltage: 4.2 V * (2 M/(0.8 M+2 M)) = 3 V
+* Minimum voltage: 2.7 V * (2 M/(0.8 M+2 M)) = 1.93 V
+* ADC value at 4.2 V – 12 bit setup: 3 V * (1/5) / 0.6 V * 4095 = 4095
+* ADC value at 2.7 V - 12 bit setup: 1.93 V * (1/5) / 0.6 V * 4095 = 2634
+* Usable ADC resolution - 12 bit setup: 4095 - 2634 = 1461
+
 
 There are two versions of the battery voltage measuring circuit pointed out here:
 
