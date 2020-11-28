@@ -25,6 +25,10 @@ You need to flash the bootloader first, see [[Bootloader]] article. Then use thi
 
 Use any spare through-hole LED for testing. Connect LED+ to VCC pin and test all the Pro Micro GPIO pins consequently via 1K resistor. If it doesn't blink, it's mostly bad soldering on the underside pads. To fix underside pads, scrape them with a thin wire via the hole on the other side, add more flux, add more solder and heat them well to fill the gaps.
 
+## LED polarity
+
+See https://lighthouseleds.com/blog/polarity-guide-of-0402-0603-0805-1206-and-most-all-smd-leds.html
+
 ## Part codes
 
 See [[Components]].
