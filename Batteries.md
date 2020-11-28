@@ -72,6 +72,10 @@ I worried about the battery leak through the 10K/13K on nRFMicro 1.1 (external p
 
 #### Voltage divider
 
+There are two versions of the battery voltage measuring circuit pointed out here:
+
+* https://devzone.nordicsemi.com/nordic/nordic-blog/b/blog/posts/measuring-lithium-battery-voltage-with-nrf52
+
 To reduce the leakage current through the voltage divider to the minimum, we want the total resistance to be as high as possible. Therefore, we choose R1 to be 800 KΩ. This is the maximum source resistance we can have if we use an acquisition time of 40 us, see here.
 
 We also want R2 to be large. R2 should be chosen such that the input voltage does not exceed Vdd when the battery is full (4.2 V). In this example Vdd is 3.3 V, so we choose R2 to be 2 MΩ which will give 3 V at AIN when battery is 4.2 V. With a gain of 1/5 we can use the internal reference at 0.6 V.
@@ -90,11 +94,6 @@ If we assume that the voltage range of the Lithium battery is 2.7 V - 4.2 V, i.e
 * ADC value at 4.2 V – 12 bit setup: 3 V * (1/5) / 0.6 V * 4095 = 4095
 * ADC value at 2.7 V - 12 bit setup: 1.93 V * (1/5) / 0.6 V * 4095 = 2634
 * Usable ADC resolution - 12 bit setup: 4095 - 2634 = 1461
-
-
-There are two versions of the battery voltage measuring circuit pointed out here:
-
-* https://devzone.nordicsemi.com/nordic/nordic-blog/b/blog/posts/measuring-lithium-battery-voltage-with-nrf52
 
 ![](https://devzone.nordicsemi.com/cfs-file/__key/communityserver-blogs-components-weblogfiles/00-00-00-00-04-DZ-943/5086.schemeit_2D00_project-_2800_7_2900_.png)
 
