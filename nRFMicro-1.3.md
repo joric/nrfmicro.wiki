@@ -115,7 +115,7 @@ As for USB input for TP4054 (MCP73831) the reason for the input capacitor is to 
 
 ### LDO leak issue
 
-See [[Batteries]] article.
+This is the common problem for all revisions. See [[Batteries]] article.
 
 ### Video
 
