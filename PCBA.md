@@ -21,6 +21,8 @@ Upd. Nov. 2020: they started assembling boards with black mask, only green board
 
 As for now JLCPCB won't work, it doesn't have nRF52840 and USB connectors in their inventory. JLCPCB on missing parts:
 
+* https://jlcpcb.com/parts
+
 _For the components that not in JLCPCB library, I am sorry that we don't support to assemble them.
 Maybe you can find replaceable parts in library, if there is no replaceable parts, eithter, then you only can make SMT order without the parts._
 
