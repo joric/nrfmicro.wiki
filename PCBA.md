@@ -44,7 +44,7 @@ Figures that if you replace AP2112K with XC6206 and 806K with 750K you only use 
 +"XC6206P332MR","U3,U1","Package_TO_SOT_SMD:SOT-23-5","","C5446"
 ```
 
-XC6206 is only 200 mA compared to 600 mA AP2112K so you need to account for RGB LEDs. Using 750K resistor in place of 800K resistor is only -6.25% of the ideal. ADC will be capped at about 3.93V instead of 4.2V. You can't use 1M resistor because of 40us ADC acquisition time, see [[Batteries]].
+XC6206 is only 200 mA compared to 600 mA AP2112K so you need to account for RGB LEDs. 750K resistor is 93.75% of the ideal 800K one. ADC will be capped at about 3.93V instead of 4.2V. You can't use 1M resistor because of 40us ADC acquisition time, see [[Batteries]].
 
 30 fully preassembled boards (except USB-C and E73 module) will cost $46.39 plus shipping. Modules and USB-C from aliexpress will cost another $150.
 
