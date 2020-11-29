@@ -49,7 +49,7 @@ If you replace AP2112K with XC6206 and 806K with 750K you only use parts from th
 
 XC6206 is only 200 mA compared to 600 mA AP2112K so you need to account for RGB LEDs. 750K resistor is 93.75% of the ideal 800K one, ADC will be capped at about 3.93V instead of 4.2V so you'd need to account for that. You can't use 1M resistor because of 40us ADC acquisition time, see [[Batteries]].
 
-30 fully preassembled boards (except USB-C and E73 module) will cost $46.39 plus shipping. Modules and USB-C from aliexpress will cost another $150.
+30 fully preassembled boards (except USB-C and E73 module) will cost $46.39 plus shipping. E73 modules and top-mount USB-C from aliexpress will cost another $150.
 
 ![](https://i.imgur.com/s8b3Bgs.jpg)
 
