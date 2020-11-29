@@ -42,22 +42,14 @@ There's a possibility to use JLCPCB for partial assembly, they don't have Blueto
 * https://github.com/jpconstantineau/NRF52-Board/blob/master/BlueMicro840/BlueMicro840-all-pos.csv (CPL)
 * https://store.jpconstantineau.com/#/group/bluemicro (prebuilt boards store)
 
+**30 fully preassembled boards (except USB-C and E73 module) will cost $54.95 plus shipping. E73 modules and top-mount USB-C from aliexpress will cost another $150***
+
+Sadly you can't replace AP2112 with XC6206 from the basic catalog without changing the gerberrs, because they are in different packages (SOT-23-5 vs SOT-23-3) and even if you ignore that, the pins don't line up. Also XC6206 is only 200 mA compared to 600 mA AP2112K so you need to account for RGB LEDs. 
+
+You can try replacing 806K resistor with 750K from the basic catalog, is 93.75% of the ideal 800K one, but ADC will be capped at about 3.93V instead of 4.2V. You can't use 1M resistor as a pull-up because of 40us ADC acquisition time, see [[Batteries]].
+
 If you replace AP2112K with XC6206 and 806K with 750K you only use parts from the basic catalog and save at least $6 on the assembly (JLCPCB charges $3 extra for each part from the extended catalog):
 
-`BlueMicro840.csv`:
-
-```diff
--"806k","R4","Resistor_SMD:R_0603_1608Metric","","C23250"
-+"750K","R4","Resistor_SMD:R_0603_1608Metric","","C23240"
--"AP2112K-3.3TRG1","U3,U1","Package_TO_SOT_SMD:SOT-23-5","","C51118"
-+"XC6206P332MR","U3,U1","Package_TO_SOT_SMD:SOT-23-5","","C5446"
-```
-
-XC6206 is only 200 mA compared to 600 mA AP2112K so you need to account for RGB LEDs. 750K resistor is 93.75% of the ideal 800K one, ADC will be capped at about 3.93V instead of 4.2V so you'd need to account for that. You can't use 1M resistor as a pull-up because of 40us ADC acquisition time, see [[Batteries]].
-
-30 fully preassembled boards (except USB-C and E73 module) will cost $46.39 plus shipping. E73 modules and top-mount USB-C from aliexpress will cost another $150.
-
-![bluemicro-jlcpcb-price-comparison](https://i.imgur.com/8wOCpNh.png)
 
 #### Links
 
