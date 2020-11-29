@@ -42,7 +42,7 @@ There's a possibility to use JLCPCB for partial assembly, they don't have Blueto
 * https://github.com/jpconstantineau/NRF52-Board/blob/master/BlueMicro840/BlueMicro840-all-pos.csv (CPL)
 * https://store.jpconstantineau.com/#/group/bluemicro (prebuilt boards store)
 
-If you replace AP2112K with XC6206 and 806K with 750K you only use parts from the basic catalog and save at least $6 on the assembly (JLCPCB charges $3 extra for each part from the Extended catalog):
+If you replace AP2112K with XC6206 and 806K with 750K you only use parts from the basic catalog and save at least $6 on the assembly (JLCPCB charges $3 extra for each part from the extended catalog):
 
 `BlueMicro840.csv`:
 
@@ -57,7 +57,7 @@ XC6206 is only 200 mA compared to 600 mA AP2112K so you need to account for RGB 
 
 30 fully preassembled boards (except USB-C and E73 module) will cost $46.39 plus shipping. E73 modules and top-mount USB-C from aliexpress will cost another $150.
 
-![bluemicro-jlcpcb-price-comparison](https://i.imgur.com/tIbktG9.png)
+![bluemicro-jlcpcb-price-comparison](https://i.imgur.com/8wOCpNh.png)
 
 #### Links
 
