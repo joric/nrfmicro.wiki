@@ -28,7 +28,7 @@ JLCPCB only does surface mount parts within a [tiny subset](https://jlcpcb.com/p
 
 * https://jlcpcb.com/parts
 
-As to date there was only 689 Basic components in the [JLCPCB library](https://jlcpcb.com/parts), their extended catalog (items marked as "Extended Part") is pretty expensive ($3 per every name) and also very limited.
+As to date there was only 689 Basic components in the [JLCPCB library](https://jlcpcb.com/parts), their extended catalog (items marked as "Extended Part") is pretty expensive ($3 per every name) and also very limited (no USB connectors at all).
 
 #### Partial assembly
 
