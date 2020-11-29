@@ -59,7 +59,7 @@ XC6206 is only 200 mA compared to 600 mA AP2112K so you need to account for RGB 
 
 #### JLCPCB setup
 
-* Green mask only (yuck), min size 20x20, Pro Micro is 33x18, had to add pieces on the sides
+* Green and black mask only, min size 20x20, Pro Micro is 33x18, had to add pieces on the sides
 * They need "tooling holes" (managed to locate them outside of the board extended up to 20x20)
 * No 0201 components at all, neither in Basic nor in Extended catalog, everything should be 0402+
 * Mosfets are SOT23-5 only, no smaller ones
