@@ -32,7 +32,7 @@ As to date there was only 689 Basic components in the [JLCPCB library](https://j
 
 This section is about BlueMicro840. There's no JLCPCB setup for nRFMicro just yet (needs fixing overlapping footprints).
 
-There's a possibility to use JLCPCB for partial assembly, they don't have Bluetooth modules or USB connectors in their inventory and they won't take parts from you but they have pretty much everything else in their basic parts inventory. See BlueMicro840 setup for JLCPCB (use provided gerbers for the PCB, BlueMicro840.csv and BlueMicro840-all-pos.csv for BOM and CPL).
+There's a possibility to use JLCPCB for partial assembly, they don't have Bluetooth modules or USB connectors and they won't take parts from you so you'd need to solder them yourself, but they have pretty much everything else in their basic parts inventory. See BlueMicro840 setup for JLCPCB (use provided gerbers for the PCB, BlueMicro840.csv and BlueMicro840-all-pos.csv for BOM and CPL).
 
 * https://github.com/jpconstantineau/NRF52-Board/tree/master/BlueMicro840 (repository)
 * https://github.com/jpconstantineau/NRF52-Board/blob/master/BlueMicro840/BlueMicro840v1.0b.gerber.zip (Gerbers)
