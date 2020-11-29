@@ -24,6 +24,34 @@ JLCPCB only does surface mount parts within a [tiny subset](https://jlcpcb.com/p
 
 As to date there was only 689 Basic components in the [JLCPCB library](https://jlcpcb.com/parts), their extended catalog (items marked as "Extended Part") is pretty expensive ($3 per every name) and also very limited.
 
+#### Partial assembly
+
+This section is about BlueMicro840. There's no JLCPCB setup for nRFMicro just yet (needs fixing overlapping footprints).
+
+There's a possibility to use JLCPCB for partial assembly, they don't have Bluetooth modules or USB connectors in their inventory but they have pretty much everything else in their basic parts inventory. See BlueMicro840 setup for JLCPCB:
+
+* https://store.jpconstantineau.com/#/group/bluemicro (prebuilt boards)
+* https://github.com/jpconstantineau/NRF52-Board/tree/master/BlueMicro840 (use BlueMicro840.csv and BlueMicro840-all-pos.csv as BOM and CPL)
+
+Figures that if you replace AP2112K with XC6206 and 806K with 750K you only use parts from the basic catalog:
+
+`BlueMicro840.csv`:
+
+```diff
+-"806k","R4","Resistor_SMD:R_0603_1608Metric","","C23250"
++"750K","R4","Resistor_SMD:R_0603_1608Metric","","C23240"
+-"AP2112K-3.3TRG1","U3,U1","Package_TO_SOT_SMD:SOT-23-5","","C51118"
++"XC6206P332MR","U3,U1","Package_TO_SOT_SMD:SOT-23-5","","C5446"
+```
+
+XC6206 is only 200 mA compared to 600 mA AP2112K so you need to account for RGB LEDs. Using 750K resistor in place of 800K resistor is only -6.25% of the ideal. ADC will be capped at about 3.93V instead of 4.2V. You can't use 1M resistor because of 40us ADC acquisition time, see [[Batteries]].
+
+30 fully preassembled boards (except USB-C and E73 module) will cost $46.39 plus shipping. Modules and USB-C from aliexpress will cost another $150.
+
+![](https://i.imgur.com/s8b3Bgs.jpg)
+
+#### Links
+
 * https://jlcpcb.com/smt-assembly (JLCPCB SMT Assembly)
 * https://youtu.be/GpR87cdEdZc (video about an example JLCPCB PCBA setup)
 * https://jlcpcb.com/parts (JLCPCB parts catalog, different from LCSC)
