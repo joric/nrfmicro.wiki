@@ -36,7 +36,7 @@ There's a possibility to use JLCPCB for partial assembly, they don't have Blueto
 * https://github.com/jpconstantineau/NRF52-Board/blob/master/BlueMicro840/BlueMicro840-all-pos.csv (CPL)
 * https://store.jpconstantineau.com/#/group/bluemicro (prebuilt boards store)
 
-Figures that if you replace AP2112K with XC6206 and 806K with 750K you only use parts from the basic catalog:
+Figures that if you replace AP2112K with XC6206 and 806K with 750K you only use parts from the basic catalog and save at least $6 on the assembly:
 
 `BlueMicro840.csv`:
 
