@@ -45,9 +45,6 @@ Sadly you can't replace AP2112 with XC6206 from the basic catalog without changi
 
 You can try replacing 806K resistor with 750K from the basic catalog, is 93.75% of the ideal 800K one, but ADC will be capped at about 3.93V instead of 4.2V. You can't use 1M resistor as a pull-up because of 40us ADC acquisition time, see [[Batteries]].
 
-If you replace AP2112K with XC6206 and 806K with 750K you only use parts from the basic catalog and save at least $6 on the assembly (JLCPCB charges $3 extra for each part from the extended catalog):
-
-
 #### Links
 
 * https://jlcpcb.com/smt-assembly (JLCPCB SMT Assembly)
