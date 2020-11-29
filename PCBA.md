@@ -57,7 +57,7 @@ XC6206 is only 200 mA compared to 600 mA AP2112K so you need to account for RGB 
 
 30 fully preassembled boards (except USB-C and E73 module) will cost $46.39 plus shipping. E73 modules and top-mount USB-C from aliexpress will cost another $150.
 
-![](https://i.imgur.com/s8b3Bgs.jpg)
+![bluemicro-jlcpcb-price-comparison](https://i.imgur.com/tIbktG9.png)
 
 #### Links
 
