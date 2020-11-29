@@ -37,14 +37,11 @@ This section is about BlueMicro840. There's no JLCPCB setup for nRFMicro just ye
 There's a possibility to use JLCPCB for partial assembly, they don't have Bluetooth modules or USB connectors and they won't take parts from you, but they have pretty much everything else in their basic parts inventory. See BlueMicro840 setup for JLCPCB (use provided gerbers for the PCB, BlueMicro840.csv and BlueMicro840-all-pos.csv for BOM and CPL).
 
 * https://github.com/jpconstantineau/NRF52-Board/tree/master/BlueMicro840 (repository)
-* https://github.com/jpconstantineau/NRF52-Board/blob/master/BlueMicro840/BlueMicro840v1.0b.gerber.zip (Gerbers)
-* https://github.com/jpconstantineau/NRF52-Board/blob/master/BlueMicro840/BlueMicro840.csv (BOM)
-* https://github.com/jpconstantineau/NRF52-Board/blob/master/BlueMicro840/BlueMicro840-all-pos.csv (CPL)
 * https://store.jpconstantineau.com/#/group/bluemicro (prebuilt boards store)
 
 **30 fully preassembled boards (except USB-C and E73 module) will cost $54.95 plus shipping. E73 modules and top-mount USB-C from aliexpress will cost another $150***
 
-Sadly you can't replace AP2112 with XC6206 from the basic catalog without changing the gerberrs, because they are in different packages (SOT-23-5 vs SOT-23-3) and even if you ignore that, the pins don't line up. Also XC6206 is only 200 mA compared to 600 mA AP2112K so you need to account for RGB LEDs. 
+Sadly you can't replace AP2112 with XC6206 from the basic catalog without changing the footprints, because they are in different packages (SOT-23-5 vs SOT-23-3) and even if you ignore that, the pins don't line up. Also XC6206 is only 200 mA compared to 600 mA AP2112K so you need to account for RGB LEDs. 
 
 You can try replacing 806K resistor with 750K from the basic catalog, is 93.75% of the ideal 800K one, but ADC will be capped at about 3.93V instead of 4.2V. You can't use 1M resistor as a pull-up because of 40us ADC acquisition time, see [[Batteries]].
 
