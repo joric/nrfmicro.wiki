@@ -15,6 +15,10 @@ Schematic is mostly taken from the [reference layouts](http://infocenter.nordics
 
 Upd. Nov. 2020: they started assembling boards with black mask, only green boards were available back then.
 
+* https://jlcpcb.com/smt-assembly
+
+![](https://i.imgur.com/XHafAoW.png)
+
 As for now JLCPCB won't work, it doesn't have nRF52840 and USB connectors in their inventory. JLCPCB on missing parts:
 
 _For the components that not in JLCPCB library, I am sorry that we don't support to assemble them.
