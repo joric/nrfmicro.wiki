@@ -17,7 +17,7 @@ PCBA (Printed Circuit Board Assembly), or SMT (Surface Mount Technology) assembl
   * [Clearance area](#clearance-area)
   * [Impedance matching trace](#impedance-matching-trace)
   * [VSS_PA Capacitor](#vss-pa-capacitor)
-  * [Misc](#misc)
+  * [SMA socket](#sma-socket)
   * [Alternative antennas](#alternative-antennas)
 - [Fabrication files](#fabrication-files)
   * [BOM file example](#bom-file-example)
@@ -182,7 +182,7 @@ It would seem you'd have to go beyond 0.15 tolerance to layout the RF block prop
 
 ![](https://i.imgur.com/SzqgTWN.jpg)
 
-### Misc
+### SMA socket
 
 SMA socket placement example (from the Nordic DC):
 
