@@ -39,7 +39,7 @@ There's a possibility to use JLCPCB for partial assembly, they don't have Blueto
 * https://github.com/jpconstantineau/NRF52-Board/tree/master/BlueMicro840 (repository)
 * https://store.jpconstantineau.com/#/group/bluemicro (prebuilt boards store)
 
-**30 fully preassembled boards (except USB-C and E73 module) will cost about $54.95 plus shipping (E73 modules and top-mount USB-C from aliexpress will cost another $150)**
+**30 fully preassembled boards (except USB-C and E73 module) will cost about $54.95 plus shipping (E73 modules and top-mount USB-C from aliexpress will cost another $150 for 30 pcs)**
 
 Sadly you can't replace AP2112 with XC6206 from the basic catalog without changing the footprints, because they are in different packages (SOT-23-5 vs SOT-23-3) and even if you ignore that, the pins don't line up. Also XC6206 is only 200 mA compared to 600 mA AP2112K so you need to account for RGB LEDs. 
 
