@@ -36,7 +36,7 @@ This switch works in reverse, high level on the POWER_PIN sets low level on EXT_
 
 ### N-MOSFET-based switch for EXT_GND
 
-nRFMicro boards prior to 1.2 were cutting off external GND (not VCC). The schematic (taken from Hasu Alt controller) is somewhat flawed, it leaks current if the pin is not in the Hi-Z state (set the pin to input to save power). You can significantly reduce battery leak with 100K, 1M or 2M resistor.
+nRFMicro boards prior to 1.2 were cutting off external GND (not VCC). The schematic (taken from Hasu Alt controller) is somewhat flawed, it leaks current if the pin is not in the Hi-Z state (set the pin to input to save power). You can significantly reduce battery leak with 2M resistor.
 
 ```
 <Joric> hasuTMK, can you please elaborate about power control from Alt controller?
@@ -47,7 +47,7 @@ how to make it battery friendly?
 <hasuTMK> It is just for sake of my assembly process. I also think you can use those values.
 ```
 
-You can replace R = 10K with R = 1M (gate charge q = 3nС max, at Vgs = 4.5V). After that we get only 3.3uA leakage current (I = 3.3V/1M) with ~ 900uS mosfet opening time (t = q/I = 3nC/3.3uA).
+You can replace R = 10K with R = 2M (gate charge q = 3nС max, at Vgs = 4.5V). After that we get only 1.65uA leakage current (I = 3.3V/2M) with ~ 450uS mosfet opening time (t = q/I = 3nC/1.65uA).
 
 ![](https://i.imgur.com/iUnn78r.jpg)
 
