@@ -39,7 +39,7 @@ The design was mostly about easy soldering and cheap components. Moving towards 
 
 A few ideas (in no particular order, no ETA):
 
-* Use a combined (anode anode cathode) schottky diode such as [BAT54C](https://www.vishay.com/docs/85508/bat54.pdf) to do usb/battery switching rather than the schottky/mosfet/pull resistor combination favored by adafruit/nicenano. Leaks more than the mosfet switch.
+* Use a combined (anode anode cathode) schottky diode such as [BAT54C](https://www.vishay.com/docs/85508/bat54.pdf) to do usb/battery switching rather than the schottky/mosfet/pull resistor combination favored by adafruit/nicenano. Leaks more than the mosfet switch though.
 * Use a smarter charger such as MAX17055 (low 7μA operating current fuel gauge that provides precision measurements of current, voltage, and temperature). It's pretty costly though ($2 on lcsc) and has totally different footprint.
 
 ## References
