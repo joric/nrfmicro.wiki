@@ -3,6 +3,29 @@ PCBA (Printed Circuit Board Assembly), or SMT (Surface Mount Technology) assembl
 * **As of 2 May 2020 PCBA branch gained more attention than I can handle and went closed source.**
 * A great starting point would be nRF52832-based [BlueNano 2.0](https://github.com/jpconstantineau/NRF52-Board/tree/master/BlueNano/BlueNano%202.0) (naked chip version). 
 
+**Contents**
+
+- [Schematic](#schematic)
+- [Manufacturers](#manufacturers)
+  * [JLCPCB](#jlcpcb)
+    + [Partial assembly](#partial-assembly)
+    + [Links](#links)
+    + [JLCPCB setup](#jlcpcb-setup)
+  * [PCBWay](#pcbway)
+  * [Elecrow](#elecrow)
+- [Antenna design](#antenna-design)
+  * [Clearance area](#clearance-area)
+  * [Impedance matching trace](#impedance-matching-trace)
+  * [VSS_PA Capacitor](#vss-pa-capacitor)
+  * [Misc](#misc)
+  * [Alternative antennas](#alternative-antennas)
+- [Fabrication files](#fabrication-files)
+  * [BOM file example](#bom-file-example)
+  * [CPL file example](#cpl-file-example)
+  * [Components](#components)
+- [References](#references)
+
+
 ## Schematic
 
 Schematic is mostly taken from the [reference layouts](http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip) (ver 5 with 3.3V LDO, ver. 4 with High Voltage mode has SWD issues). I'm trying to use LCSC components only, so no prebuilt BT modules. PCB antenna is taken from [nRF52840-Dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle) Altium HW files.
