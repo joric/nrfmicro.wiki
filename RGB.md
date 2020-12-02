@@ -17,7 +17,7 @@ The problem is that addressable RGB LEDs draw up to 1 mA each when off.
 * https://www.pjrc.com/how-much-current-do-ws2812-neopixel-leds-really-use
 
 Possible solutions would be desoldering ALL LEDs or cutting VCC line on the Corne/Helidox boards or/and adding a software-controllable
-switch to the power bus. The only source of power on the keyboard is the keyboard controller so if we disconnect VCC or GND pins internally, we completely prevent the battery leak. Historically there were two software-controlled power outputs:
+switch to the power bus. The only source of power on the keyboard is the keyboard controller so if we disconnect VCC or GND pins internally, we completely prevent the battery leak. Historically there were two software-controlled outputs:
 
 * ЕXT_VCC - software-controlled VCC output from the controller
 * EXT_GND - software-controlled GND output from the controller
