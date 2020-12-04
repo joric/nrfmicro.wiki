@@ -8,7 +8,7 @@ Download nRFMicro binary here (I [forked](https://github.com/joric/circuitpython
 
 ## TL;DR
 
-A minimal code that runs OLED, RGB, BLE, USB and key matrix and doesn't weight a ton (copy to the USB drive after flashing Python):
+A minimal code that runs OLED, RGB, BLE, USB and key matrix and doesn't weight a ton (copy to the Python USB drive):
 
 * https://gist.github.com/joric/327fafcf40a8a8ccb93c9b7eb631100b
 
