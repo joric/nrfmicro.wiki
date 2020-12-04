@@ -1,7 +1,7 @@
 Welcome to the nRFMicro wiki! 
 
 * See articles in the sidebar about hardware and software. Read about releases in the [Releases](https://github.com/joric/nrfmicro/releases) section.
-* See [[Status]] article for the recent updates. Read [[Alternatives]] article about alternatives and preassembled boards.
+* See [[Status]] article for the recent updates. Read [[Alternatives]] article about alternative and preassembled boards.
 * Buy preassembled boards here [https://nicekeyboards.com](https://nicekeyboards.com/products/nice-nano-v1-0) and here [https://store.jpconstantineau.com](https://store.jpconstantineau.com/#/group/bluemicro)
 * Join Discord chat (#nrfmicro channel) here: https://discord.gg/CHd6hUy
 
