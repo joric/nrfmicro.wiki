@@ -1,5 +1,5 @@
 ## Build log
-* 2020-12-05 - JLCPCB got nRF52840 in their working inventory https://jlcpcb.com/parts/componentSearch?searchTxt=nrf52840
+* 2020-12-05 - JLCPCB got nRF52840 in their working inventory https://jlcpcb.com/parts/componentSearch?searchTxt=nrf52840 ($3.0537 for 30+ pcs)
 * 2020-11-28 - Another failed PCB from OSHPark (old batch, fixed now). Not my picture: https://i.imgur.com/99t82Xc.jpg
 * 2020-11-20 - Updated [[nRFMicro 1.4]] OSHPark and gerbers because JLCPCB cuts through drills (-0.15mm) ([not my picture](https://i.imgur.com/QrqCVrc.png)).
 * 2020-11-07 - Updated [[nRFMicro 1.4]] OSHPark and gerbers because OSHPark messes up multiple drills ([not my picture](https://i.imgur.com/oxkVnTr.jpg)).
