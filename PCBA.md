@@ -40,7 +40,7 @@ Schematic is mostly taken from the [reference layouts](http://infocenter.nordics
 
 * https://jlcpcb.com/parts/componentSearch?searchTxt=nrf52840
 
-![https://i.imgur.com/QeKrbbz.png]
+![](https://i.imgur.com/QeKrbbz.jpg)
 
 **Upd.** Nov. 2020: they started assembling boards with black mask, only green boards were available back then.
 
