@@ -38,7 +38,7 @@ Schematic is mostly taken from the [reference layouts](http://infocenter.nordics
 
 **Upd.** Dec. 2020: they got nRF52840 in their extended inventory (sadly they still don't solder usb connectors).
 
-* https://jlcpcb.com/parts/componentSearch?searchTxt=nrf52840
+* https://jlcpcb.com/parts/componentSearch?searchTxt=nrf52840 ($3.6102 a pcs)
 
 ![](https://i.imgur.com/QeKrbbz.jpg)
 
