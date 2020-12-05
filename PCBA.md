@@ -36,7 +36,13 @@ Schematic is mostly taken from the [reference layouts](http://infocenter.nordics
 
 **TL;DR: JLCPCB SMT assembly can't do shit. Super limited inventory that you can't expand, sourcing is impossible.**
 
-Upd. Nov. 2020: they started assembling boards with black mask, only green boards were available back then.
+**Upd.** Dec. 2020: they got nRF52840 in their extended inventory (sadly they still don't solder usb connectors).
+
+* https://jlcpcb.com/parts/componentSearch?searchTxt=nrf52840
+
+![https://i.imgur.com/QeKrbbz.png]
+
+**Upd.** Nov. 2020: they started assembling boards with black mask, only green boards were available back then.
 
 * https://jlcpcb.com/smt-assembly
 
