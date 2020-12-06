@@ -77,7 +77,9 @@ There's a possibility to use JLCPCB for partial assembly, they don't have Blueto
 
 * You can try replacing 806K resistor with 750K from the basic catalog, is 93.75% of the ideal 800K one, but ADC will be capped at about 3.93V instead of 4.2V. You can't use 1M resistor as a pull-up because of 40us ADC acquisition time, see [[Batteries]].
 
-* You can try replacing AP2112K with xc6220 from the extended catalog, looks like SOT25 and SOT-23-5 have precisely the same footprint.
+* You can try replacing AP2112K with XC6220 (better) from the extended catalog, looks like SOT25 and SOT-23-5 have precisely the same footprint.
+
+![SOT25 vs SOT-23-5](https://i.imgur.com/QlZMFCu.jpg)
 
 #### Links
 
