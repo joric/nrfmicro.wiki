@@ -1,4 +1,4 @@
-This article is not about a particular version it's about components in general, see [Releases](https://github.com/joric/nrfmicro/releases) for the real part list.
+This article is not about a particular version it's about components in general. Also see [[Soldering].
 
 ## Codes
 
