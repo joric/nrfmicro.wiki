@@ -1,3 +1,7 @@
+This article is not about a particular version it's about components in general, see [Releases](https://github.com/joric/nrfmicro/releases) for the real part list.
+
+## Codes
+
 This table helps to check part codes and spot a substitute part. Make sure that both package and description match.
 
 Name | Code | Package | Description | Comment | Aliexpress | nRFMicro
