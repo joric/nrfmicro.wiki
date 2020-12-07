@@ -1,4 +1,4 @@
-This article is not about a particular version it's about components in general. Also see [[Soldering]].
+This article is not about a particular version it's about component substitiutes in general. Also see [[Soldering]].
 
 ## Codes
 
