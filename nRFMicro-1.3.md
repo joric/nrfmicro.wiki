@@ -1,4 +1,4 @@
-Schematic and gerbers are available in the [releases](https://github.com/joric/nrfmicro/releases) section. I really like how 1.3 turned out. Really clean and short traces, 0.2 tolerance everywhere. Very few components, cheap and large for easier soldering. Software controllable charger. No more high voltage mode (caused a lot of problems). Regulated 3.3V output for the VCC pin. Still there's a false triggering issue and control pins should be initialized to avoid floating.
+Schematic and gerbers are available in the [releases](https://github.com/joric/nrfmicro/releases) section. I really like how 1.3 turned out. Really clean and short traces, 0.2 tolerance everywhere. Very few components, cheap and large for easier soldering. Software controllable charger. No more high voltage mode (caused a lot of problems). Note that control pins should be initialized in firmware to avoid floating.
 
 ### PCBs
 
