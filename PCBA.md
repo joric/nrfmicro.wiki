@@ -79,7 +79,7 @@ This build managed to have only two parts from the extended catalog: AP2112K and
 
 * You can try replacing 806K resistor with 750K from the basic catalog, is 93.75% of the ideal 800K one, but ADC will be capped at about 3.93V instead of 4.2V. You can't use 1M resistor as a pull-up because of 40us ADC acquisition time, see [[Batteries]].
 
-* You can try replacing AP2112K (600 mA, QC 55uA) with (a much better) XC6220 (1A, QC 8uA) from the extended catalog, looks like SOT25 and SOT-23-5 have precisely the same footprint (do not confuse with SOT-23-3).
+* You can try replacing AP2112K (600 mA, QC 55uA) with (a much better) XC6220 (1A, QC 8uA) from the extended catalog, looks like SOT25 and SOT-23-5 have precisely the same footprint (do not confuse with SOT-23-3 as in XC6206).
 
 #### Links
 
