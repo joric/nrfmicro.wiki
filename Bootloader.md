@@ -98,8 +98,6 @@ You'd need to short two pins to ground, 0.12 is FRST and 0.11 is DFU in pca10056
 #define BUTTON_1            11
 #define BUTTON_2            12
 ```
-
-* 
 * https://github.com/adafruit/Adafruit_nRF52_Bootloader
 
 ## References
