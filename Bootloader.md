@@ -90,7 +90,9 @@ You'd need to short two pins to ground, 0.12 is FRST and 0.11 is DFU in pca10056
 #define BUTTON_2            12
 ```
 
-`DFU = LOW and FRST = LOW: Enter bootloader with OTA, to upgrade with a mobile application such as Nordic nrfConnect/Toolbox`
+* `DFU = LOW and FRST = LOW`: Enter bootloader with OTA, to upgrade with a mobile application such as Nordic nrfConnect/Toolbox
+
+Mind that 0.11 is not broken out on E73 module so it would need recompiling the bootloader.
 
 * https://github.com/adafruit/Adafruit_nRF52_Bootloader
 
