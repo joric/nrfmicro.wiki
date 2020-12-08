@@ -50,7 +50,7 @@ So there are 10 free pins (including top side). Revision 1.4 may use P0.00 and P
 ![](https://i.imgur.com/yMsEpR5.jpg)
 
 
-The underside unused pin P0.12 (apparently) cannot be used for I2C which has pull-down resistors. This pin is used by (PCA10056) bootloader. Doing so results in continuous looping of dfu bootloader mode. You might need to choose the appropriate bootloader that doesn't use this pin as FRST button (or maybe just don't use pull-down resistors). See [[Bootloader]] article.
+The underside unused pin P0.12 (apparently) cannot be used for I2C which has pull-down resistors. This pin is used by (PCA10056) bootloader. Doing so results in continuous looping of dfu bootloader mode. You might need to choose the appropriate bootloader that doesn't use this pin as FRST button (or maybe just don't use pull-down resistors). See [[Bootloader]].
 
 ### Low-drive pins
 
