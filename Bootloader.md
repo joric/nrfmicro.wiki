@@ -78,6 +78,22 @@ The bluepill has some issues with wrong resistors (I had to change R3 on the blu
 * Set the jumper back to 0, disconnect the uart adapter, connect the bluepill to usb.
 *Check if the blackmagic probe is recognized with lsusb.
 
+## OTA updates
+
+This bootloader can be used for OTA updates but I haven't tried that.
+You'd need to short two pins to ground, 0.12 is FRST and 0.11 is DFU in pca10056 bootloader:
+
+```
+#define BUTTON_DFU      BUTTON_1
+#define BUTTON_FRESET   BUTTON_2
+#define BUTTON_1            11
+#define BUTTON_2            12
+```
+
+`DFU = LOW and FRST = LOW: Enter bootloader with OTA, to upgrade with a mobile application such as Nordic nrfConnect/Toolbox`
+
+* https://github.com/adafruit/Adafruit_nRF52_Bootloader
+
 ## References
 * https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases
 * https://mvdlande.wordpress.com/2015/10/05/cmsis-dap-on-a-cheap-st-link-v2-mini-adapter
