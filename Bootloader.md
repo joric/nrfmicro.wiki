@@ -80,7 +80,7 @@ The bluepill has some issues with wrong resistors (I had to change R3 on the blu
 
 ## OTA updates
 
-This bootloader can be used for OTA updates but I haven't tried that, see https://github.com/adafruit/Adafruit_nRF52_Bootloader
+This bootloader can be used for OTA (Over The Air) wireless updates but I haven't tried that (it apparently would need a signed firmware package), see https://github.com/adafruit/Adafruit_nRF52_Bootloader
 
 * `DFU = LOW and FRST = LOW`: Enter bootloader with OTA, to upgrade with a mobile application such as Nordic nrfConnect/Toolbox
 
