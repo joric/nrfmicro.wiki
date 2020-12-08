@@ -26,7 +26,6 @@ P1.06  |B5    |PIN12 |PIN13 |B6    |P1.11
 * P0.04 - BATTERY_PIN (analog battery voltage, since 1.1)
 * P0.07 - STAT_PIN (status pin, 1.2 only)
 * P0.05 - PROG_PIN (charger pin, 1.2-1.3 only)
-* P0.12 - DFU_PIN (<1.0)
 
 ### nRFMicro unassigned (free) pins
 
@@ -36,7 +35,7 @@ These pins are available on the back side via through hole pads:
 * P1.02
 * P1.00
 * P0.22
-* P0.12 (free since 1.0)
+* P0.12
 * P0.26 (free since 1.2)
 * P0.07 (free since 1.3)
 
@@ -52,6 +51,19 @@ So there are 10 free pins (including top side). Revision 1.4 may use P0.00 and P
 
 
 The underside unused pin P0.12 (apparently) cannot be used for I2C which has pull-down resistors. This pin is used by (PCA10056) bootloader. Doing so results in continuous looping of dfu bootloader mode. You might need to choose the appropriate bootloader that doesn't use this pin as a DFU button (or maybe just don't use pull-down resistors).
+
+0.12 is FRST and 0.11 is DFU in pca10056 bootloader:
+```
+#define BUTTON_DFU      BUTTON_1
+#define BUTTON_FRESET   BUTTON_2
+#define BUTTON_1            11
+#define BUTTON_2            12
+```
+It can be used for OTA updates but I haven't tried that.
+
+`DFU = LOW and FRST = LOW: Enter bootloader with OTA, to upgrade with a mobile application such as Nordic nrfConnect/Toolbox`
+
+* https://github.com/adafruit/Adafruit_nRF52_Bootloader
 
 ### Low-drive pins
 
