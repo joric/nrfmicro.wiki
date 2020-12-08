@@ -86,14 +86,15 @@ This bootloader can be used for OTA (Over The Air) wireless updates but I haven'
 
 You'd need to short two pins to grounkd, 0.12 is FRST and 0.11 is DFU in pca10056. Mind that 0.11 is not broken out on E73 module so it would need recompiling the bootloader.
 
-* `https://github.com/adafruit/Adafruit_nRF52_Bootloader/src/boards/boards.h`:
+* https://github.com/adafruit/Adafruit_nRF52_Bootloader/src/boards/boards.h
 
 ```
 #define BUTTON_DFU      BUTTON_1
 #define BUTTON_FRESET   BUTTON_2
 ```
 
-* `https://github.com/adafruit/Adafruit_nRF52_Bootloader/src/boards/pca10056/board.h`:
+* https://github.com/adafruit/Adafruit_nRF52_Bootloader/src/boards/pca10056/board.h
+
 ```
 #define BUTTON_1            11
 #define BUTTON_2            12
