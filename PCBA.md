@@ -38,6 +38,14 @@ Schematic is mostly taken from the [reference layouts](http://infocenter.nordics
 
 **Upd. 5 Dec. 2020: they got nRF52840 in their extended inventory (sadly they still don't solder usb connectors).**
 
+
+**Note nRF52840 doesn't need in-pad-vias, just can short a few pads to route out reset, etc. (see [nRF52840 dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle)).
+I've managed to do that with 0.15 tracks, 0.15 spacing, 0.6 vias and 0.3 via drills so no added cost at all.**
+
+* https://jlcpcb.com/parts/componentSearch?searchTxt=nrf52840 ($3.6102 a pcs)
+
+![](https://i.imgur.com/QeKrbbz.jpg)
+
 **Upd. 10 Dec. 2020: they REMOVED nRF52840.** In case it ever gets back you can try on-pcb usb-c connectors library to make complete boards.
 
 See https://www.40percent.club/2020/08/gherkin-express.html
@@ -46,12 +54,6 @@ See https://www.40percent.club/2020/08/gherkin-express.html
 
 ![](https://i.imgur.com/y9cmg6J.jpg)
 
-**Note nRF52840 doesn't need in-pad-vias, just can short a few pads to route out reset, etc. (see [nRF52840 dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle)).
-I've managed to do that with 0.15 tracks, 0.15 spacing, 0.6 vias and 0.3 via drills so no added cost at all.**
-
-* https://jlcpcb.com/parts/componentSearch?searchTxt=nrf52840 ($3.6102 a pcs)
-
-![](https://i.imgur.com/QeKrbbz.jpg)
 
 **Upd. Nov. 2020: they started assembling boards with black mask, only green boards were available back then.**
 
