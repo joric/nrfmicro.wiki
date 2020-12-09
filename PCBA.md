@@ -46,7 +46,7 @@ I've managed to do that with 0.15 tracks, 0.15 spacing, 0.6 vias and 0.3 via dri
 
 ![](https://i.imgur.com/QeKrbbz.jpg)
 
-**Upd. 10 Dec. 2020: they REMOVED nRF52840.** In case it ever gets back you can try on-pcb usb-c connectors library to make complete boards.
+**Upd. 10 Dec. 2020: they REMOVED nRF52840.** In case it ever gets back you can try PCB USB-C connectors library to make complete boards (needs 0.8 mm PCB to work with USB-C connectors).
 
 See https://www.40percent.club/2020/08/gherkin-express.html
 
