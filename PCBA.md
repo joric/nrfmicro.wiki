@@ -36,7 +36,15 @@ Schematic is mostly taken from the [reference layouts](http://infocenter.nordics
 
 **TL;DR: JLCPCB SMT assembly can't do shit. Super limited inventory that you can't expand, sourcing is impossible.**
 
-**Upd. Dec. 2020: they got nRF52840 in their extended inventory (sadly they still don't solder usb connectors).**
+**Upd. 5 Dec. 2020: they got nRF52840 in their extended inventory (sadly they still don't solder usb connectors).**
+
+**Upd. 10 Dec. 2020: they REMOVED nRF52840.** In case it ever gets back you can try on-pcb usb-c connectors library to make complete boards.
+
+See https://www.40percent.club/2020/08/gherkin-express.html
+
+* https://github.com/Pinuct/Eagle_PCB_USB_connectors
+
+![](https://i.imgur.com/y9cmg6J.jpg)
 
 **Note nRF52840 doesn't need in-pad-vias, just can short a few pads to route out reset, etc. (see [nRF52840 dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle)).
 I've managed to do that with 0.15 tracks, 0.15 spacing, 0.6 vias and 0.3 via drills so no added cost at all.**
