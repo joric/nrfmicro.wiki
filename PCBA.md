@@ -56,9 +56,13 @@ See https://www.40percent.club/2020/08/gherkin-express.html
 
 ![nrfmicro with pcb usb-c](https://i.imgur.com/y9cmg6J.jpg)
 
-Note nRF52840 doesn't need in-pad-vias, just can short a few pads to route out reset, etc. (see [nRF52840 dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle)). I've managed to do that with 0.15 tracks, 0.15 spacing, 0.6 vias and 0.3 via drills so no added cost at all. You can route all the pins if you cut out the rectangle in the middle. it does nothing aside from heat dissipation, you can trim it substantially (don't forget to put 4x4 grid of ground vias to this polygon for better anti-interference/thermal mass).
+Note nRF52840 doesn't need in-pad-vias, just can short a few pads to route out reset, etc. (see [nRF52840 dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle)). I've managed to do that with 0.15 tracks, 0.15 spacing, 0.6 vias and 0.3 via drills so no added cost at all.
 
 ![aqfn-73 routing](https://i.imgur.com/d4kCGX6.jpg)
+
+You can route all the pins if you cut out the rectangle in the middle. it does nothing aside from heat dissipation, you can trim it substantially (don't forget to put 4x4 grid of ground vias to this polygon for better anti-interference/thermal mass).
+
+### Partial assembly
 
 As for now JLCPCB only can do partial assembly, they don't have nRF52840 and USB connectors in their inventory:
 
@@ -71,7 +75,7 @@ JLCPCB only does surface mount parts within a [tiny subset](https://jlcpcb.com/p
 
 As to date there was only 689 Basic components in the [JLCPCB library](https://jlcpcb.com/parts), their extended catalog (items marked as "Extended Part") is pretty expensive ($3 per every name) and also very limited (no USB connectors at all).
 
-#### Partial assembly
+#### BlueMicro840
 
 This section is about BlueMicro840. There's no JLCPCB setup for nRFMicro just yet (needs fixing overlapping footprints).
 
