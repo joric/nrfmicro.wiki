@@ -44,9 +44,6 @@ Schematic is mostly taken from the [reference layouts](http://infocenter.nordics
 
 **Upd. 5 Dec. 2020: they got nRF52840 in their extended inventory (sadly they still don't solder usb connectors).**
 
-**Note nRF52840 doesn't need in-pad-vias, just can short a few pads to route out reset, etc. (see [nRF52840 dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle)).
-I've managed to do that with 0.15 tracks, 0.15 spacing, 0.6 vias and 0.3 via drills so no added cost at all.**
-
 * https://jlcpcb.com/parts/componentSearch?searchTxt=nrf52840 ($3.6102 a pcs)
 
 ![](https://i.imgur.com/QeKrbbz.jpg)
@@ -57,8 +54,11 @@ See https://www.40percent.club/2020/08/gherkin-express.html
 
 * https://github.com/Pinuct/Eagle_PCB_USB_connectors
 
-![](https://i.imgur.com/y9cmg6J.jpg)
+![nrfmicro with pcb usb-c](https://i.imgur.com/y9cmg6J.jpg)
 
+Note nRF52840 doesn't need in-pad-vias, just can short a few pads to route out reset, etc. (see [nRF52840 dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle)). I've managed to do that with 0.15 tracks, 0.15 spacing, 0.6 vias and 0.3 via drills so no added cost at all.
+
+![aqfn-73 routing](https://i.imgur.com/d4kCGX6.jpg)
 
 As for now JLCPCB only can do partial assembly, they don't have nRF52840 and USB connectors in their inventory:
 
