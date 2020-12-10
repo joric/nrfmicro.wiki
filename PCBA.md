@@ -50,7 +50,11 @@ There's been reports that selecting black mask still doesn't work (gives an erro
 
 ![](https://i.imgur.com/QeKrbbz.jpg)
 
-**Upd. 10 Dec. 2020: they REMOVED nRF52840.** In case it ever gets back you can try PCB USB-C connectors library to make complete boards (needs 0.8 mm PCB to work with USB-C connectors).
+**Upd. 10 Dec. 2020: they REMOVED nRF52840. Sad!**
+
+#### Built-in USB-C connectors
+
+You can try PCB USB-C connectors library to make complete boards (needs 0.8 mm PCB to work with USB-C connectors).
 
 See https://www.40percent.club/2020/08/gherkin-express.html
 
