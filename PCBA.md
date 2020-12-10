@@ -65,7 +65,7 @@ See https://www.40percent.club/2020/08/gherkin-express.html
 
 **This will work with 0.8 mm PCBs only (preferably even 0.7-0.6 mm)**
 
-**Upd. 10 Dec. 2020: they DON'T do 0.8 mm PCBs ("Green/Black solder mask, 1.0/1.2/1.6mm thickness and 1oz copper") so no connectors**
+**Upd. 10 Dec. 2020: they DON'T do 0.8 mm PCBs ("Green/Black solder mask, 1.0/1.2/1.6mm thickness and 1oz copper") so PCB connectors won't work**
 
 ![nrfmicro with pcb usb-c](https://i.imgur.com/y9cmg6J.jpg)
 
