@@ -40,6 +40,8 @@ Schematic is mostly taken from the [reference layouts](http://infocenter.nordics
 
 * https://jlcpcb.com/smt-assembly
 
+There's been reports that selecting black mask still doesn't work (gives an error on submit).
+
 ![](https://i.imgur.com/XHafAoW.png)
 
 **Upd. 5 Dec. 2020: they got nRF52840 in their extended inventory (sadly they still don't solder usb connectors).**
