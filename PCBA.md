@@ -75,7 +75,7 @@ JLCPCB only does surface mount parts within a [tiny subset](https://jlcpcb.com/p
 
 As to date there was only 689 Basic components in the [JLCPCB library](https://jlcpcb.com/parts), their extended catalog (items marked as "Extended Part") is pretty expensive ($3 per every name) and also very limited (no USB connectors at all).
 
-#### BlueMicro840
+##### BlueMicro840
 
 This section is about BlueMicro840. There's no JLCPCB setup for nRFMicro just yet (needs fixing overlapping footprints).
 
