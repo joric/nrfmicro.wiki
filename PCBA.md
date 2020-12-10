@@ -62,7 +62,7 @@ Note nRF52840 doesn't need in-pad-vias, just can short a few pads to route out r
 
 You can route all the pins if you cut out the rectangle in the middle. it does nothing aside from heat dissipation, you can trim it substantially (don't forget to put 4x4 grid of ground vias to this polygon for better anti-interference/thermal mass).
 
-### Partial assembly
+#### Partial assembly
 
 As for now JLCPCB only can do partial assembly, they don't have nRF52840 and USB connectors in their inventory:
 
