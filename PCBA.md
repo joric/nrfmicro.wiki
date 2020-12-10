@@ -8,7 +8,6 @@ PCBA (Printed Circuit Board Assembly), or SMT (Surface Mount Technology) assembl
 - [Schematic](#schematic)
 - [Manufacturers](#manufacturers)
   * [JLCPCB](#jlcpcb)
-    + [Updates](#updates)
     + [Built-in USB-C connectors](#built-in-usb-c-connectors)
     + [Partial assembly](#partial-assembly)
     + [Links](#links)
@@ -59,6 +58,8 @@ There's been reports that selecting black mask still doesn't work (gives an erro
 #### Built-in USB-C connectors
 
 You can try PCB USB-C connectors library to make complete boards (needs 0.8 mm PCB to work with USB-C connectors).
+
+**Upd. 10 Dec. 2020: they DON'T do 0.8 mm PCBs ("Green/Black solder mask, 1.0/1.2/1.6mm thickness and 1oz copper") so no connectors**
 
 See https://www.40percent.club/2020/08/gherkin-express.html
 
