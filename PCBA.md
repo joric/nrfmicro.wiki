@@ -62,6 +62,7 @@ Note nRF52840 doesn't need in-pad-vias, just can short a few pads to route out r
 
 You can route all the pins if you cut out the rectangle in the middle. it does nothing aside from heat dissipation, you can trim it substantially (don't forget to put 4x4 grid of ground vias to this polygon for better shielding/thermal mass).
 
+There's a problem with 20x20mm min size limitation (pro micro is 18 mm wide). You can try adding tooling holes, grouping two boards into one with mouse bites or use inhouse panelization by JLCPCB (see video about small boards): https://youtu.be/GpR87cdEdZc
 #### Partial assembly
 
 As for now JLCPCB only can do partial assembly, they don't have nRF52840 and USB connectors in their inventory:
