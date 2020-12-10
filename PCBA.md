@@ -80,6 +80,8 @@ As to date there was only 689 Basic components in the [JLCPCB library](https://j
 
 See BlueMicro840 setup for JLCPCB (use provided gerbers for the PCB, BlueMicro840.csv and BlueMicro840-all-pos.csv for BOM and CPL).
 
+![](https://store.jpconstantineau.com/img/BlueMicro840_Small.jpg)
+
 * https://github.com/jpconstantineau/NRF52-Board/tree/master/BlueMicro840 (repository)
 * https://store.jpconstantineau.com/#/group/bluemicro (prebuilt boards store)
 
