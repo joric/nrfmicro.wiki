@@ -8,6 +8,8 @@ PCBA (Printed Circuit Board Assembly), or SMT (Surface Mount Technology) assembl
 - [Schematic](#schematic)
 - [Manufacturers](#manufacturers)
   * [JLCPCB](#jlcpcb)
+    + [Updates](#updates)
+    + [Built-in USB-C connectors](#built-in-usb-c-connectors)
     + [Partial assembly](#partial-assembly)
     + [Links](#links)
     + [JLCPCB setup](#jlcpcb-setup)
@@ -35,6 +37,8 @@ Schematic is mostly taken from the [reference layouts](http://infocenter.nordics
 ### JLCPCB
 
 **TL;DR: JLCPCB SMT assembly can't do shit. Super limited inventory that you can't expand, sourcing is impossible.**
+
+#### Updates
 
 **Upd. Nov. 2020: they started assembling boards with black mask, only green boards were available back then.**
 
