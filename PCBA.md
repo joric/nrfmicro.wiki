@@ -84,6 +84,7 @@ See BlueMicro840 setup for JLCPCB (use provided gerbers for the PCB, BlueMicro84
 * https://store.jpconstantineau.com/#/group/bluemicro (prebuilt boards store)
 
 **30 fully preassembled boards (except USB-C and E73 module) will cost about $54.95 plus shipping (E73 modules and top-mount USB-C from aliexpress will cost another $150 for 30 pcs)**
+
 This is for 30 pcs, including PCB cost, parts and assembly:
 
 ![bluemicro840 order](https://i.imgur.com/nrEqvNP.jpg)
