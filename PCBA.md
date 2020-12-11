@@ -54,6 +54,7 @@ There's been reports that selecting black mask still doesn't work (gives an erro
 ![](https://i.imgur.com/QeKrbbz.jpg)
 
 **Upd. 10 Dec. 2020: they REMOVED nRF52840. Sad!**
+**Upd. 11 Dec. 2020: they ADDED nRF52840 back**
 
 #### Built-in USB-C connectors
 
