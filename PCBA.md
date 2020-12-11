@@ -69,7 +69,7 @@ PCB connectors will work with 0.8 mm PCBs only (preferably even 0.7-0.6 mm).
 
 #### nRF52840
 
-**Upd. 5 Dec. 2020: they got nRF52840 in their extended inventory (pretty cheap also).**
+**Upd. 5 Dec. 2020: they got nRF52840 in their extended inventory.**
 
 * https://jlcpcb.com/parts/componentSearch?searchTxt=nrf52840 ($3.6102 a pcs)
 
