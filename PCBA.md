@@ -51,6 +51,10 @@ There's been reports that selecting black mask still doesn't work (error on subm
 
 Also they apparently don't do 0.8 mm so no PCB connectors. 
 
+There's also a problem with 20x20 mm min size limitation (pro micro is 18 mm wide). You can try adding tooling holes, grouping two boards into one with mouse bites or use inhouse panelization by JLCPCB (see video about small boards): https://youtu.be/GpR87cdEdZc
+
+[![20x20 mm panelization](https://i.imgur.com/dhUlb6v.jpg)](https://youtu.be/GpR87cdEdZc)
+
 #### nRF52840
 
 **Upd. 5 Dec. 2020: they got nRF52840 in their extended inventory (pretty cheap also).**
@@ -65,6 +69,12 @@ Also they apparently don't do 0.8 mm so no PCB connectors.
 
 Hope it stays there for a while.
 
+Note nRF52840 doesn't need in-pad-vias, just can short a few pads to route out reset, etc. (see [nRF52840 dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle)). I've managed to do that with 0.15 tracks, 0.15 spacing, 0.6 vias and 0.3 via drills so no added cost at all.
+
+![aqfn-73 routing](https://i.imgur.com/d4kCGX6.jpg)
+
+You can route all the pins if you cut out the rectangle in the middle. it does nothing aside from heat dissipation, you can trim it substantially (don't forget to put 4x4 grid of ground vias to this polygon for better shielding/thermal mass).
+
 #### Connectors
 
 **Upd. 10 Dec. 2020: they DON'T do 0.8 mm PCBs, only "1.0/1.2/1.6mm thickness and 1oz copper" so PCB connectors won't work**
@@ -78,16 +88,6 @@ See https://www.40percent.club/2020/08/gherkin-express.html
 * https://github.com/Pinuct/Eagle_PCB_USB_connectors
 
 ![nrfmicro with pcb usb-c](https://i.imgur.com/y9cmg6J.jpg)
-
-Note nRF52840 doesn't need in-pad-vias, just can short a few pads to route out reset, etc. (see [nRF52840 dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle)). I've managed to do that with 0.15 tracks, 0.15 spacing, 0.6 vias and 0.3 via drills so no added cost at all.
-
-![aqfn-73 routing](https://i.imgur.com/d4kCGX6.jpg)
-
-You can route all the pins if you cut out the rectangle in the middle. it does nothing aside from heat dissipation, you can trim it substantially (don't forget to put 4x4 grid of ground vias to this polygon for better shielding/thermal mass).
-
-There's a problem with 20x20 mm min size limitation (pro micro is 18 mm wide). You can try adding tooling holes, grouping two boards into one with mouse bites or use inhouse panelization by JLCPCB (see video about small boards): https://youtu.be/GpR87cdEdZc
-
-[![20x20 mm panelization](https://i.imgur.com/dhUlb6v.jpg)](https://youtu.be/GpR87cdEdZc)
 
 #### Partial assembly
 
