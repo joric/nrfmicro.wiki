@@ -53,7 +53,7 @@ Also they apparently don't do 0.8 mm so no PCB connectors.
 
 #### nRF52840
 
-**Upd. 5 Dec. 2020: they got nRF52840 in their extended inventory (sadly they still don't solder usb connectors).**
+**Upd. 5 Dec. 2020: they got nRF52840 in their extended inventory (pretty cheap also).**
 
 * https://jlcpcb.com/parts/componentSearch?searchTxt=nrf52840 ($3.6102 a pcs)
 
