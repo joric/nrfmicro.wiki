@@ -8,7 +8,7 @@ PCBA (Printed Circuit Board Assembly), or SMT (Surface Mount Technology) assembl
 - [Schematic](#schematic)
 - [Manufacturers](#manufacturers)
   * [JLCPCB](#jlcpcb)
-    + [Built-in USB-C connectors](#built-in-usb-c-connectors)
+    + [USB-C connectors](#usb-c-connectors)
     + [Partial assembly](#partial-assembly)
     + [Links](#links)
     + [JLCPCB setup](#jlcpcb-setup)
@@ -56,7 +56,7 @@ There's been reports that selecting black mask still doesn't work (gives an erro
 **Upd. 10 Dec. 2020: they REMOVED nRF52840. Sad!**
 **Upd. 11 Dec. 2020: they ADDED nRF52840 back**
 
-#### Built-in USB-C connectors
+#### USB-C connectors
 
 You can try PCB USB-C connectors library to make complete boards (needs 0.8 mm PCB to work with USB-C connectors).
 
