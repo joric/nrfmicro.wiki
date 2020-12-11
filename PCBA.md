@@ -62,7 +62,7 @@ There are no connectors in the JLCPCB inventory. You can try PCB USB-C connector
 
 **Upd. 10 Dec. 2020: they DON'T do 0.8 mm PCBs, only "1.0/1.2/1.6mm thickness and 1oz copper" so no PCB connectors.**
 
-PCB connectors will work with 0.8 mm PCBs only (preferably even 0.7-0.6 mm).
+PCB connectors will work with 0.8 mm PCBs only (preferably even 0.7-0.6 mm). JLCPCB unfortunately only allows >=1.0mm for SMT.
 
 ![nrfmicro with pcb usb-c](https://i.imgur.com/y9cmg6J.jpg)
 
