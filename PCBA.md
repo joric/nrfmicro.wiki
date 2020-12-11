@@ -49,8 +49,6 @@ There's been reports that selecting black mask still doesn't work (error on subm
 
 ![](https://i.imgur.com/XHafAoW.png)
 
-Also they apparently don't do 0.8 mm so no PCB connectors. 
-
 There's also a problem with 20x20 mm min size limitation (pro micro is 18 mm wide). You can try adding tooling holes, grouping two boards into one with mouse bites or use inhouse panelization by JLCPCB (see video about small boards): https://youtu.be/GpR87cdEdZc
 
 [![20x20 mm panelization](https://i.imgur.com/dhUlb6v.jpg)](https://youtu.be/GpR87cdEdZc)
