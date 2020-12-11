@@ -8,6 +8,7 @@ PCBA (Printed Circuit Board Assembly), or SMT (Surface Mount Technology) assembl
 - [Schematic](#schematic)
 - [Manufacturers](#manufacturers)
   * [JLCPCB](#jlcpcb)
+    + [PCBs](#pcbs)
     + [nRF52840](#nrf52840)
     + [USB-C connectors](#usb-c-connectors)
     + [Partial assembly](#partial-assembly)
@@ -38,13 +39,17 @@ Schematic is mostly taken from the [reference layouts](http://infocenter.nordics
 
 **TL;DR: JLCPCB SMT assembly can't do shit. Super limited inventory that you can't expand, sourcing is impossible.**
 
+#### PCBs
+
 **Upd. Nov. 2020: they started assembling boards with black mask, only green boards were available back then.**
 
 * https://jlcpcb.com/smt-assembly
 
-There's been reports that selecting black mask still doesn't work (gives an error on submit).
+There's been reports that selecting black mask still doesn't work (error on submit).
 
 ![](https://i.imgur.com/XHafAoW.png)
+
+Also they apparently don't do 0.8 mm so no PCB connectors. 
 
 #### nRF52840
 
