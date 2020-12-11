@@ -9,8 +9,8 @@ PCBA (Printed Circuit Board Assembly), or SMT (Surface Mount Technology) assembl
 - [Manufacturers](#manufacturers)
   * [JLCPCB](#jlcpcb)
     + [PCBs](#pcbs)
-    + [nRF52840](#nrf52840)
     + [Connectors](#connectors)
+    + [nRF52840](#nrf52840)
     + [Partial assembly](#partial-assembly)
     + [Links](#links)
     + [JLCPCB setup](#jlcpcb-setup)
@@ -54,6 +54,20 @@ Also they apparently don't do 0.8 mm so no PCB connectors.
 There's also a problem with 20x20 mm min size limitation (pro micro is 18 mm wide). You can try adding tooling holes, grouping two boards into one with mouse bites or use inhouse panelization by JLCPCB (see video about small boards): https://youtu.be/GpR87cdEdZc
 
 [![20x20 mm panelization](https://i.imgur.com/dhUlb6v.jpg)](https://youtu.be/GpR87cdEdZc)
+#### Connectors
+
+There's no connectors in the JLCPCB inventory. You can try PCB USB-C connectors library to make complete boards (needs 0.8 mm PCB to work with USB-C connectors).
+
+See https://www.40percent.club/2020/08/gherkin-express.html
+
+PCB connectors will work with 0.8 mm PCBs only (preferably even 0.7-0.6 mm).
+
+**Upd. 10 Dec. 2020: they DON'T do 0.8 mm PCBs, only "1.0/1.2/1.6mm thickness and 1oz copper" so no PCB connectors.**
+
+* https://github.com/Pinuct/Eagle_PCB_USB_connectors
+
+![nrfmicro with pcb usb-c](https://i.imgur.com/y9cmg6J.jpg)
+
 
 #### nRF52840
 
@@ -75,19 +89,6 @@ Note nRF52840 doesn't need in-pad-vias, just can short a few pads to route out r
 
 You can route all the pins if you cut out the rectangle in the middle. it does nothing aside from heat dissipation, you can trim it substantially (don't forget to put 4x4 grid of ground vias to this polygon for better shielding/thermal mass).
 
-#### Connectors
-
-There's no connectors in the JLCPCB inventory. You can try PCB USB-C connectors library to make complete boards (needs 0.8 mm PCB to work with USB-C connectors).
-
-See https://www.40percent.club/2020/08/gherkin-express.html
-
-PCB connectors will work with 0.8 mm PCBs only (preferably even 0.7-0.6 mm).
-
-**Upd. 10 Dec. 2020: they DON'T do 0.8 mm PCBs, only "1.0/1.2/1.6mm thickness and 1oz copper" so no PCB connectors.**
-
-* https://github.com/Pinuct/Eagle_PCB_USB_connectors
-
-![nrfmicro with pcb usb-c](https://i.imgur.com/y9cmg6J.jpg)
 
 #### Partial assembly
 
