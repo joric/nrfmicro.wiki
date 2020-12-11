@@ -56,8 +56,9 @@ There's also a problem with 20x20 mm min size limitation (pro micro is 18 mm wid
 
 There are no connectors in the JLCPCB inventory. You can try PCB USB-C connectors library to make complete boards.
 
-* https://github.com/Pinuct/Eagle_PCB_USB_connectors
 * https://www.40percent.club/2020/08/gherkin-express.html
+* https://github.com/Pinuct/Eagle_PCB_USB_connectors
+* https://www.snapeda.com/parts/add (eagle converter)
 
 **Upd. 10 Dec. 2020: they DON'T do 0.8 mm PCBs, only "1.0/1.2/1.6mm thickness and 1oz copper" so no PCB connectors.**
 
