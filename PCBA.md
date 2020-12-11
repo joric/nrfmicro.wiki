@@ -104,10 +104,10 @@ As to date there was only 689 Basic components in the [JLCPCB library](https://j
 
 See BlueMicro840 setup for JLCPCB (use provided gerbers for the PCB, BlueMicro840.csv and BlueMicro840-all-pos.csv for BOM and CPL).
 
-![](https://store.jpconstantineau.com/img/BlueMicro840_Small.jpg)
-
 * https://github.com/jpconstantineau/NRF52-Board/tree/master/BlueMicro840 (repository)
 * https://store.jpconstantineau.com/#/group/bluemicro (prebuilt boards store)
+
+![](https://store.jpconstantineau.com/img/BlueMicro840V0.3VDDH.PNG)
 
 **30 fully preassembled boards (except USB-C and E73 module) will cost about $54.95 plus shipping (E73 modules and top-mount USB-C from aliexpress will cost another $150 for 30 pcs)**
 
