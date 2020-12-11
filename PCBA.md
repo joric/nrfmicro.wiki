@@ -37,7 +37,7 @@ Schematic is mostly taken from the [reference layouts](http://infocenter.nordics
 
 ### JLCPCB
 
-**TL;DR: JLCPCB SMT assembly can't do shit. Super limited inventory that you can't expand, sourcing is impossible.**
+**TL;DR: JLCPCB SMT assembly can't do much. Super limited inventory that you can't expand, sourcing is impossible.**
 
 #### PCBs
 
