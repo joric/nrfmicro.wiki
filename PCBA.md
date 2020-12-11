@@ -45,7 +45,7 @@ Schematic is mostly taken from the [reference layouts](http://infocenter.nordics
 
 * https://jlcpcb.com/smt-assembly
 
-There's been reports that selecting black mask still doesn't work (error on submit).
+It's been reported that selecting black mask still doesn't work (error on submit).
 
 ![](https://i.imgur.com/XHafAoW.png)
 
@@ -54,7 +54,7 @@ There's also a problem with 20x20 mm min size limitation (pro micro is 18 mm wid
 [![20x20 mm panelization](https://i.imgur.com/dhUlb6v.jpg)](https://youtu.be/GpR87cdEdZc)
 #### Connectors
 
-There's no connectors in the JLCPCB inventory. You can try PCB USB-C connectors library to make complete boards.
+There are no connectors in the JLCPCB inventory. You can try PCB USB-C connectors library to make complete boards.
 
 * https://github.com/Pinuct/Eagle_PCB_USB_connectors
 * https://www.40percent.club/2020/08/gherkin-express.html
