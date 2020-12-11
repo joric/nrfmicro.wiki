@@ -10,7 +10,7 @@ PCBA (Printed Circuit Board Assembly), or SMT (Surface Mount Technology) assembl
   * [JLCPCB](#jlcpcb)
     + [PCBs](#pcbs)
     + [nRF52840](#nrf52840)
-    + [USB-C connectors](#usb-c-connectors)
+    + [Connectors](#connectors)
     + [Partial assembly](#partial-assembly)
     + [Links](#links)
     + [JLCPCB setup](#jlcpcb-setup)
@@ -65,7 +65,7 @@ Also they apparently don't do 0.8 mm so no PCB connectors.
 
 Hope it stays there for a while.
 
-#### USB-C connectors
+#### Connectors
 
 **Upd. 10 Dec. 2020: they DON'T do 0.8 mm PCBs, only "1.0/1.2/1.6mm thickness and 1oz copper" so PCB connectors won't work**
 
