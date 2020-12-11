@@ -62,7 +62,7 @@ Hope it stays there for a while.
 
 #### USB-C connectors
 
-**Upd. 10 Dec. 2020: they DON'T do 0.8 mm PCBs ("Green/Black solder mask, 1.0/1.2/1.6mm thickness and 1oz copper") so PCB connectors won't work**
+**Upd. 10 Dec. 2020: they DON'T do 0.8 mm PCBs, only "1.0/1.2/1.6mm thickness and 1oz copper" so PCB connectors won't work**
 
 This will work with 0.8 mm PCBs only (preferably even 0.7-0.6 mm).
 
