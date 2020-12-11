@@ -107,6 +107,9 @@ See BlueMicro840 setup for JLCPCB (use provided gerbers for the PCB, BlueMicro84
 * https://github.com/jpconstantineau/NRF52-Board/tree/master/BlueMicro840 (repository)
 * https://store.jpconstantineau.com/#/group/bluemicro (prebuilt boards store)
 
+Bluemicro840 is double sided, one side is for SMT assembly the second is for module and connector (this is BlueMicro840 VDDH version 0.3 on the picture,
+but BlueMicro840 v1.x is about the same).
+
 ![](https://store.jpconstantineau.com/img/BlueMicro840V0.3VDDH.PNG)
 
 **30 fully preassembled boards (except USB-C and E73 module) will cost about $54.95 plus shipping (E73 modules and top-mount USB-C from aliexpress will cost another $150 for 30 pcs)**
