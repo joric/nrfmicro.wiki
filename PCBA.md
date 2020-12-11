@@ -77,13 +77,13 @@ You can route all the pins if you cut out the rectangle in the middle. it does n
 
 #### Connectors
 
-**Upd. 10 Dec. 2020: they DON'T do 0.8 mm PCBs, only "1.0/1.2/1.6mm thickness and 1oz copper" so no PCB connectors**
-
-This will work with 0.8 mm PCBs only (preferably even 0.7-0.6 mm).
-
-See PCB USB-C connectors library to make complete boards (needs 0.8 mm PCB to work with USB-C connectors).
+There's no connectors in the JLCPCB inventory. You can try PCB USB-C connectors library to make complete boards (needs 0.8 mm PCB to work with USB-C connectors).
 
 See https://www.40percent.club/2020/08/gherkin-express.html
+
+PCB connectors will work with 0.8 mm PCBs only (preferably even 0.7-0.6 mm).
+
+**Upd. 10 Dec. 2020: they DON'T do 0.8 mm PCBs, only "1.0/1.2/1.6mm thickness and 1oz copper" so no PCB connectors.**
 
 * https://github.com/Pinuct/Eagle_PCB_USB_connectors
 
