@@ -73,9 +73,9 @@ PCB connectors will work with 0.8 mm PCBs only (preferably even 0.7-0.6 mm).
 
 ![](https://i.imgur.com/QeKrbbz.jpg)
 
-**Upd. 10 Dec. 2020: they REMOVED nRF52840. Sad!**
+**Upd. 10 Dec. 2020: nRF52840 REMOVED. Sad!**
 
-**Upd. 11 Dec. 2020: they ADDED nRF52840 back!**
+**Upd. 11 Dec. 2020: nRF52840 ADDED back.**
 
 Hope it stays there for a while.
 
