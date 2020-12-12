@@ -10,8 +10,8 @@ Download nRFMicro binary here (I [forked](https://github.com/joric/circuitpython
 
 A minimal code that runs OLED, RGB, BLE, USB and key matrix and doesn't weight a ton (copy to the Python USB drive):
 
-* https://gist.github.com/joric/327fafcf40a8a8ccb93c9b7eb631100b
-* https://github.com/adafruit/Adafruit_CircuitPython_framebuf/raw/master/examples/font5x8.bin (put in root)
+* https://gist.github.com/joric/327fafcf40a8a8ccb93c9b7eb631100b (/code.py)
+* https://github.com/adafruit/Adafruit_CircuitPython_framebuf/raw/master/examples/font5x8.bin (/font5x8.bin)
 
 ## Building
 
