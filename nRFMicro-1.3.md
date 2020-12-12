@@ -95,6 +95,8 @@ That didn't help. I got absolutely no results whatsoever. Not yet tried (in no p
 * Desoldering RGB LEDs or trying a new keyboard without RGB (doesn't seem related)
 * Replacing schottky diodes (1N5819) with 1n4148 on the keyboard matrix (works fine with Pro Micro though)
 
+**Upd. reportedly change diode direction from row2col to col2row fixes the issue (you can't change diode direction on corne though).**
+
 ### Capacitors issue
 
 There are no capacitors on the 1.3 board. E73 modules already has a few large 4.7uF inside the module, one is on the VDD pin. So all the regulated stuff on the output is covered with a large 4.7 uF cap.
