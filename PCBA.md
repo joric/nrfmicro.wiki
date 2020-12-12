@@ -60,12 +60,12 @@ There are no connectors in the JLCPCB inventory. You can try PCB USB-C connector
 * https://github.com/Pinuct/Eagle_PCB_USB_connectors
 * https://www.snapeda.com/parts/add (eagle converter)
 
+PCB connectors will work with 0.8 mm PCBs only (preferably even 0.7-0.6 mm). JLCPCB SMT only allows >=1.0mm. Sad!
+
 * **Upd. 10 Dec. 2020: they DON'T do 0.8 mm PCBs, only "1.0/1.2/1.6mm thickness and 1oz copper" so no PCB connectors.**
 * **Upd. 12 Dec. 2020: got official reply about 0.8 mm pcbs from JLCPCB support.**
 
 _Very sorry that we don't support 0.8mm PCB assembly at present. Since very few customer need this 0.8mm option, if we open it, there is no enough orders for panel production, it will cause very big production cost, so, we don't support 0.8mm assembly now, please kindly understand._
-
-PCB connectors will work with 0.8 mm PCBs only (preferably even 0.7-0.6 mm). JLCPCB SMT only allows >=1.0mm. Sad!
 
 ![nrfmicro with pcb usb-c](https://i.imgur.com/y9cmg6J.jpg)
 
