@@ -1,4 +1,4 @@
-This article is about [nRFMicro 1.2](https://github.com/joric/nrfmicro/releases/tag/1.2) (this is the only board that uses internal nRF5x voltage regulator and unregulated output). There's one kind of major issue - you can't flash bootloader without soldering power directly to 3.3V pad on the Bluetooth module (it runs at 1.8V core voltage by default), so be warned.
+This article is about [nRFMicro 1.2](https://github.com/joric/nrfmicro/releases/tag/1.2) (this is the only board that uses internal nRF5x voltage regulator and unregulated output). There's one kind of major issue - you can't flash bootloader without soldering power directly to 3.3V (it runs at 1.8V core voltage by default), so be warned. There's no 3.3V testpoint so you have to solder directly to the top pad on the Bluetooth module.
 
 Downloads:
 
