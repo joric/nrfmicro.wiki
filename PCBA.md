@@ -43,7 +43,7 @@ Schematic is mostly taken from the [reference layouts](http://infocenter.nordics
 
 * **Upd. Nov. 2020: they started assembling boards with black mask, only green boards were available back then.**
 
-* https://jlcpcb.com/smt-assembly
+See https://jlcpcb.com/smt-assembly
 
 It's been reported that selecting black mask still doesn't work (error on submit).
 
