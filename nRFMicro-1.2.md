@@ -1,4 +1,4 @@
-This article is about [nRFMicro 1.2](https://github.com/joric/nrfmicro/releases/tag/1.2) (this is the only board that uses internal nRF5x voltage regulator and unregulated output). There's one major issue - you can't flash bootloader without soldering power directly to 3.3V pin (it runs at 1.8V core voltage by default).
+This article is about [nRFMicro 1.2](https://github.com/joric/nrfmicro/releases/tag/1.2) (this is the only board that uses internal nRF5x voltage regulator and unregulated output). There's one kind of major issue - you can't flash bootloader without soldering power directly to 3.3V pin (it runs at 1.8V core voltage by default), so be warned.
 
 Downloads:
 
