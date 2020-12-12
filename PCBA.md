@@ -41,7 +41,7 @@ Schematic is mostly taken from the [reference layouts](http://infocenter.nordics
 
 #### PCBs
 
-**Upd. Nov. 2020: they started assembling boards with black mask, only green boards were available back then.**
+* **Upd. Nov. 2020: they started assembling boards with black mask, only green boards were available back then.**
 
 * https://jlcpcb.com/smt-assembly
 
@@ -60,8 +60,8 @@ There are no connectors in the JLCPCB inventory. You can try PCB USB-C connector
 * https://github.com/Pinuct/Eagle_PCB_USB_connectors
 * https://www.snapeda.com/parts/add (eagle converter)
 
-**Upd. 10 Dec. 2020: they DON'T do 0.8 mm PCBs, only "1.0/1.2/1.6mm thickness and 1oz copper" so no PCB connectors.**
-**Upd. 12 Dec. 2020: got official reply about 0.8 mm pcbs from JLCPCB support.**
+* **Upd. 10 Dec. 2020: they DON'T do 0.8 mm PCBs, only "1.0/1.2/1.6mm thickness and 1oz copper" so no PCB connectors.**
+* **Upd. 12 Dec. 2020: got official reply about 0.8 mm pcbs from JLCPCB support.**
 
 _Very sorry that we don't support 0.8mm PCB assembly at present. Since very few customer need this 0.8mm option, if we open it, there is no enough orders for panel production, it will cause very big production cost, so, we don't support 0.8mm assembly now, please kindly understand._
 
@@ -71,15 +71,14 @@ PCB connectors will work with 0.8 mm PCBs only (preferably even 0.7-0.6 mm). JLC
 
 #### nRF52840
 
-**Upd. 5 Dec. 2020: they got nRF52840 in their extended inventory.**
+* **Upd. 5 Dec. 2020: they got nRF52840 in their extended inventory.**
 
-* https://jlcpcb.com/parts/componentSearch?searchTxt=nrf52840 ($3.6102 a pcs)
+See https://jlcpcb.com/parts/componentSearch?searchTxt=nrf52840 ($3.6102 a pcs)
 
 ![](https://i.imgur.com/QeKrbbz.jpg)
 
-**Upd. 10 Dec. 2020: nRF52840 REMOVED. Sad!**
-
-**Upd. 11 Dec. 2020: nRF52840 ADDED back.**
+* **Upd. 10 Dec. 2020: nRF52840 REMOVED. Sad!**
+* **Upd. 11 Dec. 2020: nRF52840 ADDED back.**
 
 Hope it stays there for a while.
 
