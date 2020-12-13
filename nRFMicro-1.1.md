@@ -1,6 +1,6 @@
 ### PCBs
 
-Gerbers are available in the [releases](https://github.com/joric/nrfmicro/releases/tag/1.1) section. This is first release version featuring onboard On/Off switch, battery gauge and reverability. There are almost no issues except battery gauge is kind of leaky (10K/13K divider leaks about 4.2V / 23K = 0.18 mA) but you can turn it off in software by setting analog pin to float).
+Gerbers are available in the [releases](https://github.com/joric/nrfmicro/releases/tag/1.1) section. This is first release version featuring onboard On/Off switch, battery gauge and reverability. There are almost no issues except battery gauge is kind of leaky (10K/13K divider leaks about 4.2V / 23K = 0.18 mA) but you can turn it off in software by setting digital pin to float).
 
 PCB gerbers for version 1.1 are also published on PCBS.io. I tried OSHPark's "After Dark" option (clear mask, black substrate) but the black mask on PCBS.io seems more practical. You may download or order it here:
 
