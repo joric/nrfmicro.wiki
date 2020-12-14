@@ -73,6 +73,8 @@ While 0.8mm is not ideal and puts some stress (0.7mm is better) it still works w
 
 _Very sorry that we don't support 0.8mm PCB assembly at present. Since very few customer need this 0.8mm option, if we open it, there is no enough orders for panel production, it will cause very big production cost, so, we don't support 0.8mm assembly now, please kindly understand._
 
+Example board, uses USB_TYPE_C_W_2.0_2 from [Eagle USB-C library](https://github.com/Pinuct/Eagle_PCB_USB_connectors):
+
 ![nrfmicro with pcb usb-c](https://i.imgur.com/y9cmg6J.jpg)
 
 #### nRF52840
