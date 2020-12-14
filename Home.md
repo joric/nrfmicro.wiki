@@ -21,7 +21,7 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 * **Do you sell them?**
 * No. It's a DIY project for kids. It's NOT suitable for mass production. See [[PCBA]].
 * **Do I still need TRRS cable for the wireless split keyboard?**
-* No, it uses wireless serial. Cables are supported in wired mode (no charging over TRRS though).
+* No, it uses wireless serial on a second channel. Cables are supported too (no charging over TRRS though).
 * **What's the battery life?**
 * 2 weeks on a 100 mAh battery, a year on a 2500 mAh battery. Charger is built in.
 * **Is there a lag while typing?**
@@ -36,7 +36,7 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 * **Why the board is single sided, is it for the automated assembly?**
 * It's NOT automated assembly compatible at all. It's just trying to be as thin as Pro Micro.
 * **I'm designing my keyboard specifically for your controller, where to get footprints?**
-* Please stop. This board is nothing but a drop-in Pro Micro replacement, use Pro Micro footprints.
+* Please stop. This board is a drop-in Pro Micro replacement, use Pro Micro footprints.
 * **What are the EXT_VCC and EXT_GND? Are they the same pins as VCC and GND?**
 * Yes. Power output is sofware-controlled to save battery (RGB LEDs draw up to 1 mA each when off).
 * **What are you using to render pictures for GitHub?**
