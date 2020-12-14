@@ -62,6 +62,12 @@ There are no connectors in the JLCPCB inventory. You can try PCB USB-C connector
 
 PCB connectors will work with 0.8 mm PCBs only (preferably even 0.7-0.6 mm). JLCPCB SMT only allows >=1.0mm. Sad!
 
+While 0.8mm is not ideal (0.7mm is better) it still should work with standard USB-C connectors.
+
+* See [USB Type-C Specification Release 1.2.pdf](https://github.com/Pinuct/Eagle_PCB_USB_connectors/blob/master/micro%20USB%20type%20c/USB%20Type-C%20Specification%20Release%201.2.pdf), page 46:
+
+![0.8mm opening](https://i.imgur.com/wIhDuHV.png)
+
 * **Upd. 10 Dec. 2020: they DON'T do 0.8 mm PCBs, only "1.0/1.2/1.6mm thickness and 1oz copper" so no PCB connectors.**
 * **Upd. 12 Dec. 2020: got official reply about 0.8 mm pcbs from JLCPCB support.**
 
