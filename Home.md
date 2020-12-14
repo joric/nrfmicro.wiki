@@ -23,7 +23,7 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 * **Do I still need TRRS cable for the wireless split keyboard?**
 * No, it uses wireless link between the halves. Cables are supported too (no charging over TRRS though).
 * **What's the battery life?**
-* 2 weeks on a 100 mAh battery, a year on a 2500 mAh battery. Charger is built in.
+* 2 weeks on a 100 mAh battery, a year on a 2500 mAh battery (2xAA). Charger is built in.
 * **Is there a lag while typing?**
 * BLE devices can reach a latency of 1.3 ms, so no, there's virtually no lag.
 * **Can it switch between bluetooth devices?**
