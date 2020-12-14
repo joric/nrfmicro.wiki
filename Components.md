@@ -1,4 +1,4 @@
-This article is about components in general. See particular version for BOM. Also see [[Soldering]].
+This article is about components in general and their substitutes. See [releases](https://github.com/joric/nrfmicro/releases) section for BOM. Also see [[Soldering]].
 
 ## Codes
 
