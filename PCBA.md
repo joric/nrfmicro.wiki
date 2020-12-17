@@ -73,11 +73,11 @@ While 0.8mm is not ideal and puts some stress (0.7mm is better) it still works w
 
 _Very sorry that we don't support 0.8mm PCB assembly at present. Since very few customer need this 0.8mm option, if we open it, there is no enough orders for panel production, it will cause very big production cost, so, we don't support 0.8mm assembly now, please kindly understand._
 
-See [Eagle USB-C library](https://github.com/Pinuct/Eagle_PCB_USB_connectors).
-
 You can also try combining footprints so you can just break the middle leaf off and solder midmount connector:
 
 ![nrfmicro with pcb usb-c](https://i.imgur.com/ydQz0zk.png)
+
+See [Eagle USB-C library](https://github.com/Pinuct/Eagle_PCB_USB_connectors).
 
 #### nRF52840
 
