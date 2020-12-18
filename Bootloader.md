@@ -84,7 +84,7 @@ This bootloader can be used for OTA (Over The Air) wireless updates but I haven'
 
 * `DFU = LOW and FRST = LOW`: Enter bootloader with OTA, to upgrade with a mobile application such as Nordic nrfConnect/Toolbox
 
-You'd need to short two pins to grounkd, 0.12 is FRST and 0.11 is DFU in pca10056. Mind that 0.11 does not exist on E73 module so it would need recompiling the bootloader (look for BUTTON_1 in these files):
+You'd need to short two pins to ground, 0.12 is FRST and 0.11 is DFU in pca10056. Mind that 0.11 does not exist on E73 module so it would need recompiling the bootloader (look for BUTTON_1 in these files):
 
 * https://github.com/adafruit/Adafruit_nRF52_Bootloader/src/boards/boards.h
 * https://github.com/adafruit/Adafruit_nRF52_Bootloader/src/boards/pca10056/board.h
