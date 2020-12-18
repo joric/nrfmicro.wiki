@@ -26,7 +26,7 @@ Bluepill needs a one-time upgrade to the Blackmagic probe via UART adapter, but 
 * Download to device [blackmagic.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic.bin) at 0x8002000 with "Erase necessary pages" option.
 * Put Bluepill jumpers back to the operational mode (BOOT0 jumper=0, BOOT1 jumper=0).
 * Remove UART adapter, plug in Bluepill to the computer via its own onboard USB.
-* Update USB drivers with libusb-win32 from [Zadig](https://zadig.akeo.ie/) to get the ID mapped to the USB driver.
+* Update USB drivers with libusb-win32 from [Zadig](https://zadig.akeo.ie/) (Options - List All Devices).
 
 ##### Possible issues
 
