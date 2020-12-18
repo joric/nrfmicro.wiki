@@ -1,5 +1,5 @@
 ## Build log
-* 2020-12-18 - Got 1.4 from PCBWay, ordered Oct 29, got Dec 18 so 50 days. Quality is fine, good silk. [my picture](https://i.imgur.com/8fIbN9M.jpg)
+* 2020-12-18 - Got 1.4 from PCBWay, that took 50 days. Quality is fine, 0.8mm, good silk. [my picture](https://i.imgur.com/8fIbN9M.jpg)
 * 2020-12-05 - JLCPCB got nRF52840 https://jlcpcb.com/parts/componentSearch?searchTxt=nrf52840. See [[PCBA]].
 * 2020-11-28 - Another failed PCB from OSHPark (old batch, fixed now). Not my picture: https://i.imgur.com/99t82Xc.jpg
 * 2020-11-20 - Updated [[nRFMicro 1.4]] OSHPark and gerbers because JLCPCB cuts through drills (-0.15mm) ([not my picture](https://i.imgur.com/QrqCVrc.png)).
