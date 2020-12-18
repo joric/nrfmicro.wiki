@@ -26,9 +26,9 @@ Use RAW and GND or B+ and B- pins for the battery (those pairs of pins are inter
 
 Note that a few keyboards have RAW and VCC pins connected together (namely [Helix](https://github.com/MakotoKurauchi/helix) and [Gherkin](http://www.40percent.club/2016/11/gherkin.html)). You may just not solder RAW pin to the keyboard as a workaround.
 
-* https://youtu.be/CsANtp6a3YU?t=166
-
 ### Video
+
+* https://youtu.be/CsANtp6a3YU?t=166
 
 [![](https://i.imgur.com/ZJabnat.jpg)](https://youtu.be/CsANtp6a3YU?t=166)
 
