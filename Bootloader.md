@@ -2,7 +2,7 @@ New E73 modules sell clean without any bootloader and also write-protection lock
 
 * [pca10056_bootloader-0.2.10_s140_6.1.1.hex](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.2.11/pca10056_bootloader-0.2.11_s140_6.1.1.hex) for nRFMicro 0.01+ (all nRF52840-based boards)
 
-With this bootloader you would be able to just press reset twice and drop .uf2 user firmware to the USB drive.
+With this bootloader you could just press reset twice and drop .uf2 user firmware to the USB drive.
 
 ## SWD Programmers
 
