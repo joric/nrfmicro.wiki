@@ -41,11 +41,14 @@ Schematic is mostly taken from the [reference layouts](http://infocenter.nordics
 
 #### nRF52840
 
-* **Upd. 19 Dec. 2020: they got [e73 nR52840 modules](https://jlcpcb.com/parts/componentSearch?searchTxt=e73) in their extended inventory**
+* **Upd. 19 Dec. 2020: they got e73 nR52840 modules in their extended inventory**
+See https://jlcpcb.com/parts/componentSearch?searchTxt=e73
 
 ![e73-modules-screenshot](https://i.imgur.com/DqF7uJ4.jpg)
 
-* **Upd. 5 Dec. 2020: they got [nRF52840 MCUs](https://jlcpcb.com/parts/componentSearch?searchTxt=nrf52840) in their extended inventory.**
+* **Upd. 5 Dec. 2020: they got nRF52840 MCUs in their extended inventory.**
+
+See https://jlcpcb.com/parts/componentSearch?searchTxt=nrf52840
 
 ![nrf52840 mcu screenshot](https://i.imgur.com/QeKrbbz.jpg)
 
