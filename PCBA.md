@@ -8,9 +8,9 @@ PCBA (Printed Circuit Board Assembly), or SMT (Surface Mount Technology) assembl
 - [Schematic](#schematic)
 - [Manufacturers](#manufacturers)
   * [JLCPCB](#jlcpcb)
+    + [nRF52840](#nrf52840)
     + [PCBs](#pcbs)
     + [Connectors](#connectors)
-    + [nRF52840](#nrf52840)
     + [Partial assembly](#partial-assembly)
     + [Links](#links)
     + [JLCPCB setup](#jlcpcb-setup)
@@ -38,6 +38,27 @@ Schematic is mostly taken from the [reference layouts](http://infocenter.nordics
 ### JLCPCB
 
 **TL;DR: JLCPCB SMT assembly can't do much. Super limited inventory that you can't expand, sourcing is impossible.**
+
+#### nRF52840
+
+* **Upd. 19 Dec. 2020: they got [e73 nR52840 modules](https://jlcpcb.com/parts/componentSearch?searchTxt=e73) in their extended inventory**
+
+* **Upd. 5 Dec. 2020: they got [nRF52840 MCUs](https://jlcpcb.com/parts/componentSearch?searchTxt=nrf52840) in their extended inventory.**
+
+![](https://i.imgur.com/QeKrbbz.jpg)
+
+* **Upd. 10 Dec. 2020: nRF52840 REMOVED. Sad!**
+* **Upd. 11 Dec. 2020: nRF52840 ADDED back.**
+
+Hope it stays there for a while.
+
+Note nRF52840 doesn't need in-pad-vias, just can short a few pads to route out reset, etc. (see [nRF52840 dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle)). I've managed to do that with 0.15 tracks, 0.15 spacing, 0.6 vias and 0.3 via drills so no added cost at all.
+
+![aqfn-73 routing](https://i.imgur.com/OLN6TWY.png)
+
+You can route all the pins if you cut out the rectangle in the middle. it does nothing aside from heat dissipation, you can trim it substantially (don't forget to put 4x4 grid of ground vias to this polygon for better shielding/thermal mass).
+
+
 
 #### PCBs
 
@@ -78,25 +99,6 @@ You can also try combining footprints so you can just break the middle leaf off 
 ![nrfmicro with pcb usb-c](https://i.imgur.com/ydQz0zk.png)
 
 See [Eagle USB-C library](https://github.com/Pinuct/Eagle_PCB_USB_connectors).
-
-#### nRF52840
-
-* **Upd. 19 Dec. 2020: they got [e73 nR52840 modules](https://jlcpcb.com/parts/componentSearch?searchTxt=e73) in their extended inventory**
-
-* **Upd. 5 Dec. 2020: they got [nRF52840 MCUs](https://jlcpcb.com/parts/componentSearch?searchTxt=nrf52840) in their extended inventory.**
-
-![](https://i.imgur.com/QeKrbbz.jpg)
-
-* **Upd. 10 Dec. 2020: nRF52840 REMOVED. Sad!**
-* **Upd. 11 Dec. 2020: nRF52840 ADDED back.**
-
-Hope it stays there for a while.
-
-Note nRF52840 doesn't need in-pad-vias, just can short a few pads to route out reset, etc. (see [nRF52840 dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle)). I've managed to do that with 0.15 tracks, 0.15 spacing, 0.6 vias and 0.3 via drills so no added cost at all.
-
-![aqfn-73 routing](https://i.imgur.com/OLN6TWY.png)
-
-You can route all the pins if you cut out the rectangle in the middle. it does nothing aside from heat dissipation, you can trim it substantially (don't forget to put 4x4 grid of ground vias to this polygon for better shielding/thermal mass).
 
 
 #### Partial assembly
