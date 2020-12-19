@@ -91,6 +91,10 @@ You'd need to short two pins to ground, 0.12 is FRST and 0.11 is DFU in pca10056
 * https://github.com/adafruit/Adafruit_nRF52_Bootloader/src/boards/boards.h
 * https://github.com/adafruit/Adafruit_nRF52_Bootloader/src/boards/pca10056/board.h
 
+## Video
+
+[![](http://img.youtube.com/vi/hTTLyR1nII0/hqdefault.jpg)](https://youtu.be/hTTLyR1nII0)
+
 ## References
 * https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases
 * https://mvdlande.wordpress.com/2015/10/05/cmsis-dap-on-a-cheap-st-link-v2-mini-adapter
