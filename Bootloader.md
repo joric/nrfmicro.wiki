@@ -33,7 +33,7 @@ Bluepill needs a one-time upgrade to the Blackmagic probe via UART adapter, but 
 * https://github.com/joric/bluetosis/issues/13 (Bluepill is not accesible via UART, revision/resistor issue)
 * https://github.com/joric/bluetosis/wiki/Uploading (MacOS/Linux setup and other SWD programmers)
 
-If you rebuild the Blackmagic binaries they need to be stripped down to 57kb as [here](https://primalcortex.wordpress.com/2017/06/13/building-a-black-magic-debug-probe/) (only stm32f1 and nrf5x supported).
+If you build Blackmagic from scratch it needs to be stripped down to 57kb as [here](https://primalcortex.wordpress.com/2017/06/13/building-a-black-magic-debug-probe/) (only stm32f1 and nrf5x supported).
 
 ## Unlocking nRF52 and flashing bootloader
 
