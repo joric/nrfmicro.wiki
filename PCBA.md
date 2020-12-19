@@ -81,9 +81,9 @@ See [Eagle USB-C library](https://github.com/Pinuct/Eagle_PCB_USB_connectors).
 
 #### nRF52840
 
-* **Upd. 5 Dec. 2020: they got nRF52840 in their extended inventory.**
+* **Upd. 19 Dec. 2020: they got [e73 nR52840 modules](https://jlcpcb.com/parts/componentSearch?searchTxt=e73) in their extended inventory**
 
-See https://jlcpcb.com/parts/componentSearch?searchTxt=nrf52840 ($3.6102 a pcs)
+* **Upd. 5 Dec. 2020: they got [nRF52840 MCUs](https://jlcpcb.com/parts/componentSearch?searchTxt=nrf52840) in their extended inventory.**
 
 ![](https://i.imgur.com/QeKrbbz.jpg)
 
