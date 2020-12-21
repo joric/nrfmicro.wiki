@@ -109,7 +109,7 @@ You can also try using a pfet controlled by a mcu pin with a capacitor in series
 
 ![](https://i.imgur.com/hNSugwp.png)
 
-### Measuring battery voltage while charging
+### Disabling the charger
 
 It's possible to monitor battery voltage accurately while charging. You'd need to disable the charger to see the lipo's actual value.
 
