@@ -135,7 +135,7 @@ There also new BlueNano boards in the repository but they still don't support US
 
 ### Bluephage
 
-Announced 20 Dec 2020 by https://www.reddit.com/user/SouthPawEngineer. Longer than Pro Micro (extra row of pins at the bottom) but it DOES seem to fit Corne (there's about 3mm gap above the OLED connector). Uses mid-mount USB-C connector. Has advanced charger with a battery gauge. Has 2Mb SPI flash on board. Has regulated 3V with power switch on VCC pin and unregulated 5V/4.2V output on a RAW (?) pin. Not sure what does SW pin do. Fuel gauge is probably LC709203 because it's the only one supported by Circuitpython.
+Announced 20 Dec 2020 by https://www.reddit.com/user/SouthPawEngineer. Longer than Pro Micro (extra row of pins at the bottom) but it DOES seem to fit Corne (there's about 3mm of free space). Uses mid-mount USB-C connector. Has advanced charger with a battery gauge. Has 2Mb SPI flash on board. Has regulated 3V with power switch on VCC pin and unregulated 5V/4.2V output on a RAW (?) pin. Not sure what does SW pin do. Fuel gauge is probably LC709203 because it's the only one supported by Circuitpython.
 
 * https://www.reddit.com/r/olkb/comments/kh5g9n/meet_the_bluephage_express_a_bluetooth_keyboard/
 
