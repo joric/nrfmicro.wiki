@@ -115,9 +115,9 @@ _you will need to occasionally stop the charge current to read the battery volta
 
 * https://electronics.stackexchange.com/questions/428217/how-to-measure-the-battery-voltage-while-charging
 
-Currently there's no place on the board for another SOT23 mosfet to cut power off the charger.  Possible solution could be using MCP73811, which has enable pin (CE) and also can digitally switch between 85 mA and 450 mA, that could be useful for handling different batteries (recommended charging current is at most 1x capacity, e.g. 100 mA for 100 mAh battery).
-
 Chargers such as MCP73831 or TP4054 can be disabled by setting PROG ping to float (this is official documented way of disabling those chargers).
+
+Possible solution could be using MCP73811, which has enable pin (CE) and also can digitally switch between 85 mA and 450 mA, that could be useful for handling different batteries (recommended charging current is at most 1x capacity, e.g. 100 mA for 100 mAh battery).
 
 **WARNING: MCP73811 is not MCP73831 compatible, the pinout is different, they work differently!**
 
