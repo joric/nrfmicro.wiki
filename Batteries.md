@@ -117,6 +117,14 @@ _you will need to occasionally stop the charge current to read the battery volta
 
 * https://electronics.stackexchange.com/questions/428217/how-to-measure-the-battery-voltage-while-charging
 
+Without disabling the charger you get somewhat average voltage between 4.2V and the actual battery voltage so you have to account for it.
+
+* For the future builds, note that disabling a charger that uses a pre-defined current set with a PROG resistor (such as TP4054 and MCP73831) is super easy, you don't need MCP73811 with EN pin. Just cut the line after the resistor and put a pin there. Set it to 0 to enable, set it to input (default high-z state) to disable. It's the official documented way to disable a charger.
+
+![](https://i.imgur.com/jSSHjzq.png)
+
+It's probably even better when the charger is disabled by default, people using non-chargeable batteries all the time, getting a Li-Po is somewhat more complicated.
+
 Chargers such as MCP73831 or TP4054 can be disabled by setting PROG ping to float (this is official documented way of disabling those chargers).
 
 Another possible solution could be using MCP73811, which has enable pin (CE) and also can digitally switch between 85 mA and 450 mA, that could be useful for handling different batteries (recommended charging current is at most 1x capacity, e.g. 100 mA for 100 mAh battery).
@@ -150,12 +158,6 @@ Sadly MCP73811 are kind of rare and expensive, the cheapest I could find cost $0
 * There's also MCP73812, it has CE pin but doesn't have digital power selector (charging current is Rprog-controlled).
 
 * There's a whole bunch of SOT-23-5 chargers it seems ([TP4054, TP4055, TP4065](https://www.aliexpress.com/item/4001017358928.html)), all SOT-23-5 all MCP73831 clones. Using MCP73831 at the time probably was a bad decision, it's just that Adafruit feather uses it. It's worth to go with TP4054 next time. The cheapest substitute with the english datasheet is LN2054Y42AMR.
-
-* For the future builds, note that disabling a charger that uses a pre-defined current set with a PROG resistor (such as TP4054 and MCP73831) is super easy, you don't need MCP73811 with EN pin. Just cut the line after the resistor and put a pin there. Set it to 0 to enable, set it to input (default high-z state) to disable. It's the official documented way to disable a charger.
-
-![](https://i.imgur.com/jSSHjzq.png)
-
-It's probably even better when the charger is disabled by default, people using non-chargeable batteries all the time, getting a Li-Po is somewhat more complicated.
 
 * You could try to get rid of the battery measuring voltage divider altogether (minus 2 resistors) and use internal input [VDDHDIV5](https://devzone.nordicsemi.com/f/nordic-q-a/46513/how-to-measure-battery-voltage-4-2v-3-0v-without-external-resistors-on-nrf52840) of SAADC (still needs 10 uH inductor for the high voltage mode). Sadly, without the divider you can't measure the battery when the USB is on.
 
