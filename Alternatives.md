@@ -135,7 +135,7 @@ There also new BlueNano boards in the repository but they still don't support US
 
 ### Bluephage
 
-Announced 20 Dec 2020 by https://www.reddit.com/user/SouthPawEngineer. Longer than Pro Micro (as one extra row) but it does seem to fit Corne (there's some space for the extra row at the bottom). Has advanced charger with a battery gauge. Has 2Mb SPI flash on board.
+Announced 20 Dec 2020 by https://www.reddit.com/user/SouthPawEngineer. Longer than Pro Micro (as one extra row) but it does seem to fit Corne (there's some space for the extra row at the bottom). Uses mid-mount USB-C connector. Has advanced charger with a battery gauge. Has 2Mb SPI flash on board. Has regulated 3V with power switch on VCC pin and unregulated output on a RAW pin.
 
 * https://www.reddit.com/r/olkb/comments/kh5g9n/meet_the_bluephage_express_a_bluetooth_keyboard/
 
