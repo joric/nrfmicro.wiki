@@ -6,7 +6,7 @@
   * [Charging](#charging)
 - [Non-chargeable batteries](#non-chargeable-batteries)
 - [Misc](#misc)
-  * [Measuring battery voltage](#measuring battery voltage)
+  * [Measuring battery voltage](#measuring-battery-voltage)
   * [Disabling the charger](#disabling-the-charger)
   * [Other chargers](#other-chargers)
   * [Fuel gauges](#fuel-gauges)
