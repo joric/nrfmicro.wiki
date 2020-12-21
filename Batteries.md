@@ -101,7 +101,7 @@ If we assume that the voltage range of the Lithium battery is 2.7 V - 4.2 V, i.e
 
 ![](https://devzone.nordicsemi.com/cfs-file/__key/communityserver-blogs-components-weblogfiles/00-00-00-00-04-DZ-943/0172.schemeit_2D00_project-_2800_8_2900_.png)
 
-(Leakage current 4.2V / (10MOhm + 4MOhm) = 300nA)
+R1=4M, R2=10M, Cext=10nF, Csample=2.5pf, leakage current 4.2V / (10MOhm + 4MOhm) = 300nA
 
 You can also try using a pfet controlled by a mcu pin with a capacitor in series, that way there's no leakage, apart from the iq from the pfet (via @gms):
 
