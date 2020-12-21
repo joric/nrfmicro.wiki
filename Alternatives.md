@@ -4,6 +4,7 @@
   * [BLE-Micro-Pro](#ble-micro-pro)
   * [nice!nano](#nicenano)
   * [BlueMicro](#bluemicro)
+  * [BluePhage](#bluephage)
   * [Adafruit ItsyBitsy nRF52840 Express](#adafruit-itsybitsy-nrf52840-express)
   * [Adafruit Feather nRF52840 Express](#adafruit-feather-nrf52840-express)
   * [Particle.io Xenon](#particleio-xenon)
@@ -131,6 +132,25 @@ There are also old Bluemicros that do NOT support wired connection (uses nRF5283
 There also new BlueNano boards in the repository but they still don't support USB connectivity (nRF52832-based).
 
 ![](https://i.imgur.com/rNmEYr4.jpg)
+
+### Bluephage
+
+Announced 20 Dec 2020 by https://www.reddit.com/user/SouthPawEngineer. Longer than Pro Micro (+1 extra row), so it won't fit most existing keyboards.
+Has advanced charger with a battery gauge. USB-C connector shifted down one row of pins.
+
+* https://www.reddit.com/r/olkb/comments/kh5g9n/meet_the_bluephage_express_a_bluetooth_keyboard/
+
+_Here's a new Bluetooth controller I made that can replace a Pro Micro, but has plenty of nice extra features to take things to the next level. It uses the same NRF52840 chip that has begun to proliferate all over for use with with these sorts of keyboard microcontrollers.
+
+There are two primary things that set this particular controller apart from the rest: it has a small 2MB SPI Flash chip onboard for program memory. This makes this particular board excellent for use with CircuitPython and the KMK framework, a new firmware that makes it extremely fast and easy to change anything about your keyboard. It also makes it extremely easy to add new modules and ways to interfact with your devices - if you can edit a text file, you can change keymaps, layers, and whatever you want in a flash.
+
+The other significant piece is that this board has a built-in fuel gauge and battery monitoring chip. Most battery-powered controllers use a simple resistor divider to determine how much battery power you have left. The problem with this is while simple, it really isn't all that accurate. This dedicated low power onboard monitor allows you to get more information about your battery - it can be calibrated for different battery sizes, and be programmed to do nifty things like notify you when you get to a low battery percentage (of your own choosing).
+
+Of course, this controller also has a few other niceties - lithium ion battery charging as per usual, a 5V buffer that allows you to drive addressable RGB LED's, the ability to control your 3V output with a GPIO pin, and a low profile USB-C connector. This board is a little bit longer than a Pro Micro (about 5mm) but also breaks out 4x additional GPIO pins compared to a regular Pro Micro. One of those GPIO will output at the 5V USB level or the battery voltage level, whichever is higher.
+
+While this is compatible with the various BLE QMK forks and the ZMK framework, it isn't really designed for that - using CircuitPython is just so much easier than setting up a whole development environment( and that's coming from someone ostensibly experienced with this stuff!). It has a pretty strong community, and I'd like to continue that. I wanted to do something different from the original BluePhage and the various other NRF52 controllers that have proliferated in the last little while._
+
+![](https://i.imgur.com/7hOzJg4.jpg)
 
 ### Adafruit ItsyBitsy nRF52840 Express
 
