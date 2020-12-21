@@ -6,10 +6,11 @@
   * [Charging](#charging)
 - [Non-chargeable batteries](#non-chargeable-batteries)
 - [Misc](#misc)
-  * [Measuring battery voltage](#measuring-battery-voltage)
+  * [Measuring battery capacity](#measuring-battery-capacity)
+    - [Voltage divider](#voltage-divider)
+    - [Fuel gauge](#fuel-gauge)
   * [Disabling the charger](#disabling-the-charger)
   * [Other chargers](#other-chargers)
-  * [Fuel gauges](#fuel-gauges)
   * [Discharge rates](#discharge-rates)
   * [LDO leak issue](#ldo-leak-issue)
 - [Battery Life](#battery-life)
@@ -68,7 +69,9 @@ Also see [[QMK]] article about charger configuration.
 
 ## Misc
 
-### Measuring battery voltage
+### Measuring battery capacity
+
+You can measure either battery voltage with voltage divider or both battery current and voltage (also temperature) and with fuel gauges.
 
 I worried about the battery leak through the 10K/13K on nRFMicro 1.1 (external pull up/internal pull-down) pair. That'd give us about 4.2 V / 26 K = 0.16 mA, however it can be controlled from firmware (internal pull down can be turned off). Also the battery can be disconnected through the physical on/off switch.
 
@@ -108,6 +111,13 @@ R1=4M, R2=10M, Cext=10nF, Csample=2.5pf, leakage current 4.2V / (10MOhm + 4MOhm)
 You can also try using a pfet controlled by a mcu pin with a capacitor in series, that way there's no leakage, apart from the iq from the pfet (via @gms):
 
 ![](https://i.imgur.com/hNSugwp.png)
+
+#### Fuel gauge
+
+* There are things like STC3100 with a built in battery gauge (current in/current out over time), but it's controlled via I2C, so that might be too complicated and it's pretty expensive overall: STC3100 costs $1-$1.5. Current gives way more accurate measurement in terms of battery capacity though, voltage is [superflat](https://devzone.nordicsemi.com/cfs-file/__key/communityserver-discussions-components-files/4/e3e3e3e3.png) almost the entire discharge time.
+
+* There are also other dedicated ICs, like MAX17055 (The MAX17055 is a low 7μA operating current fuel gauge which implements Maxim ModelGauge™ m5 EZ algorithm. The MAX17055 provides precision measurements of current, voltage, and temperature). It costs $2 on lcsc.
+
 
 ### Disabling the charger
 
@@ -161,17 +171,7 @@ Sadly MCP73811 are kind of rare and expensive, the cheapest I could find cost $0
 
 * You could try to get rid of the battery measuring voltage divider altogether (minus 2 resistors) and use internal input [VDDHDIV5](https://devzone.nordicsemi.com/f/nordic-q-a/46513/how-to-measure-battery-voltage-4-2v-3-0v-without-external-resistors-on-nrf52840) of SAADC (still needs 10 uH inductor for the high voltage mode). Sadly, without the divider you can't measure the battery when the USB is on.
 
-### Fuel gauges
-
-* It's probably worth considering using a smarter charger, like STC3100 with a built in battery gauge (current in/current out over time), but it's controlled via I2C, so that might be too complicated and it's pretty expensive overall: STC3100 costs $1-$1.5 while SOT-23-5 TP4054 or TP4055 cost like $0.05. Current gives way more accurate measurement in terms of battery capacity though, voltage is superflat almost the entire discharge time.
-
-* There are also other dedicated ICs, like MAX17055 (The MAX17055 is a low 7μA operating current fuel gauge which implements Maxim ModelGauge™ m5 EZ algorithm. The MAX17055 provides precision measurements of current, voltage, and temperature). It costs $2 on lcsc.
-
 ### Discharge rates
-
-Discharge rates can be superflat almost the entire time (nordic forum):
-
-![](https://devzone.nordicsemi.com/cfs-file/__key/communityserver-discussions-components-files/4/e3e3e3e3.png)
 
 More realistic charge for RC batteries (from http://learningrc.com/lipo-battery):
 
