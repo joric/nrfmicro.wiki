@@ -118,6 +118,7 @@ You can also try using a pfet controlled by a mcu pin with a capacitor in series
 
 * There are also other dedicated ICs, like MAX17055 (The MAX17055 is a low 7μA operating current fuel gauge which implements Maxim ModelGauge™ m5 EZ algorithm. The MAX17055 provides precision measurements of current, voltage, and temperature). It costs $2 on lcsc.
 
+* There is also LC709203 used in BluePhage, this is the only one supported by Circuitpyhon, so recommended.
 
 ### Disabling the charger
 
