@@ -1,4 +1,5 @@
 ## Build log
+* 2020-12-22 - Added new board BluePhage by /u/southpawengineer to the [[Alternatives]] section, check it out.
 * 2020-12-18 - Got 0.8mm 1.4 PCBs from PCBWay, took 50 days. Drills are fine, good silk resolution. [my picture](https://i.imgur.com/8fIbN9M.jpg)
 * 2020-12-05 - JLCPCB got nRF52840 https://jlcpcb.com/parts/componentSearch?searchTxt=nrf52840. See [[PCBA]].
 * 2020-11-28 - Another failed PCB from OSHPark (old batch, fixed now). Not my picture: https://i.imgur.com/99t82Xc.jpg
