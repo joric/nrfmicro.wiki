@@ -19,7 +19,7 @@ PCBA (Printed Circuit Board Assembly), or SMT (Surface Mount Technology) assembl
 - [Antenna design](#antenna-design)
   * [Clearance area](#clearance-area)
   * [Impedance matching trace](#impedance-matching-trace)
-  * [VSS_PA Capacitor](#vss-pa-capacitor)
+  * [VSS_PA Capacitor](#vss_pa-capacitor)
   * [SMA socket](#sma-socket)
   * [Alternative antennas](#alternative-antennas)
 - [Fabrication files](#fabrication-files)
