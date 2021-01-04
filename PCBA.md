@@ -42,7 +42,7 @@ TL;DR: JLCPCB SMT assembly can't do much. Super limited inventory that you can't
 
 #### Capabilities
 
-Considering sticking to the 2-layer board, minimum specifications are 0.127mm traces with 0.127 spacing. But they are a cheap fab house after all, so I wouldn't push the limits unless I need to. I prefer using 0.15mm traces and 0.15mm spacing. Speaking about vias, absolute minimum via size for the 2-layer board is 0.6 mm with 0.3mm via drill.
+Considering sticking to the 2-layer board, minimum specifications are 0.127mm traces with 0.127 spacing. But JLCPCB is a cheap fab house after all, so I wouldn't push the limits unless I need to. I prefer using 0.15mm traces and 0.15mm spacing. Speaking about vias, absolute minimum via size for the 2-layer board is 0.6 mm with 0.3mm via drill.
 
 #### nRF52840
 
