@@ -152,7 +152,9 @@ This build managed to have only two parts from the extended catalog: AP2112K and
 
 * You can try replacing 806K resistor with 750K from the basic catalog, is 93.75% of the ideal 800K one, but ADC will be capped at about 3.93V instead of 4.2V. You can't use 1M resistor as a pull-up because of 40us ADC acquisition time, see [[Batteries]].
 
-* You can try replacing AP2112K (600 mA, QC 55uA) with (a much better) XC6220 (1A, QC 8uA) from the extended catalog, looks like SOT25 and SOT-23-5 have precisely the same footprint (do not confuse with SOT-23-3 as in XC6206). Sadly you can't replace AP2112 with XC6206 from the basic catalog without changing the footprints, because they are in different packages (SOT-23-5 vs SOT-23-3) and even if you ignore that, the pins don't line up. Also XC6206 is only 200 mA compared to 600 mA AP2112K so you won't be able to run per-key RGB LEDs. 
+* You can try replacing AP2112K with XC6220 (600 mA, QC 55uA vs 1A, QC 8uA so it's much better) from the extended catalog, looks like SOT25 and SOT-23-5 have precisely the same footprint (do not confuse with SOT-23-3 as in XC6206).
+
+* You can replace AP2112 with XC6206 from the basic catalog if you CHANGE THE FOOTPRINT, because they are in different packages (SOT-23-5 vs SOT-23-3) and even if you ignore that, the pins don't line up. Also XC6206 is only 200 mA compared to 600 mA AP2112K so you won't be able to run per-key RGB LEDs. 
 
 #### Links
 
