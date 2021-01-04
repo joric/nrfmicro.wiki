@@ -8,6 +8,7 @@ PCBA (Printed Circuit Board Assembly), or SMT (Surface Mount Technology) assembl
 - [Schematic](#schematic)
 - [Manufacturers](#manufacturers)
   * [JLCPCB](#jlcpcb)
+    + [Capabilities](#capabilites)
     + [nRF52840](#nrf52840)
     + [PCBs](#pcbs)
     + [Connectors](#connectors)
@@ -38,6 +39,10 @@ Schematic is mostly taken from the [reference layouts](http://infocenter.nordics
 ### JLCPCB
 
 TL;DR: JLCPCB SMT assembly can't do much. Super limited inventory that you can't expand, so partial assembly only.
+
+#### Capabilities
+
+Considering sticking to 2-layer board, minimum specifications are 0.127mm traces with 0.127 spacing. But they are a cheap fab house after all, so I wouldn't push the limits unless I need to. I prefer using 0.15mm traces and 0.15mm spacing. Minimum via size is 0.6 mm with 0.3mm via drill.
 
 #### nRF52840
 
