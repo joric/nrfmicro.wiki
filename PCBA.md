@@ -75,7 +75,8 @@ More about aQFN-73 and its problems here:
 
 ![](https://devzone.nordicsemi.com/resized-image/__size/640x480/__key/support-attachments/beef5d1b77644c448dabff31668f3a47-9b531049b9ea46178f0071f23c209b13/pastedimage1562114011660v1.png)
 
-* [aQFN guide on the Nordic forums](https://infocenter.nordicsemi.com/index.jsp?topic=%2Fnan_040%2FAPP%2Fnan_040%2Fnan40_intro.html&resultof=%22%61%71%66%6e%22%20)
+* [Circuit Board Guidelines for aQFN Package](https://infocenter.nordicsemi.com/index.jsp?topic=%2Fnan_040%2FAPP%2Fnan_040%2Fnan40_intro.html&resultof=%22%61%71%66%6e%22%20)
+* [There are no balls on the pins of the aQFN package, meaning it is more a LGA style than BGA style](https://devzone.nordicsemi.com/f/nordic-q-a/53025/aqfn73-footprint)
 
 #### PCBs
 
