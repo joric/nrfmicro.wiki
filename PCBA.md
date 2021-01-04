@@ -8,7 +8,7 @@ PCBA (Printed Circuit Board Assembly), or SMT (Surface Mount Technology) assembl
 - [Schematic](#schematic)
 - [Manufacturers](#manufacturers)
   * [JLCPCB](#jlcpcb)
-    + [Capabilities](#capabilites)
+    + [Capabilities](#capabilities)
     + [nRF52840](#nrf52840)
     + [PCBs](#pcbs)
     + [Connectors](#connectors)
