@@ -33,7 +33,7 @@ You can salvage a few parts from the old computer motherboards:
 * Resistors (very few useful ones, mostly 22 Ohm and/or resistor arrays).
 * A few 10 uF or 15 uF ceramic capacitors under the CPU, mostly 0.1 uF elsewhere.
 * Many 2n7002 N-MOSFETS marked 7Ex or 702x, a few or no P-MOSFETS marked TR7x, lots of useless transistors.
-* Shottky diodes marked SL or S4 (mostly Schottky diode pairs in SOT-23 - KJE or 65s).
+* Shottky diodes marked SL or S4 (mostly useless Schottky diode pairs in SOT-23 - KJE or 65s).
 * 32.768 kHz crystal in a cylindrical package, 25 MHz chip crystal in SMD package.
 
 
