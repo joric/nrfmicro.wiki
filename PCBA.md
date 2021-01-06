@@ -48,16 +48,17 @@ Considering sticking to the 2-layer board, minimum specifications are 0.127mm tr
 
 #### nRF52840
 
+* 5 Dec. 2020: they got [nRF52840 MCUs](https://jlcpcb.com/parts/componentSearch?searchTxt=nrf52840) in their extended inventory:
+
+![screenshot](https://i.imgur.com/QeKrbbz.jpg)
+
+* 10 Dec. 2020: nRF52840 REMOVED.
+* 11 Dec. 2020: nRF52840 ADDED back.
+
 * 19 Dec. 2020: they got [e73 nR52840 modules](https://jlcpcb.com/parts/componentSearch?searchTxt=e73) in their extended inventory:
 
 ![screenshot](https://i.imgur.com/DqF7uJ4.jpg)
 
-* 5 Dec. 2020: they got [nRF52840 MCUs](https://jlcpcb.com/parts/componentSearch?searchTxt=nrf52840) in their extended inventory:
-
-![screenshot](https://i.imgur.com/QeKrbbz.jpg))
-
-* 10 Dec. 2020: nRF52840 REMOVED.
-* 11 Dec. 2020: nRF52840 ADDED back.
 
 Note nRF52840 doesn't need in-pad-vias, just can short a few pads to route out reset, etc. (see [nRF52840 dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle)). I've managed to do that with 0.15 tracks, 0.15 spacing, 0.6 vias and 0.3 via drills so no added cost at all.
 
