@@ -68,7 +68,8 @@ More about aQFN-73 and its problems here:
 
 #### PCBs
 
-* Nov. 2020: they started assembling boards with [black mask](https://jlcpcb.com/smt-assembly), only green boards were available back then ([screenshot](https://i.imgur.com/XHafAoW.png).
+* Nov. 2020: they started assembling boards with [black mask](https://jlcpcb.com/smt-assembly), only green boards were available back then ([screenshot](https://i.imgur.com/XHafAoW.png)).
+* Jan. 2021: apparently it's now possible to order 0.8 mm PCBs for SMT assembly, but green mask only (try [order form](https://jlcpcb.com/order)).
 
 There's also a problem with 20x20 mm min size limitation (pro micro is 18 mm wide). You can try adding tooling holes, grouping two boards into one with mouse bites or use inhouse panelization by JLCPCB (see video about small boards): https://youtu.be/GpR87cdEdZc
 
