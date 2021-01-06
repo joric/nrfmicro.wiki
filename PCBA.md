@@ -48,22 +48,10 @@ Considering sticking to the 2-layer board, minimum specifications are 0.127mm tr
 
 #### nRF52840
 
-* **Upd. 19 Dec. 2020: they got e73 nR52840 modules in their extended inventory**
-
-See https://jlcpcb.com/parts/componentSearch?searchTxt=e73
-
-![e73-modules-screenshot](https://i.imgur.com/DqF7uJ4.jpg)
-
-* **Upd. 5 Dec. 2020: they got nRF52840 MCUs in their extended inventory.**
-
-See https://jlcpcb.com/parts/componentSearch?searchTxt=nrf52840
-
-![nrf52840 mcu screenshot](https://i.imgur.com/QeKrbbz.jpg)
-
-* **Upd. 10 Dec. 2020: nRF52840 REMOVED. Sad!**
-* **Upd. 11 Dec. 2020: nRF52840 ADDED back.**
-
-Hope it stays there for a while.
+* 19 Dec. 2020: they got [e73 nR52840 modules](https://jlcpcb.com/parts/componentSearch?searchTxt=e73) in their extended inventory ([screenshot](https://i.imgur.com/DqF7uJ4.jpg))
+* 5 Dec. 2020: they got [nRF52840 MCUs](https://jlcpcb.com/parts/componentSearch?searchTxt=nrf52840) in their extended inventory ([screenshot](https://i.imgur.com/QeKrbbz.jpg).
+* 10 Dec. 2020: nRF52840 REMOVED.
+* 11 Dec. 2020: nRF52840 ADDED back.
 
 Note nRF52840 doesn't need in-pad-vias, just can short a few pads to route out reset, etc. (see [nRF52840 dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle)). I've managed to do that with 0.15 tracks, 0.15 spacing, 0.6 vias and 0.3 via drills so no added cost at all.
 
@@ -80,13 +68,7 @@ More about aQFN-73 and its problems here:
 
 #### PCBs
 
-* **Upd. Nov. 2020: they started assembling boards with black mask, only green boards were available back then.**
-
-See https://jlcpcb.com/smt-assembly
-
-It's been reported that selecting black mask still doesn't work (error on submit).
-
-![](https://i.imgur.com/XHafAoW.png)
+* Nov. 2020: they started assembling boards with [black mask](https://jlcpcb.com/smt-assembly), only green boards were available back then ([screenshot](https://i.imgur.com/XHafAoW.png).
 
 There's also a problem with 20x20 mm min size limitation (pro micro is 18 mm wide). You can try adding tooling holes, grouping two boards into one with mouse bites or use inhouse panelization by JLCPCB (see video about small boards): https://youtu.be/GpR87cdEdZc
 
