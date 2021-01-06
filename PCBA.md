@@ -69,7 +69,6 @@ More about aQFN-73 and its problems here:
 #### PCBs
 
 * Nov. 2020: they started assembling boards with [black mask](https://jlcpcb.com/smt-assembly), only green boards were available back then ([screenshot](https://i.imgur.com/XHafAoW.png)).
-* Jan. 2021: apparently it's now possible to order 0.8 mm PCBs for SMT assembly, but green mask only (try [order form](https://jlcpcb.com/order)).
 
 There's also a problem with 20x20 mm min size limitation (pro micro is 18 mm wide). You can try adding tooling holes, grouping two boards into one with mouse bites or use inhouse panelization by JLCPCB (see video about small boards): https://youtu.be/GpR87cdEdZc
 
@@ -90,10 +89,9 @@ While 0.8mm is not ideal and puts some stress (0.7mm is better) it still works w
 
 ![0.8mm opening](https://i.imgur.com/wIhDuHV.png)
 
-* **Upd. 10 Dec. 2020: they DON'T do 0.8 mm PCBs, only "1.0/1.2/1.6mm thickness and 1oz copper" so no PCB connectors.**
-* **Upd. 12 Dec. 2020: got official reply about 0.8 mm pcbs from JLCPCB support.**
-
-_Very sorry that we don't support 0.8mm PCB assembly at present. Since very few customer need this 0.8mm option, if we open it, there is no enough orders for panel production, it will cause very big production cost, so, we don't support 0.8mm assembly now, please kindly understand._
+* 10 Dec. 2020: they DON'T do 0.8 mm PCBs, only "1.0/1.2/1.6mm thickness and 1oz copper" so no PCB connectors.
+* 12 Dec. 2020: got official reply about 0.8 mm pcbs from JLCPCB support _Very sorry that we don't support 0.8mm PCB assembly at present. Since very few customer need this 0.8mm option, if we open it, there is no enough orders for panel production, it will cause very big production cost, so, we don't support 0.8mm assembly now, please kindly understand._
+* 5 Jan. 2021: apparently it's now possible to order 0.8 mm PCBs for SMT assembly, but green mask only (try [order form](https://jlcpcb.com/order)).
 
 You can also try combining footprints so you can just break the middle leaf off and solder midmount connector:
 
