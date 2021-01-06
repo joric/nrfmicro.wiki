@@ -326,6 +326,8 @@ D1|[C478156](https://lcsc.com/product-detail/Schottky-Barrier-Diodes-SBD_Nexperi
 X1|[C341819](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Murata-Electronics-XRCGB32M000F2P10R0_C341819.html)|$0.14|1|XRCGB32M000|SMD-2016_4P|32MHz Resonator
 X2|[C99009](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Seiko-Epson-FC-12M32-768KHZ7PF20PPM_C99009.html)|$0.15|1|7PF20PPM|SMD-2012_2P|32.768KHz Crystal
 
+* There are no 2M and 806K resistors in 0402 packages in the basic inventory. You can either use 750K+2M in 0603 packages or 470K+1M in 0402 packages.
+
 * You can also use look for MOSFETs in SOT-883 packages, e.g. LP0404N3T5G, they're pretty small.
 
 * Also, add a fuse protection, maybe (the board is pretty much out of free space already).
