@@ -248,7 +248,11 @@ Note **the C3 capacitor should be connected separately from the common ground** 
 
 ![](https://i.imgur.com/1jE5SVE.png)
 
-I don't know how that matters, but it is somehow important. See nRF52840 datasheet, page 542:
+I don't know how that matters, but it is somehow important. Note it STILL CONNECTED to the ground plane from the other side:
+
+![](https://i.imgur.com/nNsj1Tu.png)
+
+See nRF52840 datasheet, page 542:
 
 * https://infocenter.nordicsemi.com/pdf/nRF52840_PS_v1.0.pdf
 
