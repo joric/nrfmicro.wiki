@@ -47,7 +47,7 @@ Charging current is set by the PROG pull-down resistor, `Icharge = 1000V/Rprog`.
 
 If you want 2500 mAh battery, mind that charging it at 100 mA would take 25 hours. Charging current is also limited by the USB port (USB 2.0 is 500 mA) and the charger (TP4054/MCP73831 both rated for about 500 mA), so the best you can do is replace 10K resistor with a 2K resistor for 500 mAh so the least it would take is about 5 hours.
 
-Software control in 1.1 (with the PROG resistor wired to the GPIO pin) adds more options with 13K internal pull-down:
+Software control (with the PROG resistor wired to the GPIO pin) adds more options with 13K internal pull-down:
 
 * 10K resistor (100 mAh default) with 13K pull-down option: 1000/(10+13) ~= 43 mA (for LIR2032 coin cell batteries)
 * 2K resistor (500 mAh default) with 13K pull-down option: 1000/(2+13) ~= 67 mA (for small Li-Po batteries)
