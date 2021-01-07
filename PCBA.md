@@ -64,6 +64,8 @@ Note nRF52840 doesn't need in-pad-vias, just can short a few pads to route out r
 
 You can route all the pins if you cut out the rectangle in the middle. it does nothing aside from heat dissipation, you can trim it substantially (don't forget to put 4x4 grid of ground vias to this polygon for better shielding/thermal mass).
 
+![](https://i.imgur.com/OLN6TWY.png)
+
 More about aQFN-73 and its problems here:
 
 * https://devzone.nordicsemi.com/f/nordic-q-a/49268/issue-for-smt-smd-aqfn-package
