@@ -202,6 +202,10 @@ XC6220 seems promising. Haven't tried it yet. It's SOT-23-5 with the same pinout
 
 * https://www.aliexpress.com/item/4000271612572.html XC6220B331MR-G, AP2112K-3.3 substitute (8uA vs 55uA leak).
 
+Methods preventing reverse current in LDOs:
+
+* https://e2e.ti.com/blogs_/b/powerhouse/archive/2018/07/25/ldo-basics-preventing-reverse-current-in-ldos
+
 ## Battery Life
 
 ### QMK
