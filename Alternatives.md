@@ -36,7 +36,7 @@
 - [References](#references)
 
 
-## Boards
+## Pro Micro Compatible
 
 ### BLE-Micro-Pro
 
@@ -143,6 +143,40 @@ Announced 20 Dec 2020 by https://www.reddit.com/user/SouthPawEngineer. Longer th
 
 ![](https://i.imgur.com/7hOzJg4.jpg)
 
+
+### BlueDuino Rev2
+
+Probably fully Pro Micro compatible (slightly larger so you can't use it on Corne, it obstructs OLED display, also TX/RX pins used for TRRS and LEDs are occupied by the [ILT254](https://fccid.io/2AAXH-ILT254/User-Manual/User-manual-2126527) BLE module). Does not have HID capabilities per se but probably can be flashed with CC254x HID firmware to be fully compatible with the current QMK codebase (atmega32u4 + HID via AT commands, though it wasn't tested). Does not have Li-Po charger on board.
+
+* https://wiki.aprbrother.com/en/BlueDuino_rev2.html
+* https://github.com/AprilBrother/BlueDuino/raw/master/docs/schematic/blueduino-r2.pdf
+* https://www.aliexpress.com/i/32382255292.html
+* https://www.seeedstudio.com/Blueduino-Rev2-Arduino-compatible-pius-BLE-CC2540-p-2550.html ($14)
+
+![](https://i.imgur.com/YvAHaor.jpg)
+
+### Micro with 2.4G
+
+* https://www.aliexpress.com/item/32849563958.html
+* https://www.aliexpress.com/item/4000457007865.html
+* https://www.aliexpress.com/item/4000467394501.html
+
+No specs and not QMK firmware tested. Looks like a regular Pro Micro with 2.4G NRF24L01 (non-bluetooth) radio on board. 
+The board is also way too long to fit on Corne. I'm not 100% sure about schematic but looks like 24L01 is hooked to pins 7 and 8 (pin 7 is used as ROW3 on Corne), those pins are used for 24L01 very often as so:
+
+```cpp
+#include <RF24.h>
+RF24 radio(7, 8); // CE, CSN
+```
+
+It's also uses global 3.3V power and apparently overclocked at 16 MHz because NRF24L01 wants 3.3V and there's only one LDO on the board. From its [Aliexpress customer reviews](https://www.aliexpress.com/item/4000457007865.html): _The ATmega32U4 runs at 3.3V and 16MHz - that is like an overclocked 3V/8MHz pro micro, but its working perfectly fine so far._
+
+![](https://i.imgur.com/sM4uK9D.jpg)
+
+![](https://ae01.alicdn.com/kf/Hea2053ebe0b2458fa1c792e625c9964ej/TENSTAR-ROBOT-Pro-Micro-With-the-bootloader-Black-Blue-ATmega32U4-5V-16MHz-Module-controller-Mega32U4-leonardo.jpg_640x640.jpg)
+
+## Non Pro Micro Compatible
+
 ### Adafruit ItsyBitsy nRF52840 Express
 
 * https://www.adafruit.com/product/4481
@@ -189,36 +223,6 @@ NOT Pro-Micro compatible (rather, Nano-compatible), does NOT have a Li-Po charge
 ![](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/500x375/f8876a31b63532bbba4e781c30024a0a/a/b/abx00030-front.jpg)
 ![](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/500x375/f8876a31b63532bbba4e781c30024a0a/a/b/abx00030-back.jpg)
 
-### BlueDuino Rev2
-
-Probably fully Pro Micro compatible (slightly larger so you can't use it on Corne, it obstructs OLED display, also TX/RX pins used for TRRS and LEDs are occupied by the [ILT254](https://fccid.io/2AAXH-ILT254/User-Manual/User-manual-2126527) BLE module). Does not have HID capabilities per se but probably can be flashed with CC254x HID firmware to be fully compatible with the current QMK codebase (atmega32u4 + HID via AT commands, though it wasn't tested). Does not have Li-Po charger on board.
-
-* https://wiki.aprbrother.com/en/BlueDuino_rev2.html
-* https://github.com/AprilBrother/BlueDuino/raw/master/docs/schematic/blueduino-r2.pdf
-* https://www.aliexpress.com/i/32382255292.html
-* https://www.seeedstudio.com/Blueduino-Rev2-Arduino-compatible-pius-BLE-CC2540-p-2550.html ($14)
-
-![](https://i.imgur.com/YvAHaor.jpg)
-
-### Micro with 2.4G
-
-* https://www.aliexpress.com/item/32849563958.html
-* https://www.aliexpress.com/item/4000457007865.html
-* https://www.aliexpress.com/item/4000467394501.html
-
-No specs and not QMK firmware tested. Looks like a regular Pro Micro with 2.4G NRF24L01 (non-bluetooth) radio on board. 
-The board is also way too long to fit on Corne. I'm not 100% sure about schematic but looks like 24L01 is hooked to pins 7 and 8 (pin 7 is used as ROW3 on Corne), those pins are used for 24L01 very often as so:
-
-```cpp
-#include <RF24.h>
-RF24 radio(7, 8); // CE, CSN
-```
-
-It's also uses global 3.3V power and apparently overclocked at 16 MHz because NRF24L01 wants 3.3V and there's only one LDO on the board. From its [Aliexpress customer reviews](https://www.aliexpress.com/item/4000457007865.html): _The ATmega32U4 runs at 3.3V and 16MHz - that is like an overclocked 3V/8MHz pro micro, but its working perfectly fine so far._
-
-![](https://i.imgur.com/sM4uK9D.jpg)
-
-![](https://ae01.alicdn.com/kf/Hea2053ebe0b2458fa1c792e625c9964ej/TENSTAR-ROBOT-Pro-Micro-With-the-bootloader-Black-Blue-ATmega32U4-5V-16MHz-Module-controller-Mega32U4-leonardo.jpg_640x640.jpg)
 
 ## Modules
 
