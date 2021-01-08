@@ -1,10 +1,11 @@
 **Contents**
 
-- [Boards](#boards)
+- [Pro Micro Compatible](#pro-micro-compatible)
   * [BLE-Micro-Pro](#ble-micro-pro)
   * [nice!nano](#nicenano)
   * [BlueMicro](#bluemicro)
   * [BluePhage](#bluephage)
+- [Non Pro Micro Compatible](#non-pro-micro-compatible)
   * [Adafruit ItsyBitsy nRF52840 Express](#adafruit-itsybitsy-nrf52840-express)
   * [Adafruit Feather nRF52840 Express](#adafruit-feather-nrf52840-express)
   * [Particle.io Xenon](#particleio-xenon)
