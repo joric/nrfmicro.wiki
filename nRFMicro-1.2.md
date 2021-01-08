@@ -1,4 +1,4 @@
-Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/releases/tag/1.2) section. This is the only board that uses internal nRF5x voltage regulator. There's one kind of major issue - you can't flash bootloader without soldering power directly to 3.3V (it runs at 1.8V core voltage by default), so be warned. There's no 3.3V testpoint so you have to solder directly to the top pad on the Bluetooth module.
+This is the only board that uses internal nRF5x voltage regulator. There's one kind of major issue - you can't flash bootloader without soldering power directly to 3.3V (it runs at 1.8V core voltage by default), so be warned. There's no 3.3V testpoint so you have to solder directly to the top pad on the Bluetooth module.
 
 
 ### Partlist update for 1.2
