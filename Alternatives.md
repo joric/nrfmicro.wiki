@@ -199,7 +199,7 @@ NOT Pro-Micro compatible (rather, Nano-compatible), does NOT have a Li-Po charge
 
 ### BlueDuino Rev2
 
-Probably fully Pro Micro compatible (slightly larger so you can't use it on Corne, it obstructs OLED display, also TX/RX pins used for TRRS and LEDs are occupied by the [ILT254](https://fccid.io/2AAXH-ILT254/User-Manual/User-manual-2126527) BLE module). Does not have HID capabilities per se but probably can be flashed with CC254x HID firmware to be fully compatible with the current QMK codebase (atmega32u4 + HID via AT commands, though it wasn't tested). Does not have Li-Po charger on board.
+Probably fully Pro Micro compatible (slightly larger but fits Corne, exept TX/RX pins used for TRRS and LEDs are occupied by the [ILT254](https://fccid.io/2AAXH-ILT254/User-Manual/User-manual-2126527) BLE module. Does not have HID capabilities per se but probably can be flashed with CC254x HID firmware to be fully compatible with the current QMK codebase (atmega32u4 + HID via AT commands, though it wasn't tested). Does not have Li-Po charger on board.
 
 * https://wiki.aprbrother.com/en/BlueDuino_rev2.html
 * https://github.com/AprilBrother/BlueDuino/raw/master/docs/schematic/blueduino-r2.pdf
