@@ -140,7 +140,9 @@ This is for 30 pcs, including PCB cost, parts and assembly:
 
 This build managed to have only two parts from the extended catalog: AP2112K and 806K resistor in 0603 package (if you go from 0603 to 0402 you will need more extended parts).
 
-* You can try replacing 806K resistor with 750K from the basic catalog, is 93.75% of the ideal 800K one, but ADC will be capped at about 3.93V instead of 4.2V. You can't go up to 1M, because of 40us ADC acquisition time, see [[Batteries]]. Also maybe try 470K/1M divider.
+* You can try replacing 806K resistor with 750K from the basic catalog, is 93.75% of the ideal 800K one, but ADC will be capped at about 3.93V instead of 4.2V. You can't go up to 1M, because of 40us ADC acquisition time, see [[Batteries]].
+
+* It's probably possible to use 470K/1M divider using 0402 parts from the basic catalog. The error would be about 15% (470K vs 400K) but considering voltage measurement isn't accurate anyway it'll do. You can also try 1M pull-down for the EXT_VCC mosfet.
 
 * You can try replacing AP2112K with XC6220 (600 mA, QC 55uA vs 1A, QC 8uA so it's much better) from the extended catalog, looks like SOT25 and SOT-23-5 have precisely the same footprint (do not confuse with SOT-23-3 as in XC6206).
 
