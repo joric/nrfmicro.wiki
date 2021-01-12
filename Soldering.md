@@ -31,5 +31,5 @@ See [[Components]].
 
 ## Stencil
 
-For the heat gun you can either order a stencil (JLCPCB charges additional $7). There are .svg files in the [releases](https://github.com/joric/nrfmicro/releases) section if you want to etch your own stencil. See https://youtu.be/JWUJtmgh55M for details. JLCPCB and other fabs just take F.Paste layer from the gerber files and don't need .svg files.
+For the heat gun you can either order a stencil (JLCPCB charges additional $7) or try etching your own stencil. There are .svg files in the [releases](https://github.com/joric/nrfmicro/releases) section. See https://youtu.be/JWUJtmgh55M for details. JLCPCB and other fabs just take F.Paste layer from the gerber files and don't need .svg files.
 
