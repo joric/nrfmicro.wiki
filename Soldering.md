@@ -31,5 +31,5 @@ See [[Components]].
 
 ## Stencil
 
-For the heat gun you can either order a stencil (JLCPCB charges additional $7 and takes F.Paste layer from the gerber files). To etch your own stencil, use SVG export of the F.Paste layer and resize pads in Inkscape to 85% with "Apply to each object separately". You may also download SVG files in the [releases](https://github.com/joric/nrfmicro/releases) section. See https://youtu.be/JWUJtmgh55M for details. 
+For the heat gun you can either order a stencil (JLCPCB charges additional $7 and takes F.Paste layer from the gerber files). You may also download SVG files in the [releases](https://github.com/joric/nrfmicro/releases) section if you want to etch your own stencil at home. See https://youtu.be/JWUJtmgh55M for details. 
 
