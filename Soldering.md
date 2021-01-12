@@ -31,5 +31,5 @@ See [[Components]].
 
 ## Stencil
 
-For the heat gun you can either order a stencil (JLCPCB charges additional $7) or you can try etching your own. To get SVG for a stencil, open PCB file, click through "File" - "Export" - "SVG..." check F.Paste layer only and click Export. Then open SVG file in Inkscape, add a small black 100% fill rectangle as a background and use laser transfer techniqhe. See https://youtu.be/HHN1oMOVxyI for details.
+For the heat gun you can either order a stencil (JLCPCB charges additional $7) or you can try etching your own. To get SVG for a stencil, open PCB file, click through "File" - "Export" - "SVG..." check "F.Paste" layer only and click Export. Then open SVG file in Inkscape, add a small black 100% fill rectangle as a background and use laser transfer techniqhe. See https://youtu.be/HHN1oMOVxyI for details.
 
