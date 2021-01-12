@@ -12,7 +12,7 @@
   * [[Batteries]]
   * [[RGB]]
   * [[Crystal]]
-  * [[Socketing]]
+  * [[Sockets]]
   * [[PCBA]]
 * Software
   * [[Bootloader]]
