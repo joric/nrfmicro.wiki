@@ -1,3 +1,5 @@
+Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/releases) section.
+
 1.3 is a nice board. Clean and short traces, 0.2 tolerance everywhere. Very few components, cheap and large for easier soldering. No more high voltage mode as in 1.2 (caused a lot of problems). Software controllable charger (can be set to low and high current and disabled for non-chargeable batteries).
 
 ### PCBs
