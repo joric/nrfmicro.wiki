@@ -132,13 +132,11 @@ _you will need to occasionally stop the charge current to read the battery volta
 
 Without disabling the charger you get somewhat average voltage between 4.2V and the actual battery voltage so you have to account for it.
 
-Disabling a charger in software is super easy. Just cut the line after the PROG resistor and put a digital pin there. Set it to 0 to enable, set it to float (input with no-pull or default high-z state) to disable. It's the official documented way to disable a charger.
+Chargers such as MCP73831 or TP4054 can be disabled by setting PROG pin to float (this is official documented way of disabling those chargers). Disabling a charger in software is super easy. Just cut the line after the PROG resistor and put a digital pin there. Set it to 0 to enable, set it to float (input with no-pull or default high-z state) to disable.
 
 ![](https://i.imgur.com/jSSHjzq.png)
 
 It's probably even better when the charger is disabled by default, people using non-chargeable batteries all the time, getting a Li-Po is somewhat more complicated.
-
-Chargers such as MCP73831 or TP4054 can be disabled by setting PROG ping to float (this is official documented way of disabling those chargers).
 
 Another possible solution could be using MCP73811, which has enable pin (CE) and also can digitally switch between 85 mA and 450 mA, that could be useful for handling different batteries (recommended charging current is at most 1x capacity, e.g. 100 mA for 100 mAh battery).
 
