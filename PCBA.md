@@ -105,7 +105,7 @@ While 0.8mm is not ideal and puts some stress (0.7mm is better) it still works w
 
 You can also try combining footprints so you can just break the middle leaf off and solder midmount connector:
 
-![nrfmicro with pcb usb-c](https://i.imgur.com/ydQz0zk.png)
+![nrfmicro with pcb usb-c](https://i.imgur.com/3nS01QB.jpg)
 
 See [Eagle USB-C library](https://github.com/Pinuct/Eagle_PCB_USB_connectors).
 
