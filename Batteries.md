@@ -132,7 +132,7 @@ _you will need to occasionally stop the charge current to read the battery volta
 
 Without disabling the charger you get somewhat average voltage between 4.2V and the actual battery voltage so you have to account for it.
 
-Disabling a charger in software is super easy. Just cut the line after the PROG resistor and put a digital pin there. Set it to 0 to enable, set it to input (default high-z state) to disable. It's the official documented way to disable a charger.
+Disabling a charger in software is super easy. Just cut the line after the PROG resistor and put a digital pin there. Set it to 0 to enable, set it to float (input with no-pull or default high-z state) to disable. It's the official documented way to disable a charger.
 
 ![](https://i.imgur.com/jSSHjzq.png)
 
