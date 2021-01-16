@@ -2,7 +2,7 @@ New E73 modules sell clean without any bootloader and also write-protection lock
 
 * [pca10056_bootloader-0.2.10_s140_6.1.1.hex](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.2.11/pca10056_bootloader-0.2.11_s140_6.1.1.hex) for nRFMicro 0.01+ (all nRF52840-based boards)
 
-If you flash this bootloader you will be able to upload userspace firmware by pressing reset twice and dropping .uf2 to the USB drive.
+If you flash this bootloader you could upload userspace firmware by pressing reset twice and dropping .uf2 to the USB drive.
 
 ## SWD Programmers
 
