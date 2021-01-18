@@ -1,6 +1,6 @@
 Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/releases) section. 
 
-This article is about the 1.4 revision (in collaboration with [Ariamelon](https://github.com/Ariamelon)). It is compatible with [[nRFMicro 1.3]] firmware, but both the charger pin and the power pin are pulled down to avoid floating. Also there's no charger control so there is no risk of damaging the charger by setting charger pin to high. There's also a charging LED so it's a little more tightly packed. Also USB/SWD pinout.
+This article is about the 1.4 revision (in collaboration with [Ariamelon](https://github.com/Ariamelon)). It is compatible with [[nRFMicro 1.3]] firmware, but both the charger pin and the power pin are pulled down to avoid floating. Also there's no charger control so there is no risk of damaging the charger by setting charger pin to high. Charging LED is back so it's a little bit tighter packed. Also USB/SWD pinout.
 
 ## PCBs
 
