@@ -135,8 +135,11 @@ Despite the semi-conical shape they work pretty unreliably, need switch plate an
 
 Upd. checked out 1.3x3.5mm rivets, they are pretty loose. I don't know what the hell I was thinking. Maybe try shorter ones.
 
+## Other
 
-## References
+40 percent club has a few good articles about various sockets:
 
 * http://www.40percent.club/2018/03/sockets.html (article about sockets)
 * http://www.40percent.club/p/socketing-pro-micro.html (article about socketing a Pro Micro)
+
+![](https://1.bp.blogspot.com/-2SL2TJzaoj8/WntO8XOLQqI/AAAAAAACOQA/_bzDbcbjYOc0uxEe5_dyx8EEnPS_qi3kACLcBGAs/s640/a.jpg)
