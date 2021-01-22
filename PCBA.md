@@ -3,6 +3,10 @@ PCBA (Printed Circuit Board Assembly), or SMT (Surface Mount Technology) assembl
 * **As of 2 May 2020 PCBA branch gained more attention than I can handle and went closed source.**
 * A great starting point would be nRF52832-based [BlueNano 2.0](https://github.com/jpconstantineau/NRF52-Board/tree/master/BlueNano/BlueNano%202.0) (naked chip version). 
 
+## TL;DR
+
+Your best shot for now is JLCPCB SMT assembly. You can choose black or green mask. Add tooling holes to expand the board up to 20mm. Use PCB connector, nRF52840 in AQFN-73 package and small parts in 0402 packages. Use reference schematic from Nordic with PCB antenna from nRF52840 dongle.
+
 **Contents**
 
 - [Schematic](#schematic)
