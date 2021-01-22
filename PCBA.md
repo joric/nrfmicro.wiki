@@ -5,7 +5,7 @@ PCBA (Printed Circuit Board Assembly), or SMT (Surface Mount Technology) assembl
 
 ## TL;DR
 
-Your best shot for now is JLCPCB SMT assembly. You can choose black or green mask. Add tooling holes to expand the board up to 20mm. Use PCB connector, nRF52840 in AQFN-73 package and small parts in 0402 packages. Use reference schematic from Nordic with PCB antenna from nRF52840 dongle.
+Your best shot for now is JLCPCB SMT assembly. You can choose either black or green mask. Add tooling holes to expand the board up to 20mm. Use PCB connector (green mask apparently allows 0.8mm PCBs), nRF52840 in AQFN-73 package and small parts in 0402 packages. Use reference schematic from Nordic with PCB antenna from nRF52840 dongle.
 
 **Contents**
 
