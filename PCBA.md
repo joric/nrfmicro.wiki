@@ -31,7 +31,7 @@ The best choice for now is JLCPCB. Board size is 20x20mm minimum so add tooling 
 - [Fabrication files](#fabrication-files)
   * [BOM file example](#bom-file-example)
   * [CPL file example](#cpl-file-example)
-  * [Components](#components)
+- [Components](#components)
 - [References](#references)
 
 
@@ -325,7 +325,7 @@ C3,25.955,-42.676,top,0
 ...
 ```
 
-### Components
+## Components
 
 Example LCSC components. Prices are for 10+ units. Most SMDs are 0201, large capacitors are 0402.
 
