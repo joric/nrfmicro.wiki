@@ -403,9 +403,8 @@ Non-wireless, Atmega32u4 based. V4 version introduces midmount connector to make
 * https://deskthority.net/wiki/Elite-C
 * https://keeb.io/products/elite-c-usb-c-pro-micro-replacement-arduino-compatible-atmega32u4
 
-Front | Back
---|--
-![](https://www.hidtech.ca/wp-content/uploads/2019/09/elite-c.18.jpg) | ![](https://www.hidtech.ca/wp-content/uploads/2019/09/elite-c.19.jpg)
+![elite-c](https://i.imgur.com/owyUKDQ.png)
+
 
 ### ShiroMicro
 
