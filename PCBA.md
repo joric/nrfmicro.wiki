@@ -327,7 +327,7 @@ C3,25.955,-42.676,top,0
 
 ## Components
 
-Example LCSC components for PCBWay/Elecrow sourcing. Prices are for 10+ units. Most SMDs are 0201, large capacitors are 0402.
+Example LCSC components for PCBWay sourcing. Prices are for 10+ units. Most SMDs are 0201, large capacitors are 0402.
 
 ID| LCSC PN | Price | Qt | Mfr.Part | Package |Description
 ---|---|--:|:-:|---|---|---
