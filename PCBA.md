@@ -297,7 +297,11 @@ DK uses a straight monopole antenna instead of the meander one, more info:
 
 ## Fabrication files
 
-Along with the gerbers you also need bill of materials (BOM) and a component placement list (CPL):
+Along with the gerbers you also need bill of materials (BOM) and a component placement list (CPL). I'm using KiCad scripts from there:
+
+*  https://github.com/wokwi/kicad-jlcpcb-bom-plugin
+
+But you still need to check for the proper rotation (JLCPCB rotation doesn't always match KiCad, i.e. nRF52840 may be rotated 90).
 
 ### BOM file example
 
@@ -322,12 +326,6 @@ C2,30.4,-40.644,top,0
 C3,25.955,-42.676,top,0
 ...
 ```
-
-I'm using KiCad scripts from there:
-
-*  https://github.com/wokwi/kicad-jlcpcb-bom-plugin
-
-But you still need to check the proper rotation (JLCPCB rotation doesn't always match KiCad, i.e. nRF52840 may be rotated 90).
 
 ### Components
 
