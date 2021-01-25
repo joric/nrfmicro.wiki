@@ -323,6 +323,12 @@ C3,25.955,-42.676,top,0
 ...
 ```
 
+I'm using KiCad scripts from there:
+
+*  https://github.com/wokwi/kicad-jlcpcb-bom-plugin
+
+But you still need to check the proper rotation (JLCPCB rotation doesn't always match KiCad, i.e. nRF52840 may be rotated 90).
+
 ### Components
 
 Example LCSC components. Prices are for 10+ units. Most SMDs are 0201, large capacitors are 0402.
