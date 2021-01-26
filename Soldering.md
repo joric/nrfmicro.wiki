@@ -19,7 +19,7 @@ Bluetooth module shielding is taller than everything else on the board, includin
 
 ## Testing
 
-It's possible to test underside pins with multimeter diode mode, this can be done without flashing any firmware. You put red probe on any ground pad, and black probe goes to the pad you want to test. Multimeter shows 0.6-0.9V if the pad is connected firmly to gpio, 0 indicates bad soldering, 0.01 is ground or shorted to ground. Remember, it's in reverse, red goes to ground!
+It's possible to test underside pins with multimeter diode mode, you put red probe on any ground pad, and black probe goes to the pad you want to test. Multimeter shows 0.6-0.9V if the pad is connected firmly to gpio, 0 indicates bad soldering, 0.01 is ground or shorted to ground. Remember, it's in reverse, red goes to ground!
 
 Then use this firmware file to check continuity (you need to flash the bootloader first, see [[Bootloader]] article):
 
