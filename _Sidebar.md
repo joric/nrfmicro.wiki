@@ -7,12 +7,12 @@
   * [[Older revisions|Archive]]
   * [[Alternatives]]
   * [[Components]]
-  * [[Sockets]]
   * [[Pinout]]
   * [[Batteries]]
   * [[RGB]]
   * [[Crystal]]
   * [[Soldering]]
+  * [[Sockets]]
   * [[PCBA]]
 * Software
   * [[Bootloader]]
