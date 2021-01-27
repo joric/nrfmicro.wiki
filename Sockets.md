@@ -66,7 +66,7 @@ Those sockets work with square PLS pins. PBS also compatible with PBD/PLD (doubl
 
 ![](https://ae01.alicdn.com/kf/HTB1_JLevbZnBKNjSZFhq6A.oXXa4/10PCS-2-54mm-1X40P-Female-Header-Single-Row-Straight-0-1-Pitch-40-Pin-3-5mm.jpg)
 
-## Japanese spring pin headers
+## Con-through headers
 
 They are called "Con-through" also known as "Spring pin header", made by Mac8, a Japan company, they sell mostly in Japan.
 
