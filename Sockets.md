@@ -64,6 +64,8 @@ Super-low-profile sockets for 0.45 - 0.5mm pins, outer diameter is about 1mm (Co
 
 * https://keeb.io/products/peel-a-way-sockets-for-pro-micros ($2.49 a strip of 82 pins)
 
+Note 0.6 mm pins won't fit those, they allow 0.5 mm pins max.
+
 ![](https://cdn.shopify.com/s/files/1/1851/5125/products/image_7c7481c9-fce2-4f3f-9fc9-67f311ccc2cd_530x@2x.jpg)
 
 
