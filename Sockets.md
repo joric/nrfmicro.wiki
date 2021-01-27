@@ -3,7 +3,6 @@ This article is about nRFMicro socketing. Read the [[Batteries]] article about s
 **Contents**
 
 - [Needle pin headers](#needle-pin-headers)
-- [Needle pins](#needle-pins)
 - [Peel-A-Way](#peel-a-way)
 - [Dupont (PBS) headers](#dupont--pbs--headers)
 - [Con-through headers](#con-through-headers)
@@ -17,8 +16,6 @@ This article is about nRFMicro socketing. Read the [[Batteries]] article about s
 * https://www.aliexpress.com/item/32980406694.html (4.5mm tall sockets I'm currently using with [[301230 batteries|Batteries]])
 
 ![](https://ae01.alicdn.com/kf/HTB1StOUJwHqK1RjSZJnq6zNLpXaO.jpg)
-
-## Needle pins
 
 There are mill max pins that are very expensive (about $5 for 50 pins, shipping is not included). Pins are 0.51 x 6.35 mm:
 
