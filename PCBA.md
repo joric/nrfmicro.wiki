@@ -10,6 +10,8 @@ The best choice for now is JLCPCB. Board size is 20x20mm minimum so add tooling 
 ### Video:
 [![](http://img.youtube.com/vi/xmzxtMZCiEU/hqdefault.jpg)](https://youtu.be/xmzxtMZCiEU)
 
+JLCPCB partlist I used: C1547 C23733 C1525 C52923 C1546 C1552 C1550 C8598 C2286 C72041 C14033 C27143 C1035 C15127 C25741 C25905 C17168 C11702 C23240 C22976 C17168 C190794 C32574 C86534 C383840 C32346
+
 **Contents**
 
 - [Schematic](#schematic)
