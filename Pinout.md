@@ -2,20 +2,21 @@
 
 This pinout works for all boards. You can also copy values from [custom_board.h](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/board/custom_board.h) (see [jorne_ble.c](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/jorne_ble.c) macros implementation). 
 
-nRFMicro | ProMicro | Left | Right | ProMicro | nRFMicro
-:----:|:----:|:----:|:----:|:----:|:----:
-P0.06  |D3    |PIN1  |PIN24 |RAW   |RAW
-P0.08  |D2    |PIN2  |PIN23 |GND   |GND
-GND   |GND   |PIN3  |PIN22 |RST   |P0.18
-GND   |GND   |PIN4  |PIN21 |VCC   |VCC
-P0.15 |D1    |PIN5  |PIN20 |F4    |P0.30
-P0.17 |D0    |PIN6  |PIN19 |F5    |P0.31
-P0.20 |D4    |PIN7  |PIN18 |F6    |P0.29
-P0.13 |C6    |PIN8  |PIN17 |F7    |P0.02
-P0.24 |D7    |PIN9  |PIN16 |B1    |P1.13
-P0.09  |E6    |PIN10 |PIN15 |B3    |P0.03
-P0.10 |B4    |PIN11 |PIN14 |B2    |P0.28
-P1.06  |B5    |PIN12 |PIN13 |B6    |P1.11
+nRFMicro | nice!nano | ProMicro | Left | Right | ProMicro | nice!nano | nRFMicro
+:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:
+P0.06|P0.06|D3    |PIN1  |PIN24 |RAW   |RAW  |RAW
+P0.08|P0.08|D2    |PIN2  |PIN23 |GND   |GND  |GND
+GND  |GND  |GND   |PIN3  |PIN22 |RST   |P0.18|P0.18
+GND  |GND  |GND   |PIN4  |PIN21 |VCC   |VCC  |VCC
+P0.15|P0.17|D1    |PIN5  |PIN20 |F4    |P0.31|P0.30
+P0.17|P0.20|D0    |PIN6  |PIN19 |F5    |P0.29|P0.31
+P0.20|P0.22|D4    |PIN7  |PIN18 |F6    |P0.02|P0.29
+P0.13|P0.24|C6    |PIN8  |PIN17 |F7    |P1.15|P0.02
+P0.24|P1.00|D7    |PIN9  |PIN16 |B1    |P1.13|P1.13
+P0.09|P0.11|E6    |PIN10 |PIN15 |B3    |P1.11|P0.03
+P0.10|P1.04|B4    |PIN11 |PIN14 |B2    |P0.10|P0.28
+P1.06|P1.06|B5    |PIN12 |PIN13 |B6    |P0.09|P1.11
+
 
 ### nRFMicro service pins
 
