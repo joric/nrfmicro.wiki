@@ -5,11 +5,12 @@ PCBA (Printed Circuit Board Assembly), or SMT (Surface Mount Technology) assembl
 
 ## TL;DR
 
-The best choice for now is JLCPCB. Board size is 20x20mm minimum so add tooling holes or panelize the board. They don't solder USB connectors so use built in PCB connector (try green mask for 0.8mm PCBs). Use nRF52840 in AQFN-73 package and small parts in 0402 packages. Use reference schematic from Nordic (e.g. rev. 5) with PCB antenna from nRF52840 dongle. JLCPCB partlist I used: C1547 C23733 C1525 C52923 C1546 C1552 C1550 C8598 C2286 C72041 C14033 C27143 C1035 C15127 C25741 C25905 C17168 C11702 C23240 C22976 C17168 C190794 C32574 C86534 C383840 C32346.
+The best choice for now is JLCPCB. Board size is 20x20mm minimum so add tooling holes or panelize the board. They don't solder USB connectors so use built in PCB connector (try green mask for 0.8mm PCBs). Use nRF52840 in AQFN-73 package and small parts in 0402 packages. Use reference schematic from Nordic (e.g. rev. 5) with PCB antenna from nRF52840 dongle.
 
 ### Video:
 [![](http://img.youtube.com/vi/xmzxtMZCiEU/hqdefault.jpg)](https://youtu.be/xmzxtMZCiEU)
 
+JLCPCB partlist I used: C1547 C23733 C1525 C52923 C1546 C1552 C1550 C8598 C2286 C72041 C14033 C27143 C1035 C15127 C25741 C25905 C17168 C11702 C23240 C22976 C17168 C190794 C32574 C86534 C383840 C32346.
 
 **Contents**
 
