@@ -36,7 +36,7 @@ You may also download standard firmware with RGB and OLED disabled by default:
 * https://github.com/joric/zmk/releases/download/jorne/jorne_left_nrfmicro_13.uf2
 * https://github.com/joric/zmk/releases/download/jorne/jorne_right_nrfmicro_13.uf2
 
-I used CONFIG_ZMK_RGB_UNDERGLOW_EXT_POWER=y to toggle VCC with RGB.
+There's no VCC power saving at the moment so I used CONFIG_ZMK_RGB_UNDERGLOW_EXT_POWER=y to toggle VCC with RGB.
 
 Build as so:
 
@@ -45,8 +45,6 @@ git clone https://github.com/joric/zmk
 cd zmk && git checkout jorne
 west build -p -b nrfmicro_13 -- -DSHIELD=jorne_left
 ```
-
-Use `CONFIG_ZMK_RGB_UNDERGLOW_EXT_POWER`
 
 ![](https://i.imgur.com/YyiTa67.jpg)
 
