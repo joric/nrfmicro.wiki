@@ -1,5 +1,6 @@
 * [[Home]]
 * Hardware
+  * [[Status]]
   * [[nRFMicro 1.4]]
   * [[nRFMicro 1.3]]
   * [[nRFMicro 1.2]]
@@ -21,4 +22,3 @@
   * [[QMK]]
   * [[Circuitpython]]
   * [[BMPAPI]]
-* [[Status]]
