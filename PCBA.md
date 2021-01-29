@@ -240,7 +240,7 @@ Parts I used in my first prototype: C1547 C23733 C1525 C52923 C1546 C1552 C1550 
 
 ### LCSC parts
 
-JLCPCB SMT uses their own inventory (NOT LCSC), so the absolute majority of LCSC catalog is unavailable for JLCPCB soldering. It's possible, however to source from LCSC and use Elecrow/PCBWay SMT.
+JLCPCB SMT uses their own inventory (NOT LCSC), so the absolute majority of LCSC catalog is unavailable for JLCPCB soldering. It's possible, however to use Elecrow or PCBWay SMT soldering services and source parts from LCSC.
 
 Example LCSC components for PCBWay sourcing. Prices are for 10+ units. Most SMDs are 0201, large capacitors are 0402:
 
