@@ -25,16 +25,15 @@ The best choice for now is JLCPCB. Board size is 20x20mm minimum so add tooling 
     + [JLCPCB setup](#jlcpcb-setup)
   * [PCBWay](#pcbway)
   * [Elecrow](#elecrow)
+- [Components](#components)
+  * [BOM file example](#bom-file-example)
+  * [CPL file example](#cpl-file-example)
 - [Antenna design](#antenna-design)
   * [Clearance area](#clearance-area)
   * [Impedance matching trace](#impedance-matching-trace)
   * [VSS_PA Capacitor](#vss_pa-capacitor)
   * [SMA socket](#sma-socket)
   * [Alternative antennas](#alternative-antennas)
-- [Fabrication files](#fabrication-files)
-  * [BOM file example](#bom-file-example)
-  * [CPL file example](#cpl-file-example)
-- [Components](#components)
 - [References](#references)
 
 
@@ -198,6 +197,74 @@ Sourcing from LCSC and assembly in small batches would cost about $23 per board 
 
 Not checked, it could be $100 at small batches but it scales maybe down to $15 (can't really compete with PCBWay until getting into the 1000s). From June 1st 2020, they offer a 20%-50% discount for the PCB assembly cost.
 
+## Components
+
+JLCPCB parts I used in my first prototype: C1547 C23733 C1525 C52923 C1546 C1552 C1550 C8598 C2286 C72041 C14033 C27143 C1035 C15127 C25741 C25905 C17168 C11702 C23240 C22976 C17168 C190794 C32574 C86534 C383840 C32346 (most parts are 0402, the only extended components were nRF52840 and 32M resonator).
+
+Along with the gerbers you also need bill of materials (BOM) and a component placement list (CPL). I'm using KiCad scripts, but you still need to check for the proper rotation (JLCPCB rotation doesn't always match KiCad, i.e. nRF52840 may be rotated 90):
+
+*  https://github.com/wokwi/kicad-jlcpcb-bom-plugin
+
+### BOM file example
+
+Bill of materials, see "File" - "Fabrication Outputs" - "BOM file..." in Pcbnew (Kicad).
+
+```
+Comment,Designator,Footprint
+"12pF","C1,C2","0201_C"
+"0.8pF","C3","0201_C"
+"0.5pF","C4","0201_C"
+...
+```
+
+### CPL file example
+
+Component placement list, "File" - "Fabrication Outputs" - "Footprint position (pos) file..." in Pcbnew.
+
+```
+Designator,MidX,MidY,Layer,Rotation
+C1,30.212,-44.708,top,180
+C2,30.4,-40.644,top,0
+C3,25.955,-42.676,top,0
+...
+```
+
+Example LCSC components for PCBWay sourcing. Prices are for 10+ units. Most SMDs are 0201, large capacitors are 0402.
+
+ID| LCSC PN | Price | Qt | Mfr.Part | Package |Description
+---|---|--:|:-:|---|---|---
+U1   |[C190794](https://lcsc.com/product-detail/Others_Nordic-Semicon_NRF52840-QIAA-R_Nordic-Semicon-NRF52840-QIAA-R_C190794.html)|$4.41|1|NRF52840-QIAA-R|AQFN-73|nRF52840
+J1   |[C168688](https://lcsc.com/product-detail/USB-Connectors_Jing-Extension-of-the-Electronic-Co-C168688_C168688.html)|$0.31|1|USB-C SMD 16 pin|SMD|Midmount USB-C
+Q1|[C461063](https://lcsc.com/product-detail/MOSFET_Diodes-Incorporated-DMP2088LCP3-7_C461063.html)|$0.14|1|	DMP2088LCP3-7|X2-DSN1006-3|P Channel MOSFET
+Q2|[C443826](https://lcsc.com/product-detail/MOSFET_Diodes-Incorporated-DMN3110LCP3-7_C443826.html)|$0.14|1|DMN3110LCP3-7|X2-DSN1006-3|N Channel MOSFET
+D1|[C478156](https://lcsc.com/product-detail/Schottky-Barrier-Diodes-SBD_Nexperia-PMEG4010ESBYL_C478156.html)|$0.14|1|PMEG4010ESB|DSN1006-2|Schottky diode
+X1|[C341819](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Murata-Electronics-XRCGB32M000F2P10R0_C341819.html)|$0.14|1|XRCGB32M000|SMD-2016_4P|32MHz Resonator
+X2|[C99009](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Seiko-Epson-FC-12M32-768KHZ7PF20PPM_C99009.html)|$0.15|1|7PF20PPM|SMD-2012_2P|32.768KHz Crystal
+
+* There are no 2M and 806K resistors in 0402 packages in the basic inventory. You can either use 750K+2M in 0603 packages or 470K+1M in 0402 packages.
+
+* You can also use look for MOSFETs in SOT-883 packages, e.g. LP0404N3T5G, they're pretty small.
+
+* Also, add a fuse protection, maybe (the board is pretty much out of free space already).
+
+* Note that JLCPCB SMT only sources small part of LCSC and all the above is unavailable. It's possible, however to source from LCSC and use Elecrow/PCBWay SMT.
+
+* [Symmetry Electronics](https://www.semiconductorstore.com/) has nRF52840-QIAA in stock (starting from $3.49).
+
+* Also the new nRF52833 came out and it looks to be super similar to nrf52840 in features with half the ram, half the flash, but a pretty cheap price ([$3.32](https://www.semiconductorstore.com/cart/pc/viewPrd.asp?idproduct=100419)). It also has Bluetooth 5.2 direction finding.
+
+* nRF52840 QIAA costed just [14.80 CNY](https://item.taobao.com/item.htm?spm=a230r.1.14.21.30774d67iUBCOF&id=614923409464) (~ $2.07) on Taobao.
+
+* Alibaba.com (kinda like taobao for suppliers) do have some of these for fairly reasonable prices. But the downside is you gotta message/chat with them for a quote (larger suppliers are more responsive from my experience).
+
+* Alibaba sells E73s for $4.56 (100-499 pcs): https://www.alibaba.com/product-detail/small-size-integrated-ARM-MCU-wireless_62096319088.html
+
+* Alibaba also sells NRF52480 (I'm assuming highest price would be around $2.86, although it doesn't get much better until you get into the 10000s): https://www.alibaba.com/product-detail/-Bluetooth-Module-NRF52840_62403034094.html
+
+![](https://i.imgur.com/sjwdVlQ.jpg)
+
+* Winsource quoted nRF52840-QIAA-R $2.65 for 19+ pcs, but I haven't checked the reliability of this source: https://www.win-source.net/search?q=nrf52840
+
 ## Antenna design
 
 If you're designing a PCB antenna this is your bible (please read):
@@ -297,78 +364,6 @@ DK uses a straight monopole antenna instead of the meander one, more info:
 * Another similar project, TinyPICO (https://www.tinypico.com) uses 3D antenna (proant 440). It's absurdly large but has 75% efficiency (PCB antennas barely do 50%, ceramic antennas are even worse).
 
 ![](https://i.imgur.com/TCwSZI0.jpg)
-
-## Fabrication files
-
-Along with the gerbers you also need bill of materials (BOM) and a component placement list (CPL). I'm using KiCad scripts, but you still need to check for the proper rotation (JLCPCB rotation doesn't always match KiCad, i.e. nRF52840 may be rotated 90):
-
-*  https://github.com/wokwi/kicad-jlcpcb-bom-plugin
-
-### BOM file example
-
-Bill of materials, see "File" - "Fabrication Outputs" - "BOM file..." in Pcbnew (Kicad).
-
-```
-Comment,Designator,Footprint
-"12pF","C1,C2","0201_C"
-"0.8pF","C3","0201_C"
-"0.5pF","C4","0201_C"
-...
-```
-
-### CPL file example
-
-Component placement list, "File" - "Fabrication Outputs" - "Footprint position (pos) file..." in Pcbnew.
-
-```
-Designator,MidX,MidY,Layer,Rotation
-C1,30.212,-44.708,top,180
-C2,30.4,-40.644,top,0
-C3,25.955,-42.676,top,0
-...
-```
-
-## Components
-
-Example LCSC components for PCBWay sourcing. Prices are for 10+ units. Most SMDs are 0201, large capacitors are 0402.
-
-ID| LCSC PN | Price | Qt | Mfr.Part | Package |Description
----|---|--:|:-:|---|---|---
-U1   |[C190794](https://lcsc.com/product-detail/Others_Nordic-Semicon_NRF52840-QIAA-R_Nordic-Semicon-NRF52840-QIAA-R_C190794.html)|$4.41|1|NRF52840-QIAA-R|AQFN-73|nRF52840
-J1   |[C168688](https://lcsc.com/product-detail/USB-Connectors_Jing-Extension-of-the-Electronic-Co-C168688_C168688.html)|$0.31|1|USB-C SMD 16 pin|SMD|Midmount USB-C
-Q1|[C461063](https://lcsc.com/product-detail/MOSFET_Diodes-Incorporated-DMP2088LCP3-7_C461063.html)|$0.14|1|	DMP2088LCP3-7|X2-DSN1006-3|P Channel MOSFET
-Q2|[C443826](https://lcsc.com/product-detail/MOSFET_Diodes-Incorporated-DMN3110LCP3-7_C443826.html)|$0.14|1|DMN3110LCP3-7|X2-DSN1006-3|N Channel MOSFET
-D1|[C478156](https://lcsc.com/product-detail/Schottky-Barrier-Diodes-SBD_Nexperia-PMEG4010ESBYL_C478156.html)|$0.14|1|PMEG4010ESB|DSN1006-2|Schottky diode
-X1|[C341819](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Murata-Electronics-XRCGB32M000F2P10R0_C341819.html)|$0.14|1|XRCGB32M000|SMD-2016_4P|32MHz Resonator
-X2|[C99009](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Seiko-Epson-FC-12M32-768KHZ7PF20PPM_C99009.html)|$0.15|1|7PF20PPM|SMD-2012_2P|32.768KHz Crystal
-
-JLCPCB parts I used in my first prototype: C1547 C23733 C1525 C52923 C1546 C1552 C1550 C8598 C2286 C72041 C14033 C27143 C1035 C15127 C25741 C25905 C17168 C11702 C23240 C22976 C17168 C190794 C32574 C86534 C383840 C32346 (most parts are 0402, the only extended components were nRF52840 and 32M resonator).
-
-* There are no 2M and 806K resistors in 0402 packages in the basic inventory. You can either use 750K+2M in 0603 packages or 470K+1M in 0402 packages.
-
-* You can also use look for MOSFETs in SOT-883 packages, e.g. LP0404N3T5G, they're pretty small.
-
-* Also, add a fuse protection, maybe (the board is pretty much out of free space already).
-
-* Note that JLCPCB SMT only sources small part of LCSC and all the above is unavailable. It's possible, however to source from LCSC and use Elecrow/PCBWay SMT.
-
-* [Symmetry Electronics](https://www.semiconductorstore.com/) has nRF52840-QIAA in stock (starting from $3.49).
-
-* Also the new nRF52833 came out and it looks to be super similar to nrf52840 in features with half the ram, half the flash, but a pretty cheap price ([$3.32](https://www.semiconductorstore.com/cart/pc/viewPrd.asp?idproduct=100419)). It also has Bluetooth 5.2 direction finding.
-
-* nRF52840 QIAA costed just [14.80 CNY](https://item.taobao.com/item.htm?spm=a230r.1.14.21.30774d67iUBCOF&id=614923409464) (~ $2.07) on Taobao.
-
-* Alibaba.com (kinda like taobao for suppliers) do have some of these for fairly reasonable prices. But the downside is you gotta message/chat with them for a quote (larger suppliers are more responsive from my experience).
-
-* Alibaba sells E73s for $4.56 (100-499 pcs): https://www.alibaba.com/product-detail/small-size-integrated-ARM-MCU-wireless_62096319088.html
-
-* Alibaba also sells NRF52480 (I'm assuming highest price would be around $2.86, although it doesn't get much better until you get into the 10000s): https://www.alibaba.com/product-detail/-Bluetooth-Module-NRF52840_62403034094.html
-
-![](https://i.imgur.com/sjwdVlQ.jpg)
-
-* Winsource quoted nRF52840-QIAA-R $2.65 for 19+ pcs, but I haven't checked the reliability of this source: https://www.win-source.net/search?q=nrf52840
-
-
 
 ## References
 
