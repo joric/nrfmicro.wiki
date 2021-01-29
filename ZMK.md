@@ -30,7 +30,7 @@ See keymap here:
 
 * https://github.com/joric/zmk/blob/jorne/app/boards/shields/jorne/jorne.keymap
 
-There's no VCC power saving at the moment so I used CONFIG_ZMK_RGB_UNDERGLOW_EXT_POWER=y to toggle VCC with RGB.
+ZMK does not support VCC power off on timeout so use RGB keyboard shortcut. I used CONFIG_ZMK_RGB_UNDERGLOW_EXT_POWER=y to toggle VCC along with RGB.
 
 Build as so:
 
