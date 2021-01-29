@@ -201,34 +201,6 @@ Not checked, it could be $100 at small batches but it scales maybe down to $15 (
 
 JLCPCB parts I used in my first prototype: C1547 C23733 C1525 C52923 C1546 C1552 C1550 C8598 C2286 C72041 C14033 C27143 C1035 C15127 C25741 C25905 C17168 C11702 C23240 C22976 C17168 C190794 C32574 C86534 C383840 C32346 (most parts are 0402, the only extended components were nRF52840 and 32M resonator).
 
-Along with the gerbers you also need bill of materials (BOM) and a component placement list (CPL). I'm using KiCad scripts, but you still need to check for the proper rotation (JLCPCB rotation doesn't always match KiCad, i.e. nRF52840 may be rotated 90):
-
-*  https://github.com/wokwi/kicad-jlcpcb-bom-plugin
-
-### BOM file example
-
-Bill of materials, see "File" - "Fabrication Outputs" - "BOM file..." in Pcbnew (Kicad).
-
-```
-Comment,Designator,Footprint
-"12pF","C1,C2","0201_C"
-"0.8pF","C3","0201_C"
-"0.5pF","C4","0201_C"
-...
-```
-
-### CPL file example
-
-Component placement list, "File" - "Fabrication Outputs" - "Footprint position (pos) file..." in Pcbnew.
-
-```
-Designator,MidX,MidY,Layer,Rotation
-C1,30.212,-44.708,top,180
-C2,30.4,-40.644,top,0
-C3,25.955,-42.676,top,0
-...
-```
-
 Example LCSC components for PCBWay sourcing. Prices are for 10+ units. Most SMDs are 0201, large capacitors are 0402.
 
 ID| LCSC PN | Price | Qt | Mfr.Part | Package |Description
@@ -264,6 +236,34 @@ X2|[C99009](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Seiko-Epson-F
 ![](https://i.imgur.com/sjwdVlQ.jpg)
 
 * Winsource quoted nRF52840-QIAA-R $2.65 for 19+ pcs, but I haven't checked the reliability of this source: https://www.win-source.net/search?q=nrf52840
+
+Along with the gerbers you also need bill of materials (BOM) and a component placement list (CPL). I'm using KiCad scripts, but you still need to check for the proper rotation (JLCPCB rotation doesn't always match KiCad, i.e. nRF52840 may be rotated 90):
+
+*  https://github.com/wokwi/kicad-jlcpcb-bom-plugin
+
+### BOM file example
+
+Bill of materials, see "File" - "Fabrication Outputs" - "BOM file..." in Pcbnew (Kicad).
+
+```
+Comment,Designator,Footprint
+"12pF","C1,C2","0201_C"
+"0.8pF","C3","0201_C"
+"0.5pF","C4","0201_C"
+...
+```
+
+### CPL file example
+
+Component placement list, "File" - "Fabrication Outputs" - "Footprint position (pos) file..." in Pcbnew.
+
+```
+Designator,MidX,MidY,Layer,Rotation
+C1,30.212,-44.708,top,180
+C2,30.4,-40.644,top,0
+C3,25.955,-42.676,top,0
+...
+```
 
 ## Antenna design
 
