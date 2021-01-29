@@ -223,7 +223,38 @@ Not checked, it could be $100 at small batches but it scales maybe down to $15 (
 
 Note JLCPCB only solders their own components so you're limited to their inventory: https://jlcpcb.com/parts
 
-Parts I used in my first prototype: C1547 C23733 C1525 C52923 C1546 C1552 C1550 C8598 C2286 C72041 C14033 C27143 C1035 C15127 C25741 C25905 C17168 C11702 C23240 C22976 C17168 C190794 C32574 C86534 C383840 C32346 (most parts are 0402, the only extended components were nRF52840 and 32M resonator).
+Parts I used in my prototype:
+
+Comment | Designator | Footprint | LCSC Part #
+--|--|--|--
+12pF Unpolarized capacitor | C1,C2,C3,C4 | C_0402_1005Metric | C1547
+4.7uF Unpolarized capacitor | C5,C6,C7,C11 | C_0402_1005Metric | C23733
+100nF Unpolarized capacitor | C8,C9,C12,C13 | C_0402_1005Metric | C1525
+1uF Unpolarized capacitor | C14,C21 | C_0402_1005Metric | C52923
+100pF Unpolarized capacitor | C16 | C_0402_1005Metric | C1546
+1.5pF Unpolarized capacitor | C18 | C_0402_1005Metric | C1552
+1pF Unpolarized capacitor | C19,C20 | C_0402_1005Metric | C1550
+B5819W Schottky diode | D1 | D_SOD-123 | C8598
+RED Light emitting diode | D2 | LED_0603_1608Metric | C2286
+BLUE Light emitting diode | D3 | LED_0603_1608Metric | C72041
+3.9 nH Inductor symbol for simulation only | L2 | L_0402_1005Metric | C14033
+15nH Inductor symbol for simulation only | L3 | L_0402_1005Metric | C27143
+10uH Inductor symbol for simulation only | L4 | L_0603_1608Metric |  C1035
+AO3401A P-MOSFET transistor, gate/source/drain | Q1,Q2 | SOT-23 | C15127
+100k Resistor | R1 | R_0402_1005Metric | C25741
+5.1k Resistor | R2,R3 | R_0402_1005Metric | C25905
+10k Resistor | R4 | R_0402_1005Metric | C17168
+1k Resistor | R5,R8 | R_0402_1005Metric | C11702
+750k Resistor | R6 | R_0603_1608Metric | C23240
+2M Resistor | R7,R9 | R_0603_1608Metric | C22976
+0R Resistor | R10 | R_0402_1005Metric | C17168
+nRF52840 Multiprotocol BLE/ANT/2.4 GHz/802.15.4 Cortex-M4F SoC, AQFN-73 | U1 | Nordic_AQFN-73-1EP_7x7mm_P0.5mm | C190794
+TP4054 Single cell, Li-Ion/Li-Po charge management controller, 4.35V, Tri-State Status Output, in SOT23-5 package | U2 | SOT-23-5 | C32574
+XC6220B331MR-G 600mA low dropout linear regulator, with enable pin, 3.8V-6V input voltage range, 3.3V fixed positive output, SOT-23-5 | U3 | SOT-23-5 | C86534
+32MHz Three pin crystal, GND on pin 2 | Y1 | Crystal_SMD_2016-4Pin_2.0x1.6mm | C383840
+32.768kHz Two pin crystal | Y2 | Crystal_SMD_3215-2Pin_3.2x1.5mm |  C32346
+
+
 
 * There are no 2M and 806K resistors in 0402 packages in the basic inventory. You can either use 750K+2M in 0603 packages or 470K+1M in 0402 packages (I used 0603 packages where needed).
 
