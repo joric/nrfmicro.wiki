@@ -225,34 +225,34 @@ Note JLCPCB only solders their own components so you're limited to their invento
 
 Parts I used in my prototype (all parts are from basic inventory, except nRF52840 and 32Mhz resonator):
 
-Comment | Designator | Footprint | LCSC Part #
---|--|--|--
-12pF Unpolarized capacitor | C1,C2,C3,C4 | C_0402_1005Metric | C1547
-4.7uF Unpolarized capacitor | C5,C6,C7,C11 | C_0402_1005Metric | C23733
-100nF Unpolarized capacitor | C8,C9,C12,C13 | C_0402_1005Metric | C1525
-1uF Unpolarized capacitor | C14,C21 | C_0402_1005Metric | C52923
-100pF Unpolarized capacitor | C16 | C_0402_1005Metric | C1546
-1.5pF Unpolarized capacitor | C18 | C_0402_1005Metric | C1552
-1pF Unpolarized capacitor | C19,C20 | C_0402_1005Metric | C1550
-B5819W Schottky diode | D1 | D_SOD-123 | C8598
-RED Light emitting diode | D2 | LED_0603_1608Metric | C2286
-BLUE Light emitting diode | D3 | LED_0603_1608Metric | C72041
-3.9 nH Inductor | L2 | L_0402_1005Metric | C14033
-15nH Inductor | L3 | L_0402_1005Metric | C27143
-10uH Inductor | L4 | L_0603_1608Metric |  C1035
-AO3401A P-MOSFET transistor | Q1,Q2 | SOT-23 | C15127
-100k Resistor | R1 | R_0402_1005Metric | C25741
-5.1k Resistor | R2,R3 | R_0402_1005Metric | C25905
-10k Resistor | R4 | R_0402_1005Metric | C17168
-1k Resistor | R5,R8 | R_0402_1005Metric | C11702
-750k Resistor | R6 | R_0603_1608Metric | C23240
-2M Resistor | R7,R9 | R_0603_1608Metric | C22976
-0R Resistor | R10 | R_0402_1005Metric | C17168
-nRF52840, AQFN-73 | U1 | Nordic_AQFN-73-1EP_7x7mm_P0.5mm | C190794
-TP4054 Li-Ion/Li-Po controller | U2 | SOT-23-5 | C32574
-XC6206P332MR 200mA LDO 6V to 3.3V | U3 | SOT-23-3 | C5446
-32MHz Three pin crystal, GND on pin 2 | Y1 | Crystal_SMD_2016-4Pin_2.0x1.6mm | C383840
-32.768kHz Two pin crystal | Y2 | Crystal_SMD_3215-2Pin_3.2x1.5mm |  C32346
+Comment | Designator | Footprint | [LCSC Part #](https://jlcpcb.com/parts/componentSearch?searchTxt=LCSC Part #)
+-- | -- | -- | [--](https://jlcpcb.com/parts/componentSearch?searchTxt=--)
+12pF Unpolarized capacitor | C1,C2,C3,C4 | C_0402_1005Metric | [C1547](https://jlcpcb.com/parts/componentSearch?searchTxt=C1547)
+4.7uF Unpolarized capacitor | C5,C6,C7,C11 | C_0402_1005Metric | [C23733](https://jlcpcb.com/parts/componentSearch?searchTxt=C23733)
+100nF Unpolarized capacitor | C8,C9,C12,C13 | C_0402_1005Metric | [C1525](https://jlcpcb.com/parts/componentSearch?searchTxt=C1525)
+1uF Unpolarized capacitor | C14,C21 | C_0402_1005Metric | [C52923](https://jlcpcb.com/parts/componentSearch?searchTxt=C52923)
+100pF Unpolarized capacitor | C16 | C_0402_1005Metric | [C1546](https://jlcpcb.com/parts/componentSearch?searchTxt=C1546)
+1.5pF Unpolarized capacitor | C18 | C_0402_1005Metric | [C1552](https://jlcpcb.com/parts/componentSearch?searchTxt=C1552)
+1pF Unpolarized capacitor | C19,C20 | C_0402_1005Metric | [C1550](https://jlcpcb.com/parts/componentSearch?searchTxt=C1550)
+B5819W Schottky diode | D1 | D_SOD-123 | [C8598](https://jlcpcb.com/parts/componentSearch?searchTxt=C8598)
+RED Light emitting diode | D2 | LED_0603_1608Metric | [C2286](https://jlcpcb.com/parts/componentSearch?searchTxt=C2286)
+BLUE Light emitting diode | D3 | LED_0603_1608Metric | [C72041](https://jlcpcb.com/parts/componentSearch?searchTxt=C72041)
+3.9 nH Inductor | L2 | L_0402_1005Metric | [C14033](https://jlcpcb.com/parts/componentSearch?searchTxt=C14033)
+15nH Inductor | L3 | L_0402_1005Metric | [C27143](https://jlcpcb.com/parts/componentSearch?searchTxt=C27143)
+10uH Inductor | L4 | L_0603_1608Metric | [C1035](https://jlcpcb.com/parts/componentSearch?searchTxt=C1035)
+AO3401A P-MOSFET transistor | Q1,Q2 | SOT-23 | [C15127](https://jlcpcb.com/parts/componentSearch?searchTxt=C15127)
+100k Resistor | R1 | R_0402_1005Metric | [C25741](https://jlcpcb.com/parts/componentSearch?searchTxt=C25741)
+5.1k Resistor | R2,R3 | R_0402_1005Metric | [C25905](https://jlcpcb.com/parts/componentSearch?searchTxt=C25905)
+10k Resistor | R4 | R_0402_1005Metric | [C17168](https://jlcpcb.com/parts/componentSearch?searchTxt=C17168)
+1k Resistor | R5,R8 | R_0402_1005Metric | [C11702](https://jlcpcb.com/parts/componentSearch?searchTxt=C11702)
+750k Resistor | R6 | R_0603_1608Metric | [C23240](https://jlcpcb.com/parts/componentSearch?searchTxt=C23240)
+2M Resistor | R7,R9 | R_0603_1608Metric | [C22976](https://jlcpcb.com/parts/componentSearch?searchTxt=C22976)
+0R Resistor | R10 | R_0402_1005Metric | [C17168](https://jlcpcb.com/parts/componentSearch?searchTxt=C17168)
+nRF52840, AQFN-73 | U1 | Nordic_AQFN-73-1EP_7x7mm_P0.5mm | [C190794](https://jlcpcb.com/parts/componentSearch?searchTxt=C190794)
+TP4054 Li-Ion/Li-Po controller | U2 | SOT-23-5 | [C32574](https://jlcpcb.com/parts/componentSearch?searchTxt=C32574)
+XC6206P332MR 200mA LDO 6V to 3.3V | U3 | SOT-23-3 | [C5446](https://jlcpcb.com/parts/componentSearch?searchTxt=C5446)
+32MHz Three pin crystal, GND on pin 2 | Y1 | Crystal_SMD_2016-4Pin_2.0x1.6mm | [C383840](https://jlcpcb.com/parts/componentSearch?searchTxt=C383840)
+32.768kHz Two pin crystal | Y2 | Crystal_SMD_3215-2Pin_3.2x1.5mm | [C32346](https://jlcpcb.com/parts/componentSearch?searchTxt=C32346)
 
 
 
