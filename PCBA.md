@@ -29,8 +29,6 @@ The best choice for now is JLCPCB. Board size is 20x20mm minimum so add tooling 
   * [JLCPCB parts](#jlcpcb-parts)
   * [LCSC parts](#lcsc-parts)
   * [Other sources](#other-sources)
-  * [BOM file example](#bom-file-example)
-  * [CPL file example](#cpl-file-example)
 - [Antenna design](#antenna-design)
   * [Clearance area](#clearance-area)
   * [Impedance matching trace](#impedance-matching-trace)
