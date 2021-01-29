@@ -36,6 +36,8 @@ You may also download standard firmware with RGB and OLED disabled by default:
 * https://github.com/joric/zmk/releases/download/jorne/jorne_left_nrfmicro_13.uf2
 * https://github.com/joric/zmk/releases/download/jorne/jorne_right_nrfmicro_13.uf2
 
+![](https://i.imgur.com/YyiTa67.jpg)
+
 ## Power profiler
 
 See https://github.com/joric/nrfmicro/wiki/Batteries#zmk
