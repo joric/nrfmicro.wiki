@@ -18,6 +18,19 @@ There were some issues up to date (probably fixed):
 * Flipped nRFMicro configuration doesn't seem to work, needs copying to the default definition file
 * OLED screen in Jorne needs to be explicitly enabled with CONFIG_ZMK_DISPLAY=y
 
+## Jorne keyboard
+
+I've fixed and built new Jorne firmware with RGB enabled by default.
+
+You may download firmware here:
+
+* https://github.com/joric/zmk/releases/download/jorne/jorne_zmk_rgb_left.uf2
+* https://github.com/joric/zmk/releases/download/jorne/jorne_zmk_rgb_right.uf2
+
+See keymap here:
+
+* https://github.com/joric/zmk/blob/jorne/app/boards/shields/jorne/jorne.keymap
+
 ## Power profiler
 
 See https://github.com/joric/nrfmicro/wiki/Batteries#zmk
