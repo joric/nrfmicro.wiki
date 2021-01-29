@@ -237,6 +237,8 @@ Not checked, it could be $100 at small batches but it scales maybe down to $15 (
 
 JLCPCB parts I used in my first prototype: C1547 C23733 C1525 C52923 C1546 C1552 C1550 C8598 C2286 C72041 C14033 C27143 C1035 C15127 C25741 C25905 C17168 C11702 C23240 C22976 C17168 C190794 C32574 C86534 C383840 C32346 (most parts are 0402, the only extended components were nRF52840 and 32M resonator).
 
+* There are no 2M and 806K resistors in 0402 packages in the basic inventory. You can either use 750K+2M in 0603 packages or 470K+1M in 0402 packages (I used 0603 packages where needed).
+
 ### LCSC parts
 
 Example LCSC components for PCBWay sourcing. Prices are for 10+ units. Most SMDs are 0201, large capacitors are 0402.
@@ -250,8 +252,6 @@ Q2|[C443826](https://lcsc.com/product-detail/MOSFET_Diodes-Incorporated-DMN3110L
 D1|[C478156](https://lcsc.com/product-detail/Schottky-Barrier-Diodes-SBD_Nexperia-PMEG4010ESBYL_C478156.html)|$0.14|1|PMEG4010ESB|DSN1006-2|Schottky diode
 X1|[C341819](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Murata-Electronics-XRCGB32M000F2P10R0_C341819.html)|$0.14|1|XRCGB32M000|SMD-2016_4P|32MHz Resonator
 X2|[C99009](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Seiko-Epson-FC-12M32-768KHZ7PF20PPM_C99009.html)|$0.15|1|7PF20PPM|SMD-2012_2P|32.768KHz Crystal
-
-* There are no 2M and 806K resistors in 0402 packages in the basic inventory. You can either use 750K+2M in 0603 packages or 470K+1M in 0402 packages.
 
 * You can also use look for MOSFETs in SOT-883 packages, e.g. LP0404N3T5G, they're pretty small.
 
