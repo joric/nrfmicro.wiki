@@ -225,9 +225,9 @@ Note JLCPCB only solders their own components so you're limited to their invento
 
 Parts I used in my prototype (all parts are from basic inventory, except nRF52840 and 32Mhz resonator):
 
-Comment | Designator | Footprint | [LCSC Part #](https://jlcpcb.com/parts/componentSearch?searchTxt=LCSC Part #)
--- | -- | -- | [--](https://jlcpcb.com/parts/componentSearch?searchTxt=--)
-12pF Unpolarized capacitor | C1,C2,C3,C4 | C_0402_1005Metric | [C1547](https://jlcpcb.com/parts/componentSearch?searchTxt=C1547)
+Comment | Designator | Footprint | LCSC Part #
+-- | -- | -- | --
+12pF Unpolarized capacitor | C1,C2,C3,C4 | C_0402_1005Metric | C1547
 4.7uF Unpolarized capacitor | C5,C6,C7,C11 | C_0402_1005Metric | [C23733](https://jlcpcb.com/parts/componentSearch?searchTxt=C23733)
 100nF Unpolarized capacitor | C8,C9,C12,C13 | C_0402_1005Metric | [C1525](https://jlcpcb.com/parts/componentSearch?searchTxt=C1525)
 1uF Unpolarized capacitor | C14,C21 | C_0402_1005Metric | [C52923](https://jlcpcb.com/parts/componentSearch?searchTxt=C52923)
