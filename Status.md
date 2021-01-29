@@ -1,4 +1,6 @@
 ## Build log
+* 2021-01-29 - Got [[PCBA]] version from mail. Everything works except radio: https://youtu.be/xmzxtMZCiEU
+* 2021-01-04 - Ordered [[PCBA]] version from JLCPCB.
 * 2020-12-22 - Added new board BluePhage by /u/southpawengineer to the [[Alternatives]] section, check it out.
 * 2020-12-18 - Got 0.8mm 1.4 PCBs from PCBWay, took 50 days. Drills are fine, good silk resolution. [my picture](https://i.imgur.com/8fIbN9M.jpg)
 * 2020-12-05 - JLCPCB got nRF52840 https://jlcpcb.com/parts/componentSearch?searchTxt=nrf52840. See [[PCBA]].
