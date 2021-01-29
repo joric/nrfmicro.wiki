@@ -22,7 +22,8 @@ The best choice for now is JLCPCB. Board size is 20x20mm minimum so add tooling 
     + [Replacement parts](#replacement-parts)
     + [Partial assembly](#partial-assembly)
     + [Links](#links)
-    + [JLCPCB setup](#jlcpcb-setup)
+    + [Example setup](#example-setup)
+    + [Production files](#production-files)
   * [PCBWay](#pcbway)
   * [Elecrow](#elecrow)
 - [Components](#components)
@@ -167,7 +168,7 @@ This is for 30 pcs, including PCB cost, parts and assembly:
 * https://jlcpcb.com/parts (JLCPCB parts catalog, different from LCSC)
 * https://lcsc.com - LCSC inventory (thousands of parts, but unavailable for JLCPCB SMT)
 
-#### JLCPCB setup
+#### Example setup
 
 * Green and black mask only, min size 20x20, Pro Micro is 33x18, had to add pieces on the sides
 * They need "tooling holes" (managed to locate them outside of the board extended up to 20x20)
@@ -187,6 +188,36 @@ Screenshot (pricing is for 5 assembled boards total, no shipping included):
 ![](https://i.imgur.com/lkJr1Gl.jpg)
 
 The above setup is not working, saved for history only.
+
+#### Production files
+
+Along with the gerbers you also need bill of materials (BOM) and a component placement list (CPL). I'm using KiCad scripts, but you still need to check for the proper rotation (JLCPCB rotation doesn't always match KiCad, i.e. nRF52840 may be rotated 90):
+
+*  https://github.com/wokwi/kicad-jlcpcb-bom-plugin
+
+##### BOM file example
+
+Bill of materials, see "File" - "Fabrication Outputs" - "BOM file..." in Pcbnew (Kicad).
+
+```
+Comment,Designator,Footprint
+"12pF","C1,C2","0201_C"
+"0.8pF","C3","0201_C"
+"0.5pF","C4","0201_C"
+...
+```
+
+##### CPL file example
+
+Component placement list, "File" - "Fabrication Outputs" - "Footprint position (pos) file..." in Pcbnew.
+
+```
+Designator,MidX,MidY,Layer,Rotation
+C1,30.212,-44.708,top,180
+C2,30.4,-40.644,top,0
+C3,25.955,-42.676,top,0
+...
+```
 
 ### PCBWay
 
@@ -246,33 +277,6 @@ X2|[C99009](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Seiko-Epson-F
 
 * Winsource quoted nRF52840-QIAA-R $2.65 for 19+ pcs, but I haven't checked the reliability of this source: https://www.win-source.net/search?q=nrf52840
 
-Along with the gerbers you also need bill of materials (BOM) and a component placement list (CPL). I'm using KiCad scripts, but you still need to check for the proper rotation (JLCPCB rotation doesn't always match KiCad, i.e. nRF52840 may be rotated 90):
-
-*  https://github.com/wokwi/kicad-jlcpcb-bom-plugin
-
-### BOM file example
-
-Bill of materials, see "File" - "Fabrication Outputs" - "BOM file..." in Pcbnew (Kicad).
-
-```
-Comment,Designator,Footprint
-"12pF","C1,C2","0201_C"
-"0.8pF","C3","0201_C"
-"0.5pF","C4","0201_C"
-...
-```
-
-### CPL file example
-
-Component placement list, "File" - "Fabrication Outputs" - "Footprint position (pos) file..." in Pcbnew.
-
-```
-Designator,MidX,MidY,Layer,Rotation
-C1,30.212,-44.708,top,180
-C2,30.4,-40.644,top,0
-C3,25.955,-42.676,top,0
-...
-```
 
 ## Antenna design
 
