@@ -22,7 +22,7 @@ There were some issues up to date (probably fixed):
 
 I've fixed and built new Jorne firmware with RGB enabled by default.
 
-You may download firmware here:
+You may download firmware here (this is for nRFMicro 1.3+):
 
 * https://github.com/joric/zmk/releases/download/jorne/jorne_zmk_rgb_left.uf2
 * https://github.com/joric/zmk/releases/download/jorne/jorne_zmk_rgb_right.uf2
