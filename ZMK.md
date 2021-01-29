@@ -24,6 +24,8 @@ I've fixed and built new Jorne firmware with RGB enabled by default.
 
 * https://github.com/joric/zmk/tree/jorne
 
+ZMK does not support VCC power off on timeout so use RGB keyboard shortcut. I used CONFIG_ZMK_RGB_UNDERGLOW_EXT_POWER=y to toggle VCC along with RGB.
+
 Build as so:
 
 ```bash
@@ -39,9 +41,6 @@ You may download firmware here (this is for nRFMicro 1.3+):
 See keymap here:
 
 * https://github.com/joric/zmk/blob/jorne/app/boards/shields/jorne/jorne.keymap
-
-ZMK does not support VCC power off on timeout so use RGB keyboard shortcut. I used CONFIG_ZMK_RGB_UNDERGLOW_EXT_POWER=y to toggle VCC along with RGB.
-
 
 ![](https://i.imgur.com/YyiTa67.jpg)
 
