@@ -24,12 +24,17 @@ I've fixed and built new Jorne firmware with RGB enabled by default.
 
 You may download firmware here (this is for nRFMicro 1.3+):
 
-* https://github.com/joric/zmk/releases/download/jorne/jorne_zmk_rgb_left.uf2
-* https://github.com/joric/zmk/releases/download/jorne/jorne_zmk_rgb_right.uf2
+* https://github.com/joric/zmk/releases/download/jorne/jorne_left_nrfmicro_13_rgb.uf2
+* https://github.com/joric/zmk/releases/download/jorne/jorne_right_nrfmicro_13_rgb.uf2
 
 See keymap here:
 
 * https://github.com/joric/zmk/blob/jorne/app/boards/shields/jorne/jorne.keymap
+
+You may also download standard firmware with RGB and OLED disabled by default:
+
+* https://github.com/joric/zmk/releases/download/jorne/jorne_left_nrfmicro_13.uf2
+* https://github.com/joric/zmk/releases/download/jorne/jorne_right_nrfmicro_13.uf2
 
 ## Power profiler
 
