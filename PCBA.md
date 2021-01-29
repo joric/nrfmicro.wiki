@@ -237,10 +237,10 @@ Comment | Designator | Footprint | LCSC Part #
 B5819W Schottky diode | D1 | D_SOD-123 | C8598
 RED Light emitting diode | D2 | LED_0603_1608Metric | C2286
 BLUE Light emitting diode | D3 | LED_0603_1608Metric | C72041
-3.9 nH Inductor symbol for simulation only | L2 | L_0402_1005Metric | C14033
-15nH Inductor symbol for simulation only | L3 | L_0402_1005Metric | C27143
-10uH Inductor symbol for simulation only | L4 | L_0603_1608Metric |  C1035
-AO3401A P-MOSFET transistor, gate/source/drain | Q1,Q2 | SOT-23 | C15127
+3.9 nH Inductor | L2 | L_0402_1005Metric | C14033
+15nH Inductor | L3 | L_0402_1005Metric | C27143
+10uH Inductor | L4 | L_0603_1608Metric |  C1035
+AO3401A P-MOSFET transistor | Q1,Q2 | SOT-23 | C15127
 100k Resistor | R1 | R_0402_1005Metric | C25741
 5.1k Resistor | R2,R3 | R_0402_1005Metric | C25905
 10k Resistor | R4 | R_0402_1005Metric | C17168
@@ -248,9 +248,9 @@ AO3401A P-MOSFET transistor, gate/source/drain | Q1,Q2 | SOT-23 | C15127
 750k Resistor | R6 | R_0603_1608Metric | C23240
 2M Resistor | R7,R9 | R_0603_1608Metric | C22976
 0R Resistor | R10 | R_0402_1005Metric | C17168
-nRF52840 Multiprotocol BLE/ANT/2.4 GHz/802.15.4 Cortex-M4F SoC, AQFN-73 | U1 | Nordic_AQFN-73-1EP_7x7mm_P0.5mm | C190794
-TP4054 Single cell, Li-Ion/Li-Po charge management controller, 4.35V, Tri-State Status Output, in SOT23-5 package | U2 | SOT-23-5 | C32574
-XC6206P332MR 200mA low dropout linear regulator, 3.8V-6V input voltage range, 3.3V fixed positive output, SOT-23-3 | U3 | SOT-23-3 | C5446
+nRF52840, AQFN-73 | U1 | Nordic_AQFN-73-1EP_7x7mm_P0.5mm | C190794
+TP4054 Li-Ion/Li-Po controller | U2 | SOT-23-5 | C32574
+XC6206P332MR 200mA LDO 6V to 3.3V | U3 | SOT-23-3 | C5446
 32MHz Three pin crystal, GND on pin 2 | Y1 | Crystal_SMD_2016-4Pin_2.0x1.6mm | C383840
 32.768kHz Two pin crystal | Y2 | Crystal_SMD_3215-2Pin_3.2x1.5mm |  C32346
 
