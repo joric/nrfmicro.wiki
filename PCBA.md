@@ -223,7 +223,7 @@ Not checked, it could be $100 at small batches but it scales maybe down to $15 (
 
 Note JLCPCB only solders their own components so you're limited to their inventory: https://jlcpcb.com/parts
 
-Parts I used in my prototype:
+Parts I used in my prototype (all parts are from basic inventory, except nRF52840 and 32Mhz resonator):
 
 Comment | Designator | Footprint | LCSC Part #
 --|--|--|--
