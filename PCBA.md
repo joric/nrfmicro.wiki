@@ -256,7 +256,7 @@ X2|[C99009](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Seiko-Epson-F
 
 * Also, add a fuse protection, maybe (the board is pretty much out of free space already).
 
-* Note that JLCPCB SMT only sources small part of LCSC and all the above is unavailable. It's possible, however to source from LCSC and use Elecrow/PCBWay SMT.
+* Note that JLCPCB SMT only sources small part of LCSC and all the above is unavailable for JLCPCB soldering. It's possible, however to source from LCSC and use Elecrow/PCBWay SMT.
 
 ### Other sources
 
