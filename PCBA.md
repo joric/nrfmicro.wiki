@@ -227,7 +227,7 @@ Parts I used in my prototype (all parts are from basic inventory, except nRF5284
 
 Comment | Designator | Footprint | LCSC Part #
 -- | -- | -- | --
-12pF Unpolarized capacitor | C1,C2,C3,C4 | C_0402_1005Metric | C1547
+12pF Unpolarized capacitor | C1,C2,C3,C4 | C_0402_1005Metric | [C1547](https://jlcpcb.com/parts/componentSearch?searchTxt=C1547)
 4.7uF Unpolarized capacitor | C5,C6,C7,C11 | C_0402_1005Metric | [C23733](https://jlcpcb.com/parts/componentSearch?searchTxt=C23733)
 100nF Unpolarized capacitor | C8,C9,C12,C13 | C_0402_1005Metric | [C1525](https://jlcpcb.com/parts/componentSearch?searchTxt=C1525)
 1uF Unpolarized capacitor | C14,C21 | C_0402_1005Metric | [C52923](https://jlcpcb.com/parts/componentSearch?searchTxt=C52923)
@@ -253,6 +253,7 @@ TP4054 Li-Ion/Li-Po controller | U2 | SOT-23-5 | [C32574](https://jlcpcb.com/par
 XC6206P332MR 200mA LDO 6V to 3.3V | U3 | SOT-23-3 | [C5446](https://jlcpcb.com/parts/componentSearch?searchTxt=C5446)
 32MHz Three pin crystal, GND on pin 2 | Y1 | Crystal_SMD_2016-4Pin_2.0x1.6mm | [C383840](https://jlcpcb.com/parts/componentSearch?searchTxt=C383840)
 32.768kHz Two pin crystal | Y2 | Crystal_SMD_3215-2Pin_3.2x1.5mm | [C32346](https://jlcpcb.com/parts/componentSearch?searchTxt=C32346)
+
 
 
 
