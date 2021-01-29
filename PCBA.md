@@ -19,7 +19,6 @@ The best choice for now is JLCPCB. Board size is 20x20mm minimum so add tooling 
     + [nRF52840](#nrf52840)
     + [PCBs](#pcbs)
     + [Connectors](#connectors)
-    + [Replacement parts](#replacement-parts)
     + [Partial assembly](#partial-assembly)
     + [Links](#links)
     + [Example setup](#example-setup)
@@ -118,19 +117,6 @@ You can also try combining footprints so you can just break the middle leaf off 
 ![nrfmicro with pcb usb-c](https://i.imgur.com/3nS01QB.jpg)
 
 See [Eagle USB-C library](https://github.com/Pinuct/Eagle_PCB_USB_connectors).
-
-#### Replacement parts
-
-The BlueMicro840 build managed to have only two parts from the extended catalog: AP2112K and 806K resistor in 0603 package (if you go from 0603 to 0402 you will need more extended parts).
-
-* You can try replacing 806K resistor with 750K from the basic catalog, the error is 6.25% from the ideal 800K one, and ADC will be capped at about 3.93V instead of 4.2V. You can't go up to 1M, because of 40us ADC acquisition time, see [[Batteries]].
-
-* It's probably possible to use 470K/1M divider using 0402 parts. The error would be about 15% (470K vs 400K) but considering voltage measurement isn't accurate anyway it'll do. You can also try 1M pull-down for the EXT_VCC mosfet.
-
-* You can try replacing AP2112K with XC6220 (600 mA, QC 55uA vs 1A, QC 8uA so it's much better) from the extended catalog, looks like SOT25 and SOT-23-5 have precisely the same footprint (do not confuse with SOT-23-3 as in XC6206).
-
-* You can replace AP2112 with XC6206 from the basic catalog if you CHANGE THE FOOTPRINT, because they are in different packages (SOT-23-5 vs SOT-23-3), if you ignore that, the pins don't line up. Also XC6206 is only 200 mA compared to 600 mA AP2112K so you won't be able to run per-key RGB LEDs. 
-
 
 #### Partial assembly
 
@@ -238,6 +224,17 @@ Not checked, it could be $100 at small batches but it scales maybe down to $15 (
 JLCPCB parts I used in my first prototype: C1547 C23733 C1525 C52923 C1546 C1552 C1550 C8598 C2286 C72041 C14033 C27143 C1035 C15127 C25741 C25905 C17168 C11702 C23240 C22976 C17168 C190794 C32574 C86534 C383840 C32346 (most parts are 0402, the only extended components were nRF52840 and 32M resonator).
 
 * There are no 2M and 806K resistors in 0402 packages in the basic inventory. You can either use 750K+2M in 0603 packages or 470K+1M in 0402 packages (I used 0603 packages where needed).
+
+* The BlueMicro840 build managed to have only two parts from the extended catalog: AP2112K and 806K resistor in 0603 package (if you go from 0603 to 0402 you will need more extended parts).
+
+* You can try replacing 806K resistor with 750K from the basic catalog, the error is 6.25% from the ideal 800K one, and ADC will be capped at about 3.93V instead of 4.2V. You can't go up to 1M, because of 40us ADC acquisition time, see [[Batteries]].
+
+* It's probably possible to use 470K/1M divider using 0402 parts. The error would be about 15% (470K vs 400K) but considering voltage measurement isn't accurate anyway it'll do. You can also try 1M pull-down for the EXT_VCC mosfet.
+
+* You can try replacing AP2112K with XC6220 (600 mA, QC 55uA vs 1A, QC 8uA so it's much better) from the extended catalog, looks like SOT25 and SOT-23-5 have precisely the same footprint (do not confuse with SOT-23-3 as in XC6206).
+
+* You can replace AP2112 with XC6206 from the basic catalog if you CHANGE THE FOOTPRINT, because they are in different packages (SOT-23-5 vs SOT-23-3), if you ignore that, the pins don't line up. Also XC6206 is only 200 mA compared to 600 mA AP2112K so you won't be able to run per-key RGB LEDs. 
+
 
 ### LCSC parts
 
