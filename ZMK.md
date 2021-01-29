@@ -34,7 +34,7 @@ cd zmk && git checkout jorne
 west build -p -b nrfmicro_13 -- -DSHIELD=jorne_left
 ```
 
-You may download firmware here (this is for nRFMicro 1.3+):
+You may download firmware binaries here (this is for nRFMicro 1.3+):
 
 * https://github.com/joric/zmk/releases
 
