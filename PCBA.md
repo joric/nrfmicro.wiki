@@ -26,6 +26,9 @@ The best choice for now is JLCPCB. Board size is 20x20mm minimum so add tooling 
   * [PCBWay](#pcbway)
   * [Elecrow](#elecrow)
 - [Components](#components)
+  * [JLCPCB parts](#jlcpcb-parts)
+  * [LCSC parts](#lcsc-parts)
+  * [Other sources](#other-sources)
   * [BOM file example](#bom-file-example)
   * [CPL file example](#cpl-file-example)
 - [Antenna design](#antenna-design)
@@ -199,7 +202,11 @@ Not checked, it could be $100 at small batches but it scales maybe down to $15 (
 
 ## Components
 
+### JLCPCB parts
+
 JLCPCB parts I used in my first prototype: C1547 C23733 C1525 C52923 C1546 C1552 C1550 C8598 C2286 C72041 C14033 C27143 C1035 C15127 C25741 C25905 C17168 C11702 C23240 C22976 C17168 C190794 C32574 C86534 C383840 C32346 (most parts are 0402, the only extended components were nRF52840 and 32M resonator).
+
+### LCSC parts
 
 Example LCSC components for PCBWay sourcing. Prices are for 10+ units. Most SMDs are 0201, large capacitors are 0402.
 
@@ -220,6 +227,8 @@ X2|[C99009](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Seiko-Epson-F
 * Also, add a fuse protection, maybe (the board is pretty much out of free space already).
 
 * Note that JLCPCB SMT only sources small part of LCSC and all the above is unavailable. It's possible, however to source from LCSC and use Elecrow/PCBWay SMT.
+
+### Other sources
 
 * [Symmetry Electronics](https://www.semiconductorstore.com/) has nRF52840-QIAA in stock (starting from $3.49).
 
