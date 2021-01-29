@@ -240,7 +240,7 @@ Parts I used in my first prototype: C1547 C23733 C1525 C52923 C1546 C1552 C1550 
 
 ### LCSC parts
 
-Example LCSC components for PCBWay sourcing. Prices are for 10+ units. Most SMDs are 0201, large capacitors are 0402.
+JLCPCB SMT uses their own inventory (NOT LCSC), so the absolute majority of LCSC catalog is unavailable for JLCPCB soldering. It's possible, however to source from LCSC and use Elecrow/PCBWay SMT. Example LCSC components for PCBWay sourcing. Prices are for 10+ units. Most SMDs are 0201, large capacitors are 0402:
 
 ID| LCSC PN | Price | Qt | Mfr.Part | Package |Description
 ---|---|--:|:-:|---|---|---
@@ -255,8 +255,6 @@ X2|[C99009](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Seiko-Epson-F
 * You can also use look for MOSFETs in SOT-883 packages, e.g. LP0404N3T5G, they're pretty small.
 
 * Also, add a fuse protection, maybe (the board is pretty much out of free space already).
-
-* Note that JLCPCB SMT only sources small part of LCSC and all the above is unavailable for JLCPCB soldering. It's possible, however to source from LCSC and use Elecrow/PCBWay SMT.
 
 ### Other sources
 
