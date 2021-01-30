@@ -34,13 +34,5 @@ I used `CONFIG_ZMK_RGB_UNDERGLOW_EXT_POWER=y` setting to toggle VCC with RGB (`R
 
 * https://github.com/joric/zmk/blob/jorne/app/boards/shields/jorne/jorne.keymap
 
-Build as so:
-
-```bash
-git clone https://github.com/joric/zmk
-cd zmk && git checkout jorne
-west build -p -b nrfmicro_13 -- -DSHIELD=jorne_left
-```
-
 ![](https://i.imgur.com/YyiTa67.jpg)
 
