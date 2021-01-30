@@ -26,10 +26,6 @@ You can use this firmware file to check continuity (you need to flash the bootlo
 
 Use any spare through-hole LED for testing. Connect LED+ to VCC pin and test all the Pro Micro GPIO pins consequently via 1K resistor. If it doesn't blink, it's mostly bad soldering on the underside pads. To fix underside pads, scrape them with a thin wire via the hole on the other side, add more flux, add more solder and heat them well to fill the gaps.
 
-## Part codes
-
-See [[Components]].
-
 ## Stencil
 
 If you use heat gun and soldering paste you can order a stencil (JLCPCB charges additional $7) or try etching your own stencil (see https://youtu.be/JWUJtmgh55M for details). You can download .svg files for the handmade stencil in the [releases](https://github.com/joric/nrfmicro/releases) section. JLCPCB and other fabs just take F.Paste layer from the gerber files and don't need .svg files.
