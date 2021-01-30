@@ -32,5 +32,5 @@ If you use heat gun and soldering paste you can order a stencil (JLCPCB charges 
 
 ## Video
 
-[![](http://img.youtube.com/vi/HHN1oMOVxyI/hqdefault.jpg)](https://youtu.be/HHN1oMOVxyI
+[![](http://img.youtube.com/vi/HHN1oMOVxyI/hqdefault.jpg)](https://youtu.be/HHN1oMOVxyI)
 
