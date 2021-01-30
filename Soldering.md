@@ -30,7 +30,13 @@ Use any spare through-hole LED for testing. Connect LED+ to VCC pin and test all
 
 If you use heat gun and soldering paste you can order a stencil (JLCPCB charges additional $7) or try etching your own stencil (see https://youtu.be/JWUJtmgh55M for details). You can download .svg files for the handmade stencil in the [releases](https://github.com/joric/nrfmicro/releases) section. JLCPCB and other fabs just take F.Paste layer from the gerber files and don't need .svg files.
 
-## Video
+## Videos
+
+### Soldering iron
+
+[![](http://img.youtube.com/vi/HivS6rnsvafo/hqdefault.jpg)](https://youtu.be/ivS6rnsvafo)
+
+### Hot air station
 
 [![](http://img.youtube.com/vi/HHN1oMOVxyI/hqdefault.jpg)](https://youtu.be/HHN1oMOVxyI)
 
