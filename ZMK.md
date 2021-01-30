@@ -24,10 +24,6 @@ See https://github.com/joric/nrfmicro/wiki/Batteries#zmk
 
 ## Jorne keyboard
 
-I've fixed and built new Jorne firmware with RGB enabled by default.
-
-* https://github.com/joric/zmk/tree/jorne
-
 You may download firmware binaries here (this is for nRFMicro 1.3+):
 
 * https://github.com/joric/zmk/releases
