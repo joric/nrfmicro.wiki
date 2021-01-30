@@ -34,7 +34,7 @@ If you use heat gun and soldering paste you can order a stencil (JLCPCB charges 
 
 ### Soldering iron
 
-[![](http://img.youtube.com/vi/HivS6rnsvafo/hqdefault.jpg)](https://youtu.be/ivS6rnsvafo)
+[![](http://img.youtube.com/vi/ivS6rnsvafo/hqdefault.jpg)](https://youtu.be/ivS6rnsvafo)
 
 ### Hot air station
 
