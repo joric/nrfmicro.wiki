@@ -34,7 +34,7 @@ If you use heat gun and soldering paste you can order a stencil (JLCPCB charges 
 
 Soldering the module with a soldering iron:
 
-[![](http://img.youtube.com/vi/ivS6rnsvafo/hqdefault.jpg)](https://youtu.be/ivS6rnsvafo)
+[![](http://img.youtube.com/vi/hTTLyR1nII0/hqdefault.jpg)](https://youtu.be/hTTLyR1nII0)
 
 Soldering the module with a handmade stencil:
 
