@@ -28,11 +28,9 @@ I've fixed and built new Jorne firmware with RGB enabled by default.
 
 * https://github.com/joric/zmk/tree/jorne
 
-ZMK does not support VCC power off on timeout so use RGB keyboard shortcut. Toggle it using a key binding, then wait at least a minute. After that, that'd be stored to settings and restored at startup/reset.
+ZMK does not support VCC power off on timeout so use RGB keyboard shortcut. Toggle it using a key binding, then wait at least a minute. After that, that'd be stored to settings and restored at startup/reset. Note that OLED depends on VCC as well.
 
 I used `CONFIG_ZMK_RGB_UNDERGLOW_EXT_POWER=y` setting to toggle VCC along with RGB.
-
-Note that OLED depends on VCC as well.
 
 Build as so:
 
