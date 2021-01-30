@@ -14,7 +14,7 @@ See the [[Crystal]] article.
 
 ## Unshielding the module
 
-Bluetooth module shielding is taller than everything else on the board, including top mount USB-C. With the midmount USB-C, shielding adds about 1.15 mm overall, that's quite a lot ([picture](https://i.imgur.com/RJkMWJZ.jpg)), see [[Home]] for height comparison. I usually stick tweezers into a corner of the shield and use them as a tension wrench, then heat up and remove the shielding.
+Bluetooth module shielding is taller than everything else on the board, including top mount USB-C. With the midmount USB-C, shielding adds about 1.15 mm overall, that's quite a lot ([picture](https://i.imgur.com/RJkMWJZ.jpg)), see [[Home]] for height comparison. I usually stick tweezers into one of the corners and use them as a tension wrench, then heat up and remove the shielding.
 
 ## Testing
 
