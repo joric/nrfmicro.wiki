@@ -129,3 +129,9 @@ Schottky diode in the power selector circuit (1N5819 in SOD-323 package) is rate
 * https://www.aliexpress.com/item/1005001498312983.html BAT60B diode, 1N5819 substitute (3A vs 350mA for RGB).
 
 Note that in reality current is limited to 500 mA (900 mA would need USB3.0 negotiation and unsupported by hardware).
+
+Even with 3A BAT60B you won't get rid of the overheating issue (checked with nRFMicro 1.4 and 28 LEDs, it heats up to about 100 degrees). 
+It's caused by the voltage drop multiplied by the current consumed by LEDs. You may check for ideal diodes or try larger diodes with a better heat dissipation.
+
+* https://www.analog.com/en/technical-articles/ideal-diode-controller-eliminates-energy-wasting-diodes-in-power-or-ing-applications.html
+* https://www.ti.com/product/TPS2116#product-details
