@@ -28,9 +28,17 @@ I've fixed and built new Jorne firmware with RGB enabled by default.
 
 * https://github.com/joric/zmk/tree/jorne
 
+You may download firmware binaries here (this is for nRFMicro 1.3+):
+
+* https://github.com/joric/zmk/releases
+
 ZMK does not support VCC power off on timeout so use RGB keyboard shortcut. Toggle it using a key binding, then wait at least a minute. After that, that'd be stored to settings and restored at startup/reset. Note that OLED depends on VCC as well.
 
 I used `CONFIG_ZMK_RGB_UNDERGLOW_EXT_POWER=y` setting to toggle VCC along with RGB (`Raise`+`Lower`+`~`).
+
+See keymap here:
+
+* https://github.com/joric/zmk/blob/jorne/app/boards/shields/jorne/jorne.keymap
 
 Build as so:
 
@@ -39,14 +47,6 @@ git clone https://github.com/joric/zmk
 cd zmk && git checkout jorne
 west build -p -b nrfmicro_13 -- -DSHIELD=jorne_left
 ```
-
-You may download firmware binaries here (this is for nRFMicro 1.3+):
-
-* https://github.com/joric/zmk/releases
-
-See keymap here:
-
-* https://github.com/joric/zmk/blob/jorne/app/boards/shields/jorne/jorne.keymap
 
 ![](https://i.imgur.com/YyiTa67.jpg)
 
