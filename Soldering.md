@@ -8,9 +8,9 @@ USB connector solders just fine with a drag-soldering technique. Spread a small 
 
 Inner pads were made through-hole for hand soldering. Pre-tin and flux all the pads both on the module and the PCB. Use solder wick to remove excess solder and level the module. After soldering the outer pads, add solder to the inner pads from the other side. If there's no connection, scrape the pad with a thin wire through the hole and add more solder and flux if needed.
 
-## External Crystal
+## Other components
 
-See the [[Crystal]] article.
+See the [[Crystal]] article and the [[Components]] article.
 
 ## Unshielding the module
 
