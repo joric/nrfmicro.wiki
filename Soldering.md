@@ -36,7 +36,7 @@ Soldering the module with a soldering iron:
 
 [![](http://img.youtube.com/vi/hTTLyR1nII0/hqdefault.jpg)](https://youtu.be/hTTLyR1nII0)
 
-Soldering the module with a handmade stencil:
+Soldering the module with a stencil:
 
 [![](http://img.youtube.com/vi/HHN1oMOVxyI/hqdefault.jpg)](https://youtu.be/HHN1oMOVxyI)
 
