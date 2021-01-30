@@ -12,8 +12,8 @@
   * [[Batteries]]
   * [[RGB]]
   * [[Crystal]]
-  * [[Soldering]]
   * [[Sockets]]
+  * [[Soldering]]
   * [[PCBA]]
 * Software
   * [[Bootloader]]
