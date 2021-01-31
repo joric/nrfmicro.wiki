@@ -40,5 +40,7 @@ There is also an open PR that'll tie both OLED and RGB underglow LEDs to sleep/i
 
 So until the ssd1306 driver in Zephyr gets power management features that PR isn't likely going to be merged.
 
-![](https://i.imgur.com/YyiTa67.jpg)
+Video:
+
+[![](http://img.youtube.com/vi/5Eni0qIMtD0/hqdefault.jpg)](https://youtu.be/5Eni0qIMtD0)
 
