@@ -28,6 +28,8 @@ You may download firmware binaries here (this is for nRFMicro 1.3+, double press
 
 * https://github.com/joric/zmk/releases
 
+### Issues
+
 ZMK does not support VCC power off on timeout so use RGB keyboard shortcut. Toggle it using a key binding, then wait at least a minute. After that, that'd be stored to settings and restored at startup/reset. Note that OLED depends on VCC as well.
 
 I used `CONFIG_ZMK_RGB_UNDERGLOW_EXT_POWER=y` setting to toggle VCC with RGB (`Raise`+`Lower`+`~`). See keymap here:
@@ -38,7 +40,7 @@ There is also an open PR that'll tie both OLED and RGB underglow LEDs to sleep/i
 
 * https://github.com/zmkfirmware/zmk/pull/516
 
-There's also an issue with multitap keys so I had to disable RSHIFT to get autorepeat on BKSP.
+There's also an issue with multitap keys so I had to merge this:
 
 * https://github.com/zmkfirmware/zmk/issues/288
 
