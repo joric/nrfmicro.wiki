@@ -54,6 +54,7 @@ Build as:
 git clone https://github.com/joric/zmk
 cd zmk && git checkout jorne
 west build -p -b nrfmicro_13 -- -DSHIELD=jorne_left
+west build -p -b nrfmicro_13 -- -DSHIELD=jorne_right
 ```
 
 Video:
