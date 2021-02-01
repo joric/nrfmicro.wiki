@@ -46,6 +46,14 @@ There's also an issue about "locality" (helps with RGB sync, this one I merged):
 
 * https://github.com/zmkfirmware/zmk/pull/547
 
+Build as:
+
+```bash
+git clone https://github.com/joric/zmk
+cd zmk && git checkout jorne
+west build -p -b nrfmicro_13 -- -DSHIELD=jorne_left
+```
+
 Video:
 
 [![](http://img.youtube.com/vi/5Eni0qIMtD0/hqdefault.jpg)](https://youtu.be/5Eni0qIMtD0)
