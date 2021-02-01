@@ -37,8 +37,8 @@ I used `CONFIG_ZMK_RGB_UNDERGLOW_EXT_POWER=y` setting to toggle VCC with RGB (`R
 * https://github.com/joric/zmk/blob/jorne/app/boards/shields/jorne/jorne.keymap
 
 
-* <key>Raise</key> + <key>Lower</key> + <key>~</key> - Turn RGB and OLED off (essentially turns off VCC, key matrix still works)
-* <key>Raise</key> + <key>Lower</key> + <key>Shift</key> - Reset Bluetooth bonds
+* <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>~</kbd> - Turn RGB and OLED off (essentially turns off VCC, key matrix still works)
+* <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> - Reset Bluetooth bonds
 
 ### Issues
 
