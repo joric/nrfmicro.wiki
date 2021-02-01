@@ -42,6 +42,10 @@ There's also an issue with multitap keys so I had to disable RSHIFT to get autor
 
 * https://github.com/zmkfirmware/zmk/issues/288
 
+There's also an issue about "locality" (helps with RGB sync, this one I merged):
+
+* https://github.com/zmkfirmware/zmk/pull/547
+
 Video:
 
 [![](http://img.youtube.com/vi/5Eni0qIMtD0/hqdefault.jpg)](https://youtu.be/5Eni0qIMtD0)
