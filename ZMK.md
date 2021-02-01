@@ -43,15 +43,9 @@ I used `CONFIG_ZMK_RGB_UNDERGLOW_EXT_POWER=y` setting to toggle VCC with RGB. Se
 
 There is also an open PR that'll tie both OLED and RGB underglow LEDs to sleep/idle but the moment ext power is cut the only way the oled is coming back it to reboot the board. So until the ssd1306 driver in Zephyr gets power management features that PR isn't likely going to be merged.
 
-* https://github.com/zmkfirmware/zmk/pull/516
-
-There's also an issue with multitap keys (merged):
-
-* https://github.com/zmkfirmware/zmk/issues/288
-
-There's also an issue about "locality" (helps with RGB sync, merged):
-
-* https://github.com/zmkfirmware/zmk/pull/547
+* https://github.com/zmkfirmware/zmk/pull/516 Tie RGB Underglow into sleep statuses (not merged)
+* https://github.com/zmkfirmware/zmk/issues/288 There's also an issue with multitap keys (merged):
+* https://github.com/zmkfirmware/zmk/pull/547 There's also an issue about "locality" (helps with RGB sync, merged):
 
 Build as:
 
