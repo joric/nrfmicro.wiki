@@ -28,13 +28,19 @@ You may download firmware binaries here (this is for nRFMicro 1.3+, double press
 
 * https://github.com/joric/zmk/releases
 
-### Issues
+### Shortcuts
 
 ZMK does not support VCC power off on timeout so use RGB keyboard shortcut. Toggle it using a key binding, then wait at least a minute. After that, that'd be stored to settings and restored at startup/reset. Note that OLED depends on VCC as well.
 
 I used `CONFIG_ZMK_RGB_UNDERGLOW_EXT_POWER=y` setting to toggle VCC with RGB (`Raise`+`Lower`+`~`). See keymap here:
 
 * https://github.com/joric/zmk/blob/jorne/app/boards/shields/jorne/jorne.keymap
+
+
+* <key>Raise</key> + <key>Lower</key> + <key>~</key> - Turn RGB and OLED off (essentially turns off VCC, key matrix still works)
+* <key>Raise</key> + <key>Lower</key> + <key>Shift</key> - Reset Bluetooth bonds
+
+### Issues
 
 There is also an open PR that'll tie both OLED and RGB underglow LEDs to sleep/idle but the moment ext power is cut the only way the oled is coming back it to reboot the board. So until the ssd1306 driver in Zephyr gets power management features that PR isn't likely going to be merged.
 
