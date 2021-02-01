@@ -39,7 +39,7 @@ I used `CONFIG_ZMK_RGB_UNDERGLOW_EXT_POWER=y` setting to toggle VCC with RGB. Se
 * https://github.com/joric/zmk/blob/jorne/app/boards/shields/jorne/jorne.keymap
 
 
-![](https://kle-render.herokuapp.com/api/df19fba80500d1179dfda8c41b9f221a)
+![](https://kle-render.herokuapp.com/api/df19fba80500d1179dfda8c41b9f221a?zmk)
 
 ### Issues
 
