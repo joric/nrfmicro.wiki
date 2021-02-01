@@ -35,7 +35,7 @@ ZMK does not support VCC power off on timeout so use RGB keyboard shortcut. Togg
 * <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>~</kbd> - Turn RGB and OLED off (essentially turns off VCC, key matrix still works)
 * <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> - Reset Bluetooth bonds
 
-I used `CONFIG_ZMK_RGB_UNDERGLOW_EXT_POWER=y` setting to toggle VCC with RGB. See keymap here:
+I used `CONFIG_ZMK_RGB_UNDERGLOW_EXT_POWER=y` setting to toggle VCC with RGB. See full keymap here:
 
 * https://github.com/joric/zmk/blob/jorne/app/boards/shields/jorne/jorne.keymap
 
