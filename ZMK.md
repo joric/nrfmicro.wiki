@@ -40,11 +40,11 @@ There is also an open PR that'll tie both OLED and RGB underglow LEDs to sleep/i
 
 * https://github.com/zmkfirmware/zmk/pull/516
 
-There's also an issue with multitap keys so I had to merge this:
+There's also an issue with multitap keys (merged):
 
 * https://github.com/zmkfirmware/zmk/issues/288
 
-There's also an issue about "locality" (helps with RGB sync, this one I merged):
+There's also an issue about "locality" (helps with RGB sync, merged):
 
 * https://github.com/zmkfirmware/zmk/pull/547
 
