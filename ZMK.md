@@ -29,7 +29,7 @@ You may download firmware binaries here (this is for nRFMicro 1.3+, double press
 
 ### Shortcuts
 
-ZMK doesn't turn off VCC on timeout so use RGB shortcut (OLED will be turned off too, because it's powered by the same VCC bus). To check if OLEDs work, toggle VCC using a key binding, then wait at least a minute. After that, that'd be stored to settings and restored at startup/reset (press reset to check if both RGB and OLED work at startup).
+ZMK doesn't turn off VCC on timeout so use RGB shortcut (OLED will be turned off too, because it's powered by the same VCC). To check if OLEDs work, toggle VCC using a key binding, then wait at least a minute. After that, that'd be stored to settings and restored at startup/reset (press reset to check if both RGB and OLED work at startup).
 
 * <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>~</kbd> Turn RGB and OLED off (essentially turns off VCC, key matrix still works)
 * <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> Reset Bluetooth bonds
