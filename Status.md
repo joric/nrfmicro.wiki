@@ -1,4 +1,5 @@
 ## Build log
+* 2021-02-02 - Soldered/tested 6 nRFMicro 1.4. FML. https://i.imgur.com/OZ6HEce.jpg https://i.imgur.com/T6hbzya.jpg
 * 2021-01-29 - nRFNano 1.0 delivered. Everything works except radio so far: https://youtu.be/xmzxtMZCiEU
 * 2021-01-11 - nRFNano 1.0 shipped ($41.16 total, $34.39 for parts and $6.77 shipping), see [picture](https://i.imgur.com/iTKEVBh.png)
 * 2021-01-04 - nRFNano 1.0 ([[PCBA]] version with PCB USB-C connector and nRF52840 in AQFN-73) ordered on JLCPCB
