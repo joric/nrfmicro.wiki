@@ -2,7 +2,7 @@
 
 Firstly, connect USB-C and check the battery charger using pads at the very top without connecting the battery. B- (square pad) and B+ (round pad) should give about 4.2-4.3V. Red LED is either always on in later versions or blinks (depends on the power switch position in 1.1). Blue LED is usually off (it's controlled from firmware). Make sure USB connector is fully soldered.
 
-You can also test VCC pin (it should give 3.3V in 1.4). Older revisions don't have pull-down resistor so VCC usually discharges to zero.
+You can also check voltage on the VCC pin, it should give 3.3V in 1.4 (older revisions don't have pull-down resistor so VCC usually discharges to zero).
 
 ## Testing GPIO with a multimeter
 
