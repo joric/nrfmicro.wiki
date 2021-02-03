@@ -18,9 +18,9 @@ Bluetooth module shielding is taller than everything else on the board, includin
 
 ## Testing
 
-Firstly, connect USB-C and check the battery charger using pads at the very top without connecting the battery. B- (square pad) and B+ (round pad) should give about 4.2-4.3V. Red LED is either always on in later versions or blinks (depends of the power switch position in 1.1). Blue LED is usually off (it's controlled from firmware).
+Firstly, connect USB-C and check the battery charger using pads at the very top without connecting the battery. B- (square pad) and B+ (round pad) should give about 4.2-4.3V. Red LED is either always on in later versions or blinks (depends of the power switch position in 1.1). Blue LED is usually off (it's controlled from firmware). Make sure USB connector is fully soldered.
 
-Then, test GPIO. It's possible to test underside pins with a multimeter in a diode mode, you put red probe on any ground pad, and black probe goes to the pad you want to test. Multimeter shows 0.6-0.9V if the pad is connected firmly to gpio, 0 indicates bad soldering, 0.01 is ground or shorted to ground. Note you test connection in reverse, so red probe goes to ground. If anything, check the USB connector is soldered properly.
+Then, test GPIO. It's possible to test underside pins with a multimeter in a diode mode, you put red probe on any ground pad, and black probe goes to the pad you want to test. Multimeter shows 0.6-0.9V if the pad is connected firmly to gpio, 0 indicates bad soldering, 0.01 is ground or shorted to ground. Note you test connection in reverse, so red probe goes to ground.
 
 You can also use this firmware file to test GPIO (you need to flash the bootloader first, see [[Bootloader]] article):
 
