@@ -18,9 +18,11 @@ Bluetooth module shielding is taller than everything else on the board, includin
 
 ## Testing
 
-It's possible to test underside pins with a multimeter in a diode mode, you put red probe on any ground pad, and black probe goes to the pad you want to test. Multimeter shows 0.6-0.9V if the pad is connected firmly to gpio, 0 indicates bad soldering, 0.01 is ground or shorted to ground. Note you test connection in reverse, so red probe goes to ground.
+Firstly, check the battery charger using pads at the very top. B- (square pad) and B+ (round pad) should give about 4.2-4.3V. Red LED either glows or blinks depending of the battery configuration. Blue LED is usually off (it's controlled from firmware).
 
-You can also use this firmware file to check continuity (you need to flash the bootloader first, see [[Bootloader]] article):
+Then, test the GPIO continuity. It's possible to test underside pins with a multimeter in a diode mode, you put red probe on any ground pad, and black probe goes to the pad you want to test. Multimeter shows 0.6-0.9V if the pad is connected firmly to gpio, 0 indicates bad soldering, 0.01 is ground or shorted to ground. Note you test connection in reverse, so red probe goes to ground.
+
+You can also use this firmware file to test GPIO (you need to flash the bootloader first, see [[Bootloader]] article):
 
 * [blink.uf2](https://github.com/joric/qmk_firmware/raw/nrf52-jorne/keyboards/jorne_ble/precompiled/blink.uf2) (precompiled binary from [blink.c](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/slave/blink.c) source code, double reset and copy to the internal USB drive)
 
