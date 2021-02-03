@@ -1,6 +1,6 @@
 ## Testing power circuit
 
-Firstly, connect USB-C and check the battery charger using pads at the very top without connecting the battery. B- (square pad) and B+ (round pad) should give about 4.2-4.3V. Blue LED is usually off (it's controlled from firmware). Make sure USB connector is fully soldered. You can also check voltage on the VCC pin, it should give 3.3V.
+Connect USB-C and check the battery charger using pads at the very top without connecting the battery. B- (square pad) and B+ (round pad) should give about 4.2-4.3V. Blue LED is usually off (it's controlled from firmware). Make sure USB connector is fully soldered. You can also check voltage on the VCC pin, it should give 3.3V.
 
 Note that different revisions give different results. In revisions older than 1.4 charger may not be enabled in firmware and red LED could either be always on or blink (also depends on the power switch position in 1.1). Older revisions also don't have pull-down resistor on the output MOSFET so the output VCC usually rapidly discharges to zero.
 
