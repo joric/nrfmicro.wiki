@@ -6,7 +6,7 @@ You can also check voltage on the VCC pin, it should give 3.3V in 1.4 (older rev
 
 ## Testing GPIO with a multimeter
 
-It's possible to test underside pins with a multimeter in a diode mode. Disconnect the power source, put red probe on any ground pad, and black probe goes to the pad you want to test. Multimeter shows 0.6-0.9V if the pad is connected firmly to GPIO, 0 indicates bad soldering, 0.01 is ground or shorted to ground. Note you test connection in reverse, so red probe goes to ground. Don't forget to disconnect the power.
+It's possible to test underside pins with a multimeter in a diode mode. Disconnect the power source, put red probe on any ground pad, and black probe goes to the pad you want to test. Multimeter shows 0.6-0.9V if the pad is connected firmly to GPIO, 0 indicates bad soldering, 0.01 is ground or shorted to ground.
 
 ## Testing GPIO using special firmware
 
