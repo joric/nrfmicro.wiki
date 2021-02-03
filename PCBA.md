@@ -1,11 +1,12 @@
 PCBA (Printed Circuit Board Assembly), or SMT (Surface Mount Technology) assembly is required for mass production. The goal is to make a Pro Micro-sized, cheap, single-sided low profile nRF52840 board with Li-Po charger and USB-C. PCBA can be done by many fabs, the easiest to deal with are JLCPCB, Elecrow and PCBWay.
 
 * **As of 2 May 2020 PCBA branch gained more attention than I can handle and went closed source.**
-* A great starting point would be nRF52832-based [BlueNano 2.0](https://github.com/jpconstantineau/NRF52-Board/tree/master/BlueNano/BlueNano%202.0) (naked chip version). Minumum cost is about $34 for 2 pcs (about $5 a board in small batches).
+* A great starting point would be nRF52832-based [BlueNano 2.0](https://github.com/jpconstantineau/NRF52-Board/tree/master/BlueNano/BlueNano%202.0) (naked chip version).
 
 ## TL;DR
 
 The best choice for now is JLCPCB. Board size is 20x20mm minimum so add tooling holes or panelize the board. They didn't solder USB connectors back then ([now they do](https://jlcpcb.com/parts/componentSearch?searchTxt=usb%20connector)) so I used PCB connector (try green mask for 0.8mm PCBs). Use nRF52840 in AQFN-73 package and small parts in 0402 packages. Use reference schematic from Nordic (e.g. rev. 5) with PCB antenna from nRF52840 dongle.
+Minumum cost is about $34 for 2 pcs (about $5 a board in small batches).
 
 ### Video:
 [![](http://img.youtube.com/vi/xmzxtMZCiEU/hqdefault.jpg)](https://youtu.be/xmzxtMZCiEU)
