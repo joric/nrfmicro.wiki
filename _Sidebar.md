@@ -14,6 +14,7 @@
   * [[Crystal]]
   * [[Sockets]]
   * [[Soldering]]
+  * [[Testing]]
   * [[PCBA]]
 * Software
   * [[Bootloader]]
