@@ -1,5 +1,7 @@
 **Contents**
 
+Buy preassembled boards here https://nicekeyboards.com and here https://store.jpconstantineau.com
+
 - [Pro Micro Compatible](#pro-micro-compatible)
   * [BLE-Micro-Pro](#ble-micro-pro)
   * [nice!nano](#nicenano)
