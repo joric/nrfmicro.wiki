@@ -44,7 +44,7 @@ There's PR that ties VCC into sleep status but the only way the OLED is coming b
 
 * https://github.com/zmkfirmware/zmk/pull/516 ties RGB Underglow into sleep statuses (not merged)
 * https://github.com/zmkfirmware/zmk/issues/288 autorepeat of multitap keys (merged locally):
-* https://github.com/zmkfirmware/zmk/pull/547 global shorcut, helps with RGB sync (merged locally):
+* https://github.com/zmkfirmware/zmk/pull/547 "locality patch", helps with RGB sync on both halves (merged locally):
 
 Build as (also see https://zmkfirmware.dev/docs/development/setup):
 
