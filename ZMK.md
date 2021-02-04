@@ -31,6 +31,8 @@ You may download firmware binaries here (this is for nRFMicro 1.3+, double press
 
 ZMK doesn't turn off VCC on timeout so use RGB shortcut (OLED turns off too, because it's powered by the same VCC). To check if OLEDs work, enable RGB+VCC using a key binding, then wait at least a minute. After that, that'd be stored to settings and restored at startup/reset (press reset to check). OLED initialization is static in Zephyr so it only works on startup.
 
+RGBTOG currently toggles VCC as well. There's no sleep mode or lock shortcuts in ZMK just yet, sleep mode as automatic (15 minutes).
+
 * <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>~</kbd> Turn RGB and OLED off (essentially turns off VCC, key matrix still works)
 * <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> Reset Bluetooth bonds
 
