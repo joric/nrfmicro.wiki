@@ -36,7 +36,7 @@ RGBTOG currently toggles VCC as well (`CONFIG_ZMK_RGB_UNDERGLOW_EXT_POWER=y`). T
 
 * https://github.com/joric/zmk/blob/jorne/app/boards/shields/jorne/jorne.keymap
 
-If keyboard hangs in the morning try hardware or software reset (Adjust + winkey).
+If keyboard hangs in the morning try waking it up with a hardware or software reset (Adjust + winkey).
 
 ### Issues
 
