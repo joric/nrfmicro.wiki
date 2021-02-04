@@ -43,11 +43,13 @@ See full keymap here:
 * Power management seems fine with the latest ZMK when VCC is off nothing leaks even with 26 LEDs per each half. Don't forget to turn VCC off with a shortcut (currently it's tied to RGBTOG). Key matrix still works even with VCC off, it only turns off OLED and RGB.
 * If keyboard hangs up and does not reconnect in the morning try waking it up with a hardware or software reset (Adjust + WinKey).
 * OLED initialization is static in Zephyr so it only works if VCC is enabled on startup. To check if OLEDs work, enable RGB+VCC using RGBTOG key binding, then wait at least a minute. After that, that'd be stored to settings and restored at startup/reset.
-* There's PR that ties VCC into sleep status but the only way the OLED is coming back after turning off is to reboot the board. So until the ssd1306 driver in Zephyr gets power management features that PR isn't likely going to be merged.
 
-Patches in question:
+There's PR that ties VCC into sleep status but the only way the OLED is coming back after turning off is to reboot the board. So until the ssd1306 driver in Zephyr gets power management features that PR isn't likely going to be merged.
 
 * https://github.com/zmkfirmware/zmk/pull/516 ties RGB Underglow into sleep statuses (not merged)
+
+Merged patches:
+
 * https://github.com/zmkfirmware/zmk/issues/288 autorepeat of multitap keys, e.g. shift + backspace (merged here)
 * https://github.com/zmkfirmware/zmk/pull/547 "locality patch", helps with RGB sync on both halves (merged here)
 
