@@ -1,6 +1,8 @@
-**Contents**
+There are a lot of alternative boards, I mostly list nRF52840-based ones, because they also support USB connection.
 
-Buy preassembled boards here https://nicekeyboards.com and here https://store.jpconstantineau.com
+* Buy preassembled boards here https://nicekeyboards.com and here https://store.jpconstantineau.com
+
+**Contents**
 
 - [Pro Micro Compatible](#pro-micro-compatible)
   * [BLE-Micro-Pro](#ble-micro-pro)
