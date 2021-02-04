@@ -43,8 +43,8 @@ OLED initialization is static in Zephyr so it only works if VCC is enabled on st
 There's PR that ties VCC into sleep status but the only way the OLED is coming back after turning off is to reboot the board. So until the ssd1306 driver in Zephyr gets power management features that PR isn't likely going to be merged.
 
 * https://github.com/zmkfirmware/zmk/pull/516 ties RGB Underglow into sleep statuses (not merged)
-* https://github.com/zmkfirmware/zmk/issues/288 autorepeat of multitap keys, e.g. shift + backspace (merged locally)
-* https://github.com/zmkfirmware/zmk/pull/547 "locality patch", helps with RGB sync on both halves (merged locally)
+* https://github.com/zmkfirmware/zmk/issues/288 autorepeat of multitap keys, e.g. shift + backspace (merged here)
+* https://github.com/zmkfirmware/zmk/pull/547 "locality patch", helps with RGB sync on both halves (merged here)
 
 Build as (also see https://zmkfirmware.dev/docs/development/setup):
 
