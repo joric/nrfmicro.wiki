@@ -29,8 +29,6 @@ You may download firmware binaries here (this is for nRFMicro 1.3+, double press
 
 ### Shortcuts
 
-ZMK doesn't turn off VCC on timeout so use RGB shortcut (OLED turns off too, because it's powered by the same VCC). To check if OLEDs work, enable RGB+VCC using a key binding, then wait at least a minute. After that, that'd be stored to settings and restored at startup/reset (press reset to check). OLED initialization is static in Zephyr so it only works on startup.
-
 * <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>~</kbd> Turn RGB and OLED off (essentially turns off VCC, key matrix still works)
 * <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> Reset Bluetooth bonds
 
@@ -38,10 +36,11 @@ RGBTOG currently toggles VCC as well (`CONFIG_ZMK_RGB_UNDERGLOW_EXT_POWER=y`). T
 
 * https://github.com/joric/zmk/blob/jorne/app/boards/shields/jorne/jorne.keymap
 
-
 ### Issues
 
 There's PR that ties VCC into sleep status but the only way the OLED is coming back after turning off is to reboot the board. So until the ssd1306 driver in Zephyr gets power management features that PR isn't likely going to be merged.
+
+To check if OLEDs work, enable RGB+VCC using RGBTOG key binding, then wait at least a minute. After that, that'd be stored to settings and restored at startup/reset (press reset to check). (OLED initialization is static in Zephyr so it only works on startup.)
 
 * https://github.com/zmkfirmware/zmk/pull/516 ties RGB Underglow into sleep statuses (not merged)
 * https://github.com/zmkfirmware/zmk/issues/288 autorepeat of multitap keys (merged locally):
