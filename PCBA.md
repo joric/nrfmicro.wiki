@@ -214,7 +214,7 @@ C3,25.955,-42.676,top,0
 
 * https://www.pcbway.com/assembly-capabilities.html
 
-Sourcing from LCSC and assembly in small batches would cost about $23 per board at 5 pcs. Assembly cost scales really well from there: PCBs and assembly cost $4 at 100 pcs, $2.3 at 200 pcs, $1.13 at 1000pcs. The most expensive part is parts cost, especially nRF52840 ($3.50 on average), USB-C connector and 32 Mhz resonator, so completed boards cost maybe up to $8 total in big batches. You can also get components from other suppliers, see Consigned/kitted, Turn-key and Partial Turn-key/Combo options.
+Sourcing from LCSC and assembly in small batches would cost about $23 per board at 5 pcs. Assembly cost scales really well from there: PCBs and assembly cost $4 at 100 pcs, $2.3 at 200 pcs, $1.13 at 1000pcs. The most expensive part is parts cost, especially nRF52840 ($3.50 on average), so completed boards cost maybe $6-$8 total in large batches. You can also get components from other suppliers, see Consigned/kitted, Turn-key and Partial Turn-key/Combo options.
 
 ### Elecrow
 
