@@ -24,9 +24,9 @@ P1.06|P1.06|B5    |PIN12 |PIN13 |B6    |P0.09|P1.11
 * P1.10 - BLUE_LED (P0.15 on nice!nano)
 * P1.09 - POWER_PIN (EXT_VCC control since 1.0, P0.13 on nice!nano) (1-off, 0-on)
 * P0.26 - SWITCH_PIN (battery on/off state, from 0.03 to 1.1)
-* P0.04 - BATTERY_PIN (analog battery voltage, since 1.1)
-* P0.07 - STAT_PIN (status pin, 1.2 only)
-* P0.05 - PROG_PIN (charger pin, 1.2-1.3 only)
+* P0.04 - BATTERY_PIN (analog battery voltage in mV, since 1.1)
+* P0.05 - PROG_PIN (charger pin, 1.2-1.3 only, set to 0 for charging)
+* P0.07 - STAT_PIN (status pin, 1.2 only, mostly unused)
 
 ### nRFMicro unassigned (free) pins
 
