@@ -11,7 +11,7 @@ If you're not particularly handy there are stores that sell preassembled boards 
 
 * https://nicekeyboards.com
 * https://store.jpconstantineau.com
-* https://pohjola.works/product/nrfmicro-1-3-bluetooth-controller
+* https://pohjola.works
 
 ## Disclaimer
 
