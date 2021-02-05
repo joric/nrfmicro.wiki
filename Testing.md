@@ -6,7 +6,7 @@ Note that in revisions older than 1.4 charger may not be enabled in firmware, re
 
 ## Testing GPIO with a multimeter
 
-It's possible to test underside pins with a multimeter in a diode mode. Disconnect the power source, put red (!) probe on any ground pad, and black probe goes to the pad you want to test. Multimeter shows 0.6-0.9V drop voltage if the pad is connected firmly to GPIO, 0 indicates bad soldering, 0.01 is ground or shorted to ground.
+It's possible to test underside pins with a multimeter in a diode mode. Disconnect the power source, put red (!) probe on any ground pad, and black probe goes to the pad you want to test. Multimeter shows 0.6-0.9V drop voltage if the pad is connected firmly to GPIO, 0 indicates bad soldering, 0.01 is ground or shorted to ground. This is the fastest and the best way to check continuity.
 
 ## Testing GPIO using test firmware
 
