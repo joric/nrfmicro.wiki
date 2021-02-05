@@ -1,7 +1,5 @@
 There are a lot of alternative boards, I mostly list nRF52840-based ones, they support both USB and Bluetooth connection.
 
-* Buy preassembled boards here https://nicekeyboards.com and here https://store.jpconstantineau.com
-
 **Contents**
 
 - [Pro Micro Compatible](#pro-micro-compatible)
