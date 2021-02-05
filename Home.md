@@ -7,7 +7,7 @@ Welcome to the nRFMicro wiki!
 
 ## Preassembled boards
 
-If you're not particularly handy there are stores that sell preassembled boards (I'm not affiliated in any way):
+If you're not particularly handy there are stores that sell compatible boards (I'm not affiliated in any way):
 
 * https://nicekeyboards.com
 * https://store.jpconstantineau.com
