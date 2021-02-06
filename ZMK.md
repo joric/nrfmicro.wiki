@@ -46,6 +46,8 @@ See full keymap here:
 
 ### Patches
 
+Jorne RGB fork:
+
 * https://github.com/joric/zmk/tree/jorne
 
 Merged patches:
