@@ -66,7 +66,7 @@ west build -p -b nrfmicro_13 -- -DSHIELD=jorne_left
 west build -p -b nrfmicro_13 -- -DSHIELD=jorne_right
 ```
 
-Also see https://zmkfirmware.dev/docs/development/setup to set up Zephyr.
+Also see https://zmkfirmware.dev/docs/development/setup for how to set up Zephyr.
 
 ### Video
 
