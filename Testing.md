@@ -1,6 +1,6 @@
 ## Testing power circuit
 
-Connect USB-C and check the battery charger using pads at the very top without connecting the battery. B- (square pad) and B+ (round pad) should be about 4.2V. Red LED (if present) is usually on (or flashing). Blue LED is usually off (it's controlled from firmware). Make sure USB connector is soldered properly. You can also check voltage on the VCC pin, it should give 3.3V. Note that in revision 1.3 charger and output voltage should be explicitly enabled in the keyboard firmware.
+Connect USB-C and check the battery charger using pads at the very top without connecting the battery. B- (square pad) and B+ (round pad) should be about 4.2V. Red LED (if present) is usually on (or flashing). Blue LED is usually off (it's controlled from firmware). Make sure USB connector is soldered properly. You can also check voltage on the VCC pin, it should give 3.3V. Note that in revision 1.3 charger and VCC should be explicitly enabled in the keyboard firmware.
 
 ## Testing GPIO with a multimeter
 
