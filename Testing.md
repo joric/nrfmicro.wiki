@@ -2,11 +2,13 @@
 
 Connect USB-C and check the battery charger using pads at the very top without connecting the battery. B- (square pad) and B+ (round pad) should be about 4.2V. Red LED (if present) is usually on (or flashing). Blue LED is usually off (it's controlled from firmware). Make sure USB connector is soldered properly. You can also check voltage on the VCC pin, it should give 3.3V. Note that in revision 1.3 charging voltage and output voltage should be explicitly enabled in the keyboard firmware.
 
-## Testing GPIO with a multimeter
+## Testing GPIO
+
+### Multimeter
 
 You can test inner pads with a multimeter in a diode mode. Disconnect the power source, put red (!) probe on any ground pad, and black probe goes to the pad you want to test. Multimeter shows 0.6-0.9V drop voltage if the pad is connected firmly to GPIO, 0 indicates bad soldering, 0.01 is ground or shorted to ground. This is the fastest and the best way to check continuity.
 
-## Testing GPIO using test firmware
+### Test firmware
 
 You can use this firmware file to test GPIO (you need to flash the bootloader first, see [[Bootloader]] article):
 
