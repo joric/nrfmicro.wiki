@@ -16,6 +16,12 @@ If you're not particularly skilled there are stores that sell compatible boards 
 * https://nicekeyboards.com
 * https://store.jpconstantineau.com
 * https://pohjola.works
+* https://boardsource.xyz
+* https://keyhive.xyz
+* https://www.littlekeyboards.com
+* https://mechboards.co.uk
+* https://splitkb.com
+* https://dailyclack.com
 
 ## nRFMicro Features
 * Built in KiCad and fully autorouted with [Freerouting](https://freerouting.org) (shouldn't be a problem to modify)
