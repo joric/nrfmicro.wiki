@@ -59,6 +59,8 @@ There's also a PR that ties VCC into sleep status but the only way the OLED is c
 
 * https://github.com/zmkfirmware/zmk/pull/516 ties RGB Underglow into sleep statuses (not merged)
 
+There's still a problem with OLED re-initialization, wait for the updated Zephyr ssd1306 driver.
+
 Build as so:
 
 ```bash
