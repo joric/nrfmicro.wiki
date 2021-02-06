@@ -2,7 +2,7 @@ Welcome to the nRFMicro wiki!
 
 * See articles in the sidebar about hardware and software. Read about releases in the [Releases](https://github.com/joric/nrfmicro/releases) section.
 * See [[Status]] article for the recent updates. Read about alternative and preassembled boards in the [[Alternatives]] article.
-* Read about firmware in [[ZMK]] (preferred keyboards firmware for now), [[Bluemicro]], [[QMK]] and [[Circuitpython]] articles.
+* Read about firmware in [[ZMK]] (preferred keyboard firmware for now), [[Bluemicro]], [[QMK]] and [[Circuitpython]] articles.
 * Join Discord chat (#nrfmicro channel) here: https://discord.gg/CHd6hUy
 
 ## Disclaimer
