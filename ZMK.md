@@ -44,7 +44,7 @@ See full keymap here:
 * If keyboard hangs up and does not reconnect in the morning try waking it up with a hardware or software reset (Adjust + WinKey).
 * OLED initialization is static in Zephyr so it only works if VCC is enabled on startup. To check if OLEDs work, enable RGB+VCC using RGBTOG key binding, then wait at least a minute. After that, that'd be stored to settings and restored at startup/reset.
 
-### Jorne RGB fork
+### Patches
 
 * https://github.com/joric/zmk/tree/jorne
 
