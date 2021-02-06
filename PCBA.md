@@ -75,7 +75,7 @@ You can route all the pins if you cut out the rectangle in the middle. it does n
 
 ![](https://i.imgur.com/OLN6TWY.png)
 
-More about aQFN-73 and its problems here:
+More about aQFN-73 and its problems here (TL;DR some fabs require using ENIG instead of HASL for those chips):
 
 * https://devzone.nordicsemi.com/f/nordic-q-a/49268/issue-for-smt-smd-aqfn-package
 
