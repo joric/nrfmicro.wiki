@@ -25,7 +25,7 @@ See https://github.com/joric/nrfmicro/wiki/Batteries#zmk
 
 You may download firmware binaries here (this is for nRFMicro 1.3+, double press reset and upload .uf2 to disk as usual):
 
-* https://github.com/joric/zmk/releases
+* https://github.com/joric/zmk/releases (last update Feb 6 2020)
 
 ### Shortcuts
 
