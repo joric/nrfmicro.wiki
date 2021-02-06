@@ -57,7 +57,7 @@ There's also a PR that ties VCC into sleep status but the only way the OLED is c
 
 * https://github.com/zmkfirmware/zmk/pull/516 ties RGB Underglow into sleep statuses (not merged)
 
-Build as (also see https://zmkfirmware.dev/docs/development/setup):
+Build as so:
 
 ```bash
 git clone https://github.com/joric/zmk
@@ -66,7 +66,9 @@ west build -p -b nrfmicro_13 -- -DSHIELD=jorne_left
 west build -p -b nrfmicro_13 -- -DSHIELD=jorne_right
 ```
 
-Video:
+(Also see https://zmkfirmware.dev/docs/development/setup.)
+
+### Video
 
 [![](http://img.youtube.com/vi/5Eni0qIMtD0/hqdefault.jpg)](https://youtu.be/5Eni0qIMtD0)
 
