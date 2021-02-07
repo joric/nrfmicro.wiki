@@ -33,6 +33,8 @@ There are also 0.5 mm pins on TaoBao (haven't tried):
 
 * https://item.taobao.com/item.htm?id=589838076159
 
+![](https://gd2.alicdn.com/imgextra/i2/2811251322/O1CN01TiZMYb1LdW6ovHe8I_!!2811251322.jpg)
+
 You can cut your own needle pins from diode legs or 0.5-0.6 mm brass wire (0.6mm pins hold a little bit better).
 Careful about buying the "Gold Color" decorative wire ([this one](https://www.aliexpress.com/item/32757090678.html)), it's lacquered and non-conductive until you scrape the gold paint off it. Search for H62 brass wire or phosphor bronze wire.
 
