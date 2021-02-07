@@ -75,7 +75,7 @@ Those sockets work with square PLS pins. PBS also compatible with PBD/PLD (doubl
 
 * https://www.aliexpress.com/item/32888288845.html (3.5mm sockets for regular PLS square pins, used them for ProMicros)
 
-You probably would want 5mm ones rather than 3.5mm ones to account for 3mm battery plus Pro Micro components on top.
+You could try 5mm ones rather than 3.5mm ones to account for 3mm battery plus Pro Micro components on top but 3.5mm are nicer.
 
 ![](https://ae01.alicdn.com/kf/HTB1_JLevbZnBKNjSZFhq6A.oXXa4/10PCS-2-54mm-1X40P-Female-Header-Single-Row-Straight-0-1-Pitch-40-Pin-3-5mm.jpg)
 
