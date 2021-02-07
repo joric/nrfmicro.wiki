@@ -4,7 +4,7 @@ This article is about nRFMicro socketing. Read the [[Batteries]] article about s
 
 - [Needle pin headers](#needle-pin-headers)
 - [Peel-A-Way](#peel-a-way)
-- [Dupont (PBS) headers](#dupont--pbs--headers)
+- [Dupont (PBS) headers](#dupont-pbs-headers)
 - [Con-through headers](#con-through-headers)
 - [Millmax](#millmax)
 - [Holtites](#holtites)
