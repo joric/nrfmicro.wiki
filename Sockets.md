@@ -34,13 +34,11 @@ There are also 0.5 mm pins on TaoBao (haven't tried):
 * https://item.taobao.com/item.htm?id=589838076159
 
 You can cut your own needle pins from diode legs or 0.5-0.6 mm brass wire (0.6mm pins hold a little bit better).
-Careful about buying the "Gold Color" decorative wire ([this one](https://www.aliexpress.com/item/32757090678.html)), it's lacquered and non-conductive until you scrape the gold paint off it.
+Careful about buying the "Gold Color" decorative wire ([this one](https://www.aliexpress.com/item/32757090678.html)), it's lacquered and non-conductive until you scrape the gold paint off it. Search for H62 brass wire or phosphor bronze wire.
 
 * https://www.aliexpress.com/item/32826904328.html 0.5mm industrial H62 brass wire, good quality, $1 per meter
 
 ![](https://ae01.alicdn.com/kf/HTB1v0pSSVXXXXbGapXXq6xXFXXXY/1PC-YT1313Y-Diameter-0-5MM-Brass-Wire-Copper-Alloy-1-Meter-Sell-at-a-Loss-H62.jpg)
-
-* https://www.aliexpress.com/item/32976271890.html 0.5mm phosphor bronze, harder than brass but expensive ($15 for 2M), not tried
 
 Most 40-pin headers have thick barrel-like profile machined pins (the thinnest part of the barrel is 1.5mm) so they don't fit:
 
