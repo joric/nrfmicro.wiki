@@ -2,7 +2,7 @@ This article is about nRFMicro socketing. Read the [[Batteries]] article about s
 
 **Contents**
 
-- [Needle pin headers](#needle-pin-headers)
+- [Machine pin socket](#machine-pin-socket)
 - [Peel-A-Way](#peel-a-way)
 - [Dupont (PBS) headers](#dupont-pbs-headers)
 - [Con-through headers](#con-through-headers)
@@ -11,7 +11,7 @@ This article is about nRFMicro socketing. Read the [[Batteries]] article about s
 - [Rivets](#rivets)
 - [Other](#other)
 
-## Needle pin headers
+## Machine pin socket
 
 * https://www.aliexpress.com/item/32980406694.html (4.5mm tall sockets I'm currently using with [[301230 batteries|Batteries]])
 
