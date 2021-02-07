@@ -8,6 +8,8 @@ Connect USB-C and check the battery charger using pads at the very top without c
 
 You can test inner pads with a multimeter in a diode mode. Disconnect the power source, put red (!) probe on any ground pad, and black probe goes to the pad you want to test. Multimeter shows 0.6-0.9V drop voltage if the pad is connected firmly to GPIO, 0 indicates bad soldering, 0.01 is ground or shorted to ground. This is the fastest and the best way to check continuity.
 
+![](https://i.imgur.com/2U43p7I.jpg)
+
 ### Test firmware
 
 You can use this firmware file to test GPIO (you need to flash the bootloader first, see [[Bootloader]] article):
