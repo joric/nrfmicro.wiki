@@ -17,7 +17,7 @@ This article is about nRFMicro socketing. Read the [[Batteries]] article about s
 
 ![](https://ae01.alicdn.com/kf/HTB1StOUJwHqK1RjSZJnq6zNLpXaO.jpg)
 
-You can buy pins along with millmax low profile sockets:
+You can also buy pins along with millmax low profile sockets here:
 
 * https://keycapsss.com/keyboard-parts/parts/100/single-row-socket-headers-pins-mill-max-series-315
 
