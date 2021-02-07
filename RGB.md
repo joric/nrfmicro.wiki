@@ -131,7 +131,7 @@ Schottky diode in the power selector circuit (1N5819 in SOD-323 package) is rate
 Note that in reality current is limited to 500 mA (900 mA would need USB3.0 negotiation and unsupported by hardware).
 
 Even with 3A BAT60B you won't get rid of the overheating issue (checked with nRFMicro 1.4 and 28 LEDs, it's heating up pretty substantially). 
-It's caused by the 0.6-0.7V Schottky's voltage drop multiplied by the overall current consumed the by LEDs (with 8-10 LEDs it's barely noticeable). You may check for "ideal" (zero drop) diodes or try larger diodes with a better heat dissipation.
+It's caused by the Schottky's voltage drop multiplied by the overall current consumed the by LEDs (with 8-10 LEDs it's barely noticeable). You may check for "ideal" (zero drop) diodes or try larger diodes with a better heat dissipation.
 
 * https://www.analog.com/en/technical-articles/ideal-diode-controller-eliminates-energy-wasting-diodes-in-power-or-ing-applications.html
 * https://www.ti.com/product/TPS2116#product-details
