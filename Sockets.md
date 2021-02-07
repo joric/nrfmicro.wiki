@@ -39,6 +39,8 @@ Careful about buying the "Gold Color" decorative wire ([this one](https://www.al
 * https://www.aliexpress.com/item/32826904328.html 0.5mm industrial H62 brass wire, good quality, $1 per meter
 * https://www.aliexpress.com/item/32976271890.html 0.5mm phosphor bronze, harder than brass but expensive ($15 for 2M)
 
+![](https://ae01.alicdn.com/kf/HTB1v0pSSVXXXXbGapXXq6xXFXXXY/1PC-YT1313Y-Diameter-0-5MM-Brass-Wire-Copper-Alloy-1-Meter-Sell-at-a-Loss-H62.jpg)
+
 Most 40-pin headers have thick barrel-like profile machined pins (the thinnest part of the barrel is 1.5mm) so they don't fit:
 
 * https://www.aliexpress.com/item/32740192299.html (don't buy these
