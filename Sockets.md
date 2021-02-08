@@ -76,7 +76,7 @@ Sadly RGBW headers won't fit those as well (0.6mm, need 0.5mm), peel-a-way allow
 
 ## Dupont (PBS) headers
 
-Those sockets work with square PLS pins. PBS also compatible with PBD/PLD (double row) and BLS/BLD (crimping) connectors.
+Those sockets work with regular square PLS pins. Also ompatible with PBD/PLD (double row) and BLS/BLD crimp connectors.
 
 * https://www.aliexpress.com/item/32888288845.html (3.5mm sockets for regular PLS square pins, used them for ProMicros)
 
