@@ -51,7 +51,7 @@ Most 40-pin headers have thick barrel-like profile machined pins (the thinnest p
 
 ![](https://i.imgur.com/LBjWf2R.jpg)
 
-There are also RGBW 5-pin headers that you can loot for pins and they're very cheap (cheaper than the wire), recommended:
+There are also RGBW 5-pin headers that you can loot for pins and they're very cheap (probably even cheaper than the wire):
 
 * https://www.aliexpress.com/item/4000062206610.html 5-pin headers, cheaper than millmax. Wire can be cut in half.
 
@@ -59,7 +59,7 @@ There are also RGBW 5-pin headers that you can loot for pins and they're very ch
 
 The pins are 10.0 x 0.6mm, gold plated. The only problem is they're too thick for peel-a-way sockets (0.6mm, need 0.5mm).
 
-* https://www.aliexpress.com/item/32858430771.html (cheaper ones, 4-pin cost $3.79 for 100 pcs, well tested)
+* https://www.aliexpress.com/item/32858430771.html (cheaper ones, 4-pin cost $3.79 for 100 pcs, recommended)
 
 ![](https://i.imgur.com/kOk95gV.jpg)
 
