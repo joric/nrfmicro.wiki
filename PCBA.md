@@ -119,7 +119,7 @@ You can also try combining footprints so you can just break the middle leaf off 
 
 See [Eagle USB-C library](https://github.com/Pinuct/Eagle_PCB_USB_connectors).
 
-* 2020-02-02 JLCPCB added USB connectors to their library. Currently top mount only.
+* 2020-02-02 JLCPCB added [USB connectors](https://jlcpcb.com/parts/componentSearch?searchTxt=usb%20type-c) to their library. Currently top mount only.
 
 ![](https://i.imgur.com/PD1Gkze.png)
 
