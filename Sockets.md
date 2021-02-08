@@ -29,7 +29,7 @@ Mill max pins are pretty expensive (about $5 for 50 pins, shipping is not includ
 
 ![](https://i.imgur.com/O1C84cu.png)
 
-There are also 0.5 mm pins on TaoBao (untested):
+There are also 0.45*8.2mm and 0.6*15mm pins on TaoBao (untested):
 
 * https://item.taobao.com/item.htm?id=589838076159
 
