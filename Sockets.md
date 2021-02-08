@@ -65,7 +65,7 @@ The pins are 10.0 x 0.6mm, gold plated, very sturdy and fit snugly. Cut them in 
 
 ## Peel-A-Way
 
-Super-low-profile sockets for 0.45 - 0.51mm pins, outer diameter is 1mm (Corne PCBs use 0.85mm, so they won't fit Crkbd).
+Super-low-profile sockets for 0.45 - 0.51mm pins, outer diameter is 1mm (Corne PCBs have 0.85mm holes, so they won't fit).
 
 * https://keeb.io/products/peel-a-way-sockets-for-pro-micros ($2.49 a strip of 82 pins)
 
