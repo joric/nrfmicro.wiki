@@ -65,11 +65,11 @@ The pins are 10.0 x 0.6mm, gold plated, very sturdy and fit snugly. Cut them in 
 
 ## Peel-A-Way
 
-Sadly RGBW headers won't fit those (0.6mm, need 0.5mm), peel-a-way allow 0.51 mm pins max.
+Super-low-profile sockets for 0.45 - 0.51mm pins, outer diameter is 1mm (Corne PCBs use 0.85mm, so Crkbd can't use them).
 
 * https://keeb.io/products/peel-a-way-sockets-for-pro-micros ($2.49 a strip of 82 pins)
 
-Super-low-profile sockets for 0.45 - 0.5mm pins, outer diameter is 1mm (Corne PCBs use 0.85mm, so Crkbd can't use them).
+Sadly RGBW headers won't fit those (0.6mm, need 0.5mm), peel-a-way allow 0.51 mm pins max.
 
 ![](https://cdn.shopify.com/s/files/1/1851/5125/products/image_7c7481c9-fce2-4f3f-9fc9-67f311ccc2cd_530x@2x.jpg)
 
