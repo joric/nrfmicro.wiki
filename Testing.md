@@ -2,7 +2,7 @@
 
 Connect USB-C and check the battery charger using pads at the very top, B- (square pad) and B+ (round pad) without connecting the battery, there should be about 4.2V. Red LED (if present) is usually on (or flashing). Blue LED is usually off (it's controlled from firmware). You can also check voltage between GND and VCC pin there should be 3.3V.
 
-Note that in revision 1.3 charging voltage and output voltage should be explicitly enabled in the keyboard firmware, so voltages may be off.
+Note that in revision 1.3 charging voltage and output voltage should be explicitly enabled in firmware, so voltages may be off.
 
 ## Testing GPIO pins
 
