@@ -69,7 +69,7 @@ Super-low-profile sockets for 0.45 - 0.51mm pins, outer diameter is 1mm (Corne P
 
 * https://keeb.io/products/peel-a-way-sockets-for-pro-micros ($2.49 a strip of 82 pins)
 
-Sadly RGBW headers won't fit those (0.6mm, need 0.5mm), peel-a-way allow 0.51 mm pins max.
+Sadly RGBW headers won't fit those as well (0.6mm, need 0.5mm), peel-a-way allow 0.51 mm pins max.
 
 ![](https://cdn.shopify.com/s/files/1/1851/5125/products/image_7c7481c9-fce2-4f3f-9fc9-67f311ccc2cd_530x@2x.jpg)
 
