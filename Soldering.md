@@ -6,7 +6,7 @@ USB connector solders just fine with a drag-soldering technique. Spread a small 
 
 ## Bluetooth module
 
-Inner pads were made through-hole for hand soldering. Pre-tin and flux all the pads both on the module and the PCB. Use solder wick to remove excess solder and level the module. After soldering the outer pads, add solder to the inner pads from the other side. If there's no connection, scrape the pad with a thin wire or (better) reach them with a fine soldering tip (e.g. T12-ILS) through the hole and add more solder and flux if needed.
+Inner pads were made through-hole for hand soldering. Pre-tin and flux all the pads both on the module and the PCB. Use solder wick to remove excess solder and level the module. After soldering the outer pads, add solder to the inner pads from the other side. If there's no connection, scrape the pad with a thin wire or (better) reach them with a fine soldering tip (e.g. T12-ILS) through the holes and add more solder and flux if needed.
 
 ### Unshielding the module
 
