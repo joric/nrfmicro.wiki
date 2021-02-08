@@ -57,7 +57,7 @@ There are also RGBW 5-pin headers that you can loot for pins and they're very ch
 
 ![](https://i.imgur.com/I1IknvY.jpg)
 
-The pins are 10.0 x 0.6mm, gold plated, very sturdy and fit snugly, ideal for machine pin headers.
+The pins are 10.0 x 0.6mm, gold plated, very sturdy and fit snugly, ideal for machine pin headers. Cut them in half to get 5mm long pins.
 
 * https://www.aliexpress.com/item/32858430771.html (cheaper ones, 4-pin cost $3.79 for 100 pcs, recommended)
 
