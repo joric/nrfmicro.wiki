@@ -125,7 +125,7 @@ See [Eagle USB-C library](https://github.com/Pinuct/Eagle_PCB_USB_connectors).
 
 #### Partial assembly
 
-As for now JLCPCB only can do partial assembly, they don't have nRF52840 and USB connectors in their inventory:
+When asked for missing parts, JLCPCB answers:
 
 **"For the components that not in JLCPCB library, I am sorry that we don't support to assemble them.
 Maybe you can find replaceable parts in library, if there is no replaceable parts, eithter, then you only can make SMT order without the parts."**
