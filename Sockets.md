@@ -57,7 +57,7 @@ There are also RGBW 5-pin headers that you can loot for pins and they're very ch
 
 ![](https://i.imgur.com/I1IknvY.jpg)
 
-The pins are 10.0 x 0.6mm, gold plated, ideal for machine pin headers but too thick for peel-a-way sockets (0.6mm, need 0.5mm).
+The pins are 10.0 x 0.6mm, gold plated, very sturdy and fit snugly, ideal for machine pin headers.
 
 * https://www.aliexpress.com/item/32858430771.html (cheaper ones, 4-pin cost $3.79 for 100 pcs, recommended)
 
@@ -69,7 +69,7 @@ Super-low-profile sockets for 0.45 - 0.5mm pins, outer diameter is about 1mm (Co
 
 * https://keeb.io/products/peel-a-way-sockets-for-pro-micros ($2.49 a strip of 82 pins)
 
-Note 0.6 mm pins won't fit those, they allow 0.5 mm pins max.
+Note 0.6 mm pins won't fit those, they allow 0.5 mm pins max. Sadly RGBW headers won't fit those (0.6mm, need 0.5mm).
 
 ![](https://cdn.shopify.com/s/files/1/1851/5125/products/image_7c7481c9-fce2-4f3f-9fc9-67f311ccc2cd_530x@2x.jpg)
 
