@@ -19,7 +19,7 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 ## FAQ
 
 * **Do you sell them?**
-* No. It's a DIY project for kids. It's NOT suitable for mass production. See [[PCBA]].
+* No. It's a DIY project for kids. It's NOT suitable for mass production. See [[PCBA]] and [[Alternatives]].
 * **Do I still need TRRS cable for the wireless split keyboard?**
 * No, it uses wireless link between the halves. Cables are supported too (no charging over TRRS though).
 * **What's the battery life?**
