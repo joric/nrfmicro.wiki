@@ -130,6 +130,8 @@ There are "taobao" millmax but they have 4mm outer diameter so they need special
 
 * https://item.taobao.com/item.htm?id=571497959201
 
+![](https://gd4.alicdn.com/imgextra/i4/3870103521/TB2GJSTh9cqBKNjSZFgXXX_kXXa_!!3870103521.jpg)
+
 ## Holtites
 
 Generally all Chinese sockets are called holtities (sometimes Millmax are called holtites too). Part number 8134-HC-8P3.
