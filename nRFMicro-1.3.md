@@ -26,7 +26,7 @@ Q1,Q2|C351408|2|SOT-23-3  | AO3407 | P-MOSFET   |[$0.95 / 50](https://www.aliexp
 U3   |C51118 |1|SOT-23-5|AP2112K-3.3|VCC Regulator|[$0.81 / 10](https://www.aliexpress.com/item/32884059737.html)
 U4   |C32574 |1|SOT-23-5|TP-4054|Li-Po Charger |[$0.78 / 10](https://www.aliexpress.com/item/32903061307.html)
 
-* if you don't have 100K resistor for the power selector may be replaced with 820K or even 2M, it's just a pull-down
+* if you don't have 100K resistor for the power selector may be replaced with 820K or even 2M
 
 ### Soldering
 
