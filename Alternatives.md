@@ -458,7 +458,7 @@ You could also try [STM32F030F4P6](https://www.aliexpress.com/item/1005001394707
 
 ### Puchi-C
 
-Japanese (?) custom Pro Micro with USB-C. Very few mentions. Sells at https://keycapsss.com for 16.40 EUR a piece.
+Custom Pro Micro with USB-C board by https://keycapsss.com. Sells for 16.40 EUR a piece. Very few mentions.
 
 * https://keycapsss.com/media/pdf/78/e9/b9/puchi-c-pinout.pdf (Pinout)
 * https://keycapsss.com/keyboard-parts/parts/141/puchi-c-pro-micro-replacement-with-usb-c-and-atmega32u4
