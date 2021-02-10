@@ -126,10 +126,14 @@ There are 7305 and 0305 ones, 2.67mm and 3.94 mm tall respectively, outer diamet
 ---|---
 ![](https://www.mill-max.com/sites/default/files/external/products/fullsize/2020-03/7305.svg)|![](https://www.mill-max.com/sites/default/files/external/products/fullsize/2020-03/0305-x.svg)
 
-There are also "taobao" millmax sockets (untested):
+There are also "taobao" millmax sockets, 55 CNY (~$8.50) for 100 pcs but they're too large for standard PCBs (untested):
 
 * https://item.taobao.com/item.htm?id=571497959201
 
+Switch sockets (2mm outer diameter so they need special PCBs):
+![](https://img.alicdn.com/imgextra/i3/3870103521/TB2DIR0wQyWBuNjy0FpXXassXXa_!!3870103521.jpg)
+
+LED sockets (too small for switch legs):
 ![](https://img.alicdn.com/imgextra/i3/3870103521/TB2B5qAwNGYBuNjy0FnXXX5lpXa_!!3870103521.jpg)
 
 ## Holtites
