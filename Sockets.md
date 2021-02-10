@@ -126,6 +126,10 @@ There are 7305 and 0305 ones, 2.67mm and 3.94 mm tall respectively, outer diamet
 ---|---
 ![](https://www.mill-max.com/sites/default/files/external/products/fullsize/2020-03/7305.svg)|![](https://www.mill-max.com/sites/default/files/external/products/fullsize/2020-03/0305-x.svg)
 
+There are "taobao" millmax but they have 4mm outer diameter so they need special PCBs:
+
+* https://item.taobao.com/item.htm?id=571497959201
+
 ## Holtites
 
 Generally all Chinese sockets are called holtities (sometimes Millmax are called holtites too). Part number 8134-HC-8P3.
