@@ -1,7 +1,6 @@
 There are a lot of alternative boards, I mostly list nRF52840-based ones, they support both USB and Bluetooth connection.
 
 **Contents**
-- [Preassembled boards](#preassembled-boards)
 - [Pro Micro Compatible](#pro-micro-compatible)
   * [BLE-Micro-Pro](#ble-micro-pro)
   * [nice!nano](#nicenano)
@@ -39,20 +38,6 @@ There are a lot of alternative boards, I mostly list nRF52840-based ones, they s
   * [Puchi-C](#puchi-c)
 - [References](#references)
 
-
-## Preassembled boards
-
-If you're not too skilled at soldering there are stores that sell compatible wireless controllers (I am not affiliated in any way):
-
-* https://nicekeyboards.com
-* https://store.jpconstantineau.com
-* https://pohjola.works
-* https://boardsource.xyz
-* https://keyhive.xyz
-* https://www.littlekeyboards.com
-* https://mechboards.co.uk
-* https://splitkb.com
-* https://dailyclack.com
 
 ## Pro Micro Compatible
 
