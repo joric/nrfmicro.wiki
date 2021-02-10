@@ -16,6 +16,20 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 * Runs fully wireless split keyboards over Bluetooth, does NOT need TRRS cables or receivers
 * Supports wired split keyboards via USB-C, MicroUSB and I2C/Serial extension cables
 
+## Preassembled boards
+
+If you're not too skilled at soldering there are stores that sell compatible wireless controllers (I am not affiliated in any way):
+
+* https://nicekeyboards.com
+* https://store.jpconstantineau.com
+* https://pohjola.works
+* https://boardsource.xyz
+* https://keyhive.xyz
+* https://www.littlekeyboards.com
+* https://mechboards.co.uk
+* https://splitkb.com
+* https://dailyclack.com
+
 ## FAQ
 
 * **Do you sell them?**
