@@ -1,19 +1,5 @@
 There are a lot of alternative boards, I mostly list nRF52840-based ones, they support both USB and Bluetooth connection.
 
-## Preassembled boards
-
-If you're not particularly skilled there are stores that sell compatible wireless controllers (I'm not affiliated in any way):
-
-* https://nicekeyboards.com
-* https://store.jpconstantineau.com
-* https://pohjola.works
-* https://boardsource.xyz
-* https://keyhive.xyz
-* https://www.littlekeyboards.com
-* https://mechboards.co.uk
-* https://splitkb.com
-* https://dailyclack.com
-
 **Contents**
 
 - [Pro Micro Compatible](#pro-micro-compatible)
