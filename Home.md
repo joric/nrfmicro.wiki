@@ -11,7 +11,7 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 
 ## Preassembled boards
 
-If you're not particularly skilled at soldering there are stores that sell compatible wireless controllers (I am not affiliated):
+If you're not particularly skilled at soldering there are stores that sell compatible wireless controllers (I am not affiliated in any way):
 
 * https://nicekeyboards.com
 * https://store.jpconstantineau.com
