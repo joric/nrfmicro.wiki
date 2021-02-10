@@ -131,9 +131,11 @@ There are also "taobao" millmax sockets, 55 CNY (~$8.50) for 100 pcs but they're
 * https://item.taobao.com/item.htm?id=571497959201
 
 Switch sockets (2mm outer diameter so they need special PCBs):
+
 ![](https://img.alicdn.com/imgextra/i3/3870103521/TB2DIR0wQyWBuNjy0FpXXassXXa_!!3870103521.jpg)
 
 LED sockets (too small for switch legs):
+
 ![](https://img.alicdn.com/imgextra/i3/3870103521/TB2B5qAwNGYBuNjy0FnXXX5lpXa_!!3870103521.jpg)
 
 ## Holtites
