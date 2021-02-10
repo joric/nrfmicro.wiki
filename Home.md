@@ -88,11 +88,5 @@ nice!nano | 18x33x3.20 | limited by midmount USB-C for 1.6 mm PCBs
 
 ## References
 * https://imgur.com/a/zUSlpPi (my album of nRFMicro pictures)
-* https://github.com/joric/qmk_firmware/wiki (keyboard firmware that uses nRFMicro)
-* https://github.com/sekigon-gonnoc/BLE-Micro-Pro (everything in Japanese, but check this out!)
-* https://github.com/luantty2/nRF52840-instruction (everything in Chinese, but check this out!)
-* [Adafruit Feather nRF52840 Express pinout (read carefully)](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/pinouts)
-* https://redd.it/bby5y4 (Reddit post about nRFMicro)
 * [Adafruit Feather nRF52840 Express module reference hardware and schematics](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/downloads)
-* https://github.com/adafruit/Adafruit_nRF52_Bootloader
-* https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52
+* [Adafruit Feather nRF52840 Express pinout (read carefully)](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/pinouts)
