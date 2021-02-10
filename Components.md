@@ -26,7 +26,7 @@ Name | Code | Package | Description | Comment | Aliexpress | nRFMicro
 * USB 2.0 ports are normally capped at 500 mA (there's no 900 mA USB 3.0 negotiation), so 500 mA charger is fine.
 * Battery output current is not limited (27 RGB LEDs consume about 1A), so it needs an appropriate LDO Regulator.
 
-Choose components with the largest forward current and smallest QC, e.g. XC6220 is much better than AP2112.
+Choose components with the largest forward current and smallest QC (leak), e.g. XC6220 is much better than AP2112.
 
 ## Looting
 
