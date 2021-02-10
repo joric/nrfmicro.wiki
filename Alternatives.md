@@ -458,13 +458,15 @@ You could also try [STM32F030F4P6](https://www.aliexpress.com/item/1005001394707
 
 ### Puchi-C
 
-Custom Pro Micro with USB-C board branded by https://keycapsss.com. Sells for 16.40 EUR a piece. Very few mentions. Puchi means "petit" or "small" in Japanese (プチ).
+Custom, closed source (apparently) Pro Micro with USB-C board branded by https://keycapsss.com. Sells for 16.40 EUR a piece. Very few mentions. Puchi means "petit" or "small" in Japanese (プチ).
 
 * https://keycapsss.com/media/pdf/78/e9/b9/puchi-c-pinout.pdf (Pinout)
 * https://keycapsss.com/keyboard-parts/parts/141/puchi-c-pro-micro-replacement-with-usb-c-and-atmega32u4
 * https://twitter.com/keycapsss/status/1356603549430472705
 
 ![](https://keycapsss.com/media/image/67/a7/2d/puchi-c-pro-micro-atmega32u4-1.jpg)
+
+![](https://keycapsss.com/media/image/0f/7e/0f/puchi-c-pinout-front.png)
 
 ## References
 
