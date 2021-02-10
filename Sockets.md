@@ -126,11 +126,11 @@ There are 7305 and 0305 ones, 2.67mm and 3.94 mm tall respectively, outer diamet
 ---|---
 ![](https://www.mill-max.com/sites/default/files/external/products/fullsize/2020-03/7305.svg)|![](https://www.mill-max.com/sites/default/files/external/products/fullsize/2020-03/0305-x.svg)
 
-There are "taobao" millmax but they have 4mm outer diameter so they need special PCBs:
+There are also "taobao" millmax sockets (untested):
 
 * https://item.taobao.com/item.htm?id=571497959201
 
-![](https://gd4.alicdn.com/imgextra/i4/3870103521/TB2GJSTh9cqBKNjSZFgXXX_kXXa_!!3870103521.jpg)
+![](https://img.alicdn.com/imgextra/i3/3870103521/TB2B5qAwNGYBuNjy0FnXXX5lpXa_!!3870103521.jpg)
 
 ## Holtites
 
