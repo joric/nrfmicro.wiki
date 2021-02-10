@@ -36,6 +36,7 @@ There are a lot of alternative boards, I mostly list nRF52840-based ones, they s
   * [Proton-C](#proton-c)
   * [Goldfish](#goldfish)
   * [Nuvoton-based](#nuvoton-based)
+  * [Puchi-C](#puchi-c)
 - [References](#references)
 
 
@@ -454,6 +455,16 @@ $6 a piece including shipping/fees from 3 different vendors. Not bad._
 
 
 You could also try [STM32F030F4P6](https://www.aliexpress.com/item/1005001394707028.html), [CKS32F030F4P6](https://www.aliexpress.com/item/4001111127571.html), [CS32F103RBT6](https://www.aliexpress.com/item/32995168104.html) and related MCUs, they cost about $0.4 a pcs.
+
+### Puchi-C
+
+Japanese (?) custom Pro Micro with USB-C. Very few mentions. Sells at https://keycapsss.com for 16.40 EUR a piece.
+
+* https://keycapsss.com/media/pdf/78/e9/b9/puchi-c-pinout.pdf (Pinout)
+* https://keycapsss.com/keyboard-parts/parts/141/puchi-c-pro-micro-replacement-with-usb-c-and-atmega32u4
+* https://twitter.com/keycapsss/status/1356603549430472705
+
+![](https://keycapsss.com/media/image/67/a7/2d/puchi-c-pro-micro-atmega32u4-1.jpg)
 
 ## References
 
