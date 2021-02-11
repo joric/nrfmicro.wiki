@@ -31,7 +31,7 @@ Choose components with the largest forward current and smallest QC (leak), e.g. 
 
 * AP2112 LDO regulator (600 mA with 55 uA leak) is replaceable with a much better XC6220 (1A with 8 uA leak)
 * 1N5819 schottky (350 mA) is replaceable with BAT60B (3A), still heats up pretty substantially with 10+ RGB LEDs.
-* LTC4054 charger (600 mA) replaceable with MCP73831 (500 mA) which is slightly more reliable (noname China vs Microchip).
+* LTC4054 charger (600 mA) is replaceable with more reliable 500 mA MCP73831 (noname China vs Microchip).
 
 ## Looting
 
