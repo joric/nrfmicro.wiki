@@ -342,6 +342,10 @@ Tracks on the PCB for the PCB antennas (and even chip antennas) should be carefu
 
 RF circuit usually includes 0 ohms resistor that can be changed later, the 50 ohms impedance matching trace (important!) and a capacitor before exiting the GND plane area (top and bottom GND planes should be really well connected with vias, add more GND vias, especially under the MCU, every capacitor need a separate via near the ground pin).
 
+Impedance matching trace from nice!nano 1.0:
+
+![](https://i.imgur.com/gsQQX2j.jpg)
+
 There's a PCB calculator built in the Kicad launcher:
 
 ![](https://i.imgur.com/vZjj8Zk.jpg)
