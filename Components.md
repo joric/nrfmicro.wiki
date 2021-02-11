@@ -22,10 +22,16 @@ Name | Code | Package | Description | Comment | Aliexpress | nRFMicro
 [LD3985](https://www.st.com/resource/en/datasheet/ld3985.pdf) | 4A2D  | SOT-23-5 | LDO Regulator | 3.3V 150 mA, QC 70 uA | [$0.82 / 10](https://www.aliexpress.com/item/4000046333275.html) | All versions
 [XC6220](https://www.torexsemi.com/file/xc6220/XC6220.pdf) | H633P | SOT-23-5 | LDO Regulator | 3.3V 1A max, QC 8 uA | [$4.00 / 30](https://www.aliexpress.com/item/4000271612572.html) | All versions
 
-* Choose components with the largest forward current and smallest QC (leak), e.g. XC6220 is better than AP2112.
 * Aliexpress is mostly Vanxy store because of combined shipping (beware, he often ships LTC4054 as TP4054).
 * USB 2.0 ports are normally capped at 500 mA (there's no 900 mA USB 3.0 negotiation), so 500 mA charger is fine.
-* Battery output current is not limited (27 RGB LEDs consume about 1A), so it needs an appropriate LDO Regulator.
+
+## Substitutes
+
+Choose components with the largest forward current and smallest QC (leak), e.g. XC6220 is better than AP2112.
+
+* AP2112 LDO regulator (600 mA with 55 uA leak) is replaceable with a much better XC6220 (1A with 8 uA leak)
+* 1N5819 schottky (350 mA) is replaceable with BAT60B (3A), still heats up pretty substantially with 10+ RGB LEDs.
+* LTC4054 charger (600 mA) replaceable with MCP73831 (500 mA) which is slightly more reliable (noname China vs Microchip).
 
 ## Looting
 
