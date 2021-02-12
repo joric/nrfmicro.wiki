@@ -1,6 +1,6 @@
 ## Testing power circuit
 
-Connect USB-C and check the battery charger using pads at the very top, B- (square pad) and B+ (round pad) without connecting the battery, there should be about 4.2V. Red LED (if present) is usually on (or flashing). Blue LED is usually off (it's controlled from firmware). You can also check voltage between GND and VCC pin there should be 3.3V.
+Connect USB-C and check the battery charger using pads at the very top, B- (square pad) and B+ (round pad) without connecting the battery, there should be about 4.2V. Red LED (if present) is usually on or flashing. Blue LED is usually off (it's controlled from firmware). You can also check voltage between GND and VCC pin there should be 3.3V.
 
 Note that in revision 1.3 charging voltage and output voltage should be explicitly enabled in firmware, so voltages may be off. The only way to check 1.3 voltages is to upload firmware that sets POWER_PIN and PROG_PIN to ground (see [[Pinout]] article).
 
