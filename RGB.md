@@ -3,7 +3,7 @@
 - [RGB leak issue](#rgb-leak-issue)
   * [P-MOSFET-based switch for EXT_VCC](#p-mosfet-based-switch-for-ext_vcc)
   * [N-MOSFET-based switch for EXT_GND](#n-mosfet-based-switch-for-ext_gnd)
-  * [LDO-based switch (EN pin)](#ldo-based-switch--en-pin-)
+  * [LDO-based switch (EN pin)](#ldo-based-switch-en-pin)
   * [Other methods](#other-methods)
 - [Diode overheating issue](#diode-overheating-issue)
 
