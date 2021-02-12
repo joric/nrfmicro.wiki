@@ -6,7 +6,7 @@ PCBA (Printed Circuit Board Assembly), or SMT (Surface Mount Technology) assembl
 ## TL;DR
 
 The best choice for now is JLCPCB. Board size is 20x20mm minimum so add tooling holes or panelize the board. They didn't solder USB connectors back then ([now they do](https://jlcpcb.com/parts/componentSearch?searchTxt=usb%20connector)) so I used PCB connector (try green mask for 0.8mm PCBs). Use nRF52840 in AQFN-73 package and small parts in 0402 packages. Use reference schematic from Nordic (e.g. rev. 5) with PCB antenna from nRF52840 dongle.
-Minumum cost is about $34 for 2 pcs (about $5 a board in small batches, mostly because of nRF52840). I used 2-layer board with 0.15 tolerance and 0.6 mm vias, so no added cost at all.
+Minumum cost is about $34 for 2 pcs and about $5 a board in larger batches (mostly because of nRF52840). I used 2-layer board with 0.15 tolerance and 0.6 mm vias, so no added cost at all.
 
 ### Video:
 [![](http://img.youtube.com/vi/xmzxtMZCiEU/hqdefault.jpg)](https://youtu.be/xmzxtMZCiEU)
