@@ -326,7 +326,7 @@ nRF52822-based (BT 5.2 SoC, same as nRF52840 but half the ram, half the flash an
 
 ### PTR9813
 
-nRF52822-based, no shielding. Too large for the Pro Micro footprint (Size: 24.3 x 17.5 x 1.8mm with Antenna).
+nRF52822-based, no shielding. Too large for the Pro Micro footprint (size 24.3 x 17.5 x 1.8mm with Antenna, width 17.5mm, need 13mm).
 
 * https://www.aliexpress.com/item/4000712170592.html ($11.23 for 2 pcs)
 
