@@ -5,7 +5,7 @@ This article is about nRFMicro socketing. Read the [[Batteries]] article about s
 - [Machine Pin Socket](#machine-pin-socket)
 - [Peel-A-Way](#peel-a-way)
 - [Dupont (PBS) headers](#dupont-pbs-headers)
-- [Con-through headers](#con-through-headers)
+- [Spring Pin Header](#spring-pin-header)
 - [Millmax](#millmax)
 - [Holtites](#holtites)
 - [Rivets](#rivets)
@@ -86,9 +86,9 @@ You could try 5mm rather than 3.5mm to account for 3mm battery with USB socket o
 
 ![](https://ae01.alicdn.com/kf/HTB1_JLevbZnBKNjSZFhq6A.oXXa4/10PCS-2-54mm-1X40P-Female-Header-Single-Row-Straight-0-1-Pitch-40-Pin-3-5mm.jpg)
 
-## Con-through headers
+## Spring Pin Headers
 
-They are called "Con-through" also known as "Spring pin header", made by Mac8, a Japan company, they sell mostly in Japan.
+Solderless "Con-through" headers also known as "Spring pin header", made by Mac8, a Japan company, they sell mostly in Japan.
 
 Keycapsss.com sells 2 pieces for 6.90 EUR, so it's probably the cheapest option up to date, considering European shipping.
 
