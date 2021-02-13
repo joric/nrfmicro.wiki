@@ -88,7 +88,7 @@ You could try 5mm rather than 3.5mm to account for 3mm battery with USB socket o
 
 ## Spring Pin Headers
 
-Solderless "Con-through" headers also known as "Spring pin header", made by Mac8, a Japan company, they sell mostly in Japan.
+Solderless "Con-through" also known as "Spring pin header", made by Mac8, a Japan company, they sell mostly in Japan.
 
 Keycapsss.com sells 2 pieces for 6.90 EUR, so it's probably the cheapest option up to date, considering European shipping.
 
