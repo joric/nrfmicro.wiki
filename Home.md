@@ -5,6 +5,8 @@ Welcome to the nRFMicro wiki!
 * Read about firmware in [[ZMK]] (preferred keyboard firmware for now), [[Bluemicro]], [[QMK]] and [[Circuitpython]] articles.
 * Join Discord chat (#nrfmicro channel) here: https://discord.gg/CHd6hUy
 
+![](https://i.imgur.com/3ejd8QC.jpg)
+
 ## Disclaimer
 
 The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro) board and [nrf52 QMK firmware branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52) by [sekigon-gonnoc](https://github.com/sekigon-gonnoc). I've made my version using E73 module and other cheap components instead of rare Japanese ones. I've also added Li-Po charger, USB Type-C and a physical ON/OFF switch (earlier versions). There's almost no room on a board this size so I had to remap GPIO pins to the closest physical positions (see [[Pinout]]). The rest is taken from the [Adafruit Feather schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png) (MDBT50Q-based) almost verbatim (see [[Alternatives]]), considering E73-2G4M08S1C modules have different layout and lack a few pins.
