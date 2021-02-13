@@ -5,7 +5,7 @@ This article is about nRFMicro socketing. Read the [[Batteries]] article about s
 - [Machine Pin Socket](#machine-pin-socket)
 - [Peel-A-Way](#peel-a-way)
 - [Dupont (PBS) headers](#dupont-pbs-headers)
-- [Spring Pin Header](#spring-pin-header)
+- [Spring Pin Headers](#spring-pin-headers)
 - [Millmax](#millmax)
 - [Holtites](#holtites)
 - [Rivets](#rivets)
