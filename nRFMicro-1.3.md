@@ -1,6 +1,6 @@
 Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/releases) section.
 
-The 1.3 revision came out pretty good. Clean and short traces, 0.2mm tolerance everywhere. Very few components, cheap and large for easier soldering. No more high voltage mode as in 1.2 (caused a lot of problems). Software controllable charger (can be set to low and high current and disabled programmaticaly for the non-chargeable batteries).
+1.3 revision came out pretty good. Clean and short traces, 0.2mm tolerance everywhere. Very few components, cheap and large for easier soldering. No more high voltage mode as in 1.2 (caused a lot of problems). Software controllable charger (can be set to low and high current and disabled programmaticaly for the non-chargeable batteries).
 
 ### PCBs
 
