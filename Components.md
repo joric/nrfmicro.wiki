@@ -36,7 +36,7 @@ Choose components with the largest forward current and smallest QC (leak), e.g. 
 
 ## Looting
 
-You can salvage a few parts from the old computer motherboards (it is mostly unrelated to nRFMicro):
+You can salvage a few parts from the old computer motherboards (listed below is mostly unrelated to nRFMicro):
 
 * Resistors (very few useful ones, mostly 22 Ohm and/or resistor arrays).
 * A few 10 uF or 15 uF ceramic capacitors under the CPU, mostly 0.1 uF elsewhere.
