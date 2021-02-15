@@ -1,4 +1,4 @@
-New E73 come without bootloader and also write-protection locked so you have to remove protection and write bootloader. I'm using standard pca10056 bootloader from the Adafruit releases section [Adafruit nRF52 Bootloader](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases). You don't need to flash Nordic softdevice separately, it's already merged into the .hex file:
+New E73 come without bootloader and also write-protection locked so you have to remove protection and write bootloader. I'm using standard pca10056 bootloader from the [Adafruit nRF52 Bootloader releases section](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases). You don't need to flash Nordic softdevice separately, it's already merged into the .hex file:
 
 * [pca10056_bootloader-0.2.10_s140_6.1.1.hex](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.2.11/pca10056_bootloader-0.2.11_s140_6.1.1.hex) for nRFMicro 0.01+ (all nRF52840-based boards)
 
