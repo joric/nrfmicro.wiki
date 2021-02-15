@@ -344,7 +344,7 @@ RF circuit usually includes 0 ohms resistor that can be changed later, the 50 oh
 
 Impedance matching trace from nice!nano 1.0:
 
-![](https://i.imgur.com/gsQQX2j.jpg)
+![](https://i.imgur.com/ALIQ7KT.jpg)
 
 There's a PCB calculator built in the Kicad launcher:
 
