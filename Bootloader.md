@@ -89,6 +89,10 @@ This was never tested. The bootloader apparently can be used for OTA (Over The A
 
 You'd need to short two pins to ground, 0.12 is FRST and 0.11 is DFU in pca10056. Mind that 0.11 does not exist on E73 module so it would need fixing and recompiling the bootloader (edit BUTTON_1 in boards.h and pca10056/board.h).
 
+That still needs a specialized software such as nRFGo Studio so it's not very convenient. Read this article for details: 
+
+* [Getting started with Nordic's Secure DFU bootloader, a step by step guide](https://devzone.nordicsemi.com/nordic/short-range-guides/b/software-development-kit/posts/getting-started-with-nordics-secure-dfu-bootloader).
+
 ## Video
 
 [![](http://img.youtube.com/vi/hTTLyR1nII0/hqdefault.jpg)](https://youtu.be/hTTLyR1nII0)
