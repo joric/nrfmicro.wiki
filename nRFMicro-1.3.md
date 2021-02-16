@@ -73,7 +73,7 @@ Make sure PROG_PIN is set to LOW by default. Never set PROG_PIN to HIGH, that mi
 
 ### False triggering issue
 
-If you hold a key with tweezers and touch diode pads with bare fingers it presses random keys. Some neighbor keys are pressed simultaneously (e.g. RGB_MOD presses DELBNDS key). I have no idea why it happens. Maybe it's the lack of capacitors on the 1.3 comes into play. All soldered 1.3 modules are affected (PCBWay batch).
+If you hold a key with tweezers and touch diode pads with bare fingers it presses random keys. Some neighbor keys are pressed simultaneously (e.g. RGB_MOD presses DELBNDS key). I have no idea why it happens. Maybe it's the lack of capacitors on the 1.3 comes into play. All soldered 1.3 modules are affected (PCBWay batch). Figures that 1.4 and generally all the boards are affected too so it's a common issue.
 
 * **ONLY bare thingers and tweezers are affected (discovered 2020-08-11)**
 * Note the very same keyboard works perfectly fine with regular Pro Micro (Jorne 2.1)
