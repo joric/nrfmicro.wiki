@@ -97,7 +97,7 @@ That didn't help. I got absolutely no results whatsoever. Not yet tried (in no p
 * Checking all the pins for shorts/floating/feedback (maybe same issue as with the floating power mosfet)
 * Soldering back the shielding, maybe removing the shield somehow affects continuity of the ground plane
 * Desoldering RGB LEDs or trying a new keyboard without RGB (doesn't seem related)
-* Replacing schottky diodes (1N5819) with 1n4148 on the keyboard matrix (works fine with Pro Micro though)
+* Replacing all the keyboard matrix diodes from 1N5819 I use to 1n4148 or something (works fine with Pro Micro though)
 
 **Upd. reportedly changing diode direction to col2row fixes the issue (you can't change diode direction on corne though).**
 
