@@ -2,10 +2,10 @@ Welcome to the nRFMicro wiki!
 
 Also check out [Jorne keyboard wiki](https://github.com/joric/jorne/wiki) about the keyboard I'm currently woring on.
 
-See articles in the sidebar about hardware and software. Read about releases in the [Releases](https://github.com/joric/nrfmicro/releases) section.
-See [[Status]] article for the recent updates. Read about alternative and preassembled boards in the [[Alternatives]] article.
-Read about firmware in [[ZMK]] (preferred keyboard firmware for now), [[Bluemicro]], [[QMK]] and [[Circuitpython]] articles.
-Join Discord chat (#nrfmicro channel) here: https://discord.gg/CHd6hUy
+* See articles in the sidebar about hardware and software. Read about releases in the [Releases](https://github.com/joric/nrfmicro/releases) section.
+* See [[Status]] article for the recent updates. Read about alternative and preassembled boards in the [[Alternatives]] article.
+* Read about firmware in [[ZMK]] (preferred keyboard firmware for now), [[Bluemicro]], [[QMK]] and [[Circuitpython]] articles.
+* Join Discord chat (#nrfmicro channel) here: https://discord.gg/CHd6hUy
 
 ![](https://i.imgur.com/3ejd8QC.jpg)
 
