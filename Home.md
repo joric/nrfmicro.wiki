@@ -1,4 +1,4 @@
-Welcome to the nRFMicro wiki! Also check out [Jorne keyboard wiki](https://github.com/joric/jorne/wiki) about the keyboard I use to test this controller.
+Welcome to the nRFMicro wiki!
 
 * See articles in the sidebar about hardware and software. Read about releases in the [Releases](https://github.com/joric/nrfmicro/releases) section.
 * See [[Status]] article for the recent updates. Read about alternative and preassembled boards in the [[Alternatives]] article.
@@ -6,6 +6,8 @@ Welcome to the nRFMicro wiki! Also check out [Jorne keyboard wiki](https://githu
 * Join Discord chat (#nrfmicro channel) here: https://discord.gg/CHd6hUy
 
 ![](https://i.imgur.com/3ejd8QC.jpg)
+
+Also check out [Jorne keyboard wiki](https://github.com/joric/jorne/wiki) about the keyboard I use to test this controller.
 
 ## Disclaimer
 
