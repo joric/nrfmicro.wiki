@@ -42,6 +42,7 @@ See full keymap here:
 * OLED initialization is static in Zephyr so it only works if VCC is enabled on startup. To check if OLEDs work, enable RGB+VCC using RGBTOG key binding, then wait at least a minute. After that, that'd be stored to settings and restored at startup/reset.
 * Sometimes it hangs on wake up from deep sleep. This PR should fix that: https://github.com/zmkfirmware/zmk/pull/675
 * It's hard to tell if RGB is off or set to min brightness, related PR: https://github.com/zmkfirmware/zmk/pull/669
+* RGB is sometimes out of sync, the latest locality work fixes that: https://github.com/zmkfirmware/zmk/pull/547
 
 ### Patches
 
