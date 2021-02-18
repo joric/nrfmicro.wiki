@@ -28,6 +28,8 @@ If you're not too skilled at soldering there are stores that sell compatible wir
 * https://splitkb.com
 * https://dailyclack.com
 
+See [[Alternatives]] article about alternative boards.
+
 ## nRFMicro Features
 * Built in KiCad and fully autorouted with [Freerouting](https://freerouting.org) (shouldn't be a problem to modify)
 * Same size as Pro Micro (18x33mm), has both MicroUSB and Type-C, Li-Po charger and BT 5.0
