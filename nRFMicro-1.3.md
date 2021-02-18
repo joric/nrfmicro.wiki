@@ -1,6 +1,6 @@
 Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/releases) section.
 
-1.3 revision came out pretty good. Short traces, 0.2 mm spacing everywhere, very few components, very cheap. No more high voltage mode as in [[nRFMicro 1.2]] (caused a lot of problems). Software controllable charger (set to low or high current and disable programmatically for the non-chargeable batteries). There's no red LED but you fully control the blue one.
+1.3 revision came out as a pretty good board. Short traces, 0.2 mm spacing everywhere, very few components, very cheap. No more high voltage mode as in [[nRFMicro 1.2]] (caused a lot of problems). Software controllable charger (set to low or high current and disable programmatically for the non-chargeable batteries). There's no red LED but you fully control the blue one.
 
 ### PCBs
 
