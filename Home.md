@@ -1,6 +1,6 @@
 Welcome to the nRFMicro wiki!
 
-* See articles in the sidebar about hardware and software. Read about releases in the [Releases](https://github.com/joric/nrfmicro/releases) section.
+* See articles in the sidebar about hardware and software. Download files in the [Releases](https://github.com/joric/nrfmicro/releases) section.
 * Join Discord chat (#nrfmicro channel) here: https://discord.gg/CHd6hUy
 
 ## Disclaimer
