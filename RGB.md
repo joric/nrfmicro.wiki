@@ -135,3 +135,5 @@ It's caused by the Schottky's voltage drop multiplied by the overall current con
 
 * https://www.analog.com/en/technical-articles/ideal-diode-controller-eliminates-energy-wasting-diodes-in-power-or-ing-applications.html
 * https://www.ti.com/product/TPS2116#product-details
+
+Also see related issue here: https://github.com/joric/nrfmicro/issues/38
