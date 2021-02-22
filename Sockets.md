@@ -64,7 +64,7 @@ The pins are 10.0 x 0.6mm, gold plated, very sturdy and fit snugly. Cut them in 
 
 ## Peel-A-Way
 
-Super-low-profile sockets for 0.45 - 0.51mm pins, outer diameter is 1mm.
+Super-low-profile sockets for 0.45 - 0.51mm pins max, min outer diameter is 1mm.
 
 * https://keeb.io/products/peel-a-way-sockets-for-pro-micros ($2.49 a strip of 82 pins)
 
