@@ -3,13 +3,13 @@ Welcome to the nRFMicro wiki!
 * See articles in the sidebar about hardware and software. All downloads are in the [releases](https://github.com/joric/nrfmicro/releases) section.
 * Join Discord chat (#nrfmicro channel) here: https://discord.gg/CHd6hUy
 
-## Disclaimer
-
-The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro) board and [nrf52 QMK firmware branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52) by [sekigon-gonnoc](https://github.com/sekigon-gonnoc). I've made my version using the cheapest nRF52840 bluetooth module availabe and other cheap components instead of rare Japanese ones. I've also added Li-Po charger, USB Type-C and a physical ON/OFF switch on board. There's almost no room on a board this size so I had to remap GPIO pins to the closest physical positions (see [[Pinout]]). The rest is taken from the [Adafruit Feather schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png) (MDBT50Q-based) almost verbatim (see [[Alternatives]]), considering that modules I use have different layout and lack a few pins.
-
 ![](https://i.imgur.com/3ejd8QC.jpg)
 
 Also check out [Jorne keyboard wiki](https://github.com/joric/jorne/wiki) about the keyboard I use to test this controller.
+
+## Disclaimer
+
+The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro) board and [nrf52 QMK firmware branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52) by [sekigon-gonnoc](https://github.com/sekigon-gonnoc). I've made my version using the cheapest nRF52840 bluetooth module availabe and other cheap components instead of rare Japanese ones. I've also added Li-Po charger, USB Type-C and a physical ON/OFF switch on board. There's almost no room on a board this size so I had to remap GPIO pins to the closest physical positions (see [[Pinout]]). The rest is taken from the [Adafruit Feather schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png) (MDBT50Q-based) almost verbatim (see [[Alternatives]]), considering that modules I use have different layout and lack a few pins.
 
 ## Preassembled boards
 
