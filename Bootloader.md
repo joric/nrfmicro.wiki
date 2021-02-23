@@ -39,7 +39,7 @@ If you build Blackmagic from scratch it needs to be stripped down to 57kb as [he
 
 Power up nRFMicro from USB-C, plug in your selected programmer into the same computer (you need common ground), press and hold SWD and SWC pins against nRFMicro pads on the back (Bluepill A5 is SWC, B14 is SWD), then run commands.
 
-![](https://i.imgur.com/CkJ68xU.jpg)
+![](https://i.imgur.com/nNvdLVy.jpg)
 
 First line is unlock, second line is flash (ST-LINK/V2 needs [CMSIS-DAP firmware upgrade](https://mvdlande.wordpress.com/2015/10/05/cmsis-dap-on-a-cheap-st-link-v2-mini-adapter) to unlock).
 
