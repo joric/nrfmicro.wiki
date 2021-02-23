@@ -138,4 +138,10 @@ It's caused by the Schottky's voltage drop multiplied by the overall current con
 
 Increasing the copper area also could help significantly (SOD-323 pads are super-tiny so heat just cannot dissipate properly).
 
-Also see related issue here: https://github.com/joric/nrfmicro/issues/38
+Also see related issue here:
+
+* https://github.com/joric/nrfmicro/issues/38
+
+Also read the story about the old Elite-C thing, bad diode choice (good read):
+
+* https://medium.com/@keebio/the-case-of-the-wayward-elite-c-73f0fd691f88
