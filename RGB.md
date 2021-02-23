@@ -136,4 +136,6 @@ It's caused by the Schottky's voltage drop multiplied by the overall current con
 * https://www.analog.com/en/technical-articles/ideal-diode-controller-eliminates-energy-wasting-diodes-in-power-or-ing-applications.html
 * https://www.ti.com/product/TPS2116#product-details
 
+Increasing the copper area also could help significantly (SOD-323 pads are super-tiny).
+
 Also see related issue here: https://github.com/joric/nrfmicro/issues/38
