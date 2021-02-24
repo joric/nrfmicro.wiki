@@ -1,6 +1,6 @@
 With Circuitpython it's possible to modify keyboard configuration without recompiling, by editing text files on the USB drive.
 
-Using 1M flash ROM built in MCU you get about 200-300K free, even more with your own precomplied internal (frozen) modules.
+nRF52840 has 1M flash so you get about 200-300K free, even more with your own precomplied internal (frozen) modules.
 
 ## Downloads
 
