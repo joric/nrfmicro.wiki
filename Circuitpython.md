@@ -1,5 +1,7 @@
 With Circuitpython it's possible to modify keyboard configuration without recompiling, by editing text files on the USB drive.
 
+With 1M flash you get about 200-300K for the source code, even more with your own precomplied internal (frozen) modules.
+
 ## Downloads
 
 Download nRFMicro binary here (I [forked](https://github.com/joric/circuitpython/tree/nrfmicro) the repository but haven't submitted the PR just yet), just drop it to the USB drive:
