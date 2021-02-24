@@ -45,30 +45,6 @@ You can salvage a few parts from the old computer motherboards (they are mostly 
 * Shottky diodes marked SL or S4 (mostly useless Schottky diode pairs in SOT-23 - KJE or 65s).
 * 32.768 kHz crystal in a cylindrical package, 25 MHz chip crystal in SMD package.
 
-## Diodes
-
-Schottky diode in the power selector circuit (1N5819 in SOD-323 package) is rated 350 mA, full LED matrix that can draw up to 900 mA (60 LEDs at 15 mA each) so it can lead to overheating of the diode (only when powered from USB). Most SOD-323 diodes seem to have 350 mA continiuous forward current. There are rare power diodes such as 0.5 mA B0540WS-7 or 3A BAT60B. Note that SOD-323F package is slighly better for SMD soldering (flatter) but it's hard to find.
-
-* https://www.aliexpress.com/item/1005001498312983.html BAT60B diode, 1N5819 substitute (3A vs 350mA for RGB).
-
-Note that in reality current is limited to 500 mA (900 mA would need USB3.0 negotiation and unsupported by hardware).
-
-Even with 3A BAT60B you won't get rid of the overheating issue (checked with nRFMicro 1.4 and 28 LEDs, it's heating up pretty substantially). 
-It's caused by the Schottky's voltage drop multiplied by the overall current consumed the by LEDs (with 8-10 LEDs it's barely noticeable). You may check for "ideal" (zero drop) diodes or try larger diodes with a better heat dissipation.
-
-* https://www.analog.com/en/technical-articles/ideal-diode-controller-eliminates-energy-wasting-diodes-in-power-or-ing-applications.html
-* https://www.ti.com/product/TPS2116#product-details
-
-Increasing the copper area also could help significantly (SOD-323 pads are super-tiny so heat just cannot dissipate properly).
-
-Also see related issue here:
-
-* https://github.com/joric/nrfmicro/issues/38
-
-Also read the story about the old Elite-C thing, bad diode choice (good read):
-
-* https://medium.com/@keebio/the-case-of-the-wayward-elite-c-73f0fd691f88
-
 ## Design ideas
 
 The design was mostly about easy soldering and cheap components. Moving towards PCBA could change a few things.
