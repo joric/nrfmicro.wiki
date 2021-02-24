@@ -53,6 +53,10 @@ A few ideas (in no particular order, no ETA):
 
 * Use a combined (anode anode cathode) schottky diode such as [BAT54C](https://www.vishay.com/docs/85508/bat54.pdf) to do usb/battery switching rather than the schottky/mosfet/pull resistor combination favored by adafruit/nicenano. Leaks more than the mosfet switch though.
 
+## Issues
+
+* https://github.com/joric/nrfmicro/wiki/RGB#diode-overheating-issue
+
 ## References
 
 * http://www.smdmark.com (probably the best SMD codes lookup site, in Chinese, understands ABx notation)
