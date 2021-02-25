@@ -44,14 +44,11 @@ See full keymap here:
 ### Patches
 
 * https://github.com/joric/zmk/tree/jorne (my base repository)
-* https://github.com/zmkfirmware/zmk/issues/288 autorepeat of multitap keys, e.g. shift + backspace
-* https://github.com/zmkfirmware/zmk/pull/547 RGB is sometimes out of sync, the latest locality work fixes that
-
-Not yet merged:
-
+* https://github.com/zmkfirmware/zmk/issues/288 autorepeat of multitap keys, e.g. shift + backspace (merged locally)
+* https://github.com/zmkfirmware/zmk/pull/547 RGB is sometimes out of sync, this patch fixes that (merged locally)
 * https://github.com/zmkfirmware/zmk/pull/516 ties RGB Underglow into sleep statuses
-* https://github.com/zmkfirmware/zmk/pull/675 sometimes it hangs on wake up from deep sleep. This PR should fix that
-* https://github.com/zmkfirmware/zmk/pull/669 It's hard to tell if RGB is off or set to min brightness
+* https://github.com/zmkfirmware/zmk/pull/669 sets RGB min, max and start brightness
+* https://github.com/zmkfirmware/zmk/pull/675 adds delay before loading settings, fixes hang after deep sleep (Merged to upstream) 
 
 Build as so:
 
