@@ -48,7 +48,7 @@ See full keymap here:
 * https://github.com/zmkfirmware/zmk/pull/547 RGB is sometimes out of sync, this patch fixes that (merged locally)
 * https://github.com/zmkfirmware/zmk/pull/516 ties RGB Underglow into sleep statuses
 * https://github.com/zmkfirmware/zmk/pull/669 sets RGB min, max and start brightness
-* https://github.com/zmkfirmware/zmk/pull/675 adds delay before loading settings, fixes hang after deep sleep (Merged to upstream) 
+* https://github.com/zmkfirmware/zmk/pull/675 adds delay, fixes hang up after deep sleep (upstream) 
 
 Build as so:
 
