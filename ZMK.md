@@ -46,12 +46,7 @@ See full keymap here:
 
 ### Patches
 
-Jorne RGB fork:
-
-* https://github.com/joric/zmk/tree/jorne
-
-Merged patches:
-
+* https://github.com/joric/zmk/tree/jorne (main repository)
 * https://github.com/zmkfirmware/zmk/issues/288 autorepeat of multitap keys, e.g. shift + backspace
 * https://github.com/zmkfirmware/zmk/pull/547 "locality patch", helps with RGB sync on both halves
 
