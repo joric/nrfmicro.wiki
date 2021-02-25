@@ -40,18 +40,18 @@ See full keymap here:
 * VCC management seems fine with the latest ZMK, no leak, checked with 26 LEDs per each half, but it needs manual turning off with a shortcut (currently it's tied to RGBTOG). Key matrix still works even with VCC off, it only turns off OLED and RGB.
 * If keyboard hangs up and does not reconnect try waking it up with a hardware or software reset (Adjust + WinKey).
 * OLED initialization is static in Zephyr so it only works if VCC is enabled on startup. To check if OLEDs work, enable RGB+VCC using RGBTOG key binding, then wait at least a minute. After that, that'd be stored to settings and restored at startup/reset.
-* Sometimes it hangs on wake up from deep sleep. This PR should fix that: https://github.com/zmkfirmware/zmk/pull/675
-* It's hard to tell if RGB is off or set to min brightness, related PR: https://github.com/zmkfirmware/zmk/pull/669
-* RGB is sometimes out of sync, the latest locality work fixes that: https://github.com/zmkfirmware/zmk/pull/547
 
 ### Patches
 
-* https://github.com/joric/zmk/tree/jorne (main repository)
+* https://github.com/joric/zmk/tree/jorne (my base repository)
 * https://github.com/zmkfirmware/zmk/issues/288 autorepeat of multitap keys, e.g. shift + backspace
-* https://github.com/zmkfirmware/zmk/pull/547 "locality patch", helps with RGB sync on both halves
-* https://github.com/zmkfirmware/zmk/pull/516 ties RGB Underglow into sleep statuses (not merged)
+* https://github.com/zmkfirmware/zmk/pull/547 RGB is sometimes out of sync, the latest locality work fixes that
 
-There's still a problem with OLED re-initialization, wait for the updated Zephyr ssd1306 driver.
+Not yet merged:
+
+* https://github.com/zmkfirmware/zmk/pull/516 ties RGB Underglow into sleep statuses
+* https://github.com/zmkfirmware/zmk/pull/675 sometimes it hangs on wake up from deep sleep. This PR should fix that
+* https://github.com/zmkfirmware/zmk/pull/669 It's hard to tell if RGB is off or set to min brightness
 
 Build as so:
 
