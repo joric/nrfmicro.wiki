@@ -25,6 +25,8 @@ See [[Testing]] article.
 
 If you use heat gun and soldering paste you can order a stencil (JLCPCB charges additional $7) or try etching your own stencil (see https://youtu.be/JWUJtmgh55M for details). You can download .svg files for the handmade stencil in the [releases](https://github.com/joric/nrfmicro/releases) section. JLCPCB and other fabs just take F.Paste layer from the gerber files and don't need .svg files. There are also [STL ones](https://discord.com/channels/675924128108118016/718844332760760422/806424881100619786) (see releases section for STL files). You can try printing them in 3d but it doesn't always end well even on [DLP printers with layer 0.15](https://i.imgur.com/J16EGSi.jpg).
 
+* https://lowpowerlab.com/2013/02/11/diy-smd-metal-stencils-the-definitive-tutorial/ DIY stencil tutorial
+
 ## Videos
 
 Soldering the module with a soldering iron:
