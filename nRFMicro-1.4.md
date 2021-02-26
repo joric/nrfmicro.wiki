@@ -6,7 +6,7 @@ Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/re
 
 * https://oshpark.com/shared_projects/nhKgl5ud ($4.70 for 3 pcs with shipping, they also make 0.8 mm PCBs)
 * https://www.pcbway.com/project/shareproject/nRFMicro_1_4.html (PCBWay, $5 + $5 shipping for 10 pcs)
-* https://pcbs.io/share/zk3qx ($3.77 for 4 pcs including shipping from Miami, very slow lately)
+* https://pcbs.io/share/zk3qx ($3.77 for 4 pcs including shipping from Miami, pretty slow lately)
 
 ## Bill of materials
 
