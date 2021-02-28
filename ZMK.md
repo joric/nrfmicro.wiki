@@ -69,8 +69,12 @@ Also see https://zmkfirmware.dev/docs/development/setup for how to set up Zephyr
 
 [![](http://img.youtube.com/vi/5Eni0qIMtD0/hqdefault.jpg)](https://youtu.be/5Eni0qIMtD0)
 
+## Misc
 ### E-ink
 
+* https://www.aliexpress.com/item/33043241602.html (E-ink display from aliexpress. Uses FFC connector. Costs $10.)
 * https://github.com/petejohanson/zephyr/tree/display/il0323-initial-driver (e-ink driver)
+* [Nicell: Version 3 of the e-ink boards are ordered. Third time's the charm, right?](https://discord.com/channels/719497620560543766/763848253996793856/808190002449612831)
 
+![](https://i.imgur.com/HfWPBzA.png)
 
