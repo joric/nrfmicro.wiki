@@ -75,5 +75,5 @@ Also see https://zmkfirmware.dev/docs/development/setup for how to set up Zephyr
 * https://github.com/petejohanson/zephyr/tree/display/il0323-initial-driver (e-ink driver)
 * https://www.aliexpress.com/item/33043241602.html E-ink display from aliexpress. Uses FFC connector. Costs $10.
 * https://www.aliexpress.com/item/4000560969424.html same with devboard (you'd probably need it).
-* [Nicell: Version 3 of the e-ink boards are ordered. Third time's the charm, right?](https://discord.com/channels/719497620560543766/763848253996793856/808190002449612831)
+* [Version 3 of the e-ink boards are ordered. Third time's the charm, right?](https://discord.com/channels/719497620560543766/763848253996793856/808190002449612831) (discord)
 
