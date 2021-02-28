@@ -69,3 +69,8 @@ Also see https://zmkfirmware.dev/docs/development/setup for how to set up Zephyr
 
 [![](http://img.youtube.com/vi/5Eni0qIMtD0/hqdefault.jpg)](https://youtu.be/5Eni0qIMtD0)
 
+### E-ink
+
+* https://github.com/petejohanson/zephyr/tree/display/il0323-initial-driver (e-ink driver)
+
+
