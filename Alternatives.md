@@ -273,6 +273,7 @@ Used in [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro), nRF528
 nRF52840-based, 18x13.5x1.6mm, sells for $10.11 ($5 on alibaba). Very interesting module! Has xtal on board. Theoretically fits Pro-Micro with a little bit of filing. Not too many underside pins.
 
 * Aliexpress: https://www.aliexpress.com/item/32868365660.html ($10.11 for 1 pcs, ~$7 in bulks)
+* Shielded version: https://www.aliexpress.com/item/32868002366.html
 * Alibaba: https://holyiot.en.alibaba.com/
 
 ![](https://ae01.alicdn.com/kf/HTB1t7QKXOfrK1RjSspbq6A4pFXa6/NRF52840-Bluetooth-5-0-4-2-Module-MESH-Networking-BLE-Smart-Small-Volume-Low-Power-Project.jpg)
