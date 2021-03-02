@@ -73,7 +73,7 @@ Also see https://zmkfirmware.dev/docs/development/setup for how to set up Zephyr
 ### E-ink
 
 * https://github.com/petejohanson/zephyr/tree/display/il0323-initial-driver (e-ink driver)
-* https://www.aliexpress.com/item/4000560969424.html 1.54/2.06" e-ink displays with shields
 * https://www.waveshare.com/wiki/1.02inch_e-paper_Module 1.02" displays used by Corne-ish Zen
+* https://www.aliexpress.com/af/Waveshare-1.02inch.html 1.02" displays on aliexpress
 * [Version 3 of the e-ink boards are ordered. Third time's the charm, right?](https://discord.com/channels/719497620560543766/763848253996793856/808190002449612831) (discord)
 
