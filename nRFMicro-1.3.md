@@ -1,6 +1,6 @@
 Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/releases) section.
 
-1.3 revision is pretty good. Short and clean traces, 0.2 mm spacing everywhere, very few components, very cheap. No more high voltage mode as in [[nRFMicro 1.2]] (caused a lot of problems). Power control pin (P1.09) and charger control pin (P0.05) float and must be properly initialized (set to zero). Charger switches to low current (internal pull-down) or disables for regular batteries.
+1.3 revision is pretty good. Short and clean traces, 0.2 mm spacing everywhere, very few components, very cheap. No more problematic high voltage mode as in [[nRFMicro 1.2]]. Power control pin (P1.09) and charger control pin (P0.05) float and must be properly initialized (set to zero). Charger switches to low current (internal pull-down) or disables for regular batteries.
 
 ### PCBs
 
