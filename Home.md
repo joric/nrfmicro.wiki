@@ -1,6 +1,6 @@
 Welcome to the nRFMicro wiki!
 
-* Browse [releases](https://github.com/joric/nrfmicro/releases) section for schematic and gerbers. Read articles about hardware and software in the sidebar.
+* Browse [releases](https://github.com/joric/nrfmicro/releases) section for schematic and gerbers. Read articles in the sidebar about hardware and software.
 * Join Discord chat (#nrfmicro channel) here: https://discord.gg/CHd6hUy
 
 ![](https://i.imgur.com/3ejd8QC.jpg)
