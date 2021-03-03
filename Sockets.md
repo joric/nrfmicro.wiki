@@ -126,7 +126,7 @@ There are 7305 and 0305 ones, 2.67mm and 3.94 mm tall respectively, outer diamet
 ---|---
 ![](https://www.mill-max.com/sites/default/files/external/products/fullsize/2020-03/7305.svg)|![](https://www.mill-max.com/sites/default/files/external/products/fullsize/2020-03/0305-x.svg)
 
-**There are also "taobao" millmax sockets**
+**There are also "taobao" millmax sockets, they are way too large (need 2.0mm holes)**
 
 They cost 55 CNY (~$8.50) for 100 pcs but they're too large for standard PCBs (untested):
 
