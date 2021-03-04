@@ -84,9 +84,10 @@ Build log:
 
 Revision 1.0:
 
-* Schottky diode: PMEG4010ESBYL (up to 1A)
-* Charger: LN2054Y42AMR (up to 500 mA charging current)
-* Regulator: AP2112K (up to 600 mA, leaks 55uA), you can replace it with XC6220 (up to 1A, leaks 8uA)
+* Schottky diode: PMEG4010ESBYL in DSN1006-2 package (up to 1A)
+* Charger: LN2054Y42AMR (code 2YL6, up to 500 mA charging current)
+* Regulator: AP2112K (code G3P, up to 600 mA, leaks 55uA), you can replace it with XC6220 (up to 1A, leaks 8uA)
+* P-MOSFET: DMP2088LCP3-7 in X2-DSN1006-3 package
 
 ## BlueMicro
 
