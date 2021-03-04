@@ -11,7 +11,7 @@ This is the only board that uses internal nRF5x voltage regulator. There's one k
 * [Schottky 1N5819 diode is now SOD-323](https://www.aliexpress.com/item/32849879904.html) (smaller)
 * [820K and 2M resistors (0603 packages)](https://www.aliexpress.com/item/32847135098.html) for the battery voltage measuring circuit
 
-![](https://camo.githubusercontent.com/ae36ecea435a864daee34be44c385d545a2e4400/68747470733a2f2f692e696d6775722e636f6d2f4c6e41757077342e6a7067)
+![](https://i.imgur.com/WqAGyfq.jpg)
 
 ![](https://i.imgur.com/3ejd8QC.jpg)
 
