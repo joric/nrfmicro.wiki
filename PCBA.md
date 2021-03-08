@@ -11,7 +11,8 @@ Minumum cost is about $34 for 2 pcs and about $5 a board in larger batches (most
 ### Video:
 [![](http://img.youtube.com/vi/xmzxtMZCiEU/hqdefault.jpg)](https://youtu.be/xmzxtMZCiEU)
 
-The first revision (made by JLCPCB) has failed. One of the boards did not work and heated up as crazy. I tried to fix resoldering the MCU but MCU was already dead. The other board worked but didn't have radio (I missed N24 cap and VSS_PA grounding).
+The first revision (made by JLCPCB) has failed. One of the boards did not work and heated up as crazy. I tried to resolder the MCU but it was apparently dead. The other board worked but didn't have radio (I missed N24 cap and VSS_PA grounding).
+
 **Contents**
 
 - [Schematic](#schematic)
