@@ -11,6 +11,8 @@ Minumum cost is about $34 for 2 pcs and about $5 a board in larger batches (most
 ### Video:
 [![](http://img.youtube.com/vi/xmzxtMZCiEU/hqdefault.jpg)](https://youtu.be/xmzxtMZCiEU)
 
+The first revision was a failed experiment. One of the boards did not work and heated up as crazy. I tried to fix resoldering the MCU but MCU was apparently already dead. The other board worked fine except it didn't have radio.
+
 **Contents**
 
 - [Schematic](#schematic)
