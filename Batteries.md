@@ -241,6 +241,10 @@ You can play with battery capacity and parameters:
 
 ![](https://i.imgur.com/MTWjcXn.png)
 
+Also see Online Power Profiler for BLE:
+
+* https://devzone.nordicsemi.com/nordic/power/w/opp/2/online-power-profiler-for-ble
+
 ### Summary
 
 I don't think QMK is really better than [[Bluemicro]] firmware in terms of battery life, 0.3 mA peak current looks unrealistic, I'd say it's rather somewhere in the 1.5 mA range.
