@@ -12,7 +12,7 @@ The cheapest choice for now is JLCPCB. Board size is 20x20mm minimum so add tool
 
 The first revision (made by JLCPCB) has failed. One of the boards did not work and heated up as crazy. I tried to resolder the MCU but it was apparently dead. The other board worked but didn't have radio (I missed N24 cap and VSS_PA grounding).
 
-I used rev. 5 with DCDC mode (not the high voltage mode, so no VDDH supply), because power consumption is like double without DCDC, see https://devzone.nordicsemi.com/nordic/power/w/opp/2/online-power-profiler-for-ble and e73 uses it.
+I used rev. 5 with DCDC mode (not the high voltage mode, so no VDDH supply), because power consumption is like double without DCDC, and e73 uses it, see https://devzone.nordicsemi.com/nordic/power/w/opp/2/online-power-profiler-for-ble.
 
 **Contents**
 
