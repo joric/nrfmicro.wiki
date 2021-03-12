@@ -41,7 +41,7 @@ Power up nRFMicro from USB-C, plug in your selected programmer into the same com
 
 ![](https://i.imgur.com/jxY1ke2.jpg)
 
-First line is unlock, second line is flash (ST-LINK/V2 needs [CMSIS-DAP firmware upgrade](https://mvdlande.wordpress.com/2015/10/05/cmsis-dap-on-a-cheap-st-link-v2-mini-adapter) to unlock). For Blackmagic you would need [GNU Arm Embedded Toolchain](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads) (make sure arm-none-eabi-gdb is in the PATH).
+First line is unlock, second line is flash (ST-LINK/V2 needs [CMSIS-DAP firmware upgrade](https://mvdlande.wordpress.com/2015/10/05/cmsis-dap-on-a-cheap-st-link-v2-mini-adapter) to unlock). For Blackmagic you would need [GNU Arm Embedded Toolchain](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads) (make sure `arm-none-eabi-gdb` is in the PATH).
 
 ### Blackmagic
 
