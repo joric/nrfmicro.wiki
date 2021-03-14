@@ -88,6 +88,7 @@ nice!nano | 18x33x3.20 | limited by midmount USB-C for 1.6 mm PCBs
 * [Another BLE corne in the stable](https://www.reddit.com/r/ErgoMechKeyboards/comments/hs45rq/another_ble_corne_in_the_stable/) (A build by Lenbok, also [imgur album](https://imgur.com/a/IgRxhXj))
 * [Hardwired Atreus50 wireless + hotswap](https://www.reddit.com/r/MechanicalKeyboards/comments/ii1xnl/hardwired_atreus50_wireless_hotswap/) (reddit)
 * [wireless ortho 40% split](https://imgur.com/gallery/oM1E9ty) (imgur album)
+* [nrfmicro board set](https://imgur.com/a/Gko7TXv) (imgur album)
 
 
 ## References
