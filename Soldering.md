@@ -40,7 +40,7 @@ Soldering the module with a stencil:
 
 ## Equipment
 
-* https://www.aliexpress.com/item/1005001868376803.html $11 soldering iron (need tips T13-K and T13-ILS), uses 12-24V PSU
+* https://www.aliexpress.com/item/1005001868376803.html $11 soldering iron (tips are T13-K and T13-ILS), 12-24V PSU
 * https://www.aliexpress.com/item/32921622250.html $29 soldering fan, all in one (better than separate PSU + stand)
 * https://www.aliexpress.com/item/32629603875.html alternative soldering fan, does't use dedicated PSU, good reviews
 * https://www.aliexpress.com/item/1005002253807041.html nice $50 chinese JBC station clone that uses T245 tips
