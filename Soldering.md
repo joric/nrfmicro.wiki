@@ -41,7 +41,7 @@ Soldering the module with a stencil:
 ## Equipment
 
 * https://www.aliexpress.com/item/1005001323205364.html Bakon 950d I use (tips are T12-K, T12-ILS and T12-D24)
-* https://www.aliexpress.com/item/32921622250.html Kaisi 8858, soldering fan I use (better than separate PSU + stand)
+* https://www.aliexpress.com/item/32921622250.html Kaisi 8858 (better than separate PSU + stand), I use the same handle 
 * https://www.aliexpress.com/item/32629603875.html SunRun, alternative fan, good reviews, probably a good choice
 * https://www.aliexpress.com/item/1005001868376803.html SH72, $11 soldering iron (needs 12-24V PSU)
 * https://www.aliexpress.com/item/1005002253807041.html Chinese JBC clone (uses T245 tips)
