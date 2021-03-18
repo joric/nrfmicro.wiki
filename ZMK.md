@@ -77,3 +77,7 @@ Also see https://zmkfirmware.dev/docs/development/setup for how to set up Zephyr
 * https://www.aliexpress.com/af/Waveshare-1.02inch.html 1.02" displays on aliexpress
 * [Version 3 of the e-ink boards are ordered. Third time's the charm, right?](https://discord.com/channels/719497620560543766/763848253996793856/808190002449612831) (discord)
 
+2021-03-19 Nicell open sourced a display module PCB for a 1.02in epaper display we're using with ZMK:
+
+* https://github.com/Nicell/epaper-102
+
