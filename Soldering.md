@@ -24,7 +24,7 @@ Connect USB-C and check the battery charger using pads at the very top, B- (squa
 
 Note that in revision 1.3 charging voltage and output voltage should be explicitly enabled in firmware, so voltages may be off. The only way to check 1.3 voltages is to upload firmware that sets POWER_PIN and PROG_PIN to ground (see [[Pinout]] article).
 
-When you don't get proper voltage it's mostly charger (it fries first, usually when reverse polarity is applied), try replacing the charger IC (TP4054).
+When something's wron it's mostly charger (it fries first, usually after reverse polarity), try replacing the charger (TP4054).
 
 ### Testing GPIO pins
 
