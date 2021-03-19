@@ -63,7 +63,7 @@ Soldering the module with a stencil:
 
 * https://www.aliexpress.com/item/1005001323205364.html Bakon 950d I use (tips are T12-K, T12-ILS and T12-D24)
 * https://www.aliexpress.com/item/32921622250.html Kaisi 8858 (PSU + built in stand), also search for 8858 sort by price
-* https://www.aliexpress.com/item/32884093657.html Mastech MS8229 (expensive, search for any multimeter with diode mode)
+* https://www.aliexpress.com/item/32884093657.html Mastech MS8229 (expensive, see any multimeter with diode mode)
 * https://www.aliexpress.com/item/1005002074028476.html "BGA Demolition plate", 220V/50Hz, 260+/-10 C, untested
 * https://www.aliexpress.com/item/32629603875.html GJ-8018LCD, cheap alternative fan, built in PSU (real bad)
 * https://www.aliexpress.com/item/1005001868376803.html SH72, cheap $11 soldering iron (T13 tips, needs 12-24V PSU)
