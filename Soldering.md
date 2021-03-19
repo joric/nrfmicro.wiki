@@ -24,6 +24,8 @@ Connect USB-C and check the battery charger using pads at the very top, B- (squa
 
 Note that in revision 1.3 charging voltage and output voltage should be explicitly enabled in firmware, so voltages may be off. The only way to check 1.3 voltages is to upload firmware that sets POWER_PIN and PROG_PIN to ground (see [[Pinout]] article).
 
+Almost in all cases when you don't get proper voltage it means charger IC is busted, replace the charger first.
+
 ### Testing GPIO pins
 
 #### Multimeter
