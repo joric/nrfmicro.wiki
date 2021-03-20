@@ -27,7 +27,7 @@ Bluepill needs a single upgrade to the Blackmagic probe via UART adapter, but do
 * Put Bluepill jumpers back to the operational mode (BOOT0 jumper=0, BOOT1 jumper=0).
 * Remove UART adapter, plug in Bluepill to the computer via its own onboard USB.
 * Update USB drivers with libusb-win32 from [Zadig](https://zadig.akeo.ie/) (Options - List All Devices).
-* Make sure you got "Black Magic GDB server" and "Black Magic UART port", use GDB port for flashing nRF.
+* Make sure you got "Black Magic GDB server" and "Black Magic UART port", use GDB port (e.g. COM9) for flashing nRF.
 
 ![devices](https://i.imgur.com/2Rrbobu.png)
 
