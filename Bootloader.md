@@ -19,8 +19,6 @@ Bluepill needs a single upgrade to the Blackmagic probe via UART adapter, but do
 
 #### Bluepill upgrade on Windows
 
-**If you build Blackmagic from scratch it needs to be stripped down to 57kb as [here](https://primalcortex.wordpress.com/2017/06/13/building-a-black-magic-debug-probe/) (only stm32f1 and nrf5x supported)**
-
 * Hook up an UART adapter to Bluepill (A9 - RX pin, A10 - TX pin).
 * Set Bluepill jumpers to the bootloader mode (BOOT0 jumper=1, BOOT1 jumper=0).
 * Plug in UART adapter to the computer. Download and run [STM32 Flash loader demonstrator](https://www.st.com/en/development-tools/flasher-stm32.html).
@@ -41,6 +39,8 @@ Black Magic Probe (Firmware v1.6.1-267-g302ff20) (Hardware Version 0)
 Copyright (C) 2015  Black Sphere Technologies Ltd.                           
 License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
 ```
+
+**If you build Blackmagic from scratch it needs to be stripped down to 57kb as [here](https://primalcortex.wordpress.com/2017/06/13/building-a-black-magic-debug-probe/) (only stm32f1 and nrf5x supported)**
 
 ##### Possible issues
 
