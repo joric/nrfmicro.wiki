@@ -20,7 +20,7 @@ Bluepill needs a single upgrade to the Blackmagic probe via UART adapter, but do
 #### Downloads
 
 * [blackmagic_dfu.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic_dfu.bin) (Blackmagic DFU bootloader)
-* [blackmagic.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic.bin) (BlackMagic firmware)
+* [blackmagic.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic.bin) (Blackmagic firmware)
 * [GNU Arm Embedded Toolchain](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm) (arm-none-eabi-gdb)
 * [STM32 Flash loader demonstrator](https://www.st.com/en/development-tools/flasher-stm32.html) (official STM32 flasher)
 * [Zadig](https://zadig.akeo.ie) (USB drivers)
