@@ -19,8 +19,8 @@ Bluepill needs a single upgrade to the Blackmagic probe via UART adapter, but do
 
 #### Downloads
 
-* [blackmagic_dfu.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic_dfu.bin)
-* [blackmagic.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic.bin)
+* https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic_dfu.bin
+* https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic.bin
 
 **If you build Blackmagic from scratch it needs to be stripped down to 57kb as [here](https://primalcortex.wordpress.com/2017/06/13/building-a-black-magic-debug-probe/) (only stm32f1 and nrf5x supported)**
 
