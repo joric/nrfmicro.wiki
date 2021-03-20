@@ -17,13 +17,20 @@ Bluepill needs a single upgrade to the Blackmagic probe via UART adapter, but do
 
 ![](https://i.imgur.com/ds9N8w1.jpg)
 
+#### Downloads
+
+* [blackmagic_dfu.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic_dfu.bin)
+* [blackmagic.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic.bin)
+
+**If you build Blackmagic from scratch it needs to be stripped down to 57kb as [here](https://primalcortex.wordpress.com/2017/06/13/building-a-black-magic-debug-probe/) (only stm32f1 and nrf5x supported)**
+
 #### Bluepill upgrade on Windows
 
 * Hook up an UART adapter to Bluepill (A9 - RX pin, A10 - TX pin).
 * Set Bluepill jumpers to the bootloader mode (BOOT0 jumper=1, BOOT1 jumper=0).
 * Plug in UART adapter to the computer. Download and run [STM32 Flash loader demonstrator](https://www.st.com/en/development-tools/flasher-stm32.html).
-* Download to device [blackmagic_dfu.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic_dfu.bin) at offset 0x8000000 with "Global Erase" option.
-* Download to device [blackmagic.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic.bin) at 0x8002000 with "Erase necessary pages" option.
+* Download to device blackmagic_dfu.bin at offset 0x8000000 with "Global Erase" option.
+* Download to device blackmagic.bin at 0x8002000 with "Erase necessary pages" option.
 * Put Bluepill jumpers back to the operational mode (BOOT0 jumper=0, BOOT1 jumper=0).
 * Remove UART adapter, plug in Bluepill to the computer via its own onboard USB.
 * Update USB drivers with libusb-win32 from [Zadig](https://zadig.akeo.ie/) (Options - List All Devices).
@@ -39,8 +46,6 @@ Black Magic Probe (Firmware v1.6.1-267-g302ff20) (Hardware Version 0)
 Copyright (C) 2015  Black Sphere Technologies Ltd.                           
 License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
 ```
-
-**If you build Blackmagic from scratch it needs to be stripped down to 57kb as [here](https://primalcortex.wordpress.com/2017/06/13/building-a-black-magic-debug-probe/) (only stm32f1 and nrf5x supported)**
 
 ##### Possible issues
 
