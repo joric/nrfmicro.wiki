@@ -31,12 +31,12 @@ Bluepill needs a single upgrade to the Blackmagic probe via UART adapter, but do
 
 * Hook up an UART adapter to Bluepill (A9 - RX pin, A10 - TX pin).
 * Set Bluepill jumpers to the bootloader mode (BOOT0 jumper=1, BOOT1 jumper=0).
-* Plug in UART adapter to the computer. Download and run STM32 Flash loader demonstrator.
+* Plug in UART adapter to the computer. Run "STM32 Flash loader demonstrator".
 * Download to device `blackmagic_dfu.bin` at offset `0x8000000` with "Global Erase" option.
 * Download to device `blackmagic.bin` at offset `0x8002000` with "Erase necessary pages" option.
 * Put Bluepill jumpers back to the operational mode (BOOT0 jumper=0, BOOT1 jumper=0).
 * Remove UART adapter, plug in Bluepill to the computer via its own onboard USB.
-* Update USB drivers with libusb-win32 from Zadig (Options - List All Devices).
+* Update USB drivers with libusb-win32 from "Zadig" (Options - List All Devices).
 
 Make sure you got both "Black Magic GDB server" and "Black Magic UART port", you need GDB port (e.g. COM9).
 
