@@ -21,6 +21,8 @@ Bluepill needs a single upgrade to the Blackmagic probe via UART adapter, but do
 
 * https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic_dfu.bin (Blackmagic DFU bootloader)
 * https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic.bin (Blackmagic firmware)
+* https://developer.arm.com/tools-and-software/open-source-software/gnu-toolchain/gnu-rm/downloads (arm-none-eabi-gdb)
+* https://www.st.com/en/development-tools/flasher-stm32.html (STM32 Flash loader demonstrator)
 
 **If you build Blackmagic from scratch it needs to be stripped down to 57kb as [here](https://primalcortex.wordpress.com/2017/06/13/building-a-black-magic-debug-probe/) (only stm32f1 and nrf5x supported)**
 
@@ -28,7 +30,7 @@ Bluepill needs a single upgrade to the Blackmagic probe via UART adapter, but do
 
 * Hook up an UART adapter to Bluepill (A9 - RX pin, A10 - TX pin).
 * Set Bluepill jumpers to the bootloader mode (BOOT0 jumper=1, BOOT1 jumper=0).
-* Plug in UART adapter to the computer. Download and run [STM32 Flash loader demonstrator](https://www.st.com/en/development-tools/flasher-stm32.html).
+* Plug in UART adapter to the computer. Download and run STM32 Flash loader demonstrator.
 * Download to device `blackmagic_dfu.bin` at offset `0x8000000` with "Global Erase" option.
 * Download to device `blackmagic.bin` at offset `0x8002000` with "Erase necessary pages" option.
 * Put Bluepill jumpers back to the operational mode (BOOT0 jumper=0, BOOT1 jumper=0).
