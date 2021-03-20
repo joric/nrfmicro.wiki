@@ -23,6 +23,7 @@ Bluepill needs a single upgrade to the Blackmagic probe via UART adapter, but do
 * https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic.bin (Blackmagic firmware)
 * https://developer.arm.com/tools-and-software/open-source-software/gnu-toolchain/gnu-rm (arm-none-eabi-gdb)
 * https://www.st.com/en/development-tools/flasher-stm32.html (STM32 Flash loader demonstrator)
+* https://zadig.akeo.ie (Zadig)
 
 **If you build Blackmagic from scratch it needs to be stripped down to 57kb as [here](https://primalcortex.wordpress.com/2017/06/13/building-a-black-magic-debug-probe/) (only stm32f1 and nrf5x supported)**
 
@@ -35,7 +36,7 @@ Bluepill needs a single upgrade to the Blackmagic probe via UART adapter, but do
 * Download to device `blackmagic.bin` at offset `0x8002000` with "Erase necessary pages" option.
 * Put Bluepill jumpers back to the operational mode (BOOT0 jumper=0, BOOT1 jumper=0).
 * Remove UART adapter, plug in Bluepill to the computer via its own onboard USB.
-* Update USB drivers with libusb-win32 from [Zadig](https://zadig.akeo.ie/) (Options - List All Devices).
+* Update USB drivers with libusb-win32 from Zadig (Options - List All Devices).
 
 Make sure you got both "Black Magic GDB server" and "Black Magic UART port", you need GDB port (e.g. COM9).
 
