@@ -31,6 +31,15 @@ Bluepill needs a single upgrade to the Blackmagic probe via UART adapter, but do
 
 ![devices](https://i.imgur.com/2Rrbobu.png)
 
+Now, if you run this, you should get blackmagic version from the command line:
+
+```sh
+arm-none-eabi-gdb --batch -ex "target extended-remote \\.\COM9" -ex "monitor"
+Black Magic Probe (Firmware v1.6.1-267-g302ff20) (Hardware Version 0)        
+Copyright (C) 2015  Black Sphere Technologies Ltd.                           
+License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
+```
+
 ##### Possible issues
 
 * https://github.com/joric/bluetosis/issues/13 (Bluepill is not accesible via UART, revision/resistor issue)
