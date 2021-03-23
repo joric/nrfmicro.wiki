@@ -5,7 +5,7 @@ Welcome to the nRFMicro wiki!
 
 ![](https://i.imgur.com/3ejd8QC.jpg)
 
-Also check out [Jorne keyboard wiki](https://github.com/joric/jorne/wiki) about the keyboard I use to test this controller.
+Also check out [Jorne keyboard wiki](https://github.com/joric/jorne/wiki) about the keyboard I made to test this controller.
 
 ## Disclaimer
 
