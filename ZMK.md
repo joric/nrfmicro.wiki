@@ -83,7 +83,7 @@ Also see https://zmkfirmware.dev/docs/development/setup for how to set up Zephyr
 
 ### Trackpoint
 
-There seems to be 2 problems - 1) nobody tried trackpoint at 3.3v and 2) there's no ps/2 support in ZMK.
+There are currently 2 problems - 1) nobody tried trackpoint at 3.3v and 2) there's no ps/2 support in ZMK.
 
 * https://github.com/joric/jorne/wiki/Trackpoint (wired version)
 * https://docs.zephyrproject.org/latest/reference/peripherals/ps2.html (Zephyr ps/2 driver)
