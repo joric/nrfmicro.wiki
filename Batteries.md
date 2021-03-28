@@ -9,9 +9,9 @@
   * [Measuring battery capacity](#measuring-battery-capacity)
     - [Voltage divider](#voltage-divider)
     - [Fuel gauge](#fuel-gauge)
+    - [Discharge rates](#discharge-rates)
   * [Disabling the charger](#disabling-the-charger)
   * [Other chargers](#other-chargers)
-  * [Discharge rates](#discharge-rates)
   * [LDO leak issue](#ldo-leak-issue)
 - [Battery Life](#battery-life)
   * [QMK](#qmk)
@@ -118,6 +118,12 @@ You can also try using a pfet controlled by a mcu pin with a capacitor in series
 
 ![](https://devzone.nordicsemi.com/cfs-file/__key/communityserver-discussions-components-files/4/e3e3e3e3.png)
 
+#### Discharge rates
+
+More realistic charge for RC batteries (from http://learningrc.com/lipo-battery):
+
+![](https://i.imgur.com/Qd6xtjB.png)
+
 * There are also other dedicated ICs, like [MAX17055](https://datasheets.maximintegrated.com/en/ds/MAX17055.pdf) (The MAX17055 is a low 7μA operating current fuel gauge which implements Maxim ModelGauge™ m5 EZ algorithm. The MAX17055 provides precision measurements of current, voltage, and temperature). It costs $2 on lcsc.
 
 * There is also [LC709203](https://www.onsemi.com/pub/Collateral/LC709203F-D.PDF) used in [[BluePhage|ALternatives]], this is the only one supported by Circuitpyhon, so recommended. Example wiring (note those fuel gauges do NOT include battery charging ICs):
@@ -177,12 +183,6 @@ Sadly MCP73811 are kind of rare and expensive, the cheapest I could find cost $0
 * There's a whole bunch of SOT-23-5 chargers it seems ([TP4054, TP4055, TP4065](https://www.aliexpress.com/item/4001017358928.html)), all SOT-23-5 all MCP73831 clones. Using MCP73831 at the time probably was a bad decision, it's just that Adafruit feather uses it. It's worth to go with TP4054 next time. The cheapest substitute with the english datasheet is LN2054Y42AMR.
 
 * You could try to get rid of the battery measuring voltage divider altogether (minus 2 resistors) and use internal input [VDDHDIV5](https://devzone.nordicsemi.com/f/nordic-q-a/46513/how-to-measure-battery-voltage-4-2v-3-0v-without-external-resistors-on-nrf52840) of SAADC (still needs 10 uH inductor for the high voltage mode). Sadly, without the divider you can't measure the battery when the USB is on because power selector switches to USB.
-
-### Discharge rates
-
-More realistic charge for RC batteries (from http://learningrc.com/lipo-battery):
-
-![](https://i.imgur.com/Qd6xtjB.png)
 
 ### LDO leak issue
 
