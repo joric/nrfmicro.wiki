@@ -54,14 +54,14 @@ A few patches are merged into my base repository, some are merged to upstream (f
 
 ### Build
 
+Set up Zephyr environment first, see https://zmkfirmware.dev/docs/development/setup
+
 ```bash
 git clone https://github.com/joric/zmk
 cd zmk && git checkout jorne
 west build -p -b nrfmicro_13 -- -DSHIELD=jorne_left
 west build -p -b nrfmicro_13 -- -DSHIELD=jorne_right
 ```
-
-Also see https://zmkfirmware.dev/docs/development/setup for how to set up Zephyr.
 
 ### Video
 
