@@ -54,7 +54,7 @@ A few patches are merged into my base repository, some are merged to upstream (f
 
 ### Build
 
-Set up Zephyr environment first, see https://zmkfirmware.dev/docs/development/setup
+(After git clone set up Zephyr environment, as here https://zmkfirmware.dev/docs/development/setup)
 
 ```bash
 git clone https://github.com/joric/zmk
