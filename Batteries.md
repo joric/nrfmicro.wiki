@@ -6,7 +6,7 @@
   * [Charging](#charging)
 - [Non-chargeable batteries](#non-chargeable-batteries)
 - [Misc](#misc)
-  * [Measuring battery voltage](#measuring-battery-voltage)
+  * [Measuring battery voltage](#measuring-battery-capacity)
     - [Voltage divider](#voltage-divider)
     - [Fuel gauge](#fuel-gauge)
   * [Disabling the charger](#disabling-the-charger)
@@ -69,7 +69,7 @@ Also see [[QMK]] article about charger configuration.
 
 ## Misc
 
-### Measuring battery voltage
+### Measuring battery capacity
 
 You can measure either battery voltage with voltage divider or both battery current and voltage (also temperature) and with fuel gauges.
 
