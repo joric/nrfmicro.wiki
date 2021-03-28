@@ -118,12 +118,6 @@ You can also try using a pfet controlled by a mcu pin with a capacitor in series
 
 ![](https://devzone.nordicsemi.com/cfs-file/__key/communityserver-discussions-components-files/4/e3e3e3e3.png)
 
-#### Discharge rates
-
-More realistic charge for RC batteries (from http://learningrc.com/lipo-battery):
-
-![](https://i.imgur.com/Qd6xtjB.png)
-
 * There are also other dedicated ICs, like [MAX17055](https://datasheets.maximintegrated.com/en/ds/MAX17055.pdf) (The MAX17055 is a low 7μA operating current fuel gauge which implements Maxim ModelGauge™ m5 EZ algorithm. The MAX17055 provides precision measurements of current, voltage, and temperature). It costs $2 on lcsc.
 
 * There is also [LC709203](https://www.onsemi.com/pub/Collateral/LC709203F-D.PDF) used in [[BluePhage|ALternatives]], this is the only one supported by Circuitpyhon, so recommended. Example wiring (note those fuel gauges do NOT include battery charging ICs):
@@ -133,6 +127,13 @@ More realistic charge for RC batteries (from http://learningrc.com/lipo-battery)
 Note that the nRF52 chips have a temperature sensor embedded. We don't call it in our keyboard software but it would be relatively easy to add. Perhaps a bit more difficult than just adding a library for the DHT temp sensor:
 
 * https://infocenter.nordicsemi.com/index.jsp?topic=%2Fcom.nordic.infocenter.nrf52832.ps.v1.1%2Ftemp.html
+
+#### Discharge rates
+
+More realistic charge for RC batteries (from http://learningrc.com/lipo-battery):
+
+![](https://i.imgur.com/Qd6xtjB.png)
+
 
 ### Disabling the charger
 
