@@ -52,9 +52,7 @@ A few patches are merged into my base repository, some are merged to upstream (f
 * https://github.com/zmkfirmware/zmk/pull/516 ties RGB Underglow into sleep statuses
 * https://github.com/zmkfirmware/zmk/pull/669 sets RGB min, max and start brightness
 
-
-
-Build as so:
+### Build
 
 ```bash
 git clone https://github.com/joric/zmk
