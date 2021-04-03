@@ -58,10 +58,12 @@ License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
 
 ### ST-Link
 
-I haven't tested this personally but you can use a simple USB tool to flash ST-Link/V2 into a Blackmagic probe:
+I haven't tested this personally but people say you can use this USB tool to flash ST-Link/V2 into a Blackmagic probe:
 
-* https://github.com/UweBonnes/stlink-tool/tree/stlinkv21 (tool)
+* https://github.com/UweBonnes/stlink-tool/tree/stlinkv21 (USB tool, no UART needed)
 * https://github.com/blacksphere/blackmagic/tree/master/src/platforms/stlink (firmware)
+
+![](https://electroskateboards.ru/428-tm_thickbox_default/programmator-st-link-v2.jpg)
 
 ## Unlocking nRF52 and flashing bootloader
 
