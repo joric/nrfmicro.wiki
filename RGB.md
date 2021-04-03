@@ -30,7 +30,7 @@ You could try disabling external VCC bus with a P-MOSFET. The 2M pull-down resis
 
 You can keep LEDs turned off indefinitely and the keyboard matrix still works (it's connected to its own bus through the MCU). The GPIO state is [retained in deep sleep mode](https://devzone.nordicsemi.com/f/nordic-q-a/19942/gpio-state-during-deepest-sleep-mode) so it's possible to keep the High state on the power pin even during a deep sleep, preserving the battery.
 
-This switch works in reverse, high level on the POWER_PIN sets low level on EXT_VCC.
+TL;DR: this switch works in reverse, high level on the POWER_PIN sets low level on EXT_VCC.
 
 ![](https://i.imgur.com/x4iiw9G.jpg)
 
