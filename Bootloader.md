@@ -6,7 +6,7 @@ If you flash this bootloader you could upload .uf2 firmware by pressing reset tw
 
 ## SWD Programmers
 
-To flash the bootloader you need either J-Link or ST-LINK/V2 or the Bluepill board. Original J-Link is pretty expensive, generic ST-LINK/V2 needs [CMSIS-DAP](https://stackoverflow.com/a/52723152/1191438) patch so the only cheap option left is Bluepill (with the Blackmagic probe firmware).
+To flash the bootloader you need either J-Link or ST-LINK/V2 or the Bluepill board. Original J-Link is pretty expensive. Generic ST-LINK/V2 needs [CMSIS-DAP](https://stackoverflow.com/a/52723152/1191438) patch or a new firmware. The cheapest option is Bluepill (with the Blackmagic probe firmware).
 
 ### Bluepill
 
@@ -55,6 +55,13 @@ License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
 
 * https://github.com/joric/bluetosis/issues/13 (Bluepill is not accesible via UART, revision/resistor issue)
 * https://github.com/joric/bluetosis/wiki/Uploading (MacOS/Linux setup and other SWD programmers)
+
+### ST-Link
+
+I haven't tested this personally but you can use a simple USB tool to flash ST-Link/V2 into a Blackmagic probe:
+
+* https://github.com/UweBonnes/stlink-tool/tree/stlinkv21 (tool)
+* https://github.com/blacksphere/blackmagic/tree/master/src/platforms/stlink (firmware)
 
 ## Unlocking nRF52 and flashing bootloader
 
