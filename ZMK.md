@@ -83,8 +83,8 @@ There are currently 2 problems - 1) nobody tried trackpoint at 3.3v and 2) there
 * https://github.com/joric/jorne/wiki/Trackpoint (wired version)
 * https://docs.zephyrproject.org/latest/reference/peripherals/ps2.html (Zephyr ps/2 driver)
 
-### ZMK design guide
+### ZMK hardware design guide
 
-Super cool ZMK hardware design guide by @ebastier (features overdischarge protection for 18650s)
+Super cool guide by @ebastier (features Holyiot 18010 and overdischarge protection for 18650s)
 
 * https://github.com/ebastler/zmk-designguide
