@@ -58,14 +58,14 @@ License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
 
 ### ST-Link
 
-I haven't tested this personally but people say you can use this USB tool to flash chinese ST-LINK/V2 into a Blackmagic probe:
+I haven't tested this personally but people say you can use this USB tool to flash chinese ST-LINK/V2 into a Blackmagic probe.
+
+You can buy ST-Link/V2 for about $1.39 on Aliexpress: https://www.aliexpress.com/wholesale?SearchText=st-link
 
 * https://github.com/UweBonnes/stlink-tool/tree/stlinkv21 (USB tool, no UART needed)
 * https://github.com/blacksphere/blackmagic/tree/master/src/platforms/stlink (firmware)
 
 ![](https://camo.githubusercontent.com/c898cc9f2ec98b52deac0f10eb663612fd6f7afa1a65ff51607471e8e5f37f0d/68747470733a2f2f692e696d6775722e636f6d2f5755434b6261532e706e67)
-
-* You can buy ST-Link/V2 for about $1.39: https://www.aliexpress.com/item/2022854051.html
 
 ## Unlocking nRF52 and flashing bootloader
 
