@@ -52,4 +52,6 @@ PCB below is 0.8 mm (needs [0.8 mm USB-C connector](https://www.aliexpress.com/i
 
 ![](https://i.imgur.com/Aq4ipJs.jpg)
 
+## References
 
+* https://likipiki.gitlab.io/posts/nrfbuild/ Гайд по сборке NRFMicro 1.4 (russian)
