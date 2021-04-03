@@ -6,7 +6,7 @@ If you flash this bootloader you could upload .uf2 firmware by pressing reset tw
 
 ## SWD Programmers
 
-To flash the bootloader you need either J-Link or ST-Link or the Bluepill board. Original J-Link is pretty expensive. Generic ST-Link needs [CMSIS-DAP](https://stackoverflow.com/a/52723152/1191438) patch or a new firmware. The cheapest option is Bluepill (usually sells as "STM32F030C8T6 ARM STM32 Minimum System Development Board") flashed into a Blackmagic probe.
+To flash the bootloader you need either J-Link or ST-Link or the Bluepill board. Original J-Link is pretty expensive. Generic ST-Link needs [CMSIS-DAP](https://stackoverflow.com/a/52723152/1191438) patch or a new firmware. The cheapest option is Bluepill (sells as "STM32F030C8T6 ARM STM32 Minimum System Development Board") flashed into a Blackmagic probe.
 
 ### Bluepill
 
