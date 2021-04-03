@@ -58,7 +58,7 @@ License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
 
 ### ST-Link
 
-I haven't tested this personally but people say you can use this USB tool to flash chinese ST-LINK/V2 into a Blackmagic probe.
+I haven't tested this personally but people managed to use this USB tool to flash chinese ST-LINK/V2 into a Blackmagic probe.
 
 You can buy ST-Link/V2 for about $1.39 on Aliexpress: https://www.aliexpress.com/wholesale?SearchText=st-link
 
