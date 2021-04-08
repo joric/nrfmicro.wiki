@@ -8,13 +8,6 @@ Download nRFMicro binary here (I [forked](https://github.com/joric/circuitpython
 
 * [adafruit-circuitpython-nrfmicro-en_US-6.0.0-beta.2.uf2](https://github.com/joric/circuitpython/releases/download/nrfmicro/adafruit-circuitpython-nrfmicro-en_US-6.0.0-beta.2.uf2) (includes precompiled BLE/HID/OLED/Neopixel modules)
 
-## TL;DR
-
-A minimal code that runs OLED, RGB, BLE, USB and key matrix and doesn't weight a ton (copy to the Python USB drive):
-
-* https://gist.github.com/joric/327fafcf40a8a8ccb93c9b7eb631100b (/code.py)
-* https://github.com/adafruit/Adafruit_CircuitPython_framebuf/raw/master/examples/font5x8.bin (/font5x8.bin)
-
 ## Examples
 
 You will need the [font5x8.bin](https://github.com/adafruit/Adafruit_CircuitPython_framebuf/raw/master/examples/font5x8.bin) font file for OLED (put it into the root directory after the firmware update).
@@ -177,6 +170,13 @@ To debug you just connect to virtual COM port at 115200, and use Ctrl+C to break
 
 
 ## Keyboard firmware
+
+### TL;DR
+
+A minimal code that runs OLED, RGB, BLE, USB and key matrix and doesn't weight a ton (copy to the Python USB drive):
+
+* https://gist.github.com/joric/327fafcf40a8a8ccb93c9b7eb631100b (/code.py)
+* https://github.com/adafruit/Adafruit_CircuitPython_framebuf/raw/master/examples/font5x8.bin (/font5x8.bin)
 
 ### python-keyboard firmware
 
