@@ -15,6 +15,58 @@ A minimal code that runs OLED, RGB, BLE, USB and key matrix and doesn't weight a
 * https://gist.github.com/joric/327fafcf40a8a8ccb93c9b7eb631100b (/code.py)
 * https://github.com/adafruit/Adafruit_CircuitPython_framebuf/raw/master/examples/font5x8.bin (/font5x8.bin)
 
+## Examples
+
+You will need the [font5x8.bin](https://github.com/adafruit/Adafruit_CircuitPython_framebuf/raw/master/examples/font5x8.bin) font file for OLED (put it into the root directory after the firmware update).
+
+### Blink
+```python
+import time
+import board
+from digitalio import DigitalInOut, Direction, Pull
+
+led = DigitalInOut(board.P1_10) # blue led
+led.direction = Direction.OUTPUT
+
+while True:
+    led.value = True
+    time.sleep(0.5)
+    led.value = False
+    time.sleep(0.5)
+```
+
+### OLED
+
+```python
+import adafruit_ssd1306
+import board
+import busio
+
+i2c = busio.I2C(board.SCL, board.SDA)
+oled = adafruit_ssd1306.SSD1306_I2C(128, 32, i2c)
+
+oled.fill(0)
+oled.text("hello world", 0, 0, 1)
+oled.show()
+```
+
+### RGB
+```python
+import neopixel
+import time
+
+leds = 6
+pixels = neopixel.NeoPixel(board.P0_06, leds, auto_write=False)
+for i in range(leds):
+    pixels[i] = (0, 0, 32)
+    time.sleep(0.1)
+    pixels.show()
+for i in range(leds):
+    pixels[i] = (0, 0, 0)
+    time.sleep(0.1)
+    pixels.show()
+```
+
 ## Building
 
 ### nRFMicro
@@ -123,57 +175,6 @@ To debug you just connect to virtual COM port at 115200, and use Ctrl+C to break
 
 ![debugging](https://i.imgur.com/dR5yw2C.png)
 
-## Examples
-
-You will need the [font5x8.bin](https://github.com/adafruit/Adafruit_CircuitPython_framebuf/raw/master/examples/font5x8.bin) font file for OLED (put it into the root directory after the firmware update).
-
-### Blink
-```python
-import time
-import board
-from digitalio import DigitalInOut, Direction, Pull
-
-led = DigitalInOut(board.P1_10) # blue led
-led.direction = Direction.OUTPUT
-
-while True:
-    led.value = True
-    time.sleep(0.5)
-    led.value = False
-    time.sleep(0.5)
-```
-
-### OLED
-
-```python
-import adafruit_ssd1306
-import board
-import busio
-
-i2c = busio.I2C(board.SCL, board.SDA)
-oled = adafruit_ssd1306.SSD1306_I2C(128, 32, i2c)
-
-oled.fill(0)
-oled.text("hello world", 0, 0, 1)
-oled.show()
-```
-
-### RGB
-```python
-import neopixel
-import time
-
-leds = 6
-pixels = neopixel.NeoPixel(board.P0_06, leds, auto_write=False)
-for i in range(leds):
-    pixels[i] = (0, 0, 32)
-    time.sleep(0.1)
-    pixels.show()
-for i in range(leds):
-    pixels[i] = (0, 0, 0)
-    time.sleep(0.1)
-    pixels.show()
-```
 
 ## Keyboard firmware
 
