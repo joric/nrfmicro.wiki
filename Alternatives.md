@@ -173,6 +173,8 @@ NOT Pro-Micro compatible. Uses [MDBT50Q module](https://github.com/joric/nrfmicr
 * https://github.com/adafruit/Adafruit-nRF52-Bluefruit-Feather-PCB
 * [Adafruit Feather nRF52840 Express Downloads](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/downloads)
 * [Adafruit Feather nRF52840 Express Schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png)
+* [Adafruit Feather nRF52840 Express pinout (read carefully)](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/pinouts)
+
 
 ![](https://cdn-learn.adafruit.com/guides/cropped_images/000/002/343/medium640/thumb.jpg?1546469094)
 
