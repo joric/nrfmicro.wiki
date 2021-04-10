@@ -94,4 +94,3 @@ nice!nano | 18x33x3.20 | limited by midmount USB-C for 1.6 mm PCBs
 ## References
 * https://imgur.com/a/zUSlpPi (my album of nRFMicro pictures)
 * [Adafruit Feather nRF52840 Express module reference hardware and schematics](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/downloads)
-* [Adafruit Feather nRF52840 Express pinout (read carefully)](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/pinouts)
