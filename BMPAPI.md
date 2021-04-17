@@ -373,6 +373,3 @@ Clean and build the project again to use the updated linker script, open the .ma
 All that could be much easier if instead of trying to be an OS, QMK could be a standalone library that reads layouts, parses keyboard matrix and outputs keycodes. There's a setup that tries to use QMK as a library (QMK hardware platform is still the same), but I don't really know its current state, from the look of it it's kind of stalled and wasn't updated for 2 years.
 
 * https://github.com/jackhumbert/qmk_firmware_embeded
-
-## References
-* https://github.com/joric/nrfmicro/wiki/Software (nRFMicro software documentation)
