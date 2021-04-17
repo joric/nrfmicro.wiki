@@ -70,7 +70,7 @@ Considering sticking to the 2-layer board, minimum specifications are 0.127mm tr
 
 ![screenshot](https://i.imgur.com/DqF7uJ4.jpg)
 
-* 17 Apr. 2021: they got USB-C midmount connectors (TYPE-C-31-M-27): https://jlcpcb.com/parts/componentSearch?isSearch=true&searchTxt=TYPE-C-31-M-27
+* 17 Apr. 2021: they got USB-C midmount connectors (TYPE-C-31-M-27): https://jlcpcb.com/parts/componentSearch?isSearch=true&searchTxt=TYPE-C-31-M-27 But they are 24-pin, not 12 so much harder to route on a small board.
 
 ![](https://i.imgur.com/42KESxa.png)
 
