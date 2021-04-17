@@ -72,7 +72,7 @@ Considering sticking to the 2-layer board, minimum specifications are 0.127mm tr
 
 * 17 Apr. 2021: they got USB-C midmount connectors (TYPE-C-31-M-27): https://jlcpcb.com/parts/componentSearch?isSearch=true&searchTxt=TYPE-C-31-M-27 But they are 24-pin, not 12 so much harder to route on a small board.
 
-![](https://i.imgur.com/42KESxa.png)
+![](https://i.imgur.com/9bk9SpL.png)
 
 
 Note nRF52840 doesn't need in-pad-vias, just can short a few pads to route out reset, etc. (see [nRF52840 dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle)). I've managed to do that with 0.15 tracks, 0.15 spacing, 0.6 vias and 0.3 via drills.
