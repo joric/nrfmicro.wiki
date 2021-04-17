@@ -63,7 +63,7 @@ I haven't tested this personally but people managed to use this USB tool to flas
 * https://github.com/UweBonnes/stlink-tool/tree/stlinkv21 (USB tool, no UART needed)
 * https://github.com/blacksphere/blackmagic/tree/master/src/platforms/stlink (firmware)
 
-Then it works as a Blackmagic programmer (via arm-none-eabi), so you won't even need OpenOCD.
+It works as Blackmagic programmer, so you don't need OpenOCD.
 With [sakana280's fork](https://github.com/sakana280/stlink-tool) you can use it under Windows:
 
 * https://github.com/sakana280/stlink-tool/releases/download/1.0-Win64/stlink-tool.exe
