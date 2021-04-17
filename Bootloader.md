@@ -4,6 +4,11 @@ New E73 come without bootloader and also write-protection locked so you have to 
 
 If you flash this bootloader you could upload .uf2 firmware by pressing reset twice and dropping the file to the USB drive.
 
+There's also experimental bootloader that enables LED on 1.10 and DFU button on 1.02 (for OTA mode):
+
+* https://github.com/joric/nrfmicro/releases/download/1.4/pca10056_bootloader-0.5.0-dirty_s140_6.1.1.hex
+* https://github.com/krikun98/Adafruit_nRF52_Bootloader/tree/10056_nrfmicro_patch
+
 ## SWD Programmers
 
 To flash the bootloader you need either J-Link or ST-Link or the Bluepill board. Original J-Link is pretty expensive. Generic ST-Link needs [CMSIS-DAP](https://stackoverflow.com/a/52723152/1191438) patch or a new firmware. The cheapest option is a Bluepill board, flashed into a Blackmagic probe.
