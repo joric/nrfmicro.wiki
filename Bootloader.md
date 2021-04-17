@@ -1,8 +1,8 @@
-New E73 come without bootloader and also write-protection locked so you have to remove protection and write bootloader. I'm using standard pca10056 bootloader from the [Adafruit nRF52 Bootloader releases section](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases). You don't need to flash Nordic Bluetooth softdevice separately, it's already merged into the .hex file. If you flash this bootloader you could upload .uf2 firmware by pressing reset twice and dropping the file to the USB drive.
+New E73 come without bootloader and also write-protection locked so you have to remove protection and write bootloader. I'm using standard pca10056 bootloader from the [Adafruit nRF52 Bootloader releases section](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases). You don't need to flash Nordic Bluetooth softdevice separately, it's already merged into the .hex file. If you flash this bootloader you could upload .uf2 firmware by pressing reset twice and dropping the file to the USB drive:
 
 * [pca10056_bootloader-0.2.10_s140_6.1.1.hex](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.2.11/pca10056_bootloader-0.2.11_s140_6.1.1.hex) for nRFMicro 0.01+ (all nRF52840-based boards)
 
-There's also a custom experimental bootloader that enables LED on 1.10 and DFU button on 1.02 (for OTA mode):
+There's also a custom experimental bootloader that uses LED on 1.10 and DFU button on 1.02 (for OTA mode):
 
 * [pca10056_bootloader-0.5.0-dirty_s140_6.1.1.hex](https://github.com/joric/nrfmicro/releases/download/1.4/pca10056_bootloader-0.5.0-dirty_s140_6.1.1.hex) (see [nrfmicro_bootloader.patch](https://gist.github.com/joric/7226eda8d5fdba44bc64d4520825a11d))
 
