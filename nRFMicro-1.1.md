@@ -1,6 +1,6 @@
 Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/releases) section. 
 
-This is first release version featuring reversability, onboard On/Off switch and a voltage divider for measuring battery voltage. There are almost no issues except battery gauge is kind of leaky (10K/13K divider leaks about 4.2V / 23K = 0.18 mA) but the 13K is the internal pull-down pin so you can turn it off in software by setting it to float (input with no-pull).
+This is first release version featuring reversability, onboard On/Off switch and a voltage divider for measuring battery capacity. There are almost no issues except battery gauge is kind of leaky (10K/13K divider leaks about 4.2V / 23K = 0.18 mA) but the 13K is the internal pull-down pin so you can turn it off in software by setting it to float (input with no-pull).
 
 ### PCBs
 
