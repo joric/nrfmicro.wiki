@@ -62,4 +62,3 @@ A few ideas (in no particular order, no ETA):
 
 * http://www.smdmark.com (probably the best SMD codes lookup site, in Chinese, understands ABx notation)
 * http://caxapa.ru/codebook another SMD codes search
-* https://lighthouseleds.com/blog/polarity-guide-of-0402-0603-0805-1206-and-most-all-smd-leds.html
