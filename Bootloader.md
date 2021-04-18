@@ -132,7 +132,7 @@ This was never tested. The bootloader apparently can be used for OTA (Over The A
 
 * `DFU = LOW and FRST = LOW`: Enter bootloader with OTA, to upgrade with a mobile application such as Nordic nrfConnect/Toolbox
 
-You'd need to short two pins to ground, 0.12 is FRST and 0.11 is DFU in pca10056. Mind that 0.11 does not exist on E73 module so it would need fixing and recompiling the bootloader (edit BUTTON_1 in pca10056/board.h).
+You'd need to short two pins to ground, 0.12 is FRST and 0.11 is DFU in pca10056. Mind that 0.11 does not exist on E73 module so it would need fixing and recompiling the bootloader (e.g. put BUTTON_1 to pin 1.02 in pca10056/board.h).
 
 That still needs a specialized software such as nRFGo Studio so it's not very convenient. Read this article for details: 
 
