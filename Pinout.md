@@ -40,7 +40,7 @@ These pins are available on the back side via through hole pads:
 * P0.26 (free since 1.2)
 * P0.07 (free since 1.3)
 
-These pins are on the top side of the module:
+These pins are free on the top side of the module:
 
 * P0.00 (XL1)
 * P0.01 (XL2)
