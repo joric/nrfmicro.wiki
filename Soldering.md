@@ -6,7 +6,7 @@ USB connector solders just fine with a drag-soldering technique. Spread a small 
 
 ## Bluetooth module
 
-You might need to file module sides a little bit before soldering (see https://github.com/joric/nrfmicro/wiki/nRFMicro-1.2#reversibility-issues).
+You might need to file module sides a little bit before soldering (see [reversibility issues](https://github.com/joric/nrfmicro/wiki/nRFMicro-1.2#reversibility-issues)).
 
 Inner pads were made through-hole for hand-soldering. Pre-tin and flux all the pads both on the module and the PCB. Use solder wick to remove excess solder and level the module. After soldering the outer pads, add solder to the inner pads from the other side. If there's no connection, reach the pad with a fine soldering tip (e.g. T12-ILS) through the hole and add more solder and flux if needed (you can also use a thin wire, e.g. diode leg to scrape the pad surface via the hole, it usually helps).
 
