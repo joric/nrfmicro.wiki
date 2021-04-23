@@ -45,7 +45,7 @@ See [[Alternatives]] article about alternative boards.
 * **Is there a lag while typing?**
 * BLE devices can reach a latency of 1.3 ms, so no, there's virtually no lag.
 * **Can it switch between bluetooth devices?**
-* QMK firmware supports ADV_ID0 ... ADV_ID4 keycodes to switch between 5 host devices.
+* Both QMK and ZMK support up to 5 bluetooth profiles, see ADV_IDx in QMK, BT_SEL in ZMK.
 
 ## Advanced FAQ
 
