@@ -2,6 +2,11 @@ Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/re
 
 1.4 is a very new board, made in collaboration with [Ariamelon](https://github.com/Ariamelon). It is compatible with 1.3 firmware, but also has [[Crystal]], full USB/SWD pinout and other improvements: charger and power pins pulled down to avoid floating, added charging LED and removed software charger control as in 1.3, so less code needed. You may also try [[nRFMicro 1.3]], it's still decent and well tested.
 
+There are also experimental branches that weren't yet tested:
+
+* https://github.com/joric/nrfmicro/tree/devel-1.4-pcb-connector (with the PCB edge connector)
+* https://github.com/joric/nrfmicro/tree/devel-1.4-switch (PCB edge connector and On/Off switch)
+
 ## PCBs
 
 * https://jlcpcb.com (30 boards will cost you about $5 + $7 for shipping). Gerbers: [nrfmicro-1.4-gerbers.zip](https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro-1.4-gerbers.zip).
