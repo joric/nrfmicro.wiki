@@ -7,6 +7,8 @@
   * [Other methods](#other-methods)
 - [Diode overheating issue](#diode-overheating-issue)
 
+This is about addressable RGB LEDs used in DIY keyboards (usually no decoupling capacitors, because of 2d power grid).
+
 ## RGB leak issue
 
 **nRFMicro doesn't have the RGB leak issue anymore (software controlled EXT_GND since 1.0, EXT_VCC since 1.2).**
