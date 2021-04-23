@@ -45,7 +45,7 @@ See [[Alternatives]] article about alternative boards.
 * **Is there a lag while typing?**
 * BLE devices can reach a latency of 1.3 ms, so no, there's virtually no lag.
 * **Can it switch between bluetooth devices?**
-* Both QMK and ZMK support up to 5 bluetooth profiles.
+* Both QMK and ZMK support at least up to 5 bluetooth profiles.
 
 ## Advanced FAQ
 
