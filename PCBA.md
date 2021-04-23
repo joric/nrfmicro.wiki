@@ -74,6 +74,10 @@ Considering sticking to the 2-layer board, minimum specifications are 0.127mm tr
 
 ![](https://i.imgur.com/9bk9SpL.png)
 
+* 24 Apr. 2021, naked [nRF52840](https://jlcpcb.com/parts/componentSearch?searchTxt=nrf52840) started to cost crazy expensive due to shortage, $7+ for small batches.
+
+![](https://i.imgur.com/TXofTEx.png)
+
 
 Note nRF52840 doesn't need in-pad-vias, just can short a few pads to route out reset, etc. (see [nRF52840 dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle)). I've managed to do that with 0.15 tracks, 0.15 spacing, 0.6 vias and 0.3 via drills.
 
