@@ -1,6 +1,6 @@
 New E73 come without bootloader and also write-protection locked so you have to remove protection and write bootloader. I'm using standard pca10056 bootloader from the [Adafruit nRF52 Bootloader releases section](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases). If you flash this bootloader you could upload .uf2 firmware by pressing reset twice and dropping the file to the USB drive. You don't need to flash Nordic Bluetooth softdevice separately, it's already merged into the .hex file:
 
-* [pca10056_bootloader-0.2.10_s140_6.1.1.hex](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.2.11/pca10056_bootloader-0.2.11_s140_6.1.1.hex) stock Adafruit bootloader (for nRFMicro 0.01+ and all nRF52840-based boards)
+* [pca10056_bootloader-0.2.10_s140_6.1.1.hex](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.2.11/pca10056_bootloader-0.2.11_s140_6.1.1.hex) for nRFMicro 0.01+ (stock Adafruit bootloader for nRF52840-based boards)
 
 There's also a customized nRFMicro bootloader that blinks on reboot (maps status LED to 1.10 and DFU button to 1.02):
 
