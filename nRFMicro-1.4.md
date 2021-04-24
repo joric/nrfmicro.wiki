@@ -2,6 +2,10 @@ Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/re
 
 1.4 is a very new board, made in collaboration with [Ariamelon](https://github.com/Ariamelon). It is compatible with 1.3 firmware, but also has [[Crystal]], full USB/SWD pinout and other improvements: charger and power pins pulled down to avoid floating, added charging LED and removed software charger control as in 1.3, so less code needed. You may also build [[nRFMicro 1.3]], it works fine.
 
+You may download official gerbers here:
+
+* [nrfmicro-1.4-gerbers.zip](https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro-1.4-gerbers.zip)
+
 There are also experimental branches that weren't yet tested:
 
 * https://github.com/joric/nrfmicro/tree/devel-1.4-pcb-connector (edge USB-C connector, needs 0.8 mm PCB)
@@ -9,7 +13,7 @@ There are also experimental branches that weren't yet tested:
 
 ## PCBs
 
-* https://jlcpcb.com (30 boards will cost you about $5 + $7 for shipping). Gerbers: [nrfmicro-1.4-gerbers.zip](https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro-1.4-gerbers.zip).
+* https://jlcpcb.com (30 boards will cost you about $5 + $7 for shipping).
 * https://oshpark.com/shared_projects/nhKgl5ud ($4.70 for 3 pcs with shipping, they also make 0.8 mm PCBs)
 * https://www.pcbway.com/project/shareproject/nRFMicro_1_4.html ($5 + $9 shipping - $5 new user coupon for 10 pcs)
 * https://pcbs.io/share/zk3qx ($3.77 for 4 pcs including shipping from Miami, pretty slow lately)
