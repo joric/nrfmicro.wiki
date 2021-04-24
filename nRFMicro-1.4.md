@@ -5,7 +5,7 @@ Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/re
 There are also experimental branches that weren't yet tested:
 
 * https://github.com/joric/nrfmicro/tree/devel-1.4-pcb-connector (edge USB-C connector, needs 0.8 mm PCB)
-* https://github.com/joric/nrfmicro/tree/devel-1.4-switch (edge USB-C connector and On/Off switch)
+* https://github.com/joric/nrfmicro/tree/devel-1.4-switch (edge USB-C connector and On/Off switch, needs 0.8 mm PCB)
 
 ## PCBs
 
