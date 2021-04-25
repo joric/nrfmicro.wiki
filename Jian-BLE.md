@@ -1,0 +1,1 @@
+Moved to https://github.com/joric/qmk/wiki/jian_ble
