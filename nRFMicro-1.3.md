@@ -27,6 +27,7 @@ U3   |C51118 |1|SOT-23-5|AP2112K-3.3|VCC Regulator|[$0.81 / 10](https://www.alie
 U4   |C32574 |1|SOT-23-5|TP-4054|Li-Po Charger |[$0.78 / 10](https://www.aliexpress.com/item/32903061307.html)
 
 * 100K in the power selector may be replaced with 820K or 2M, also see [[Components]] article for other substitutes.
+* 10K prog resistor may be replaced to 2K for 500 mA charging current (~67 mA in low current mode).
 
 ### Soldering
 
