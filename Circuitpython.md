@@ -1,12 +1,10 @@
-With Circuitpython it's possible to modify keyboard configuration without recompiling by editing text files on the USB drive.
+With Circuitpython it's possible to modify keyboard configuration without recompiling by editing text files on the USB drive. nRF52840 has 256K RAM and 1M flash so you get about 300K free for your source code, even more with frozen modules.
 
 ## Downloads
 
 Download nRFMicro binary here (I [forked](https://github.com/joric/circuitpython/tree/nrfmicro) the repository but haven't submitted the PR just yet), just drop it to the USB drive:
 
 * [adafruit-circuitpython-nrfmicro-en_US-6.0.0-beta.2.uf2](https://github.com/joric/circuitpython/releases/download/nrfmicro/adafruit-circuitpython-nrfmicro-en_US-6.0.0-beta.2.uf2) (includes precompiled BLE/HID/OLED/Neopixel modules)
-
-nRF52840 has 256K RAM and 1M flash so you get about 300K free for your source code, even more with frozen modules.
 
 ## Examples
 
