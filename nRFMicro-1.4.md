@@ -6,7 +6,7 @@ You may download official gerbers here: [nrfmicro-1.4-gerbers.zip](https://githu
 There are also experimental branches that weren't yet tested:
 
 * https://github.com/joric/nrfmicro/tree/devel-1.4-pcb-connector (edge USB-C connector, needs 0.8 mm PCB)
-* https://github.com/joric/nrfmicro/tree/devel-1.4-switch (edge USB-C connector and On/Off switch, needs 0.8 mm PCB)
+* https://github.com/joric/nrfmicro/tree/devel-1.4-switch (edge USB-C connector and [spdt switch](https://www.aliexpress.com/item//32856542440.html), needs 0.8 mm PCB)
 
 ## PCBs
 
