@@ -60,7 +60,7 @@ License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
 
 ### ST-Link
 
-People use this tool to flash chinese ST-LINK/V2 into a Blackmagic probe via USB (you can revert it back to ST-Link):
+People use this tool to flash chinese ST-LINK/V2 via USB into a Blackmagic probe (you can revert it back to ST-Link):
 
 * https://github.com/UweBonnes/stlink-tool/tree/stlinkv21 (USB tool, no UART needed)
 * https://github.com/blacksphere/blackmagic/tree/master/src/platforms/stlink (firmware)
