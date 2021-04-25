@@ -10,7 +10,7 @@ Download nRFMicro binary here (I [forked](https://github.com/joric/circuitpython
 
 ## Examples
 
-Just copy the code to code.py and upload it to the root of the USB drive.
+(Just copy the code to code.py and upload it to the root of the USB drive.)
 
 ### Blink
 ```python
