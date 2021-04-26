@@ -28,7 +28,7 @@ while True:
 
 ### OLED
 
-You will need the [font5x8.bin](https://github.com/adafruit/Adafruit_CircuitPython_framebuf/raw/master/examples/font5x8.bin) font file for OLED (put it into the root directory of the python USB drive when it opens).
+You will need the [font5x8.bin](https://github.com/adafruit/Adafruit_CircuitPython_framebuf/raw/master/examples/font5x8.bin) font file for OLED (put it to the root directory).
 
 ```python
 import adafruit_ssd1306
