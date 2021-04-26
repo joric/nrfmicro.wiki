@@ -2,7 +2,7 @@ With Circuitpython it's possible to write software without compiling, simply by 
 
 ## Downloads
 
-Download nRFMicro .uf2 binary here (I [forked](https://github.com/joric/circuitpython/tree/nrfmicro) the repository but haven't submitted the PR just yet):
+Download nRFMicro .uf2 firmware here (I [forked](https://github.com/joric/circuitpython/tree/nrfmicro) the repository but haven't submitted the PR just yet):
 
 * [adafruit-circuitpython-nrfmicro-en_US-6.0.0-beta.2.uf2](https://github.com/joric/circuitpython/releases/download/nrfmicro/adafruit-circuitpython-nrfmicro-en_US-6.0.0-beta.2.uf2) (includes precompiled BLE/HID/OLED/Neopixel modules)
 
