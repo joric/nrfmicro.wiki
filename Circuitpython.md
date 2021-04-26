@@ -8,7 +8,7 @@ Download nRFMicro .uf2 binary here (I [forked](https://github.com/joric/circuitp
 
 ## Examples
 
-(Just copy the code to code.py and upload it to the root of the USB drive, it runs automatically.)
+(Just copy the code to code.py and upload it to the USB root, it runs automatically.)
 
 ### Blink
 ```python
