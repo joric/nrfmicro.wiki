@@ -1,4 +1,4 @@
-With Circuitpython it's possible to modify keyboard configuration by editing text files on the USB drive. nRF52840 has 256K RAM and 1M flash so you get about 300K free for your source code, even more with frozen modules.
+With Circuitpython it's possible to write software without compiling, by editing text files on the USB drive. nRF52840 has 256K RAM and 1M flash so you get about 300K free for your source code, even more with frozen modules.
 
 ## Downloads
 
