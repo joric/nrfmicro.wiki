@@ -8,7 +8,7 @@ Download nRFMicro .uf2 firmware here (I [forked](https://github.com/joric/circui
 
 ## Examples
 
-(Just copy the code to code.py and upload it to the USB root, it runs automatically.)
+(Just copy the code to the code.py in the USB root, it runs automatically.)
 
 ### Blink
 ```python
