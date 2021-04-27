@@ -9,7 +9,7 @@ The cheapest factory for now is JLCPCB. Board size is 20x20mm minimum so add too
 
 ### Video
 
-This board was fully assembled by JLCPCB using JLCPCB website (no human interaction at all).
+This board was fully assembled by JLCPCB using JLCPCB automated ordering system (no human interaction at all).
 
 [![](http://img.youtube.com/vi/xmzxtMZCiEU/hqdefault.jpg)](https://youtu.be/xmzxtMZCiEU)
 
