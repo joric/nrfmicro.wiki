@@ -12,6 +12,17 @@ Note that nRFMicro and Jorne are officially supported now. Read official documen
 
 * https://zmkfirmware.dev/docs
 
+### Build
+
+(Before calling west, set up Zephyr environment, as here https://zmkfirmware.dev/docs/development/setup)
+
+```bash
+git clone https://github.com/joric/zmk
+cd zmk && git checkout jorne
+west build -p -b nrfmicro_13 -- -DSHIELD=jorne_left
+west build -p -b nrfmicro_13 -- -DSHIELD=jorne_right
+```
+
 ## Power profiler
 
 See https://github.com/joric/nrfmicro/wiki/Batteries#zmk
@@ -52,16 +63,7 @@ A few patches are merged into my base repository, some are merged to upstream (f
 * https://github.com/zmkfirmware/zmk/pull/516 ties RGB Underglow into sleep statuses
 * https://github.com/zmkfirmware/zmk/pull/669 sets RGB min, max and start brightness
 
-### Build
 
-(Before calling west, set up Zephyr environment, as here https://zmkfirmware.dev/docs/development/setup)
-
-```bash
-git clone https://github.com/joric/zmk
-cd zmk && git checkout jorne
-west build -p -b nrfmicro_13 -- -DSHIELD=jorne_left
-west build -p -b nrfmicro_13 -- -DSHIELD=jorne_right
-```
 
 ### Video
 
