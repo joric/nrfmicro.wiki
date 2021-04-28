@@ -77,6 +77,11 @@ Considering sticking to the 2-layer board, minimum specifications are 0.127mm tr
 
 ![](https://i.imgur.com/9bk9SpL.png)
 
+It looks like this: 
+
+![image](https://user-images.githubusercontent.com/852547/116486520-47a60700-a8a7-11eb-8fb5-ecb240531ad4.png)
+
+
 * 24 Apr. 2021, naked [nRF52840](https://jlcpcb.com/parts/componentSearch?searchTxt=nrf52840) started to cost crazy expensive due to shortage, $7+ for small batches.
 
 ![](https://i.imgur.com/TXofTEx.png)
