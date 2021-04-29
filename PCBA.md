@@ -77,7 +77,7 @@ Considering sticking to the 2-layer board, minimum specifications are 0.127mm tr
 
 ![](https://i.imgur.com/9bk9SpL.png)
 
-It looks like this, not quite the 12-pin type I use at all: 
+It needs 1.6 mm PCB and it looks like this, it's not quite the 12-pin type I use, at all:
 
 ![image](https://user-images.githubusercontent.com/852547/116486520-47a60700-a8a7-11eb-8fb5-ecb240531ad4.png)
 
