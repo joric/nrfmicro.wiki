@@ -7,8 +7,8 @@ Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/re
 There are also experimental branches that weren't yet tested:
 
 * https://github.com/joric/nrfmicro/tree/devel-1.4p (edge USB-C connector, needs 0.8 mm PCB)
-* https://github.com/joric/nrfmicro/tree/devel-1.4s (edge USB-C connector and [12C02 switch](https://www.aliexpress.com/wholesale?SearchText=MSK-12C02), needs 0.8 mm PCB)
-* https://github.com/joric/nrfmicro/tree/devel-1.4m (edge USB-C connector and [12C02 switch](https://www.aliexpress.com/wholesale?SearchText=MSK-12C02), needs 0.8 mm PCB)
+* https://github.com/joric/nrfmicro/tree/devel-1.4s (edge USB-C connector and [12C02 switch](https://www.aliexpress.com/wholesale?SearchText=MSK-12C02) at the bottom, needs 0.8 mm PCB)
+* https://github.com/joric/nrfmicro/tree/devel-1.4m (edge USB-C connector and [12C02 switch](https://www.aliexpress.com/wholesale?SearchText=MSK-12C02) in the middle, needs 0.8 mm PCB)
 * https://github.com/joric/nrfmicro/tree/devel-1.4t ([topmount USB-C](https://www.aliexpress.com/item/32840308311.html) and a switch on top, thick board)
 
 ## PCBs
