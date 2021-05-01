@@ -4,12 +4,12 @@ Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/re
 
 * Official 1.4 gerbers are here: [nrfmicro-1.4-gerbers.zip](https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro-1.4-gerbers.zip)
 
-There are also experimental branches that weren't yet tested:
+There are also experimental branches that weren't yet tested (the switch is [12C02](https://www.aliexpress.com/wholesale?SearchText=MSK-12C02)):
 
-* https://github.com/joric/nrfmicro/tree/devel-1.4e (edge connector, needs 0.8 mm PCB)
-* https://github.com/joric/nrfmicro/tree/devel-1.4b (edge connector and [12C02 switch](https://www.aliexpress.com/wholesale?SearchText=MSK-12C02) at the bottom, needs 0.8 mm PCB)
-* https://github.com/joric/nrfmicro/tree/devel-1.4m (edge connector and [12C02 switch](https://www.aliexpress.com/wholesale?SearchText=MSK-12C02) in the middle, needs 0.8 mm PCB)
-* https://github.com/joric/nrfmicro/tree/devel-1.4t ([topmount USB-C](https://www.aliexpress.com/item/32840308311.html) and a switch on top, thick board)
+* https://github.com/joric/nrfmicro/tree/devel-1.4-pcb-connector (edge connector, needs 0.8 mm PCB)
+* https://github.com/joric/nrfmicro/tree/devel-1.4-switch-bottom (edge connector and bottom switch, needs 0.8 mm PCB)
+* https://github.com/joric/nrfmicro/tree/devel-1.4-switch-middle (edge connector and middle switch, needs 0.8 mm PCB)
+* https://github.com/joric/nrfmicro/tree/devel-1.4-topmount ([topmount USB-C](https://www.aliexpress.com/item/32840308311.html) and a switch on top, thick board)
 
 ## PCBs
 
