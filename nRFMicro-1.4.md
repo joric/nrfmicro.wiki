@@ -4,12 +4,12 @@ Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/re
 
 * Official 1.4 gerbers are here: [nrfmicro-1.4-gerbers.zip](https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro-1.4-gerbers.zip)
 
-There are also untested experimental branches (switch is [12C02](https://www.aliexpress.com/wholesale?SearchText=MSK-12C02), top-mount USB-C is [TYPE-C-31-M-12](https://www.aliexpress.com/item/32840308311.html)). USB-C PCB edge connector (needs 0.8 mm PCBs), also allows to solder Mid-mount USB-C (any height) if you break the middle leaf off.
+There are also untested experimental branches. USB-C PCB edge connector (needs 0.8 mm PCBs), also allows to solder mid-mount USB-C (any height) if you break the middle leaf off. Switch is [12C02](https://www.aliexpress.com/wholesale?SearchText=MSK-12C02), top-mount USB-C is [TYPE-C-31-M-12](https://www.aliexpress.com/item/32840308311.html))
 
 * https://github.com/joric/nrfmicro/tree/devel-1.4-pcb-connector (PCB connector)
 * https://github.com/joric/nrfmicro/tree/devel-1.4-switch-bottom (PCB connector, switch at the bottom)
 * https://github.com/joric/nrfmicro/tree/devel-1.4-switch-middle (PCB connector, switch at the middle)
-* https://github.com/joric/nrfmicro/tree/devel-1.4-topmount (Top-mount USB-C, switch on top)
+* https://github.com/joric/nrfmicro/tree/devel-1.4-topmount (top-mount USB-C, switch on top)
 
 ## PCBs
 
