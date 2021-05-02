@@ -4,7 +4,7 @@ Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/re
 
 * Official 1.4 gerbers are here: [nrfmicro-1.4-gerbers.zip](https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro-1.4-gerbers.zip)
 
-There are also untested experimental branches (switch is [12C02](https://www.aliexpress.com/wholesale?SearchText=MSK-12C02), top-mount USB-C is [TYPE-C-31-M-12](https://www.aliexpress.com/item/32840308311.html)). Combo USB-C PCB edge connector (0.8mm PCB only!), allows to solder Mid-mount USB-C if you break the leaf off.
+There are also untested experimental branches (switch is [12C02](https://www.aliexpress.com/wholesale?SearchText=MSK-12C02), top-mount USB-C is [TYPE-C-31-M-12](https://www.aliexpress.com/item/32840308311.html)). Combo USB-C PCB edge connector (0.8mm PCB only!), also allows to solder Mid-mount USB-C.
 
 * https://github.com/joric/nrfmicro/tree/devel-1.4-pcb-connector (PCB connector)
 * https://github.com/joric/nrfmicro/tree/devel-1.4-switch-bottom (PCB connector, switch at the bottom)
