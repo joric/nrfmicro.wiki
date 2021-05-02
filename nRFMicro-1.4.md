@@ -9,7 +9,7 @@ There are also experimental branches that weren't yet tested (switch is [12C02](
 * https://github.com/joric/nrfmicro/tree/devel-1.4-pcb-connector (USB-C PCB edge connector, needs 0.8 mm PCB)
 * https://github.com/joric/nrfmicro/tree/devel-1.4-switch-bottom (PCB edge connector, switch at the bottom)
 * https://github.com/joric/nrfmicro/tree/devel-1.4-switch-middle (PCB edge connector, switch at the middle)
-* https://github.com/joric/nrfmicro/tree/devel-1.4-topmount (top-mount USB-C with a switch on top)
+* https://github.com/joric/nrfmicro/tree/devel-1.4-topmount (top-mount USB-C, switch on top)
 
 ## PCBs
 
