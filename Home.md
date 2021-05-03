@@ -82,6 +82,8 @@ Pro Micro | 18x35x3.75 | limited by topmount Micro USB height
 nice!nano | 18x33x3.20 | limited by midmount USB-C for 1.6 mm PCBs
 [[nRFMicro 1.4]] | 18x34x3.15 | no shielding, 0.8 mm PCB, limited by midmount USB-C for 0.8 mm PCBs
 
+See this picture for comparison: https://i.imgur.com/RJkMWJZ.jpg
+
 ## Testimonials
 
 * [Stretching a single sculpted set to two keyboards, not a problem](https://www.reddit.com/r/ErgoMechKeyboards/comments/e2tokc/stretching_a_single_sculpted_set_to_two_keyboards/) (reddit)
