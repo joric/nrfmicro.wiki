@@ -63,7 +63,7 @@ nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_PULLDOWN); // onboard resistor and 13K
 
 ## Non-chargeable batteries
 
-You also could use non-chargeable batteries (setting PROG to float is the official way of disabling the charger). Some nRFMicro revisions can disable the charger in software (e.g. nRFMicro 1.3), other versions need desoldering the PROG resistor (R5).
+You also could use non-chargeable batteries (setting PROG to float is the official way of disabling the charger). Some nRFMicro revisions can disable the charger in software (e.g. nRFMicro 1.3), other versions need desoldering the PROG resistor (10K).
 
 ## Misc
 
