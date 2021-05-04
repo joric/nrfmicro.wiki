@@ -4,6 +4,8 @@ Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/re
 
 * Official 1.4 gerbers are here: [nrfmicro-1.4-gerbers.zip](https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro-1.4-gerbers.zip)
 
+## Experimental branches
+
 There are also untested experimental branches. USB-C PCB edge connector (needs 0.8 mm PCBs), also allows to solder mid-mount USB-C (any height) if you break the middle leaf off. Switch is [12C02](https://www.aliexpress.com/wholesale?SearchText=MSK-12C02), top-mount USB-C is [TYPE-C-31-M-12](https://www.aliexpress.com/item/32840308311.html)). The switch adds 1.4 mm, the top-mount USB-C adds 3.2 mm to the PCB (stock 1.4 is 3.2 mm overall,
 Regular Pro Micro is 3.75 mm).
 
