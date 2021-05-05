@@ -12,7 +12,7 @@ Regular Pro Micro is 3.75 mm).
 * https://github.com/joric/nrfmicro/tree/devel-1.4-pcb-connector (PCB connector, no on/off switch, ~3.2 mm)
 * https://github.com/joric/nrfmicro/tree/devel-1.4-switch-bottom (PCB connector, switch at the bottom, ~4.6 mm)
 * https://github.com/joric/nrfmicro/tree/devel-1.4-switch-middle (PCB connector, switch at the middle, ~4.6 mm)
-* https://github.com/joric/nrfmicro/tree/devel-1.4-topmount (top-mount USB-C, switch on top, ~6.2 mm)
+* https://github.com/joric/nrfmicro/tree/devel-1.4-topmount (top-mount USB-C, switch on top, ~6.2 mm, tested)
 
 ## PCBs
 
