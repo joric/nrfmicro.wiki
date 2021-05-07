@@ -4,8 +4,6 @@ Welcome to the nRFMicro wiki!
 * Browse [releases](https://github.com/joric/nrfmicro/releases) section for schematic and gerbers. Read articles in the sidebar about hardware and software.
 * Join Discord chat (#nrfmicro channel) here: https://discord.gg/CHd6hUy
 
-![](https://i.imgur.com/3ejd8QC.jpg)
-
 Also check out [Jorne keyboard wiki](https://github.com/joric/jorne/wiki) about a keyboard I made to test this controller.
 
 ## Disclaimer
