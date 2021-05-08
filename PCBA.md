@@ -13,7 +13,7 @@ This board was fully built by JLCPCB using JLCPCB stock components and JLCPCB we
 
 [![](http://img.youtube.com/vi/xmzxtMZCiEU/hqdefault.jpg)](https://youtu.be/xmzxtMZCiEU)
 
-First revision failed. One of the boards heated up. I tried to resolder the MCU but it was apparently dead. The other board worked but didn't have radio (probably because I missed N24 cap and VSS_PA grounding). Maybe needs ENIG for leveling.
+First revision failed. One of the boards heated up. Tried to resolder the MCU but it was dead. Maybe needs ENIG for leveling. The other board worked but didn't have radio (probably because I missed N24 cap and VSS_PA ground).
 
 I used rev. 5 with DCDC mode (not the high voltage mode, so no VDDH supply), because power consumption is like double without DCDC, and e73 uses it, see https://devzone.nordicsemi.com/nordic/power/w/opp/2/online-power-profiler-for-ble.
 
