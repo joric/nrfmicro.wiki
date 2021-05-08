@@ -84,7 +84,7 @@ It needs 1.6 mm PCB and it looks like this, it's not quite the 12-pin type I use
 
 * 24 Apr. 2021, naked [nRF52840](https://jlcpcb.com/parts/componentSearch?searchTxt=nrf52840) started to cost crazy expensive due to shortage, $7 for small batches, $29 for 2 pcs.
 
-NRF52840-QIAA-R, 5 Dec 2020 | NRF52840-QIAA-R, 24 Apr 2021
+NRF52840-QIAA-R, 5 Dec 2020, JLCPCB | NRF52840-QIAA-R, 24 Apr 2021, JLCPCB
 ---|---
 ![image](https://user-images.githubusercontent.com/852547/117526383-2f886300-afde-11eb-9f5b-e328d8c45f19.png) | ![image](https://user-images.githubusercontent.com/852547/117526392-4dee5e80-afde-11eb-89ea-ee77e07d5f94.png)
 
