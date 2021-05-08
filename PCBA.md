@@ -86,7 +86,7 @@ It needs 1.6 mm PCB and it looks like this, it's not quite the 12-pin type I use
 
 NRF52840-QIAA-R, 5 Dec 2020, JLCPCB | NRF52840-QIAA-R, 24 Apr 2021, JLCPCB
 ---|---
-![image](https://user-images.githubusercontent.com/852547/117526383-2f886300-afde-11eb-9f5b-e328d8c45f19.png) | ![image](https://user-images.githubusercontent.com/852547/117526392-4dee5e80-afde-11eb-89ea-ee77e07d5f94.png)
+![image](https://user-images.githubusercontent.com/852547/117526383-2f886300-afde-11eb-9f5b-e328d8c45f19.png) | ![image](https://user-images.githubusercontent.com/852547/117526501-04eada00-afdf-11eb-8156-60e5c66c66ef.png)
 
 
 
