@@ -13,7 +13,7 @@ The cheapest factory for now is JLCPCB. Board size is 20x20mm minimum so add too
 [![](http://img.youtube.com/vi/xmzxtMZCiEU/hqdefault.jpg)](https://youtu.be/xmzxtMZCiEU)
 
 This board was fully built by JLCPCB using JLCPCB stock components and JLCPCB website (no human interaction at all).
-First revision failed. One of the boards heated up. Tried to resolder the MCU but it was dead. Maybe needs ENIG for leveling. The other board worked but didn't have radio (probably because I missed N24 cap and VSS_PA ground).
+First revision failed. One of the boards heated up, I've tried to resolder the MCU but it was dead. Maybe needs ENIG for leveling. The other board worked but didn't have radio (probably because I missed N24 cap and VSS_PA ground).
 
 **Contents**
 
