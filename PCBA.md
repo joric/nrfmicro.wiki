@@ -15,8 +15,6 @@ This board was fully built by JLCPCB using JLCPCB stock components and JLCPCB we
 
 First revision failed. One of the boards heated up. Tried to resolder the MCU but it was dead. Maybe needs ENIG for leveling. The other board worked but didn't have radio (probably because I missed N24 cap and VSS_PA ground).
 
-I used rev. 5 with DCDC mode (not the high voltage mode, so no VDDH supply), because power consumption is like double without DCDC, and e73 uses it, see https://devzone.nordicsemi.com/nordic/power/w/opp/2/online-power-profiler-for-ble.
-
 **Contents**
 
 - [Schematic](#schematic)
@@ -48,6 +46,8 @@ I used rev. 5 with DCDC mode (not the high voltage mode, so no VDDH supply), bec
 ## Schematic
 
 Schematic is mostly taken from the [reference layouts](http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip) (I used ver. 5 with 3.3V external power, ver. 4 with High Voltage mode has SWD issues because of 1.8V core). I'm trying to use LCSC components only, so no prebuilt BT modules. PCB antenna is taken from [nRF52840-Dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle) Altium HW files.
+
+I used rev. 5 with DCDC mode (not the high voltage mode, so no VDDH supply), because power consumption is like double without DCDC, and e73 uses it, see https://devzone.nordicsemi.com/nordic/power/w/opp/2/online-power-profiler-for-ble.
 
 ## Manufacturers
 
