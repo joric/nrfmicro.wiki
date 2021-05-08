@@ -1,7 +1,7 @@
 Welcome to the nRFMicro wiki!
 
 * There's an article about the latest revision, [[nRFMicro-1.4]]. There is also [[PCBA]] version, but it's closed source.
-* Browse [releases](https://github.com/joric/nrfmicro/releases) section for schematic and gerbers. Read articles in the sidebar about hardware and software.
+* Browse all [releases](https://github.com/joric/nrfmicro/releases) for schematic and gerbers. Read articles in the sidebar about hardware and software.
 * Join Discord chat (#nrfmicro channel) here: https://discord.gg/CHd6hUy
 
 Also check out [Jorne keyboard wiki](https://github.com/joric/jorne/wiki) about a keyboard I made to test this controller.
