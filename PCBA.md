@@ -86,7 +86,8 @@ It needs 1.6 mm PCB and it looks like this, it's not quite the 12-pin type I use
 
 5 Dec 2020 | 24 Apr 2021
 ---|---
-![image](https://user-images.githubusercontent.com/852547/117526383-2f886300-afde-11eb-9f5b-e328d8c45f19.png) | ![image](https://user-images.githubusercontent.com/852547/117526385-39aa6180-afde-11eb-9d71-663f1772fa34.png)
+![image](https://user-images.githubusercontent.com/852547/117526383-2f886300-afde-11eb-9f5b-e328d8c45f19.png) | ![image](https://user-images.githubusercontent.com/852547/117526392-4dee5e80-afde-11eb-89ea-ee77e07d5f94.png)
+
 
 
 
