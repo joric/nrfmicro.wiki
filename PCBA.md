@@ -82,7 +82,7 @@ It needs 1.6 mm PCB and it looks like this, it's not quite the 12-pin type I use
 ![image](https://user-images.githubusercontent.com/852547/116486520-47a60700-a8a7-11eb-8fb5-ecb240531ad4.png)
 
 
-* 24 Apr. 2021, naked [nRF52840](https://jlcpcb.com/parts/componentSearch?searchTxt=nrf52840) started to cost crazy expensive due to shortage, $29 for two pcs for the test batches.
+* 24 Apr. 2021, naked [nRF52840](https://jlcpcb.com/parts/componentSearch?searchTxt=nrf52840) started to cost crazy expensive due to shortage, $7 for small batches, $29 for 2 pcs.
 
 5 Dec 2020 | 24 Apr 2021
 ---|---
