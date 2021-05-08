@@ -84,7 +84,10 @@ It needs 1.6 mm PCB and it looks like this, it's not quite the 12-pin type I use
 
 * 24 Apr. 2021, naked [nRF52840](https://jlcpcb.com/parts/componentSearch?searchTxt=nrf52840) started to cost crazy expensive due to shortage, $7+ for small batches.
 
-![](https://i.imgur.com/TXofTEx.png)
+5 Dec 2020 | 24 Apr 2021
+---|---
+![image](https://user-images.githubusercontent.com/852547/117526383-2f886300-afde-11eb-9f5b-e328d8c45f19.png) | ![image](https://user-images.githubusercontent.com/852547/117526385-39aa6180-afde-11eb-9d71-663f1772fa34.png)
+
 
 
 Note nRF52840 doesn't need in-pad-vias, just can short a few pads to route out reset, etc. (see [nRF52840 dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle)). I've managed to do that with 0.15 tracks, 0.15 spacing, 0.6 vias and 0.3 via drills.
