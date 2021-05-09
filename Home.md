@@ -1,6 +1,6 @@
 Welcome to the nRFMicro wiki!
 
-* The latest opensource, DIY friendly revision is [[nRFMicro-1.4]]. There is also closed source [[PCBA]] version in progress.
+* The latest open source, DIY friendly revision is [[nRFMicro-1.4]]. There is also closed source [[PCBA]] version in progress.
 * Browse all [releases](https://github.com/joric/nrfmicro/releases) for schematic and gerbers. Read articles in the sidebar about hardware and software.
 * Join Discord chat (#nrfmicro channel) here: https://discord.gg/CHd6hUy
 
