@@ -387,8 +387,7 @@ XC6206P332MR 200mA LDO 6V to 3.3V | U3 | SOT-23-3 | [C5446](https://jlcpcb.com/p
 32MHz Three pin crystal, GND on pin 2 | Y1 | Crystal_SMD_2016-4Pin_2.0x1.6mm | [C383840](https://jlcpcb.com/parts/componentSearch?searchTxt=C383840)
 32.768kHz Two pin crystal | Y2 | Crystal_SMD_3215-2Pin_3.2x1.5mm | [C32346](https://jlcpcb.com/parts/componentSearch?searchTxt=C32346)
 
-
-
+* You can replace mosfets with [SI2301CDS-T1-GE3](https://jlcpcb.com/parts/componentSearch?searchTxt=SI2301CDS-T1-GE3) or any SOT-23 P-MOSFET.
 
 * There are no 2M and 806K resistors in 0402 packages in the basic inventory. You can either use 750K+2M in 0603 packages or 470K+1M in 0402 packages (I used 0603 packages where needed).
 
