@@ -1,4 +1,5 @@
 ## Build log
+* 2021-05-09 - The [topmount](https://github.com/joric/nrfmicro/tree/devel-1.4-topmount) branch tested by not me, seems to work. [pic](https://cdn.discordapp.com/attachments/718844332760760422/840812704225558528/IMG_20210509_122218__01.jpg)
 * 2021-02-02 - Soldered/tested 6 nRFMicro 1.4. FML. https://i.imgur.com/OZ6HEce.jpg https://i.imgur.com/T6hbzya.jpg
 * 2021-01-29 - nRFNano 1.0 picked up. Everything works except radio (VSS_PA?): https://youtu.be/xmzxtMZCiEU
 * 2021-01-11 - nRFNano 1.0 shipped ($41.16 total, $34.39 for parts and $6.77 shipping), see [picture](https://i.imgur.com/iTKEVBh.png)
