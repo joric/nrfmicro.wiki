@@ -68,7 +68,7 @@ If you're planning to use 18650 batteries, mind that nRFMicro doesn't have disch
 
 Those batteries are rare, they are about 5mm longer than normal 18650s and have a side wire (may be hidden)
 
-* https://www.aliexpress.com/item/32807032859.html (NCR18650B batteries with discharge protection, also search for "protected" 18650)
+* https://www.aliexpress.com/item/32807032859.html (NCR18650B batteries with discharge protection, search for "protected")
 
 ![image](https://user-images.githubusercontent.com/852547/117938438-7a78e200-b320-11eb-8f1e-1397a10e51fe.png)
 
