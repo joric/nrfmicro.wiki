@@ -1,7 +1,7 @@
 PCBA (Printed Circuit Board Assembly), or SMT (Surface Mount Technology) assembly is required for mass production. The goal is to make a Pro Micro-sized, cheap, single-sided low profile nRF52840 board with Li-Po charger and USB-C. PCBA can be done by many fabs, the easiest to deal with are JLCPCB, Elecrow and PCBWay.
 
 * **As of 2 May 2020 PCBA branch got too much attention and went closed source. Make your own board.**
-* It needs a quite a few iterations and months of time. Each iteration costed me about $50 (it's closer to $100 now).
+* It needs a quite a few iterations and months of time. Each iteration costs about $50 (it's closer to $100 after price rise).
 * A great starting point would be nRF52832-based [BlueNano 2.0](https://github.com/jpconstantineau/NRF52-Board/tree/master/BlueNano/BlueNano%202.0) (naked chip version).
 
 ## TL;DR
@@ -82,15 +82,11 @@ It needs 1.6 mm PCB and it looks like this, it's not quite the 12-pin type I use
 
 ![image](https://user-images.githubusercontent.com/852547/116486520-47a60700-a8a7-11eb-8fb5-ecb240531ad4.png)
 
-
 * 24 Apr. 2021, naked [nRF52840](https://jlcpcb.com/parts/componentSearch?searchTxt=nrf52840) started to cost crazy expensive due to shortage, $7 for small batches, $29 for 2 pcs.
 
 NRF52840-QIAA-R, 5 Dec 2020, JLCPCB | NRF52840-QIAA-R, 24 Apr 2021, JLCPCB
 ---|---
 ![image](https://user-images.githubusercontent.com/852547/117526586-a2460e00-afdf-11eb-893e-c54994727ec9.png) | ![image](https://user-images.githubusercontent.com/852547/117526501-04eada00-afdf-11eb-8156-60e5c66c66ef.png)
-
-
-
 
 Note nRF52840 doesn't need in-pad-vias, just can short a few pads to route out reset, etc. (see [nRF52840 dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle)). I've managed to do that with 0.15 tracks, 0.15 spacing, 0.6 vias and 0.3 via drills.
 
