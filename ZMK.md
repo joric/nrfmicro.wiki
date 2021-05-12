@@ -82,15 +82,12 @@ A few patches are merged into my base repository, some are merged to upstream (f
 
 ### Trackpoint
 
-There are currently 2 problems
-1) nobody tried trackpoint at 3.3v (edit: tried, it works)
-2) there's no ps/2 support in ZMK (there's ps/2 driver in zephyr though)
+See my article about trackpoints: https://github.com/joric/jorne/wiki/Trackpoint There are currently 2 problems:
 
-* https://docs.zephyrproject.org/latest/reference/peripherals/ps2.html (Zephyr ps/2 driver)
-
-**Upd:** _karnadi: Trying trackpoint on nrfmicro with arduino. Well just reading the ps2 data though, don't know how to make it move. Trying to dig bluemicro to make it work, but it seems complicated, I give up. But it definitely work with 3.3v_ (from [discord](https://discord.com/channels/675924128108118016/718844332760760422/841939039938805770))
-
-Also see my article about trackpoints: https://github.com/joric/jorne/wiki/Trackpoint
+1. nobody tried trackpoint at 3.3v (edit: tried, it works)
+    * _karnadi: Trying trackpoint on nrfmicro with arduino. Well just reading the ps2 data though, don't know how to make it move. Trying to dig bluemicro to make it work, but it seems complicated, I give up. But it definitely work with 3.3v_ (from [discord](https://discord.com/channels/675924128108118016/718844332760760422/841939039938805770))
+2. there's no ps/2 support in ZMK (there's ps/2 driver in zephyr though)
+    * https://docs.zephyrproject.org/latest/reference/peripherals/ps2.html (Zephyr ps/2 driver)
 
 ### ZMK hardware design guide
 
