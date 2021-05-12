@@ -87,6 +87,8 @@ There are currently 2 problems - 1) nobody tried trackpoint at 3.3v and 2) there
 * https://github.com/joric/jorne/wiki/Trackpoint (wired version)
 * https://docs.zephyrproject.org/latest/reference/peripherals/ps2.html (Zephyr ps/2 driver)
 
+**Upd:** _karnadi: Trying trackpoint on nrfmicro with arduino. Well just reading the ps2 data though, don't know how to make it move. Trying to dig bluemicro to make it work, but it seems complicated, I give up. But it definitely work with 3.3v_ (from [discord](https://discord.com/channels/675924128108118016/718844332760760422/841939039938805770))
+
 ### ZMK hardware design guide
 
 Super cool guide by @ebastier (features Holyiot 18010 and overdischarge protection for 18650s)
