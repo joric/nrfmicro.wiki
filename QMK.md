@@ -43,6 +43,8 @@ You will need nRF52 SDK (namely nRF5_SDK_15.0.0_a53641a) to build the firmware:
 
 * https://developer.nordicsemi.com/nRF5_SDK/nRF5_SDK_v15.x.x/
 
+Unpack it into a directory, then use path in your build scripts, e.g. `export NRFSDK15_ROOT=/mnt/c/SDK/nRF5_SDK_15.0.0_a53641a`.
+
 #### Linux and Windows 10 (WSL 1)
 
 WSL1 is 10+ times faster than WSL2 if you work with NTFS partition. You will need following packages:
@@ -80,6 +82,8 @@ You have to flash Master and Slave firmwares separately, there's no unified firm
 See example firmware and all the hardware keyboard shortcuts here: https://github.com/joric/qmk/wiki/jorne_ble
 
 #### Windows and MSYS
+
+This was not tested with nrf52, so do that on your own risk. I've never tried that.
 
 * https://beta.docs.qmk.fm/tutorial/newbs_getting_started
 
