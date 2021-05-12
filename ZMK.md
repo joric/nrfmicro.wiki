@@ -92,3 +92,7 @@ There are currently 2 problems - 1) nobody tried trackpoint at 3.3v and 2) there
 Super cool guide by @ebastier (features Holyiot 18010 and overdischarge protection for 18650s)
 
 * https://github.com/ebastler/zmk-designguide
+
+## References
+
+* https://deploy-preview-312--zmk.netlify.app/power-profiler/ ZMK power profiler
