@@ -74,14 +74,6 @@ Considering sticking to the 2-layer board, minimum specifications are 0.127mm tr
 
 ![screenshot](https://i.imgur.com/DqF7uJ4.jpg)
 
-* 17 Apr. 2021: they got USB-C midmount connectors (TYPE-C-31-M-27): https://jlcpcb.com/parts/componentSearch?isSearch=true&searchTxt=TYPE-C-31-M-27 But they are 24-pin, not 12 so much harder to route on a small board.
-
-![](https://i.imgur.com/9bk9SpL.png)
-
-It needs 1.6 mm PCB and it looks like this, it's not quite the 12-pin type I use, at all:
-
-![image](https://user-images.githubusercontent.com/852547/116486520-47a60700-a8a7-11eb-8fb5-ecb240531ad4.png)
-
 * 24 Apr. 2021, naked [nRF52840](https://jlcpcb.com/parts/componentSearch?searchTxt=nrf52840) started to cost crazy expensive due to shortage, $7 for small batches, $29 for 2 pcs.
 
 NRF52840-QIAA-R, 5 Dec 2020, JLCPCB | NRF52840-QIAA-R, 24 Apr 2021, JLCPCB
@@ -114,7 +106,7 @@ There's also a problem with 20x20 mm min size limitation (pro micro is 18 mm wid
 [![20x20 mm panelization](https://i.imgur.com/dhUlb6v.jpg)](https://youtu.be/GpR87cdEdZc)
 #### Connectors
 
-There are no connectors in the JLCPCB inventory. You can try PCB USB-C connectors library to make complete boards.
+There were no connectors in the JLCPCB inventory. You could've tried PCB USB-C connectors library to make complete boards.
 
 * https://www.40percent.club/2020/08/gherkin-express.html
 * https://github.com/Pinuct/Eagle_PCB_USB_connectors
@@ -141,6 +133,14 @@ See [Eagle USB-C library](https://github.com/Pinuct/Eagle_PCB_USB_connectors).
 * 2020-02-02 JLCPCB added [USB connectors](https://jlcpcb.com/parts/componentSearch?searchTxt=usb%20type-c) to their library. Currently top mount only.
 
 ![](https://i.imgur.com/PD1Gkze.png)
+
+* 17 Apr. 2021: they got USB-C midmount connectors (TYPE-C-31-M-27): https://jlcpcb.com/parts/componentSearch?isSearch=true&searchTxt=TYPE-C-31-M-27 But they are 24-pin, not 12 so much harder to route on a small board.
+
+![](https://i.imgur.com/9bk9SpL.png)
+
+It needs 1.6 mm PCB and it looks like this, it's not quite the 12-pin type I use, at all:
+
+![image](https://user-images.githubusercontent.com/852547/116486520-47a60700-a8a7-11eb-8fb5-ecb240531ad4.png)
 
 #### Partial assembly
 
