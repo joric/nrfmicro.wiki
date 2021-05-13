@@ -253,7 +253,7 @@ Basic commandments:
 
 1. Remember the keepout area, to keep it holy.
 2. Honour thy 50 Ohm impedance matching trace.
-3. Thou shalt place components directly on the impedance matching trace without stubs.
+3. Thou shalt place components directly on the impedance matching trace with no stubs.
 4. Thou shalt keep VSS_PA capacitor separate from the common ground plane.
 5. Thou shalt have vias for every ground pin of the remaining capacitors of the RF block.
 
