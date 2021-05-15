@@ -64,7 +64,7 @@ nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_PULLDOWN); // onboard resistor and 13K
 
 ### 18650s
 
-If you're planning to use 18650 batteries, mind that nRFMicro doesn't have discharge protection (it's built in Li-Po packs, but most 18650s don't have it). There are 18650s with discharge protection but they are a little bit longer and more expensive. You can control it it firmware though, and discharge rate in BLE is pretty low.
+If you're planning to use 18650 batteries, mind that nRFMicro/nicenano/bluemicro/whatever don't have discharge protection (it's built in Li-Po packs, but most 18650s don't have it). There are 18650s with discharge protection but they are a little bit longer and more expensive. You can control it it firmware though, and discharge rate in BLE is pretty low.
 
 * https://www.aliexpress.com/item/32807032859.html (NCR18650B batteries with discharge protection)
 
