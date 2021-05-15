@@ -74,7 +74,7 @@ Those batteries are rare, they are about 5mm longer than normal 18650s and have 
 
 Also you will probably need replacing PROG resistor from 10K to 2K to boost charging current to 500 mA (100 mA just takes 5 times longer to charge, it could take up to 34 hours for the 3400 mAh battery).
 
-You can use chargers like [03962A](https://aliexpress.ru/wholesale?SearchText=03962A) but it lacks data lines of the USB port.
+You can use chargers with built-in discharge protection like [03962A](https://aliexpress.ru/wholesale?SearchText=03962A) but it lacks data lines of the USB port.
 
 ## Non-chargeable batteries
 
