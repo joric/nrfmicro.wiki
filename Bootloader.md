@@ -2,7 +2,7 @@ E73 modules sell without bootloader and also write-protection locked (latest bat
 
 * [pca10056_bootloader-0.2.10_s140_6.1.1.hex](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.2.11/pca10056_bootloader-0.2.11_s140_6.1.1.hex) for nRFMicro 0.01+ (stock Adafruit bootloader for nRF52840-based boards)
 
-There's also a customized bootloader that knows about nRFMicro status LED (maps blue LED to 1.10 and DFU button to 1.02):
+There's also a customized bootloader that controls LED and supports OTA updates (maps LED to 1.10 and DFU button to 1.02):
 
 * [pca10056_bootloader-0.5.0-dirty_s140_6.1.1.hex](https://github.com/joric/nrfmicro/releases/download/1.4/pca10056_bootloader-0.5.0-dirty_s140_6.1.1.hex) for nRFMicro 0.01+ (see [nrfmicro_bootloader.patch](https://gist.github.com/joric/7226eda8d5fdba44bc64d4520825a11d))
 
