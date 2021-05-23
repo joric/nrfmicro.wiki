@@ -27,7 +27,7 @@ I'm using 301230 (301230 means 3.0 x 12 x 30 mm) Li-Po batteries, they sit flush
 * https://www.aliexpress.com/item/32831998939.html 301230 batteries, 80(110?) mAh, $8.81 for 10 pcs (bad seller)
 * https://www.aliexpress.com/item/4000336487717.html seller above suddenly become a shithead, I'm trying this one.
 
-Beware, AliExpress zhenfen store tries to sell 1 battery at a price of 10 now, and gives fake tracking.
+Beware, AliExpress zhenfen store removed 10 pcs from header, package weights 0,056 kg and it stuck indefinitely.
 
 Use RAW and GND or B+ and B- pins for the battery (those pairs of pins are internally connected so they are essentially the same). Avoid reverse polarity (charger ICs usually fry first)!
 
