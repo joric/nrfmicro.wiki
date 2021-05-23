@@ -41,7 +41,7 @@ Note that a few keyboards have RAW and VCC pins connected together (namely [Heli
 
 ### Capacity
 
-Latest batches come without 110 mAh printing. I'm not sure if they are 110 mAh or 80 mAh (probably the latter, they are pretty small, but all the 301230 batteries, even declared as 110 mAh look precisely the same). New batch vs old batch, [same seller](https://www.aliexpress.com/item/32831998939.html):
+Latest batches come with 80 mAh sticker. I'm not sure if they are 110 mAh or 80 mAh (probably the latter, they are pretty small, but all the 301230 batteries, even declared as 110 mAh look precisely the same). New batch vs old batch, [same seller](https://www.aliexpress.com/item/32831998939.html):
 
 ![](https://i.imgur.com/EnNckLC.jpg)
 
