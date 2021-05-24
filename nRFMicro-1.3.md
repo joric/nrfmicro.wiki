@@ -35,7 +35,7 @@ This board does not need a hot air station, and can be done entirely with a sold
 
 ![nRFMicro 1.3 soldering](https://i.imgur.com/wL6Qmot.png)
 
-## PCBs
+## Pictures
 
 front|back
 ---|---
