@@ -2,13 +2,13 @@ Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/re
 
 1.3 revision is pretty good. Short and clean traces, 0.2 mm spacing everywhere, very few components, very cheap. No more problematic high voltage mode as in [[nRFMicro 1.2]]. Power pin (P1.09) and charger pin (P0.05) float and must be properly initialized (e.g. set to zero). Charger control can switch to zero (CR2032), high (Li-Po) or low (LIR2032) current batteries.
 
-### PCBs
+## PCBs
 
 * https://jlcpcb.com (30 boards for about $5 + $7 for shipping). Gerbers: [nrfmicro-1.3-gerbers.zip](https://github.com/joric/nrfmicro/releases/download/1.3/nrfmicro-1.3-gerbers.zip).
 * https://www.pcbway.com/project/shareproject/nRFMicro_1_3.html ($5 + $5 coupon for 10 pcs)
 * https://pcbs.io/share/rb5Oj ($3.77 for 4 pcs including shipping from Miami, pretty slow lately)
 
-### Bill of materials
+## Bill of materials
 
 Name | LCSC PN | Qty | Package | Value | Description | Aliexpress
 ---|---|:-:|---|---|---|---
@@ -29,13 +29,13 @@ U4   |C32574 |1|SOT-23-5|TP-4054|Li-Po Charger |[$0.78 / 10](https://www.aliexpr
 * 100K in the power selector may be replaced with 820K or 2M, also see [[Components]] article for other substitutes.
 * 10K resistor (100 mA charging current) can be replaced to 2K for 500 mA (~67 mA in low current mode).
 
-### Soldering
+## Soldering
 
 This board does not need a hot air station, and can be done entirely with a soldering iron. Inner module pads are through-hole, so you can solder from the other side. See the [[Soldering]] article.
 
 ![nRFMicro 1.3 soldering](https://i.imgur.com/wL6Qmot.png)
 
-### PCBs
+## PCBs
 
 front|back
 ---|---
