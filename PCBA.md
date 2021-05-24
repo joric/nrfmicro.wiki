@@ -114,11 +114,6 @@ There were no connectors in the JLCPCB inventory. You could've tried PCB USB-C c
 
 PCB connectors will work with 0.8 mm PCBs only (preferably even 0.7-0.6 mm). JLCPCB SMT only allowed >=1.0mm.
 
-**Upd.** they support green 0.8 mm PCBs now:
-
-![image](https://user-images.githubusercontent.com/852547/119344758-77330e00-bcb1-11eb-8063-67822a2c0785.png)
-
-
 While 0.8mm is not ideal (0.7mm is better) it still works with standard USB-C connectors. 1.0 mm barely fits.
 
 * See [USB Type-C Specification Release 1.2.pdf](https://github.com/Pinuct/Eagle_PCB_USB_connectors/blob/master/micro%20USB%20type%20c/USB%20Type-C%20Specification%20Release%201.2.pdf), page 46:
@@ -132,6 +127,10 @@ USB-C leaf should be 0.70mm +/- 0.05 mm but 0.8mm is totally fine (I even manage
 * 10 Dec. 2020: they DON'T do 0.8 mm PCBs, only "1.0/1.2/1.6mm thickness and 1oz copper" so no PCB connectors.
 * 12 Dec. 2020: got official reply about 0.8 mm pcbs from JLCPCB support _Very sorry that we don't support 0.8mm PCB assembly at present. Since very few customer need this 0.8mm option, if we open it, there is no enough orders for panel production, it will cause very big production cost, so, we don't support 0.8mm assembly now, please kindly understand._
 * 5 Jan. 2021: it's possible to order 0.8 mm PCBs for SMT assembly, green mask only (at least [order form](https://jlcpcb.com/order) allows it).
+* 24 May 2021: they officially support green 0.8 mm PCBs now:
+
+![image](https://user-images.githubusercontent.com/852547/119344758-77330e00-bcb1-11eb-8063-67822a2c0785.png)
+
 
 You can also try combining footprints so you can just break the middle leaf off and solder midmount connector:
 
