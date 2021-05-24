@@ -2,7 +2,12 @@ Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/re
 
 1.4 is a very new board, made in collaboration with [Ariamelon](https://github.com/Ariamelon). It is compatible with 1.3 firmware, but also has [[Crystal]], full USB/SWD pinout and other improvements: charger and power pins pulled down to avoid floating, added charging LED and removed software charging current control, so less code needed (for that you may build [[nRFMicro 1.3]], it's a bit cheaper).
 
-* Official 1.4 gerbers are here: [nrfmicro-1.4-gerbers.zip](https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro-1.4-gerbers.zip)
+## PCBs
+
+* https://jlcpcb.com (30 boards will cost you about $5 + $7 for shipping). Gerbers: [nrfmicro-1.4-gerbers.zip](https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro-1.4-gerbers.zip)
+* https://oshpark.com/shared_projects/nhKgl5ud ($4.70 for 3 pcs with shipping, they also make 0.8 mm PCBs)
+* https://www.pcbway.com/project/shareproject/nRFMicro_1_4.html ($5 + $9 shipping - $5 new user coupon for 10 pcs)
+* https://pcbs.io/share/zk3qx ($3.77 for 4 pcs including shipping from Miami, pretty slow lately)
 
 ## Experimental branches
 
@@ -13,13 +18,6 @@ regular Pro Micro is 3.75 mm).
 * https://github.com/joric/nrfmicro/tree/devel-1.4-switch-bottom (PCB connector, switch at the bottom, ~4.6 mm)
 * https://github.com/joric/nrfmicro/tree/devel-1.4-switch-middle (PCB connector, switch at the middle, ~4.6 mm)
 * https://github.com/joric/nrfmicro/tree/devel-1.4-topmount (top-mount USB-C, switch on top, ~6.2 mm, [tested](https://user-images.githubusercontent.com/852547/118369925-c943a780-b5be-11eb-8dc3-f4ac2ac683e5.png))
-
-## PCBs
-
-* https://jlcpcb.com (30 boards will cost you about $5 + $7 for shipping).
-* https://oshpark.com/shared_projects/nhKgl5ud ($4.70 for 3 pcs with shipping, they also make 0.8 mm PCBs)
-* https://www.pcbway.com/project/shareproject/nRFMicro_1_4.html ($5 + $9 shipping - $5 new user coupon for 10 pcs)
-* https://pcbs.io/share/zk3qx ($3.77 for 4 pcs including shipping from Miami, pretty slow lately)
 
 ## Bill of materials
 
