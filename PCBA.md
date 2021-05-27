@@ -122,7 +122,7 @@ While 0.8mm is not ideal (0.7mm is better) it still works with standard USB-C co
 
 USB-C leaf should be 0.70mm +/- 0.05 mm but 0.8mm is totally fine (I even managed to use 1.0mm PCBs).
 
-![usb-c leaf](https://user-images.githubusercontent.com/852547/118370101-92ba5c80-b5bf-11eb-98da-f31e6a4aaf6e.png)
+![image](https://user-images.githubusercontent.com/852547/119773561-3e29b200-beda-11eb-9e90-fc86fd1ad368.png)
 
 * 10 Dec. 2020: they DON'T do 0.8 mm PCBs, only "1.0/1.2/1.6mm thickness and 1oz copper" so no PCB connectors.
 * 12 Dec. 2020: got official reply about 0.8 mm pcbs from JLCPCB support _Very sorry that we don't support 0.8mm PCB assembly at present. Since very few customer need this 0.8mm option, if we open it, there is no enough orders for panel production, it will cause very big production cost, so, we don't support 0.8mm assembly now, please kindly understand._
