@@ -23,8 +23,6 @@ regular Pro Micro is 3.75 mm).
 
 This revision essentially uses [[nRFMicro 1.3]] components plus a red LED for the charger and an optional crystal.
 
-This BOM is backward compatible. You can improve the board using with more expensive substitute components from the [[Components]] article. E.g. XC6220 gives you just 8 uA quescent current instead of 55 uA as with AP2112. Also there are better diodes, e.g. BAT60B is 3A instead of 350 mA as 1N5819.
-
 Name | LCSC PN | Qty | Package | Value | Description | Aliexpress
 ---|---|:-:|---|---|---|---
 U1   |C356849|1|SMD|2G4M08S1C|E73 nRF52840|[$3-$5 / 1](https://www.aliexpress.com/wholesale?SearchText=E73%202G4M08S1C)
@@ -44,7 +42,7 @@ U3   |C32574 |1|SOT-23-5|TP4054|Li-Po Charger |[$0.60 / 20](https://www.aliexpre
 X1   |C93230|1|1610|32.768 kHz|Crystal (opt.)|[$3.37 / 10](https://www.aliexpress.com/item/33012635917.html)
 
 * Note the 0.8 mm PCB option (requires 0.8 mm USB-C) makes the board 0.25 mm thinner but more fragile.
-
+* This BOM is backward compatible. You can improve the board using with more expensive substitute components from the [[Components]] article. E.g. XC6220 gives you just 8 uA quescent current instead of 55 uA as with AP2112. Also there are better diodes, e.g. BAT60B is 3A instead of 350 mA as 1N5819.
 
 ## Soldering
 
