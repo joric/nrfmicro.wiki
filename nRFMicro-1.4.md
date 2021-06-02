@@ -22,8 +22,9 @@ regular Pro Micro is 3.75 mm).
 ## Bill of materials
 
 This revision essentially uses [[nRFMicro 1.3]] components plus a red LED for the charger and an optional crystal.
-This BOM is backward compatible. You can improve the board using with more expensive substitute components from the [[Components]] article.
-E.g. XC6220 gives you just 8 uA quescent current instead of 55 uA as with AP2112. Also there are better diodes, e.g. BAT60B is 3A instead of 350 mA as 1N5819.
+
+**This BOM is backward compatible. You can improve the board using with more expensive substitute components from the [[Components]] article.**
+**E.g. XC6220 gives you just 8 uA quescent current instead of 55 uA as with AP2112. Also there are better diodes, e.g. BAT60B is 3A instead of 350 mA as 1N5819.**
 
 Name | LCSC PN | Qty | Package | Value | Description | Aliexpress
 ---|---|:-:|---|---|---|---
