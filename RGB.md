@@ -140,6 +140,16 @@ It's caused by the Schottky's voltage drop multiplied by the overall current con
 
 Increasing the copper area also could help significantly (SOD-323 pads are super-tiny so heat just cannot dissipate properly).
 
+Here's how diode pads look in nRFMicro 1.4. The size of those tiny pads actually made the layout possible becase I needed data vias around there.
+
+![image](https://user-images.githubusercontent.com/852547/120915543-a8520c00-c6bd-11eb-9ba1-e583ee036a64.png)
+
+All the traces in nRFMicro are 0.2 mm. If you go sub 0.2 this calculator might help:
+
+* https://www.omnicalculator.com/other/pcb-trace-current
+
+![image](https://user-images.githubusercontent.com/852547/120915589-e3ecd600-c6bd-11eb-8f5a-a46c8e4a597b.png)
+
 Also see related issue here:
 
 * https://github.com/joric/nrfmicro/issues/38
