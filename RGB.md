@@ -140,7 +140,7 @@ It's caused by the Schottky's voltage drop multiplied by the overall current con
 
 Increasing the copper area also could help significantly (SOD-323 pads are super-tiny so heat just cannot dissipate properly).
 
-Here's how diode pads look in nRFMicro 1.4 (look at the very middle). The size of those tiny pads actually made the layout possible becase I needed data vias around there.
+Here's how diode pads look in nRFMicro 1.4 (middle of the picture, pads 1 and 2). The size of those tiny pads actually made the layout possible becase I needed data vias around there.
 Resistors are so tightly packed you can't even put a trace between them.
 
 ![image](https://user-images.githubusercontent.com/852547/120915543-a8520c00-c6bd-11eb-9ba1-e583ee036a64.png)
