@@ -4,26 +4,8 @@ PCBA (Printed Circuit Board Assembly), or SMT (Surface Mount Technology) assembl
 * It needs a quite a few iterations and months of time. Each iteration costed me around $50 (it's closer to $100 now).
 * A great starting point would be nRF52832-based [BlueNano 2.0](https://github.com/jpconstantineau/NRF52-Board/tree/master/BlueNano/BlueNano%202.0) (naked chip version).
 
-## TL;DR
-
-The cheapest factory for now is JLCPCB. Board size is 20x20mm minimum so add tooling holes or panelize the board. They didn't solder USB connectors back then ([now they do](https://jlcpcb.com/parts/componentSearch?searchTxt=usb%20connector)) so I used card edge PCB connector (try green mask for 0.8mm PCBs). Use nRF52840 in AQFN-73 package and small parts in 0402 packages. Use reference schematic from Nordic (e.g. rev. 5) with PCB antenna from nRF52840 dongle. Minumum cost is about $34 for 2 pcs and about $5 a board in larger batches (mostly because of nRF52840). I've used HASL, 2-layer board with 0.15 tolerance and 0.6 mm vias, so no added cost.
-
-### Video
-
-This board was fully built by JLCPCB using JLCPCB stock components and JLCPCB website (no e-mail interaction at all).
-
-[![](http://img.youtube.com/vi/xmzxtMZCiEU/hqdefault.jpg)](https://youtu.be/xmzxtMZCiEU)
-
-First revision failed. One of the boards heated up, I've tried to resolder MCU but it was dead. Maybe needs ENIG for precision. The other board worked but didn't have radio (probably because I missed N24 cap and VSS_PA grounding).
-
-### zhiayang
-
-2021-06-08 @zhiayang from Discord managed to assemble a working prototype on JLCPCB ([most things seem to work, including bluetooth but looks like the antenna needs tuning](https://discord.com/channels/675924128108118016/718847575234445453/851478675811205150)). Midmount connector is soldered at home because JLCPCB didn't have those connectors (now they do, see [C168689](https://jlcpcb.com/parts/componentSearch?isSearch=true&searchTxt=c168689) for 1.0mm PCBs). It's a 4-layer 1.6mm board with ENIG plating (JLCPCB has a bunch of weird restrictions - no 0.8mm for 4L, and no ENIG for 2L 0.8mm) following reference config 4 with the high voltage mode. All elements are 0402 or bigger (though JLCPCB has a bunch of [0201](https://jlcpcb.com/parts/componentSearch?isSearch=true&searchTxt=c270781) elements now). Costed about $80 for 2 pcs: [front](https://i.imgur.com/s041084.jpg), [back](https://i.imgur.com/DnyNBaR.jpg), [panelization](https://i.imgur.com/pKoHsUx.jpg). The name is みこと in Hiragana, (Mikoto, it's a character from [Railgun](https://en.wikipedia.org/wiki/A_Certain_Scientific_Railgun)).
-
-![sbs](https://i.imgur.com/JkkxtM3.jpg)
-
 **Contents**
-
+- [TL;DR](#tldr)
 - [Schematic](#schematic)
 - [Manufacturers](#manufacturers)
   * [JLCPCB](#jlcpcb)
@@ -49,6 +31,23 @@ First revision failed. One of the boards heated up, I've tried to resolder MCU b
   * [Other sources](#other-sources)
 - [References](#references)
 
+## TL;DR
+
+The cheapest factory for now is JLCPCB. Board size is 20x20mm minimum so add tooling holes or panelize the board. They didn't solder USB connectors back then ([now they do](https://jlcpcb.com/parts/componentSearch?searchTxt=usb%20connector)) so I used card edge PCB connector (try green mask for 0.8mm PCBs). Use nRF52840 in AQFN-73 package and small parts in 0402 packages. Use reference schematic from Nordic (e.g. rev. 5) with PCB antenna from nRF52840 dongle. Minumum cost is about $34 for 2 pcs and about $5 a board in larger batches (mostly because of nRF52840). I've used HASL, 2-layer board with 0.15 tolerance and 0.6 mm vias, so no added cost.
+
+### Video
+
+This board was fully built by JLCPCB using JLCPCB stock components and JLCPCB website (no e-mail interaction at all).
+
+[![](http://img.youtube.com/vi/xmzxtMZCiEU/hqdefault.jpg)](https://youtu.be/xmzxtMZCiEU)
+
+First revision failed. One of the boards heated up, I've tried to resolder MCU but it was dead. Maybe needs ENIG for precision. The other board worked but didn't have radio (probably because I missed N24 cap and VSS_PA grounding).
+
+### zhiayang
+
+2021-06-08 @zhiayang from Discord managed to assemble a working prototype on JLCPCB ([most things seem to work, including bluetooth but looks like the antenna needs tuning](https://discord.com/channels/675924128108118016/718847575234445453/851478675811205150)). Midmount connector is soldered at home because JLCPCB didn't have those connectors (now they do, see [C168689](https://jlcpcb.com/parts/componentSearch?isSearch=true&searchTxt=c168689) for 1.0mm PCBs). It's a 4-layer 1.6mm board with ENIG plating (JLCPCB has a bunch of weird restrictions - no 0.8mm for 4L, and no ENIG for 2L 0.8mm) following reference config 4 with the high voltage mode. All elements are 0402 or bigger (though JLCPCB has a bunch of [0201](https://jlcpcb.com/parts/componentSearch?isSearch=true&searchTxt=c270781) elements now). Costed about $80 for 2 pcs: [front](https://i.imgur.com/s041084.jpg), [back](https://i.imgur.com/DnyNBaR.jpg), [panelization](https://i.imgur.com/pKoHsUx.jpg). The name is みこと in Hiragana, (Mikoto, it's a character from [Railgun](https://en.wikipedia.org/wiki/A_Certain_Scientific_Railgun)).
+
+![sbs](https://i.imgur.com/JkkxtM3.jpg)
 
 ## Schematic
 
