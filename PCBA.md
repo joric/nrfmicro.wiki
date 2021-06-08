@@ -16,7 +16,7 @@ This board was fully built by JLCPCB using JLCPCB stock components and JLCPCB we
 
 First revision failed. One of the boards heated up, I've tried to resolder MCU but it was dead. Maybe needs ENIG for precision. The other board worked but didn't have radio (probably because I missed N24 cap and VSS_PA grounding).
 
-**Upd.** 2021-06-08 @zhiayang from [Discord](https://discord.com/channels/675924128108118016/718847575234445453/851478675811205150) managed to assemble a working prototype on JLCPCB. _most things seem to work, including bluetooth but looks like the antenna needs tuning_ Had to solder midmount connector at home because JLCPCB doesn't have those connectors. It's a 4-layer 1.6mm board with ENIG plating (JLCPCB has a bunch of weird restrictions - no 0.8mm for 4L, and no ENIG for 2L 0.8mm). Costed about $80 for 2 pcs. Here's the board:
+**Upd.** 2021-06-08 @zhiayang from [Discord](https://discord.com/channels/675924128108118016/718847575234445453/851478675811205150) managed to assemble a working prototype on JLCPCB. _most things seem to work, including bluetooth but looks like the antenna needs tuning_ Had to solder midmount connector at home because JLCPCB doesn't have those connectors. It's a 4-layer 1.6mm board with ENIG plating (JLCPCB has a bunch of weird restrictions - no 0.8mm for 4L, and no ENIG for 2L 0.8mm) following reference config 4. Costed about $80 for 2 pcs. Here's the board:
 
 ![](https://i.imgur.com/s041084.jpg)
 
