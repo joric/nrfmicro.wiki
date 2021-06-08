@@ -8,6 +8,7 @@ PCBA (Printed Circuit Board Assembly), or SMT (Surface Mount Technology) assembl
 - [TL;DR](#tldr)
   * [nRFNano](#nrfnano)
   * [Mikoto](#mikoto)
+  * [JLCPCB parts](#jlcpcb-parts)
 - [Schematic](#schematic)
 - [Manufacturers](#manufacturers)
   * [JLCPCB](#jlcpcb)
@@ -28,7 +29,6 @@ PCBA (Printed Circuit Board Assembly), or SMT (Surface Mount Technology) assembl
   * [SMA socket](#sma-socket)
   * [Alternative antennas](#alternative-antennas)
 - [Components](#components)
-  * [JLCPCB parts](#jlcpcb-parts)
   * [LCSC parts](#lcsc-parts)
   * [Other sources](#other-sources)
 - [References](#references)
@@ -56,6 +56,55 @@ It's a 4-layer 1.6mm board with ENIG plating (JLCPCB has a bunch of weird restri
 Midmount connector was soldered at home because JLCPCB didn't have those connectors (now they do, search for [C168688](https://jlcpcb.com/parts/componentSearch?isSearch=true&searchTxt=C168688) or [C168689](https://jlcpcb.com/parts/componentSearch?isSearch=true&searchTxt=C168689) for 1.6 and 1.0 mm accordingly). 
 
 ![sbs](https://i.imgur.com/JkkxtM3.jpg)
+
+### JLCPCB parts
+
+Note JLCPCB only solders their own components so you're limited to their inventory: https://jlcpcb.com/parts
+
+Parts I used in my prototype (all parts are from basic inventory, except nRF52840 and 32Mhz resonator):
+
+Comment | Designator | Footprint | LCSC Part #
+-- | -- | -- | --
+12pF Unpolarized capacitor | C1,C2,C3,C4 | C_0402_1005Metric | [C1547](https://jlcpcb.com/parts/componentSearch?searchTxt=C1547)
+4.7uF Unpolarized capacitor | C5,C6,C7,C11 | C_0402_1005Metric | [C23733](https://jlcpcb.com/parts/componentSearch?searchTxt=C23733)
+100nF Unpolarized capacitor | C8,C9,C12,C13 | C_0402_1005Metric | [C1525](https://jlcpcb.com/parts/componentSearch?searchTxt=C1525)
+1uF Unpolarized capacitor | C14,C21 | C_0402_1005Metric | [C52923](https://jlcpcb.com/parts/componentSearch?searchTxt=C52923)
+100pF Unpolarized capacitor | C16 | C_0402_1005Metric | [C1546](https://jlcpcb.com/parts/componentSearch?searchTxt=C1546)
+1.5pF Unpolarized capacitor | C18 | C_0402_1005Metric | [C1552](https://jlcpcb.com/parts/componentSearch?searchTxt=C1552)
+1pF Unpolarized capacitor | C19,C20 | C_0402_1005Metric | [C1550](https://jlcpcb.com/parts/componentSearch?searchTxt=C1550)
+B5819W Schottky diode | D1 | D_SOD-123 | [C8598](https://jlcpcb.com/parts/componentSearch?searchTxt=C8598)
+RED Light emitting diode | D2 | LED_0603_1608Metric | [C2286](https://jlcpcb.com/parts/componentSearch?searchTxt=C2286)
+BLUE Light emitting diode | D3 | LED_0603_1608Metric | [C72041](https://jlcpcb.com/parts/componentSearch?searchTxt=C72041)
+3.9 nH Inductor | L2 | L_0402_1005Metric | [C14033](https://jlcpcb.com/parts/componentSearch?searchTxt=C14033)
+15nH Inductor | L3 | L_0402_1005Metric | [C27143](https://jlcpcb.com/parts/componentSearch?searchTxt=C27143)
+10uH Inductor | L4 | L_0603_1608Metric | [C1035](https://jlcpcb.com/parts/componentSearch?searchTxt=C1035)
+AO3401A P-MOSFET transistor | Q1,Q2 | SOT-23 | [C15127](https://jlcpcb.com/parts/componentSearch?searchTxt=C15127)
+100k Resistor | R1 | R_0402_1005Metric | [C25741](https://jlcpcb.com/parts/componentSearch?searchTxt=C25741)
+5.1k Resistor | R2,R3 | R_0402_1005Metric | [C25905](https://jlcpcb.com/parts/componentSearch?searchTxt=C25905)
+10k Resistor | R4 | R_0402_1005Metric | [C17168](https://jlcpcb.com/parts/componentSearch?searchTxt=C17168)
+1k Resistor | R5,R8 | R_0402_1005Metric | [C11702](https://jlcpcb.com/parts/componentSearch?searchTxt=C11702)
+750k Resistor | R6 | R_0603_1608Metric | [C23240](https://jlcpcb.com/parts/componentSearch?searchTxt=C23240)
+2M Resistor | R7,R9 | R_0603_1608Metric | [C22976](https://jlcpcb.com/parts/componentSearch?searchTxt=C22976)
+0R Resistor | R10 | R_0402_1005Metric | [C17168](https://jlcpcb.com/parts/componentSearch?searchTxt=C17168)
+nRF52840, AQFN-73 | U1 | Nordic_AQFN-73-1EP_7x7mm_P0.5mm | [C190794](https://jlcpcb.com/parts/componentSearch?searchTxt=C190794)
+TP4054 Li-Ion/Li-Po controller | U2 | SOT-23-5 | [C32574](https://jlcpcb.com/parts/componentSearch?searchTxt=C32574)
+XC6206P332MR 200mA LDO 6V to 3.3V | U3 | SOT-23-3 | [C5446](https://jlcpcb.com/parts/componentSearch?searchTxt=C5446)
+32MHz Three pin crystal, GND on pin 2 | Y1 | Crystal_SMD_2016-4Pin_2.0x1.6mm | [C383840](https://jlcpcb.com/parts/componentSearch?searchTxt=C383840)
+32.768kHz Two pin crystal | Y2 | Crystal_SMD_3215-2Pin_3.2x1.5mm | [C32346](https://jlcpcb.com/parts/componentSearch?searchTxt=C32346)
+
+* You can replace mosfets with [SI2301CDS-T1-GE3](https://jlcpcb.com/parts/componentSearch?searchTxt=SI2301CDS-T1-GE3) or any SOT-23 P-MOSFET.
+
+* There are no 2M and 806K resistors in 0402 packages in the basic inventory. You can either use 750K+2M in 0603 packages or 470K+1M in 0402 packages (I used 0603 packages where needed).
+
+* The BlueMicro840 build managed to have only two parts from the extended catalog: AP2112K and 806K resistor in 0603 package (if you go from 0603 to 0402 you will need more extended parts).
+
+* You can try replacing 806K resistor with 750K from the basic catalog, the error is 6.25% from the ideal 800K one, and ADC will be capped at about 3.93V instead of 4.2V. You can't go up to 1M, because of 40us ADC acquisition time, see [[Batteries]].
+
+* It's probably possible to use 470K/1M divider using 0402 parts. The error would be about 15% (470K vs 400K) but considering voltage measurement isn't accurate anyway it'll do. You can also try 1M pull-down for the EXT_VCC mosfet.
+
+* You can try replacing AP2112K with XC6220 (600 mA, QC 55uA vs 1A, QC 8uA so it's much better) from the extended catalog, looks like SOT25 and SOT-23-5 have precisely the same footprint (do not confuse with SOT-23-3 as in XC6206).
+
+* You can replace AP2112 with XC6206 from the basic catalog if you CHANGE THE FOOTPRINT, because they are in different packages (SOT-23-5 vs SOT-23-3), if you ignore that, the pins don't line up. Also XC6206 is only 200 mA compared to 600 mA AP2112K so you won't be able to run per-key RGB LEDs. 
 
 ## Schematic
 
@@ -381,56 +430,6 @@ DK uses a straight monopole antenna instead of the meander one, more info:
 ![](https://i.imgur.com/TCwSZI0.jpg)
 
 ## Components
-
-### JLCPCB parts
-
-Note JLCPCB only solders their own components so you're limited to their inventory: https://jlcpcb.com/parts
-
-Parts I used in my prototype (all parts are from basic inventory, except nRF52840 and 32Mhz resonator):
-
-Comment | Designator | Footprint | LCSC Part #
--- | -- | -- | --
-12pF Unpolarized capacitor | C1,C2,C3,C4 | C_0402_1005Metric | [C1547](https://jlcpcb.com/parts/componentSearch?searchTxt=C1547)
-4.7uF Unpolarized capacitor | C5,C6,C7,C11 | C_0402_1005Metric | [C23733](https://jlcpcb.com/parts/componentSearch?searchTxt=C23733)
-100nF Unpolarized capacitor | C8,C9,C12,C13 | C_0402_1005Metric | [C1525](https://jlcpcb.com/parts/componentSearch?searchTxt=C1525)
-1uF Unpolarized capacitor | C14,C21 | C_0402_1005Metric | [C52923](https://jlcpcb.com/parts/componentSearch?searchTxt=C52923)
-100pF Unpolarized capacitor | C16 | C_0402_1005Metric | [C1546](https://jlcpcb.com/parts/componentSearch?searchTxt=C1546)
-1.5pF Unpolarized capacitor | C18 | C_0402_1005Metric | [C1552](https://jlcpcb.com/parts/componentSearch?searchTxt=C1552)
-1pF Unpolarized capacitor | C19,C20 | C_0402_1005Metric | [C1550](https://jlcpcb.com/parts/componentSearch?searchTxt=C1550)
-B5819W Schottky diode | D1 | D_SOD-123 | [C8598](https://jlcpcb.com/parts/componentSearch?searchTxt=C8598)
-RED Light emitting diode | D2 | LED_0603_1608Metric | [C2286](https://jlcpcb.com/parts/componentSearch?searchTxt=C2286)
-BLUE Light emitting diode | D3 | LED_0603_1608Metric | [C72041](https://jlcpcb.com/parts/componentSearch?searchTxt=C72041)
-3.9 nH Inductor | L2 | L_0402_1005Metric | [C14033](https://jlcpcb.com/parts/componentSearch?searchTxt=C14033)
-15nH Inductor | L3 | L_0402_1005Metric | [C27143](https://jlcpcb.com/parts/componentSearch?searchTxt=C27143)
-10uH Inductor | L4 | L_0603_1608Metric | [C1035](https://jlcpcb.com/parts/componentSearch?searchTxt=C1035)
-AO3401A P-MOSFET transistor | Q1,Q2 | SOT-23 | [C15127](https://jlcpcb.com/parts/componentSearch?searchTxt=C15127)
-100k Resistor | R1 | R_0402_1005Metric | [C25741](https://jlcpcb.com/parts/componentSearch?searchTxt=C25741)
-5.1k Resistor | R2,R3 | R_0402_1005Metric | [C25905](https://jlcpcb.com/parts/componentSearch?searchTxt=C25905)
-10k Resistor | R4 | R_0402_1005Metric | [C17168](https://jlcpcb.com/parts/componentSearch?searchTxt=C17168)
-1k Resistor | R5,R8 | R_0402_1005Metric | [C11702](https://jlcpcb.com/parts/componentSearch?searchTxt=C11702)
-750k Resistor | R6 | R_0603_1608Metric | [C23240](https://jlcpcb.com/parts/componentSearch?searchTxt=C23240)
-2M Resistor | R7,R9 | R_0603_1608Metric | [C22976](https://jlcpcb.com/parts/componentSearch?searchTxt=C22976)
-0R Resistor | R10 | R_0402_1005Metric | [C17168](https://jlcpcb.com/parts/componentSearch?searchTxt=C17168)
-nRF52840, AQFN-73 | U1 | Nordic_AQFN-73-1EP_7x7mm_P0.5mm | [C190794](https://jlcpcb.com/parts/componentSearch?searchTxt=C190794)
-TP4054 Li-Ion/Li-Po controller | U2 | SOT-23-5 | [C32574](https://jlcpcb.com/parts/componentSearch?searchTxt=C32574)
-XC6206P332MR 200mA LDO 6V to 3.3V | U3 | SOT-23-3 | [C5446](https://jlcpcb.com/parts/componentSearch?searchTxt=C5446)
-32MHz Three pin crystal, GND on pin 2 | Y1 | Crystal_SMD_2016-4Pin_2.0x1.6mm | [C383840](https://jlcpcb.com/parts/componentSearch?searchTxt=C383840)
-32.768kHz Two pin crystal | Y2 | Crystal_SMD_3215-2Pin_3.2x1.5mm | [C32346](https://jlcpcb.com/parts/componentSearch?searchTxt=C32346)
-
-* You can replace mosfets with [SI2301CDS-T1-GE3](https://jlcpcb.com/parts/componentSearch?searchTxt=SI2301CDS-T1-GE3) or any SOT-23 P-MOSFET.
-
-* There are no 2M and 806K resistors in 0402 packages in the basic inventory. You can either use 750K+2M in 0603 packages or 470K+1M in 0402 packages (I used 0603 packages where needed).
-
-* The BlueMicro840 build managed to have only two parts from the extended catalog: AP2112K and 806K resistor in 0603 package (if you go from 0603 to 0402 you will need more extended parts).
-
-* You can try replacing 806K resistor with 750K from the basic catalog, the error is 6.25% from the ideal 800K one, and ADC will be capped at about 3.93V instead of 4.2V. You can't go up to 1M, because of 40us ADC acquisition time, see [[Batteries]].
-
-* It's probably possible to use 470K/1M divider using 0402 parts. The error would be about 15% (470K vs 400K) but considering voltage measurement isn't accurate anyway it'll do. You can also try 1M pull-down for the EXT_VCC mosfet.
-
-* You can try replacing AP2112K with XC6220 (600 mA, QC 55uA vs 1A, QC 8uA so it's much better) from the extended catalog, looks like SOT25 and SOT-23-5 have precisely the same footprint (do not confuse with SOT-23-3 as in XC6206).
-
-* You can replace AP2112 with XC6206 from the basic catalog if you CHANGE THE FOOTPRINT, because they are in different packages (SOT-23-5 vs SOT-23-3), if you ignore that, the pins don't line up. Also XC6206 is only 200 mA compared to 600 mA AP2112K so you won't be able to run per-key RGB LEDs. 
-
 
 ### LCSC parts
 
