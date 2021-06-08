@@ -112,6 +112,14 @@ There's also a problem with 20x20 mm min size limitation (pro micro is 18 mm wid
 [![20x20 mm panelization](https://i.imgur.com/dhUlb6v.jpg)](https://youtu.be/GpR87cdEdZc)
 #### Connectors
 
+* 2021-06-08: JLCPCB got midmount 14-pin connector C168689 https://jlcpcb.com/parts/componentSearch?isSearch=true&searchTxt=c168689
+
+It's very similar to C168688, I think footrpints are compatible.
+
+![image](https://user-images.githubusercontent.com/852547/121139338-14657900-c852-11eb-8bd9-db8e844dc5be.png)
+
+
+
 There were no connectors in the JLCPCB inventory. You could've tried PCB USB-C connectors library to make complete boards.
 
 * https://www.40percent.club/2020/08/gherkin-express.html
