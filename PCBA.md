@@ -39,7 +39,7 @@ The cheapest factory for now is JLCPCB. Board size is 20x20mm minimum so add too
 
 ### nRFNano
 
-This board was fully built by JLCPCB using JLCPCB stock components and JLCPCB website (no e-mail interaction at all).
+* 2021-01-28 This board was fully built by JLCPCB using JLCPCB stock components and JLCPCB website (no e-mail interaction at all).
 
 [![](http://img.youtube.com/vi/xmzxtMZCiEU/hqdefault.jpg)](https://youtu.be/xmzxtMZCiEU)
 
@@ -47,7 +47,9 @@ First revision failed. One of the boards heated up, I've tried to resolder MCU b
 
 ### Mikoto
 
-2021-06-08 @zhiayang from Discord managed to assemble a working prototype on JLCPCB ([most things seem to work, including bluetooth but looks like the antenna needs tuning](https://discord.com/channels/675924128108118016/718847575234445453/851478675811205150)). Midmount connector is soldered at home because JLCPCB didn't have those connectors (now they do, search for [C168688](https://jlcpcb.com/parts/componentSearch?isSearch=true&searchTxt=C168688) or [C168689](https://jlcpcb.com/parts/componentSearch?isSearch=true&searchTxt=C168689) for 1.6 and 1.0 mm accordingly). It's a 4-layer 1.6mm board with ENIG plating (JLCPCB has a bunch of weird restrictions - no 0.8mm for 4L, and no ENIG for 2L 0.8mm) following reference config 4 with the high voltage mode. All elements are 0402 or bigger (though JLCPCB has a bunch of [0201](https://jlcpcb.com/parts/componentSearch?isSearch=true&searchTxt=c270781) elements now). Costed about $80 for 2 pcs: [front](https://i.imgur.com/s041084.jpg), [back](https://i.imgur.com/DnyNBaR.jpg), [panel](https://i.imgur.com/pKoHsUx.jpg). The name is みこと in Hiragana, (Mikoto, it's a character from [Railgun](https://en.wikipedia.org/wiki/A_Certain_Scientific_Railgun)).
+* 2021-06-08 @zhiayang from Discord managed to assemble a working prototype on JLCPCB ([most things seem to work, including bluetooth but looks like the antenna needs tuning](https://discord.com/channels/675924128108118016/718847575234445453/851478675811205150)).
+
+Midmount connector is soldered at home because JLCPCB didn't have those connectors (now they do, search for [C168688](https://jlcpcb.com/parts/componentSearch?isSearch=true&searchTxt=C168688) or [C168689](https://jlcpcb.com/parts/componentSearch?isSearch=true&searchTxt=C168689) for 1.6 and 1.0 mm accordingly). It's a 4-layer 1.6mm board with ENIG plating (JLCPCB has a bunch of weird restrictions - no 0.8mm for 4L, and no ENIG for 2L 0.8mm) following reference config 4 with the high voltage mode. All elements are 0402 or bigger (though JLCPCB has a bunch of [0201](https://jlcpcb.com/parts/componentSearch?isSearch=true&searchTxt=c270781) elements now). Costed about $80 for 2 pcs: [front](https://i.imgur.com/s041084.jpg), [back](https://i.imgur.com/DnyNBaR.jpg), [panel](https://i.imgur.com/pKoHsUx.jpg). The name is みこと in Hiragana, (Mikoto, it's a character from [Railgun](https://en.wikipedia.org/wiki/A_Certain_Scientific_Railgun)).
 
 ![sbs](https://i.imgur.com/JkkxtM3.jpg)
 
