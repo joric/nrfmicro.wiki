@@ -2,7 +2,7 @@ PCBA (Printed Circuit Board Assembly), or SMT (Surface Mount Technology) assembl
 
 * **As of 2 May 2020 PCBA branch got too much attention and went closed source. Please make your own board.**
 * It needs a quite a few iterations and months of time. Each iteration costed me around $50 (it's closer to $100 now).
-* A great starting point would be nRF52832-based [BlueNano 2.0](https://github.com/jpconstantineau/NRF52-Board/tree/master/BlueNano/BlueNano%202.0) (naked chip version).
+* A great starting point would be nRF52832-based [BlueNano f2.0](https://github.com/jpconstantineau/NRF52-Board/tree/master/BlueNano/BlueNano%202.0) (naked chip version).
 
 **Contents**
 - [TL;DR](#tldr)
@@ -57,7 +57,7 @@ It's a 4-layer 1.6mm board with ENIG plating (JLCPCB has a bunch of weird restri
 
 Midmount connector was soldered at home because JLCPCB didn't have those connectors (now they do, search for [C168688](https://jlcpcb.com/parts/componentSearch?isSearch=true&searchTxt=C168688) or [C168689](https://jlcpcb.com/parts/componentSearch?isSearch=true&searchTxt=C168689) for 1.6 and 1.0 mm accordingly). 
 
-Other pictures: [front](https://i.imgur.com/s041084.jpg), [back](https://i.imgur.com/DnyNBaR.jpg), [panel](https://i.imgur.com/pKoHsUx.jpg).
+More pictures: [front](https://i.imgur.com/s041084.jpg), [back](https://i.imgur.com/DnyNBaR.jpg), [panel](https://i.imgur.com/pKoHsUx.jpg).
 
 ![sbs](https://i.imgur.com/JkkxtM3.jpg)
 
