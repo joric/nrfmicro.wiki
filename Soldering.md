@@ -78,6 +78,11 @@ Soldering the module with a stencil:
 * https://www.aliexpress.com/item/1005002253807041.html Chinese JBC clone (uses T245 tips)
 * https://www.aliexpress.com/item/4001275345199.html T245 JBC soldering tips ($9 a pcs)
 
+My irons (I only use Bakon, don't really like other ones):
+
+![image](https://user-images.githubusercontent.com/852547/121731834-e199da00-cb0a-11eb-916e-24c5f14b62ef.png)
+
+
 ## References
 
 * https://likipiki.gitlab.io/posts/nrfbuild/ Гайд по сборке NRFMicro 1.4 (russian)
