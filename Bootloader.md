@@ -8,7 +8,7 @@ There's also a customized bootloader that blinks on reboot and supports OTA (map
 
 ## SWD Programmers
 
-To flash the bootloader you need either J-Link or ST-Link or the Bluepill board. Original J-Link is pretty expensive. Generic ST-Link needs [CMSIS-DAP](https://stackoverflow.com/a/52723152/1191438) patch or a new firmware. The cheapest option is a Bluepill board, flashed into a Blackmagic probe.
+To flash the bootloader you need J-Link or ST-Link or the Bluepill board or Raspberry Pi. Original J-Link is pretty expensive. Generic ST-Link needs [CMSIS-DAP](https://stackoverflow.com/a/52723152/1191438) patch or a new firmware. The cheapest option is a Bluepill board, flashed into a Blackmagic probe.
 
 ### Bluepill
 
@@ -102,6 +102,140 @@ Explanation: target 2 is protected and "mon erase_mass" is the only available co
 * Flash: `openocd -f interface/stlink.cfg -f target/nrf52.cfg -c "gdb_flash_program enable" -c "gdb_breakpoint_override hard" -c "init" -c "reset halt" -c "flash write_image erase ./bootloader.hex"`
 
 Mind that generic ST-Link needs [CMSIS-DAP](https://stackoverflow.com/a/52723152/1191438) patch (or you can flash it into a Blackmagic probe).
+
+## Flashing the nRF52's bootloader using Raspberry Pi's GPIO and OpenOCD
+
+Confirmed working on Raspberry Pi 3 Model B rev 1.3 with latest software / firmware at the time of the writing but should work on any other Raspberry Pi.
+
+You will need:
+
+* Raspberry Pi
+* USB cable to connect nRFMicro to Raspberry Pi
+* Two jumper wires to connect GPIO to nRFMicro
+
+### Preparation
+
+Connect your RPi to the Internet.
+
+##### Compiling OpenOCD
+Open terminal, run the following commands:
+
+```
+sudo apt update
+sudo apt install git autoconf libtool make pkg-config libusb-1.0-0 libusb-1.0-0-dev telnet
+git clone http://openocd.zylin.com/openocd
+cd openocd
+./bootstrap
+./configure --enable-bcm2835gpio
+make 
+sudo make install
+```
+NB that "make" command will take a long time.
+##### Creating RPi specific configuration
+```
+mkdir openocd-config 
+cd openocd-config 
+nano openocd.cfg
+```
+Paste the following contents comment / uncomment stuff for your particular setup and save the file:
+```
+adapter driver bcm2835gpio
+
+# Raspi1 peripheral_base address
+# bcm2835gpio_peripheral_base 0x20000000
+# Raspi2 and Raspi3 peripheral_base address
+bcm2835gpio_peripheral_base 0x3F000000
+# Raspi4 peripheral_base address 
+# bcm2835gpio_peripheral_base 0xFE000000
+
+
+# Raspi1 BCM2835: (700Mhz)
+# bcm2835gpio_speed_coeffs 113714 28
+# Raspi2 BCM2836 (900Mhz):
+# bcm2835gpio_speed_coeffs 146203 36
+# Raspi3 BCM2837 (1200Mhz): 
+bcm2835gpio_speed_coeffs 194938 48
+# Raspi4 BCM2711 (1500Mhz):
+# bcm2835gpio_speed_coeffs 236181 60
+
+# SWD GPIO set: swclk swdio
+bcm2835gpio_swd_nums 25 24
+
+transport select swd
+
+set CHIPNAME nrf52840
+source [find target/nrf52.cfg]
+
+# Uncomment & lower speed to address errors, defaults to 1000
+# adapter speed 800
+
+init
+targets
+reset halt
+
+```
+It's a good idea to download the bootloader to the same folder, I will go with the one linked above, namely pca10056_bootloader-0.2.11_s140_6.1.1.hex:
+
+`wget https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.2.11/pca10056_bootloader-0.2.11_s140_6.1.1.hex`
+
+You can use a more recent release, be sure to use the correct filename when flashing in that case. 
+
+##### Connecting nRFMicro to RPi
+
+* Connect nRFMicro using USB cable to one of RPi's USB ports.
+* Use two jumper wires to connect GPIO25 to SWC and GPIO24 to SWD. 
+
+You need to ensure a proper connection or maybe even to apply some pressure to the jumpers with your finger for it to work. If something's not working, check the physical connection or lower the adapter speed.
+
+#### Flashing the bootloader using OpenOCD
+
+##### Running OpenOCD
+
+Launch OpenOCD: `sudo openocd`
+
+If it's successfully connected, you'll see the following:
+```
+Open On-Chip Debugger 0.11.0+dev-00210-gbb81ec8bf-dirty (2021-06-11-18:27)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : BCM2835 GPIO JTAG/SWD bitbang driver
+Info : clock speed 802 kHz
+Info : SWD DPIDR 0x2ba01477
+Info : nrf52840.cpu: hardware has 6 breakpoints, 4 watchpoints
+Info : starting gdb server for nrf52840.cpu on 3333
+Info : Listening on port 3333 for gdb connections
+target halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x00000a80 msp: 0x20000400
+Info : Listening on port 6666 for tcl connections
+Info : Listening on port 4444 for telnet connections
+```
+Open another terminal instance and run: `telnet localhost 4444`
+
+You can check the chip state with: `targets`, banks with: `flash banks`, registers with: `reg`.
+
+##### Checking unlock state and unlocking
+My module arrived unlocked from the factory, so I can't tell whether you can unlock it with this method or not.
+
+You can check whether your chip is locked using: `nrf52840.dap apreg 1 0x0C`, if it outputs 1 means unlocked and 0 means locked. 
+Supposedly, you can unlock it with: `nrf52840.dap apreg 1 0x04 0x00000001` or `nrf52_recover`.
+
+##### Flashing the bootloader
+Erase the storage with: `nrf5 mass_erase`.
+
+To flash the bootloader, run the following command: `flash write_image pca10056_bootloader-0.2.11_s140_6.1.1.hex`
+You should see the following:
+```
+Padding image section 0 at 0x00000b00 with 1280 bytes
+Flash write discontinued at 0x00025de8, next section at 0x000f4000
+wrote 183992 bytes from file pca10056_bootloader-0.2.11_s140_6.1.1.hex in 1.870176s (96.076 KiB/s)
+```
+Verify the result: `flash verify_image pca10056_bootloader-0.2.11_s140_6.1.1.hex`. If it's successful, you are done.
+
+Reset the chip with `reset run`. 
+
+It should mount as USB storage and you'll be able to drag and drop or use wget download and flash the firmware.
+
 
 ## Linux guide
 
