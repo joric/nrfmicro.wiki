@@ -59,7 +59,8 @@ Midmount connector was soldered at home because JLCPCB didn't have those connect
 
 More pictures: [front](https://i.imgur.com/s041084.jpg), [back](https://i.imgur.com/DnyNBaR.jpg), [panel](https://i.imgur.com/pKoHsUx.jpg).
 
-![sbs](https://i.imgur.com/JkkxtM3.jpg)
+![image](https://user-images.githubusercontent.com/852547/121774374-a98ea780-cb9b-11eb-96a9-cf69da9a0604.png)
+
 
 ### JLCPCB parts
 
