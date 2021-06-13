@@ -71,13 +71,13 @@ If you're planning to use 18650 batteries, mind that nRFMicro/nicenano/bluemicro
 
 * https://www.aliexpress.com/item/32807032859.html (NCR18650B batteries with discharge protection)
 
-Those batteries are rare, they are about 5mm longer than normal 18650s and have a side wire (may be hidden).
-
-[![](http://img.youtube.com/vi/_G9t4btUbak/hqdefault.jpg)](https://youtu.be/_G9t4btUbak)
+Those batteries are rare, they are about 5mm longer than normal 18650s and have a side wire (may be hidden). You can use chargers with built-in discharge protection like [03962A](https://aliexpress.ru/wholesale?SearchText=03962A) but it lacks data lines of the USB port.
 
 Also you will probably need replacing PROG resistor from 10K to 2K to boost charging current to 500 mA (100 mA just takes 5 times longer to charge, e.g. 100 mA charger takes 35 hours to charge the 3500 mAh battery, 500 mA charger takes 7 hours).
 
-You can use chargers with built-in discharge protection like [03962A](https://aliexpress.ru/wholesale?SearchText=03962A) but it lacks data lines of the USB port.
+Expensive 18650 batteries with the built-in protection circuit (video):
+
+[![](http://img.youtube.com/vi/_G9t4btUbak/hqdefault.jpg)](https://youtu.be/_G9t4btUbak)
 
 ## Non-chargeable batteries
 
