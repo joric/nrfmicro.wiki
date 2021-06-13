@@ -73,7 +73,7 @@ If you're planning to use 18650 batteries, mind that nRFMicro/nicenano/bluemicro
 
 Those batteries are rare, they are about 5mm longer than normal 18650s and have a side wire (may be hidden).
 
-![image](https://user-images.githubusercontent.com/852547/117938438-7a78e200-b320-11eb-8f1e-1397a10e51fe.png)
+[![](http://img.youtube.com/vi/_G9t4btUbak/hqdefault.jpg)](https://youtu.be/_G9t4btUbak)
 
 Also you will probably need replacing PROG resistor from 10K to 2K to boost charging current to 500 mA (100 mA just takes 5 times longer to charge, e.g. 100 mA charger takes 35 hours to charge the 3500 mAh battery, 500 mA charger takes 7 hours).
 
