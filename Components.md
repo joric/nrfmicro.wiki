@@ -38,7 +38,7 @@ Choose components with the largest forward current and smallest QC (leak), e.g. 
 If you don't have proper resistors:
 
 * 100K in the power selector may be replaced with 820K or 2M, it only affects opening time (t = 3nC/5V*2M = ~1200uS)
-* 10K in the charger may be replaced to 2K (100 mA vs 500 mA charging current for large batteries, ImA = 1000/rK)
+* 10K in the charger may be replaced to 2K so you get 500 mA charging current for large batteries (I=1000/R)
 
 ## Looting
 
