@@ -23,6 +23,7 @@ If you're not too skilled at soldering there are stores that sell compatible wir
 * https://mechboards.co.uk
 * https://splitkb.com
 * https://dailyclack.com
+* https://www.tokopedia.com/ampastore
 
 See [[Alternatives]] article about alternative boards.
 
