@@ -76,7 +76,7 @@ Soldering the module with a stencil:
 * https://www.aliexpress.com/item/1005002074028476.html "BGA Demolition plate", 220V/50Hz, 260+/-10 C, untested
 * https://www.aliexpress.com/item/32629603875.html GJ-8018LCD, cheap alternative fan, built in PSU (real bad)
 * https://www.aliexpress.com/item/1005001868376803.html SH72, cheap $11 soldering iron (T13 tips, needs 12-24V PSU)
-* https://www.aliexpress.com/item/1005002253807041.html Chinese JBC clone (uses T245 tips)
+* https://www.aliexpress.com/item/1005002253807041.html Chinese JBC station $50 clone (uses T245 tips)
 * https://www.aliexpress.com/item/4001275345199.html T245 JBC soldering tips ($9 a pcs)
 
 My irons (I only use Bakon, don't really like other ones):
