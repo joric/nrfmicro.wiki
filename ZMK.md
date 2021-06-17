@@ -89,6 +89,8 @@ See my article about trackpoints: https://github.com/joric/jorne/wiki/Trackpoint
 2. all trackpoints are ps/2 and there's no ps/2 support in ZMK (there's ps/2 driver in zephyr though)
     * https://docs.zephyrproject.org/latest/reference/peripherals/ps2.html (Zephyr ps/2 driver)
 
+TL;DR: trackpoints work with ps/2 Arduino library at 3.3V just fine. There's no ZMK support just yet.
+
 ### ZMK hardware design guide
 
 Super cool guide by @ebastier (features Holyiot 18010 and overdischarge protection for 18650s)
