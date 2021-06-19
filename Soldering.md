@@ -54,8 +54,7 @@ You can use this firmware file to test GPIO (you need to flash the bootloader fi
 
 Note that blinker only blinks on nRFMicro-related GPIOs, it doesn't blink on ALL GPIOs, so it can't be used for other boards.
 
-Use any spare through-hole LED for testing. Connect LED+ to VCC pin and test all the Pro Micro GPIO pins consequently via 1K resistor. If it doesn't blink, it's mostly bad soldering on the underside pads. To fix underside pads, use fine soldering tip (such as T12-ILS) to reach inner pads via holes on the back side, add more flux, add more solder and heat them well to fill the gaps.
-
+Use any spare through-hole LED for testing. Connect LED+ to VCC pin and test all the Pro Micro GPIO pins consequently via 1K resistor. If it doesn't blink, it's mostly bad soldering on the underside pads. To reach underside pads through the holes, use fine soldering tip (such as T12-ILS) or a piece of 0.2-0.3 mm wire, add more flux, add more solder, and heat them well to fill the gaps.
 
 ## Videos
 
