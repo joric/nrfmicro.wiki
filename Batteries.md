@@ -13,7 +13,6 @@
     - [Discharge rates](#discharge-rates)
   * [Disabling the charger](#disabling-the-charger)
   * [Other chargers](#other-chargers)
-  * [LDO leak issue](#ldo-leak-issue)
 - [Battery Life](#battery-life)
   * [QMK](#qmk)
   * [Bluemicro](#bluemicro)
@@ -198,32 +197,6 @@ Sadly MCP73811 are kind of rare and expensive, the cheapest I could find cost $0
 * There's a whole bunch of SOT-23-5 chargers it seems ([TP4054, TP4055, TP4065](https://www.aliexpress.com/item/4001017358928.html)), all SOT-23-5 all MCP73831 clones. Using MCP73831 at the time probably was a bad decision, it's just that Adafruit feather uses it. It's worth to go with TP4054 next time. The cheapest substitute with the english datasheet is LN2054Y42AMR.
 
 * You could try to get rid of the battery measuring voltage divider altogether (minus 2 resistors) and use internal input [VDDHDIV5](https://devzone.nordicsemi.com/f/nordic-q-a/46513/how-to-measure-battery-voltage-4-2v-3-0v-without-external-resistors-on-nrf52840) of SAADC (still needs 10 uH inductor for the high voltage mode). Sadly, without the divider you can't measure the battery when the USB is on because power selector switches to USB.
-
-### LDO leak issue
-
-AP2112K 3.3V LDO leaks around 55uA in work load (0.055mA, 100 mAh in 2.5 months):
-
-![](https://i.imgur.com/s5Yrfge.jpg)
-
-Note the internal 3M pulldown that is responsible for about 1.5 uA of the overall 55uA leak:
-
-![](https://i.imgur.com/al3XEEg.png)
-
-If you're strapped on space/money you can use the xc6220, which pulls around 8uA in PS (Power Saving) mode. Much better than the ~55uA of the ap2112k. xc6220 can also output more amperage.
-
-If you have the space and money, there's a big line of TI Buck and Buck/Boost switching regulators that have very low quiescient power 4-30uA, which means you keep low power use when sleeping, but when running, you get efficiency in the 90%s, which is quite good compared to the ap2112k/xc6220. Check TIs website or look for TPS62/TPS63 lines of products.
-
-XC6220 seems promising. Haven't tried it yet. It's SOT-23-5 with the same pinout. It supports HS (High Speed) and PS (Power Saving, ~1-10mA range) modes.
-
-* https://www.torexsemi.com/file/xc6220/XC6220.pdf
-
-![](https://i.imgur.com/DCtBgaC.png)
-
-* https://www.aliexpress.com/item/4000271612572.html XC6220B331MR-G, AP2112K-3.3 substitute (8uA vs 55uA leak).
-
-Methods preventing reverse current in LDOs:
-
-* https://e2e.ti.com/blogs_/b/powerhouse/archive/2018/07/25/ldo-basics-preventing-reverse-current-in-ldos
 
 ## Battery Life
 
