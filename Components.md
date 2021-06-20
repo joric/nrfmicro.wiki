@@ -73,10 +73,13 @@ Bluetooth transmission is about 1.2-1.6 mA peak so we're mostly going to be in t
 
 * https://www.aliexpress.com/item/4000271612572.html XC6220B331MR-G, AP2112K-3.3 substitute (8uA vs 55uA leak).
 
+#### Misc
+
+Looking at the graphs makes the xc6504 even more interesting though, seems like for 1-2 mA Bluetooth transmissions it could actually be as low as 1 uA working current, and the xc6504 is quite cheap on lcsc.
+
 Methods preventing reverse current in LDOs:
 
 * https://e2e.ti.com/blogs_/b/powerhouse/archive/2018/07/25/ldo-basics-preventing-reverse-current-in-ldos
-
 
 ## Looting
 
