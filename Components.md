@@ -42,6 +42,35 @@ If you don't have proper resistors:
 * 100K in the power selector may be replaced with 820K or 2M, it only affects opening time (t = 3nC/5V*2M = ~1200uS)
 * 10K in the charger (100 mA current) may be replaced to 2K (max) if you have > 500 mAh batteries (1C rate is 1000/R)
 
+### LDO
+
+AP2112K 3.3V LDO leaks around 55uA in work load (0.055mA, 100 mAh in 2.5 months):
+
+![](https://i.imgur.com/s5Yrfge.jpg)
+
+Note the internal 3M pulldown that is responsible for about 1.5 uA of the overall 55uA leak:
+
+![](https://i.imgur.com/al3XEEg.png)
+
+If you're strapped on space/money you can use the xc6220, which pulls around 8uA in PS (Power Saving) mode. Much better than the ~55uA of the ap2112k. xc6220 can also output more amperage.
+
+If you have the space and money, there's a big line of TI Buck and Buck/Boost switching regulators that have very low quiescient power 4-30uA, which means you keep low power use when sleeping, but when running, you get efficiency in the 90%s, which is quite good compared to the ap2112k/xc6220. Check TIs website or look for TPS62/TPS63 lines of products.
+
+XC6220 seems promising. Haven't tried it yet. It's SOT-23-5 with the same pinout. It supports HS (High Speed) and PS (Power Saving, ~1-10mA range) modes.
+
+* https://www.torexsemi.com/file/xc6220/XC6220.pdf
+
+![image](https://user-images.githubusercontent.com/852547/122690340-617a1f80-d242-11eb-98cf-1aceec55da8c.png)
+
+![](https://i.imgur.com/DCtBgaC.png)
+
+* https://www.aliexpress.com/item/4000271612572.html XC6220B331MR-G, AP2112K-3.3 substitute (8uA vs 55uA leak).
+
+Methods preventing reverse current in LDOs:
+
+* https://e2e.ti.com/blogs_/b/powerhouse/archive/2018/07/25/ldo-basics-preventing-reverse-current-in-ldos
+
+
 ## Looting
 
 You can salvage a few parts from the old computer motherboards (they are mostly unrelated to nRFMicro):
