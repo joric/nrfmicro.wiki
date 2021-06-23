@@ -15,8 +15,8 @@ There are also mostly untested experimental branches. USB-C PCB edge connector (
 regular Pro Micro is 3.75 mm).
 
 * https://github.com/joric/nrfmicro/tree/devel-1.4-pcb-connector (PCB connector, no switch, ~3.2 mm, [tested](https://user-images.githubusercontent.com/852547/118369875-97cadc00-b5be-11eb-94eb-f19a87e1503f.png))
-* https://github.com/joric/nrfmicro/tree/devel-1.4-switch-bottom (PCB connector, switch at the bottom, ~4.6 mm)
-* https://github.com/joric/nrfmicro/tree/devel-1.4-switch-middle (PCB connector, switch at the middle, ~4.6 mm)
+* https://github.com/joric/nrfmicro/tree/devel-1.4-switch-bottom (PCB connector, switch at the bottom, ~4.6 mm, [tested(https://user-images.githubusercontent.com/852547/123136885-ddf04680-d46c-11eb-99ca-936d6bf064fb.png))
+* https://github.com/joric/nrfmicro/tree/devel-1.4-switch-middle (PCB connector, switch at the middle, ~4.6 mm, [tested](https://user-images.githubusercontent.com/852547/123136957-efd1e980-d46c-11eb-940c-0067e7e4a33c.png))
 * https://github.com/joric/nrfmicro/tree/devel-1.4-topmount (top-mount USB-C, switch on top, ~6.2 mm, [tested](https://user-images.githubusercontent.com/852547/118369925-c943a780-b5be-11eb-8dc3-f4ac2ac683e5.png))
 
 ## Bill of materials
