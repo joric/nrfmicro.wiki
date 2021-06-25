@@ -44,8 +44,6 @@ Choose components with the largest forward current and smallest QC (leak), e.g. 
 
 ### LDO
 
-There's a controversy about quescent current vs total supply current. Some manufacturers list qC with disabled Ven which never happens.
-
 #### AP2112K
 
 AP2112K 3.3V LDO leaks around 55uA in work load (0.055mA, 100 mAh in 2.5 months):
