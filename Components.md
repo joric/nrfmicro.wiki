@@ -61,7 +61,7 @@ If you have the space and money, there's a big line of TI Buck and Buck/Boost sw
 #### XC6220
 
 XC6220 seems promising. It's SOT-23-5 with the same pinout. It supports HS (High Speed) and PS (Power Saving, ~1-10mA range) modes.
-Bluetooth transmission is about 1.2-1.6 mA peak so we're mostly going to be in the PS mode I guess.
+Bluetooth transmission is about 1.2-1.6 mA peak so we're mostly going to be in the PS mode.
 
 * https://www.torexsemi.com/file/xc6220/XC6220.pdf
 
