@@ -79,9 +79,13 @@ Soldering the module with a stencil:
 * https://www.aliexpress.com/item/1005002320322860.html Chinese JBC station $50 clone (uses medium T245 tips)
 * https://www.aliexpress.com/item/4001275345199.html T245 JBC soldering tips ($9 a pcs)
 
-My irons (I only use T12 Bakon, don't really like other ones, they are too long to be precise, you can try T245 JBC clone also):
+My irons (I only use T12 Bakon, don't really like other ones:
 
 ![image](https://user-images.githubusercontent.com/852547/121731834-e199da00-cb0a-11eb-916e-24c5f14b62ef.png)
+
+You can try T210 JBC clone also, it's almost 2x shorter than the shortest T12 and has 0.1-0.2 mm tips:
+
+[![image](https://user-images.githubusercontent.com/852547/123430332-7f98a480-d5e1-11eb-9b7d-df02a2004b69.png)](https://youtu.be/sOGBCYPA8_4?t=522)
 
 
 ## References
