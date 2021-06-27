@@ -19,6 +19,8 @@ regular Pro Micro is 3.75 mm).
 * https://github.com/joric/nrfmicro/tree/devel-1.4-switch-middle (PCB connector, switch at the middle, ~4.6 mm, [tested](https://user-images.githubusercontent.com/852547/123136957-efd1e980-d46c-11eb-940c-0067e7e4a33c.png))
 * https://github.com/joric/nrfmicro/tree/devel-1.4-topmount (top-mount USB-C, switch on top, ~6.2 mm, [tested](https://user-images.githubusercontent.com/852547/118369925-c943a780-b5be-11eb-8dc3-f4ac2ac683e5.png))
 
+Album with experimental branches: https://imgur.com/a/9GKIXj0
+
 ## Bill of materials
 
 This revision essentially uses [[nRFMicro 1.3]] components plus a red LED for the charger and an optional crystal.
