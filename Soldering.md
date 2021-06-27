@@ -87,8 +87,6 @@ My irons (I only use T12 Bakon, don't really like other ones:
 
 You can try T210 JBC clone also, it's almost 2x shorter than the shortest T12 and has 0.1-0.2 mm tips:
 
-You can buy it here (it's just $56: https://www.aliexpress.com/item/1005002253807041.html)
-
 [![image](https://user-images.githubusercontent.com/852547/123534212-eaa6c000-d734-11eb-8e3f-4ceccb86c5d4.png)](https://youtu.be/sOGBCYPA8_4?t=522)
 
 
