@@ -13,8 +13,7 @@ like this one: https://www.aliexpress.com/item/1005002074028476.html
 
 Modules might need sanding off ~0.1 mm from the sides before soldering  (see [nRFMicro 1.2 reversibility issues](https://github.com/joric/nrfmicro/wiki/nRFMicro-1.2#reversibility-issues)).
 
-[![](http://img.youtube.com/vi/ckfX9zsFPag/hqdefault.jpg)](https://youtu.be/ckfX9zsFPag)
-
+[![](https://user-images.githubusercontent.com/852547/123533948-e2e61c00-d732-11eb-8cf2-7b2a54e32f14.png)](https://youtu.be/ckfX9zsFPag)
 
 ### Unshielding the module
 
