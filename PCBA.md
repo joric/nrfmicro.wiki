@@ -61,6 +61,9 @@ More pictures: [front](https://i.imgur.com/s041084.jpg), [back](https://i.imgur.
 
 ![image](https://user-images.githubusercontent.com/852547/121774374-a98ea780-cb9b-11eb-96a9-cf69da9a0604.png)
 
+The panel looks like this:
+
+![image](https://i.imgur.com/pKoHsUx.png)
 
 ### JLCPCB parts
 
