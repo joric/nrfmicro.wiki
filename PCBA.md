@@ -39,7 +39,7 @@ The cheapest factory for now is JLCPCB. Board size is 20x20mm minimum so add too
 
 ### nRFNano
 
-* 2021-01-28 This 2-layer HASL board was fully built by JLCPCB using JLCPCB website (no e-mail interaction at all).
+* 2021-01-28 This 1mm thick 2-layer HASL board was fully built by JLCPCB using JLCPCB website (no e-mail interaction at all).
 
 #### Video
 
