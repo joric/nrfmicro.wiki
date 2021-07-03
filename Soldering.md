@@ -11,9 +11,11 @@ Inner pads use through-holes for hand-soldering. Pre-tin and flux all the pads b
 My latest way to solder the modules is to use stencil, soldering paste and a hot air reflow gun but I still have to fix all the inner pads with T12-ILS tip because hot air gun can't heat up the PCB evenly so it ends resting on a cold paste underneath. You can try either a reflow oven or a heating plate 
 like this one: https://www.aliexpress.com/item/1005002074028476.html
 
-Modules might need sanding off ~0.1 mm from the sides before soldering  (see [nRFMicro 1.2 reversibility issues](https://github.com/joric/nrfmicro/wiki/nRFMicro-1.2#reversibility-issues)). Video:
+Modules might need sanding off ~0.1 mm from the sides before soldering. They are a little bit too wide ([picture](https://i.imgur.com/0ePD3N0.jpg)) to fit between two PLC headers when the board is flipped.
 
-[![](https://user-images.githubusercontent.com/852547/123533948-e2e61c00-d732-11eb-8cf2-7b2a54e32f14.png)](https://youtu.be/ckfX9zsFPag)
+#### Video
+
+[![](http://img.youtube.com/vi/ckfX9zsFPag/hqdefault.jpg)](https://youtu.be/ckfX9zsFPag)
 
 ### Unshielding the module
 
