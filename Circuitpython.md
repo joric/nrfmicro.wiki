@@ -6,7 +6,7 @@ Download nRFMicro .uf2 firmware here (I [forked](https://github.com/joric/circui
 
 * [adafruit-circuitpython-nrfmicro-en_US-6.0.0-beta.2.uf2](https://github.com/joric/circuitpython/releases/download/nrfmicro/adafruit-circuitpython-nrfmicro-en_US-6.0.0-beta.2.uf2) (includes precompiled BLE/HID/OLED/Neopixel modules)
 
-To flash this firmware just press reset twice within 500 ms and copy this firmware to the USB drive.
+To flash the firmware just press reset twice within 500 ms and copy .uf2 file to the USB drive.
 
 ## Examples
 
