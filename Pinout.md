@@ -165,11 +165,16 @@ AD23|VDD|Power||Power supply|
 
 ## E73-2G4M08S1C Schematic
 
+* http://www.ebyte.com/en/downpdf.aspx?id=445 (E73-2G4M08S1C schematic and notes)
+
 ![](https://i.imgur.com/RRqmXEO.jpg)
+
+## E73-2G4M08S1CX Schematic
+
+* https://www.ebyte.com/downpdf.aspx?id=1320 (E73-2G4M08S1CX schematic and notes)
+
+E73-2G4M08S1CX schematic (with the external antenna) is IDENTICAL. Does not need an extra XTAL or anything.
 
 ## References
 
 * https://infocenter.nordicsemi.com/pdf/nRF52840_PS_v1.1.pdf (nRF52840 Product Specification)
-* http://www.ebyte.com/en/downpdf.aspx?id=445 (E73-2G4M08S1C schematic and notes)
-
-
