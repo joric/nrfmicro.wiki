@@ -25,6 +25,11 @@ Album with experimental branches: https://imgur.com/a/9GKIXj0
 
 This revision essentially uses [[nRFMicro 1.3]] components plus a red LED for the charger and an optional crystal.
 
+**Upd.** There's currently shortage of E73 2G4M08S1C so there are alternative modules arrived lately:
+
+* https://aliexpress.ru/wholesale?SearchText=E73%25202G4M08S1X - needs external antenna with IPEX connector.
+* https://aliexpress.ru/wholesale?SearchText=E73%25202G4M08S1C - nRF52833-based (no Python). Lacks pin 1.11 (D0).
+
 Name | LCSC PN | Qty | Package | Value | Description | Aliexpress
 ---|---|:-:|---|---|---|---
 U1   |C356849|1|SMD|2G4M08S1C|E73 nRF52840|[$3-$5 / 1](https://www.aliexpress.com/wholesale?SearchText=E73%202G4M08S1C)
