@@ -181,11 +181,9 @@ E73-2G4M08S1CX schematic (with the external antenna) is IDENTICAL. Does not need
 
 nRF52833 based so no Python. Lacks pin 1.11 so it's not 100% compatible. Also no DCCH so no HV mode.
 
-nRF52840 and nRF52833 side by side:
-
 ![image](https://user-images.githubusercontent.com/852547/124606915-cbbbd280-de86-11eb-820c-d90f90dd6302.png)
 
-Since pad 1 - P1.11 is NC - Not Connected on S1E, you could try adding a connection from P1.04 to P1.11:
+Since pad 1 - P1.11 is NC - Not Connected on S1E, you can add a connection from P1.04 to P1.11:
 
 ![image](https://user-images.githubusercontent.com/852547/124607864-abd8de80-de87-11eb-9d06-b0a08cc4beb2.png)
 
