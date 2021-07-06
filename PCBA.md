@@ -150,10 +150,9 @@ NRF52840-QIAA-R, 5 Dec 2020, JLCPCB | NRF52840-QIAA-R, 24 Apr 2021, JLCPCB
 ---|---
 ![image](https://user-images.githubusercontent.com/852547/117526586-a2460e00-afdf-11eb-893e-c54994727ec9.png) | ![image](https://user-images.githubusercontent.com/852547/117526501-04eada00-afdf-11eb-8156-60e5c66c66ef.png)
 
-* 6 Jul 2021, they cost $9.55 now and mostly out of stock https://jlcpcb.com/parts/componentSearch?searchTxt=nrf52840
+* 6 Jul 2021, they cost $9.55 now and almost out of stock https://jlcpcb.com/parts/componentSearch?searchTxt=nrf52840
 
-![image](https://user-images.githubusercontent.com/852547/124613548-c6fa1d00-de8c-11eb-9351-d8d146e6b1f8.png)
-
+![image](https://user-images.githubusercontent.com/852547/124613825-14768a00-de8d-11eb-8d80-516e0adc5f1a.png)
 
 Note nRF52840 doesn't need in-pad-vias, just can short a few pads to route out reset, etc. (see [nRF52840 dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle)). I've managed to do that with 0.15 tracks, 0.15 spacing, 0.6 vias and 0.3 via drills.
 
