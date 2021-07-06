@@ -179,7 +179,11 @@ E73-2G4M08S1CX schematic (with the external antenna) is IDENTICAL. Does not need
 
 * https://www.ebyte.com/en/downpdf.aspx?id=1035
 
-nRF52833 based so no Python. Lacks pin 1.11 so it's not 100% compatible. Would need wire jumper and firmware patch.
+nRF52833 based so no Python. Lacks pin 1.11 so it's not 100% compatible. Would need wire jumper and firmware patch. Also no HV mode.
+
+nRF52840 and nRF52833 side by side:
+
+![image](https://user-images.githubusercontent.com/852547/124606915-cbbbd280-de86-11eb-820c-d90f90dd6302.png)
 
 ## References
 
