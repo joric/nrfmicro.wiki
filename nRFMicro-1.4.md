@@ -28,7 +28,7 @@ This revision essentially uses [[nRFMicro 1.3]] components plus a red LED for th
 **Upd.** There's currently shortage of E73 2G4M08S1C so there are alternative modules arrived lately:
 
 * [2G4M08S1CX](https://aliexpress.ru/wholesale?SearchText=2G4M08S1CX) - needs external antenna with IPEX connector.
-* [2G4M08S1E](https://aliexpress.ru/wholesale?SearchText=2G4M08S1E) - nRF52833-based (half the Flash, so no Python). Lacks pin 1.11 (D0).
+* [2G4M08S1E](https://aliexpress.ru/wholesale?SearchText=2G4M08S1E) - nRF52833-based (half the Flash, so no Python). Lacks pin 1.11 (D0) (see [[Pinout]]).
 
 Name | LCSC PN | Qty | Package | Value | Description | Aliexpress
 ---|---|:-:|---|---|---|---
