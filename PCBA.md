@@ -150,6 +150,11 @@ NRF52840-QIAA-R, 5 Dec 2020, JLCPCB | NRF52840-QIAA-R, 24 Apr 2021, JLCPCB
 ---|---
 ![image](https://user-images.githubusercontent.com/852547/117526586-a2460e00-afdf-11eb-893e-c54994727ec9.png) | ![image](https://user-images.githubusercontent.com/852547/117526501-04eada00-afdf-11eb-8156-60e5c66c66ef.png)
 
+* 6 Jul 2021, they cost $9.55 now and mostly out of stock https://jlcpcb.com/parts/componentSearch?searchTxt=nrf52840
+
+![image](https://user-images.githubusercontent.com/852547/124613548-c6fa1d00-de8c-11eb-9351-d8d146e6b1f8.png)
+
+
 Note nRF52840 doesn't need in-pad-vias, just can short a few pads to route out reset, etc. (see [nRF52840 dongle](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-Dongle)). I've managed to do that with 0.15 tracks, 0.15 spacing, 0.6 vias and 0.3 via drills.
 
 You can route all the pins if you cut out the rectangle in the middle. it does nothing aside from heat dissipation, you can trim it substantially (don't forget to put 4x4 grid of ground vias to this polygon for better shielding/thermal mass).
