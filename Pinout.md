@@ -165,15 +165,21 @@ AD23|VDD|Power||Power supply|
 
 ## E73-2G4M08S1C Schematic
 
-* http://www.ebyte.com/en/downpdf.aspx?id=445 (E73-2G4M08S1C schematic and notes)
+* http://www.ebyte.com/en/downpdf.aspx?id=445
 
 ![](https://i.imgur.com/RRqmXEO.jpg)
 
 ## E73-2G4M08S1CX Schematic
 
-* https://www.ebyte.com/downpdf.aspx?id=1320 (E73-2G4M08S1CX schematic and notes)
+* https://www.ebyte.com/downpdf.aspx?id=1320
 
 E73-2G4M08S1CX schematic (with the external antenna) is IDENTICAL. Does not need an extra XTAL or anything.
+
+## E73-2G4M08S1E Schematic
+
+* https://www.ebyte.com/en/downpdf.aspx?id=1035
+
+nRF52833 based so no Python. Lacks pin 1.11 so it's not 100% compatible. Would need wire jumper and firmware patch.
 
 ## References
 
