@@ -171,17 +171,17 @@ AD23|VDD|Power||Power supply|
 ## Alternative modules
 ### E73-2G4M08S1CX
 
-* https://www.ebyte.com/downpdf.aspx?id=1320
-
 E73-2G4M08S1CX schematic (with the external antenna) is IDENTICAL. Does not need an extra XTAL or anything.
+
+* https://www.ebyte.com/downpdf.aspx?id=1320
 
 Aliexpress: https://aliexpress.ru/wholesale?SearchText=2G4M08S1CX
 
 ### E73-2G4M08S1E
 
-* https://www.ebyte.com/en/downpdf.aspx?id=1035
-
 nRF52833-based (half the Flash, so no Python). Lacks pin 1.11 so it's not 100% compatible. Also no DCCH so no HV mode.
+
+* https://www.ebyte.com/en/downpdf.aspx?id=1035
 
 Aliexpress: https://aliexpress.ru/wholesale?SearchText=2G4M08S1E
 
