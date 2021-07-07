@@ -41,7 +41,7 @@ Choose components with the largest forward current and smallest QC (leak), e.g. 
 There's currently shortage of E73 2G4M08S1C so there are alternative modules arrived lately:
 
 * [2G4M08S1CX](https://aliexpress.ru/wholesale?SearchText=2G4M08S1CX) - needs external antenna with IPEX connector.
-* [2G4M08S1E](https://aliexpress.ru/wholesale?SearchText=2G4M08S1E) - nRF52833-based (half the Flash, so no Python). Lacks pin 1.11 (D0), needs wire jumper (see [[Pinout#e73-2g4m08s1e-schematic]]).
+* [2G4M08S1E](https://aliexpress.ru/wholesale?SearchText=2G4M08S1E) - nRF52833-based (half Flash, no Python). Lacks 1.11 (D0), needs wire jumper (see [[Pinout#e73-2g4m08s1e]]).
 
 ### Resistors
 
