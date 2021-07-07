@@ -175,11 +175,15 @@ AD23|VDD|Power||Power supply|
 
 E73-2G4M08S1CX schematic (with the external antenna) is IDENTICAL. Does not need an extra XTAL or anything.
 
+Aliexpress: https://aliexpress.ru/wholesale?SearchText=2G4M08S1E
+
 ## E73-2G4M08S1E Schematic
 
 * https://www.ebyte.com/en/downpdf.aspx?id=1035
 
 nRF52833-based (half the Flash, so no Python). Lacks pin 1.11 so it's not 100% compatible. Also no DCCH so no HV mode.
+
+Aliexpress: https://aliexpress.ru/wholesale?SearchText=2G4M08S1CX
 
 ![image](https://user-images.githubusercontent.com/852547/124606915-cbbbd280-de86-11eb-820c-d90f90dd6302.png)
 
