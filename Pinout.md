@@ -154,7 +154,6 @@ AD23|VDD|Power||Power supply|
 
 * https://github.com/adafruit/Adafruit_nRF52_Bootloader#how-to-use
 
-
 ### E73-2G4M08S1C Pinout
 
 ![E73-2G4M08S1C Pinout](https://i.imgur.com/E21XkfW.jpg)
@@ -169,7 +168,8 @@ AD23|VDD|Power||Power supply|
 
 ![](https://i.imgur.com/RRqmXEO.jpg)
 
-## E73-2G4M08S1CX Schematic
+## Alternative modules
+### E73-2G4M08S1CX
 
 * https://www.ebyte.com/downpdf.aspx?id=1320
 
@@ -177,7 +177,7 @@ E73-2G4M08S1CX schematic (with the external antenna) is IDENTICAL. Does not need
 
 Aliexpress: https://aliexpress.ru/wholesale?SearchText=2G4M08S1CX
 
-## E73-2G4M08S1E Schematic
+### E73-2G4M08S1E
 
 * https://www.ebyte.com/en/downpdf.aspx?id=1035
 
@@ -190,8 +190,6 @@ Aliexpress: https://aliexpress.ru/wholesale?SearchText=2G4M08S1E
 Since pad 1 - P1.11 is NC - Not Connected on E73-2G4M08S1E, you can add a connection from P1.04 to P1.11:
 
 ![image](https://user-images.githubusercontent.com/852547/124796039-25e19400-df6a-11eb-873c-497b595989c5.png)
-
-
 
 So it would still need PCB mod (or a wire jumper) and a firmware patch.
 
