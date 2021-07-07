@@ -189,7 +189,8 @@ Aliexpress: https://aliexpress.ru/wholesale?SearchText=2G4M08S1E
 
 Since pad 1 - P1.11 is NC - Not Connected on E73-2G4M08S1E, you can add a connection from P1.04 to P1.11:
 
-![image](https://user-images.githubusercontent.com/852547/124795866-f894e600-df69-11eb-8479-cd1ea04d66e8.png)
+![image](https://user-images.githubusercontent.com/852547/124796039-25e19400-df6a-11eb-873c-497b595989c5.png)
+
 
 
 So it would still need PCB mod (or a wire jumper) and a firmware patch.
