@@ -45,7 +45,7 @@ There's currently shortage of E73 2G4M08S1C so there are alternative modules arr
 
 You can buy E73-compatible IPEX-I antennas here:
 
-* https://www.aliexpress.com/item/4000141195687.html (1 pcs)
+* https://www.aliexpress.com/item/4001282492257.html (1 pcs)
 * https://www.aliexpress.com/item/4000141195687.html (10 pcs)
 
 ### Resistors
