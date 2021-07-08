@@ -169,6 +169,9 @@ AD23|VDD|Power||Power supply|
 ![](https://i.imgur.com/RRqmXEO.jpg)
 
 ## Alternative modules
+
+See [[Components#alternative-modules]] for prices and links to IPEX antennas and stuff.
+
 ### E73-2G4M08S1CX
 
 E73-2G4M08S1CX schematic (with the IPEX antenna) is IDENTICAL. Does not need an extra XTAL or anything.
