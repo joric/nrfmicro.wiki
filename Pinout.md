@@ -175,22 +175,11 @@ E73-2G4M08S1CX schematic (with the IPEX antenna) is IDENTICAL. Does not need an 
 
 * https://www.ebyte.com/downpdf.aspx?id=1320
 
-Aliexpress: https://aliexpress.ru/wholesale?SearchText=2G4M08S1CX
-
-IPEX connector description on the ebyte taobao page:
-
-![image](https://user-images.githubusercontent.com/852547/124848289-01aba480-dfb6-11eb-93b7-fbc9c9377246.png)
-
-![image](https://user-images.githubusercontent.com/852547/124848499-69fa8600-dfb6-11eb-9cf2-7db1254f28b5.png)
-
-
 ### E73-2G4M08S1E
 
 nRF52833-based (half the Flash, so no Python). Lacks pin 1.11 so it's not 100% compatible. Also no DCCH so no HV mode.
 
 * https://www.ebyte.com/en/downpdf.aspx?id=1035
-
-Aliexpress: https://aliexpress.ru/wholesale?SearchText=2G4M08S1E
 
 ![image](https://user-images.githubusercontent.com/852547/124606915-cbbbd280-de86-11eb-820c-d90f90dd6302.png)
 
