@@ -171,11 +171,18 @@ AD23|VDD|Power||Power supply|
 ## Alternative modules
 ### E73-2G4M08S1CX
 
-E73-2G4M08S1CX schematic (with the external antenna) is IDENTICAL. Does not need an extra XTAL or anything.
+E73-2G4M08S1CX schematic (with the IPEX antenna) is IDENTICAL. Does not need an extra XTAL or anything.
 
 * https://www.ebyte.com/downpdf.aspx?id=1320
 
 Aliexpress: https://aliexpress.ru/wholesale?SearchText=2G4M08S1CX
+
+IPEX connector description on the ebyte taobao page:
+
+![image](https://user-images.githubusercontent.com/852547/124848289-01aba480-dfb6-11eb-93b7-fbc9c9377246.png)
+
+![image](https://user-images.githubusercontent.com/852547/124848499-69fa8600-dfb6-11eb-9cf2-7db1254f28b5.png)
+
 
 ### E73-2G4M08S1E
 
