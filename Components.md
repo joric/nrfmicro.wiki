@@ -43,6 +43,8 @@ There's currently shortage of E73 2G4M08S1C so there are alternative modules arr
 * [2G4M08S1CX](https://aliexpress.ru/wholesale?SearchText=2G4M08S1CX) - needs external antenna with IPEX connector.
 * [2G4M08S1E](https://aliexpress.ru/wholesale?SearchText=2G4M08S1E) - nRF52833-based (half Flash, no Python). Lacks 1.11 (D0), needs wire jumper (see [[Pinout#e73-2g4m08s1e]]).
 
+You can buy E73-compatible antennas here: https://www.aliexpress.com/item/4000141195687.html
+
 ### Resistors
 
 * 100K in the power selector may be replaced with 820K or 2M, it only affects opening time (t = 3nC/5V*2M = ~1200uS)
