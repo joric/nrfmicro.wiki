@@ -89,6 +89,14 @@ Revision 1.0:
 * Regulator: AP2112K (code G3P, up to 600 mA, leaks 55uA), you can replace it with XC6220 (up to 1A, leaks 8uA)
 * P-MOSFET: DMP2088LCP3-7 in X2-DSN1006-3 package
 
+Revision 2.0:
+
+* https://discord.com/channels/675924128108118016/698923975002292245/862840289835614268
+
+![nicenano20](https://i.imgur.com/j2BZ2wx.jpg)
+
+* features something like https://www.ti.com/product/BQ24072 that integrates the charger and battery/USB supply selection into one chip
+
 ## BlueMicro
 
 Forked from nRFMicro design by [jpconstantineau](https://www.reddit.com/user/jpconstantineau) (formerly nrfMicro v2). Adds a separate battery measuring circuit. Same set of pins. Same voltage regulator (no high voltage mode). Has 32kHz crystal on board. Non-reversible.
