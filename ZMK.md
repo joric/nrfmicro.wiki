@@ -16,14 +16,6 @@ Note that nRFMicro and Jorne are officially supported now. Read official documen
 
 (Before calling west, set up Zephyr environment, as here https://zmkfirmware.dev/docs/development/setup)
 
-Building corne shield from the official repository https://github.com/zmkfirmware/zmk/:
-
-```sh
-# cd ~zmk/app/boards/shields/corne && wget https://github.com/joric/zmk/blob/jorne/app/boards/shields/jorne/boards/nrfmicro_13.overlay
-# uncomment CONFIG_ZMK_RGB_UNDERGLOW=y, CONFIG_WS2812_STRIP=y, CONFIG_ZMK_DISPLAY=y in corne.conf
-west build --pristine -d build/left -b nrfmicro_13 -- -DSHIELD=corne_left
-```
-
 Building jorne (looks like nrfmicro is still not in the build.yml so you'd have to use command line):
 
 ```bash
