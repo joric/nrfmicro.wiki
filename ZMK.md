@@ -16,6 +16,13 @@ Note that nRFMicro and Jorne are officially supported now. Read official documen
 
 (Before calling west, set up Zephyr environment, as here https://zmkfirmware.dev/docs/development/setup)
 
+```sh
+# building corne
+# wget https://github.com/joric/zmk/blob/jorne/app/boards/shields/jorne/boards/nrfmicro_13.overlay # RGB
+# uncomment CONFIG_ZMK_RGB_UNDERGLOW=y, CONFIG_WS2812_STRIP=y, CONFIG_ZMK_DISPLAY=y in corne.conf
+west build --pristine -d build/left -b nrfmicro_13 -- -DSHIELD=corne_left
+```
+
 Looks like nrfmicro is still not in the build.yml so you'd have to use command line.
 
 ```bash
@@ -36,10 +43,6 @@ See https://github.com/joric/nrfmicro/wiki/Batteries#zmk
 You may download firmware binaries here (this is for nRFMicro 1.3+, double press reset and upload .uf2 to disk as usual)
 
 * https://github.com/joric/zmk/releases (last update 5 Feb. 2020, sorry I'm not maintaining it very actively)
-
-How to build it locally:
-
-* https://zmk.dev/docs/development/setup
 
 ### Shortcuts
 
