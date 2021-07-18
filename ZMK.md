@@ -19,8 +19,7 @@ Note that nRFMicro and Jorne are officially supported now. Read official documen
 Building corne shield from the official repository https://github.com/zmkfirmware/zmk/:
 
 ```sh
-# building corne
-# wget https://github.com/joric/zmk/blob/jorne/app/boards/shields/jorne/boards/nrfmicro_13.overlay # RGB
+# cd ~zmk/app/boards/shields/corne && wget https://github.com/joric/zmk/blob/jorne/app/boards/shields/jorne/boards/nrfmicro_13.overlay
 # uncomment CONFIG_ZMK_RGB_UNDERGLOW=y, CONFIG_WS2812_STRIP=y, CONFIG_ZMK_DISPLAY=y in corne.conf
 west build --pristine -d build/left -b nrfmicro_13 -- -DSHIELD=corne_left
 ```
