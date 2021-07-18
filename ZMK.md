@@ -16,7 +16,7 @@ Note that nRFMicro and Jorne are officially supported now. Read official documen
 
 (Before calling west, set up Zephyr environment, as here https://zmkfirmware.dev/docs/development/setup)
 
-Building corne shield:
+Building corne shield from the official repository https://github.com/zmkfirmware/zmk/:
 
 ```sh
 # building corne
