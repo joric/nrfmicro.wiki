@@ -99,6 +99,9 @@ Revision 2.0:
 
 2021-07-19: Actually, it's bq24075. See new schematic https://nicekeyboards.com/docs/nice-nano/pinout-schematic
 
+![image](https://user-images.githubusercontent.com/852547/126173110-567e52e8-c17b-4cf4-972f-d72eefa814dd.png)
+
+
 ## BlueMicro
 
 Forked from nRFMicro design by [jpconstantineau](https://www.reddit.com/user/jpconstantineau) (formerly nrfMicro v2). Adds a separate battery measuring circuit. Same set of pins. Same voltage regulator (no high voltage mode). Has 32kHz crystal on board. Non-reversible.
