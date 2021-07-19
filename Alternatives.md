@@ -97,6 +97,8 @@ Revision 2.0:
 
 * features something like https://www.ti.com/product/BQ24072 that integrates the charger and battery/USB supply selection into one chip
 
+2021-07-19: Actually, it's bq24075. See new schematic https://nicekeyboards.com/docs/nice-nano/pinout-schematic
+
 ## BlueMicro
 
 Forked from nRFMicro design by [jpconstantineau](https://www.reddit.com/user/jpconstantineau) (formerly nrfMicro v2). Adds a separate battery measuring circuit. Same set of pins. Same voltage regulator (no high voltage mode). Has 32kHz crystal on board. Non-reversible.
