@@ -28,6 +28,22 @@ P1.06|P1.06|B5    |PIN12 |PIN13 |B6    |P0.09|P1.11
 * P0.05 - PROG_PIN (charger prog pin, 1.2-1.3 only, set to 0 for charging)
 * P0.07 - STAT_PIN (charger stat pin, 1.2 only, mostly unused)
 
+### Low-drive pins
+
+You're not supposed to use low drive pins for I2C protocol and RGB data.
+
+They are actually "standard drive, low frequency" pins. They can be found in the nRF52840 Product Specification (page 576):
+
+* https://infocenter.nordicsemi.com/pdf/nRF52840_PS_v1.1.pdf
+
+Normal (high frequency) pins are:
+
+* P0.00, P0.01, P0.26, P0.27, P0.04, P0.05, P0.06, P0.07, P0.08, P1.08, P1.09, P0.11, P0.12, P0.14, P0.16, P0.18, P0.19, P0.21, P0.23, P0.25, P0.13, P0.15, P0.17, P0.20, P0.22, P0.24, P1.00
+
+Low drive (low frequency) pins are:
+
+* P0.31, P0.29, P0.02, P1.15, P1.13, P1.10, P0.30, P0.28, P0.03, P1.14, P1.12, P1.11, P0.10, P0.09, P1.07, P1.06, P1.05, P1.04, P1.03, P1.02, P1.01
+
 ### nRFMicro unassigned (free) pins
 
 These pins are available on the back side via through hole pads:
@@ -46,6 +62,7 @@ These pins are free on the top side of the module:
 * P0.01 (XL2)
 * P0.05 (free since 1.4)
 
+
 So there are 10 free pins (including top side). Revision 1.4 may use P0.00 and P0.01 with the [[Crystal]] (you can desolder it).
 
 ![](https://i.imgur.com/yMsEpR5.jpg)
@@ -57,21 +74,6 @@ These pins can be used to enter OTA mode (see [[Bootloader]]):
 
 The underside unused pin P0.12 (apparently) cannot be used for I2C which has pull-down resistors. This pin is used by (PCA10056) bootloader. Doing so results in continuous looping of dfu bootloader mode. You might need to choose the appropriate bootloader that doesn't use this pin as FRST button (or maybe just don't use pull-down resistors). See [[Bootloader]].
 
-### Low-drive pins
-
-You're not supposed to use low drive pins for I2C protocol and RGB data.
-
-They are actually "standard drive, low frequency" pins. They can be found in the nRF52840 Product Specification (page 576):
-
-* https://infocenter.nordicsemi.com/pdf/nRF52840_PS_v1.1.pdf
-
-Normal (high frequency) pins are:
-
-* P0.00, P0.01, P0.26, P0.27, P0.04, P0.05, P0.06, P0.07, P0.08, P1.08, P1.09, P0.11, P0.12, P0.14, P0.16, P0.18, P0.19, P0.21, P0.23, P0.25, P0.13, P0.15, P0.17, P0.20, P0.22, P0.24, P1.00
-
-Low drive (low frequency) pins are:
-
-* P0.31, P0.29, P0.02, P1.15, P1.13, P1.10, P0.30, P0.28, P0.03, P1.14, P1.12, P1.11, P0.10, P0.09, P1.07, P1.06, P1.05, P1.04, P1.03, P1.02, P1.01
 
 ### nRF52840 pin assignments
 
