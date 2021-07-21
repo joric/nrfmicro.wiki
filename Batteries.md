@@ -26,8 +26,6 @@ I'm using 301230 (301230 means 3.0 x 12 x 30 mm) Li-Po batteries, they sit flush
 * https://www.aliexpress.com/item/32831998939.html 301230 batteries, 80(110?) mAh, $8.81 for 10 pcs (stuck in transit)
 * https://www.aliexpress.com/item/4000336487717.html (got these ones, took about 2 months, good seller)
 
-Beware, AliExpress zhenfen store removed 10 pcs from header, package weights 0,056 kg and it stuck indefinitely.
-
 Use RAW and GND or B+ and B- pins for the battery (those pairs of pins are internally connected so they are essentially the same). Avoid reverse polarity (charger ICs usually fry first)!
 
 Note that a few keyboards have RAW and VCC pins connected together (namely [Helix](https://github.com/MakotoKurauchi/helix) and [Gherkin](http://www.40percent.club/2016/11/gherkin.html)). You may just not solder RAW pin to the keyboard as a workaround.
