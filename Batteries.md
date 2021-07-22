@@ -1,7 +1,6 @@
 **Contents**
 
 - [Chargeable batteries](#chargeable-batteries)
-  * [Video](#video)
   * [Capacity](#capacity)
   * [Charging](#charging)
   * [18650s](#18650s)
