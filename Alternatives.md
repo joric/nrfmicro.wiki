@@ -269,7 +269,8 @@ E73-2G4M08S1CX schematic (with the IPEX antenna) is IDENTICAL. Does not need an 
 
 * https://www.ebyte.com/downpdf.aspx?id=1320
 
-![image](https://user-images.githubusercontent.com/852547/124606915-cbbbd280-de86-11eb-820c-d90f90dd6302.png)
+
+![image](https://ae01.alicdn.com/kf/H73ff409da4ef4fea98f6712694ec5557B/nRF52840-Bluetooth-Module-2-4GHz-8-dBm-E73-2G4M08S1CX-Ebyte-SMD-RF-Modules.jpg)
 
 ### E73-2G4M08S1E
 
