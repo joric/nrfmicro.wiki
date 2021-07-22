@@ -188,8 +188,6 @@ nRF52833-based (half the Flash, so no Python). Lacks pin 1.11 so it's not 100% c
 
 * https://www.ebyte.com/en/downpdf.aspx?id=1035
 
-![image](https://user-images.githubusercontent.com/852547/124606915-cbbbd280-de86-11eb-820c-d90f90dd6302.png)
-
 Since pad 1 - P1.11 is NC - Not Connected on E73-2G4M08S1E, you can add a connection from P1.04 to P1.11:
 
 ![image](https://user-images.githubusercontent.com/852547/124796039-25e19400-df6a-11eb-873c-497b595989c5.png)
