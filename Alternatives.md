@@ -16,6 +16,8 @@ There are a lot of alternative boards, I mostly list single MCU nRF52840-based o
   * [Micro with 2.4G](#micro-with-24g)
 - [Modules](#modules)
   * [E73-2G4M08S1C](#e73-2g4m08s1c)
+  * [E73-2G4M08S1CX](#e73-2g4m08s1cx)
+  * [E73-2G4M08S1E](#e73-2g4m08s1e)
   * [Raytac MDBT50Q](#raytac-mdbt50q)
   * [Lairdtech BL654](#lairdtech-bl654)
   * [Holyot YJ-18010](#holyot-yj-18010)
@@ -260,6 +262,18 @@ Used in nRFMicro, nRF52840-based, 13x18mm (13mm is a borderline for Pro Micro), 
 ![](https://i.imgur.com/sP3oQI6.png)
 
 ![E73-2G4M08S1C Pinout](https://i.imgur.com/E21XkfW.jpg)
+
+### E73-2G4M08S1CX
+
+E73-2G4M08S1CX schematic (with the IPEX antenna) is IDENTICAL. Does not need an extra XTAL or anything.
+
+* https://www.ebyte.com/downpdf.aspx?id=1320
+
+### E73-2G4M08S1E
+
+nRF52833-based (half the Flash, so no Python). Lacks pin 1.11 so it's not 100% compatible. Also no DCCH so no HV mode.
+
+* https://www.ebyte.com/en/downpdf.aspx?id=1035
 
 ### Raytac MDBT50Q
 
