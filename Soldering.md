@@ -70,6 +70,10 @@ Soldering the module with a stencil:
 
 [![](http://img.youtube.com/vi/HHN1oMOVxyI/hqdefault.jpg)](https://youtu.be/HHN1oMOVxyI)
 
+Soldering with a "BGA Demolition" device (https://www.aliexpress.com/item/1005002074028476.html):
+
+[![](http://img.youtube.com/vi/d9fXjE2FuQg/hqdefault.jpg)](https://youtu.be/d9fXjE2FuQg)
+
 ## Equipment
 
 * https://www.aliexpress.com/item/1005001323205364.html Bakon 950d I use (tips I use are T12-K, T12-D24, T12-ILS)
