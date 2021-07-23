@@ -37,6 +37,8 @@ You may download firmware binaries here (this is for nRFMicro 1.3+, double press
 
 * https://github.com/joric/zmk/releases (last update 5 Feb. 2020, sorry I'm not maintaining it very actively)
 
+This firmware supports OLED screens, per-key RGB leds and VCC power saving.
+
 ### Shortcuts
 
 RGBTOG currently toggles VCC as well (`CONFIG_ZMK_RGB_UNDERGLOW_EXT_POWER=y`). There's no sleep mode or lock shortcuts in ZMK just yet, sleep mode as automatic (15 minutes). 
