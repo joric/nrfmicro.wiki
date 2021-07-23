@@ -36,14 +36,14 @@ Choose components with the largest forward current and smallest QC (leak), e.g. 
 * 1N5819 Schottky diode (350 mA) is replaceable with 3A BAT60B (still heats up pretty substantially with 10+ RGB LEDs).
 * LTC4054 charger (600 mA) is replaceable with more reliable 500 mA MCP73831 (noname China vs USA Microchip).
 
-## Alternative modules
+### Alternative modules
 
 There's currently shortage of E73 2G4M08S1C so there are alternative modules arrived lately:
 
 * [2G4M08S1CX](https://aliexpress.ru/wholesale?SearchText=2G4M08S1CX) - needs external antenna with IPEX connector.
 * [2G4M08S1E](https://aliexpress.ru/wholesale?SearchText=2G4M08S1E) - nRF52833-based (half Flash, no Python). Lacks 1.11 (D0), needs wire jumper (see [[Pinout#e73-2g4m08s1e]]).
 
-### Antennas
+#### Antennas
 
 You can buy E73-compatible IPEX-I antennas here:
 
