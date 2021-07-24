@@ -19,9 +19,7 @@ This is the only board that uses internal nRF5x voltage regulator (VDDH mode). T
 
 ![](https://i.imgur.com/ANtTj1o.jpg)
 
-Note CHG_EN does NOT enable or disable the TP4054 or MCP73831/2 charger, it only matters for MCP73811 (rare digital charger).
-
-You can forget about CHG_EN pin if you're using TP4054, the only charger pin that matters is CHG_PROG (same method as in 1.3).
+Note CHG_EN does NOT enable or disable the TP4054 or MCP73831/2 charger, it only matters for MCP73811 (rare digital charger). You can forget about CHG_EN pin if you're using TP4054, the only charger pin that matters is CHG_PROG (same method as in 1.3).
 
 ### High Voltage mode in 1.2
 
