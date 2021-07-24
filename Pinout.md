@@ -26,7 +26,7 @@ P1.06|P1.06|B5    |PIN12 |PIN13 |B6    |P0.09|P1.11
 * P0.26 - SWITCH_PIN (battery on/off state, from 0.03 to 1.1)
 * P0.04 - BATTERY_PIN (analog battery voltage in mV, since 1.1)
 * P0.05 - PROG_PIN (charger prog pin, 1.2-1.3 only, set to 0 for charging)
-* P0.07 - STAT_PIN (charger stat pin, 1.2 only, aka CHG_EN, mostly unused)
+* P0.07 - STAT_PIN (charger stat pin, 1.2 only, mostly unused)
 
 ### Low-drive pins
 
