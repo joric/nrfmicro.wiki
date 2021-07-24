@@ -30,7 +30,7 @@ P1.06|P1.06|B5    |PIN12 |PIN13 |B6    |P0.09|P1.11
 
 ### Low-drive pins
 
-You're not supposed to use low drive pins for I2C protocol and RGB data.
+You're not supposed to use low drive pins for I2C protocol and RGB data (though I think I2C OLEDs are fine, they're sub-10kHz).
 
 They are actually "standard drive, low frequency" pins. They can be found in the nRF52840 Product Specification (page 576):
 
