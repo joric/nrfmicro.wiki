@@ -8,9 +8,9 @@ Download nRFMicro .uf2 firmware here (I [forked](https://github.com/joric/circui
 
 To flash .uf2 firmware to nRFMicro just press reset twice within 500 ms and copy the file to the USB drive.
 
-## Examples
+After flashing the Python firmware, just copy your code to the code.py file in the USB root, it runs automatically.
 
-(After flashing the Python firmware, just copy your code to the code.py file in the USB root, it runs automatically.)
+## Examples
 
 ### Blink
 ```python
