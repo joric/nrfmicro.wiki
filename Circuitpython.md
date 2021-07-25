@@ -1,5 +1,8 @@
 With Circuitpython it's possible to write software without compiling, simply by editing text files on the USB drive. nRF52840 has 256K RAM and 1M flash so you get about 300K free for your source code, even more with frozen modules.
 
+* After flashing the Python firmware, just copy your Python code to the code.py file in the USB root, it runs automatically.
+* To debug Python code, connect to virtual COM port at 115200, and use Ctrl+C/Ctrl+D to break/reload and read the messages.
+
 ## Downloads
 
 Download nRFMicro .uf2 firmware here (I [forked](https://github.com/joric/circuitpython/tree/nrfmicro) the repository but haven't submitted the PR just yet):
@@ -7,10 +10,6 @@ Download nRFMicro .uf2 firmware here (I [forked](https://github.com/joric/circui
 * [adafruit-circuitpython-nrfmicro-en_US-6.0.0-beta.2.uf2](https://github.com/joric/circuitpython/releases/download/nrfmicro/adafruit-circuitpython-nrfmicro-en_US-6.0.0-beta.2.uf2) (includes precompiled BLE/HID/OLED/Neopixel modules)
 
 To flash .uf2 firmware to nRFMicro just press reset twice within 500 ms and copy the file to the USB drive.
-
-After flashing the Python firmware, just copy your Python code to the code.py file in the USB root, it runs automatically.
-
-To debug Python code, connect to virtual COM port at 115200, and use Ctrl+C/Ctrl+D to break/reload and read the messages.
 
 ## Examples
 
