@@ -35,6 +35,8 @@ Note that a few keyboards have RAW and VCC pins connected together (namely [Heli
 
 [![](https://i.imgur.com/ZJabnat.jpg)](https://youtu.be/CsANtp6a3YU?t=166)
 
+Sockets: https://github.com/joric/nrfmicro/wiki/Sockets
+
 ### Capacity
 
 Latest batches come blank without printing but with 80 mAh sticker on the bag. I'm not sure if they are 110 mAh or 80 mAh (probably the latter, they are pretty small, but all the 301230 batteries, even declared as 110 mAh look precisely the same). New batch vs old batch, [same seller](https://www.aliexpress.com/item/32831998939.html):
