@@ -31,11 +31,10 @@ Note that a few keyboards have RAW and VCC pins connected together (namely [Heli
 
 ### Video
 
-* https://youtu.be/CsANtp6a3YU?t=166
+* https://youtu.be/CsANtp6a3YU?t=166 (sockets are 3.5mm PLC from [[Sockets]])
 
 [![](https://i.imgur.com/ZJabnat.jpg)](https://youtu.be/CsANtp6a3YU?t=166)
 
-Sockets: https://github.com/joric/nrfmicro/wiki/Sockets
 
 ### Capacity
 
