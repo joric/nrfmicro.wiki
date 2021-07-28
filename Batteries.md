@@ -31,7 +31,7 @@ Note that a few keyboards have RAW and VCC pins connected together (namely [Heli
 
 ### Video
 
-* https://youtu.be/CsANtp6a3YU?t=166 (sockets are 3.5mm PLC from [[Sockets]])
+* https://youtu.be/CsANtp6a3YU?t=166 (sockets are 3.5mm PBS, see [[Sockets]])
 
 [![](https://i.imgur.com/ZJabnat.jpg)](https://youtu.be/CsANtp6a3YU?t=166)
 
