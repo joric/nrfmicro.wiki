@@ -4,7 +4,7 @@ This article is NOT about a particular nRFMicro version, it's about substitutes.
 
 This table helps to check part codes and spot a substitute part. Make sure that both package and description match.
 
-Name | Code | Package | Description | Comment | Aliexpress | nRFMicro
+Datasheet | Code | Package | Description | Comment | Aliexpress | nRFMicro
 ---|---|---|---|---|---|---
 [2G4M08S1C](http://www.ebyte.com/en/downpdf.aspx?id=445) | S1C | SMD | nRF52840| 1M Flash / 256K RAM | [$3-$5 / 1](https://www.aliexpress.com/wholesale?SearchText=E73%202G4M08S1C)| All versions
 [2G4M08S1CX](https://www.ebyte.com/downpdf.aspx?id=1320) | S1CX | SMD + IPEX | nRF52840 | 1M Flash / 256K RAM | [$3-$5 / 1](https://www.aliexpress.com/wholesale?SearchText=E73%202G4M08S1CX)| All versions
