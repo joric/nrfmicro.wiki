@@ -46,7 +46,7 @@ There's currently shortage of E73 2G4M08S1C so there are alternative modules arr
 * [2G4M08S1CX](https://aliexpress.ru/wholesale?SearchText=2G4M08S1CX) - needs external antenna with IPEX connector.
 * [2G4M08S1E](https://aliexpress.ru/wholesale?SearchText=2G4M08S1E) - nRF52833-based (half Flash, no Python). Lacks 1.11 (D0), needs wire jumper (see [[Pinout#e73-2g4m08s1e]]).
 
-WARNING 2G4M08S1E lacks the bottom right pin, need a trace. Also it might not run full ZMK with OLED/RGB support because it's larger than 512K.
+**WARNING** 2G4M08S1E lacks P1.11 (bottom right pin), needs a wire jumper and a firmware mod. Also it might not run full ZMK with OLED/RGB support because it's larger than 512K.
 
 #### Antennas
 
