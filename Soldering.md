@@ -3,7 +3,7 @@ These boards can be done entirely with a soldering iron and do not need a hot ai
 Check out these guides:
 
 * https://likipiki.gitlab.io/posts/nrfbuild/ Гайд по сборке NRFMicro 1.4 (russian)
-* [Getting nRFMicro to work](https://gist.github.com/ramonimbao/46084d633f37828eec351433d4ecaaa7) (from https://rmi-kb.com/wallace)
+* [Getting nRFMicro to work](https://gist.github.com/ramonimbao/46084d633f37828eec351433d4ecaaa7) (from https://rmi-kb.com)
 
 ## USB connector
 
