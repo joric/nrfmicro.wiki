@@ -53,16 +53,6 @@ Note that blinker only blinks on nRFMicro-related GPIOs, it doesn't blink on ALL
 
 Use any spare through-hole LED for testing. Connect LED+ to VCC pin and test all the Pro Micro GPIO pins consequently via 1K resistor. If it doesn't blink, it's mostly bad soldering on the underside pads. To reach underside pads through the holes, use fine soldering tip (such as T12-ILS) or a piece of copper wire, add more flux, add more solder, and heat them well to fill the gaps.
 
-## Videos
-
-Soldering the module with a soldering iron:
-
-[![](http://img.youtube.com/vi/hTTLyR1nII0/hqdefault.jpg)](https://youtu.be/hTTLyR1nII0)
-
-Soldering with a "BGA Demolition" device (https://www.aliexpress.com/item/1005002074028476.html):
-
-[![](http://img.youtube.com/vi/d9fXjE2FuQg/hqdefault.jpg)](https://youtu.be/d9fXjE2FuQg)
-
 ## Handmade stencil
 
 If you use heat gun and soldering paste you can order a stencil (JLCPCB charges additional $7) or try etching your own stencil. You can download .svg files for the handmade stencil in the [releases](https://github.com/joric/nrfmicro/releases) section (JLCPCB and other fabs just take F.Paste layer from the gerber files and don't need .svg files). There are also .stl ones (made with [KiKit](https://github.com/yaqwsx/KiKit/blob/master/doc/stencil.md)), you can try printing them in 3d but it doesn't always end well even on [DLP printers with layer 0.15](https://i.imgur.com/J16EGSi.jpg).
@@ -77,6 +67,16 @@ You can remove all the paint from the outer layer using a hard sponge, then just
 Soldering the module with a stencil:
 
 [![](http://img.youtube.com/vi/HHN1oMOVxyI/hqdefault.jpg)](https://youtu.be/HHN1oMOVxyI)
+
+## Videos
+
+Soldering the module with a soldering iron:
+
+[![](http://img.youtube.com/vi/hTTLyR1nII0/hqdefault.jpg)](https://youtu.be/hTTLyR1nII0)
+
+Soldering with a "BGA Demolition" device (https://www.aliexpress.com/item/1005002074028476.html):
+
+[![](http://img.youtube.com/vi/d9fXjE2FuQg/hqdefault.jpg)](https://youtu.be/d9fXjE2FuQg)
 
 ## Equipment
 
