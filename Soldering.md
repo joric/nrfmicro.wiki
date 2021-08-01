@@ -1,4 +1,4 @@
-These boards can be done entirely with a soldering iron and do not need a hot air station (though it's preferable to have it).
+These boards can be done entirely with a soldering iron and do not need a hot air station (though it's useful to have it).
 
 ## USB connector
 
