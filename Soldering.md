@@ -32,7 +32,7 @@ If you use heat gun and soldering paste you can order a stencil (JLCPCB charges 
 * https://lowpowerlab.com/2013/02/11/diy-smd-metal-stencils-the-definitive-tutorial DIY SMD metal stencils (text)
 * https://youtu.be/JWUJtmgh55M DIY stencil tutorial (video)
 
-You can remove all the paint from the outer layer using a hard sponge, then just use thin magazine paper for toner transfer. You can leave the inner layer for later so you won't need scotch tape while etching. For etching I'm using solution made from hydrogen peroxide, citric acid and salt, it works fine with aliminum.
+You can remove all the paint from the outer layer using a hard sponge, then just use thin magazine paper for toner transfer. You can leave the inner layer for later so you won't need scotch tape while etching. For etching I'm using solution made from hydrogen peroxide, citric acid and salt, it works fine with aluminum.
 
 [![](http://img.youtube.com/vi/z2z9qSiVNJQ/hqdefault.jpg)](https://youtu.be/z2z9qSiVNJQ)
 
