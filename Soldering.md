@@ -1,5 +1,10 @@
 These boards can be done entirely with a soldering iron and do not need a hot air station (though it's useful to have it).
 
+Check out these guides:
+
+* https://likipiki.gitlab.io/posts/nrfbuild/ Гайд по сборке NRFMicro 1.4 (russian)
+* [Getting nRFMicro to work](https://gist.github.com/ramonimbao/46084d633f37828eec351433d4ecaaa7) (from https://rmi-kb.com/wallace)
+
 ## USB connector
 
 USB connector solders just fine with a drag-soldering technique. Spread a small amount of flux paste over the pins and slowly drag the solder tip with a small amount of solder over them. You don't even really need to drag, just touch them up a little, it's better to not apply lateral force to the USB-C pins, they are super flimsy. Remove excess solder with an iron tip.
@@ -102,6 +107,4 @@ You can try T210 JBC clone also, it's almost 2x shorter than the shortest T12 an
 
 ## References
 
-* https://likipiki.gitlab.io/posts/nrfbuild/ Гайд по сборке NRFMicro 1.4 (russian)
-* [Getting nRFMicro to work](https://gist.github.com/ramonimbao/46084d633f37828eec351433d4ecaaa7) (from https://rmi-kb.com/wallace)
 * https://github.com/joric/nrfmicro/issues/39 (LED polarity explained)
