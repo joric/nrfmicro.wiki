@@ -2,7 +2,7 @@ PCBA (Printed Circuit Board Assembly), or SMT (Surface Mount Technology) assembl
 
 * **As of 2 May 2020 PCBA branch got too much attention and went closed source. Please make your own board.**
 * It needs a quite a few iterations and months of time. Each iteration costed me around $50 (it's closer to $100 now).
-* A great starting point would be nRF52832-based [BlueNano f2.0](https://github.com/jpconstantineau/NRF52-Board/tree/master/BlueNano/BlueNano%202.0) (naked chip version).
+* A great starting point would be nRF52832-based [BlueNano 2.0](https://github.com/jpconstantineau/NRF52-Board/tree/master/BlueNano/BlueNano%202.0) (naked chip version).
 
 **Contents**
 - [TL;DR](#tldr)
