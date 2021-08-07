@@ -93,7 +93,7 @@ Also see this [picture](https://i.imgur.com/RJkMWJZ.jpg).
 * [Hardwired Atreus50 wireless + hotswap](https://www.reddit.com/r/MechanicalKeyboards/comments/ii1xnl/hardwired_atreus50_wireless_hotswap/) (reddit)
 * [wireless ortho 40% split](https://imgur.com/gallery/oM1E9ty) (imgur album)
 * [nrfmicro board set](https://imgur.com/a/Gko7TXv) (imgur album)
-* https://habr.com/ru/post/566784 (Russian)
+* https://habr.com/ru/post/566784 (Corne build guide, Russian)
 
 ## References
 * https://imgur.com/a/zUSlpPi (my album of nRFMicro pictures)
