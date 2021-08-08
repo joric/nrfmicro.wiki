@@ -19,6 +19,12 @@ You can use small crystals in 1610 package, similar to 0603 (1610 is 1.6 x 1.0mm
 
 ![](https://i.imgur.com/v0GoK7S.jpg)
 
+# 3215 package
+
+It's possible to replace 1610 package with 3215 package on nRFMicro 1.4. It barely fits but it should work.
+
+![image](https://user-images.githubusercontent.com/852547/128633097-edb88261-ef26-4398-8a16-1a0545501daf.png)
+
 ## Cylindrical package
 
 There are larger 2*6mm crystals, you can also solder them directly to the module (just two pins - XL1/XL2, also no polarity, no capacitors, and no grounding needed). 
