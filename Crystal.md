@@ -25,10 +25,9 @@ It's possible to replace 1610 package with 3215 package on nRFMicro 1.4. It bare
 
 ![image](https://user-images.githubusercontent.com/852547/128633097-edb88261-ef26-4398-8a16-1a0545501daf.png)
 
-Live board:
+Got this crystal on JLCPCB, see [[PCBA]] article, https://jlcpcb.com/parts/componentSearch?searchTxt=C32346)
 
 ![image](https://user-images.githubusercontent.com/852547/128638801-2910426c-f97d-453d-b49f-a204780e0419.png)
-
 
 ## Cylindrical package
 
