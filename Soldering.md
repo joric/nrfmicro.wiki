@@ -108,3 +108,4 @@ You can try T210 JBC clone also, it's almost 2x shorter than the shortest T12 an
 ## References
 
 * https://github.com/joric/nrfmicro/issues/39 (LED polarity explained)
+* https://github.com/makermoekoe/Hotplate-Soldering-Iron (Alternative hotplate, hacky but interesting)
