@@ -21,7 +21,7 @@ You can use small crystals in 1610 package, similar to 0603 (1610 is 1.6 x 1.0mm
 
 # 3215 package
 
-It's possible to replace 1610 package with 3215 package on nRFMicro 1.4. It barely fits but it should work.
+It's possible to replace 1610 package with 3215 package on nRFMicro 1.4. It barely fits but it works.
 
 ![image](https://user-images.githubusercontent.com/852547/128633097-edb88261-ef26-4398-8a16-1a0545501daf.png)
 
