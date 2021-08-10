@@ -39,6 +39,10 @@ You can get example precompiled firmware here:
 
 ### Building keyboard firmware
 
+You may try sekigon's nrf52 fork, but it's probably easier to get jorne fork, because it's already fixed:
+
+* https://github.com/joric/qmk/tree/nrf52-jorne
+
 You will need nRF52 SDK (namely nRF5_SDK_15.0.0_a53641a) to build the firmware:
 
 * https://developer.nordicsemi.com/nRF5_SDK/nRF5_SDK_v15.x.x/
