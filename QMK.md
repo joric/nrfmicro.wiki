@@ -49,7 +49,8 @@ You will need nRF52 SDK (namely nRF5_SDK_15.0.0_a53641a) to build the firmware:
 
 Unpack it into a directory, then use path in your build scripts, e.g. `export NRFSDK15_ROOT=/mnt/c/SDK/nRF5_SDK_15.0.0_a53641a`.
 
-**Upd.** If you're using WSL2 (I am using WSL2 now, it builds much faster), copy everyting to the Linux partition to the home directory.
+**Upd.** If you're using WSL2 (I am using WSL2 now, it builds much faster), copy everyting to the Linux partition
+to the home directory, e.g. `export NRFSDK15_ROOT=~/nRF5_SDK_15.0.0_a53641a`
 
 #### Linux and Windows 10 (WSL 1)
 
