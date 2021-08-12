@@ -8,7 +8,7 @@ Datasheet | Code | Package | Description | Comment | Aliexpress | nRFMicro
 ---|---|---|---|---|---|---
 [2G4M08S1C](http://www.ebyte.com/en/downpdf.aspx?id=445) | S1C | SMD | nRF52840| 1M Flash / 256K RAM | [$3-$5 / 1](https://www.aliexpress.com/wholesale?SearchText=E73%202G4M08S1C)| All versions
 [2G4M08S1CX](https://www.ebyte.com/downpdf.aspx?id=1320) | S1CX | SMD + IPEX | nRF52840 | 1M Flash / 256K RAM | [$3-$5 / 1](https://www.aliexpress.com/wholesale?SearchText=E73%202G4M08S1CX)| All versions
-[2G4M08S1E](https://www.ebyte.com/en/downpdf.aspx?id=1035) | S1E | SMD | nRF52833 (no P1.11) | 512K Flash / 128K RAM | [no ZMK!](https://www.aliexpress.com/wholesale?SearchText=E73%202G4M08S1E)| All versions
+[2G4M08S1E](https://www.ebyte.com/en/downpdf.aspx?id=1035) | S1E | SMD | nRF52833 (no ZMK!!!) | 512K Flash / 128K RAM | [$3-$5 / 1](https://www.aliexpress.com/wholesale?SearchText=E73%202G4M08S1E)| All versions
 [1N5819](https://www.diodes.com/assets/Datasheets/ds23001.pdf) |  S4 |SOD-323 | Schottky diode | 20V, 350 mA | [$0.84 / 100](https://www.aliexpress.com/item/32849879904.html) | 1.2+
 [BAT60B](https://www.infineon.com/dgdl/Infineon-BAT60BSERIES-DS-v01_01-en.pdf?fileId=db3a304314dca3890115195908c50f0b) |  SL | SOD-323 | Schottky diode | 10V, 3A | [$0.94 / 20](https://www.aliexpress.com/item/1005001498312983.html) | 1.2+
 [B0540WS-7](https://www.diodes.com/assets/Datasheets/B0540WS.pdf) | SF | SOD-323 | Schottky diode | 40V, 500 mA | [$2.00 / 10](https://www.aliexpress.com/item/4000546274459.html) | 1.2+
