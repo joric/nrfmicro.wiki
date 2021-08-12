@@ -191,7 +191,9 @@ Since pad 1 - P1.11 is NC - Not Connected on E73-2G4M08S1E, you can add a connec
 
 ![image](https://user-images.githubusercontent.com/852547/124796039-25e19400-df6a-11eb-873c-497b595989c5.png)
 
-So it would still need PCB mod (or a wire jumper) and a firmware patch.
+So it would still need PCB mod (or a wire jumper) and a firmware patch (there's also too little Flash).
+
+**Upd.** *nRF52833 was not supported in ZMK (configuration mismatch, no radio) so buy it at your risk*.
 
 ## References
 
