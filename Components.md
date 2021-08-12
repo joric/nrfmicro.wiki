@@ -47,7 +47,7 @@ Choose components with the largest forward current and smallest QC (leak), e.g. 
 There's currently shortage of E73 2G4M08S1C so there are alternative modules arrived lately:
 
 * [2G4M08S1CX](https://aliexpress.com/wholesale?SearchText=2G4M08S1CX) - needs external antenna with IPEX connector.
-* [2G4M08S1E](https://aliexpress.com/wholesale?SearchText=2G4M08S1E) - nRF52833-based (half Flash, no Python). Lacks 1.11 (D0), needs wire jumper. Also it might not run full ZMK with OLED/RGB support because it's larger than 512K. **Upd.** nRF52833 modules are NOT supported by ZMK at the moment (there's no radio) so don't buy nRF52833! See [discord](https://discord.com/channels/719497620560543766/763848253996793856/875366026664116234). You need to adjust flash partitions at least. Also see pinout here https://github.com/joric/nrfmicro/wiki/Pinout#e73-2g4m08s1cx
+* [2G4M08S1E](https://aliexpress.com/wholesale?SearchText=2G4M08S1E) - nRF52833-based (half Flash, no Python). Lacks 1.11 (D0), needs wire jumper. Also it might not run full ZMK with OLED/RGB support because it's larger than 512K. **Upd.** nRF52833 modules are NOT supported by ZMK at the moment (there's no radio). See [discord](https://discord.com/channels/719497620560543766/763848253996793856/875366026664116234). You need to adjust flash partitions at least. Also see pinout here https://github.com/joric/nrfmicro/wiki/Pinout#e73-2g4m08s1cx
 
 #### Antennas
 
