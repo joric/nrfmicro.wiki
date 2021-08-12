@@ -51,7 +51,7 @@ There's currently shortage of E73 2G4M08S1C so there are alternative modules arr
 
 **WARNING** 2G4M08S1E lacks P1.11 (bottom right pin). Also it might not run full ZMK with OLED/RGB support because it's larger than 512K.
 
-**Upd.** nRF52833 modules are NOT supported by ZMK at the moment (there's no radio) so don't buy 52833!
+**Upd.** nRF52833 modules are NOT supported by ZMK at the moment (there's no radio) so don't buy 52833! See [discord](https://discord.com/channels/719497620560543766/763848253996793856/875366026664116234).
 
 #### Antennas
 
