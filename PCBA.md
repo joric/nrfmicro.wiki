@@ -65,6 +65,10 @@ The panel looks like this:
 
 ![image](https://i.imgur.com/pKoHsUx.png)
 
+**Upd.** version 5.1 uses nicenano 2.0 schematic. This one is assembled at home (issues with pin 1.11):
+
+![unknown](https://user-images.githubusercontent.com/852547/129694613-58f0f746-6a64-4bea-babc-1ed0bc399bfb.png)
+
 ### JLCPCB parts
 
 Note JLCPCB only solders their own components so you're limited to their inventory: https://jlcpcb.com/parts
