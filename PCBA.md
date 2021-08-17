@@ -69,6 +69,8 @@ The panel looks like this:
 
 ![unknown](https://user-images.githubusercontent.com/852547/129694613-58f0f746-6a64-4bea-babc-1ed0bc399bfb.png)
 
+It still uses 0402 components, there are no 0201 parts, which is good.
+
 ### JLCPCB parts
 
 Note JLCPCB only solders their own components so you're limited to their inventory: https://jlcpcb.com/parts
