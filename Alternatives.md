@@ -1,46 +1,5 @@
 There are a lot of alternative boards, I mostly list single MCU nRF52840-based ones, they support both USB and Bluetooth.
 
-**Contents**
-- [Pro Micro Compatible](#pro-micro-compatible)
-  * [BLE-Micro-Pro](#ble-micro-pro)
-  * [nice!nano](#nicenano)
-  * [BlueMicro](#bluemicro)
-  * [BluePhage](#bluephage)
-- [Non-Pro Micro Compatible](#non-pro-micro-compatible)
-  * [Adafruit ItsyBitsy nRF52840 Express](#adafruit-itsybitsy-nrf52840-express)
-  * [Adafruit Feather nRF52840 Express](#adafruit-feather-nrf52840-express)
-  * [Particle.io Xenon](#particleio-xenon)
-  * [Arduino Nano 33 BLE](#arduino-nano-33-ble)
-- [Partially Compatible](#partially-compatible)
-  * [BlueDuino Rev2](#blueduino-rev2)
-  * [Micro with 2.4G](#micro-with-24g)
-- [Modules](#modules)
-  * [E73-2G4M08S1C](#e73-2g4m08s1c)
-  * [E73-2G4M08S1CX](#e73-2g4m08s1cx)
-  * [E73-2G4M08S1E](#e73-2g4m08s1e)
-  * [Raytac MDBT50Q](#raytac-mdbt50q)
-  * [Lairdtech BL654](#lairdtech-bl654)
-  * [Holyot YJ-18010](#holyot-yj-18010)
-  * [SKYLAB SKB501](#skylab-skb501)
-  * [NINA-B3](#nina-b3)
-  * [MS88SF2](#ms88sf2)
-  * [PTR9618](#ptr9618)
-  * [PTR9813](#ptr9813)
-  * [Comparison table](#comparison-table)
-- [Misc](#misc)
-  * [STM32WB55](#stm32wb55)
-  * [SparkFun Artemis Module](#sparkfun-artemis-module)
-- [Non-wireless boards](#non-wireless-boards)
-  * [Pro Micro](#pro-micro)
-  * [Elite-C](#elite-c)
-  * [ShiroMicro](#shiromicro)
-  * [Proton-C](#proton-c)
-  * [Goldfish](#goldfish)
-  * [Nuvoton-based](#nuvoton-based)
-  * [Puchi-C](#puchi-c)
-- [References](#references)
-
-
 ## Pro Micro Compatible
 
 ### BLE-Micro-Pro
