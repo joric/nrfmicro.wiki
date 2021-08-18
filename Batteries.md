@@ -1,23 +1,3 @@
-**Contents**
-
-- [Chargeable batteries](#chargeable-batteries)
-  * [Capacity](#capacity)
-  * [Charging](#charging)
-  * [18650s](#18650s)
-- [Non-chargeable batteries](#non-chargeable-batteries)
-- [Misc](#misc)
-  * [Measuring battery capacity](#measuring-battery-capacity)
-    - [Voltage divider](#voltage-divider)
-    - [Fuel gauge](#fuel-gauge)
-    - [Discharge rates](#discharge-rates)
-  * [Disabling the charger](#disabling-the-charger)
-  * [Other chargers](#other-chargers)
-- [Battery Life](#battery-life)
-  * [QMK](#qmk)
-  * [Bluemicro](#bluemicro)
-  * [ZMK](#zmk)
-  * [Summary](#summary)
-
 ## Chargeable batteries
 
 I'm using 301230 (301230 means 3.0 x 12 x 30 mm) Li-Po batteries, they sit flush and fit snugly between two 4.5mm tall machine pin sockets (read the [[Sockets]] article about the hotswap headers).
