@@ -1,1 +1,0 @@
-Moved to http://github.com/joric/qmk/wiki/hhkb_ble
