@@ -1,13 +1,13 @@
 ## Older revisions
 
-#### 1.0
+#### nRFMicro 1.0
 
 * https://oshpark.com/shared_projects/qKXfBu0d
 * Added power mosfet
 * Added battery pins
 * Bridge pin 0.26 to pin 0.04/AIN2 using a piece of wire to read the battery voltage from the analog pin (affected versions 0.03 and 1.0, fixed in the upcoming 1.1.)
 
-#### 0.03
+#### nRFMicro 0.03
 
 * https://pcbs.io/share/rEVPb
 * https://github.com/joric/nrfmicro/releases/download/0.03/nrfmicro-0.03-gerbers-oshpark.zip
@@ -17,12 +17,12 @@
 * Convenient status LEDs placement (on the front edge of the board)
 * Keepout area for the better antenna reception
 
-#### 0.02
+#### nRFMicro 0.02
 
 * Full Type-C support including both PD and QC cables (also supports optional MicroUSB)
 * 0.85mm drill holes to provide [spring-loaded pin headers](https://yushakobo.jp/shop/a01mc-00/) support
 
-#### 0.01
+#### nRFMicro 0.01
 
 * https://oshpark.com/shared_projects/Oe5Xs77v
 * Hardware USB support with E73-2G4M08S1C (nRF52840), both Micro-USB and USB-C
