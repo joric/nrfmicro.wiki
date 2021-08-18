@@ -71,6 +71,11 @@ The panel looks like this:
 
 It still uses 0402 components, there are no 0201 parts, which is good. It's still 4-layer which is bad.
 
+**Upd.** figures 1.11 was missing because of that (fixed now): 
+
+![image](https://user-images.githubusercontent.com/852547/129979398-bf742383-a50c-4e24-a8f2-bb14777c01d9.png)
+
+
 ### JLCPCB parts
 
 Note JLCPCB only solders their own components so you're limited to their inventory: https://jlcpcb.com/parts
