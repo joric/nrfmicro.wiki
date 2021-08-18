@@ -175,6 +175,11 @@ More about aQFN-73 and its problems here (TL;DR some fabs, e.g. PCBWay require E
 * [Circuit Board Guidelines for aQFN Package](https://infocenter.nordicsemi.com/index.jsp?topic=%2Fnan_040%2FAPP%2Fnan_040%2Fnan40_intro.html&resultof=%22%61%71%66%6e%22%20)
 * [There are no balls on the pins of the aQFN package, meaning it is more a LGA style than BGA style](https://devzone.nordicsemi.com/f/nordic-q-a/53025/aqfn73-footprint)
 
+2021-08-19: There's a new R7 packaged nRF58240, part code C1851953 on lcsc (and surprisingly also on jlc) that's nrf52840 but cheaper. $7 per chip at quantities of 1-9. QIAA-R and QIAA-R7 are supposedly only packaging differences so idk what's going on here
+
+* https://jlcpcb.com/parts/componentSearch?isSearch=true&searchTxt=C1851953
+
+
 #### PCBs
 
 * Nov. 2020: they started assembling boards with [black mask](https://jlcpcb.com/smt-assembly), only green boards were available back then:
