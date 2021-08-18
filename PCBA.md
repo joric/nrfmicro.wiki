@@ -140,7 +140,7 @@ Considering sticking to the 2-layer board, minimum specifications are 0.127mm tr
 
 #### nRF52840
 
-* 2021-08-19: There's a new R7 packaged nRF58240, part code C1851953 on lcsc (and surprisingly also on jlc) that's nrf52840 but cheaper. $7 per chip at quantities of 1-9. QIAA-R and QIAA-R7 are supposedly only packaging differences so idk what's going on here: https://jlcpcb.com/parts/componentSearch?isSearch=true&searchTxt=C1851953 **upd.** This is referring to what kind of container the devices will be delivered in, 13" reel, 7" reel or tray, https://devzone.nordicsemi.com/f/nordic-q-a/33499/nordic-nrf52840-qiaa-r-or-r7 so they're the same just cheaper
+* 2021-08-19: There's a new R7 packaged nRF58240, part code C1851953 on lcsc (and surprisingly also on jlc) that's nrf52840 but cheaper. $7 per chip at quantities of 1-9. QIAA-R and QIAA-R7 are supposedly only packaging differences so idk what's going on here: https://jlcpcb.com/parts/componentSearch?isSearch=true&searchTxt=nrf52840 **upd.** This is referring to what kind of container the devices will be delivered in, 13" reel, 7" reel or tray, https://devzone.nordicsemi.com/f/nordic-q-a/33499/nordic-nrf52840-qiaa-r-or-r7 so they're the same just cheaper
 
 * 5 Dec. 2020: they got [nRF52840 MCUs](https://jlcpcb.com/parts/componentSearch?searchTxt=nrf52840) in their extended inventory:
 
