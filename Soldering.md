@@ -77,7 +77,7 @@ Soldering the module with a stencil:
 
 Soldering the module with a soldering iron:
 
-[![](http://img.youtube.com/vi/hTTLyR1nII0/hqdefault.jpg)](https://youtu.be/hTTLyR1nII0)
+
 
 Soldering with a "BGA Demolition" device (https://www.aliexpress.com/item/1005002074028476.html):
 
