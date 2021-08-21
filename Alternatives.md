@@ -3,7 +3,7 @@ There are a lot of alternative boards, I mostly list single MCU nRF52840-based o
 **Contents**
 - [Pro Micro Compatible](#pro-micro-compatible)
   * [BLE-Micro-Pro](#ble-micro-pro)
-  * [nice!nano](#nice-nano)
+  * [nice!nano](#nicenano)
 - [BlueMicro](#bluemicro)
   * [Bluephage](#bluephage)
 - [Non Pro Micro Compatible](#non-pro-micro-compatible)
