@@ -70,7 +70,7 @@ Filing the edges:
 
 [![](http://img.youtube.com/vi/ckfX9zsFPag/hqdefault.jpg)](https://youtu.be/ckfX9zsFPag)
 
-Handmade stencil:
+Removing paint for the stencil:
 
 [![](http://img.youtube.com/vi/z2z9qSiVNJQ/hqdefault.jpg)](https://youtu.be/z2z9qSiVNJQ)
 
