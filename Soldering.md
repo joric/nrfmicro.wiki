@@ -18,10 +18,6 @@ like this one: https://www.aliexpress.com/item/1005002074028476.html
 
 Modules might need sanding off ~0.1 mm from the sides before soldering. They are a little bit too wide ([picture](https://i.imgur.com/0ePD3N0.jpg)) to fit between two PLC headers when the board is flipped.
 
-#### Video
-
-[![](http://img.youtube.com/vi/ckfX9zsFPag/hqdefault.jpg)](https://youtu.be/ckfX9zsFPag)
-
 ### Unshielding the module
 
 Bluetooth module shielding is taller than everything else on the board, except top-mount USB-C. With the midmount USB-C, shielding adds about 1.15 mm overall, that's quite a lot ([picture](https://i.imgur.com/RJkMWJZ.jpg)), see [[Home]] for height comparison. I usually stick tweezers into one of the corners and use them as a tension wrench, then heat shielding with a hot air gun and remove it from the board.
@@ -67,20 +63,22 @@ If you use heat gun and soldering paste you can order a stencil (JLCPCB charges 
 
 You can remove all the paint from the outer layer using a hard sponge, then just use thin magazine paper for toner transfer. You can leave the inner layer for later so you won't need scotch tape while etching. For etching I'm using solution made from hydrogen peroxide, citric acid and salt, it works fine with aluminum.
 
-[![](http://img.youtube.com/vi/z2z9qSiVNJQ/hqdefault.jpg)](https://youtu.be/z2z9qSiVNJQ)
-
-Soldering the module with a stencil:
-
-[![](http://img.youtube.com/vi/HHN1oMOVxyI/hqdefault.jpg)](https://youtu.be/HHN1oMOVxyI)
 
 ## Videos
 
-Soldering the module with a soldering iron:
+Filing the edges:
+[![](http://img.youtube.com/vi/ckfX9zsFPag/hqdefault.jpg)](https://youtu.be/ckfX9zsFPag)
 
+Handmade stencil:
+[![](http://img.youtube.com/vi/z2z9qSiVNJQ/hqdefault.jpg)](https://youtu.be/z2z9qSiVNJQ)
+
+Soldering with a stencil:
+[![](http://img.youtube.com/vi/HHN1oMOVxyI/hqdefault.jpg)](https://youtu.be/HHN1oMOVxyI)
+
+Soldering with a soldering iron:
 [![](http://img.youtube.com/vi/hTTLyR1nII0/hqdefault.jpg?1)](https://youtu.be/hTTLyR1nII0)
 
 Soldering with a "BGA Demolition" device (https://www.aliexpress.com/item/1005002074028476.html):
-
 [![](http://img.youtube.com/vi/d9fXjE2FuQg/hqdefault.jpg)](https://youtu.be/d9fXjE2FuQg)
 
 ## Equipment
