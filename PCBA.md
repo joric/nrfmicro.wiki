@@ -79,6 +79,9 @@ Sadly 5.x stopped provide production files for JLCPCB so revert to 4.7 and go wi
 
 ![image](https://user-images.githubusercontent.com/852547/129980210-589f7739-a8ba-45ba-b4a8-a1ecc502316f.png)
 
+It uses the same battery management IC as nicenano 2.0, bq24075 (JLCPCB has it in the extended parts, it costs about $1/pcs):
+https://jlcpcb.com/parts/componentSearch?isSearch=true&searchTxt=bq24075
+
 ### JLCPCB parts
 
 Note JLCPCB only solders their own components so you're limited to their inventory: https://jlcpcb.com/parts
