@@ -67,18 +67,23 @@ You can remove all the paint from the outer layer using a hard sponge, then just
 ## Videos
 
 Filing the edges:
+
 [![](http://img.youtube.com/vi/ckfX9zsFPag/hqdefault.jpg)](https://youtu.be/ckfX9zsFPag)
 
 Handmade stencil:
+
 [![](http://img.youtube.com/vi/z2z9qSiVNJQ/hqdefault.jpg)](https://youtu.be/z2z9qSiVNJQ)
 
 Soldering with a stencil:
+
 [![](http://img.youtube.com/vi/HHN1oMOVxyI/hqdefault.jpg)](https://youtu.be/HHN1oMOVxyI)
 
 Soldering with a soldering iron:
+
 [![](http://img.youtube.com/vi/hTTLyR1nII0/hqdefault.jpg?1)](https://youtu.be/hTTLyR1nII0)
 
 Soldering with a "BGA Demolition" device (https://www.aliexpress.com/item/1005002074028476.html):
+
 [![](http://img.youtube.com/vi/d9fXjE2FuQg/hqdefault.jpg)](https://youtu.be/d9fXjE2FuQg)
 
 ## Equipment
