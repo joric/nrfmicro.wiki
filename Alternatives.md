@@ -11,6 +11,7 @@ There are a lot of alternative boards, I mostly list single MCU nRF52840-based o
   * [Adafruit Feather nRF52840 Express](#adafruit-feather-nrf52840-express)
   * [Particle.io Xenon](#particleio-xenon)
   * [Arduino Nano 33 BLE](#arduino-nano-33-ble)
+  * [nRF52840 Dongle](#nrf52840-dongle)
   * [nRF52840 Micro Dev Kit USB Dongle](#nrf52840-micro-dev-kit-usb-dongle)
 - [Partially Compatible](#partially-compatible)
   * [BlueDuino Rev2](#blueduino-rev2)
@@ -215,9 +216,18 @@ NOT Pro-Micro compatible (rather, Nano-compatible), does NOT have a Li-Po charge
 ![](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/500x375/f8876a31b63532bbba4e781c30024a0a/a/b/abx00030-front.jpg)
 ![](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/500x375/f8876a31b63532bbba4e781c30024a0a/a/b/abx00030-back.jpg)
 
+### nRF52840 Dongle
+
+Original nRF52840-based USB donlge from Nordic. Does NOT have a Li-Po charger on board. USB-A PCB connector. Schematic is open. Sells for about $18. You can use it as nRF52840 module replacement or as an USB dongle, you decide. Should work with QMK/ZMK though I didn't really check that.
+
+* https://www.nordicsemi.com/Products/Development-hardware/nRF52840-Dongle
+* https://www.aliexpress.com/item/32913393879.html
+
+![image](https://user-images.githubusercontent.com/852547/130370837-91997525-089a-464b-b5db-4cafa327b33e.png)
+
 ### nRF52840 Micro Dev Kit USB Dongle
 
-NOT Pro-Micro compatible nRF52840-based USB Dongle from Nordic, does NOT have a Li-Po charger on board. Has USB-A PCB connector. Schematic is open. Sells for about $15. You can use it as nRF52840 module replacement or as an USB dongle, you decide. Should work with QMK/ZMK though I didn't really check that. 
+Reduced size, unoriginal nRF52840-based USB Dongle. Does NOT have a Li-Po charger on board. USB-A PCB connector. About the same as Nordic dongle but uses a small chip antenna. 
 
 * https://www.aliexpress.com/item/4000246750580.html
 
