@@ -218,7 +218,7 @@ NOT Pro-Micro compatible (rather, Nano-compatible), does NOT have a Li-Po charge
 
 ### nRF52840 Dongle
 
-Original nRF52840-based USB donlge from Nordic. Does NOT have a Li-Po charger on board. USB-A PCB connector. Schematic is open. Sells for about $18. You can use it as nRF52840 module replacement or as an USB dongle, you decide. Should work with QMK/ZMK though I didn't really check that.
+Original nRF52840-based USB donlge from Nordic. Does NOT have a Li-Po charger on board. USB-A PCB connector. Schematic is open. 2-layer PCB with a PCB antenna. Sells for about $18. You can use it as nRF52840 module replacement or as an USB dongle, you decide. Should work with QMK/ZMK though I didn't really check that.
 
 * https://www.nordicsemi.com/Products/Development-hardware/nRF52840-Dongle
 * https://www.aliexpress.com/item/32913393879.html
