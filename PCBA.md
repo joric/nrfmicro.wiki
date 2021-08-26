@@ -82,6 +82,11 @@ Sadly 5.x stopped provide production files for JLCPCB so revert to 4.7 and go wi
 It uses the same battery management IC as nicenano 2.0, bq24075 (JLCPCB has it in the extended parts, it costs about $1/pcs):
 https://jlcpcb.com/parts/componentSearch?isSearch=true&searchTxt=bq24075
 
+Check out the reduced size heatsink pad for the nRF52840. This design allows for more vias for the internal pins. Very clever.
+
+![image](https://user-images.githubusercontent.com/852547/130880425-b08f3c7a-07e5-458c-b76d-98f00a5a9778.png)
+
+
 ### JLCPCB parts
 
 Note JLCPCB only solders their own components so you're limited to their inventory: https://jlcpcb.com/parts
