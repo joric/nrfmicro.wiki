@@ -62,7 +62,7 @@ You also could use non-chargeable batteries (setting PROG to float is the offici
 
 ### Measuring battery capacity
 
-You can measure either battery voltage with voltage divider or both battery current and voltage (also temperature) and with fuel gauges.
+You can measure either battery voltage with voltage divider or both battery current and voltage (also temperature) with fuel gauges.
 
 Note that nRFMicro 1.1 uses 10K/13K divider (external pull up/internal pull-down). That'd give us about 4.2 V / 26 K = 0.16 mA leak (that's quite a lot), however it can be controlled from firmware (internal pull down can be turned off). Also the battery can be disconnected through the physical on/off switch. nRFMicro 1.2 introduces 800K/2M battery divider so the leak is almost non-existent (1.5 uA, or 0.0015 mA).
 
