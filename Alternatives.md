@@ -29,9 +29,6 @@ There are a lot of alternative boards, I mostly list single MCU nRF52840-based o
   * [PTR9618](#ptr9618)
   * [PTR9813](#ptr9813)
   * [Comparison table](#comparison-table)
-- [Misc](#misc)
-  * [STM32WB55](#stm32wb55)
-  * [SparkFun Artemis Module](#sparkfun-artemis-module)
 - [Non-wireless boards](#non-wireless-boards)
   * [Pro Micro](#pro-micro)
   * [Elite-C](#elite-c)
@@ -40,6 +37,10 @@ There are a lot of alternative boards, I mostly list single MCU nRF52840-based o
   * [Goldfish](#goldfish)
   * [Nuvoton-based](#nuvoton-based)
   * [Puchi-C](#puchi-c)
+- [Misc](#misc)
+  * [STM32WB55](#stm32wb55)
+  * [SparkFun Artemis Module](#sparkfun-artemis-module)
+  * [Logitech Unified Receiver](#logitech-unified-receiver)
 - [References](#references)
 
 
@@ -404,36 +405,6 @@ Dingcheng|50000	|96	|39	|4.9	|96.5	|13	|13
 Raytac	|-	|-	|-	|-	|-	|10.5	|-
 ShenzhenWireless-Tag|3000|9|2|5|96.2	        |18.4   |18.4
 
-
-## Misc
-
-### STM32WB55
-
-Not a board, but rather an STM32 microcontroller with BLE/ZigBee/Thread/802.15.4 support.
-
-Two cores: Cortex-M4 (64 Mhz) and Cortex-M0+ (radio, 32 Mhz), USB, 1M Flash, 256Kb RAM.
-
-* https://www.st.com/en/microcontrollers-microprocessors/stm32wb-series.html
-* https://www.aliexpress.com/item/32989918160.html ($62 for P-NUCLEO-WB55 SDK).
-
-Not widely available but have a higher chance to be merged into QMK (better licence than Nordic).
- Not QMK firmware tested. (Upd. Nope, not gonna happen, firmware blob license appears to be even funkier than Nordic's).
-
-![](https://media.digikey.com/Photos/STMicro%20Photos/MFG_P-NUCLEO-WB55.jpg)
-
-### SparkFun Artemis Module
-
-An interesting module by SparkFun (NOT nRF52840-based, just Cortex-M4F with BLE 5.0). No hardware USB so it kind of sucks a little bit. All breakout boards are UART/CH340-only.
-
-_We did it, everyone! SparkFun’s Artemis Module has earned approval from the Federal Communications Commission (FCC) and Industry Canada (IC), making it the first open-source, US-manufactured, FCC/IC-certified BLE module on the market._
-
-* https://www.sparkfun.com/news/3082
-* https://github.com/sparkfun/SparkFun_Artemis
-* https://cdn.sparkfun.com/assets/5/c/b/3/c/SparkFun_Artemis.pdf
-* https://learn.sparkfun.com/tutorials/designing-with-the-sparkfun-artemis/all
-
-![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/9/0/9/Artemis-Footprint.jpg)
-
 ## Non-wireless boards
 
 This section is for reference
@@ -520,6 +491,46 @@ Custom, closed source (apparently) Pro Micro with USB-C board branded by https:/
 ![](https://keycapsss.com/media/image/67/a7/2d/puchi-c-pro-micro-atmega32u4-1.jpg)
 
 ![](https://keycapsss.com/media/image/0f/7e/0f/puchi-c-pinout-front.png)
+
+## Misc
+
+### STM32WB55
+
+Not a board, but rather an STM32 microcontroller with BLE/ZigBee/Thread/802.15.4 support.
+
+Two cores: Cortex-M4 (64 Mhz) and Cortex-M0+ (radio, 32 Mhz), USB, 1M Flash, 256Kb RAM.
+
+* https://www.st.com/en/microcontrollers-microprocessors/stm32wb-series.html
+* https://www.aliexpress.com/item/32989918160.html ($62 for P-NUCLEO-WB55 SDK).
+
+Not widely available but have a higher chance to be merged into QMK (better licence than Nordic).
+ Not QMK firmware tested. (Upd. Nope, not gonna happen, firmware blob license appears to be even funkier than Nordic's).
+
+![](https://media.digikey.com/Photos/STMicro%20Photos/MFG_P-NUCLEO-WB55.jpg)
+
+### SparkFun Artemis Module
+
+An interesting module by SparkFun (NOT nRF52840-based, just Cortex-M4F with BLE 5.0). No hardware USB so it kind of sucks a little bit. All breakout boards are UART/CH340-only.
+
+_We did it, everyone! SparkFun’s Artemis Module has earned approval from the Federal Communications Commission (FCC) and Industry Canada (IC), making it the first open-source, US-manufactured, FCC/IC-certified BLE module on the market._
+
+* https://www.sparkfun.com/news/3082
+* https://github.com/sparkfun/SparkFun_Artemis
+* https://cdn.sparkfun.com/assets/5/c/b/3/c/SparkFun_Artemis.pdf
+* https://learn.sparkfun.com/tutorials/designing-with-the-sparkfun-artemis/all
+
+![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/9/0/9/Artemis-Footprint.jpg)
+
+### Logitech Unified Receiver
+
+A guy named [_spindle](https://www.reddit.com/user/_spindle) managed to reflash unified reciever with a tmk-like firmware. You can't reverse-engineer Logitech firmware but you can just overwrite it if you need a compact receiver. He also used a couple of 328p and 24l01+ for the halves.
+
+* https://www.reddit.com/r/MechanicalKeyboards/comments/57vf0w/photos_i_got_my_split_wireless_build_to_run_off_a/
+* https://www.reddit.com/r/MechanicalKeyboards/comments/4r13ab/modification_my_3way_split_keyboard_setup/
+* https://imgur.com/a/obCG2
+* https://github.com/ahtn/tmk_keyboard/tree/wireless/keyboard/split_keyboard
+
+![image](https://external-preview.redd.it/e8GlBaCFuiRSTHX2nTZzSc8Gj6CJJBHda-gshYcPR0A.jpg?width=995&auto=webp&s=99dc55541627699d87bea8561e82d6f19d6c48cd)
 
 ## References
 
