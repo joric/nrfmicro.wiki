@@ -75,7 +75,7 @@ It still uses 0402 components, there are no 0201 parts, which is good. It's stil
 
 ![image](https://user-images.githubusercontent.com/852547/129979398-bf742383-a50c-4e24-a8f2-bb14777c01d9.png)
 
-Sadly 5.x stopped provide production files for JLCPCB so revert to 4.7 and go wild. Or not. Better add BOM to 5.x.
+Sadly 5.x stopped provide production files for JLCPCB so you can revert to 4.7, or (better) add BOM to 5.x.
 
 ![image](https://user-images.githubusercontent.com/852547/129980210-589f7739-a8ba-45ba-b4a8-a1ecc502316f.png)
 
