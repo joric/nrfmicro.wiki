@@ -10,7 +10,7 @@ To flash the bootloader you need J-Link or ST-Link or the Bluepill board or Rasp
 
 ### Bluepill
 
-Bluepill won't need OpenOCD and also provides an extra virtual COM port for debugging. You will also need UART adapter but just once (to upgrade Bluepill to the Blackmagic probe). Direct links to the Aliexpress shop:
+Bluepill flashed into Blackmagic won't need OpenOCD and also provides an extra virtual COM port for debugging. You will also need UART adapter but just once (to upgrade Bluepill to the Blackmagic probe). Direct links to the Aliexpress shop:
 
 * [Bluepill - STM32F103C8T6 ARM STM32 Minimum System Development Board](https://www.aliexpress.com/wholesale?catId=0&SearchText=STM32F103C8T6+ARM+STM32+board) ($1.56)
 * [CP2102-based Micro USB to UART TTL Module](https://www.aliexpress.com/item//32650897782.html) ($0.98, if you don't have an UART adapter)
