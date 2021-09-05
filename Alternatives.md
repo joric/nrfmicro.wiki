@@ -4,7 +4,7 @@ There are a lot of alternative boards, I mostly list single MCU nRF52840-based o
 - [Pro Micro Compatible](#pro-micro-compatible)
   * [BLE-Micro-Pro](#ble-micro-pro)
   * [nice!nano](#nicenano)
-- [BlueMicro](#bluemicro)
+  * [BlueMicro](#bluemicro)
   * [Bluephage](#bluephage)
 - [Non Pro Micro Compatible](#non-pro-micro-compatible)
   * [Adafruit ItsyBitsy nRF52840 Express](#adafruit-itsybitsy-nrf52840-express)
