@@ -49,7 +49,7 @@ First revision failed. One of the boards heated up, I've tried to resolder MCU b
 
 ### Mikoto
 
-Mikoto is a ready to manufacture PCBA alternative to nice!nano. See [[Alternatives#mikoto]].
+Mikoto is a ready to manufacture open-source PCBA alternative to nice!nano. See [[Alternatives#mikoto]].
 
 ### JLCPCB parts
 
