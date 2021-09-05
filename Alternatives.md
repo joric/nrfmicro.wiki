@@ -11,6 +11,7 @@ There are a lot of alternative boards, I mostly list single MCU nRF52840-based o
   * [Adafruit Feather nRF52840 Express](#adafruit-feather-nrf52840-express)
   * [Particle.io Xenon](#particleio-xenon)
   * [Arduino Nano 33 BLE](#arduino-nano-33-ble)
+  * [BLE-Nano](#ble-nano)
   * [nRF52840 Dongle](#nrf52840-dongle)
   * [nRF52840 Micro Dev Kit USB Dongle](#nrf52840-micro-dev-kit-usb-dongle)
 - [Partially Compatible](#partially-compatible)
@@ -216,6 +217,21 @@ NOT Pro-Micro compatible (rather, Nano-compatible), does NOT have a Li-Po charge
 
 ![](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/500x375/f8876a31b63532bbba4e781c30024a0a/a/b/abx00030-front.jpg)
 ![](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/500x375/f8876a31b63532bbba4e781c30024a0a/a/b/abx00030-back.jpg)
+
+### BLE-Nano
+
+* https://www.aliexpress.com/item/33006686263.html
+
+CC-2540 and Atmega32u4-based Nano-sized board. Probably eligible for QMK if you flash CC2540 with RN-42 like HID firmware.
+
+* https://github.com/joric/cc2540-keyboard
+* https://github.com/rampadc/cc254x-hidKbdM (experimental HID firmware for CC254x)
+* https://imgur.com/a/KWmz6 (Turning HM-10, HM-11 into Bluetooth HID modules)
+
+side|pins
+---|---
+![image](https://user-images.githubusercontent.com/852547/132113354-d7f146ca-dd81-4246-925b-b4226ce87056.png) | ![image](https://user-images.githubusercontent.com/852547/132113357-306163b2-79df-4b7e-b172-b43b151c710a.png)
+
 
 ### nRF52840 Dongle
 
