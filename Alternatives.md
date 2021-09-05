@@ -33,13 +33,13 @@ There are a lot of alternative boards, I mostly list single MCU nRF52840-based o
   * [Comparison table](#comparison-table)
 - [Non-wireless boards](#non-wireless-boards)
   * [Pro Micro](#pro-micro)
+  * [Pro Micro with USB-C](#pro-micro-with-usb-c)
   * [Elite-C](#elite-c)
   * [ShiroMicro](#shiromicro)
   * [Proton-C](#proton-c)
   * [Goldfish](#goldfish)
   * [Nuvoton-based](#nuvoton-based)
   * [Puchi-C](#puchi-c)
-  * [Pro Micro with USB-C](#pro-micro-with-usb-c)
 - [Misc](#misc)
   * [STM32WB55](#stm32wb55)
   * [SparkFun Artemis Module](#sparkfun-artemis-module)
@@ -477,6 +477,15 @@ Black ones have tougher connector, you can buy them here: https://www.aliexpress
 
 ![](https://i.imgur.com/OKET3Tf.png)
 
+### Pro Micro with USB-C
+
+Recent board, mass produced, fully compatible with black Pro Micros but with top-mount USB-C (makes it 1mm taller than MicroUSB versions). Only comes in blue color.
+
+* https://www.aliexpress.com/item/1005003227933812.html
+
+![Pro Micro with USB-C](https://ae01.alicdn.com/kf/Hd75c5c1f93e94ae290af2e35cca3fcb6J/MICRO-MINI-TYPE-C-USB-ATMEGA32U4-Module-5V-16MHz-Board-For-Arduino-ATMEGA32U4-AU-MU-Controller.jpg)
+
+
 ### Elite-C
 
 Non-wireless, Atmega32u4 based. V4 version introduces midmount connector to make board thinner.
@@ -546,14 +555,6 @@ Custom, closed source (apparently) Pro Micro with USB-C board branded by https:/
 ![](https://keycapsss.com/media/image/67/a7/2d/puchi-c-pro-micro-atmega32u4-1.jpg)
 
 ![](https://keycapsss.com/media/image/0f/7e/0f/puchi-c-pinout-front.png)
-
-### Pro Micro with USB-C
-
-Recent board, mass produced, fully compatible with black Pro Micros but with top-mount USB-C (makes it 1mm taller than MicroUSB versions). Only comes in blue color.
-
-* https://www.aliexpress.com/item/1005003227933812.html
-
-![Pro Micro with USB-C](https://ae01.alicdn.com/kf/Hd75c5c1f93e94ae290af2e35cca3fcb6J/MICRO-MINI-TYPE-C-USB-ATMEGA32U4-Module-5V-16MHz-Board-For-Arduino-ATMEGA32U4-AU-MU-Controller.jpg)
 
 ## Misc
 
