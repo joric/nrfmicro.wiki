@@ -51,6 +51,8 @@ First revision failed. One of the boards heated up, I've tried to resolder MCU b
 
 Mikoto is a new ready to manufacture open-source PCBA alternative to nice!nano. See [[Alternatives#mikoto]].
 
+* https://github.com/zhiayang/mikoto
+
 ### JLCPCB parts
 
 Note JLCPCB only solders their own components so you're limited to their inventory: https://jlcpcb.com/parts
