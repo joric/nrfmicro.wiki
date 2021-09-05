@@ -479,7 +479,7 @@ Black ones have tougher connector, you can buy them here: https://www.aliexpress
 
 ### Pro Micro with USB-C
 
-Recent board, mass produced, fully compatible with black Pro Micros but with top-mount USB-C (makes it 1mm taller than MicroUSB versions). Only comes in blue color.
+Recent board, mass produced, fully compatible with black Pro Micros but with top-mount USB-C (makes it ~ 1 mm taller than MicroUSB versions). Only comes in blue color up to date. The board is also ~ 1 mm longer to account for the USB-C connector.
 
 * https://www.aliexpress.com/item/1005003227933812.html
 
