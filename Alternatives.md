@@ -1,4 +1,4 @@
-There are a lot of alternative boards, I mostly list single MCU nRF52840-based ones, they support both USB and Bluetooth.
+There are a lot of preassembled boards, I mostly list single MCU nRF52840-based ones, they support both USB and Bluetooth.
 
 **Contents**
 - [Pro Micro Compatible](#pro-micro-compatible)
