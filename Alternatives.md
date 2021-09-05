@@ -549,7 +549,7 @@ Custom, closed source (apparently) Pro Micro with USB-C board branded by https:/
 
 ### Pro Micro with USB-C
 
-Fully compatible with black Pro Micros but with top-mount USB-C (makes it 1mm taller than MicroUSB versions). Only comes in blue color.
+Recent board, mass produced, fully compatible with black Pro Micros but with top-mount USB-C (makes it 1mm taller than MicroUSB versions). Only comes in blue color.
 
 * https://www.aliexpress.com/item/1005003227933812.html
 
