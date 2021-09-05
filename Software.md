@@ -1,1 +1,0 @@
-This is a stub page. Please select articles from the sidebar.
