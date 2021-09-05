@@ -39,6 +39,7 @@ There are a lot of alternative boards, I mostly list single MCU nRF52840-based o
   * [Goldfish](#goldfish)
   * [Nuvoton-based](#nuvoton-based)
   * [Puchi-C](#puchi-c)
+  * [Pro Micro with USB-C](#pro-micro-with-usb-c)
 - [Misc](#misc)
   * [STM32WB55](#stm32wb55)
   * [SparkFun Artemis Module](#sparkfun-artemis-module)
@@ -545,6 +546,14 @@ Custom, closed source (apparently) Pro Micro with USB-C board branded by https:/
 ![](https://keycapsss.com/media/image/67/a7/2d/puchi-c-pro-micro-atmega32u4-1.jpg)
 
 ![](https://keycapsss.com/media/image/0f/7e/0f/puchi-c-pinout-front.png)
+
+### Pro Micro with USB-C
+
+Fully compatible with black Pro Micros but with top-mount USB-C (makes it 1mm taller than MicroUSB versions). Only comes in blue color.
+
+* https://www.aliexpress.com/item/1005003227933812.html
+
+![Pro Micro with USB-C](https://ae01.alicdn.com/kf/Hd75c5c1f93e94ae290af2e35cca3fcb6J/MICRO-MINI-TYPE-C-USB-ATMEGA32U4-Module-5V-16MHz-Board-For-Arduino-ATMEGA32U4-AU-MU-Controller.jpg)
 
 ## Misc
 
