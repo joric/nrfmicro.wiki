@@ -6,6 +6,7 @@ There are a lot of alternative boards, I mostly list single MCU nRF52840-based o
   * [nice!nano](#nicenano)
   * [BlueMicro](#bluemicro)
   * [Bluephage](#bluephage)
+  * [Mikoto](#mikoto)
 - [Non Pro Micro Compatible](#non-pro-micro-compatible)
   * [Adafruit ItsyBitsy nRF52840 Express](#adafruit-itsybitsy-nrf52840-express)
   * [Adafruit Feather nRF52840 Express](#adafruit-feather-nrf52840-express)
@@ -166,7 +167,44 @@ Announced 20 Dec 2020 by https://www.reddit.com/user/SouthPawEngineer. Longer th
 
 ![](https://i.imgur.com/7hOzJg4.jpg)
 
+### Mikoto
 
+* 2021-06-08 zhiayang @ discord: [most things seem to work, including bluetooth but looks like the antenna needs tuning](https://discord.com/channels/675924128108118016/718847575234445453/851478675811205150).
+
+It's a 4-layer 1.6mm board with ENIG plating (JLCPCB has a bunch of weird restrictions - no 0.8mm for 4L, and no ENIG for 2L 0.8mm) following reference config 4 with the high voltage mode. All elements are 0402 or bigger (though JLCPCB has a bunch of [0201](https://jlcpcb.com/parts/componentSearch?isSearch=true&searchTxt=c270781) elements now). Costed about $80 for 2 pcs. The name is みこと in Hiragana, (Mikoto, it's a character from [Railgun](https://en.wikipedia.org/wiki/A_Certain_Scientific_Railgun)).
+
+Midmount connector was soldered at home because JLCPCB didn't have those connectors (now they do, search for [C168688](https://jlcpcb.com/parts/componentSearch?isSearch=true&searchTxt=C168688) or [C168689](https://jlcpcb.com/parts/componentSearch?isSearch=true&searchTxt=C168689) for 1.6 and 1.0 mm accordingly). 
+
+**Upd:** It's open source now: https://github.com/zhiayang/mikoto looks like antenna is okay.
+
+More pictures: [front](https://i.imgur.com/s041084.jpg), [back](https://i.imgur.com/DnyNBaR.jpg), [panel](https://i.imgur.com/pKoHsUx.jpg).
+
+![image](https://user-images.githubusercontent.com/852547/121774374-a98ea780-cb9b-11eb-96a9-cf69da9a0604.png)
+
+The panel looks like this:
+
+![image](https://i.imgur.com/pKoHsUx.png)
+
+**Upd.** version 5.1 uses nicenano 2.0 schematic. This one is assembled at home (issues with pin 1.11, [discord](https://discord.com/channels/675924128108118016/718847575234445453/877085971781406720)):
+
+![unknown](https://user-images.githubusercontent.com/852547/129694613-58f0f746-6a64-4bea-babc-1ed0bc399bfb.png)
+
+It still uses 0402 components, there are no 0201 parts, which is good. It's still 4-layer which is bad.
+
+**Upd.** 2021-08-18 figures 1.11 was missing because of that (fixed now): 
+
+![image](https://user-images.githubusercontent.com/852547/129979398-bf742383-a50c-4e24-a8f2-bb14777c01d9.png)
+
+Sadly 5.x stopped provide production files for JLCPCB so you can revert to 4.7, or (better) add BOM to 5.x.
+
+![image](https://user-images.githubusercontent.com/852547/129980210-589f7739-a8ba-45ba-b4a8-a1ecc502316f.png)
+
+It uses the same battery management IC as nicenano 2.0, bq24075 (JLCPCB has it in the extended parts, it costs about $1/pcs):
+https://jlcpcb.com/parts/componentSearch?isSearch=true&searchTxt=bq24075
+
+Check out the reduced size heatsink pad for the nRF52840. This design allows for more vias for the internal pins. Very clever.
+
+![image](https://user-images.githubusercontent.com/852547/130880425-b08f3c7a-07e5-458c-b76d-98f00a5a9778.png)
 
 ## Non Pro Micro Compatible
 
