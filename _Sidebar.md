@@ -11,7 +11,6 @@
   * [[Pinout]]
   * [[Batteries]]
   * [[RGB]]
-  * [[Crystal]]
   * [[Soldering]]
   * [[Sockets]]
   * [[PCBA]]
