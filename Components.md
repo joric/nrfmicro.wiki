@@ -137,7 +137,7 @@ There are larger 2*6mm crystals, you can also solder them directly to the module
 
 ![](https://i.imgur.com/YwX41jq.jpg)
 
-#### References
+#### Links
 
 * https://devzone.nordicsemi.com/f/nordic-q-a/19/what-s-the-benefit-of-having-an-external-32-khz-crystal
 * https://devzone.nordicsemi.com/f/nordic-q-a/40627/zigbee-coordinator-production-configuration-missing-or-invalid/158061
