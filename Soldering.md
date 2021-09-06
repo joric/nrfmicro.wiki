@@ -24,7 +24,7 @@ Bluetooth module shielding is taller than everything else on the board, except t
 
 ## Other components
 
-See the [[Crystal]] article and the [[Components]] article.
+See [[Components]] article.
 
 ## Testing
 
