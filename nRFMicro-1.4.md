@@ -1,6 +1,6 @@
 Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/releases) section. I recommend using [[ZMK]] on this board (or [[Circuitpython]], it's fun!)
 
-1.4 is a very new board, made in collaboration with [Ariamelon](https://github.com/Ariamelon). It is compatible with 1.3 firmware, but also has [[Crystal]], full USB/SWD pinout and other improvements: charger and power pins pulled down to avoid floating, added charging LED and removed software charging current control, so less code needed (for that you may build [[nRFMicro 1.3]], it's a bit cheaper).
+1.4 is a very new board, made in collaboration with [Ariamelon](https://github.com/Ariamelon). It is compatible with 1.3 firmware, but also has [[Crystal|https://github.com/joric/nrfmicro/wiki/Components#crystal]], full USB/SWD pinout and other improvements: charger and power pins pulled down to avoid floating, added charging LED and removed software charging current control, so less code needed (for that you may build [[nRFMicro 1.3]], it's a bit cheaper).
 
 ## PCBs
 
