@@ -49,7 +49,7 @@ First revision failed. One of the boards heated up, I've tried to resolder MCU b
 
 ### Mikoto
 
-See [[Alternatives#mikoto]]
+Mikoto is an open-source (https://github.com/zhiayang/mikoto) alternative to nice!nano. It's VERY promising. See [[Alternatives#mikoto]].
 
 ### JLCPCB parts
 
