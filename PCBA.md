@@ -49,7 +49,7 @@ First revision failed. One of the boards heated up, I've tried to resolder MCU b
 
 ### Mikoto
 
-See [[Alternatives#mikoto]
+See [[Alternatives#mikoto]]
 
 ### JLCPCB parts
 
