@@ -47,7 +47,7 @@ The cheapest factory for now is JLCPCB. Board size is 20x20mm minimum so add too
 
 First revision failed. One of the boards heated up, I've tried to resolder MCU but it was dead. Maybe needs ENIG for precision. The other board worked but didn't have radio (probably because I missed N24 cap and VSS_PA grounding).
 
-* 2021-09-14 I'm working on a second version. Looks like components alone cost $40 for two boards (~$360 for 30 boards).
+* 2021-09-14 I'm testing the second version. Looks like components alone cost $40 for two boards (~$360 for 30 boards).
 
 ![nrfnano-2.0](https://user-images.githubusercontent.com/852547/133127495-858d371f-7cfc-4782-8973-bfae9e10e089.png)
 
