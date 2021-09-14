@@ -47,6 +47,10 @@ The cheapest factory for now is JLCPCB. Board size is 20x20mm minimum so add too
 
 First revision failed. One of the boards heated up, I've tried to resolder MCU but it was dead. Maybe needs ENIG for precision. The other board worked but didn't have radio (probably because I missed N24 cap and VSS_PA grounding).
 
+* 2021-09-14 I'm working on a second version. Looks like components alone cost $40 for two boards ($71 total without shipping).
+
+https://user-images.githubusercontent.com/852547/133127495-858d371f-7cfc-4782-8973-bfae9e10e089.png
+
 ### Mikoto
 
 Mikoto is an open-source (https://github.com/zhiayang/mikoto) alternative to nice!nano. It's VERY promising. See [[Alternatives#mikoto]].
