@@ -51,6 +51,11 @@ First revision failed. One of the boards heated up, I've tried to resolder MCU b
 
 ![nrfnano-2.0](https://user-images.githubusercontent.com/852547/133127495-858d371f-7cfc-4782-8973-bfae9e10e089.png)
 
+JLCPCB placement rendering ought to be better this time. I ditched PCB edge connector because they have midmount USB-C now.
+
+![nrfnano-2.0-placement](https://user-images.githubusercontent.com/852547/133398465-bca7019e-b768-4898-ab75-8fd513f95eee.png)
+
+
 ### Mikoto
 
 Mikoto is an open-source (https://github.com/zhiayang/mikoto) alternative to nice!nano. It's VERY promising. See [[Alternatives#mikoto]].
