@@ -58,7 +58,7 @@ JLCPCB placement rendering ought to be better this time. I ditched PCB edge conn
 
 ### Mikoto
 
-Mikoto is an open-source (https://github.com/zhiayang/mikoto) alternative to nice!nano. It's VERY promising. See [[Alternatives#mikoto]].
+Mikoto is an open-source (https://github.com/zhiayang/mikoto) alternative to nice!nano. See [[Alternatives#mikoto]].
 
 ![mikoto](https://user-images.githubusercontent.com/852547/129694613-58f0f746-6a64-4bea-babc-1ed0bc399bfb.png)
 
