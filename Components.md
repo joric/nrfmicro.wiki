@@ -27,7 +27,7 @@ Datasheet | Code | Package | Description | Comment | Aliexpress | nRFMicro
 [LD3985](https://www.st.com/resource/en/datasheet/ld3985.pdf) | 4A2D  | SOT-23-5 | LDO Regulator | 3.3V 150 mA, QC 70 uA | [$0.82 / 10](https://www.aliexpress.com/item/4000046333275.html) | All versions
 [XC6220](https://www.torexsemi.com/file/xc6220/XC6220.pdf) | H633P | SOT-23-5 | LDO Regulator | 3.3V 1A max, QC 8 uA | [$4.00 / 30](https://www.aliexpress.com/item/4000271612572.html) | All versions
 [MIC5216](https://www.mouser.com/datasheet/2/268/mic5216-1082365.pdf) | LH33 | SOT-23-5 | LDO Regulator | 3.3V 500 mA, QC 3-8 uA | [$6.54 / 20](https://aliexpress.com/item/32603509778.html) | All versions
-[FC1610AN](https://www5.epsondevice.com/en/products/crystal_unit/fc1610an.html)|A***L|1610|32.768 kHz Crystal|1.65x1.05mm (better)|[$3.37 / 10](https://www.aliexpress.com/item/33012635917.html) | 1.4
+[FC1610AN](https://www5.epsondevice.com/en/products/crystal_unit/fc1610an.html)|A***L|1610|32.768 kHz Crystal|1.65x1.05mm|[$3.37 / 10](https://www.aliexpress.com/item/33012635917.html) | 1.4
 [FC-135](https://jlcpcb.com/parts/componentSearch?searchTxt=C32346)|A****|3215|32.768 kHz Crystal|3.2x1.5mm|[$1.90 / 10](https://www.aliexpress.com/item/1005003008025686.html) | 1.4
 
 
