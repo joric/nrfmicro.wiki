@@ -217,6 +217,7 @@ Mikoto soldering video:
 
 [![](http://img.youtube.com/vi/7LHZUMWAWVo/hqdefault.jpg)](https://youtu.be/7LHZUMWAWVo)
 
+There’s no official ZMK support, and the charger is software controlled. Won’t charge if you don’t pull down at least one of the control lines.
 
 ## Non Pro Micro Compatible
 
