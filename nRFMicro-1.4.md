@@ -7,7 +7,7 @@ Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/re
 * https://jlcpcb.com (30 boards will cost you about $5 + $7 for shipping). Gerbers: [nrfmicro-1.4-gerbers.zip](https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro-1.4-gerbers.zip)
 * https://oshpark.com/shared_projects/nhKgl5ud ($4.70 for 3 pcs with shipping, they also make 0.8 mm PCBs)
 * https://www.pcbway.com/project/shareproject/nRFMicro_1_4.html ($5 + $9 shipping - $5 new user coupon for 10 pcs)
-* ALLPCB project: https://www.allpcb.com/sns/bbssubject/ActiveDetail?Id=26313
+* https://www.allpcb.com/sns/bbssubject/ActiveDetail?Id=26313 (ALLPCB project)
 
 ## Experimental branches
 
