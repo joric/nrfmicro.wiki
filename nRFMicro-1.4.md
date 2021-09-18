@@ -63,7 +63,8 @@ front|back
 
 PCB below is 0.8 mm (needs [0.8 mm USB-C connector](https://www.aliexpress.com/item/32998900371.html)) so antenna sits flush with USB-C (1.6 mm PCB version is 0.25 mm taller).
 
-![](https://i.imgur.com/Aq4ipJs.jpg)
+![Aq4ipJs](https://user-images.githubusercontent.com/852547/133888368-01bb3262-916f-4497-a104-2da3007b72cc.jpg)
+
 
 ## References
 
