@@ -58,11 +58,11 @@ There are 18650s with discharge protection but they are a little bit larger and 
 
 Those coin cells don't have over-discharge protection either, this is the main concern with the coin cell batteries. Nominal capacity is 40 mAh as opposed to regular non-chargeable CR2032 cells (250 mAh). Those LIR2032 batteries probably can be charged at 2C rate (100 mA current) but you can replace the PROG resistor to ~20K just to be sure.
 
-* https://store.jpconstantineau.com/#/item/LIR2032 (holders on the picture are Keystone 1058):
+* https://store.jpconstantineau.com/#/item/LIR2032 (holders on the picture are Keystone 1058)
+
+The battery pack is open-source, see https://github.com/jpconstantineau/NRF52-Board/tree/master/BatteryPack
 
 ![image](https://user-images.githubusercontent.com/852547/134013222-7cc8d382-38d0-45b0-bc96-671b84a6042b.png)
-
-The holder is open-source, see https://github.com/jpconstantineau/NRF52-Board/tree/master/BatteryPack
 
 You also can use 03962A charger that has over-discharge protection, but you must to replace PROG resistor or they just explode at 500 mA current. TP4056 current is calculated differently from TP4054, it's `Icharge = 1200V/Rprog`, closest R is 34K at 40 mA.
 
