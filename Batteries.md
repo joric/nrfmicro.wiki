@@ -42,7 +42,7 @@ nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_PULLDOWN); // onboard resistor and 13K
 
 ![](https://i.imgur.com/BFLW5bb.jpg)
 
-### 18650s
+### 18650
 
 If you're planning to use 18650 batteries, mind that nRFMicro/nicenano/bluemicro/whatever don't have discharge protection (Li-Po packs have it, but most 18650s don't). You can control it it firmware though, and discharge rate in BLE is pretty low. You can also try using 3-rd party charger boards with discharge protection like 03962A and solder the to the USB power lines but that wouldn't be easy to solder and route.
 
@@ -53,6 +53,19 @@ There are 18650s with discharge protection but they are a little bit larger and 
 * https://www.aliexpress.com/item/32807032859.html (NCR18650B batteries with discharge protection)
 
 [![](http://img.youtube.com/vi/_G9t4btUbak/hqdefault.jpg)](https://youtu.be/_G9t4btUbak)
+
+### LIR2032
+
+Those coin cells don't have over-discharge protection either, this is the main concern with the coin cell batteries. Nominal capacity is 47 mAh as opposed to regular non-chargeable CR2032 cells (250 mAh). Those LIR2032 batteries probably can be charged at 2C rate (100 mA current) but you can replace the PROG resistor to ~20K just to be sure.
+
+![image](https://user-images.githubusercontent.com/852547/134013222-7cc8d382-38d0-45b0-bc96-671b84a6042b.png)
+
+You also can use c with those similar to 18650, but it's absolutely must to replace the resistor then or they just explode at 500 mA current.
+
+![image](https://user-images.githubusercontent.com/852547/134013698-15bb36c0-096f-4e25-b9d9-4add068da2a5.png)
+
+* https://store.jpconstantineau.com/#/item/LIR2032?
+* http://www.dothediy.com/2018/08/dual-lir2032-charger.html
 
 ## Non-chargeable batteries
 
