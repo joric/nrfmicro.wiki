@@ -62,9 +62,10 @@ Those coin cells don't have over-discharge protection either, this is the main c
 
 You also can use 03962A charger with those similar to 18650, but it's absolutely must to replace the resistor then or they just explode at 500 mA current. TP4056 current is calculated differently from TP4054, it's `Icharge = 1000V/Rprog`, closest R is 34K.
 
-![image](https://user-images.githubusercontent.com/852547/134013698-15bb36c0-096f-4e25-b9d9-4add068da2a5.png)
+![image](https://user-images.githubusercontent.com/852547/134014954-da947050-abca-4b44-b1d6-ad4a22b465b9.png)
 
-* https://store.jpconstantineau.com/#/item/LIR2032?
+
+* https://store.jpconstantineau.com/#/item/LIR2032
 * http://www.dothediy.com/2018/08/dual-lir2032-charger.html
 
 ## Non-chargeable batteries
