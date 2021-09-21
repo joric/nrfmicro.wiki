@@ -330,26 +330,7 @@ As of May 2020 I have no idea if he is going to opensource this closed source bl
 
 Another possible workaround to redefine pins using the standard BMP bootloader would be using nrf_gpio_pin_read() instead of read_pin() in the QMK (see matrix_basic.c file). You can start from my "[Older version](#older-version)" setup below (dev/ble_micro_pro QMK branch). It breaks licensing, but you get useful BMP features, such as JSON config files.
 
-**Contents**
-
-- [Repositories](#repositories)
-- [BMPAPI](#bmpapi)
-  * [Status](#status)
-  * [Uploading](#uploading)
-  * [Building BMPAPI](#building-bmpapi)
-  * [Building QMK](#building-qmk)
-  * [Older versions](#older-versions)
-- [Misc](#misc)
-  * [GPIO Access](#gpio-access)
-  * [Exporting BMPAPI](#exporting-bmpapi)
-  * [Memory placement](#memory-placement)
-  * [How to align a specific function](#how-to-align-a-specific-function)
-  * [QMK as a library](#qmk-as-a-library)
-- [References](#references)
-
-
-
-## Repositories
+### BMPAPI-Related repositories
 
 * https://github.com/sekigon-gonnoc/BLE-Micro-Pro (BLE Micro Pro "bootloader" releases and documentation)
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro (QMK branch that uses BMPAPI)
@@ -358,14 +339,15 @@ Another possible workaround to redefine pins using the standard BMP bootloader w
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52 (nRF52 QMK branch)
 * https://github.com/joric/bmpapi (my take on BMPAPI)
 
-## BMPAPI
+### BMPAPI Intro
+
 I got API working at much higher address (0xA0000 instead of 0xFDE00). Looks like Adafruit bootloader is refusing to rewrite higher address which is of course reserved for bootloader itself. So it's either change the API address to a lower one in the QMK firmware or ditch Adafruit bootloader altogether which is kind of a major nuisance.
 
 It's possible to update bootloader from uf2 with rewriting fuses from the userspace app and proper bootstrapping. The easiest way to make it work would be adding BMPAPI to the [Adafruit nRF52 Bootloader](https://github.com/adafruit/Adafruit_nRF52_Bootloader) and rebuilding the bootloader, but it needs a lot of SWD flashing at least at the initial stage.
 
 The way I'm doing it now is just two userspace apps, a hardware layer (bmpapi.uf2), and a QMK app (ble_micro_pro_default.uf2) that I flash next to each other in arbitrary order (it's also really easy to merge them into a single uf2 file).
 
-### Status
+### BMPAPI Status
 
 The main issue for now is that USB CDC doesn't work as two apps, it only works as a single app. I have no idea why it's happening, but USB only works in a monolithic firmware built with origin 0x26000. Tried to change the upload order but it doesn't help. Probably linker script issues.
 
@@ -383,7 +365,7 @@ I haven't even tried calling BLE softdevice functions from the blob, probably th
 * 2020-06-25 Trying to run USB CDC in nrf5x (hangs in app_usbd_power_events_enable, only works as a single app)
 * 2020-06-24 Created launcher, QMK, nrf5x and minimal configurations (exported at 0xA0000), calls API, blinks.
 
-### Uploading
+### Uploading BMPAPI
 
 * Burn the Adafruit bootloader with the SWD programmer (skip this if you already have a bootloader)
 * Flash QMK as ble_micro_pro_default.uf2 (or use [launcher](https://github.com/joric/bmpapi/tree/master/launcher) app for testing)
