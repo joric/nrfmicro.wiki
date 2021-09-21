@@ -85,8 +85,9 @@ nice!nano | 18x33x3.20 | limited by midmount USB-C for 1.6 mm PCBs
 
 ![picture-sizes](https://i.imgur.com/RJkMWJZ.jpg)
 
-## Testimonials
-
+## References
+* https://imgur.com/a/zUSlpPi (my album of nRFMicro pictures)
+* [Adafruit Feather nRF52840 Express module reference hardware and schematics](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/downloads)
 * [Stretching a single sculpted set to two keyboards, not a problem](https://www.reddit.com/r/ErgoMechKeyboards/comments/e2tokc/stretching_a_single_sculpted_set_to_two_keyboards/) (reddit)
 * [nrfmicro bluetooth hotswap numpad](https://www.reddit.com/r/MechanicalKeyboards/comments/ew83mk/nrfmicro_bluetooth_hotswap_numpad/) (reddit) ([Hardware](https://easyeda.com/andrew_8176/numbersetc)/[Firmware](https://github.com/chasingendgame/qmk_firmware/tree/chasingendgame/keyboards/numbersetc_ble)/[Pictures](https://imgur.com/a/JCkTms2))
 * [Another BLE corne in the stable](https://www.reddit.com/r/ErgoMechKeyboards/comments/hs45rq/another_ble_corne_in_the_stable/) (A build by Lenbok, also [imgur album](https://imgur.com/a/IgRxhXj))
@@ -94,9 +95,5 @@ nice!nano | 18x33x3.20 | limited by midmount USB-C for 1.6 mm PCBs
 * [wireless ortho 40% split](https://imgur.com/gallery/oM1E9ty) (imgur album)
 * [nrfmicro board set](https://imgur.com/a/Gko7TXv) (imgur album)
 * https://habr.com/ru/post/566784 (Corne build guide, Russian)
-
-## References
-* https://imgur.com/a/zUSlpPi (my album of nRFMicro pictures)
-* [Adafruit Feather nRF52840 Express module reference hardware and schematics](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/downloads)
 
 
