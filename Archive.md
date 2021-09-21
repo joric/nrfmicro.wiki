@@ -238,6 +238,15 @@ Youtube search:  https://www.youtube.com/results?search_query=nrfmicro
 * Convenient status LEDs placement (on the front edge of the board)
 * Keepout area for the better antenna reception
 
+**Soldering**
+
+* PCBs are published on PCBS.io: https://pcbs.io/share/rEVPb ($3.77 for 4 pcs with shipping, total)
+
+![](https://i.imgur.com/rv2ljz0.jpg)
+
+* Version 1.0 needs bridging 0.26 to analog pin (0.04/AIN2) to read the actual battery voltage (versions 1.1+ already use 0.04).
+* See [[Soldering]] article about solder jumpers.
+
 ## nRFMicro 0.02
 
 * Full Type-C support including both PD and QC cables (also supports optional MicroUSB)
@@ -249,18 +258,6 @@ Youtube search:  https://www.youtube.com/results?search_query=nrfmicro
 * Hardware USB support with E73-2G4M08S1C (nRF52840), both Micro-USB and USB-C
 * Small size MCP73831 (SOT23) and AP2112K-3.3-based LiPo charger and power circuit
 * Optional Crystal (2-pin, 32.768khz) and battery ON/OFF switch (MSK-12C02)
-
-## Soldering
-
-### Version 0.03
-
-* PCBs are published on PCBS.io: https://pcbs.io/share/rEVPb ($3.77 for 4 pcs with shipping, total)
-
-![](https://i.imgur.com/rv2ljz0.jpg)
-
-
-* Version 1.0 needs bridging 0.26 to analog pin (0.04/AIN2) to read the actual battery voltage (versions 1.1+ already use 0.04).
-* See [[Soldering]] article about solder jumpers.
 
 ### Shipping log for 0.01
 
