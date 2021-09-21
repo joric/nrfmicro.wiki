@@ -62,7 +62,7 @@ See [[Alternatives]] article about alternative boards.
 * **What are you using to render pictures for GitHub?**
 * I am using [kicadScripts](https://github.com/gregdavill/kicadScripts) both for pictures and gerbers.
 
-### MCU comparison
+## MCU comparison
 
 Board | MCU | Architecture | Clock | Flash | RAM
 ---|---|---|---|---|---
@@ -71,7 +71,7 @@ Pro Micro | ATmega32u4 | 8-bit AVR | 16 Mhz | 32 kB | 2.5 kB
 Bluepill | STM32F103C8T6 | 32-bit Cortex M4 | 72 Mhz | 64 kB | 20 kB
 Proton-C | STM32F303CCT6 | 32-bit Cortex M4 | 72 Mhz | 256 kB | 40 kB
 
-### Size comparison
+## Size comparison
 
 Board| Size (mm) | Comment
 ---|---|---
