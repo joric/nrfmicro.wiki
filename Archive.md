@@ -71,17 +71,18 @@
 * 2019-04-03 - Assembled two pieces, see the [pictures](https://imgur.com/a/zUSlpPi).Charger via Type-C works (4.2V on the battery), voltage regulator works (3.3V on VCC), module autodetection works.
 * 2019-03-23 - Got PCB version 0.01 from the manufacturer (OSHPark)
 
+## nRFMicro 1.3
 
 Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/releases) section.
 
 1.3 revision is pretty good. Short and clean traces, 0.2 mm spacing everywhere, very few components, very cheap. No more problematic high voltage mode as in [[Archive#nRFMicro-1.2]]. Power pin (P1.09) and charger pin (P0.05) float and must be properly initialized (e.g. set to zero). Charger current control can switch between zero (CR2032), high (Li-Po) or low (LIR2032) modes.
 
-## PCBs
+### PCBs
 
 * https://jlcpcb.com (30 boards for about $5 + $7 for shipping). Gerbers: [nrfmicro-1.3-gerbers.zip](https://github.com/joric/nrfmicro/releases/download/1.3/nrfmicro-1.3-gerbers.zip).
 * https://www.pcbway.com/project/shareproject/nRFMicro_1_3.html ($5 + $5 coupon for 10 pcs)
 
-## Bill of materials
+### Bill of materials
 
 Name | LCSC PN | Qty | Package | Value | Description | Aliexpress
 ---|---|:-:|---|---|---|---
@@ -102,44 +103,36 @@ U4   |C32574 |1|SOT-23-5|TP-4054|Li-Po Charger |[$0.78 / 10](https://www.aliexpr
 * 100K in the power selector may be replaced with 820K or 2M, also see [[Components]] article for other substitutes.
 * 10K resistor (100 mA charging current) can be replaced to 2K for 500 mA (~67 mA in low current mode).
 
-## Soldering
+### Soldering
 
 This board does not need a hot air station, and can be done entirely with a soldering iron. Inner module pads are through-hole, so you can solder from the other side. See the [[Soldering]] article.
 
 ![nRFMicro 1.3 soldering](https://i.imgur.com/wL6Qmot.png)
 
-## Pictures
+### Pictures
 
 front|back
 ---|---
 ![](https://github.com/joric/nrfmicro/raw/1.3/hardware/plot/nrfmicro-Front.png) | ![](https://github.com/joric/nrfmicro/raw/1.3/hardware/plot/nrfmicro-Back.png)
 
 
-### Assembled board
+#### Assembled board
 
 ![nRFMicro 1.3 view](https://i.imgur.com/98XdcMw.jpg)
 
-## Control pins
+### Control pins
 
 Note that with 1.3 you absolutely HAVE to init POWER_PIN (EXT_VCC pin) explicitly because there's no pull-down and it just floats if uninitialized. Same with the PROG_PIN that controls the charger. Init and set both pins properly. See [[Software]] section for details.
 
-## Misc
+### Misc
 
 ### Batteries
 
 See [[Batteries]] article about the batteries, charger modes and the battery life.
 
-## Issues
-
-This section is about the 1.3 revision. See [[Status]] article for the recent updates.
-
 ### Power mosfet issue
 
 Note power mosfet gate is floating if POWER_PIN is unintialized, so you can get random voltage (e.g 1.7V) on EXT_VCC, that rapidly discharges to zero. You need explicitly set POWER_PIN to 0 or 1 to enable or disable EXT_VCC.
-
-### Diode overheating issue
-
-See [[RGB]] article.
 
 ### Charger control issue
 
