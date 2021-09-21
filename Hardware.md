@@ -56,8 +56,7 @@ This board does not need a hot air station, and can be done entirely with a sold
 
 ![image](https://user-images.githubusercontent.com/852547/133888471-838cb6b4-baf9-4594-94ac-018e49062012.png)
 
-
-### PCB
+### Pictures
 
 front|back
 ---|---
@@ -117,8 +116,7 @@ front|back
 ---|---
 ![](https://github.com/joric/nrfmicro/raw/1.3/hardware/plot/nrfmicro-Front.png) | ![](https://github.com/joric/nrfmicro/raw/1.3/hardware/plot/nrfmicro-Back.png)
 
-
-#### Assembled board
+### Assembled board
 
 ![nRFMicro 1.3 view](https://i.imgur.com/98XdcMw.jpg)
 
