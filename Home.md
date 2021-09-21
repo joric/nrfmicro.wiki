@@ -75,9 +75,9 @@ Proton-C | STM32F303CCT6 | 32-bit Cortex M4 | 72 Mhz | 256 kB | 40 kB
 
 Board| Size (mm) | Comment
 ---|---|---
-[nRFMicro-1.1](https://github.com/joric/nrfmicro/wiki/Hardware#nrfmicro-11) | 18x33x6.35 | height is limited by double-sided SMT and topmount USB-C
+[nRFMicro-1.1](https://github.com/joric/nrfmicro/wiki/Archive#nrfmicro-11) | 18x33x6.35 | height is limited by double-sided SMT and topmount USB-C
 Proton-C | 18x33x4.80 | limited by topmount USB-C height
-[nRFMicro-1.2](https://github.com/joric/nrfmicro/wiki/Hardware#nrfmicro-12) | 18x33x4.50 | midmount USB-C, limited by shielding height
+[nRFMicro-1.2](https://github.com/joric/nrfmicro/wiki/Archive#nrfmicro-12) | 18x33x4.50 | midmount USB-C, limited by shielding height
 Pro Micro | 18x35x3.75 | limited by topmount Micro USB height
 [nRFMicro-1.3](https://github.com/joric/nrfmicro/wiki/Hardware#nrfmicro-13) | 18x33x3.45 | no shielding, limited by ceramic antenna and 1.6 mm PCB
 nice!nano | 18x33x3.20 | limited by midmount USB-C for 1.6 mm PCBs
