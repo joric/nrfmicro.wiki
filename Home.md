@@ -83,7 +83,7 @@ Pro Micro | 18x35x3.75 | limited by topmount Micro USB height
 nice!nano | 18x33x3.20 | limited by midmount USB-C for 1.6 mm PCBs
 [nRFMicro-1.4](https://github.com/joric/nrfmicro/wiki/Hardware#nrfmicro-14) | 18x34x3.20 | no shielding, 0.8 mm PCB, limited by midmount USB-C for 0.8 mm PCBs
 
-Also see this [picture](https://i.imgur.com/RJkMWJZ.jpg).
+![picture-sizes](https://i.imgur.com/RJkMWJZ.jpg)
 
 ## Testimonials
 
