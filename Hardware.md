@@ -1,15 +1,17 @@
+## nRFMicro 1.4
+
 Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/releases) section. I recommend using [[ZMK]] on this board (or [[Circuitpython]], it's fun!)
 
 1.4 is a very new board, made in collaboration with [Ariamelon](https://github.com/Ariamelon). It is compatible with 1.3 firmware, but also has [[Crystal|https://github.com/joric/nrfmicro/wiki/Components#crystal]], full USB/SWD pinout and other improvements: charger and power pins pulled down to avoid floating, added charging LED and removed software charging current control, so less code needed (for that you may build [[nRFMicro 1.3]], it's a bit cheaper).
 
-## PCBs
+### PCBs
 
 * https://jlcpcb.com (30 boards will cost you about $5 + $7 for shipping). Gerbers: [nrfmicro-1.4-gerbers.zip](https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro-1.4-gerbers.zip)
 * https://oshpark.com/shared_projects/nhKgl5ud ($4.70 for 3 pcs with shipping, they also make 0.8 mm PCBs)
 * https://www.pcbway.com/project/shareproject/nRFMicro_1_4.html ($5 + $9 shipping - $5 new user coupon for 10 pcs)
 * https://www.allpcb.com/sns/bbssubject/ActiveDetail?Id=26313 (ALLPCB project)
 
-## Experimental branches
+### Experimental branches
 
 There are also slightly tested experimental branches. USB-C PCB edge connector (needs 0.8 mm PCBs). If you break the middle leaf off it also allows to solder mid-mount USB-C. The switch is [12C02](https://www.aliexpress.com/wholesale?SearchText=MSK-12C02), top-mount USB-C is [TYPE-C-31-M-12](https://www.aliexpress.com/item/32840308311.html)). The switch adds 1.4 mm, the top-mount USB-C adds 3.2 mm to the PCB (stock 1.4 is 3.2 mm overall,
 regular Pro Micro is 3.75 mm).
@@ -21,7 +23,7 @@ regular Pro Micro is 3.75 mm).
 
 Album with experimental branches: https://imgur.com/a/9GKIXj0
 
-## Bill of materials
+### Bill of materials
 
 This revision essentially uses [[nRFMicro 1.3]] components plus a red LED for the charger and an optional crystal.
 
@@ -48,26 +50,26 @@ X1   |C93230|1|1610|32.768 kHz|Crystal (opt.)|[$3.37 / 10](https://www.aliexpres
 * Note the 0.8 mm PCB option (requires 0.8 mm USB-C) makes the board 0.25 mm thinner but less structurally sound.
 * This BOM is backward compatible. You can improve the board using with more expensive substitute components from the [[Components]] article. E.g. XC6220 gives you just 8 uA quescent current instead of 55 uA as with AP2112. Also there are better diodes, e.g. BAT60B is 3A instead of 350 mA as 1N5819.
 
-## Soldering
+### Soldering
 
 This board does not need a hot air station, and can be done entirely with a soldering iron. Inner module pads are through-hole, so you can solder from the other side. Read the [[Soldering]] article about assembly, testing and unshielding the module.
 
 ![image](https://user-images.githubusercontent.com/852547/133888471-838cb6b4-baf9-4594-94ac-018e49062012.png)
 
 
-## PCB
+### PCB
 
 front|back
 ---|---
 ![](https://github.com/joric/nrfmicro/raw/1.4/hardware/plot/nrfmicro-Front.png) | ![](https://github.com/joric/nrfmicro/raw/1.4/hardware/plot/nrfmicro-Back.png)
 
-## Assembled board
+### Assembled board
 
 PCB below is 0.8 mm (needs [0.8 mm USB-C connector](https://www.aliexpress.com/item/32998900371.html)) so antenna sits flush with USB-C (1.6 mm PCB version is 0.25 mm taller).
 
 ![Aq4ipJs](https://user-images.githubusercontent.com/852547/133888368-01bb3262-916f-4497-a104-2da3007b72cc.jpg)
 
 
-## References
+### References
 
 * https://likipiki.gitlab.io/posts/nrfbuild/ Гайд по сборке NRFMicro 1.4 (russian)
