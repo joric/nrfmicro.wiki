@@ -126,10 +126,4 @@ front|back
 
 Note that with 1.3 you absolutely HAVE to init POWER_PIN (EXT_VCC pin) explicitly because there's no pull-down and it just floats if uninitialized. Same with the PROG_PIN that controls the charger. Init and set both pins properly. See [[Software]] section for details.
 
-### Misc
-
-### Batteries
-
-See [[Batteries]] article about the batteries, charger modes and the battery life.
-
 Older revisions moved to [[Archive]].
