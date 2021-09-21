@@ -4,35 +4,6 @@ PCBA (Printed Circuit Board Assembly), or SMT (Surface Mount Technology) assembl
 * It needs a quite a few iterations and months of time. Each iteration costed me around $50 (it's closer to $100 now).
 * A great starting point would be nRF52832-based [BlueNano 2.0](https://github.com/jpconstantineau/NRF52-Board/tree/master/BlueNano/BlueNano%202.0) (naked chip version) or [Mikoto](https://github.com/zhiayang/mikoto) (nRF52840-based).
 
-**Contents**
-- [TL;DR](#tldr)
-  * [nRFNano](#nrfnano)
-  * [Mikoto](#mikoto)
-  * [JLCPCB parts](#jlcpcb-parts)
-- [Schematic](#schematic)
-- [Manufacturers](#manufacturers)
-  * [JLCPCB](#jlcpcb)
-    + [Capabilities](#capabilities)
-    + [nRF52840](#nrf52840)
-    + [PCBs](#pcbs)
-    + [Connectors](#connectors)
-    + [Partial assembly](#partial-assembly)
-    + [Links](#links)
-    + [Example setup](#example-setup)
-    + [Production files](#production-files)
-  * [PCBWay](#pcbway)
-  * [Elecrow](#elecrow)
-- [Antenna design](#antenna-design)
-  * [Clearance area](#clearance-area)
-  * [Impedance matching trace](#impedance-matching-trace)
-  * [VSS_PA Capacitor](#vss_pa-capacitor)
-  * [SMA socket](#sma-socket)
-  * [Alternative antennas](#alternative-antennas)
-- [Components](#components)
-  * [LCSC parts](#lcsc-parts)
-  * [Other sources](#other-sources)
-- [References](#references)
-
 ## TL;DR
 
 The cheapest factory for now is JLCPCB. Board size is 20x20mm minimum so add tooling holes or panelize the board. They didn't solder USB connectors back then ([now they do](https://jlcpcb.com/parts/componentSearch?searchTxt=usb%20connector)) so I used card edge PCB connector (try green mask for 0.8mm PCBs). Use nRF52840 in AQFN-73 package and small parts in 0402 packages. Use reference schematic from Nordic (e.g. rev. 5) with PCB antenna from nRF52840 dongle. Minumum cost is about $34 for 2 pcs and about $5 a board in larger batches (mostly because of nRF52840). I've used HASL, 2-layer board with 0.15 tolerance and 0.6 mm vias, so no added cost.
