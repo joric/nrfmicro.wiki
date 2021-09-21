@@ -1,13 +1,234 @@
-## Older revisions
+## nRFMicro 1.2
 
-#### nRFMicro 1.0
+Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/releases) section. 
+
+This is the only board that uses internal nRF5x voltage regulator (VDDH mode). There's one kind of major issue - you can't flash bootloader via Bluepill without soldering power directly to 3.3V (it runs at 1.8V core voltage by default), there's no 3.3V testpoint so you have to solder directly to the top pad on the Bluetooth module. J-LINK programmers apparently don't have this issue.
+
+
+### Partlist update for 1.2
+
+* [Midmount USB-C connector for 1.6 mm PCBs](https://www.aliexpress.com/item/32998900371.html)
+* [10 uH inductor (0603 package)](https://www.aliexpress.com/item/32954292248.html)
+* [MCP73811](https://www.aliexpress.com/item/32977687533.html) (should also work with an old MCP73821, with software PROG pulldown for 100 mA)
+* [Schottky 1N5819 diode is now SOD-323](https://www.aliexpress.com/item/32849879904.html) (smaller)
+* [820K and 2M resistors (0603 packages)](https://www.aliexpress.com/item/32847135098.html) for the battery voltage measuring circuit
+
+![](https://i.imgur.com/sA6qckh.jpg)
+
+![](https://i.imgur.com/3ejd8QC.jpg)
+
+### Schematic
+
+![](https://i.imgur.com/ANtTj1o.jpg)
+
+Note CHG_EN (the proper name would be STAT_PIN) does NOT enable or disable the TP4054 or MCP73831/2 charger, it only matters for MCP73811 (rare digital charger). You can forget about this pin if you're using TP4054, the only charger pin that matters is CHG_PROG aka PROG_PIN (same method as in 1.3, except there's no pulldown resistor, so it's either float or pull-down with internal 13K, never zero).
+
+### High Voltage mode in 1.2
+
+This board uses high voltage mode (it is a Nordic term meaning we're using 5V directly from USB, without an external voltage regulator, there's an internal one in the MCU, usually set to 1.8V). There's no regulator on the board, meaning VCC output is unregulated 3-5V from the battery/USB selector. I can't use internal regulator for VCC output because it's only 25 mA and it won't fly with RGB LEDs.
+
+* Normal voltage mode - Powers the device through the VDD pin
+* High voltage mode - Powers the device through the VDDH pin and 10 uH inductor
+
+### Related topics
+
+* https://devzone.nordicsemi.com/f/nordic-q-a/19527/shall-i-leave-the-lc-filter-attached-to-dcch-pin-alone - 
+The nRF52840 has two voltage regulators, one for high voltage (2.5-5.5V) and one for low voltage (1.7-3.6V). These two regulators have two operation modes: LDO or DCDC. With the DCDC mode you need to add an external inductor (between DCCH and VDD). If your input voltage is lower than 3.6V you can skip regulator 0 and connect VDDH and VDD together (see figure 2). The reference layouts will also show you the different configurations. We strongly recommend that you follow the reference layout as much as possible.
+
+*  https://devzone.nordicsemi.com/f/nordic-q-a/35178/dc-dc-converter-on-nrf52840 - 
+The only requirement is that you also populate a 10µH and a 15nH inductor between DCC and DEC4 pins (single 10µH for REG0 DC/DC). See the DC/DC option in the reference layout. Once populated the DC/DC converter is then enabled either by writing to NRF_POWER->DCDCEN if you are not using our Softdevice, or by calling sd_power_dcdc_mode_set() if you are using the Softdevice. Once enabled, the power management unit will lautomatically configure the power system for operation mode that is most efficient for the current load and active components.
+
+### Reference layouts
+
+* http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip
+
+### Onboard LED issues
+
+Due to the low 1.8V core voltage we can't use regular onboard LED, voltage drop is too high. Blue LEDs don't work, green LEDs are super-dim, the best brightness you get with the red onboard LED.
+
+![](https://lednique.com/wp/wp-content/uploads/2016/09/IV-curves-all-colours.png)
+
+* https://www.circuitbread.com/ee-faq/the-forward-voltages-of-different-leds
+* https://www.petervis.com/electronics/led/led-resistor-calculator.html
+
+**Upd. 0603 blue LED consumes 0.694 mA via 1K resistor with 3.3V core voltage, green LED consumes 0.910 mA.**
+
+### Internal regulator issues
+
+The internal regulator power is up to 25 mA. If you use it as VCC for RGB keyboards (up to 500mA) it will probably burn. One could just pass through the lipo to the keyboard LEDs and OLED screens. 3-5V range should be fine.
+
+* https://devzone.nordicsemi.com/f/nordic-q-a/44051/nrf52840-internal-regulated-power-supply
+
+### Power Switch issues
+
+Power MOSFET can't close 5V output at 1.8V core (-3.2V base). Works with 3.3V core/3.8V battery.
+
+* Revision 1.1 with EXT_GND doesn't have this problem at all.
+* Revision 1.2 is affected, partial fix with a 3.3V core voltage
+* Revision 1.3 with 3.3V core and 3.3V input/output should be fine.
+
+Tried setting 3.3V core voltage. Status LED is now much brighter, mosfet still doesn't close from USB.
+
+```c
+  if (NRF_UICR->REGOUT0 != UICR_REGOUT0_VOUT_3V3) {
+    NRF_NVMC->CONFIG = NVMC_CONFIG_WEN_Wen << NVMC_CONFIG_WEN_Pos;
+    NRF_UICR->REGOUT0 = UICR_REGOUT0_VOUT_3V3;
+    NRF_NVMC->CONFIG = NVMC_CONFIG_WEN_Ren << NVMC_CONFIG_WEN_Pos;
+  }
+```
+
+It only closes at about 3.8V on the battery and 3.3V core voltage. Video:
+
+[![](http://img.youtube.com/vi/_Vfgp7auMtI/maxresdefault.jpg)](https://youtu.be/_Vfgp7auMtI)
+
+### Unregulated output issues
+
+* Some keyboards (e.g. HHKB Pro 2, see [hhkb_ble](https://github.com/joric/qmk/wiki/hhkb_ble)) want regulated 3.3V for the peripherals to work reliably. That would need an LDO voltage regulator on the board. The advantage of LDO is that there's EN pin so you could get rid of the power mosfet, the disadvantage is that LDO doesn't work in reverse so you would need to add another schottky diode for the TRRS input.
+
+* Mind that LDO can't boost voltage up, it only pushes voltage down. So you can't get 5V from a 3.7V Li-Po battery without a step-up or boost converter. Those things usually include a coil inductor that's way too large for the Pro Micro-sized board and not very energy efficient.
+
+### Charger
+
+Charger can be briefly switched off to read and display the Li-Po's actual value while charging. 
+
+Current 1.2 schematic uses MCP73811 charger by default - it has a separate EN pin and its PROG pin sets the charging current, 0 - 85 mA, 1 - 450 mA. You can also use MCP73831, which is disabled by setting PROG input to float (high-z) and 13K software pull-down on PROG sets ~77 mA current.
+
+### MCP73811 issues
+
+MCP78311 charger (marked KSB7) doesn't work as expected (see [jorne_ble.c](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/jorne_ble.c#L87)). Logical 1 on the PROG pin doesn't enable 450 mA charging current, but sets output to 0V, logical 0 sets output to 4.2V (tested without the battery). STAT pin (EN pin) doesn't seem to affect anything at all. Looks like it works similar to MCP3831 or TP4056 chargers (maybe part mismatch), so shorting PROG to ground might be bad (internal pulldown works fine, but I'm not sure about the charging current). Maybe fake part.
+
+### Voltage drop from EXT_VCC source
+
+I'm using body diode of the P-MOSFET to power the keyboard from TRRS. Voltage drop is about the same 0.7-1V as on regular diodes (it is also fairly slow). Dedicated 1N5819 would be 0.6V max.
+
+* Simulation: http://tinyurl.com/y8qwgr9a
+
+[![](https://i.imgur.com/XKAoMSX.png)](http://tinyurl.com/y8qwgr9a)
+
+Note that P-FET needs active pin high to disable EXT_VCC (opposite to N-FET and EXT_GND). MCU retains GPIO states in off mode, so it should be fine. Will also try internal pull-up/pull-down modes.
+
+### Soldering issues
+
+Aside from super-tight tolerances in 1.2 that need a fine soldering tip and soldering external 3.3V for flashing the bootloader, I somehow managed to fry the nRF52840 while testing the board (VCC is now shorted to GND). I blame High Voltage mode (maybe accidently shorted 5V to something). Large caps seem okay. Some of the smaller capacitors are shorted, not sure if it's caps or MCU, checking 0201 caps could be problematic because they're just so small. Second board worked okay though. Related issue:
+
+* https://devzone.nordicsemi.com/f/nordic-q-a/8520/nrf51822-showing-short-in-power-after-it-is-first-powered-on-a-custom-board
+
+## nRFMicro 1.1
+
+Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/releases) section. 
+
+This is first release version featuring reversability, onboard On/Off switch and a voltage divider for measuring battery charge. There are almost no issues except battery gauge is kind of leaky (10K/13K divider leaks about 4.2V / 23K = 0.18 mA) but the 13K is the internal pull-down pin so you can turn it off in software by setting it to float (input with no-pull).
+
+### PCBs
+
+PCB gerbers for version 1.1 are also published on PCBS.io. I tried OSHPark's "After Dark" option (clear mask, black substrate) but the black mask on PCBS.io seems more practical. You may download or order it here:
+
+* https://pcbs.io/share/46enW ($3.77 for 4 pcs, free international shipping from Miami FL, preferred)
+* https://oshpark.com/shared_projects/4ov7EnoB (better quality, $4.70 for 3 pcs with shipping)
+
+### Bill of materials
+
+You can use either Aliexpress or [LCSC](https://lcsc.com/) (the latter was shipping [JLCPCB](https://jlcpcb.com/) boards in the same box). Mind that LCSC doesn't usually have [E73-2G4M08S1C](https://www.aliexpress.com/wholesale?catId=0&SearchText=E73%202G4M08S1C) modules and [MSK-12C02](https://www.aliexpress.com/wholesale?catId=0&SearchText=MSK%2012C02) switches in stock. Latest LCSC-compatible BOM: [nrfmicro_0_03_BOM.xlsx](https://github.com/joric/nrfmicro/releases/download/0.03/nrfmicro_0_03_BOM.xlsx).
+
+I'd really recommend [Vanxy](https://vanxy888.aliexpress.com/store/1911309) Aliexpress store instead of LCSC. Small components for 10 boards cost about $10, and for extra $2 you can ship them all in a single package with a trackable shipping.
+
+Name | LCSC PN | Qty | Package | Value | Description | Aliexpress
+---|---|:-:|---|---|---|---
+U1   |C331405|1|SMD|2G4M08S1C|E73 nRF52840|[$3-$5 / 1](https://www.aliexpress.com/wholesale?SearchText=E73%202G4M08S1C)
+J2   |C165948|1|SMD|MC-372| USB-C 16-pin     |[$0.19 / 1](https://www.aliexpress.com/item//32840308311.html)
+R1,R3|C14675 |2|0603|100K | SMD Resistor       |[$0.61 / 100](https://www.aliexpress.com/item//32847135098.html)
+R2,R8,R9   |C98220 |3|0603|10K | SMD Resistor        |[$0.61 / 100](https://www.aliexpress.com/item//32847135098.html)
+R4,R5|C105580|2|0603|5.1K | SMD Resistor       |[$0.61 / 100](https://www.aliexpress.com/item//32847135098.html)
+R6,R7|C22548 |2|0603|1K | SMD Resistor         |[$0.61 / 100](https://www.aliexpress.com/item//32847135098.html)
+D3   |C84263 |1|0603|Red | SMD LED             |[$0.87 / 100](https://www.aliexpress.com/item//32798686869.html)
+D2   |C84266 |1|0603|Blue | SMD LED            |[$0.87 / 100](https://www.aliexpress.com/item//32798686869.html)
+C1,C2,C3|C1691  |3|0603|10uF | SMD Capacitor      |[$1.69 / 100](https://www.aliexpress.com/item//32810080463.html)
+Q1   |C351408|1|SOT-23-3 | AO3407 | P-MOSFET   |[$0.95 / 50](https://www.aliexpress.com/item//32491247912.html)
+D1   |C82544 |1|SOD-123 |1N5819| Schottky Diode|[$0.84 / 100](https://www.aliexpress.com/item//32849879904.html)
+U3   |C51118 |1|SOT-23-5|AP2112K-3.3|VCC Regulator|[$0.81 / 10](https://www.aliexpress.com/item//32884059737.html)
+U4   |C14879 |1|SOT-23-5|MCP73831|Li-Po Charger |[$1.02 / 10](https://www.aliexpress.com/item//32714249253.html)
+Y1   |C13712 |1|TH 2*6mm| 32.768KHz | Crystal (opt.)|[$0.87 / 10](https://www.aliexpress.com/item//32833684573.html)
+J1   |C40943 |1|5P |5P 4 legs|MicroUSB (opt.)|[$0.46 / 10](https://www.aliexpress.com/item//32868434389.html)
+SW1  |C16168 |1|SMD | MSK-12C02 | SPDT Switch   |[$1.31 / 10](https://www.aliexpress.com/item//32856542440.html)
+Q2   |C88051|1|SOT-23-3 | AO3406 | N-MOSFET   |[$0.95 / 50](https://www.aliexpress.com/item/33020379198.html)
+
+* Blue LED comes with Red LED (5 colors 20 pcs each, you also get other colors)
+* The 32.768 kHz external crystal is optional (QMK firmware does not use it), also see [1610 ones](https://www.aliexpress.com/item/33012635917.html)
+* MicroUSB is an option to replace USB-C (you can solder either of those)
+
+### Board
+
+#### Revision 1.1
+
+![](https://camo.githubusercontent.com/b1a0917eefd68e4c39a7a39e212043a3a8d40bb4/68747470733a2f2f692e696d6775722e636f6d2f6b385647354f542e6a7067)
+
+Revision 1.1 is precisely the same as 1.0 but 0.26 is internally connected to 0.04 (analog pin) to read battery voltage.
+
+#### Revision 1.0
+
+![](https://i.imgur.com/yiNclo1.jpg)
+
+### Soldering
+
+Put some kapton tape over MicroUSB pads before soldering top-mount USB-C (revisions 0.01 to 1.1). It works fine without that (there's a small gap) but it's better to make sure that they are insulated.
+
+## Solder Jumpers 
+
+Revisions 0.03 to 1.1 use 16 solder jumpers to keep the antenna side up. This is used to maximize drop-in compatibility (many split keyboards use upside down mounted Pro Micros) especially if hotswap headers are already pre-soldered.
+
+* regular Pro Micro - solder jumpers on the antenna side (bluetooth module side)
+* flipped Pro Micro - solder jumpers on the on/off switch side (keeps antenna side up) 
+
+Top 4 rows of pins can be flipped by those jumpers, bottom 8 rows of pins could be just remapped, see [custom_board.h](https://github.com/joric/qmk/blob/nrf52-jorne/keyboards/jorne_ble/board/custom_board.h) (build with `CFLAGS +=-DFLIPPED_NRFMICRO`).
+
+Newer revisions don't have those jumpers and supposed to be installed antenna side down.
+
+Pin legends match pins only on the side where you have those solder jumpers soldered.
+
+### Indicator LEDs
+
+Onboard Red LED should blink if battery is not connected or the power switch is off, it's normal (it's wired directly to the charger). Onboard Blue LED is internally connected to the unused pin (P1.10) and controlled from firmware.
+
+### Issues
+
+#### Double reset doesn't work
+
+There's an issue with Reset because GND is off by default, use tweezers on B- and RST instead of GND and RST to reset the module (double reset to open the USB drive). Software solution would be checking if usb is USB plugged in and enabling the power automatically (fixed in latest firmware). You can also send "dfu" to the serial port. Affected revisions are 1.0 and 1.1.
+
+#### TRRS cable messes up the Switch pin on nRFMicro 1.1
+
+nRFMicro powered directly from VCC pin (from TRRS) affects switch pin status.
+I have no idea why. Something to do with the software pulldown on 0.26 or the ADC PWM on 0.04, I guess.
+Kind of a serious issue, because switch pin is responsible for switching between USB/BT modes. Possible solution would be reading analog ADC data from pin 0.04 (check if it's more than 1V). Video: https://youtu.be/RLjTftCp_GA
+
+![](https://i.imgur.com/nXk1p7F.png)
+
+The way it works now is there's always a wireless connection between the slave and the master even if the master is in USB mode and both batteries are off. I just can't determine if battery is off because switch pin (aka battery presence pin) on the slave half is always 1. I'll fix that in the upcoming 1.2.
+
+Regarding TRRS vs TRS - not sure if 3-wire cable transport actually works now, the firmware seems to have 4-wire I2C-transport only, no serial duplex (I don't have an I2C-compatible keyboard at the moment). But it's a VCC-only issue so transport doesn't really matter.
+
+### Videos
+
+Making wireless Jorne Classic 2.1 with nRFMicro 1.1:
+
+[![](http://img.youtube.com/vi/CsANtp6a3YU/hqdefault.jpg)](https://youtu.be/CsANtp6a3YU)
+
+
+* https://youtu.be/ZUOJoJSWu-E video from [jpconstantineau](https://www.reddit.com/user/jpconstantineau) about E73 soldering
+* https://youtu.be/3ojTlSJr4NA another video from [jpconstantineau](https://www.reddit.com/user/jpconstantineau)
+* https://youtu.be/7bNX6ZIGcIc assembling nRFMicro 1.1
+* https://youtu.be/CsANtp6a3YU assembling a wireless keyboard
+
+Youtube search:  https://www.youtube.com/results?search_query=nrfmicro
+
+## nRFMicro 1.0
 
 * https://oshpark.com/shared_projects/qKXfBu0d
 * Added power mosfet
 * Added battery pins
 * Bridge pin 0.26 to pin 0.04/AIN2 using a piece of wire to read the battery voltage from the analog pin (affected versions 0.03 and 1.0, fixed in the upcoming 1.1.)
 
-#### nRFMicro 0.03
+## nRFMicro 0.03
 
 * https://pcbs.io/share/rEVPb
 * https://github.com/joric/nrfmicro/releases/download/0.03/nrfmicro-0.03-gerbers-oshpark.zip
@@ -17,18 +238,17 @@
 * Convenient status LEDs placement (on the front edge of the board)
 * Keepout area for the better antenna reception
 
-#### nRFMicro 0.02
+## nRFMicro 0.02
 
 * Full Type-C support including both PD and QC cables (also supports optional MicroUSB)
 * 0.85mm drill holes to provide [spring-loaded pin headers](https://yushakobo.jp/shop/a01mc-00/) support
 
-#### nRFMicro 0.01
+## nRFMicro 0.01
 
 * https://oshpark.com/shared_projects/Oe5Xs77v
 * Hardware USB support with E73-2G4M08S1C (nRF52840), both Micro-USB and USB-C
 * Small size MCP73831 (SOT23) and AP2112K-3.3-based LiPo charger and power circuit
 * Optional Crystal (2-pin, 32.768khz) and battery ON/OFF switch (MSK-12C02)
-
 
 ## Soldering
 
