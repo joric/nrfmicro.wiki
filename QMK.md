@@ -395,7 +395,7 @@ python uf2conv.py .build/nrf52840_xxaa.hex -c -f 0xADA52840 -o bmpapi.uf2
 
 The "minimal" version just blinks for now. The nrf5x version is in progress (it's just a matter of porting the nrf52 branch).
 
-### Building QMK
+### Building QMK for BMPAPI
 
 Repository: https://github.com/sekigon-gonnoc/qmk_firmware
 
