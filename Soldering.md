@@ -104,15 +104,15 @@ Soldering with a "BGA Demolition" device (https://www.aliexpress.com/item/100500
 
 My irons (I only use T12 Bakon, don't really like other ones:
 
-![image](https://user-images.githubusercontent.com/852547/121731834-e199da00-cb0a-11eb-916e-24c5f14b62ef.png)
+![bakon](https://user-images.githubusercontent.com/852547/134384657-67c106f8-416f-4d9f-9555-69dd308c5618.jpg)
 
 I use NC-559-ASM flux (though people say it has 2M residue resistance), and Indium 0.5 mm solder (SN62/PB36/AG2).
 
-![image](https://user-images.githubusercontent.com/852547/128732240-2900ee31-877e-4dfb-8eee-ba61fa4fe618.png)
+![equip](https://user-images.githubusercontent.com/852547/134384662-7dfee8af-a4f2-4252-a024-6d93b121b6bd.jpg)
 
 You can try T210 JBC clone also, it's almost 2x shorter than the shortest T12 and has 0.1-0.2 mm tips:
 
-[![image](https://user-images.githubusercontent.com/852547/123534212-eaa6c000-d734-11eb-8e3f-4ceccb86c5d4.png)](https://youtu.be/sOGBCYPA8_4?t=522)
+[![jbc](https://user-images.githubusercontent.com/852547/134384663-c2d2e418-6c93-44f4-9438-e1ee5ab6fdea.jpg)](https://youtu.be/sOGBCYPA8_4?t=522)
 
 
 ## References
