@@ -63,6 +63,10 @@ The pins are 10.0 x 0.6mm, gold plated, very sturdy and fit snugly. Cut them in 
 
 ![](https://i.imgur.com/kOk95gV.jpg)
 
+Don't use the plastic headers, just get the pins and throw the rest off:
+
+![image](https://user-images.githubusercontent.com/852547/134301623-b0149bbf-bc33-47da-b87b-6fcad468be46.png)
+
 ## Peel-A-Way
 
 Super-low-profile sockets for 0.45 - 0.51mm pins max, min outer diameter is 1mm.
