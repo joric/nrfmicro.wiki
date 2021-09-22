@@ -68,9 +68,6 @@ If you use heat gun and soldering paste you can order a stencil (JLCPCB charges 
 
 You can remove all the paint from the outer layer using a hard sponge, then just use thin magazine paper for toner transfer. You can leave the inner layer for later so you won't need scotch tape while etching. For etching I'm using solution made from hydrogen peroxide, citric acid and salt, it works fine with aluminum.
 
-
-## Videos
-
 Removing paint for the stencil:
 
 [![](http://img.youtube.com/vi/z2z9qSiVNJQ/hqdefault.jpg)](https://youtu.be/z2z9qSiVNJQ)
@@ -78,10 +75,6 @@ Removing paint for the stencil:
 Soldering with a stencil:
 
 [![](http://img.youtube.com/vi/HHN1oMOVxyI/hqdefault.jpg)](https://youtu.be/HHN1oMOVxyI)
-
-Soldering with a soldering iron:
-
-[![](http://img.youtube.com/vi/hTTLyR1nII0/hqdefault.jpg?1)](https://youtu.be/hTTLyR1nII0)
 
 Soldering with a "BGA Demolition" device (https://www.aliexpress.com/item/1005002074028476.html):
 
