@@ -264,6 +264,7 @@ Looks like Pro Micro, slightly larger but fits Corne, except TX/RX pins used for
 * https://github.com/AprilBrother/BlueDuino/raw/master/docs/schematic/blueduino-r2.pdf
 * https://www.aliexpress.com/i/32382255292.html
 * https://www.seeedstudio.com/Blueduino-Rev2-Arduino-compatible-pius-BLE-CC2540-p-2550.html ($14)
+* https://github.com/rampadc/cc254x-hidKbdM (experimental HID firmware for CC254x)
 
 ![](https://i.imgur.com/YvAHaor.jpg)
 
