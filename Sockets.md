@@ -63,7 +63,7 @@ The pins are 10.0 x 0.6mm, gold plated, very sturdy and fit snugly. Cut them in 
 
 ![](https://i.imgur.com/kOk95gV.jpg)
 
-Don't use the plastic headers, just get the pins and throw the rest off:
+Don't use the plastic headers, just get the pins and throw the rest out in the trash:
 
 ![image](https://user-images.githubusercontent.com/852547/134301623-b0149bbf-bc33-47da-b87b-6fcad468be46.png)
 
