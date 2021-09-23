@@ -54,10 +54,6 @@ As for USB input for TP4054 (MCP73831) the reason for the input capacitor is to 
 
 This is the common problem for all revisions. See [[Batteries]] article.
 
-### Video
-
-[![](http://img.youtube.com/vi/HHN1oMOVxyI/hqdefault.jpg)](https://youtu.be/HHN1oMOVxyI)
-
 ## nRFMicro 1.2
 
 Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/releases) section. 
