@@ -10,13 +10,15 @@ The cheapest factory for now is JLCPCB. Board size is 20x20mm minimum so add too
 
 ### nRFNano
 
-* 2021-01-28 This 1mm thick 2-layer HASL board was fully built by JLCPCB using JLCPCB website (no e-mail interaction at all).
+#### nRFNano 1.0
 
-#### Video
+* 2021-01-28 This 1mm thick 2-layer HASL board was fully built by JLCPCB using JLCPCB website (no e-mail interaction at all).
 
 [![](http://img.youtube.com/vi/xmzxtMZCiEU/hqdefault.jpg)](https://youtu.be/xmzxtMZCiEU)
 
 First revision failed. One of the boards heated up, I've tried to resolder MCU but it was dead. Maybe needs ENIG for precision. The other board worked but didn't have radio (probably because I missed N24 cap and VSS_PA grounding).
+
+#### nRFNano 2.0
 
 * 2021-09-14 I'm testing the second version. Looks like components alone cost $40 for two boards (~$360 for 30 boards).
 
@@ -25,7 +27,6 @@ First revision failed. One of the boards heated up, I've tried to resolder MCU b
 JLCPCB placement rendering ought to be better this time. I ditched PCB edge connector because they have midmount USB-C now.
 
 ![nrfnano-2.0-placement](https://user-images.githubusercontent.com/852547/133398465-bca7019e-b768-4898-ab75-8fd513f95eee.png)
-
 
 Aliexpress appear to have nRF52840 for $3 and BQ24075 for $0.62, even now, despite the global chip shortage.
 
