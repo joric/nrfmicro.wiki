@@ -76,7 +76,7 @@ Soldering with a stencil (nRFMicro 1.3 assembly and testing):
 
 [![](http://img.youtube.com/vi/HHN1oMOVxyI/hqdefault.jpg)](https://youtu.be/HHN1oMOVxyI)
 
-Soldering with a "BGA Demolition" device (https://www.aliexpress.com/item/1005002074028476.html):
+Soldering with a [BGA Demolition](https://www.aliexpress.com/item/1005002074028476.html) device (nRFMicro 1.4 PCB connector version):
 
 [![](http://img.youtube.com/vi/d9fXjE2FuQg/hqdefault.jpg)](https://youtu.be/d9fXjE2FuQg)
 
