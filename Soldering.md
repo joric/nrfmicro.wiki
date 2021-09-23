@@ -72,7 +72,7 @@ Removing paint for the stencil:
 
 [![](http://img.youtube.com/vi/z2z9qSiVNJQ/hqdefault.jpg)](https://youtu.be/z2z9qSiVNJQ)
 
-Soldering with a stencil:
+Soldering with a stencil (nRFMicro 1.3 assembly and testing):
 
 [![](http://img.youtube.com/vi/HHN1oMOVxyI/hqdefault.jpg)](https://youtu.be/HHN1oMOVxyI)
 
