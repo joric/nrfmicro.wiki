@@ -120,17 +120,18 @@ You can use small crystals in 1610 package, similar to 0603 (1610 is 1.6 x 1.0mm
 
 * https://www.aliexpress.com/item/33012635917.html (32.768 Khz crystal in 1610 package)
 
-![](https://i.imgur.com/v0GoK7S.jpg)
+![crystal-inline](https://user-images.githubusercontent.com/852547/134743508-0c06049e-c1bd-49f3-bf06-f3230dc19d48.jpg)
+
 
 #### 3215 package
 
 It's possible to replace 1610 package with 3215 package on nRFMicro 1.4. It barely fits but it works.
 
-![image](https://user-images.githubusercontent.com/852547/128633097-edb88261-ef26-4398-8a16-1a0545501daf.png)
+![crystal-14](https://user-images.githubusercontent.com/852547/134743497-b9783663-207c-4a2a-a178-1a42fb44b8f2.jpg)
 
 Got this crystal on JLCPCB, see [[PCBA]] article, part number https://jlcpcb.com/parts/componentSearch?searchTxt=C32346
 
-![image](https://user-images.githubusercontent.com/852547/128638801-2910426c-f97d-453d-b49f-a204780e0419.png)
+![crystal-14-2](https://user-images.githubusercontent.com/852547/134743504-059d1844-075b-406f-a0e0-b41b6c2aa933.jpg)
 
 #### Cylindrical package
 
@@ -138,7 +139,7 @@ There are larger 2*6mm crystals, you can also solder them directly to the module
 
 * https://www.aliexpress.com/item/32833684573.html (32.768 Khz crystal in cylindrical 2*6 mm package)
 
-![](https://i.imgur.com/YwX41jq.jpg)
+![crystal-barrel](https://user-images.githubusercontent.com/852547/134743507-b926fc2f-4d73-4602-95e9-75cca30a6fb6.jpg)
 
 #### Links
 
