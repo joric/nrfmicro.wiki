@@ -22,7 +22,7 @@ I've fixed the revision but haven't tested it just yet.
 
 #### nRFNano 2.0
 
-* 2021-09-14 I'm testing the second version. Looks like components alone cost $40 for two boards (~$360 for 30 boards).
+* 2021-09-14 I'm trying the second version. Looks like components alone cost $40 for two boards (~$360 for 30 boards).
 
 ![nrfnano-2.0](https://user-images.githubusercontent.com/852547/133127495-858d371f-7cfc-4782-8973-bfae9e10e089.png)
 
