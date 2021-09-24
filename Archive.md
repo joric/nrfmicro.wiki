@@ -1,59 +1,3 @@
-## Issues
-
-### Power mosfet issue
-
-Note power mosfet gate is floating if POWER_PIN is unintialized, so you can get random voltage (e.g 1.7V) on EXT_VCC, that rapidly discharges to zero. You need explicitly set POWER_PIN to 0 or 1 to enable or disable EXT_VCC.
-
-### Charger control issue
-
-With nRFMicro 1.3 make sure PROG_PIN is set to LOW by default. Never set PROG_PIN to HIGH, that may damage the charger.  Possible states are: output with LOW (10K resistor to GND, enables the charger), input with NOPULL (high-z, disables the charger), input with PULLDOWN (adds internal 13K resistor to the onboard 10K resistor, sets current to about 45 mA).
-
-### False triggering issue
-
-If you hold a key with tweezers and touch diode pads with bare fingers it presses random keys. Some neighbor keys are pressed simultaneously (e.g. RGB_MOD presses DELBNDS key). I have no idea why it happens. Maybe it's the lack of capacitors on the 1.3 comes into play. All soldered 1.3 modules are affected (PCBWay batch). Figures that 1.4 and generally all the boards are affected too so it's a common issue.
-
-* **ONLY bare thingers and tweezers are affected (discovered 2020-08-11)**
-* Note the very same keyboard works perfectly fine with regular Pro Micro (Jorne 2.1)
-* It is a little bit less severe on battery power than on USB power (why?)
-* All firmware is affected (not a QMK issue, Bluemicro too).
-
-Video: https://youtu.be/X0pHlg528f8
-
-[![](http://img.youtube.com/vi/X0pHlg528f8/hqdefault.jpg)](https://youtu.be/X0pHlg528f8)
-
-What I tried to fix this issue (related image https://i.imgur.com/gGsFvIG.jpg):
-
-* Soldered 10uF before AP2112K (filters LDO input, LDO output is already filtered with built in 4.7uF)
-* Soldered 10uF between RAW and GND (filters the battery)
-* Soldered 2M pull-down resistor for power output mosfet (pulls down floating gate)
-* Desoldered TP4054 entirely
-
-That didn't help. I got absolutely no results whatsoever. Not yet tried (in no particular order):
-
-* Add even more caps? 3 caps perhaps, as in 1.1, including VCC cap?
-* Checking all the pins for shorts/floating/feedback (maybe same issue as with the floating power mosfet)
-* Soldering back the shielding, maybe removing the shield somehow affects continuity of the ground plane
-* Desoldering RGB LEDs or trying a new keyboard without RGB (doesn't seem related)
-* Replacing all the keyboard matrix diodes from 1N5819 I use to 1n4148 or something (works fine with Pro Micro though)
-
-**Upd. reportedly changing diode direction to col2row fixes the issue. You may change it if you swap col and row pins.**
-
-### Capacitors issue
-
-There are no capacitors on the 1.3 board. E73 modules already has a few large 4.7uF inside the module, one is on the VDD pin. So all the regulated stuff on the output is covered with a large 4.7 uF cap.
-
-As for USB input for TP4054 (MCP73831) the reason for the input capacitor is to ensure that the chip is stable and doesn't oscillate. Those issues are commmon with bad switched mode PSUs but USB should be perfectly stable. Also the battery works as a capacitor, doesn't really need one.
-
-### Overlapping courtyards issue
-
-1.3 footprints are kind of messed up for the JLCPCB SMT assembly I guess. Too much overlapping courtyards. Couldn't do it without overlapping. It's probably fixable with 0402 resistors, they have some 0402 parts in the basic catalog. 
-
-![](https://i.imgur.com/zwncX5b.png)
-
-### LDO leak issue
-
-This is the common problem for all revisions. See [[Batteries]] article.
-
 ## nRFMicro 1.2
 
 Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/releases) section. 
@@ -362,6 +306,63 @@ As of 2020-02-27 PCBS.io supports edge cuts but I'm still not getting proper ova
 Soldering and flashing nRFMicro 0.03 (https://youtu.be/hTTLyR1nII0):
 
 [![](http://img.youtube.com/vi/hTTLyR1nII0/hqdefault.jpg)](https://youtu.be/hTTLyR1nII0)
+
+## Issues
+
+### Power mosfet issue
+
+Note power mosfet gate is floating if POWER_PIN is unintialized, so you can get random voltage (e.g 1.7V) on EXT_VCC, that rapidly discharges to zero. You need explicitly set POWER_PIN to 0 or 1 to enable or disable EXT_VCC.
+
+### Charger control issue
+
+With nRFMicro 1.3 make sure PROG_PIN is set to LOW by default. Never set PROG_PIN to HIGH, that may damage the charger.  Possible states are: output with LOW (10K resistor to GND, enables the charger), input with NOPULL (high-z, disables the charger), input with PULLDOWN (adds internal 13K resistor to the onboard 10K resistor, sets current to about 45 mA).
+
+### False triggering issue
+
+If you hold a key with tweezers and touch diode pads with bare fingers it presses random keys. Some neighbor keys are pressed simultaneously (e.g. RGB_MOD presses DELBNDS key). I have no idea why it happens. Maybe it's the lack of capacitors on the 1.3 comes into play. All soldered 1.3 modules are affected (PCBWay batch). Figures that 1.4 and generally all the boards are affected too so it's a common issue.
+
+* **ONLY bare thingers and tweezers are affected (discovered 2020-08-11)**
+* Note the very same keyboard works perfectly fine with regular Pro Micro (Jorne 2.1)
+* It is a little bit less severe on battery power than on USB power (why?)
+* All firmware is affected (not a QMK issue, Bluemicro too).
+
+Video: https://youtu.be/X0pHlg528f8
+
+[![](http://img.youtube.com/vi/X0pHlg528f8/hqdefault.jpg)](https://youtu.be/X0pHlg528f8)
+
+What I tried to fix this issue (related image https://i.imgur.com/gGsFvIG.jpg):
+
+* Soldered 10uF before AP2112K (filters LDO input, LDO output is already filtered with built in 4.7uF)
+* Soldered 10uF between RAW and GND (filters the battery)
+* Soldered 2M pull-down resistor for power output mosfet (pulls down floating gate)
+* Desoldered TP4054 entirely
+
+That didn't help. I got absolutely no results whatsoever. Not yet tried (in no particular order):
+
+* Add even more caps? 3 caps perhaps, as in 1.1, including VCC cap?
+* Checking all the pins for shorts/floating/feedback (maybe same issue as with the floating power mosfet)
+* Soldering back the shielding, maybe removing the shield somehow affects continuity of the ground plane
+* Desoldering RGB LEDs or trying a new keyboard without RGB (doesn't seem related)
+* Replacing all the keyboard matrix diodes from 1N5819 I use to 1n4148 or something (works fine with Pro Micro though)
+
+**Upd. reportedly changing diode direction to col2row fixes the issue. You may change it if you swap col and row pins.**
+
+### Capacitors issue
+
+There are no capacitors on the 1.3 board. E73 modules already has a few large 4.7uF inside the module, one is on the VDD pin. So all the regulated stuff on the output is covered with a large 4.7 uF cap.
+
+As for USB input for TP4054 (MCP73831) the reason for the input capacitor is to ensure that the chip is stable and doesn't oscillate. Those issues are commmon with bad switched mode PSUs but USB should be perfectly stable. Also the battery works as a capacitor, doesn't really need one.
+
+### Overlapping courtyards issue
+
+1.3 footprints are kind of messed up for the JLCPCB SMT assembly I guess. Too much overlapping courtyards. Couldn't do it without overlapping. It's probably fixable with 0402 resistors, they have some 0402 parts in the basic catalog. 
+
+![](https://i.imgur.com/zwncX5b.png)
+
+### LDO leak issue
+
+This is the common problem for all revisions. See [[Batteries]] article.
+
 
 ## Status
 
