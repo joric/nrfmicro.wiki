@@ -79,9 +79,9 @@ Board| Size (mm) | Comment
 Proton-C | 18x33x4.80 | limited by topmount USB-C height
 [nRFMicro-1.2](https://github.com/joric/nrfmicro/wiki/Archive#nrfmicro-12) | 18x33x4.50 | midmount USB-C, limited by shielding height
 Pro Micro | 18x35x3.75 | limited by topmount Micro USB height
-[nRFMicro-1.3](https://github.com/joric/nrfmicro/wiki/Hardware#nrfmicro-13) | 18x33x3.45 | no shielding, limited by ceramic antenna and 1.6 mm PCB
+[nRFMicro-1.3](https://github.com/joric/nrfmicro/wiki/Revisions#nrfmicro-13) | 18x33x3.45 | no shielding, limited by ceramic antenna and 1.6 mm PCB
 nice!nano | 18x33x3.20 | limited by midmount USB-C for 1.6 mm PCBs
-[nRFMicro-1.4](https://github.com/joric/nrfmicro/wiki/Hardware#nrfmicro-14) | 18x34x3.20 | no shielding, 0.8 mm PCB, limited by midmount USB-C
+[nRFMicro-1.4](https://github.com/joric/nrfmicro/wiki/Revisions#nrfmicro-14) | 18x34x3.20 | no shielding, 0.8 mm PCB, limited by midmount USB-C
 
 Picture (nRFMicro 1.2 with 1.6 mm PCB and midmount USB connector, with and without shielding):
 
