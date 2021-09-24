@@ -171,7 +171,7 @@ Revision 1.1 is precisely the same as 1.0 but 0.26 is internally connected to 0.
 
 Put some kapton tape over MicroUSB pads before soldering top-mount USB-C (revisions 0.01 to 1.1). It works fine without that (there's a small gap) but it's better to make sure that they are insulated.
 
-## Solder Jumpers 
+### Solder Jumpers 
 
 Revisions 0.03 to 1.1 use 16 solder jumpers to keep the antenna side up. This is used to maximize drop-in compatibility (many split keyboards use upside down mounted Pro Micros) especially if hotswap headers are already pre-soldered.
 
