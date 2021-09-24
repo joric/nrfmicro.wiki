@@ -1,4 +1,4 @@
-## nRFMicro 1.3 Issues
+## Issues
 
 ### Power mosfet issue
 
