@@ -6,7 +6,7 @@ Note power mosfet gate is floating if POWER_PIN is unintialized, so you can get 
 
 ### Charger control issue
 
-Make sure PROG_PIN is set to LOW by default. Never set PROG_PIN to HIGH, that might probably damage the charger.  Possible states are: output with LOW (10K resistor to GND, enables the charger), input with NOPULL (high-z, disables the charger), input with PULLDOWN (adds internal 13K resistor to the onboard 10K resistor, sets current to about 45 mA).
+With nRFMicro 1.3 make sure PROG_PIN is set to LOW by default. Never set PROG_PIN to HIGH, that might probably damage the charger.  Possible states are: output with LOW (10K resistor to GND, enables the charger), input with NOPULL (high-z, disables the charger), input with PULLDOWN (adds internal 13K resistor to the onboard 10K resistor, sets current to about 45 mA).
 
 ### False triggering issue
 
