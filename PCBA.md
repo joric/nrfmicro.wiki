@@ -30,6 +30,8 @@ JLCPCB placement rendering ought to be better this time. I ditched PCB edge conn
 
 ![nrfnano-2.0-placement](https://user-images.githubusercontent.com/852547/133398465-bca7019e-b768-4898-ab75-8fd513f95eee.png)
 
+JLCPCB now costs way too much for prototyping. I'll try stencil and hotplate.
+
 Aliexpress appear to have nRF52840 for $3 and BQ24075 for $0.62, even now, despite the global chip shortage.
 
 * https://www.aliexpress.com/item/1005003006689926.html (nRF52840, $3)
