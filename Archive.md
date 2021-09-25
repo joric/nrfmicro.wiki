@@ -1,4 +1,4 @@
-Newer revisions moved to [[Revisions]].
+Newer revisions are in the [[Revisions]] article.
 
 ## nRFMicro 1.2
 
