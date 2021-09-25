@@ -65,7 +65,8 @@ The pins are 10.0 x 0.6mm, gold plated, very sturdy and fit snugly. Cut them in 
 
 Don't use the plastic headers, get the pins and throw the rest out. I usually cut pins in half to 5 mm and solder them flush.
 
-![image](https://user-images.githubusercontent.com/852547/134301623-b0149bbf-bc33-47da-b87b-6fcad468be46.png)
+![pins](https://user-images.githubusercontent.com/852547/134752770-df31e2d4-cf82-4b01-af16-f50cb5e5af5f.jpg)
+
 
 ## Peel-A-Way
 
