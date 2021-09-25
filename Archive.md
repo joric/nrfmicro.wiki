@@ -377,11 +377,11 @@ This is the common problem for all revisions. See [[Batteries]] article.
 * 2020-12-18 - Got 0.8mm 1.4 PCBs from PCBWay, took 50 days. Drills are fine, good silk resolution. [my picture](https://i.imgur.com/8fIbN9M.jpg)
 * 2020-12-05 - JLCPCB got nRF52840 https://jlcpcb.com/parts/componentSearch?searchTxt=nrf52840. See [[PCBA]].
 * 2020-11-28 - Another failed PCB from OSHPark (old batch, fixed now). Not my picture: https://i.imgur.com/99t82Xc.jpg
-* 2020-11-20 - Updated [[nRFMicro 1.4]] OSHPark and gerbers because JLCPCB cuts through drills (-0.15mm) ([not my picture](https://i.imgur.com/QrqCVrc.png)).
-* 2020-11-07 - Updated [[nRFMicro 1.4]] OSHPark and gerbers because OSHPark messes up multiple drills ([not my picture](https://i.imgur.com/oxkVnTr.jpg)).
+* 2020-11-20 - Updated nRFMicro 1.4 OSHPark and gerbers because JLCPCB cuts through drills (-0.15mm) ([not my picture](https://i.imgur.com/QrqCVrc.png)).
+* 2020-11-07 - Updated nRFMicro 1.4 OSHPark and gerbers because OSHPark messes up multiple drills ([not my picture](https://i.imgur.com/oxkVnTr.jpg)).
 * 2020-10-29 - 1.4 PCBs ordered from PCBWay, https://www.pcbway.com/project/shareproject/nRFMicro_1_4.html
-* 2020-10-15 - Looks like [[nRFMicro 1.4]] is fully operational, pushed to master (I haven't tested them personally).
-* 2020-10-14 - First [[nRFMicro 1.4]] soldered and checked by [Ariamelon](https://github.com/Ariamelon), seems to work fine, now in testing stage.
+* 2020-10-15 - Looks like nRFMicro 1.4 is fully operational, pushed to master (I haven't tested them personally).
+* 2020-10-14 - First nRFMicro 1.4 soldered and checked by [Ariamelon](https://github.com/Ariamelon), seems to work fine, now in testing stage.
 * 2020-10-12 - 1.4 PCBs ordered from PCBS.io
 * 2020-09-29 - Created [devel-1.4](https://github.com/joric/nrfmicro/tree/devel-1.4) branch, based on PR [#28](https://github.com/joric/nrfmicro/pull/28) by [Ariamelon](https://github.com/Ariamelon) (thanks!) lots of good changes, still untested.
 * 2020-08-19 - Rolled out nRFMicro 1.3 as default release because it's thinner and needs fewer parts and mostly works.
