@@ -28,7 +28,7 @@ I've fixed the revision but haven't tested it just yet.
 
 JLCPCB placement rendering ought to be better this time. I ditched PCB edge connector because they have midmount USB-C now.
 
-![nrfnano-2.0-placement](https://user-images.githubusercontent.com/852547/133398465-bca7019e-b768-4898-ab75-8fd513f95eee.png)
+![nrfnano-2.0-pcba](https://user-images.githubusercontent.com/852547/134768084-e03ed214-a929-47a7-8950-d810003ea903.png)
 
 JLCPCB now costs way too much for prototyping. I'll try stencil and hotplate.
 
