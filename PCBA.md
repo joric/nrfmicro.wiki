@@ -41,6 +41,9 @@ Looks like nRF52840 R7 version (C1851953) is always cheaper (at least $5 cheaper
 
 ![image](https://user-images.githubusercontent.com/852547/134808800-bf64651f-5538-4cc8-bfc9-b624481af0e0.png)
 
+Both are sourced from LCSC apparently:
+
+![image](https://user-images.githubusercontent.com/852547/134808922-ba4cb3c7-23fa-46f2-ae61-45d4bb99d8c1.png)
 
 ### Mikoto
 
