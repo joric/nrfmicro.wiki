@@ -16,6 +16,8 @@ The cheapest factory for now is JLCPCB. Board size is 20x20mm minimum so add too
 
 [![](http://img.youtube.com/vi/xmzxtMZCiEU/hqdefault.jpg)](https://youtu.be/xmzxtMZCiEU)
 
+The "ears" are just to fit the minimal size requirement which is 20mm, they are also used as fiducials for SMT assembly.
+
 First revision failed. One of the boards heated up, I've tried to resolder MCU but it was dead. Maybe needs ENIG for precision. The other board worked but didn't have radio (probably because I missed N24 cap and VSS_PA grounding).
 
 I've fixed the revision but haven't tested it just yet.
