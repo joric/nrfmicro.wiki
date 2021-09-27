@@ -39,7 +39,7 @@ Aliexpress appear to have nRF52840 for $3 and BQ24075 for $0.62, even now, despi
 * https://www.aliexpress.com/item/1005003006689926.html (nRF52840, $3)
 * https://www.aliexpress.com/item/1005002502927135.html (BQ24075, $0.62)
 
-Looks like nRF52840 R7 version (C1851953) is always cheaper (at least $5 cheaper). Also they didn't add X-ray inspection this time:
+Aliexpress also has R7 MCU option (smaller rolls). Looks like nRF52840 R7 version (C1851953) is always cheaper (at least $5 cheaper). Also they didn't add X-ray inspection this time:
 
 ![image](https://user-images.githubusercontent.com/852547/134808800-bf64651f-5538-4cc8-bfc9-b624481af0e0.png)
 
