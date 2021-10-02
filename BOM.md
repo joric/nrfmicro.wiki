@@ -1,3 +1,5 @@
+This article is about Bill of Materials and the latest nRFMicro revisions. Also see [[Archive]].
+
 ## nRFMicro 1.4
 
 Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/releases) section. I recommend using [[ZMK]] on this board (or [[Circuitpython]], it's fun!)
