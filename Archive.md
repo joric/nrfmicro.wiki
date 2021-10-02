@@ -363,7 +363,7 @@ As for USB input for TP4054 (MCP73831) the reason for the input capacitor is to 
 
 This is the common problem for all revisions. See [[Batteries]] article.
 
-## RGB leak issue
+### RGB leak issue
 
 **nRFMicro doesn't have the RGB leak issue anymore (software controlled EXT_GND since 1.0, EXT_VCC since 1.2).**
 
@@ -380,7 +380,7 @@ switch to the power bus. The only source of power on the keyboard is the keyboar
 
 It's either EXT_VCC or EXT_GND, not both. Note keyswitch matrix works no matter what, because it's wired directly to gpio pins.
 
-### P-MOSFET-based switch for EXT_VCC
+#### P-MOSFET-based switch for EXT_VCC
 
 You could try disabling external VCC bus with a P-MOSFET. The 2M pull-down resistor keeps the switch open by default. There's a tradeoff in battery leak (I = 3.3V/2M = ~1.65 uA) vs mosfet opening time (t = 3nC/3.3V*2M = ~1800uS) for the 2M resistor.
 
@@ -390,7 +390,7 @@ TL;DR: this switch works in reverse, high level on the POWER_PIN sets low level 
 
 ![](https://i.imgur.com/x4iiw9G.jpg)
 
-### N-MOSFET-based switch for EXT_GND
+#### N-MOSFET-based switch for EXT_GND
 
 nRFMicro boards prior to 1.2 were cutting off external GND (not VCC). The schematic (taken from Hasu Alt controller) is somewhat flawed, it leaks current if the pin is not in the Hi-Z state (set the pin to input to save power). You can significantly reduce battery leak with 100K, 1M or even 2M resistor.
 
@@ -408,7 +408,7 @@ You can replace R = 10K with R = 2M (gate charge q = 3nС max, at Vgs = 4.5V). A
 ![](https://i.imgur.com/iUnn78r.jpg)
 
 
-### LDO-based switch (EN pin)
+#### LDO-based switch (EN pin)
 
 Another possible solution is to use a single 3.3V or 5V LDO (Low Dropout Regulator) to control VCC output. There's EN pin on the regulator that enables output voltage at a logical High, so you get both regulated output and a trigger without pull-up resistors. The problem is to use it you would need a second LDO (or use an internal LDO if any) to power MCU separately.
 
@@ -416,7 +416,7 @@ You can use AP2112K-3.3-TRG1 in SOT-23-5 package, they cost just $6 for 100 pcs,
 
 * https://www.aliexpress.com/item/32527338845.html (AP2112K-3.3, $6 for 100 pcs, marked 4A2D, probably XC6204)
 
-### Other methods
+#### Other methods
 
 You can also try adding power switching circuit to the keyboard. It could be problematic but possible to cut through the VCC line for the LEDs on the keyboard and to add a digital switch. You can cut off the OLED screen as well.
 
@@ -478,7 +478,7 @@ SC1301A/B.
 
 Possible LDO solution in SOT-23-5: AP2112K-3.3-TRG1, XC6220B331MR-G, generally all the LDO regulators with the EN pin.
 
-## Diode overheating issue
+### Diode overheating issue
 
 Schottky diode in the power selector circuit (1N5819 in SOD-323 package) is rated 350 mA, full LED matrix that can draw up to 900 mA (60 LEDs at 15 mA each) so it can lead to overheating of the diode (only when powered from USB). Most SOD-323 diodes seem to have 350 mA continiuous forward current. There are rare power diodes such as 0.5 mA B0540WS-7 or 3A BAT60B. Note that SOD-323F package is slighly better for SMD soldering (flatter) but it's hard to find.
 
