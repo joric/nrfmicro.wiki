@@ -27,7 +27,7 @@ Album with experimental branches: https://imgur.com/a/9GKIXj0
 
 This revision essentially uses [[Archive#nRFMicro-1.3]] components plus a red LED for the charger and an optional crystal.
 
-There's currently a shortage of 2G4M08S1C modules, see [[Components#alternative-modules]].
+There's currently a shortage of 2G4M08S1C modules, see [[Substitutes#alternative-modules]].
 
 Name | LCSC PN | Qty | Package | Value | Description | Aliexpress
 ---|---|:-:|---|---|---|---
