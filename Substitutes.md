@@ -1,4 +1,4 @@
-This article is NOT about a particular nRFMicro version, it's about substitutes. See [[Components]] section for BOM. Also see [[Soldering]].
+This article is about substitute parts. See [[Components]] section for BOM. Also see [[Soldering]].
 
 ## Codes
 
