@@ -26,10 +26,6 @@ Modules might need sanding off ~0.1 mm from the sides before soldering. They are
 
 Bluetooth module shielding is taller than everything else on the board, except top-mount USB-C. With the midmount USB-C, shielding adds about 1.15 mm overall, that's quite a lot ([picture](https://i.imgur.com/RJkMWJZ.jpg)), see [[Home]] for height comparison. I usually stick tweezers into one of the corners and use them as a tension wrench, then heat shielding with a hot air gun and remove it from the board.
 
-## Other components
-
-See [[Components]] article.
-
 ## Testing
 
 ### Testing power circuit
