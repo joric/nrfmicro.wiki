@@ -50,7 +50,7 @@ U3   |C32574 |1|SOT-23-5|TP4054|Li-Po Charger |[$0.60 / 20](https://www.aliexpre
 X1   |C93230|1|1610|32.768 kHz|Crystal (opt.)|[$3.37 / 10](https://www.aliexpress.com/item/33012635917.html)
 
 * Note the 0.8 mm PCB option (requires 0.8 mm USB-C) makes the board 0.25 mm thinner but less structurally sound.
-* This BOM is backward compatible. You can improve the board using with more expensive substitute components from the [[Substitutes]] article. E.g. XC6220 gives you just 8 uA quescent current instead of 55 uA as with AP2112. Also there are better diodes, e.g. BAT60B is 3A instead of 350 mA as 1N5819.
+* This BOM is backward compatible. You can improve the board using with more expensive substitute components from the [[Misc]] article. E.g. XC6220 gives you just 8 uA quescent current instead of 55 uA as with AP2112. Also there are better diodes, e.g. BAT60B is 3A instead of 350 mA as 1N5819.
 
 ### Soldering
 
@@ -103,7 +103,7 @@ Q1,Q2|C351408|2|SOT-23-3  | AO3407 | P-MOSFET   |[$0.95 / 50](https://www.aliexp
 U3   |C51118 |1|SOT-23-5|AP2112K-3.3|VCC Regulator|[$0.81 / 10](https://www.aliexpress.com/item/32884059737.html)
 U4   |C32574 |1|SOT-23-5|TP-4054|Li-Po Charger |[$0.78 / 10](https://www.aliexpress.com/item/32903061307.html)
 
-* 100K in the power selector may be replaced with 820K or 2M, also see [[Components]] article for other substitutes.
+* 100K in the power selector may be replaced with 820K or 2M, also see the [[Misc]] article for other substitutes.
 * 10K resistor (100 mA charging current) can be replaced to 2K for 500 mA (~67 mA in low current mode).
 
 ### Soldering
