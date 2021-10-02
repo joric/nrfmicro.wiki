@@ -110,7 +110,7 @@ U4   |C32574 |1|SOT-23-5|TP-4054|Li-Po Charger |[$0.78 / 10](https://www.aliexpr
 
 This board does not need a hot air station, and can be done entirely with a soldering iron. Inner module pads are through-hole, so you can solder from the other side. See the [[Soldering]] article.
 
-![nrfmicro-1.3](https://user-images.githubusercontent.com/852547/135717011-b991a215-5b80-4e3d-9eea-17edf4501d75.png)
+![nrfmicro-1 3](https://user-images.githubusercontent.com/852547/135717089-edb6581f-7af4-4b79-b522-07d5bce905ba.png)
 
 ### Pictures
 
