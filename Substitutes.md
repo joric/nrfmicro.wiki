@@ -156,13 +156,6 @@ You can salvage a few parts from the old computer motherboards (they are mostly 
 * Shottky diodes marked SL or S4 (mostly useless Schottky diode pairs in SOT-23 - KJE or 65s).
 * 32.768 kHz crystal in a cylindrical package, 25 MHz chip crystal in SMD package.
 
-## Design ideas
-
-The design was mostly about easy soldering and cheap components. Moving towards PCBA could change a few things.
-
-A few ideas (in no particular order, no ETA):
-
-* Use a combined (anode anode cathode) schottky diode such as [BAT54C](https://www.vishay.com/docs/85508/bat54.pdf) to do usb/battery switching rather than the schottky/mosfet/pull resistor combination favored by adafruit/nicenano. Leaks more than the mosfet switch though.
 
 ## References
 
