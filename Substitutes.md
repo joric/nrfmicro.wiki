@@ -1,4 +1,4 @@
-This article is about substitute parts. See [[Components]] section for BOM. Also see [[Soldering]].
+This article is about substitute parts. See [[Assembly]] section for BOM. Also see [[Soldering]].
 
 ## Codes
 
