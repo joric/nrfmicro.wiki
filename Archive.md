@@ -1,5 +1,3 @@
-Newer revisions are in the [[Revisions]] article.
-
 ## nRFMicro 1.2
 
 Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/releases) section. 
