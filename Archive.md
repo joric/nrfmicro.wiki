@@ -515,6 +515,15 @@ Also read the story about the old Elite-C thing, bad diode choice (good read):
 
 [![](http://img.youtube.com/vi/5Eni0qIMtD0/hqdefault.jpg)](https://youtu.be/5Eni0qIMtD0)
 
+
+## Design ideas
+
+The design was mostly about easy soldering and cheap components. Moving towards PCBA could change a few things.
+
+A few ideas (in no particular order, no ETA):
+
+* Use a combined (anode anode cathode) schottky diode such as [BAT54C](https://www.vishay.com/docs/85508/bat54.pdf) to do usb/battery switching rather than the schottky/mosfet/pull resistor combination favored by adafruit/nicenano. Leaks more than the mosfet switch though.
+
 ## Status
 
 * 2021-05-09 - [1.4t](https://github.com/joric/nrfmicro/tree/devel-1.4-topmount) branch tested (not me). Pictures: [jorne v3](https://cdn.discordapp.com/attachments/718844332760760422/840812704225558528/IMG_20210509_122218__01.jpg), [2.1](https://cdn.discordapp.com/attachments/718844332760760422/840812575142051850/IMG_20210509_092833__01.jpg), [PCBs](https://cdn.discordapp.com/attachments/718844332760760422/840761547734253608/20210509_092457.jpg). Moved SW1 0.4 mm up.
