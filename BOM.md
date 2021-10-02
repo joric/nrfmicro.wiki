@@ -1,4 +1,4 @@
-This article is about Bill of Materials and the latest nRFMicro revisions. Also see [[Archive]].
+This article is about Bill of Materials for the latest nRFMicro revisions. Also see [[Archive]].
 
 ## nRFMicro 1.4
 
