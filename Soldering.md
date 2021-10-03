@@ -93,11 +93,11 @@ I use NC-559-ASM flux (though people say it has 2M residue resistance), and Indi
 
 ![equip](https://user-images.githubusercontent.com/852547/134384662-7dfee8af-a4f2-4252-a024-6d93b121b6bd.jpg)
 
+### Misc
+
 You can try T210 JBC clone also, it's almost 2x shorter than the shortest T12 and has 0.1-0.2 mm tips:
 
 [![jbc](https://user-images.githubusercontent.com/852547/134384663-c2d2e418-6c93-44f4-9438-e1ee5ab6fdea.jpg)](https://youtu.be/sOGBCYPA8_4?t=522)
-
-### Misc
 
 * https://www.aliexpress.com/item/32816446534.html another 858D Fan, tall stand with built in PSU is usually better
 * https://www.aliexpress.com/item/32629603875.html GJ-8018LCD, cheap alternative fan, built in PSU (real bad)
