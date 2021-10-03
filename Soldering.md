@@ -78,6 +78,8 @@ Soldering with a [BGA Demolition](https://www.aliexpress.com/item/10050020740284
 
 ## Equipment
 
+### My Tools
+
 My irons (I only use T12 Bakon, don't really like other ones:
 
 ![bakon](https://user-images.githubusercontent.com/852547/134384657-67c106f8-416f-4d9f-9555-69dd308c5618.jpg)
@@ -86,18 +88,12 @@ I use NC-559-ASM flux (though people say it has 2M residue resistance), and Indi
 
 ![equip](https://user-images.githubusercontent.com/852547/134384662-7dfee8af-a4f2-4252-a024-6d93b121b6bd.jpg)
 
-You can try T210 JBC clone also, it's almost 2x shorter than the shortest T12 and has 0.1-0.2 mm tips:
-
-[![jbc](https://user-images.githubusercontent.com/852547/134384663-c2d2e418-6c93-44f4-9438-e1ee5ab6fdea.jpg)](https://youtu.be/sOGBCYPA8_4?t=522)
-
-### My tools
-
 * https://www.aliexpress.com/item/1005001323205364.html Bakon 950d I use (tips I use are T12-K, T12-D24, T12-ILS)
 * https://www.aliexpress.com/item/32921622250.html Kaisi 8858 Fan (PSU built in), also search for 8858 sort by price
 * https://www.aliexpress.com/item/32884093657.html Mastech MS8229 (expensive, see any multimeter with diode mode)
 * https://www.aliexpress.com/item/1005002074028476.html "BGA Demolition plate", 220V/50Hz, 260+/-10 C, untested
 
-### Other
+### Misc
 
 * https://www.aliexpress.com/item/1005001868376803.html SH72, cheap $11 soldering iron (T13 tips, needs 12-24V PSU)
 * https://www.aliexpress.com/item/32816446534.html another 858D Fan, tall stand with built in PSU is usually better
@@ -105,6 +101,10 @@ You can try T210 JBC clone also, it's almost 2x shorter than the shortest T12 an
 * https://www.aliexpress.com/item/1005002253807041.html Chinese JBC station $50 clone (uses superfine T210 tips)
 * https://www.aliexpress.com/item/1005002320322860.html Chinese JBC station $50 clone (uses medium T245 tips)
 * https://www.aliexpress.com/item/4001275345199.html T245 JBC soldering tips ($9 a pcs)
+
+I recommend trying out T210 JBC clone, it's almost 2x shorter than the shortest T12 and has 0.1-0.2 mm tips:
+
+[![jbc](https://user-images.githubusercontent.com/852547/134384663-c2d2e418-6c93-44f4-9438-e1ee5ab6fdea.jpg)](https://youtu.be/sOGBCYPA8_4?t=522)
 
 ## References
 
