@@ -83,7 +83,7 @@ Soldering with a [BGA Demolition](https://www.aliexpress.com/item/10050020740284
 * https://www.aliexpress.com/item/1005001323205364.html Bakon 950d I use (tips I use are T12-K, T12-D24, T12-ILS)
 * https://www.aliexpress.com/item/32921622250.html Kaisi 8858 Fan (PSU built in), also search for 8858 sort by price
 * https://www.aliexpress.com/item/32884093657.html Mastech MS8229 (expensive, see any multimeter with diode mode)
-* https://www.aliexpress.com/item/1005002074028476.html "BGA Demolition plate", 220V/50Hz, 260+/-10 C, untested
+* https://www.aliexpress.com/item/1005002074028476.html "BGA Demolition plate", 220V/50Hz, 260+/-10 C, works great
 
 My irons (I only use T12 Bakon, don't really like other ones:
 
