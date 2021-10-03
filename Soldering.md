@@ -90,7 +90,7 @@ My irons (I only use T12 Bakon, don't really like other ones:
 
 ![bakon](https://user-images.githubusercontent.com/852547/134384657-67c106f8-416f-4d9f-9555-69dd308c5618.jpg)
 
-I use NC-559-ASM flux (though people say it has 2M residue resistance), and Indium 0.5 mm solder (SN62/PB36/AG2).
+I use NC-559-ASM flux (it apparently has 2M resistance but I had no problems), and Indium 0.5 mm solder (SN62/PB36/AG2).
 
 ![equip](https://user-images.githubusercontent.com/852547/134384662-7dfee8af-a4f2-4252-a024-6d93b121b6bd.jpg)
 
