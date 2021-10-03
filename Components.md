@@ -1,4 +1,4 @@
-This article is about substitute parts. For the Bill of Materials see the [[Releases]] section. Also see [[Soldering]].
+This article is NOT about Bill of Materials, it's about substitute parts. See the [[Releases]] section. Also see [[Soldering]].
 
 ## Codes
 
