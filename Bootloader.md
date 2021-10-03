@@ -2,7 +2,7 @@ E73 modules sell without bootloader and also write-protection locked (latest bat
 
 * [pca10056_bootloader-0.5.0-dirty_s140_6.1.1.hex](https://github.com/joric/nrfmicro/releases/download/1.4/pca10056_bootloader-0.5.0-dirty_s140_6.1.1.hex) for nRFMicro 0.01+ (see [nrfmicro_bootloader.patch](https://gist.github.com/joric/7226eda8d5fdba44bc64d4520825a11d))
 
-These bootloaders support both UF2 Mass Storage updates and DFU serial, press reset (or short GND with RST) twice within 500 ms for the update mode. You don't need to flash softdevice separately, it's already merged into the .hex file.
+These bootloaders support both UF2 Mass Storage updates and DFU serial, press RESET (or short GND with RST) twice within 500 ms for the update mode. You don't need to flash softdevice separately, it's already merged into the .hex file.
 
 ## SWD Programmers
 
