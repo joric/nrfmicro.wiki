@@ -1,4 +1,4 @@
-This article is about Bill of Materials for the latest nRFMicro revisions. For the older revisions see [[Archive]]. The only difference in 1.3 firmware is that 1.3 board needs charger pin pulled down for charging so 1.4 works with 1.3 firmware but not the other way around.
+This article is about Bill of Materials for the latest nRFMicro revisions. For the older revisions see [[Archive]]. The only difference in firmware is that 1.3 board needs charger pin pulled down for charging so 1.4 works with 1.3 firmware but not the other way around.
 
 ## nRFMicro 1.4
 
