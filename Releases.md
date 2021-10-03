@@ -1,4 +1,4 @@
-This article is about the latest working revisions of nRFMicro. For the older revisions see [[Archive]]. Note nRFMicro 1.4 is firmware-compatible with nRFMicro 1.3 (the latter just needs charger pin for charging), so you may use 1.3 firmware for 1.4.
+This article is about the latest working revisions of nRFMicro. For the older revisions see [[Archive]]. Note nRFMicro 1.4 is firmware-compatible with nRFMicro 1.3 (the latter needs charger pin pulled down for charging), so you may use 1.3 firmware for 1.4.
 
 ## nRFMicro 1.4
 
