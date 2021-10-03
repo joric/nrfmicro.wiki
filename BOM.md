@@ -1,5 +1,7 @@
 This article is about Bill of Materials for the latest nRFMicro revisions. For the older revisions see [[Archive]].
 
+This article lists versions 1.4 and 1.3. The only difference in firmware is that 1.3 needs charger pin pulled down for charging so 1.4 will work if you're using 1.3 firmware but not the other way around.
+
 ## nRFMicro 1.4
 
 Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/releases) section. I recommend using [[ZMK]] on this board (or [[Circuitpython]], it's fun!)
