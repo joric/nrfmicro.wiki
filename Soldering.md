@@ -80,6 +80,11 @@ Soldering with a [BGA Demolition](https://www.aliexpress.com/item/10050020740284
 
 ### My Tools
 
+* https://www.aliexpress.com/item/1005001323205364.html Bakon 950d I use (tips I use are T12-K, T12-D24, T12-ILS)
+* https://www.aliexpress.com/item/32921622250.html Kaisi 8858 Fan (PSU built in), also search for 8858 sort by price
+* https://www.aliexpress.com/item/32884093657.html Mastech MS8229 (expensive, see any multimeter with diode mode)
+* https://www.aliexpress.com/item/1005002074028476.html "BGA Demolition plate", 220V/50Hz, 260+/-10 C, untested
+
 My irons (I only use T12 Bakon, don't really like other ones:
 
 ![bakon](https://user-images.githubusercontent.com/852547/134384657-67c106f8-416f-4d9f-9555-69dd308c5618.jpg)
@@ -87,11 +92,6 @@ My irons (I only use T12 Bakon, don't really like other ones:
 I use NC-559-ASM flux (though people say it has 2M residue resistance), and Indium 0.5 mm solder (SN62/PB36/AG2).
 
 ![equip](https://user-images.githubusercontent.com/852547/134384662-7dfee8af-a4f2-4252-a024-6d93b121b6bd.jpg)
-
-* https://www.aliexpress.com/item/1005001323205364.html Bakon 950d I use (tips I use are T12-K, T12-D24, T12-ILS)
-* https://www.aliexpress.com/item/32921622250.html Kaisi 8858 Fan (PSU built in), also search for 8858 sort by price
-* https://www.aliexpress.com/item/32884093657.html Mastech MS8229 (expensive, see any multimeter with diode mode)
-* https://www.aliexpress.com/item/1005002074028476.html "BGA Demolition plate", 220V/50Hz, 260+/-10 C, untested
 
 ### Misc
 
