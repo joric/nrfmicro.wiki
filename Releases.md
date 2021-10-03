@@ -1,4 +1,4 @@
-This article is about 1.3 and 1.4 revisions. For the older revisions see [[Archive]]. Note 1.3 board needs charger pin pulled down for charging, so 1.4 works with 1.3 firmware but not the other way around (you may use nrfmicro_13 in [[ZMK]] for nRFMicro 1.4).
+This article is about the latest working revisions of nRFMicro. For the older revisions see [[Archive]]. Note 1.3 board needs charger pin pulled down for charging, so 1.4 works with 1.3 firmware but not the other way around (you may use nrfmicro_13 in [[ZMK]] for nRFMicro 1.4).
 
 ## nRFMicro 1.4
 
