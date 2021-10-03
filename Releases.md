@@ -1,4 +1,4 @@
-This article is about the latest working revisions of nRFMicro. For the older revisions see [[Archive]]. Note nRFMicro 1.4 is backward compatible with nRFMicro 1.3 firmware (1.3 just pulls charger pin down to enable charging), so you may use 1.3 firmware for 1.4.
+This article is about the latest working revisions of nRFMicro. For the older revisions see [[Archive]]. Note nRFMicro 1.4 is backward compatible with nRFMicro 1.3 firmware (1.3 just pulls charger pin down to enable charging), so use 1.3 firmware for 1.4.
 
 ## nRFMicro 1.4
 
