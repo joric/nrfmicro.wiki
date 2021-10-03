@@ -1,4 +1,4 @@
-This article is about schematic and substitute parts. For the Bill of Materials see the [[BOM]] section. Also see [[Soldering]].
+This article is about substitute parts. For the Bill of Materials see the [[BOM]] section. Also see [[Soldering]].
 
 ## Codes
 
