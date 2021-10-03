@@ -1,6 +1,4 @@
-E73 modules sell without bootloader and also write-protection locked (latest batches are sometimes unlocked) so you might have to remove protection and write bootloader. I used [standard pca10056 bootloader](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.2.11/pca10056_bootloader-0.2.11_s140_6.1.1.hex) from the [Adafruit nRF52 Bootloader releases section](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases). 
-
-Now I use a customized bootloader that blinks on reboot and supports OTA (maps LED to 1.10 and DFU button to 1.02):
+E73 modules sell without bootloader and also write-protection locked (latest batches are sometimes unlocked) so you might have to remove protection and write bootloader. I used [standard pca10056 bootloader](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.2.11/pca10056_bootloader-0.2.11_s140_6.1.1.hex) from the [Adafruit nRF52 Bootloader releases section](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases). Now I use a customized bootloader that blinks on reboot and supports OTA (maps LED to 1.10 and DFU button to 1.02):
 
 * [pca10056_bootloader-0.5.0-dirty_s140_6.1.1.hex](https://github.com/joric/nrfmicro/releases/download/1.4/pca10056_bootloader-0.5.0-dirty_s140_6.1.1.hex) for nRFMicro 0.01+ (see [nrfmicro_bootloader.patch](https://gist.github.com/joric/7226eda8d5fdba44bc64d4520825a11d))
 
