@@ -96,13 +96,13 @@ I use NC-559-ASM flux (though people say it has 2M residue resistance), and Indi
 
 ### Misc
 
+I recommend trying out T210 JBC clone, it's almost 2x shorter than the shortest T12 and has 0.1-0.2 mm tips.
+
 * https://www.aliexpress.com/item/32816446534.html another 858D Fan, tall stand with built in PSU is usually better
 * https://www.aliexpress.com/item/32629603875.html GJ-8018LCD, cheap alternative fan, built in PSU (not too good)
 * https://www.aliexpress.com/item/1005002253807041.html Chinese JBC station $50 clone (uses superfine T210 tips)
 * https://www.aliexpress.com/item/1005002320322860.html Chinese JBC station $50 clone (uses medium T245 tips)
 * https://www.aliexpress.com/item/4001275345199.html T245 JBC soldering tips ($9 a pcs)
-
-I recommend trying out T210 JBC clone, it's almost 2x shorter than the shortest T12 and has 0.1-0.2 mm tips:
 
 [![jbc](https://user-images.githubusercontent.com/852547/134384663-c2d2e418-6c93-44f4-9438-e1ee5ab6fdea.jpg)](https://youtu.be/sOGBCYPA8_4?t=522)
 
