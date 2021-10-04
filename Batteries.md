@@ -74,7 +74,7 @@ You also can use 03962A charger that has over-discharge protection, but you must
 
 ### Phone batteries
 
-You may just go ahead and use Li-Po batteries from the old phones, they have the same chemistry as Li-Po packs and the same protection circuit. Just solder to + and - terminals, ignore the third one (it's usually 1-wire interface for the battery info). You can also use Li-Ion ones but NiMh/NiCd are not compatible with the Li-Po charger even if they have the same combined voltage (they have 1.2V per cell, not 4.2V).
+You may just go ahead and use Li-Po or Li-Ion batteries from the old phones, they have about the same chemistry as Li-Po packs and the same protection circuit. Just solder to + and - terminals, ignore the third one (it's usually 1-wire interface for the battery info). You can't normally use NiMh/NiCd because they are not compatible with the Li-Po charger even if they have the same combined voltage (they have 1.2V per cell, not 4.2V).
 
 ## Non-chargeable batteries
 
