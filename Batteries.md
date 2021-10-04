@@ -1,5 +1,7 @@
 ## Chargeable batteries
 
+### Li-Po
+
 I'm using 301230 (301230 means 3.0 x 12 x 30 mm) Li-Po batteries, they sit flush and fit snugly between two 4.5mm tall machine pin sockets (read the [[Sockets]] article about the hotswap headers).
 
 * https://www.aliexpress.com/item/32831998939.html 301230 batteries, 80(110?) mAh, $8.81 for 10 pcs (stuck in transit)
@@ -69,6 +71,10 @@ You also can use 03962A charger that has over-discharge protection, but you must
 ![image](https://user-images.githubusercontent.com/852547/134014954-da947050-abca-4b44-b1d6-ad4a22b465b9.png)
 
 * http://www.dothediy.com/2018/08/dual-lir2032-charger.html
+
+## Phone batteries
+
+You may just go ahead and use Li-Po batteries from the old phones, they have the same chemistry as Li-Po packs and the same protection circuit. Just solder to + and - terminals, ignore the third one (it's usually 1-wire interface for the battery info). You can also use Li-Ion ones but NiMh/NiCd are not compatible with the Li-Po charger even if they have the same combined voltage (they have 1.2V per cell, not 4.2V).
 
 ## Non-chargeable batteries
 
