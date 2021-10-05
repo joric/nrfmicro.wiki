@@ -43,6 +43,16 @@ Choose components with the largest forward current and smallest QC (leak), e.g. 
 * 1N5819 Schottky diode (350 mA) is replaceable with 3A BAT60B (still heats up pretty substantially with 10+ RGB LEDs).
 * LTC4054 charger (600 mA) is replaceable with more reliable 500 mA MCP73831 (noname China vs USA Microchip).
 
+№## Looting
+
+You can salvage a few parts from the old computer motherboards (they are mostly unrelated to nRFMicro):
+
+* Resistors (very few useful ones, mostly 22 Ohm and/or resistor arrays).
+* A few 10 uF or 15 uF ceramic capacitors under the CPU, mostly 0.1 uF elsewhere.
+* Many 2n7002 N-MOSFETS marked 7Ex or 702x, a few or no P-MOSFETS marked TR7x, lots of useless transistors.
+* Shottky diodes marked SL or S4 (mostly useless Schottky diode pairs in SOT-23 - KJE or 65s).
+* 32.768 kHz crystal in a cylindrical package, 25 MHz chip crystal in SMD package.
+
 ### Alternative modules
 
 There's currently shortage of E73 2G4M08S1C so there are alternative modules arrived lately:
@@ -299,17 +309,6 @@ Also read the story about the old Elite-C thing, bad diode choice (good read):
 * https://medium.com/@keebio/the-case-of-the-wayward-elite-c-73f0fd691f88
 
 [![](http://img.youtube.com/vi/5Eni0qIMtD0/hqdefault.jpg)](https://youtu.be/5Eni0qIMtD0)
-
-
-## Looting
-
-You can salvage a few parts from the old computer motherboards (they are mostly unrelated to nRFMicro):
-
-* Resistors (very few useful ones, mostly 22 Ohm and/or resistor arrays).
-* A few 10 uF or 15 uF ceramic capacitors under the CPU, mostly 0.1 uF elsewhere.
-* Many 2n7002 N-MOSFETS marked 7Ex or 702x, a few or no P-MOSFETS marked TR7x, lots of useless transistors.
-* Shottky diodes marked SL or S4 (mostly useless Schottky diode pairs in SOT-23 - KJE or 65s).
-* 32.768 kHz crystal in a cylindrical package, 25 MHz chip crystal in SMD package.
 
 ## References
 
