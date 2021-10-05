@@ -6,7 +6,7 @@ Welcome to the nRFMicro wiki!
 * Read [[Batteries]] article about compatible batteries and battery life, read about RGB support here: [[Components#rgb]].
 * See current status [[here|Archive#status]]. Join Discord chat (#nrfmicro channel) here: https://discord.gg/CHd6hUy
 
-Here's a picture of a beatiful nRFMicro-1.2 that doesn't need LDO regulator because it uses High Voltage Mode:
+Here's a picture of a beatiful nRFMicro-1.2 that doesn't need LDO regulator and uses High Voltage Mode:
 
 ![nrfmicro-1 2](https://user-images.githubusercontent.com/852547/136052828-7e8c5e5a-bf60-4805-b5f9-ffaaf6725221.jpg)
 
