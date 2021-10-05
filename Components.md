@@ -148,6 +148,8 @@ There are larger 2*6mm crystals, you can also solder them directly to the module
 
 ### RGB
 
+You may use any addressable RGB leds, if you enable VCC cutoff in firmware. There was an RGB leak issue in the earlier versions.
+
 **nRFMicro doesn't have the RGB leak issue anymore (software controlled EXT_GND since 1.0, EXT_VCC since 1.2).**
 
 The problem is that addressable RGB LEDs draw up to 1 mA each when off.
