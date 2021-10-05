@@ -146,17 +146,7 @@ There are larger 2*6mm crystals, you can also solder them directly to the module
 * https://devzone.nordicsemi.com/f/nordic-q-a/19/what-s-the-benefit-of-having-an-external-32-khz-crystal
 * https://devzone.nordicsemi.com/f/nordic-q-a/40627/zigbee-coordinator-production-configuration-missing-or-invalid/158061
 
-## Looting
-
-You can salvage a few parts from the old computer motherboards (they are mostly unrelated to nRFMicro):
-
-* Resistors (very few useful ones, mostly 22 Ohm and/or resistor arrays).
-* A few 10 uF or 15 uF ceramic capacitors under the CPU, mostly 0.1 uF elsewhere.
-* Many 2n7002 N-MOSFETS marked 7Ex or 702x, a few or no P-MOSFETS marked TR7x, lots of useless transistors.
-* Shottky diodes marked SL or S4 (mostly useless Schottky diode pairs in SOT-23 - KJE or 65s).
-* 32.768 kHz crystal in a cylindrical package, 25 MHz chip crystal in SMD package.
-
-## RGB
+### RGB
 
 **nRFMicro doesn't have the RGB leak issue anymore (software controlled EXT_GND since 1.0, EXT_VCC since 1.2).**
 
@@ -270,6 +260,16 @@ R5523N
 SC1301A/B.
 
 Possible LDO solution in SOT-23-5: AP2112K-3.3-TRG1, XC6220B331MR-G, generally all the LDO regulators with the EN pin.
+
+## Looting
+
+You can salvage a few parts from the old computer motherboards (they are mostly unrelated to nRFMicro):
+
+* Resistors (very few useful ones, mostly 22 Ohm and/or resistor arrays).
+* A few 10 uF or 15 uF ceramic capacitors under the CPU, mostly 0.1 uF elsewhere.
+* Many 2n7002 N-MOSFETS marked 7Ex or 702x, a few or no P-MOSFETS marked TR7x, lots of useless transistors.
+* Shottky diodes marked SL or S4 (mostly useless Schottky diode pairs in SOT-23 - KJE or 65s).
+* 32.768 kHz crystal in a cylindrical package, 25 MHz chip crystal in SMD package.
 
 ## References
 
