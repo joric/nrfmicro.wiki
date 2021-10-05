@@ -43,7 +43,7 @@ Choose components with the largest forward current and smallest QC (leak), e.g. 
 * 1N5819 Schottky diode (350 mA) is replaceable with 3A BAT60B (still heats up pretty substantially with 10+ RGB LEDs).
 * LTC4054 charger (600 mA) is replaceable with more reliable 500 mA MCP73831 (noname China vs USA Microchip).
 
-№## Looting
+### Looting
 
 You can salvage a few parts from the old computer motherboards (they are mostly unrelated to nRFMicro):
 
