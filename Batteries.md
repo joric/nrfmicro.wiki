@@ -22,7 +22,7 @@ Note that a few keyboards have RAW and VCC pins connected together (namely [Heli
 
 Latest batches come blank without printing but with 80 mAh sticker on the bag. I'm not sure if they are 110 mAh or 80 mAh (probably the latter, they are pretty small, but all the 301230 batteries, even declared as 110 mAh look precisely the same). New batch vs old batch, [same seller](https://www.aliexpress.com/item/32831998939.html):
 
-![](https://i.imgur.com/EnNckLC.jpg)
+![301230](https://user-images.githubusercontent.com/852547/136074382-957cc85f-1a99-489a-88b6-3c824e0dc929.jpg)
 
 ### Charging
 
@@ -64,11 +64,11 @@ Those coin cells don't have over-discharge protection either, this is the main c
 
 The battery pack is open-source, see https://github.com/jpconstantineau/NRF52-Board/tree/master/BatteryPack
 
-![image](https://user-images.githubusercontent.com/852547/134013222-7cc8d382-38d0-45b0-bc96-671b84a6042b.png)
+![lir2032](https://user-images.githubusercontent.com/852547/136074046-940e47d6-83c0-4f02-a26a-fc3992da75ee.jpg)
 
 You also can use 03962A charger that has over-discharge protection, but you must to replace PROG also. TP4056 current is calculated differently from TP4054, it's `Icharge = 1200V/Rprog`, so closest R is 34K at 35 mA.
 
-![image](https://user-images.githubusercontent.com/852547/134014954-da947050-abca-4b44-b1d6-ad4a22b465b9.png)
+![charger](https://user-images.githubusercontent.com/852547/136074068-6f8b8e7f-edb2-44a1-bdb8-11167ddd5a0f.jpg)
 
 * http://www.dothediy.com/2018/08/dual-lir2032-charger.html
 
