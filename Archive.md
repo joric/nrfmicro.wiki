@@ -359,49 +359,6 @@ As for USB input for TP4054 (MCP73831) the reason for the input capacitor is to 
 
 ![](https://i.imgur.com/zwncX5b.png)
 
-### LDO leak issue
-
-This is the common problem for all revisions. See [[Batteries]] article.
-
-
-### Diode overheating issue
-
-Schottky diode in the power selector circuit (1N5819 in SOD-323 package) is rated 350 mA, full LED matrix that can draw up to 900 mA (60 LEDs at 15 mA each) so it can lead to overheating of the diode (only when powered from USB). Most SOD-323 diodes seem to have 350 mA continiuous forward current. There are rare power diodes such as 0.5 mA B0540WS-7 or 3A BAT60B. Note that SOD-323F package is slighly better for SMD soldering (flatter) but it's hard to find.
-
-* https://www.aliexpress.com/item/1005001498312983.html BAT60B diode, 1N5819 substitute (3A vs 350mA for RGB).
-
-Note that in reality current may exceed 1A (USB 2.0 should be capped to 500 mA but really you can draw much more than that).
-
-Even with 3A BAT60B you won't get rid of the overheating issue (checked with nRFMicro 1.4 and 28 LEDs, it's heating up pretty substantially). 
-It's caused by the Schottky's voltage drop multiplied by the overall current consumed the by LEDs (with 8-10 LEDs it's barely noticeable). You may check for "ideal" (zero drop) diodes or try larger diodes with a better heat dissipation.
-
-* https://www.analog.com/en/technical-articles/ideal-diode-controller-eliminates-energy-wasting-diodes-in-power-or-ing-applications.html
-* https://www.ti.com/product/TPS2116#product-details
-
-Increasing the copper area also could help significantly (SOD-323 pads are super-tiny so heat just cannot dissipate properly).
-
-Here's how diode pads look in nRFMicro 1.4 (middle of the picture, pads 1 and 2). The size of those tiny pads actually made the layout possible becase I needed data vias around there.
-Resistors are so tightly packed you can't even put a trace between them.
-
-![image](https://user-images.githubusercontent.com/852547/120915543-a8520c00-c6bd-11eb-9ba1-e583ee036a64.png)
-
-All the traces in nRFMicro are 0.2 mm. If you go sub 0.2 this calculator might help:
-
-* https://www.omnicalculator.com/other/pcb-trace-current
-
-![image](https://user-images.githubusercontent.com/852547/120915589-e3ecd600-c6bd-11eb-8f5a-a46c8e4a597b.png)
-
-Also see related issue here:
-
-* https://github.com/joric/nrfmicro/issues/38
-
-Also read the story about the old Elite-C thing, bad diode choice (good read):
-
-* https://medium.com/@keebio/the-case-of-the-wayward-elite-c-73f0fd691f88
-
-[![](http://img.youtube.com/vi/5Eni0qIMtD0/hqdefault.jpg)](https://youtu.be/5Eni0qIMtD0)
-
-
 ## Design ideas
 
 The design was mostly about easy soldering and cheap components. Moving towards PCBA could change a few things.
