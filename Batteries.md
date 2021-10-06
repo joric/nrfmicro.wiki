@@ -1,6 +1,6 @@
 ## Chargeable batteries
 
-### Li-Po
+### 301230
 
 I'm using 301230 (301230 means 3.0 x 12 x 30 mm) Li-Po batteries, they sit flush and fit snugly between two 4.5mm tall machine pin sockets (read the [[Sockets]] article about the hotswap headers).
 
