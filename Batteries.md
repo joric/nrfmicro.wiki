@@ -62,7 +62,7 @@ Those coin cells don't have over-discharge protection either, this is the main c
 
 * https://store.jpconstantineau.com/#/item/LIR2032 (holders on the picture are Keystone 1058)
 
-The battery pack is open-source, see https://github.com/jpconstantineau/NRF52-Board/tree/master/BatteryPack it doesn't add much except the battery holder and the ON/OFF switch but it still might be handy.
+The battery pack is open-source, see https://github.com/jpconstantineau/NRF52-Board/tree/master/BatteryPack it doesn't add much to the charger except the battery holder and the ON/OFF switch but it still might be handy. It also adds the physical reset button.
 
 ![lir2032](https://user-images.githubusercontent.com/852547/136074046-940e47d6-83c0-4f02-a26a-fc3992da75ee.jpg)
 
