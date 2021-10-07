@@ -274,7 +274,9 @@ That still needs a specialized software such as nRFGo Studio so it's not very co
 [![](http://img.youtube.com/vi/hTTLyR1nII0/hqdefault.jpg)](https://youtu.be/hTTLyR1nII0)
 
 ## References
+
 * https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases
 * https://mvdlande.wordpress.com/2015/10/05/cmsis-dap-on-a-cheap-st-link-v2-mini-adapter
 * https://okke-formsma.github.io/blackmagic-on-a-bluepill.html
 * https://devzone.nordicsemi.com/nordic/nordic-blog/b/blog/posts/flashing-and-debugging-nrf5152-with-a-cheap-blackm
+* https://nicekeyboards.com/docs/nice-nano/troubleshooting#my-nicenano-seems-to-be-acting-up-and-i-want-to-re-flash-the-bootloader
