@@ -4,7 +4,7 @@
 
 I'm using 301230 (301230 means 3.0 x 12 x 30 mm) Li-Po batteries, they sit flush and fit snugly between two 4.5mm tall machine pin sockets (read the [[Sockets]] article about the hotswap headers).
 
-* https://www.aliexpress.com/item/32831998939.html 301230 batteries, 80(110?) mAh, $8.81 for 10 pcs (stuck in transit)
+* https://www.aliexpress.com/item/32831998939.html 301230 batteries, 80(110?) mAh, $8.81 for 10 pcs (confirmed to work)
 * https://www.aliexpress.com/item/4000336487717.html (got these ones, took about 2 months, good seller)
 
 Use RAW and GND or B+ and B- pins for the battery (those pairs of pins are internally connected so they are essentially the same). Avoid reverse polarity (charger ICs usually fry first)!
