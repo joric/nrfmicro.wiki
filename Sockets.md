@@ -1,16 +1,5 @@
 This article is about nRFMicro socketing. Read the [[Batteries]] article about specific batteries.
 
-**Contents**
-
-- [Machine Pin Socket](#machine-pin-socket)
-- [Peel-A-Way](#peel-a-way)
-- [Dupont (PBS) headers](#dupont-pbs-headers)
-- [Spring Pin Headers](#spring-pin-headers)
-- [Millmax](#millmax)
-- [Holtites](#holtites)
-- [Rivets](#rivets)
-- [Other](#other)
-
 ## Machine Pin Socket
 
 * https://www.aliexpress.com/item/32980406694.html (4.5mm tall sockets I'm using with [[301230 batteries|Batteries]]), $1.75 for 10 pcs
