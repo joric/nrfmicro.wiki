@@ -20,7 +20,7 @@ The "ears" are just to fit the minimal size requirement which is 20mm, they are 
 
 First revision failed. One of the boards heated up, I've tried to resolder MCU but it was dead. Maybe needs ENIG for precision. The other board worked but didn't have radio (probably because I missed N24 cap and VSS_PA grounding).
 
-* 2021-10-08 I've fixed the revision but haven't tested it just yet. Unboxing video:
+* 2021-10-08 I've fixed the revision and ordered a stencil for it but haven't tested it just yet. Unboxing video:
 
 [![](http://img.youtube.com/vi/ZcOYGXjNEdo/hqdefault.jpg)](https://youtu.be/ZcOYGXjNEdo)
 
