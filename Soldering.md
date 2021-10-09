@@ -16,16 +16,6 @@ Inner pads use through-holes for hand-soldering. Pre-tin and flux all the pads b
 My latest way to solder the modules is to use stencil, soldering paste and a hot air reflow gun but I still have to fix all the inner pads with T12-ILS tip because hot air gun can't heat up the PCB evenly so it ends resting on a cold paste underneath. You can try either a reflow oven or a heating plate 
 like this one: https://www.aliexpress.com/item/1005002074028476.html
 
-### Trimming the module
-
-Modules might need sanding off ~0.1 mm from the sides before soldering. They are a little bit too wide ([picture](https://i.imgur.com/0ePD3N0.jpg)) to fit between two PLC headers when the board is flipped.
-
-[![](http://img.youtube.com/vi/ckfX9zsFPag/hqdefault.jpg)](https://youtu.be/ckfX9zsFPag)
-
-### Unshielding the module
-
-Bluetooth module shielding is taller than everything else on the board, except top-mount USB-C. With the midmount USB-C, shielding adds about 1.15 mm overall, that's quite a lot ([picture](https://i.imgur.com/RJkMWJZ.jpg)), see [[Home]] for height comparison. I usually stick tweezers into one of the corners and use them as a tension wrench, then heat shielding with a hot air gun and remove it from the board.
-
 ### Underpads
 
 If you think the underpad solder is not touching, you can try this:
@@ -36,6 +26,16 @@ If you think the underpad solder is not touching, you can try this:
 that should bridge the soldered together.
 
 I use this method to solve some of my connection issue and it works out quite well, make sure you do it quick and dont heat the pad too long, you might kill the module / that IO pin. Personally I try not to heat a joint more than 5 seconds. -- JK
+
+### Trimming the module
+
+Modules might need sanding off ~0.1 mm from the sides before soldering. They are a little bit too wide ([picture](https://i.imgur.com/0ePD3N0.jpg)) to fit between two PLC headers when the board is flipped.
+
+[![](http://img.youtube.com/vi/ckfX9zsFPag/hqdefault.jpg)](https://youtu.be/ckfX9zsFPag)
+
+### Unshielding the module
+
+Bluetooth module shielding is taller than everything else on the board, except top-mount USB-C. With the midmount USB-C, shielding adds about 1.15 mm overall, that's quite a lot ([picture](https://i.imgur.com/RJkMWJZ.jpg)), see [[Home]] for height comparison. I usually stick tweezers into one of the corners and use them as a tension wrench, then heat shielding with a hot air gun and remove it from the board.
 
 ## Testing
 
