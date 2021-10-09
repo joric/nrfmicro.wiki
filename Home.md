@@ -1,6 +1,6 @@
 Welcome to the nRFMicro wiki!
 
-* The latest open source, DIY friendly revision is [[nRFMicro-1.4|Releases#nrfmicro-14]]. There is also closed source [[PCBA]] version in progress.
+* The latest DIY friendly revision is [[nRFMicro-1.4|Releases#nrfmicro-14]]. There is also closed source [[PCBA]] version in progress. Also see [[Soldering]].
 * Browse [releases](https://github.com/joric/nrfmicro/releases) for schematic and gerbers. Read about alternative boards in the [[Alternatives]] article.
 * Read about firmware in the [[Bootloader]] (required), [[ZMK]] (recommended), [[BlueMicro]], [[Circuitpython]] and [[QMK]] articles.
 * Read [[Batteries]] article about compatible batteries and battery life, read about RGB support here: [[Components#rgb]].
