@@ -22,8 +22,7 @@ If you think the underpad solder is not touching, you can try this:
 
 1. Find a piece of fine wire (single core enamel works best).
 2. Make sure the tips is soldered.
-3. Heat the tip of the wire and poke into the thru hole pad  below pad 32, and wiggle around 
-that should bridge the soldered together.
+3. Heat the tip of the wire and poke into the thru hole pad below the pad, and wiggle around, that should bridge the soldered together.
 
 I use this method to solve some of my connection issue and it works out quite well, make sure you do it quick and dont heat the pad too long, you might kill the module / that IO pin. Personally I try not to heat a joint more than 5 seconds. [source](https://discord.com/channels/675924128108118016/718844332760760422/896339159596298272)
 
