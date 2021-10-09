@@ -26,6 +26,17 @@ Modules might need sanding off ~0.1 mm from the sides before soldering. They are
 
 Bluetooth module shielding is taller than everything else on the board, except top-mount USB-C. With the midmount USB-C, shielding adds about 1.15 mm overall, that's quite a lot ([picture](https://i.imgur.com/RJkMWJZ.jpg)), see [[Home]] for height comparison. I usually stick tweezers into one of the corners and use them as a tension wrench, then heat shielding with a hot air gun and remove it from the board.
 
+### Underpads
+
+If you think the underpad solder is not touching, you can try this:
+
+1. Find a piece of fine wire (single core enamel works best).
+2. Make sure the tips is soldered.
+3. Heat the tip of the wire and poke into the thru hole pad  below pad 32, and wiggle around 
+that should bridge the soldered together.
+
+I use this method to solve some of my connection issue and it works out quite well, make sure you do it quick and dont heat the pad too long, you might kill the module / that IO pin. Personally I try not to heat a joint more than 5 seconds. -- JK
+
 ## Testing
 
 ### Testing power circuit
