@@ -1,11 +1,6 @@
 These boards can be done entirely with a soldering iron and do not need a hot air station (though it's useful to have it).
 
-Check out these guides:
-
-* https://likipiki.gitlab.io/posts/nrfbuild/ Гайд по сборке NRFMicro 1.4 (russian)
-* [Getting nRFMicro to work](https://gist.github.com/ramonimbao/46084d633f37828eec351433d4ecaaa7) (from https://rmi-kb.com)
-
-Also, please don't miss the section [[Soldering#testing]] about testing GPIO pins in a DIODE mode, it's super important to know.
+Please don't miss the section [[Soldering#testing]] about testing GPIO pins in a DIODE mode, it's super important to know.
 
 ## USB connector
 
@@ -118,6 +113,11 @@ I recommend trying out T210 JBC clone, it's almost 2x shorter than the shortest 
 * https://www.aliexpress.com/item/4001275345199.html T245 JBC soldering tips ($9 a pcs)
 
 [![jbc](https://user-images.githubusercontent.com/852547/134384663-c2d2e418-6c93-44f4-9438-e1ee5ab6fdea.jpg)](https://youtu.be/sOGBCYPA8_4?t=522)
+
+## Guides
+
+* https://likipiki.gitlab.io/posts/nrfbuild/ Гайд по сборке NRFMicro 1.4 (russian)
+* [Getting nRFMicro to work](https://gist.github.com/ramonimbao/46084d633f37828eec351433d4ecaaa7) (from https://rmi-kb.com)
 
 ## References
 
