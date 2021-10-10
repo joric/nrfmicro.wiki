@@ -53,7 +53,7 @@ When something's wrong it's mostly charger (it fries first, usually after revers
 
 #### Multimeter
 
-You can test inner pads with a multimeter in a diode mode. Disconnect the power source, put red (!) probe on any ground pad, and black probe goes to the pad you want to test. Multimeter shows 0.6-0.9V drop voltage if the pad is connected firmly to GPIO, 0 indicates bad soldering, 0.01 is ground or shorted to ground. This is the fastest and the best way to check continuity.
+You can test inner pads with a multimeter in a DIODE MODE. Disconnect the power source, put red (!) probe on any ground pad, and black probe goes to the pad you want to test. Multimeter shows 0.6-0.9V drop voltage if the pad is connected firmly to GPIO, 0 indicates bad soldering, 0.01 is ground or shorted to ground. This is the fastest and the best way to check continuity.
 
 ![multimeter](https://user-images.githubusercontent.com/852547/134384242-8c0693a9-4de8-4e39-9609-a9816d65c95e.jpg)
 
