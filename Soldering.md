@@ -1,5 +1,10 @@
 Please don't miss the section [[Soldering#testing]] about testing GPIO pins in a DIODE mode, it's super important to know.
 
+## Guides
+
+* https://likipiki.gitlab.io/posts/nrfbuild/ Гайд по сборке NRFMicro 1.4 (russian)
+* [Getting nRFMicro to work](https://gist.github.com/ramonimbao/46084d633f37828eec351433d4ecaaa7) (from https://rmi-kb.com)
+
 ## USB connector
 
 USB connector solders just fine with a drag-soldering technique. Spread a small amount of flux paste over the pins and slowly drag the solder tip with a small amount of solder over them. You don't even really need to drag, just touch them up a little, it's better to not apply lateral force to the USB-C pins, they are super flimsy. Remove excess solder with an iron tip.
@@ -111,11 +116,6 @@ I recommend trying out T210 JBC clone, it's almost 2x shorter than the shortest 
 * https://www.aliexpress.com/item/4001275345199.html T245 JBC soldering tips ($9 a pcs)
 
 [![jbc](https://user-images.githubusercontent.com/852547/134384663-c2d2e418-6c93-44f4-9438-e1ee5ab6fdea.jpg)](https://youtu.be/sOGBCYPA8_4?t=522)
-
-## Guides
-
-* https://likipiki.gitlab.io/posts/nrfbuild/ Гайд по сборке NRFMicro 1.4 (russian)
-* [Getting nRFMicro to work](https://gist.github.com/ramonimbao/46084d633f37828eec351433d4ecaaa7) (from https://rmi-kb.com)
 
 ## References
 
