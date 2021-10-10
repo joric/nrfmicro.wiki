@@ -275,6 +275,8 @@ Possible LDO solution in SOT-23-5: AP2112K-3.3-TRG1, XC6220B331MR-G, generally a
 
 #### Diode overheating issue
 
+**Upd.** Apparently diode is not responsible that much, see [even I connect 1N5819W(SOD123) directly to these two pad, the board still hot while I turn on the RGB](https://discord.com/channels/675924128108118016/718844332760760422/896350518853664788).
+
 Schottky diode in the power selector circuit (1N5819 in SOD-323 package) is rated 350 mA, full LED matrix that can draw up to 900 mA (60 LEDs at 15 mA each) so it can lead to overheating of the diode (only when powered from USB). Most SOD-323 diodes seem to have 350 mA continiuous forward current. There are rare power diodes such as 0.5 mA B0540WS-7 or 3A BAT60B. Note that SOD-323F package is slighly better for SMD soldering (flatter) but it's hard to find.
 
 * https://www.aliexpress.com/item/1005001498312983.html BAT60B diode, 1N5819 substitute (3A vs 350mA for RGB).
