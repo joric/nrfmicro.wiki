@@ -26,7 +26,7 @@ If you think the underpad solder is not touching, you can try this:
 
 I use this method to solve some of my connection issue and it works out quite well, make sure you do it quick and dont heat the pad too long, you might kill the module / that IO pin. Personally I try not to heat a joint more than 5 seconds. ([source](https://discord.com/channels/675924128108118016/718844332760760422/896339159596298272))
 
-The key here is to transfer the heat and the solder to the underside pad, you can't do that if there's a air gap.
+The key here is to transfer the heat (and the solder) to the underside pad, you can't do that if there's a air gap.
 
 ### Trimming the module
 
