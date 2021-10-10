@@ -5,7 +5,7 @@ Check out these guides:
 * https://likipiki.gitlab.io/posts/nrfbuild/ Гайд по сборке NRFMicro 1.4 (russian)
 * [Getting nRFMicro to work](https://gist.github.com/ramonimbao/46084d633f37828eec351433d4ecaaa7) (from https://rmi-kb.com)
 
-Also, please don't miss the testing section [[Soldering#testing]], it's super important to know how to test the board properly.
+Also, please don't miss the testing section [[Soldering#testing]], it's super important to know how to check the board properly.
 
 ## USB connector
 
