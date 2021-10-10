@@ -1,5 +1,3 @@
-These boards can be done entirely with a soldering iron and do not need a hot air station (though it's useful to have it).
-
 Please don't miss the section [[Soldering#testing]] about testing GPIO pins in a DIODE mode, it's super important to know.
 
 ## USB connector
