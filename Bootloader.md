@@ -6,7 +6,7 @@ These bootloaders support both UF2 Mass Storage updates and DFU serial, press RE
 
 ## SWD Programmers
 
-To flash the bootloader you need J-Link or ST-Link or the Bluepill board or Raspberry Pi. Original J-Link is pretty expensive. Generic ST-Link needs [CMSIS-DAP](https://stackoverflow.com/a/52723152/1191438) patch or a new firmware. The cheapest option is a Bluepill board, flashed into a Blackmagic probe.
+To flash the bootloader you need J-Link or ST-Link or the Bluepill board or Raspberry Pi. Original J-Link is pretty expensive. ST-LINK/V2 needs [CMSIS-DAP](https://stackoverflow.com/a/52723152/1191438) patch or a new firmware. The cheapest option is a Bluepill board, flashed into a Blackmagic probe.
 
 ### Bluepill
 
