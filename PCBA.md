@@ -55,6 +55,10 @@ Mikoto is an open-source (https://github.com/zhiayang/mikoto) alternative to nic
 
 ![mikoto](https://user-images.githubusercontent.com/852547/129694613-58f0f746-6a64-4bea-babc-1ed0bc399bfb.png)
 
+Check out the reduced size heatsink pad for the nRF52840. This design allows for more vias for the internal pins. Very clever.
+
+![image](https://user-images.githubusercontent.com/852547/130880425-b08f3c7a-07e5-458c-b76d-98f00a5a9778.png)
+
 ### JLCPCB parts
 
 Note JLCPCB only solders their own components so you're limited to their inventory: https://jlcpcb.com/parts
