@@ -74,9 +74,9 @@ You can buy ST-Link/V2 for about $2 on Aliexpress:
 
 * https://www.aliexpress.com/wholesale?SearchText=st-link
 
-![](https://camo.githubusercontent.com/c898cc9f2ec98b52deac0f10eb663612fd6f7afa1a65ff51607471e8e5f37f0d/68747470733a2f2f692e696d6775722e636f6d2f5755434b6261532e706e67)
+ST-LINK/V2 apparently resets after power off (this is expected behavior), so you have to reflash it with `stlink-tool` each time.
 
-ST-LINK/V2 apparently resets after power cycle (this is expected behavior), so you have to reflash it with `stlink-tool` on each power off.
+![](https://camo.githubusercontent.com/c898cc9f2ec98b52deac0f10eb663612fd6f7afa1a65ff51607471e8e5f37f0d/68747470733a2f2f692e696d6775722e636f6d2f5755434b6261532e706e67)
 
 ## Unlocking nRF52 and flashing bootloader
 
