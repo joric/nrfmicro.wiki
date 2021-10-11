@@ -4,6 +4,8 @@ E73 modules sell without bootloader and also write-protection locked (latest bat
 
 These bootloaders support both UF2 Mass Storage updates and DFU serial, press RESET (short RST with GND) twice within 500 ms for the update mode. You don't need to flash softdevice separately, it's already merged into the .hex file.
 
+Note the nRF52833 modules apparently need modified bootloader. Change MCU_SUB_VARIANT in board.mk to nrf52833 and rebuild.
+
 ## SWD Programmers
 
 To flash the bootloader you need J-Link or ST-Link or the Bluepill board or Raspberry Pi. Original J-Link is pretty expensive. ST-LINK/V2 needs [CMSIS-DAP](https://stackoverflow.com/a/52723152/1191438) patch or Blackmagic firmware. The cheapest option is a Bluepill board, flashed into a Blackmagic probe.
@@ -73,6 +75,8 @@ You can buy ST-Link/V2 for about $2 on Aliexpress:
 * https://www.aliexpress.com/wholesale?SearchText=st-link
 
 ![](https://camo.githubusercontent.com/c898cc9f2ec98b52deac0f10eb663612fd6f7afa1a65ff51607471e8e5f37f0d/68747470733a2f2f692e696d6775722e636f6d2f5755434b6261532e706e67)
+
+ST-LINK/V2 apparently resets after power cycle (this is expected behavior), so you have to reflash it with `stlink-tool` on each power off.
 
 ## Unlocking nRF52 and flashing bootloader
 
