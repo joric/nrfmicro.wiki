@@ -54,7 +54,7 @@ Comment,Designator,Footprint,LCSC Part
 "TP4054","U2","Package_TO_SOT_SMD:SOT-23-5","C32574"
 "XC6206P332MR","U3","Package_TO_SOT_SMD:SOT-23","C5446"
 "32MHz","Y1","Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm","C284175"
-"32.768kHz","Y2","Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm"," C32346"
+"32.768kHz","Y2","Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm","C32346"
 ```
 
 #### nRFNano 2.0
