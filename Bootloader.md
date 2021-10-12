@@ -4,7 +4,7 @@ E73 modules sell without bootloader and also write-protection locked (latest bat
 
 These bootloaders support both UF2 Mass Storage updates and DFU serial, press RESET (short RST with GND) twice within 500 ms for the update mode. You don't need to flash softdevice separately, it's already merged into the .hex file.
 
-nRF52833 modules apparently need modified bootloader. See https://github.com/ci-bus/zmk-nrf52833
+nRF52833 modules apparently need another bootloader, see https://github.com/ci-bus/zmk-nrf52833
 
 ## SWD Programmers
 
