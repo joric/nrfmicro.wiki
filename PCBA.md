@@ -27,6 +27,7 @@ First revision failed. One of the boards heated up, I've tried to resolder MCU b
 ##### nRFNano 1.0 BOM
 
 ```
+Comment,Designator,Footprint,LCSC Part
 "100nF","C8,C9,C12,C13","Capacitor_SMD:C_0402_1005Metric","C1525"
 "1uF","C14,C21","Capacitor_SMD:C_0402_1005Metric","C52923"
 "1nF","C15","Capacitor_SMD:C_0402_1005Metric","C1523"
