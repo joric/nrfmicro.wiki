@@ -113,7 +113,7 @@ Comment,Designator,Footprint,LCSC Part
 "BQ24075","U2","Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm","C15464"
 "XC6220B331MR","U3","Package_TO_SOT_SMD:SOT-23-5","C86534"
 "32MHz","Y1","Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm","C284175"
-"32.768kHz","Y2","Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm"," C32346"
+"32.768kHz","Y2","Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm","C32346"
 ```
 
 ### Mikoto
