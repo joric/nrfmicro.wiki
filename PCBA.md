@@ -101,7 +101,6 @@ Comment,Designator,Footprint,LCSC Part
 "3.9 nH","L2","Inductor_SMD:L_0402_1005Metric","C14033"
 "15nH","L3","Inductor_SMD:L_0402_1005Metric","C27143"
 "10uH","L1,L4","Inductor_SMD:L_0603_1608Metric"," C1035"
-"Net-Tie_2","NT1","Wireless-Parts:net-tie-2-tiny",""
 "100k","R1","Resistor_SMD:R_0402_1005Metric","C25741"
 "0R","R10","Resistor_SMD:R_0402_1005Metric","C17168"
 "5.1k","R2,R3","Resistor_SMD:R_0402_1005Metric","C25905"
