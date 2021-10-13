@@ -378,8 +378,6 @@ nRF52840-based, either 10.0 x 11.6 mm for B3x1 10.0 x 15.0 mm for B3x2 (either w
 
 ### MS88SF2
 
-There are also MS88SF3 modules, they are smaller but but they're impossible to solder with an iron.
-
 nRF52840-based, costs $3-$4. Too large for the Pro Micro footprint (17.4mm wide, need 13mm).
 
 * https://www.aliexpress.com/item/4000101935456.html
@@ -397,6 +395,10 @@ nRF52822-based (BT 5.2 SoC, same as nRF52840 but half the ram, half the flash an
 ![](https://i.imgur.com/A72SvLh.jpg)
 
 ![](https://ae01.alicdn.com/kf/Hd90111d7389346149aa2c9197d6894660.jpg)
+
+### MS88SF3
+
+There are also MS88SF3 modules, they are smaller but but they're impossible to solder with an iron.
 
 ### PTR9813
 
