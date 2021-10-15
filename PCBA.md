@@ -61,8 +61,6 @@ Comment,Designator,Footprint,LCSC Part
 
 * 2021-09-14 I'm trying the second version. Looks like components alone cost $40 for two boards (~$360 for 30 boards).
 
-![nrfnano-2.0](https://user-images.githubusercontent.com/852547/133127495-858d371f-7cfc-4782-8973-bfae9e10e089.png)
-
 JLCPCB placement rendering ought to be better this time. I ditched PCB edge connector because they have midmount USB-C now.
 
 ![nrfnano-2.0-pcba](https://user-images.githubusercontent.com/852547/134768084-e03ed214-a929-47a7-8950-d810003ea903.png)
