@@ -61,10 +61,6 @@ Comment,Designator,Footprint,LCSC Part
 
 * 2021-09-14 I'm trying the second version. Looks like components alone cost $40 for two boards (~$360 for 30 boards).
 
-JLCPCB placement rendering ought to be better this time. I ditched PCB edge connector because they have midmount USB-C now.
-
-![nrfnano-2.0-pcba](https://user-images.githubusercontent.com/852547/134768084-e03ed214-a929-47a7-8950-d810003ea903.png)
-
 JLCPCB now costs way too much for prototyping. I'll try stencil and hotplate.
 
 Aliexpress appear to have nRF52840 for $3 and BQ24075 for $0.62, even now, despite the global chip shortage.
@@ -79,6 +75,10 @@ Aliexpress also has R7 MCU option (smaller rolls). Looks like nRF52840 R7 versio
 Both are sourced from LCSC apparently:
 
 ![image](https://user-images.githubusercontent.com/852547/134808922-ba4cb3c7-23fa-46f2-ae61-45d4bb99d8c1.png)
+
+JLCPCB placement rendering ought to be better this time. I ditched PCB edge connector because they have midmount USB-C now.
+
+![nrfnano-2.0-pcba](https://user-images.githubusercontent.com/852547/134768084-e03ed214-a929-47a7-8950-d810003ea903.png)
 
 ##### nRFNano 2.0 BOM
 
