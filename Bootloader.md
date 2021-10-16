@@ -6,7 +6,7 @@ These bootloaders support both UF2 Mass Storage updates and DFU serial, press RE
 
 Apparently, nRF52833 modules need another (pca10100) bootloader, see [[ZMK#nrf52833]]. Here's a customized bootloader:
 
-* [pca10100_bootloader-0.6.2_s140_6.1.1.hex](https://github.com/joric/nrfmicro/releases/download/1.4/pca10100_bootloader-0.6.2_s140_6.1.1.hex)
+* [pca10100_bootloader-0.6.2_s140_6.1.1.hex](https://github.com/joric/nrfmicro/releases/download/1.4/pca10100_bootloader-0.6.2_s140_6.1.1.hex) (nRF52833 only, for 2G4M08S1E modules)
 
 ## SWD Programmers
 
