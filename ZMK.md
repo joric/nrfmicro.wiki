@@ -131,6 +131,11 @@ Let's first see some differences between E73 2G4M08SIE (nrf52833) and E73 2G4M08
 
 Since with nrf52833 we only have 428kB available it will not be possible to have a screen, or if you have one it must be with a very limited code, the basic zmk code for a 60% keyboard with two layers working via usb and bluetooth needs 312kB, if a that we add the functionality of rgb underglow rises to 328kB
 
+There are also nRFMicro-customized bootloaders (nRF52833 only, for 2G4M08S1E modules):
+
+* https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro_833_bootloader-0.6.2-12-ga93b31d-dirty_s140_6.1.1.hex
+* https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro_833_bootloader-0.6.2-12-ga93b31d-dirty_nosd.hex
+
 #### Configuring ZMK
 
 Let's see what configurations to do, these examples are based on a board arm like nice_nano or nrfmicro
