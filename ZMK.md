@@ -102,7 +102,7 @@ Super cool guide by @ebastier (features Holyiot 18010 and overdischarge protecti
 
 ### nRF52833
 
-(Taken from https://github.com/ci-bus/zmk-nrf52833)
+(Taken from https://github.com/ci-bus/zmk-nrf52833, also see https://github.com/zmkfirmware/zmk/pull/912)
 
 Instructions on how to configure ZMK to work with nrf52833
 
