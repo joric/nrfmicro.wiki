@@ -71,6 +71,10 @@ You can buy E73-compatible IPEX-I antennas here:
 
 ![](https://ae01.alicdn.com/kf/He3616026ea6241a98047560798700566E/5PCS-Lot-TX2400-FPC-5015-2-4GHz-FPC-Wifi-Antenna-3-0dBi-Omnidirectional-4g-FM-Antennas.jpg)
 
+Looks like it's also possible to solder ceramic antenna in place of connector [source](https://discord.com/channels/675924128108118016/718844332760760422/898944813251051561):
+
+![IMG_20211016_224230__01](https://user-images.githubusercontent.com/852547/137601389-7f112970-4f43-40f9-984e-b9fe560ef50e.jpg)
+
 ### Resistors
 
 * 100K in the power selector may be replaced with 820K or 2M, it only affects opening time (t = 3nC/5V*2M = ~1200uS)
