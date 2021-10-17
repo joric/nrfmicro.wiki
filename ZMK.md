@@ -136,8 +136,7 @@ There are also nRFMicro-customized bootloaders (nRF52833 only, for 2G4M08S1E mod
 * https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro_833_bootloader-0.6.2-12-ga93b31d-dirty_s140_6.1.1.hex
 * https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro_833_bootloader-0.6.2-12-ga93b31d-dirty_nosd.hex
 
-Displays seem to work with the latest ZMK.
-
+Displays seem to work with the latest ZMK but there's apparently no space for RGB.
 
 ![nrf52833-displays](https://user-images.githubusercontent.com/852547/137604380-0545cb04-17ba-4195-8a5f-4bfcaf37b8f7.jpg)
 
