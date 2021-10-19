@@ -185,9 +185,9 @@ What makes it special?
 Uses FCC certified and Nordic semiconductor certified module partner's module.
 ```
 
-I have to note though, that contrary to popular belief, putting FCC certified module on the board doesn't make the whole product FCC certified.
+I have to note though, that contrary to a popular belief, putting FCC certified module on the board doesn't make the whole product FCC certified.
 
-![atlas](https://user-images.githubusercontent.com/852547/137965337-7a720f29-e765-473d-ab0a-61103ec52312.jpg)
+![atlas](https://user-images.githubusercontent.com/852547/137966080-15f1eff1-2da1-4ed2-a89c-bd3430cc2829.jpg)
 
 ## Non Pro Micro Compatible
 
