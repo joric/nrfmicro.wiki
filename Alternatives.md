@@ -168,6 +168,27 @@ Mikoto soldering video:
 
 There’s no official ZMK support, and the charger is software controlled. Won’t charge if you don’t pull down at least one of the control lines.
 
+### Atlas Micro BLE
+
+* https://www.tindie.com/products/yhkeyboards/atlas-micro-ble/
+* https://github.com/ianchen06/atlas_micro_ble
+* https://d3s5r33r268y59.cloudfront.net/datasheets/25156/2021-10-17-08-25-31/atlas_micro_ble_ms88sf3_schematic.pdf
+
+```
+What is it?
+Pro Micro pin compatible Bluetooth Low Energy(BLE) module
+Can be used as a drop-in replacement for Pro Micro in custom keyboards.
+This module is pin compatible with Nice!Nano, so it is compatible with ZMK/Bluemicro firmware.
+Why did you make it?
+I wanted to have a Pro Micro compatible BLE module that complies with FCC regulations.
+What makes it special?
+Uses FCC certified and Nordic semiconductor certified module partner's module.
+```
+
+I have to note though, that contrary to popular belief, putting FCC certified module on the board doesn't make the whole product FCC certified.
+
+![atlas](https://user-images.githubusercontent.com/852547/137965337-7a720f29-e765-473d-ab0a-61103ec52312.jpg)
+
 ## Non Pro Micro Compatible
 
 ### Adafruit ItsyBitsy nRF52840 Express
