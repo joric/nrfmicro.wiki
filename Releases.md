@@ -1,5 +1,7 @@
 This article is about the latest working revisions of nRFMicro. For the older revisions see [[Archive]]. Note nRFMicro 1.4 is backward compatible with nRFMicro 1.3 firmware (1.3 needs charger pin pulled down to enable charging), so just use 1.3 firmware for 1.4.
 
+See [[Pinout]] article for the module pinout and free (unassigned) pins.
+
 ## nRFMicro 1.4
 
 Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/releases) section. I recommend using [[ZMK]] on this board (or [[Circuitpython]], it's fun!)
