@@ -31,15 +31,6 @@ Careful about buying the "Gold Color" decorative wire ([this one](https://www.al
 
 ![image](https://user-images.githubusercontent.com/852547/124357482-0dedd580-dc35-11eb-9eb4-4f0580bc63d2.png)
 
-Most 40-pin headers have thick barrel-like profile machined pins (the thinnest part of the barrel is 1.5mm) so they don't fit:
-
-* https://www.aliexpress.com/item/32740192299.html (don't buy these
-* https://www.aliexpress.com/item/32803164240.html (don't buy these also)
-
-**DO NOT BUY THESE ON THE PICTURE BELOW**
-
-![](https://i.imgur.com/LBjWf2R.jpg)
-
 There are also RGBW 4-pin or 5-pin headers that you can loot for pins and they're very cheap (even cheaper than the wire):
 
 ![](https://i.imgur.com/I1IknvY.jpg)
@@ -56,6 +47,14 @@ Don't use the plastic headers, pull out the pins and throw the rest out. I usual
 
 ![pins](https://user-images.githubusercontent.com/852547/134752770-df31e2d4-cf82-4b01-af16-f50cb5e5af5f.jpg)
 
+Most 40-pin headers have thick barrel-like profile machined pins (the thinnest part of the barrel is 1.5mm) so they don't fit:
+
+* https://www.aliexpress.com/item/32740192299.html (don't buy these
+* https://www.aliexpress.com/item/32803164240.html (don't buy these also)
+
+**DO NOT BUY THESE ON THE PICTURE BELOW**
+
+![](https://i.imgur.com/LBjWf2R.jpg)
 
 ## Peel-A-Way
 
