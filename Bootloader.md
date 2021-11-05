@@ -93,11 +93,6 @@ First line is unlock, second line is flash (ST-LINK/V2 needs [CMSIS-DAP firmware
 
 Explanation: target 2 is protected and "mon erase_mass" is the only available command on target 1. After erasing with "mon erase_mass" on target 1, the next scan should recognize target 1 as Nordic nRF52. COM5 in this example is the first virtual port in the device manager (the second port is UART for debugging). Some versions mix targets up, try "att 2" instead of "att 1".
 
-### J-Link
-
-* Unlock: `nrfjprog --recover --log`
-* Flash: `nrfjprog -f nrf52 --program bootloader.hex --sectorerase`
-
 ### ST-LINK/V2
 
 Almost nobody uses generic ST-LINK + OpenOCD (use stlink tool to flash it into blackmagic), but just in case:
@@ -106,6 +101,13 @@ Almost nobody uses generic ST-LINK + OpenOCD (use stlink tool to flash it into b
 * Flash: `openocd -f interface/stlink.cfg -f target/nrf52.cfg -c "gdb_flash_program enable" -c "gdb_breakpoint_override hard" -c "init" -c "reset halt" -c "flash write_image erase ./bootloader.hex"`
 
 Mind that generic ST-Link needs [CMSIS-DAP](https://stackoverflow.com/a/52723152/1191438) patch (or you can flash it into a Blackmagic probe).
+
+### J-Link
+
+This is the last resort, the very expensive option (starts from $30). I haven't used that.
+
+* Unlock: `nrfjprog --recover --log`
+* Flash: `nrfjprog -f nrf52 --program bootloader.hex --sectorerase`
 
 ## Flashing the nRF52's bootloader using Raspberry Pi's GPIO and OpenOCD
 
