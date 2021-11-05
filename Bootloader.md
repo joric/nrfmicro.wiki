@@ -104,7 +104,7 @@ Mind that generic ST-Link needs [CMSIS-DAP](https://stackoverflow.com/a/52723152
 
 ### J-Link
 
-This is the last resort, the very expensive option (starts from $30). I haven't used that.
+This is the last resort, the very expensive option (starts from $30, segger clones may cost $15). I haven't used that.
 
 * Unlock: `nrfjprog --recover --log`
 * Flash: `nrfjprog -f nrf52 --program bootloader.hex --sectorerase`
