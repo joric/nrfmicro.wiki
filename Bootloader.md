@@ -84,9 +84,11 @@ Power up nRFMicro from USB-C, plug in your selected programmer into the same com
 
 ![](https://i.imgur.com/jxY1ke2.jpg)
 
+### Blackmagic
+
 First line is unlock, second line is flash (ST-LINK/V2 needs [CMSIS-DAP firmware upgrade](https://mvdlande.wordpress.com/2015/10/05/cmsis-dap-on-a-cheap-st-link-v2-mini-adapter) to unlock). For Blackmagic you would need GNU Arm Embedded Toolchain (make sure `arm-none-eabi-gdb` is in the PATH).
 
-### Blackmagic
+You usually don't need Unlock for already preflashed boards. Also most boards come factory unlocked now.
 
 * Unlock: `arm-none-eabi-gdb --batch -ex "target extended-remote \\.\COM5" -ex "mon swdp_scan" -ex "att 1" -ex "mon erase_mass"`
 * Flash: `arm-none-eabi-gdb --batch -ex "target extended-remote \\.\COM5" -ex "mon swdp_scan" -ex "file bootloader.hex" -ex "att 1" -ex "mon erase" -ex load`
