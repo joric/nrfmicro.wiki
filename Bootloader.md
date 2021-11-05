@@ -102,7 +102,7 @@ Almost nobody uses generic ST-LINK + OpenOCD (just use stlink tool to flash it i
 
 ### J-Link
 
-This is the last resort, the very expensive option (starts from $30, segger clones may cost $15). I haven't used that.
+This is the last resort, the very expensive option (starts from $30, segger clones may cost $15). I haven't used that much.
 
 * Unlock: `nrfjprog --recover --log`
 * Flash: `nrfjprog -f nrf52 --program bootloader.hex --sectorerase`
