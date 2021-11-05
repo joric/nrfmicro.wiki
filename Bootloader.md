@@ -95,7 +95,7 @@ Explanation: target 2 is protected and "mon erase_mass" is the only available co
 
 ### ST-LINK/V2
 
-Almost nobody uses generic ST-LINK + OpenOCD (use stlink tool to flash it into blackmagic), but just in case:
+Almost nobody uses generic ST-LINK + OpenOCD (just use stlink tool to flash it into blackmagic), but still in case:
 
 * Unlock: `openocd -d2 -f interface/cmsis-dap.cfg -f target/nrf52.cfg -c "nrf52.dap apreg 1 0x04 0x01"`
 * Flash: `openocd -f interface/stlink.cfg -f target/nrf52.cfg -c "gdb_flash_program enable" -c "gdb_breakpoint_override hard" -c "init" -c "reset halt" -c "flash write_image erase ./bootloader.hex"`
