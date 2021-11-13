@@ -65,7 +65,7 @@ JLCPCB now costs way too much for prototyping. I'll try stencil and hotplate.
 
 Aliexpress appear to have nRF52840 for $3 and BQ24075 for $0.62, even now, despite the global chip shortage.
 
-* https://www.aliexpress.com/item/1005003006689926.html (nRF52840, $3)
+* https://www.aliexpress.com/item/1005003006689926.html (nRF52840, $3, may be "refurbished" but I don't give a fuck)
 * https://www.aliexpress.com/item/1005002502927135.html (BQ24075, $0.62)
 
 Aliexpress also has R7 MCU option (smaller rolls). Looks like nRF52840 R7 version (C1851953) is always cheaper (at least $5 cheaper). Also they don't add X-ray inspection for R7 (or maybe X-ray is optional now):
