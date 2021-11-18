@@ -1,4 +1,4 @@
-Please don't miss the [[Soldering#testing]] section about testing GPIO pins in a DIODE mode, it's super important!
+Please don't miss the [[Soldering#testing]] section about testing GPIO pins, it's super important!
 
 ## Guides
 
