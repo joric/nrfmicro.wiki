@@ -16,7 +16,7 @@ Inner pads use through-holes for hand-soldering. Pre-tin and flux all the pads b
 My latest way to solder the modules is to use stencil, soldering paste and a hot air reflow gun but I still have to fix all the inner pads with T12-ILS tip because hot air gun can't heat up the PCB evenly so it ends resting on a cold paste underneath. You can try either a reflow oven or a heating plate 
 like this one: https://www.aliexpress.com/item/1005002074028476.html
 
-### Underpads
+### Collect Underpads
 
 If you think the underpad solder is not touching, you can try this:
 
