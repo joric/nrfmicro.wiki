@@ -72,7 +72,7 @@ You also can use 03962A charger that has over-discharge protection, but you must
 
 * http://www.dothediy.com/2018/08/dual-lir2032-charger.html
 
-### CellPhone Batteries
+### Cellphone Batteries
 
 You can use Li-Po/Li-Ion batteries from the old phones, they have about the same chemistry as Li-Po packs and the same protection circuit. Just solder to + and - terminals, ignore the third one (it's usually 1-wire interface for the battery info). You can't use NiMh/NiCd batteries because they are not compatible with the Li-Po charger. All newer batteries (e.g. starting from Nokia BL 5C/6C) work just fine.
 
