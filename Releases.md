@@ -1,6 +1,6 @@
 This article is about the latest working revisions of nRFMicro. For the older revisions see [[Archive]]. Note nRFMicro 1.4 is backward compatible with nRFMicro 1.3 firmware (1.3 needs charger pin pulled down to enable charging), so just use 1.3 firmware for 1.4.
 
-See [[Pinout]] article for the board pinout and free (unassigned) pins (there are 30+ pins that you can use).
+See [[Pinout]] article for the board pinout and free (unassigned) pins (there are 30+ free pins that you can use).
 
 ## nRFMicro 1.4
 
