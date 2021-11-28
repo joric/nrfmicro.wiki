@@ -69,7 +69,7 @@ Use any spare through-hole LED for testing. Connect LED+ to VCC pin and test all
 
 ## Handmade stencil
 
-You can download .svg files for the handmade stencil in the [releases](https://github.com/joric/nrfmicro/releases) section. Print them from inkscape to match the size. JLCPCB and other fabs just take F.Paste layer from the gerber files and don't need .svg files.
+You can download .svg files for the handmade stencil in the [releases](https://github.com/joric/nrfmicro/releases) section. **Try printing from inkscape to match the scale.** JLCPCB and other fabs just take F.Paste layer from the gerber files and don't need .svg files.
 
 There are also .stl ones (made with [KiKit](https://github.com/yaqwsx/KiKit/blob/master/doc/stencil.md)), you can try printing them in 3d but it doesn't always end well even on [DLP printers with layer 0.15](https://i.imgur.com/J16EGSi.jpg).
 
