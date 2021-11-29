@@ -69,11 +69,13 @@ Use any spare through-hole LED for testing. Connect LED+ to VCC pin and test all
 
 ## Handmade stencil
 
-You can download .svg files for the handmade stencil in the [releases](https://github.com/joric/nrfmicro/releases) section. **Try printing from inkscape to match the scale.** JLCPCB and other fabs just take F.Paste layer from the gerber files and don't need .svg files.
+You can download .svg files for the handmade stencil in the [releases](https://github.com/joric/nrfmicro/releases) section. **Try printing from inkscape to match the scale.**
 
 There are also .stl ones (made with [KiKit](https://github.com/yaqwsx/KiKit/blob/master/doc/stencil.md)), you can try printing them in 3d but it doesn't always end well even on [DLP printers with layer 0.15](https://i.imgur.com/J16EGSi.jpg).
 
-If you use heat gun and soldering paste you can order a stencil (JLCPCB charges additional $7) or try etching your own stencil.
+You can also order a stencil on JLCPCB (additional $7). JLCPCB and other fabs just take F.Paste layer from the gerber files and don't need .svg files.
+
+How to etch your own stencil:
 
 * https://lowpowerlab.com/2013/02/11/diy-smd-metal-stencils-the-definitive-tutorial DIY SMD metal stencils (text)
 * https://youtu.be/JWUJtmgh55M DIY stencil tutorial (video)
