@@ -114,7 +114,7 @@ Looking at the graphs makes the xc6504 even more interesting though, seems like 
 
 ### Crystal
 
-There are two crystals. The 32M crystal is mandatory (it runs MCU), the 32K external crystal is optional.
+There are two types of crystals on the board. The 32M crystal is mandatory (it runs MCU), the 32K external crystal is optional.
 
 The 32K (32.768 kHz) external crystal (XTAL) can help running precompiled 3-rd party firmware and improve battery life (not much, the difference is just about 0.008 mA, so it's practically useless in that sense). You can switch to the external crystal by setting source to `NRF_CLOCK_LF_SRC_XTAL` in `custom_board.h` (default QMK firmware does not use it).
 
