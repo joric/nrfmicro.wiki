@@ -313,7 +313,7 @@ Also read the story about the old Elite-C thing, bad diode choice (good read):
 
 * https://medium.com/@keebio/the-case-of-the-wayward-elite-c-73f0fd691f88
 
-[![](http://img.youtube.com/vi/5Eni0qIMtD0/hqdefault.jpg)](https://youtu.be/5Eni0qIMtD0)
+[![](https://i.ytimg.com/an_webp/5Eni0qIMtD0/mqdefault_6s.webp?du=3000&sqp=COzuqo0G&rs=AOn4CLC9yhCrrDoGLE1YYB_MGIGCVVv3Uw)](https://youtu.be/5Eni0qIMtD0)
 
 ## References
 
