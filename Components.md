@@ -59,7 +59,7 @@ You can salvage a few parts from the old computer motherboards (they are mostly 
 There's currently shortage of E73 2G4M08S1C so there are alternative modules arrived lately:
 
 * [2G4M08S1CX](https://aliexpress.com/wholesale?SearchText=2G4M08S1CX) - needs external antenna with IPEX connector.
-* [2G4M08S1E](https://aliexpress.com/wholesale?SearchText=2G4M08S1E) - nRF52833-based (half Flash, no Python). Lacks 1.11 (D0), needs wire jumper. Also it might not run full ZMK with OLED/RGB support because it's larger than 512K. **Upd.** nRF52833 modules support might be already supported by ZMK https://github.com/zmkfirmware/zmk/pull/912 Also see pinout here https://github.com/joric/nrfmicro/wiki/Pinout#e73-2g4m08s1cx
+* [2G4M08S1E](https://aliexpress.com/wholesale?SearchText=2G4M08S1E) - nRF52833-based (half Flash, no Python). Lacks 1.11 (D0), needs wire jumper. Also it might not run full ZMK with OLED/RGB support because it's larger than 512K. **Upd.** nRF52833 are now supported by ZMK https://github.com/zmkfirmware/zmk/pull/912 Also see pinout here https://github.com/joric/nrfmicro/wiki/Pinout#e73-2g4m08s1cx
 
 #### Antennas
 
