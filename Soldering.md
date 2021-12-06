@@ -104,7 +104,7 @@ Soldering with a [BGA Demolition](https://www.aliexpress.com/item/10050020740284
 * https://www.aliexpress.com/item/1005002074028476.html "BGA Demolition plate", 220V/50Hz, 260+/-10 C, works great
 * https://www.aliexpress.com/item/1005001868376803.html SH72, cheap $11 soldering iron (T13 tips, needs 12-24V PSU)
 
-My irons (I only use T12 Bakon, don't really like other ones:
+My irons (I'm mostly using T12 Bakon and JBC, don't really like the other ones):
 
 ![soldering_irons](https://user-images.githubusercontent.com/852547/142472540-3ffe1ec4-f750-4789-bbdc-b3d5a9d4e00e.jpg)
 
