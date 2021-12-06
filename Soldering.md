@@ -122,8 +122,6 @@ I recommend trying out T210 JBC clone, it's almost 2x shorter than the shortest 
 * https://www.aliexpress.com/item/1005002320322860.html Chinese JBC station $50 clone (uses medium T245 tips)
 * https://www.aliexpress.com/item/4001275345199.html T245 JBC soldering tips ($9 a pcs)
 
-[![jbc](https://user-images.githubusercontent.com/852547/134384663-c2d2e418-6c93-44f4-9438-e1ee5ab6fdea.jpg)](https://youtu.be/sOGBCYPA8_4?t=522)
-
 ## References
 
 * https://github.com/joric/nrfmicro/issues/39 (LED polarity explained)
