@@ -1,5 +1,7 @@
 Welcome to the nRFMicro wiki!
 
+**You canorder free keyboard PCBs on ALLPCB (totally free, free shipping also)! See [Free PCBs](https://github.com/joric/jorne/wiki/Free-PCBs) article.**
+
 * The latest DIY friendly revision is [[nRFMicro-1.4|Releases#nrfmicro-14]]. There is also closed source [[PCBA]] version in progress. Also see [[Soldering]].
 * Browse [releases](https://github.com/joric/nrfmicro/releases) for schematic and gerbers. Read about alternative boards in the [[Alternatives]] article.
 * Read about firmware in the [[Bootloader]] (required), [[ZMK]] (recommended), [[BlueMicro]], [[Circuitpython]] and [[QMK]] articles.
