@@ -583,6 +583,10 @@ A guy named [_spindle](https://www.reddit.com/user/_spindle) managed to reflash 
 
 ![image](https://external-preview.redd.it/e8GlBaCFuiRSTHX2nTZzSc8Gj6CJJBHda-gshYcPR0A.jpg?width=995&auto=webp&s=99dc55541627699d87bea8561e82d6f19d6c48cd)
 
+There also were pathetic attempts to use Unified Receivers such as Unigo66 https://geekhack.org/index.php?topic=97565 They used two unified receivers plugged in Hasu usb2usb adapter for the receiver part and two brand new Logitech k230 (cheapest keyboards they could find, about $25 each) broken and looted for the transmitter part. It didn't go well, there were a lot of complaints about bad reception and signal interference.
+
+![unigo-66](https://i.imgur.com/CYSb45I.jpg)
+
 ### Seeeduino XIAO
 
 Miniature Pro Micro clone with USB-C connector. Used in [Zaphod Lite](https://twitter.com/petejohanson/status/1454596075235459079) keyboard.
