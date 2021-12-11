@@ -543,6 +543,15 @@ Custom, closed source (apparently) Pro Micro with USB-C board branded by https:/
 
 ![](https://keycapsss.com/media/image/0f/7e/0f/puchi-c-pinout-front.png)
 
+### Seeeduino XIAO
+
+Miniature Pro Micro clone with USB-C connector. Non-wireless Used in [Zaphod Lite](https://twitter.com/petejohanson/status/1454596075235459079) keyboard along with a GPIO expander (there are just too few GPIO pins for a keyboard).
+
+* https://wiki.seeedstudio.com/Seeeduino-XIAO/
+
+![xiao](https://files.seeedstudio.com/wiki/Seeeduino-XIAO/img/Seeeduino-XIAO-preview-1.jpg)
+
+
 ## Misc
 
 ### STM32WB55
@@ -586,14 +595,6 @@ A guy named [_spindle](https://www.reddit.com/user/_spindle) managed to reflash 
 There also were pathetic attempts such as Unigo66 https://geekhack.org/index.php?topic=97565 They used two unified receivers plugged in Hasu usb2usb adapter for the receiver part and two brand new Logitech k230 (cheapest keyboards they could find, about $25 each) broken and looted for the transmitter part. It didn't go well, there were a lot of complaints about bad reception and signal interference.
 
 ![unigo-66](https://user-images.githubusercontent.com/852547/145695083-8cf41c85-c9a7-4ae6-b4cb-57af4d5703b8.jpg)
-
-### Seeeduino XIAO
-
-Miniature Pro Micro clone with USB-C connector. Used in [Zaphod Lite](https://twitter.com/petejohanson/status/1454596075235459079) keyboard.
-
-* https://wiki.seeedstudio.com/Seeeduino-XIAO/
-
-![xiao](https://files.seeedstudio.com/wiki/Seeeduino-XIAO/img/Seeeduino-XIAO-preview-1.jpg)
 
 ## References
 
