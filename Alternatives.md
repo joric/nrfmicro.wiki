@@ -592,7 +592,7 @@ A guy named [_spindle](https://www.reddit.com/user/_spindle) managed to reflash 
 
 ![image](https://external-preview.redd.it/e8GlBaCFuiRSTHX2nTZzSc8Gj6CJJBHda-gshYcPR0A.jpg?width=995&auto=webp&s=99dc55541627699d87bea8561e82d6f19d6c48cd)
 
-There also were pathetic attempts such as Unigo66 https://geekhack.org/index.php?topic=97565 They used two unified receivers plugged in Hasu usb2usb adapter for the receiver part and two brand new Logitech k230 (cheapest keyboards they could find, about $25 each) broken and looted for the transmitter part. It didn't go well, there were a lot of complaints about bad reception and signal interference. They didn't reflash receivers, they just used USB2USB repeater and flashed QMK on it. OMK was flashed to a regular Atmega32U4 and used to transcode HID USB traffic from k230.
+There also were pathetic attempts such as Unigo66 https://geekhack.org/index.php?topic=97565 They used two unified receivers plugged in Hasu usb2usb adapter for the receiver part and two brand new Logitech k230 (cheapest keyboards they could find, about $25 each) broken and looted for the transmitter part. It didn't go well, there were a lot of complaints about bad reception and signal interference. They didn't reflash receivers, they just used USB2USB adapter with Atmega32U4 and flashed QMK on it to transcode HID USB traffic from k230.
 
 ![unigo-66](https://user-images.githubusercontent.com/852547/145695083-8cf41c85-c9a7-4ae6-b4cb-57af4d5703b8.jpg)
 
