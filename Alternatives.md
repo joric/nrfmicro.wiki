@@ -574,7 +574,7 @@ _We did it, everyone! SparkFun’s Artemis Module has earned approval from the F
 
 ### Logitech Unified Receiver
 
-A guy named [_spindle](https://www.reddit.com/user/_spindle) managed to reflash unified reciever with a tmk-like firmware. You can't reverse-engineer Logitech firmware but you can just overwrite it if you need a compact receiver. He also used a couple of 328p and 24l01+ for the halves (sadly a single 21l01+ just doesn't have enough GPIO).
+A guy named [_spindle](https://www.reddit.com/user/_spindle) managed to reflash unified reciever with a tmk-like firmware. You can't reverse-engineer Logitech firmware but you can just overwrite it if you need a compact receiver. He also used a couple of 328p and 24l01+ for the halves (sadly a single 21l01+ just doesn't have enough GPIO). The Unifying Receiver uses nRF24LU1+ (single chip solution for compact USB dongles, 16/32 kB FLASH, 512b RAM, he was able to flash his own [TMK fork](https://github.com/ahtn/tmk_keyboard/tree/wireless/keyboard/split_keyboard) on it).
 
 * https://www.reddit.com/r/MechanicalKeyboards/comments/57vf0w/photos_i_got_my_split_wireless_build_to_run_off_a/
 * https://www.reddit.com/r/MechanicalKeyboards/comments/4r13ab/modification_my_3way_split_keyboard_setup/
