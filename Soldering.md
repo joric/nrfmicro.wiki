@@ -110,8 +110,6 @@ My irons (I'm mostly using Bakon T12 and JBC T210, don't really like the other o
 
 I use NC-559-ASM flux (it apparently has 2M resistance but I had no problems), and Indium 0.5 mm solder (SN62/PB36/AG2).
 
-![equip](https://user-images.githubusercontent.com/852547/134384662-7dfee8af-a4f2-4252-a024-6d93b121b6bd.jpg)
-
 ### Misc
 
 I recommend trying out T210 JBC clone, it's almost 2x shorter than the shortest T12 and has 0.1-0.2 mm tips.
