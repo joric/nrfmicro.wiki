@@ -583,6 +583,14 @@ A guy named [_spindle](https://www.reddit.com/user/_spindle) managed to reflash 
 
 ![image](https://external-preview.redd.it/e8GlBaCFuiRSTHX2nTZzSc8Gj6CJJBHda-gshYcPR0A.jpg?width=995&auto=webp&s=99dc55541627699d87bea8561e82d6f19d6c48cd)
 
+### Seeeduino XIAO
+
+Miniature Pro Micro clone with USB-C connector. Used in [Zaphod Lite](https://twitter.com/petejohanson/status/1454596075235459079) keyboard.
+
+* https://wiki.seeedstudio.com/Seeeduino-XIAO/
+
+![xiao](https://files.seeedstudio.com/wiki/Seeeduino-XIAO/img/Seeeduino-XIAO-preview-1.jpg)
+
 ## References
 
 * https://www.nordicsemi.com/Software-and-tools/3rd-Party/3rd-party-modules
