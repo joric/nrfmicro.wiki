@@ -146,7 +146,7 @@ I used rev. 5 with DCDC mode (not the high voltage mode, so no VDDH supply), bec
 
 ### JLCPCB
 
-TL;DR: JLCPCB SMT assembly can't do much. Super limited inventory that you can't expand, so partial assembly only.
+TL;DR: JLCPCB SMT assembly can't do much. Super limited inventory that you can't expand, so you have to choose carefully.
 
 #### Capabilities
 
