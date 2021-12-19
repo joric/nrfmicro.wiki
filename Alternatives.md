@@ -531,6 +531,17 @@ You could also try [STM32F030F4P6](https://www.aliexpress.com/item/1005001394707
 
 ## Non-wireless open-source boards
 
+### Goldfish
+
+Non-wireless, Atmega32u4-based, uses midmount USB-C connector.
+
+* https://geekhack.org/index.php?topic=93571.0
+* https://github.com/Dr-Derivative/Goldfish
+
+Front | Back
+--|--
+![](https://i.imgur.com/NThQN4L.png) | ![](https://i.imgur.com/WIE2VP1.png)
+
 ### ShiroMicro
 
 Non-wireless, Atmega32u4 based. Also known as AoMicro but in blue (Ao in Japanese).
@@ -556,16 +567,7 @@ Non-wireless, Atmega32u4 based. Heavily-modified Goldfish Rev. C. by Ariamelon.
 
 ![alvaro](https://github.com/Ariamelon/Alvaro/raw/master/Images/Photo.jpg)
 
-### Goldfish
-
-Non-wireless, Atmega32u4-based, uses midmount USB-C connector.
-
-* https://geekhack.org/index.php?topic=93571.0
-* https://github.com/Dr-Derivative/Goldfish
-
-Front | Back
---|--
-![](https://i.imgur.com/NThQN4L.png) | ![](https://i.imgur.com/WIE2VP1.png)
+![alvaro-krikun](https://user-images.githubusercontent.com/852547/146676797-bf358fa1-1d56-4214-be13-3206efb6ca78.jpg)
 
 ## Misc
 
