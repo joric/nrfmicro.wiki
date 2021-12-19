@@ -548,6 +548,14 @@ Non-wireless, Atmega32u4 based. Forked from ShirtMicro by Ariamelon. Features US
 
 ![ariamelon-shiromicrofish](https://user-images.githubusercontent.com/852547/146676669-d931c685-6f6f-4b10-b371-1ebfe30d9f97.jpg)
 
+### Alvaro
+
+Non-wireless, Atmega32u4 based. Heavily-modified Goldfish Rev. C. by Ariamelon.
+
+* https://github.com/Ariamelon/Alvaro
+
+![alvaro](https://github.com/Ariamelon/Alvaro/raw/master/Images/Photo.jpg)
+
 ### Goldfish
 
 Non-wireless, Atmega32u4-based, uses midmount USB-C connector.
