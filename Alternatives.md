@@ -483,16 +483,6 @@ Non-wireless, Atmega32u4 based. V4 version introduces midmount connector to make
 
 ![elite-c](https://i.imgur.com/owyUKDQ.png)
 
-
-### ShiroMicro
-
-Non-wireless, Atmega32u4 based. Also known as AoMicro but in blue (Ao in Japanese).
-
-* https://github.com/elfmimi/MMCProMicro
-* https://www.reddit.com/r/crkbd/comments/gsomak/ao_blue_crkbd_with_aomicros/
-
-![](https://i.redd.it/j62m322cun151.jpg)
-
 ### Proton-C
 
 Non-wireless, STM32-based. Official QMK hardware (split keyboard support has been recently pushed to upstream)
@@ -500,36 +490,6 @@ Non-wireless, STM32-based. Official QMK hardware (split keyboard support has bee
 * https://qmk.fm/proton-c/
 
 ![](https://i.imgur.com/Gv56HCC.jpg)
-
-### Goldfish
-
-Non-wireless, Atmega32u4-based, uses midmount USB-C connector.
-
-* https://geekhack.org/index.php?topic=93571.0
-* https://github.com/Dr-Derivative/Goldfish
-
-Front | Back
---|--
-![](https://i.imgur.com/NThQN4L.png) | ![](https://i.imgur.com/WIE2VP1.png)
-
-### Nuvoton-based
-
-[Nicell](https://github.com/Nicell) announced Nuvoton m4521-based board (@a_p_u_r_o from Japanese discord was the one who discovered those Nuvoton MCU's) that has a few SMD components and it's cheap to produce. It is NOT wireless. The board is intended to be opensource.
-
-* https://www.nuvoton.com/products/microcontrollers/arm-cortex-m4-mcus/m4521-usb-series
-* ARM® Cortex®-M4 with DSP and FPU
-* Max frequency of 72 MHz
-* 128 KB of Flash Memory
-* 32 KB of SRAM
-
-_[2020-11-12](https://discord.com/channels/719497620560543766/763848253996793856/776196609369047071) Disclaimer: I have no clue if this works. It's called an m4521 from Nuvoton. Not a lot of software support, but I'm hoping to at least get Zephyr support for it.
-They're extremely cheap to produce. Let me see how much it's cost me to produce 5... One sec.
-$6 a piece including shipping/fees from 3 different vendors. Not bad._
-
-![](https://i.imgur.com/733E2yO.jpg)
-
-
-You could also try [STM32F030F4P6](https://www.aliexpress.com/item/1005001394707028.html), [CKS32F030F4P6](https://www.aliexpress.com/item/4001111127571.html), [CS32F103RBT6](https://www.aliexpress.com/item/32995168104.html) and related MCUs, they cost about $0.4 a pcs.
 
 ### Puchi-C
 
@@ -551,6 +511,53 @@ Miniature Pro Micro clone with USB-C connector. Non-wireless Used in [Zaphod Lit
 
 ![xiao](https://files.seeedstudio.com/wiki/Seeeduino-XIAO/img/Seeeduino-XIAO-preview-1.jpg)
 
+### Nuvoton-based
+
+[Nicell](https://github.com/Nicell) announced Nuvoton m4521-based board (@a_p_u_r_o from Japanese discord was the one who discovered those Nuvoton MCU's) that has a few SMD components and it's cheap to produce. It is NOT wireless. The board is intended to be opensource.
+
+* https://www.nuvoton.com/products/microcontrollers/arm-cortex-m4-mcus/m4521-usb-series
+* ARM® Cortex®-M4 with DSP and FPU
+* Max frequency of 72 MHz
+* 128 KB of Flash Memory
+* 32 KB of SRAM
+
+_[2020-11-12](https://discord.com/channels/719497620560543766/763848253996793856/776196609369047071) Disclaimer: I have no clue if this works. It's called an m4521 from Nuvoton. Not a lot of software support, but I'm hoping to at least get Zephyr support for it.
+They're extremely cheap to produce. Let me see how much it's cost me to produce 5... One sec.
+$6 a piece including shipping/fees from 3 different vendors. Not bad._
+
+![](https://i.imgur.com/733E2yO.jpg)
+
+You could also try [STM32F030F4P6](https://www.aliexpress.com/item/1005001394707028.html), [CKS32F030F4P6](https://www.aliexpress.com/item/4001111127571.html), [CS32F103RBT6](https://www.aliexpress.com/item/32995168104.html) and related MCUs, they cost about $0.4 a pcs.
+
+## Non-wireless open-source boards
+
+### ShiroMicro
+
+Non-wireless, Atmega32u4 based. Also known as AoMicro but in blue (Ao in Japanese).
+
+* https://github.com/elfmimi/MMCProMicro
+* https://www.reddit.com/r/crkbd/comments/gsomak/ao_blue_crkbd_with_aomicros/
+
+![](https://i.redd.it/j62m322cun151.jpg)
+
+### ShiroMicroFish
+
+Non-wireless, Atmega32u4 based. Forked from ShirtMicro by Ariamelon. Features USB-C and extra pins.
+
+* https://github.com/Ariamelon/MMCProMicro
+
+![ariamelon-shiromicrofish](https://user-images.githubusercontent.com/852547/146676669-d931c685-6f6f-4b10-b371-1ebfe30d9f97.jpg)
+
+### Goldfish
+
+Non-wireless, Atmega32u4-based, uses midmount USB-C connector.
+
+* https://geekhack.org/index.php?topic=93571.0
+* https://github.com/Dr-Derivative/Goldfish
+
+Front | Back
+--|--
+![](https://i.imgur.com/NThQN4L.png) | ![](https://i.imgur.com/WIE2VP1.png)
 
 ## Misc
 
