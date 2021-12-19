@@ -569,6 +569,8 @@ Non-wireless, Atmega32u4 based. Heavily-modified Goldfish Rev. C. by Ariamelon.
 
 ![alvaro-krikun](https://user-images.githubusercontent.com/852547/146676797-bf358fa1-1d56-4214-be13-3206efb6ca78.jpg)
 
+![](https://preview.redd.it/4blu42yq28w61.jpg?width=4000&format=pjpg&auto=webp&s=b2afd2cae5443d1e2c3cec0aaeae2d72f6273030)
+
 ## Misc
 
 ### STM32WB55
