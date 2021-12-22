@@ -127,7 +127,7 @@ Mikoto is a new ready to manufacture open-source PCBA alternative to nice!nano.
 
 * https://github.com/zhiayang/mikoto
 
-You can't really buy Mikoto at the moment so it's not listed in the [[Alternatives]] article.
+You can't really buy Mikoto at the moment.
 
 * 2021-06-08 zhiayang @ discord: [most things seem to work, including bluetooth but looks like the antenna needs tuning](https://discord.com/channels/675924128108118016/718847575234445453/851478675811205150).
 
