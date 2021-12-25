@@ -198,6 +198,8 @@ Sadly MCP73811 are kind of rare and expensive, the cheapest I could find cost $0
 
 * You could try to get rid of the battery measuring voltage divider altogether (minus 2 resistors) and use internal input [VDDHDIV5](https://devzone.nordicsemi.com/f/nordic-q-a/46513/how-to-measure-battery-voltage-4-2v-3-0v-without-external-resistors-on-nrf52840) of SAADC (still needs 10 uH inductor for the high voltage mode). Sadly, without the divider you can't measure the battery when the USB is on because power selector switches to USB.
 
+* Nicenano V2 and Mikoto use BQ24075 in VQFN-16 package.
+
 ## Battery Life
 
 ### QMK
