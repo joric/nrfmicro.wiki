@@ -225,7 +225,7 @@ Check out this patch to ZMK docs that adds power profiler:
 
 You can play with battery capacity and parameters:
 
-* https://deploy-preview-312--zmk.netlify.app/power-profiler/ (online demo)
+* https://zmk.dev/power-profiler/ (online demo)
 
 ![](https://i.imgur.com/MTWjcXn.png)
 
