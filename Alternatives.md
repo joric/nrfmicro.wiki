@@ -520,6 +520,18 @@ Miniature Pro Micro clone with USB-C connector. Non-wireless Used in [Zaphod Lit
 * Max frequency of 72 MHz
 * 128 KB of Flash Memory
 * 32 KB of SRAM
+* 2-bit ADC ( up to 16 channels )
+* 16-bit PWM ( up to 12 channels )
+* 4 sets of 32-bit timers
+* RTC
+* USB 2.0 FS Host/Device
+* USB 2.0 FS Crystal-less at Device mode
+* Up to 4 UART s
+* Up to 2 SPI s ( 1x SPI + 1xQ SPI )
+* Up to 2 I²C s ( up to 1 MHz )
+* Smart card interfaces
+* 22.1184 MHz internal RC oscillator
+* 10 kHz internal RC oscillator
 
 _[2020-11-12](https://discord.com/channels/719497620560543766/763848253996793856/776196609369047071) Disclaimer: I have no clue if this works. It's called an m4521 from Nuvoton. Not a lot of software support, but I'm hoping to at least get Zephyr support for it.
 They're extremely cheap to produce. Let me see how much it's cost me to produce 5... One sec.
