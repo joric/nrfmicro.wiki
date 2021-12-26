@@ -5,12 +5,13 @@ Welcome to the nRFMicro wiki!
 * The latest DIY friendly revision is [[nRFMicro-1.4|Releases#nrfmicro-14]]. There is also closed source [[PCBA]] version. Also see [[Soldering]].
 * Browse [releases](https://github.com/joric/nrfmicro/releases) for schematic and gerbers. Read about alternative boards in the [[Alternatives]] article.
 * Read about firmware in the [[Bootloader]] (required), [[ZMK]] (recommended), [[BlueMicro]], [[Circuitpython]] and [[QMK]] articles.
-* Read [[Batteries]] article about compatible batteries and battery life, read about RGB support here: [[Components#rgb]].
-* See current status [[here|Archive#status]]. Join Discord chat (#nrfmicro channel) here: https://discord.gg/CHd6hUy
 
 Here's a picture of a beatiful nRFMicro-1.2 with shield removed. It doesn't need LDO regulator and uses High Voltage Mode:
 
 ![nrfmicro-1 2](https://user-images.githubusercontent.com/852547/136052828-7e8c5e5a-bf60-4805-b5f9-ffaaf6725221.jpg)
+
+* Read [[Batteries]] article about compatible batteries and battery life, read about RGB support here: [[Components#rgb]].
+* See current status [[here|Archive#status]]. Join Discord chat (#nrfmicro channel) here: https://discord.gg/CHd6hUy
 
 Also check out [Jorne keyboard wiki](https://github.com/joric/jorne/wiki) about a keyboard I made to test this controller.
 
