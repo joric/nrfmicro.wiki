@@ -161,6 +161,10 @@ There are larger 2*6mm crystals, you can also solder them directly to the module
 
 ### RGB
 
+RGB is fully supported by [[ZMK]] now. Video:
+
+[![](http://img.youtube.com/vi/5Eni0qIMtD0/hqdefault.jpg)](https://youtu.be/5Eni0qIMtD0)
+
 You may use any addressable RGB leds, if you enable VCC control in firmware. There was an RGB leak issue in the earlier versions. Now all the latest nRFMicro releases have the output switch that cuts off external VCC so there's no leak anymore.
 
 **nRFMicro doesn't have the RGB leak issue anymore (software controlled EXT_GND since 1.0, EXT_VCC since 1.2).**
