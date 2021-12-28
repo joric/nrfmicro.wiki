@@ -3,8 +3,8 @@ Welcome to the nRFMicro wiki!
 **New! You can order free keyboard PCBs on ALLPCB (totally free, free shipping also)! See [Free PCBs](https://github.com/joric/jorne/wiki/Free-PCBs) article.**
 
 * The latest DIY friendly revision is [[nRFMicro-1.4|Releases#nrfmicro-14]]. There is also closed source [[PCBA]] version. Also see [[Soldering]].
-* See current status [[here|Archive#status]]. Join Discord chat (#nrfmicro channel) here: https://discord.gg/CHd6hUy
 * Read about firmware in the [[Bootloader]] (required), [[ZMK]] (recommended), [[BlueMicro]], [[Circuitpython]] and [[QMK]] articles.
+* See current status [[here|Archive#status]]. Join Discord chat (#nrfmicro channel) here: https://discord.gg/CHd6hUy
 
 Here's a picture of a beatiful nRFMicro-1.2 with shield removed. It doesn't need LDO regulator and uses High Voltage Mode:
 
