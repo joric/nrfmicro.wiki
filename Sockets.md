@@ -102,7 +102,7 @@ They DO NOT NEED SOLDERING, do not solder them, they're too expensive for that, 
 
 They fit nice!nano, nRFMicro and black MicroUSB Pro Micros.
 
-Note that Purple Pro Micros with USB-C (Blue Pro Micros too, including MicroUSB versions) are incompatible with Japanese Con-Through (spring) pins, 
+Note that Purple Pro Micros with USB-C (also Blue Pro Micros, MicroUSB versions) are incompatible with Japanese Con-Through (spring) pins, 
 you need black MicroUSB Pro Micros for that. Also see https://redd.it/as3cdh
 
 ![con-through](https://user-images.githubusercontent.com/852547/147656341-60f05a61-a141-40af-a705-486091872cb2.jpg)
