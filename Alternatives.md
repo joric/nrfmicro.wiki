@@ -631,9 +631,9 @@ There also were pathetic attempts such as Unigo66 https://geekhack.org/index.php
 
 UART adapter mean you can control them from QMK as a daughter module. It uses a set of commands, like a modem.
 
-### QMK compatible modules
+### QMK-compatible modules
 
-* QMK compatible modules: https://beta.docs.qmk.fm/using-qmk/hardware-features/feature_bluetooth
+* QMK-compatible modules: https://beta.docs.qmk.fm/using-qmk/hardware-features/feature_bluetooth
 
 ### RN42 HID Module
 
