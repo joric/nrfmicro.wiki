@@ -105,6 +105,10 @@ you need black MicroUSB Pro Micros for that. Also see https://redd.it/as3cdh
 
 ![con-through](https://user-images.githubusercontent.com/852547/147656341-60f05a61-a141-40af-a705-486091872cb2.jpg)
 
+Blue USB-C (old revision only) may fit but I'm not 100% sure. Not my picture:
+
+![blue-usb-c](https://user-images.githubusercontent.com/852547/147657785-0c1a81a9-c965-4abd-8b87-d1385484f070.jpg)
+
 ## Millmax
 
 CAUTION! Millmax/Holtite/Rivets only work for holes >=1.5mm, Corne uses just 0.85mm for Pro Micro.
