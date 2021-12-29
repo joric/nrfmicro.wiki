@@ -629,7 +629,7 @@ There also were pathetic attempts such as Unigo66 https://geekhack.org/index.php
 
 ## UART Bluetooth HID Modules
 
-UART adapter mean you can control them from QMK as a daughter module to the wired controller. They use a set of modem-like commands sent via serial port.
+UART adapters mean you can control them from QMK as daughter modules to the wired controller. They use a set of modem-like commands via serial port.
 
 ### QMK-compatible modules
 
