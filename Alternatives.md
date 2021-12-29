@@ -664,7 +664,7 @@ It's probably also possible to use Adafruit Bluefruit LE UART Friend HID firmare
 The USB host-based adapters are the last resort if you don't have access to the controller or do not want to open the keyboard. You could do much better with UART Bluetooth HID modules, as they don't use USB, they don't need 3.3V to 5V boost converter and much more battery friendly.
 USB Bluetooth adapters are easier to use but the battery life is not good. You need either MAX3421e or PIC32 or STM32F105 for the USB host. Note some keyboards can work from 3V some won't even start (e.g. CM Novatouch needs 5V) so those adapters use 3.7V-5V DC-DC voltage booster for all the keyboards.
 
-### Handheld SCI Bluetooth Keyboard Adapter
+### Handheld SCI
 
 * Handheld SCI Bluetooth Keyboard Adapter, $39: http://handheldsci.com/kb
 
@@ -678,13 +678,13 @@ USB Bluetooth adapters are easier to use but the battery life is not good. You n
 
 ![taobao](https://i.imgur.com/rD3nOa2.jpg)
 
-### PIC32-based Adapter
+### USB2BT
 
 * USB2BT Adapter (PIC-32 based), $60: https://www.amazon.com/dp/B00PI7ZDOI/ Schematics (japanese): http://sohta02.web.fc2.com/usb2bt.html Unboxing: https://www.youtube.com/watch?v=SRSyqky-WWk
 
 ![](https://i.imgur.com/xyvNatf.jpg)
 
-### DIY HID Relay Bluetooth Adapter
+### DIY HID Relay
 
 This one is pretty cheap, recommended for starters. It uses HC-06 module flashed into RN-42 and an USB Host Shield.
 
