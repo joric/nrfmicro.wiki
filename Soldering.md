@@ -1,4 +1,4 @@
-Please don't miss the [[Soldering#testing]] section about testing the module, it's super important! You don't need to solder the rest.
+Please don't miss the [[Soldering#testing]] section about testing the module, it's super important! You don't need to power it up.
 
 ## Guides
 
