@@ -657,7 +657,7 @@ It's probably also possible to use Adafruit Bluefruit LE UART Friend HID firmare
 
 ### CC254x-based
 
-* world's smallest keyboard: https://imgur.com/a/OkwEb
+* world's smallest keyboard: https://github.com/joric/cc2540-keyboard
 
 ## USB-to-USB Bluetooth Adapters
 
