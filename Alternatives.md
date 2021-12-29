@@ -627,7 +627,7 @@ There also were pathetic attempts such as Unigo66 https://geekhack.org/index.php
 
 ![unigo-66](https://user-images.githubusercontent.com/852547/145695083-8cf41c85-c9a7-4ae6-b4cb-57af4d5703b8.jpg)
 
-## UART-based HID Modules
+## UART Bluetooth HID Modules
 
 UART adapter mean you can control them from QMK as a daughter module to the wired controller. They use a set of modem-like commands sent via serial port.
 
