@@ -10,7 +10,7 @@ This is the Pro Micro drop-in replacement, used mostly in [Pro Micro-based keybo
 * See current status [[here|Archive#status]]. Join Discord chat (#nrfmicro channel) here: https://discord.gg/CHd6hUy
 * Read [[Batteries]] article about compatible batteries and battery life, read about RGB support here: [[Components#rgb]].
 
-Also check out [Jorne keyboard wiki](https://github.com/joric/jorne/wiki) about a keyboard I made to test this controller (nRFMicro supports true wireless split keyboards).
+Also check out [Jorne keyboard wiki](https://github.com/joric/jorne/wiki) about a keyboard I made to test this controller (it supports true wireless split keyboards).
 
 ## Disclaimer
 
