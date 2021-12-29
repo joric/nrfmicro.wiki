@@ -10,10 +10,6 @@ This is the Pro Micro drop-in replacement, used mostly in [Pro Micro-based keybo
 * See current status [[here|Archive#status]]. Join Discord chat (#nrfmicro channel) here: https://discord.gg/CHd6hUy
 * Read [[Batteries]] article about compatible batteries and battery life, read about RGB support here: [[Components#rgb]].
 
-Here's a picture of a beatiful nRFMicro-1.2 with shield removed. It doesn't need LDO regulator and uses High Voltage Mode:
-
-![nrfmicro-1 2](https://user-images.githubusercontent.com/852547/136052828-7e8c5e5a-bf60-4805-b5f9-ffaaf6725221.jpg)
-
 Also check out [Jorne keyboard wiki](https://github.com/joric/jorne/wiki) about a keyboard I made to test this controller.
 
 ## Disclaimer
@@ -94,6 +90,10 @@ nice!nano | 18x33x3.20 | limited by midmount USB-C for 1.6 mm PCBs
 Picture (nRFMicro 1.2 with 1.6 mm PCB and midmount USB connector, with and without shielding):
 
 ![picture-sizes](https://i.imgur.com/RJkMWJZ.jpg)
+
+Here's a picture of a beatiful nRFMicro-1.2 with shield removed. It doesn't need LDO regulator and uses High Voltage Mode:
+
+![nrfmicro-1 2](https://user-images.githubusercontent.com/852547/136052828-7e8c5e5a-bf60-4805-b5f9-ffaaf6725221.jpg)
 
 ## References
 * https://imgur.com/a/zUSlpPi (my album of nRFMicro pictures)
