@@ -644,7 +644,7 @@ UART adapter mean you can control them from QMK as a daughter module. It uses a 
 * Turning HM-10, HM-11 into Bluetooth 4.0 HID modules: https://imgur.com/a/KWmz6
 
 
-### DIY nRF51822 HID Module
+### nRF51822
 
 * Turning NRF51822 into Bluetooth 4.0 HID module: https://imgur.com/a/ej9hD 
 
