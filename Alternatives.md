@@ -631,8 +631,6 @@ There also were pathetic attempts such as Unigo66 https://geekhack.org/index.php
 
 UART adapter mean you can control them from QMK as a daughter module. It uses a set of commands, like a modem.
 
-Also see world's smallest keyboard: https://imgur.com/a/OkwEb
-
 ### QMK compatible modules
 
 * QMK compatible modules: https://beta.docs.qmk.fm/using-qmk/hardware-features/feature_bluetooth
@@ -658,6 +656,10 @@ It's probably also possible to use Adafruit Bluefruit LE UART Friend HID firmare
 * https://github.com/adafruit/Adafruit_BluefruitLE_Firmware
 * https://learn.adafruit.com/introducing-the-adafruit-bluefruit-le-uart-friend/software
 * https://learn.adafruit.com/introducing-the-adafruit-bluefruit-le-uart-friend/hidkeyboard
+
+### CC254x-based
+
+* world's smallest keyboard: https://imgur.com/a/OkwEb
 
 ## USB2USB Bluetooth Adapters
 
