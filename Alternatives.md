@@ -3,7 +3,7 @@ There are a lot of preassembled boards, I mostly list single MCU nRF52840-based 
 ## Pro Micro Compatible
 
 ### BLE-Micro-Pro
-
+vi
 A board that started it all. Runs QMK firmware (open source [nrf52 branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52)). Pro-Micro compatible. Uses [Lairdtech BL654](#lairdtech-bl654) module, assembled board sells for about $36. Schematic is open, but no PCB gerbers available for this board. Very hard to assemble at home, the module has a lot of small underside pins. A single 32Mhz 4-pin oscillator on the module, no external XTAL.
 
 * https://nogikes.booth.pm (Online shop, sells for 4000 JPY, about $36)
@@ -629,7 +629,7 @@ There also were pathetic attempts such as Unigo66 https://geekhack.org/index.php
 
 ## UART Bluetooth HID Modules
 
-UART adapters mean you can control them from QMK as daughter modules to the wired controller. They use a set of modem-like commands via serial port.
+UART adapters mean you can control them from QMK as daughter modules to the wired controller. They understand a set of modem-like commands sent via the standard terminal.
 
 ### QMK-compatible modules
 
