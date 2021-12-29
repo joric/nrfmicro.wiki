@@ -105,13 +105,9 @@ They fit nice!nano, nRFMicro and black MicroUSB Pro Micros.
 Note that Purple Pro Micros with USB-C (also Blue Pro Micros, MicroUSB versions) are incompatible with Japanese Con-Through (spring) pins, 
 you need black MicroUSB Pro Micros for that. Also see https://redd.it/as3cdh
 
-![con-through](https://user-images.githubusercontent.com/852547/147656341-60f05a61-a141-40af-a705-486091872cb2.jpg)
+[![](http://img.youtube.com/vi/HziKB_lA5u4/maxresdefault.jpg)](https://youtu.be/HziKB_lA5u4)
 
-[![](http://img.youtube.com/vi/HziKB_lA5u4/hqdefault.jpg)](https://youtu.be/HziKB_lA5u4)
-
-Blue USB-C (old revision only) may fit but I'm not 100% sure. Not my picture:
-
-![blue-usb-c](https://user-images.githubusercontent.com/852547/147657785-0c1a81a9-c965-4abd-8b87-d1385484f070.jpg)
+Blue USB-C (old revision only) may fit but I'm not 100% sure. ([Comparison with nRFNano, not my picture](https://user-images.githubusercontent.com/852547/147657785-0c1a81a9-c965-4abd-8b87-d1385484f070.jpg))
 
 **Upd.**  ~~filterpaper: Just tested, both blue ones, old and new AVR chip fit the con-through.~~ ([discord])(https://discord.com/channels/675924128108118016/675924130163458051/925715941352951839)
 
