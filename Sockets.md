@@ -111,6 +111,12 @@ Blue USB-C (old revision only) may fit but I'm not 100% sure. Not my picture:
 
 ![blue-usb-c](https://user-images.githubusercontent.com/852547/147657785-0c1a81a9-c965-4abd-8b87-d1385484f070.jpg)
 
+**Upd.**  filterpaper: Just tested, both blue ones, old and new AVR chip fit the con-through. [discord](https://discord.com/channels/675924128108118016/675924130163458051/925715941352951839)
+
+Con-through will fit, but the USB port is too thick to use them face down.
+
+![blue-con-through](https://user-images.githubusercontent.com/852547/147659197-4ffa6902-be70-42c1-8d42-11d88b223a49.jpg)
+
 ## Millmax
 
 CAUTION! Millmax/Holtite/Rivets only work for holes >=1.5mm, Corne uses just 0.85mm for Pro Micro.
