@@ -100,6 +100,11 @@ They DO NOT NEED SOLDERING, do not solder them, they're too expensive for that, 
 
 ![](https://keycapsss.com/media/image/59/6e/46/spring-loaded-pin-headers-12-pin-conthrough-1.jpg)
 
+Note that Purple Pro Micros with USB-C (Blue Pro Micros too, including MicroUSB versions) are incompatible with Japanese Con-Through (spring) pins, 
+you need black MicroUSB Pro Micros for that. 
+
+![con-through](https://user-images.githubusercontent.com/852547/147656341-60f05a61-a141-40af-a705-486091872cb2.jpg)
+
 ## Millmax
 
 CAUTION! Millmax/Holtite/Rivets only work for holes >=1.5mm, Corne uses just 0.85mm for Pro Micro.
