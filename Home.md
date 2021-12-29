@@ -70,13 +70,14 @@ Pro Micro | 18x35x3.75 | limited by topmount Micro USB height
 nice!nano | 18x33x3.20 | limited by midmount USB-C for 1.6 mm PCBs
 [nRFMicro-1.4](https://github.com/joric/nrfmicro/wiki/Releases#nrfmicro-14) | 18x34x3.20 | no shielding, 0.8 mm PCB, limited by midmount USB-C
 
-Picture (nRFMicro 1.2 with 1.6 mm PCB and midmount USB connector, with and without shielding):
-
-![picture-sizes](https://i.imgur.com/RJkMWJZ.jpg)
 
 Here's a picture of a beatiful nRFMicro-1.2 with shield removed. It doesn't need LDO regulator and uses High Voltage Mode:
 
 ![nrfmicro-1 2](https://user-images.githubusercontent.com/852547/136052828-7e8c5e5a-bf60-4805-b5f9-ffaaf6725221.jpg)
+
+nRFMicro 1.2 with 1.6 mm PCB and midmount USB connector, with and without shielding:
+
+![picture-sizes](https://i.imgur.com/RJkMWJZ.jpg)
 
 ## Preassembled boards
 
