@@ -447,7 +447,7 @@ Dingcheng|50000	|96	|39	|4.9	|96.5	|13	|13
 Raytac	|-	|-	|-	|-	|-	|10.5	|-
 ShenzhenWireless-Tag|3000|9|2|5|96.2	        |18.4   |18.4
 
-## Non-wireless boards
+## Non-wireless commercial boards
 
 This section is for reference
 
