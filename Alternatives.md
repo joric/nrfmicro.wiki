@@ -627,7 +627,7 @@ There also were pathetic attempts such as Unigo66 https://geekhack.org/index.php
 
 ![unigo-66](https://user-images.githubusercontent.com/852547/145695083-8cf41c85-c9a7-4ae6-b4cb-57af4d5703b8.jpg)
 
-## UART-based Bluetooth HID Modules
+## UART-based HID Modules
 
 UART adapter mean you can control them from QMK as a daughter module. It uses a set of commands, like a modem.
 
@@ -659,9 +659,9 @@ It's probably also possible to use Adafruit Bluefruit LE UART Friend HID firmare
 
 * world's smallest keyboard: https://imgur.com/a/OkwEb
 
-## USB host-based Bluetooth Adapters
+## USB-to-USB Bluetooth Adapters
 
-The USB host-based modules are the last resort if you don't have access to the controller or do not want to open the keyboard. You could do much better with UART Bluetooth HID modules, as they don't use USB, they don't need 3.3V to 5V boost converter and much more battery friendly.
+The USB host-based adapters are the last resort if you don't have access to the controller or do not want to open the keyboard. You could do much better with UART Bluetooth HID modules, as they don't use USB, they don't need 3.3V to 5V boost converter and much more battery friendly.
 USB Bluetooth adapters are easier to use but the battery life is not good. You need either MAX3421e or PIC32 or STM32F105 for the USB host. Note some keyboards can work from 3V some won't even start (e.g. CM Novatouch needs 5V) so those adapters use 3.7V-5V DC-DC voltage booster for all the keyboards.
 
 ### Handheld SCI Bluetooth Keyboard Adapter
