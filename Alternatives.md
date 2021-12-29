@@ -635,19 +635,17 @@ UART adapter mean you can control them from QMK as a daughter module. It uses a 
 
 * QMK compatible modules: https://beta.docs.qmk.fm/using-qmk/hardware-features/feature_bluetooth
 
-### RN42
+### RN42 HID Module
 
-* Turning HC-06 into RN-42 Bluetooth HID module: https://imgur.com/a/1LHSR
+* Turning HC-06 into RN-42 Bluetooth 2.0 HID module: https://imgur.com/a/1LHSR
 
-### HM-10
+### HM-10 HID Module
 
 * Turning HM-10, HM-11 into Bluetooth 4.0 HID modules: https://imgur.com/a/KWmz6
 
-
-### nRF51822
+### nRF51822 HID Module
 
 * Turning NRF51822 into Bluetooth 4.0 HID module: https://imgur.com/a/ej9hD 
-
 
 ### Adafruit Bluefruit LE UART
 
