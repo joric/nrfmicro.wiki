@@ -668,22 +668,33 @@ USB Bluetooth adapters are easier to use but the battery life is not good. You n
 
 Also see the infamous GH60 thread: https://geekhack.org/index.php?topic=40514
 
+### Handheld SCI Bluetooth Keyboard Adapter
+
+* Handheld SCI Bluetooth Keyboard Adapter, $39: http://handheldsci.com/kb
+
+![sci1](https://i.imgur.com/QigDRCL.jpg)
+
+![sci2](https://i.imgur.com/gsgf1hL.jpg)
+
 ### Taobao Adapter
 
 * TaoBao Adapter, $20: https://world.taobao.com/item/542300386181.htm +$3 wakeup touch module https://world.taobao.com/item/548629862732.htm
 
-### Handheld SCI Bluetooth Keyboard Adapter
-* Handheld SCI Bluetooth Keyboard Adapter, $39: http://handheldsci.com/kb
+![taobao](https://i.imgur.com/rD3nOa2.jpg)
 
-### USB2BT Adapter (PIC-32 based)
+### PIC32-based Adapter
 
 * USB2BT Adapter (PIC-32 based), $60: https://www.amazon.com/dp/B00PI7ZDOI/ Schematics (japanese): http://sohta02.web.fc2.com/usb2bt.html Unboxing: https://www.youtube.com/watch?v=SRSyqky-WWk
+
+![](https://i.imgur.com/xyvNatf.jpg)
 
 ### DIY HID Relay Bluetooth Adapter
 
 This one is pretty cheap, recommended for starters. It uses HC-06 module flashed into RN-42 and an USB Host Shield.
 
 * DIY HID Relay (Arduino Mini + USB Host Shield, MAX3421E based): https://hackaday.com/2016/09/04/convert-any-usb-keyboard-to-bluetooth/
+
+![diy-hid-relay](https://i.imgur.com/XjJU5Ov.jpg)
 
 ## References
 
