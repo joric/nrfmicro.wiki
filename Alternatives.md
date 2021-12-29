@@ -666,8 +666,6 @@ It's probably also possible to use Adafruit Bluefruit LE UART Friend HID firmare
 The USB host-based modules are the last resort if you don't have access to the controller or do not want to open the keyboard. You could do much better with UART Bluetooth HID modules, as they don't use USB, they don't need 3.3V to 5V boost converter and much more battery friendly.
 USB Bluetooth adapters are easier to use but the battery life is not good. You need either MAX3421e or PIC32 or STM32F105 for the USB host. Note some keyboards can work from 3V some won't even start (e.g. CM Novatouch needs 5V) so those adapters use 3.7V-5V DC-DC voltage booster for all the keyboards.
 
-Also see the infamous GH60 thread: https://geekhack.org/index.php?topic=40514
-
 ### Handheld SCI Bluetooth Keyboard Adapter
 
 * Handheld SCI Bluetooth Keyboard Adapter, $39: http://handheldsci.com/kb
@@ -695,6 +693,8 @@ This one is pretty cheap, recommended for starters. It uses HC-06 module flashed
 * DIY HID Relay (Arduino Mini + USB Host Shield, MAX3421E based): https://hackaday.com/2016/09/04/convert-any-usb-keyboard-to-bluetooth/
 
 ![diy-hid-relay](https://i.imgur.com/XjJU5Ov.jpg)
+
+Also see the infamous GH60 thread: https://geekhack.org/index.php?topic=40514
 
 ## References
 
