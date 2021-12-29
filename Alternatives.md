@@ -472,7 +472,7 @@ Recent board, mass produced, fully compatible with black Pro Micros but with top
 
 ![Pro Micro with USB-C](https://ae01.alicdn.com/kf/Hd75c5c1f93e94ae290af2e35cca3fcb6J/MICRO-MINI-TYPE-C-USB-ATMEGA32U4-Module-5V-16MHz-Board-For-Arduino-ATMEGA32U4-AU-MU-Controller.jpg)
 
-Note that Purple Pro Micros with USB-C (Blue Pro Micros too, including MicroUSB versions) are incompatible with Japanese Con-Through (spring) pins, see
+Note that Purple Pro Micros with USB-C (Blue probably too) are incompatible with Japanese Con-Through (spring) pins, see
 [[Sockets#spring-pin-headers]].
 
 ### Elite-C
