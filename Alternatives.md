@@ -686,7 +686,7 @@ USB Bluetooth adapters are easier to use but the battery life is not good. You n
 
 ### DIY HID Relay
 
-This one is pretty cheap, recommended for starters. It uses $2 HC-06 module flashed into RN-42 and an $5 USB host Arduino shield.
+This one is pretty cheap, recommended for starters. It uses $2 HC-06 module flashed into RN-42, $2 Arduino Mini and an $5 USB host Arduino shield.
 
 * DIY HID Relay (Arduino Mini + USB Host Shield, MAX3421E based): https://hackaday.com/2016/09/04/convert-any-usb-keyboard-to-bluetooth/
 
