@@ -629,7 +629,7 @@ There also were pathetic attempts such as Unigo66 https://geekhack.org/index.php
 
 ## UART-based HID Modules
 
-UART adapter mean you can control them from QMK as a daughter module. It uses a set of commands, like a modem.
+UART adapter mean you can control them from QMK as a daughter module to the Pro Micro. They use a set of modem-like commands.
 
 ### QMK-compatible modules
 
