@@ -1,4 +1,4 @@
-Please don't miss the [[Soldering#testing]] section about testing GPIO pins, it's super important!
+Please don't miss the [[Soldering#testing]] section about testing the module, it's super important! You don't need to solder the rest.
 
 ## Guides
 
