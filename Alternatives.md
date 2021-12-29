@@ -678,7 +678,9 @@ Also see the infamous GH60 thread: https://geekhack.org/index.php?topic=40514
 
 * USB2BT Adapter (PIC-32 based), $60: https://www.amazon.com/dp/B00PI7ZDOI/ Schematics (japanese): http://sohta02.web.fc2.com/usb2bt.html Unboxing: https://www.youtube.com/watch?v=SRSyqky-WWk
 
-### DIY HID Relay
+### DIY HID Relay Bluetooth Adapter
+
+This one is pretty cheap, recommended for starters.
 
 * DIY HID Relay (Arduino Mini + USB Host Shield, MAX3421E based): https://hackaday.com/2016/09/04/convert-any-usb-keyboard-to-bluetooth/
 
