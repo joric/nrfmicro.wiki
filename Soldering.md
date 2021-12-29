@@ -40,14 +40,6 @@ Bluetooth module shielding is taller than everything else on the board, except t
 
 ## Testing
 
-### Testing power circuit
-
-Connect USB-C and check the battery charger using pads at the very top, B- (square pad) and B+ (round pad) without connecting the battery, there should be about 4.2V. Red LED (if present) is usually on or flashing. Blue LED is usually off (it's controlled by the user firmware). You can also check voltage between GND and VCC pin there should be 3.3V.
-
-Note that in revision 1.3 charging voltage and output voltage should be explicitly enabled in firmware, so voltages may be off. The only way to check 1.3 voltages is to upload firmware that sets POWER_PIN and PROG_PIN to ground (see [[Pinout]] article).
-
-When something's wrong it's mostly charger (it fries first, usually after reverse polarity), try replacing the charger (TP4054).
-
 ### Testing GPIO pins
 
 #### Multimeter
@@ -55,6 +47,15 @@ When something's wrong it's mostly charger (it fries first, usually after revers
 You can test inner pads with a multimeter in a DIODE mode (NOT the continuity mode!). Disconnect the power source, put red (!) probe on any ground pad, and black probe goes to the pad you want to test. Multimeter shows 0.6-0.9V drop voltage if the pad is connected firmly to GPIO, 0 indicates bad soldering, 0.01 is shorted to ground. You can test all GPIO pins this way.
 
 ![multimeter](https://user-images.githubusercontent.com/852547/134384242-8c0693a9-4de8-4e39-9609-a9816d65c95e.jpg)
+
+
+### Testing power circuit
+
+Connect USB-C and check the battery charger using pads at the very top, B- (square pad) and B+ (round pad) without connecting the battery, there should be about 4.2V. Red LED (if present) is usually on or flashing. Blue LED is usually off (it's controlled by the user firmware). You can also check voltage between GND and VCC pin there should be 3.3V.
+
+Note that in revision 1.3 charging voltage and output voltage should be explicitly enabled in firmware, so voltages may be off. The only way to check 1.3 voltages is to upload firmware that sets POWER_PIN and PROG_PIN to ground (see [[Pinout]] article).
+
+When something's wrong it's mostly charger (it fries first, usually after reverse polarity), try replacing the charger (TP4054).
 
 
 #### Test firmware
