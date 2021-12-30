@@ -117,7 +117,7 @@ Con-through will fit, but the USB port is too thick to use them face down.
 
 ![blue-con-through](https://user-images.githubusercontent.com/852547/147659197-4ffa6902-be70-42c1-8d42-11d88b223a49.jpg)
 
-Headers are just 2.5mm tall, topmount USB-C is 3.2 mm tall so you can't put it face down. Also USB-C Pro Micros stick forward for ~1.9mm.
+Headers are just 2.5mm tall, topmount USB-C is 3.2 mm tall so headers are not tall enough for reverse mount. Also USB-C Pro Micros stick forward for ~1.9mm.
 
 ![too-long-too-tall](https://user-images.githubusercontent.com/852547/147670009-314b38bb-9cba-451c-851f-efcb4b782c8d.jpg)
 
