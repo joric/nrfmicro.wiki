@@ -696,6 +696,8 @@ This one is pretty cheap, recommended for starters. It uses $2 HC-06 module flas
 
 Also see the infamous GH60 thread: https://geekhack.org/index.php?topic=40514
 
+Also check out my HHKB Pro 2 wireless mod (in progress): https://github.com/joric/qmk/wiki/hhkb_ble
+
 ## References
 
 * https://www.nordicsemi.com/Software-and-tools/3rd-Party/3rd-party-modules
