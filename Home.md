@@ -5,12 +5,13 @@ Welcome to the nRFMicro wiki!
 This is the Pro Micro drop-in replacement, used mostly in the [Pro Micro-based keyboards](https://mechdb.net/keyboards?controller=Pro%20Micro) (this thing makes them wireless).
 
 * The latest DIY friendly revision is [[nRFMicro-1.4|Releases#nrfmicro-14]]. There is also closed source [[PCBA]] version. Also see [[Soldering]].
+
+Also check out [Jorne keyboard wiki](https://github.com/joric/jorne/wiki) about a keyboard I made to test this board (yes, it supports true wireless split keyboards).
+
 * Browse [releases](https://github.com/joric/nrfmicro/releases) for schematic and gerbers. Read about alternative boards in the [[Alternatives]] article.
 * Read about firmware in the [[Bootloader]] (required), [[ZMK]] (recommended), [[BlueMicro]], [[Circuitpython]] and [[QMK]] articles.
 * See current status [[here|Archive#status]]. Join Discord chat (#nrfmicro channel) here: https://discord.gg/CHd6hUy
 * Read [[Batteries]] article about compatible batteries and battery life, read about RGB support here: [[Components#rgb]].
-
-Also check out [Jorne keyboard wiki](https://github.com/joric/jorne/wiki) about a keyboard I made to test this board (yes, it supports true wireless split keyboards).
 
 ## Disclaimer
 
