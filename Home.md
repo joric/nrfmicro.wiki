@@ -1,21 +1,20 @@
 Welcome to the nRFMicro wiki!
 
-**New! You can order free keyboard PCBs on ALLPCB (totally free, free shipping also)! See [Free PCBs](https://github.com/joric/jorne/wiki/Free-PCBs) article.**
-
 This is the Pro Micro drop-in replacement, used mostly in the [Pro Micro-based keyboards](https://mechdb.net/keyboards?controller=Pro%20Micro) (this thing makes them wireless).
 
-* The latest DIY friendly revision is [[nRFMicro-1.4|Releases#nrfmicro-14]]. There is also closed source [[PCBA]] version. Also see [[Soldering]].
+* The latest DIY friendly revision is [[nRFMicro-1.4|Releases#nrfmicro-14]].
 
-Also check out [Jorne keyboard wiki](https://github.com/joric/jorne/wiki) about a keyboard I made to test this board (yes, it supports true wireless split keyboards).
+## Disclaimer
 
+The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro) board and [nrf52 QMK firmware branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52) by [sekigon-gonnoc](https://github.com/sekigon-gonnoc). I've made my version using the cheapest nRF52840 bluetooth module available and the cheapest available components instead of rare japanese ones. I've also added Li-Po charger, USB Type-C and a physical ON/OFF switch on board. There's almost no room on a board this size so I had to remap GPIO pins to the closest physical positions (see [[Pinout]]). The rest is taken from the [Adafruit Feather schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png) almost verbatim (see [[Alternatives]]), considering that modules I use have different layout and different set of pins.
+
+* There is also closed source [[PCBA]] version. Also see [[Soldering]].
 * Browse [releases](https://github.com/joric/nrfmicro/releases) for schematic and gerbers. Read about alternative boards in the [[Alternatives]] article.
 * Read about firmware in the [[Bootloader]] (required), [[ZMK]] (recommended), [[BlueMicro]], [[Circuitpython]] and [[QMK]] articles.
 * See current status [[here|Archive#status]]. Join Discord chat (#nrfmicro channel) here: https://discord.gg/CHd6hUy
 * Read [[Batteries]] article about compatible batteries and battery life, read about RGB support here: [[Components#rgb]].
 
-## Disclaimer
-
-The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro) board and [nrf52 QMK firmware branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52) by [sekigon-gonnoc](https://github.com/sekigon-gonnoc). I've made my version using the cheapest nRF52840 bluetooth module available and the cheapest available components instead of rare japanese ones. I've also added Li-Po charger, USB Type-C and a physical ON/OFF switch on board. There's almost no room on a board this size so I had to remap GPIO pins to the closest physical positions (see [[Pinout]]). The rest is taken from the [Adafruit Feather schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png) almost verbatim (see [[Alternatives]]), considering that modules I use have different layout and different set of pins.
+Also check out [Jorne keyboard wiki](https://github.com/joric/jorne/wiki) about a keyboard I made to test this board (yes, it supports true wireless split keyboards).
 
 ## nRFMicro Features
 * Built in KiCad and fully autorouted with [Freerouting](https://freerouting.org) (shouldn't be a problem to modify)
