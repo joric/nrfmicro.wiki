@@ -10,7 +10,7 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 
 ## Contents
 
-* Read [[Releases]] article about the latest releases. There is also closed source [[PCBA]] version. Also see [[Soldering]].
+* There is also closed source [[PCBA]] version. Also see [[Soldering]]. Also see [[Components]] article about substitute parts.
 * Browse [releases](https://github.com/joric/nrfmicro/releases) section for schematic and gerbers. Read about alternative boards in the [[Alternatives]] article.
 * Read about firmware in the [[Bootloader]] (required), [[ZMK]] (recommended), [[BlueMicro]], [[Circuitpython]] and [[QMK]] articles.
 * See current status [[here|Archive#status]]. Join Discord chat (#nrfmicro channel) here: https://discord.gg/CHd6hUy
