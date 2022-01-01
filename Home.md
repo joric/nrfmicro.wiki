@@ -3,7 +3,7 @@ Welcome to the nRFMicro wiki!
 This is the Pro Micro drop-in replacement for [Pro Micro-based keyboards](https://mechdb.net/keyboards?controller=Pro%20Micro), it converts wired split keyboards to true wireless.
 
 * The latest DIY friendly revision is [[nRFMicro-1.4|Releases#nrfmicro-14]]. Join Discord chat (#nrfmicro channel) here: https://discord.gg/CHd6hUy
-* Articles in the reading order: [[Soldering]], [[Bootloader]], [[ZMK]], [[Pinout]], [[Batteries]], [[Sockets]], [[Alternatives]], [[Components]], [[PCBA]].
+* Articles in the reading order: [[Soldering]], [[Bootloader]], [[Pinout]], [[ZMK]], [[Batteries]], [[Sockets]], [[Alternatives]], [[Components]], [[PCBA]].
 
 Also check out [Jorne keyboard wiki](https://github.com/joric/jorne/wiki) about the keyboard I made to test this controller.
 
