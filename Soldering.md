@@ -105,16 +105,12 @@ Soldering with a [BGA Demolition](https://www.aliexpress.com/item/10050020740284
 * https://www.aliexpress.com/item/1005002074028476.html "BGA Demolition plate", 220V/50Hz, 260+/-10 C, works great
 * https://www.aliexpress.com/item/1005001868376803.html SH72, cheap $11 soldering iron (T13 tips, needs 12-24V PSU)
 * https://www.aliexpress.com/item/1005002253807041.html Chinese JBC station $50 clone (uses superfine T210 tips)
+* https://www.aliexpress.com/item/32816446534.html another 858D Fan, tall stand with built in PSU is usually better
 
 I use NC-559-ASM flux (it apparently has 2M resistance but I had no problems), and Indium 0.5 mm solder (SN62/PB36/AG2). My irons (I'm mostly using Bakon T12 and JBC T210, don't really like the other ones):
 
 ![soldering_irons](https://user-images.githubusercontent.com/852547/142472540-3ffe1ec4-f750-4789-bbdc-b3d5a9d4e00e.jpg)
 
-### Misc
-
-* https://www.aliexpress.com/item/32816446534.html another 858D Fan, tall stand with built in PSU is usually better
-* https://www.aliexpress.com/item/32629603875.html GJ-8018LCD, cheap alternative fan, built in PSU (not too good)
-* https://www.aliexpress.com/item/1005002320322860.html Chinese JBC T245 station $50 clone (uses medium tips)
 
 ## References
 
