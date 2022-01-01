@@ -5,7 +5,7 @@ This is the Pro Micro drop-in replacement for [Pro Micro-based keyboards](https:
 * The latest DIY friendly revision is [[nRFMicro-1.4|Releases#nrfmicro-14]]. Join Discord chat (#nrfmicro channel) here: https://discord.gg/CHd6hUy
 * Articles in order: [[Releases]], [[Alternatives]], [[Components]], [[Soldering]], [[Bootloader]], [[ZMK]], [[Pinout]], [[Batteries]], [[Sockets]], [[PCBA]].
 
-Also check out [Jorne keyboard wiki](https://github.com/joric/jorne/wiki) about a keyboard I made to test this controller.
+Also check out [Jorne keyboard wiki](https://github.com/joric/jorne/wiki) about the keyboard I made to test this controller.
 
 ## Disclaimer
 
