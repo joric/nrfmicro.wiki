@@ -1,4 +1,4 @@
-Converting nRFMicro to a PCBA-frienly board will need some effort, it's currently DIY handsoldering only. PCBA (Printed Circuit Board Assembly), or SMT (Surface Mount Technology) assembly is required for mass production. I don't really care about mass production. PCBA can be done by many fabs, the easiest to deal with are JLCPCB, Elecrow and PCBWay. 
+Converting nRFMicro to a PCBA-frienly board will need some effort, it's currently DIY handsoldering only. PCBA (Printed Circuit Board Assembly), or SMT (Surface Mount Technology) assembly is required for mass production. I don't really care about mass production. PCBA can be done by many fabs, the easiest to deal with are JLCPCB, Elecrow and PCBWay. I won't help.
 
 * **As of 2 May 2020 PCBA branch got too much attention and went closed source. Please make your own board.**
 * It needs a quite a few iterations and months of time. Each iteration costed me around $50 (it's closer to $100 now).
