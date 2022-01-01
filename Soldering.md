@@ -83,17 +83,7 @@ How to etch your own stencil:
 
 You can remove paint from the outer layer of the aluminum can using a hard sponge, then use magazine paper for toner transfer. Do not afraid to scratch the aluminum, toner will stick to anything. You can leave the inner layer coated and save on scotch tape. For etching I'm using solution made from hydrogen peroxide, citric acid and salt, it works fine with aluminum.
 
-Removing paint for the stencil (with the rough side of the sponge):
-
-[![](http://img.youtube.com/vi/z2z9qSiVNJQ/hqdefault.jpg)](https://youtu.be/z2z9qSiVNJQ)
-
-Soldering with a stencil (nRFMicro 1.3 assembly and testing):
-
-[![](http://img.youtube.com/vi/HHN1oMOVxyI/hqdefault.jpg)](https://youtu.be/HHN1oMOVxyI)
-
-Soldering with a [BGA Demolition](https://www.aliexpress.com/item/1005002074028476.html) device (nRFMicro 1.4 PCB connector version):
-
-[![](http://img.youtube.com/vi/d9fXjE2FuQg/hqdefault.jpg)](https://youtu.be/d9fXjE2FuQg)
+Removing paint for the stencil (with the rough side of the sponge): https://youtu.be/z2z9qSiVNJQ
 
 ## Equipment
 
@@ -111,6 +101,15 @@ I use NC-559-ASM flux (it apparently has 2M resistance but I had no problems), a
 
 ![soldering_irons](https://user-images.githubusercontent.com/852547/142472540-3ffe1ec4-f750-4789-bbdc-b3d5a9d4e00e.jpg)
 
+## Videos
+
+Soldering with a stencil (nRFMicro 1.3 assembly and testing):
+
+[![](http://img.youtube.com/vi/HHN1oMOVxyI/hqdefault.jpg)](https://youtu.be/HHN1oMOVxyI)
+
+Soldering with a [BGA Demolition](https://www.aliexpress.com/item/1005002074028476.html) device (nRFMicro 1.4 PCB connector version):
+
+[![](http://img.youtube.com/vi/d9fXjE2FuQg/hqdefault.jpg)](https://youtu.be/d9fXjE2FuQg)
 
 ## References
 
