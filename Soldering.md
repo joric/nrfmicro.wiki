@@ -103,7 +103,7 @@ I use NC-559-ASM flux (it apparently has 2M resistance but I had no problems), a
 
 ## Videos
 
-Soldering with a stencil (nRFMicro 1.3 assembly and testing):
+Soldering with a stencil and a fan (nRFMicro 1.3 assembly and testing):
 
 [![](http://img.youtube.com/vi/HHN1oMOVxyI/hqdefault.jpg)](https://youtu.be/HHN1oMOVxyI)
 
