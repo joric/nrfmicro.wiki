@@ -1,6 +1,6 @@
 Welcome to the nRFMicro wiki!
 
-This is the Pro Micro drop-in replacement for the [Pro Micro-based keyboards](https://mechdb.net/keyboards?controller=Pro%20Micro), it also supports true wireless split keyboards.
+This is the Pro Micro drop-in replacement for the [Pro Micro-based keyboards](https://mechdb.net/keyboards?controller=Pro%20Micro), it also works with true wireless split keyboards.
 
 * The latest DIY friendly revision is [[nRFMicro-1.4|Releases#nrfmicro-14]].
 
