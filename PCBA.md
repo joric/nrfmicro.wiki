@@ -1,4 +1,4 @@
-Note nRFMicro is NOT PCBA friendly (handsoldering only). PCBA (Printed Circuit Board Assembly), or SMT (Surface Mount Technology) assembly is required for mass production. The goal is to make a Pro Micro-sized, cheap, single-sided low profile nRF52840 board with Li-Po charger and USB-C. PCBA can be done by many fabs, the easiest to deal with are JLCPCB, Elecrow and PCBWay.
+Note nRFMicro is NOT PCBA friendly (handsoldering only). PCBA (Printed Circuit Board Assembly), or SMT (Surface Mount Technology) assembly is required for mass production. PCBA can be done by many fabs, the easiest to deal with are JLCPCB, Elecrow and PCBWay.
 
 * **As of 2 May 2020 PCBA branch got too much attention and went closed source. Please make your own board.**
 * It needs a quite a few iterations and months of time. Each iteration costed me around $50 (it's closer to $100 now).
