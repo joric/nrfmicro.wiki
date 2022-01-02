@@ -52,7 +52,7 @@ regular Pro Micro is 3.75 mm).
 * https://github.com/joric/nrfmicro/tree/devel-1.4-switch-bottom (PCB connector, switch at the bottom, ~4.6 mm, [tested](https://user-images.githubusercontent.com/852547/123136885-ddf04680-d46c-11eb-99ca-936d6bf064fb.png))
 * https://github.com/joric/nrfmicro/tree/devel-1.4-switch-middle (PCB connector, switch at the middle, ~4.6 mm, [tested](https://user-images.githubusercontent.com/852547/123136957-efd1e980-d46c-11eb-940c-0067e7e4a33c.png))
 * https://github.com/joric/nrfmicro/tree/devel-1.4-topmount (top-mount USB-C, switch on top, ~6.2 mm, [tested](https://i.imgur.com/EO0N06o.jpg))
-* https://github.com/joric/nrfmicro/tree/833-jumper (nRF52833 module, solder jumper from 1.04 to 1.11) [gerbers](https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro-1.4-gerbers-833.zip)
+* https://github.com/joric/nrfmicro/tree/833-jumper (nRF52833 module, solder jumper from 1.04 to 1.11, [gerbers](https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro-1.4-gerbers-833.zip))
 
 Album with experimental branches: https://imgur.com/a/9GKIXj0
 
