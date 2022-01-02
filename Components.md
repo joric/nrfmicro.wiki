@@ -63,7 +63,7 @@ There's currently shortage of E73 2G4M08S1C so there are alternative modules arr
 
 See pinout here https://github.com/joric/nrfmicro/wiki/Pinout#e73-2g4m08s1cx
 
-* There's an alternative branch that supports nRF52833: https://github.com/joric/nrfmicro/tree/833-jumper
+* There's an alternative nRFMicro branch that supports nRF52833: https://github.com/joric/nrfmicro/tree/833-jumper
 
 #### Antennas
 
