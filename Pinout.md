@@ -193,6 +193,8 @@ Since pad 1 - P1.11 is NC - Not Connected on E73-2G4M08S1E, you can add a connec
 
 So it would still need PCB mod (or a wire jumper) and a firmware patch (there's also too little Flash).
 
+Other changes for nRF52833 module is that 1.10 is now 0.25 (blue led) and 1.13 is now 1.05 (standard gpio).
+
 ## References
 
 * https://infocenter.nordicsemi.com/pdf/nRF52840_PS_v1.1.pdf (nRF52840 Product Specification)
