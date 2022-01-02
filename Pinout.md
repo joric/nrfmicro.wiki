@@ -183,6 +183,8 @@ E73-2G4M08S1CX schematic (with the IPEX antenna) is IDENTICAL. Does not need an 
 
 nRF52833-based (half the Flash, so no Python). Lacks pin 1.11 so it's not 100% compatible. Also no DCCH so no HV mode.
 
+Other changes for nRF52833 module is that 1.10 is now 0.25 (blue led) and 1.13 is now 1.05 (standard gpio).
+
 ![pinout-comp](https://user-images.githubusercontent.com/852547/147877798-625604e1-e119-4828-8b3c-dc7f8298fae8.png)
 
 * https://www.ebyte.com/en/downpdf.aspx?id=1035
@@ -192,8 +194,6 @@ Since pad 1 - P1.11 is NC - Not Connected on E73-2G4M08S1E, you can add a connec
 ![image](https://user-images.githubusercontent.com/852547/124796039-25e19400-df6a-11eb-873c-497b595989c5.png)
 
 So it would still need PCB mod (or a wire jumper) and a firmware patch (there's also too little Flash).
-
-Other changes for nRF52833 module is that 1.10 is now 0.25 (blue led) and 1.13 is now 1.05 (standard gpio).
 
 ## References
 
