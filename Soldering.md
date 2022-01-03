@@ -91,7 +91,7 @@ You can remove paint from the outer layer of the aluminum can using a hard spong
 * https://www.aliexpress.com/item/32884093657.html Mastech MS8229 (expensive, see any multimeter with diode mode)
 * https://www.aliexpress.com/item/1005002074028476.html "BGA Demolition plate", 220V/50Hz, 260+/-10 C, works great
 * https://www.aliexpress.com/item/1005001868376803.html SH72, cheap $11 soldering iron (T13 tips, needs 12-24V PSU)
-* https://pine64.com/product/pinecil-smart-mini-portable-soldering-iron supports QC/PD/DC, has both USB-C and DC.
+* https://pine64.com/product/pinecil-smart-mini-portable-soldering-iron has both USB-C and DC, supports QC/PD/DC.
 * https://www.aliexpress.com/item/1005002253807041.html Chinese JBC station $50 clone (uses superfine T210 tips)
 * https://www.aliexpress.com/item/32921622250.html Kaisi 8858 Fan (PSU built in), also search for 8858 sort by price
 * https://www.aliexpress.com/item/32816446534.html another 858D Fan, tall stand with built in PSU is usually better
