@@ -94,7 +94,6 @@ You can remove paint from the outer layer of the aluminum can using a hard spong
 * https://pine64.com/product/pinecil-smart-mini-portable-soldering-iron has both USB-C and DC, supports QC/PD/DC.
 * https://www.aliexpress.com/item/1005002253807041.html Chinese JBC station $50 clone (uses superfine T210 tips)
 * https://www.aliexpress.com/item/32921622250.html Kaisi 8858 Fan (PSU built in), also search for 8858 sort by price
-* https://www.aliexpress.com/item/32816446534.html another 858D Fan, tall stand with built in PSU is usually better
 
 I use NC-559-ASM flux (it apparently has 2M resistance but I had no problems), and Indium 0.5 mm solder (SN62/PB36/AG2). My irons (I'm mostly using Bakon T12 and JBC T210, don't really like the other ones):
 
