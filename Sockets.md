@@ -192,6 +192,9 @@ Upd. checked out 1.3x3.5mm rivets, they are pretty loose. I don't know what the 
 
 * http://www.40percent.club/2018/03/sockets.html (article about sockets)
 * http://www.40percent.club/p/socketing-pro-micro.html (article about socketing a Pro Micro)
-* https://josefadamcik.github.io/SofleKeyboard/sourcing_parts.html (Sockets and pin headers for Pro Micro)
 
 ![](https://1.bp.blogspot.com/-2SL2TJzaoj8/WntO8XOLQqI/AAAAAAACOQA/_bzDbcbjYOc0uxEe5_dyx8EEnPS_qi3kACLcBGAs/s640/a.jpg)
+
+## Links
+
+* https://josefadamcik.github.io/SofleKeyboard/sourcing_parts.html (Sockets and pin headers for Pro Micro)
