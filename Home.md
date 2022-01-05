@@ -43,7 +43,7 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 * **What are the EXT_VCC and EXT_GND? Are they the same pins as VCC and GND?**
 * Yes. Power output is sofware-controlled to save battery (RGB LEDs draw up to 1 mA each when off).
 * **What are you using to render pictures for GitHub?**
-* I am using [kicadScripts](https://github.com/gregdavill/kicadScripts) both for pictures and gerbers.
+* I used [kicadScripts](https://github.com/gregdavill/kicadScripts) both for pictures and gerbers, now I use [Kikit](https://github.com/yaqwsx/KiKit).
 
 ## MCU comparison
 
