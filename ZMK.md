@@ -33,6 +33,11 @@ See https://github.com/joric/nrfmicro/wiki/Batteries#zmk
 
 ### Downloads
 
+Direct links to the latest release with RGB sync:
+
+* [jorne_left_nrfmicro_13_rgb.uf2](https://github.com/joric/zmk/releases/latest/download/jorne_left_nrfmicro_13_rgb.uf2)
+* [jorne_right_nrfmicro_13_rgb.uf2](https://github.com/joric/zmk/releases/latest/download/jorne_right_nrfmicro_13_rgb.uf2)
+
 You may download firmware binaries here (this is for nRFMicro 1.3+, double press reset and upload .uf2 to disk as usual)
 
 * https://github.com/joric/zmk/releases (last update 5 Feb. 2020, sorry I'm not maintaining it very actively)
