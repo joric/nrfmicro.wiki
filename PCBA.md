@@ -24,7 +24,7 @@ First revision failed. One of the boards heated up, I've tried to resolder MCU b
 
 ##### nRFNano 1.0 beta
 
-* 2021-10-08 I've fixed the revision and got a stencil for it in a huge 30x40 cm box but haven't tested it just yet. Unboxing video:
+* 2021-10-08 I've fixed the revision and got a stencil for it in a huge box but haven't tested it just yet. Unboxing video:
 
 [![](http://img.youtube.com/vi/ZcOYGXjNEdo/hqdefault.jpg?2)](https://youtu.be/ZcOYGXjNEdo)
 
