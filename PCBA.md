@@ -130,6 +130,10 @@ Check out the reduced size heatsink pad for the nRF52840. This design allows for
 
 ![image](https://user-images.githubusercontent.com/852547/130880425-b08f3c7a-07e5-458c-b76d-98f00a5a9778.png)
 
+Mikoto soldering video:
+
+[![](http://img.youtube.com/vi/7LHZUMWAWVo/hqdefault.jpg)](https://youtu.be/7LHZUMWAWVo)
+
 ### JLCPCB parts
 
 Note JLCPCB only solders their own components so you're limited to their inventory: https://jlcpcb.com/parts
