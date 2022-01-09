@@ -24,7 +24,7 @@ First revision failed. One of the boards heated up, I've tried to resolder MCU b
 
 ##### nRFNano 1.0 beta
 
-I had to fix VSS_PA (still no N24) and redo MCU footprint. PCBA cost skyrocketed so I decided to assemble the board at home.
+I had to fix VSS_PA (still no N24) and redo MCU footprint. MCU cost skyrocketed so I decided to assemble the board at home.
 
 * 2021-10-08 I've fixed the revision and got a stencil for it in a huge box but haven't tested it just yet. Unboxing video:
 
