@@ -15,6 +15,18 @@ Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/re
 * https://www.pcbway.com/project/shareproject/nRFMicro_1_4.html ($5 + $9 shipping - $5 new user coupon for 10 pcs)
 * https://www.allpcb.com/sns/bbssubject/ActiveDetail?Id=26313 (ALLPCB project)
 
+### Experimental branches
+
+There are also slightly tested experimental branches. USB-C PCB edge connector (needs 0.8 mm PCBs). If you break the middle leaf off it also allows to solder mid-mount USB-C. The switch is [12C02](https://www.aliexpress.com/wholesale?SearchText=MSK-12C02), top-mount USB-C is [TYPE-C-31-M-12](https://www.aliexpress.com/item/32840308311.html)). The switch adds 1.4 mm, the top-mount USB-C adds 3.2 mm to the PCB (stock 1.4 is 3.2 mm overall,
+regular Pro Micro is 3.75 mm).
+
+* https://github.com/joric/nrfmicro/tree/devel-1.4-pcb-connector (PCB connector, no switch, ~3.2 mm, [tested](https://user-images.githubusercontent.com/852547/118369875-97cadc00-b5be-11eb-94eb-f19a87e1503f.png))
+* https://github.com/joric/nrfmicro/tree/devel-1.4-switch-bottom (PCB connector, switch at the bottom, ~4.6 mm, [tested](https://user-images.githubusercontent.com/852547/123136885-ddf04680-d46c-11eb-99ca-936d6bf064fb.png))
+* https://github.com/joric/nrfmicro/tree/devel-1.4-switch-middle (PCB connector, switch at the middle, ~4.6 mm, [tested](https://user-images.githubusercontent.com/852547/123136957-efd1e980-d46c-11eb-940c-0067e7e4a33c.png))
+* https://github.com/joric/nrfmicro/tree/devel-1.4-topmount (top-mount USB-C, switch on top, ~6.2 mm, [tested](https://i.imgur.com/EO0N06o.jpg))
+
+Album with experimental branches: https://imgur.com/a/9GKIXj0
+
 ### Bill of materials
 
 This revision essentially uses nRFMicro-1.3 components plus a red LED for the charger and an optional crystal.
@@ -41,19 +53,6 @@ X1   |C93230|1|1610|32.768 kHz|Crystal (opt.)|[$3.37 / 10](https://www.aliexpres
 
 * Note the 0.8 mm PCB option (requires 0.8 mm USB-C) makes the board 0.25 mm thinner but super-fragile.
 * This BOM was made backward compatible so you could reuse old components. You can improve the board using with more expensive substitute components from the [[Components]] article. E.g. XC6220 gives you just 8 uA quescent current instead of 55 uA as with AP2112. Also there are better diodes, e.g. BAT60B is 3A instead of 350 mA as 1N5819.
-
-
-### Experimental branches
-
-There are also slightly tested experimental branches. USB-C PCB edge connector (needs 0.8 mm PCBs). If you break the middle leaf off it also allows to solder mid-mount USB-C. The switch is [12C02](https://www.aliexpress.com/wholesale?SearchText=MSK-12C02), top-mount USB-C is [TYPE-C-31-M-12](https://www.aliexpress.com/item/32840308311.html)). The switch adds 1.4 mm, the top-mount USB-C adds 3.2 mm to the PCB (stock 1.4 is 3.2 mm overall,
-regular Pro Micro is 3.75 mm).
-
-* https://github.com/joric/nrfmicro/tree/devel-1.4-pcb-connector (PCB connector, no switch, ~3.2 mm, [tested](https://user-images.githubusercontent.com/852547/118369875-97cadc00-b5be-11eb-94eb-f19a87e1503f.png))
-* https://github.com/joric/nrfmicro/tree/devel-1.4-switch-bottom (PCB connector, switch at the bottom, ~4.6 mm, [tested](https://user-images.githubusercontent.com/852547/123136885-ddf04680-d46c-11eb-99ca-936d6bf064fb.png))
-* https://github.com/joric/nrfmicro/tree/devel-1.4-switch-middle (PCB connector, switch at the middle, ~4.6 mm, [tested](https://user-images.githubusercontent.com/852547/123136957-efd1e980-d46c-11eb-940c-0067e7e4a33c.png))
-* https://github.com/joric/nrfmicro/tree/devel-1.4-topmount (top-mount USB-C, switch on top, ~6.2 mm, [tested](https://i.imgur.com/EO0N06o.jpg))
-
-Album with experimental branches: https://imgur.com/a/9GKIXj0
 
 ### Soldering
 
