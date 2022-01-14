@@ -21,29 +21,29 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 
 ## FAQ
 
-* **Do you sell them?**
-* No. It's a DIY project for kids. It's NOT suitable for mass production. See [[PCBA]] and [[Alternatives]].
-* **Do I still need TRRS cable for the wireless split keyboard?**
-* No, it uses wireless link between the halves. Cables are supported too (no charging over TRRS though).
-* **What's the battery life?**
-* 2 weeks on a 100 mAh battery, a year on a 2500 mAh battery (2xAA). Charger is built in.
-* **Is there a lag while typing?**
-* BLE devices can reach a latency of 1.3 ms, so no, there's virtually no lag.
-* **Can it switch between bluetooth devices?**
-* Both QMK and ZMK support at least up to 5 bluetooth profiles.
+* Q. **Do you sell them?**
+* A. No. It's a DIY project for kids. It's NOT suitable for mass production. See [[PCBA]] and [[Alternatives]].
+* Q. **Do I still need TRRS cable for the wireless split keyboard?**
+* A. No, it uses wireless link between the halves. Cables are supported too (no charging over TRRS though).
+* Q. **What's the battery life?**
+* A. 2 weeks on a 100 mAh battery, a year on a 2500 mAh battery (2xAA). Charger is built in.
+* Q. **Is there a lag while typing?**
+* A. BLE devices can reach a latency of 1.3 ms, so no, there's virtually no lag.
+* Q. **Can it switch between bluetooth devices?**
+* A. Both QMK and ZMK support at least up to 5 bluetooth profiles.
 
 ## Advanced FAQ
 
-* **Why there are no capacitors on the board (in the latest revisions)?**
-* No room. It reuses capacitors from the bluetooth module (there are two large 4.7uF ones).
-* **Why the board is single sided, is it for the automated assembly?**
-* It's NOT automated assembly compatible at all. It's just trying to be as thin as Pro Micro.
-* **I'm designing my keyboard specifically for your controller, where to get footprints?**
-* Please stop. This board is nothing but a drop-in Pro Micro replacement, use Pro Micro footprints.
-* **What are the EXT_VCC and EXT_GND? Are they the same pins as VCC and GND?**
-* Yes. Power output is sofware-controlled to save battery (RGB LEDs draw up to 1 mA each when off).
-* **What are you using to render pictures for GitHub?**
-* I used [kicadScripts](https://github.com/gregdavill/kicadScripts) both for pictures and gerbers, now I use [Kikit](https://github.com/yaqwsx/KiKit).
+* Q. **Why there are no capacitors on the board (in the latest revisions)?**
+* A. No room. It reuses capacitors from the bluetooth module (there are two large 4.7uF ones).
+* Q. **Why the board is single sided, is it for the automated assembly?**
+* A. It's NOT automated assembly compatible at all. It's just trying to be as thin as Pro Micro.
+* Q. **I'm designing my keyboard specifically for your controller, where to get footprints?**
+* A. Please stop. This board is nothing but a drop-in Pro Micro replacement, use Pro Micro footprints.
+* Q. **What are the EXT_VCC and EXT_GND? Are they the same pins as VCC and GND?**
+* A. Yes. Power output is sofware-controlled to save battery (RGB LEDs draw up to 1 mA each when off).
+* Q. **What are you using to render pictures for GitHub?**
+* A. I used [kicadScripts](https://github.com/gregdavill/kicadScripts) both for pictures and gerbers, now I use [Kikit](https://github.com/yaqwsx/KiKit).
 
 ## MCU comparison
 
