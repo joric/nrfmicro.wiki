@@ -52,7 +52,7 @@ This firmware supports OLED screens, per-key RGB leds and VCC power saving.
 
 ### Patches
 
-A few patches are merged into my base repository, some are merged to upstream (follow zmk github)
+I had to merge a few patches into my base repository, some are already merged to upstream (follow zmk github)
 
 * https://github.com/zmkfirmware/zmk/pull/675 adds delayed init after wakeup, fixes OLED and other issues (closed) 
 * https://github.com/zmkfirmware/zmk/issues/288 autorepeat of multitap keys, e.g. shift + backspace (closed)
