@@ -44,6 +44,20 @@ Direct link to releases section:
 
 This firmware supports OLED screens, per-key RGB leds and VCC power saving.
 
+### Code
+
+* https://github.com/joric/zmk/tree/jorne (my base repository)
+
+### Patches
+
+A few patches are merged into my base repository, some are merged to upstream (follow zmk github)
+
+* https://github.com/zmkfirmware/zmk/pull/675 adds delayed init after wakeup, fixes OLED and other issues (closed) 
+* https://github.com/zmkfirmware/zmk/issues/288 autorepeat of multitap keys, e.g. shift + backspace (closed)
+* https://github.com/zmkfirmware/zmk/pull/547 RGB is sometimes out of sync, this patch fixes that (merged locally)
+* https://github.com/zmkfirmware/zmk/pull/516 ties RGB Underglow into sleep statuses
+* https://github.com/zmkfirmware/zmk/pull/669 sets RGB min, max and start brightness
+
 ### Shortcuts
 
 RGBTOG currently toggles VCC as well (`CONFIG_ZMK_RGB_UNDERGLOW_EXT_POWER=y`). There's no sleep mode or lock shortcuts in ZMK just yet, sleep mode as automatic (15 minutes). 
@@ -59,20 +73,6 @@ See full keymap here:
 
 * VCC management seems fine with the latest ZMK, no leak, checked with 26 LEDs per each half, but it needs manual turning off with a shortcut (currently it's tied to RGBTOG). Key matrix still works even with VCC off, it only turns off OLED and RGB.
 * OLED initialization is static in Zephyr so it only works if VCC is enabled on startup. To check if OLEDs work, enable RGB+VCC using RGBTOG key binding, then wait at least a minute. After that, that'd be stored to settings and restored at startup/reset (fixed in [#674](https://github.com/zmkfirmware/zmk/issues/674), [#675](https://github.com/zmkfirmware/zmk/issues/675) so you may want to pull fresh ZMK)
-
-### Patches
-
-* https://github.com/joric/zmk/tree/jorne (my base repository)
-
-A few patches are merged into my base repository, some are merged to upstream (follow zmk github)
-
-* https://github.com/zmkfirmware/zmk/pull/675 adds delayed init after wakeup, fixes OLED and other issues (closed) 
-* https://github.com/zmkfirmware/zmk/issues/288 autorepeat of multitap keys, e.g. shift + backspace (closed)
-* https://github.com/zmkfirmware/zmk/pull/547 RGB is sometimes out of sync, this patch fixes that (merged locally)
-* https://github.com/zmkfirmware/zmk/pull/516 ties RGB Underglow into sleep statuses
-* https://github.com/zmkfirmware/zmk/pull/669 sets RGB min, max and start brightness
-
-
 
 ### Video
 
