@@ -101,5 +101,5 @@ See [[Alternatives]] article about alternative boards.
 * [wireless ortho 40% split](https://imgur.com/gallery/oM1E9ty) (imgur album)
 * [nrfmicro board set](https://imgur.com/a/Gko7TXv) (imgur album)
 * https://habr.com/ru/post/566784 (Corne build guide, Russian)
-
+* https://devpew.com/blog/corne-rus (Corne Bluetooth guide, Russian)
 
