@@ -31,6 +31,8 @@ See https://github.com/joric/nrfmicro/wiki/Batteries#zmk
 
 ## Jorne keyboard
 
+I built ZMK firmware for my [Jorne keyboard](https://github.com/joric/jorne/wiki). You may download binares and code.
+
 ### Downloads
 
 Direct links to the latest release with RGB sync (this is for nRFMicro 1.3+, double press reset and upload .uf2 to disk as usual):
