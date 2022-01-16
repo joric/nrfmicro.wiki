@@ -76,16 +76,17 @@ Neither TP4054 nor BQ24072 introduced in nicenano V2 don't provide overdischarge
 
 * https://e2e.ti.com/support/power-management-group/power-management/f/power-management-forum/742371/bq24072-battery-over-discharge-shutdown
 
-You can use 03962A charger that has over-discharge protection, but you must to replace PROG also. TP4056 current is calculated differently from TP4054, it's `Icharge = 1200V/Rprog`, so closest R is 34K (you can buy 33K) at 35 mA.
-
 The 03962A schematic provides both overcharge and overdischarge protection, R3 is RProg (charging current):
 
 ![03962A-schematic](https://www.best-microcontroller-projects.com/image-files/tp4056-breakout-boad-schematic-enh.jpg)
 
+* https://www.best-microcontroller-projects.com/dw01a.html
+
+You can use 03962A charger for LIR2032s either, but you must to replace RProg. TP4056 current is calculated differently from TP4054, it's `Icharge = 1200V/Rprog`, so closest R is 34K (you can buy 33K) at 35 mA.
+
 ![charger](https://user-images.githubusercontent.com/852547/136074068-6f8b8e7f-edb2-44a1-bdb8-11167ddd5a0f.jpg)
 
 * http://www.dothediy.com/2018/08/dual-lir2032-charger.html
-* https://www.best-microcontroller-projects.com/dw01a.html
 
 ### Cellphone Batteries
 
