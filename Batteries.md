@@ -46,7 +46,7 @@ nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_PULLDOWN); // onboard resistor and 13K
 
 ### 18650
 
-If you're planning to use 18650 batteries, mind that nRFMicro/nicenano/bluemicro/whatever don't have discharge protection (Li-Po packs have it, but most 18650s don't). To most rechargeable batteries, 2.5V is a discharge limit, if they go lower it causes permanent damage to the cell. Even worse, if you don't realize you severely overdischarged a Li-Ion cell and try to recharge it, there's a significant chance of thermal runaway.
+If you're planning to use 18650 batteries, mind that nRFMicro/nicenano/bluemicro/whatever don't have discharge protection (Li-Po packs have it, but most 18650s don't).
 
 You can control it it firmware though, and discharge rate in BLE is pretty low. You can also try using 3-rd party charger boards with discharge protection like 03962A and solder the to the USB power lines but that wouldn't be easy to solder and route.
 
@@ -70,7 +70,9 @@ The battery pack is open-source, see https://github.com/jpconstantineau/NRF52-Bo
 
 ### 03962A Charger
 
-BQ24072 introduced in nicenano V2 doesn't provide overdischarge protection either. The BQ24072 does has short circuit protection but not over discharge protection. 
+To most rechargeable batteries, 2.5V is a discharge limit, if they go lower it causes permanent damage to the cell. Even worse, if you don't realize you severely overdischarged a Li-Ion cell and try to recharge it, there's a significant chance of thermal runaway.
+
+Neither TP4054 nor BQ24072 introduced in nicenano V2 don't provide overdischarge protection either. The BQ24072 does has short circuit protection but not over discharge protection. 
 
 * https://e2e.ti.com/support/power-management-group/power-management/f/power-management-forum/742371/bq24072-battery-over-discharge-shutdown
 
