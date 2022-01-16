@@ -76,7 +76,7 @@ BQ24072 introduced in nicenano V2 doesn't provide overdischarge protection eithe
 
 You can use 03962A charger that has over-discharge protection, but you must to replace PROG also. TP4056 current is calculated differently from TP4054, it's `Icharge = 1200V/Rprog`, so closest R is 34K (you can buy 33K) at 35 mA.
 
-The 03962A charger provides both overcharge and overdischarge protection, 03962A schematic, R3 is current selection:
+The 03962A schematic provides both overcharge and overdischarge protection, R3 is RProg (charging current):
 
 ![03962A-schematic](https://www.best-microcontroller-projects.com/image-files/tp4056-breakout-boad-schematic-enh.jpg)
 
