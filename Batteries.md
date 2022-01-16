@@ -68,7 +68,7 @@ The battery pack is open-source, see https://github.com/jpconstantineau/NRF52-Bo
 
 ![lir2032](https://user-images.githubusercontent.com/852547/136074046-940e47d6-83c0-4f02-a26a-fc3992da75ee.jpg)
 
-### Overdischarge protection
+### 03962A Charger
 
 BQ24072 introduced in nicenano V2 doesn't provide overdischarge protection either. The BQ24072 does has short circuit protection but not over discharge protection. 
 
