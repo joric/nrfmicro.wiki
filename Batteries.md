@@ -78,12 +78,12 @@ You can use 03962A charger that has over-discharge protection, but you must to r
 
 The 03962A charger provides both overcharge and overdischarge protection, 03962A schematic, R3 is current selection:
 
-* http://www.dothediy.com/2018/08/dual-lir2032-charger.html
-* https://www.best-microcontroller-projects.com/dw01a.html
-
 ![03962A-schematic](https://www.best-microcontroller-projects.com/image-files/tp4056-breakout-boad-schematic-enh.jpg)
 
 ![charger](https://user-images.githubusercontent.com/852547/136074068-6f8b8e7f-edb2-44a1-bdb8-11167ddd5a0f.jpg)
+
+* http://www.dothediy.com/2018/08/dual-lir2032-charger.html
+* https://www.best-microcontroller-projects.com/dw01a.html
 
 ### Cellphone Batteries
 
