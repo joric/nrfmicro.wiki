@@ -70,7 +70,7 @@ The battery pack is open-source, see https://github.com/jpconstantineau/NRF52-Bo
 
 ### 03962A Charger
 
-To most rechargeable batteries, 2.5V is a discharge limit, if they go lower it causes permanent damage to the cell. Even worse, if you don't realize you severely overdischarged a Li-Ion cell and try to recharge it, there's a significant chance of thermal runaway (that means explosion). Li-Po packs have it but 18650s and LIR2032 don't.
+To unprotected batteries, 2.5V is a discharge limit, if they go lower it causes permanent damage to the cell. Even worse, if you don't realize you severely overdischarged a Li-Ion cell and try to recharge it, there's a significant chance of thermal runaway (that means explosion).
 
 Neither TP4054 nor BQ24072 introduced in nicenano V2 don't provide overdischarge protection. The BQ24072 does has short circuit protection but not over discharge protection. 
 
