@@ -56,7 +56,7 @@ License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
 ##### Possible issues
 
 * https://github.com/joric/bluetosis/issues/13 (Bluepill is not accesible via UART, revision/resistor issue)
-* http://amitesh-singh.github.io/stm32/2017/05/27/Overcoming-wrong-pullup-in-blue-pill.html (replacing wrong pullup)
+* http://amitesh-singh.github.io/stm32/2017/05/27/Overcoming-wrong-pullup-in-blue-pill.html (fixing wrong pullup)
 * https://github.com/joric/bluetosis/wiki/Uploading (MacOS/Linux setup and other SWD programmers)
 
 ### ST-Link
