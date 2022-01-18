@@ -40,6 +40,10 @@ Direct links to the latest release with RGB sync (this is for nRFMicro 1.3+, dou
 * [jorne_left_nrfmicro_13_rgb.uf2](https://github.com/joric/zmk/releases/latest/download/jorne_left_nrfmicro_13_rgb.uf2) (central)
 * [jorne_right_nrfmicro_13_rgb.uf2](https://github.com/joric/zmk/releases/latest/download/jorne_right_nrfmicro_13_rgb.uf2) (peripheral, won't work without central)
 
+You may also need erasing the flash to reset bonds if nothing else helps:
+
+* [erase_flash.ino.uf2](https://github.com/joric/zmk/releases/download/jorne-0.02/erase_flash.ino.uf2)
+
 Direct link to releases section:
 
 * https://github.com/joric/zmk/releases (last update 5 Feb. 2020, sorry I'm not maintaining it very actively)
