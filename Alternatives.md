@@ -629,27 +629,29 @@ There also were pathetic attempts such as Unigo66 https://geekhack.org/index.php
 
 ![unigo-66](https://user-images.githubusercontent.com/852547/145695083-8cf41c85-c9a7-4ae6-b4cb-57af4d5703b8.jpg)
 
-## UART Bluetooth HID Modules
+## Bluetooth Adapters
+
+### UART Bluetooth HID Modules
 
 UART means you can control them from QMK as daughter modules to the wired controller. They understand a set of modem-like commands sent via the standard terminal (you just need a couple of free GPIO pins), handle Bluetooth pairing and send key codes via the Bluetooth HID protocol.
 
-### QMK-compatible modules
+#### QMK-compatible modules
 
 * QMK-compatible modules: https://beta.docs.qmk.fm/using-qmk/hardware-features/feature_bluetooth
 
-### RN42 HID Module
+#### RN42 HID Module
 
 * Turning HC-06 into RN-42 Bluetooth 2.0 HID module: https://imgur.com/a/1LHSR
 
-### HM-10 HID Module
+#### HM-10 HID Module
 
 * Turning HM-10, HM-11 into Bluetooth 4.0 HID modules: https://imgur.com/a/KWmz6
 
-### nRF51822 HID Module
+#### nRF51822 HID Module
 
 * Turning NRF51822 into Bluetooth 4.0 HID module: https://imgur.com/a/ej9hD 
 
-### Adafruit Bluefruit LE UART
+#### Adafruit Bluefruit LE UART
 
 It's probably also possible to use Adafruit Bluefruit LE UART Friend HID firmare for nRF51822:
 
@@ -657,16 +659,16 @@ It's probably also possible to use Adafruit Bluefruit LE UART Friend HID firmare
 * https://learn.adafruit.com/introducing-the-adafruit-bluefruit-le-uart-friend/software
 * https://learn.adafruit.com/introducing-the-adafruit-bluefruit-le-uart-friend/hidkeyboard
 
-### CC254x-based
+#### CC254x-based
 
 * world's smallest keyboard: https://github.com/joric/cc2540-keyboard
 
-## USB-to-BT Bluetooth Adapters
+### USB-to-BT Bluetooth Adapters
 
 The USB host-based adapters are the last resort if you don't have access to the controller or do not want to open the keyboard. You could do much better with UART Bluetooth HID modules, as they don't use USB, they don't need 3.3V to 5V boost converter and much more battery friendly.
 USB Bluetooth adapters are easier to use but the battery life is not good. You need either MAX3421e or PIC32 or STM32F105 for the USB host. Note some keyboards can work from 3V some won't even start (e.g. CM Novatouch needs 5V) so those adapters use 3.7V-5V DC-DC voltage booster for all the keyboards.
 
-### Handheld SCI
+#### Handheld SCI
 
 * Handheld SCI Bluetooth Keyboard Adapter, $39: http://handheldsci.com/kb
 
@@ -674,19 +676,19 @@ USB Bluetooth adapters are easier to use but the battery life is not good. You n
 
 ![sci2](https://i.imgur.com/gsgf1hL.jpg)
 
-### Taobao Adapter
+#### Taobao Adapter
 
 * TaoBao Adapter, $20: https://world.taobao.com/item/542300386181.htm +$3 wakeup touch module https://world.taobao.com/item/548629862732.htm
 
 ![taobao](https://i.imgur.com/rD3nOa2.jpg)
 
-### USB2BT
+#### USB2BT
 
 * USB2BT Adapter (PIC-32 based), $60: https://www.amazon.com/dp/B00PI7ZDOI/ Schematics (japanese): http://sohta02.web.fc2.com/usb2bt.html Unboxing: https://www.youtube.com/watch?v=SRSyqky-WWk
 
 ![](https://i.imgur.com/xyvNatf.jpg)
 
-### DIY HID Relay
+#### DIY HID Relay
 
 This one is pretty cheap, recommended for starters. It uses $2 HC-06 module flashed into RN-42, $2 Arduino Mini and an $5 USB host Arduino shield.
 
