@@ -680,11 +680,17 @@ USB Bluetooth adapters are easier to use but the battery life is not good. You n
 
 * TaoBao Adapter, $20: https://world.taobao.com/item/542300386181.htm +$3 wakeup touch module https://world.taobao.com/item/548629862732.htm
 
+Looks like there's no separate USB host (MAX3421E) on the PCB so that QFN controller could actually be STM32F105 (USB host and client) and the module on the rear side definitely looks like a CC2541 clone (I have a similar one).
+
+There's also a funny thing, wake up touch module ($3) https://world.taobao.com/item/548629862732.htm Looks like people use it with the module above. According to the description you don't even need a physical button it's rather a proximity sensor (probably TTP223B based).
+
 ![taobao](https://i.imgur.com/rD3nOa2.jpg)
 
 #### USB2BT
 
-* USB2BT Adapter (PIC-32 based), $60: https://www.amazon.com/dp/B00PI7ZDOI/ Schematics (japanese): http://sohta02.web.fc2.com/usb2bt.html Unboxing: https://www.youtube.com/watch?v=SRSyqky-WWk
+* USB2BT Adapter (PIC-32 based), $60: https://www.amazon.com/dp/B00PI7ZDOI/
+* Schematics (japanese): http://sohta02.web.fc2.com/usb2bt.html
+* Unboxing: https://www.youtube.com/watch?v=SRSyqky-WWk
 
 ![](https://i.imgur.com/xyvNatf.jpg)
 
