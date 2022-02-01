@@ -56,14 +56,11 @@ Proton-C | STM32F303CCT6 | 32-bit Cortex M4 | 72 Mhz | 256 kB | 40 kB
 
 ## Size comparison
 
-Here's a picture of a beautiful nRFMicro-1.2 with shield removed. It doesn't need LDO regulator and uses High Voltage Mode:
-
-![nrfmicro-1 2](https://user-images.githubusercontent.com/852547/136052828-7e8c5e5a-bf60-4805-b5f9-ffaaf6725221.jpg)
-
 nRFMicro 1.2 with 1.6 mm PCB and midmount USB connector, with and without shielding:
 
 ![picture-sizes](https://i.imgur.com/RJkMWJZ.jpg)
 
+![nrfmicro-1 2](https://user-images.githubusercontent.com/852547/136052828-7e8c5e5a-bf60-4805-b5f9-ffaaf6725221.jpg)
 
 Board| Size (mm) | Comment
 ---|---|---
