@@ -60,7 +60,7 @@ Generic nRFMicro 1.2 with shielding removed:
 
 ![nrfmicro-1 2](https://user-images.githubusercontent.com/852547/136052828-7e8c5e5a-bf60-4805-b5f9-ffaaf6725221.jpg)
 
-nRFMicro 1.2 with 1.6 mm PCB and midmount USB connector, with and without shielding:
+nRFMicro 1.2 with 1.6 mm PCB and midmount USB connector (it's 4.57 mm if you don't remove the shielding):
 
 ![picture-sizes](https://i.imgur.com/RJkMWJZ.jpg)
 
