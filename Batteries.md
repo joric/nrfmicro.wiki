@@ -92,6 +92,8 @@ You can use 03962A charger for LIR2032s either, but you must to replace RProg. T
 
 You can use Li-Po/Li-Ion batteries from the old phones, they have about the same chemistry as Li-Po packs and the same protection circuit. Just solder to + and - terminals, ignore the third one (it's usually 1-wire interface for the battery info). You can't use NiMh/NiCd batteries because they are not compatible with the Li-Po charger. All newer batteries (e.g. starting from Nokia BL 5C/6C) also work fine.
 
+![batt_360](https://user-images.githubusercontent.com/852547/152047244-4202fd5a-62ec-4ff0-a800-4b436b6cea6a.jpg)
+
 ## Non-chargeable batteries
 
 You also could use non-chargeable batteries (setting PROG to float is the official way of disabling the charger). Some nRFMicro revisions can disable the charger in software (e.g. nRFMicro 1.3), other versions need desoldering the PROG resistor (10K).
