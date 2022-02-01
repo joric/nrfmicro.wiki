@@ -96,7 +96,7 @@ You can use Li-Po/Li-Ion batteries from the old phones, they have about the same
 
 ## Non-chargeable batteries
 
-You also could use non-chargeable batteries (setting PROG to float is the official way of disabling the charger). Some nRFMicro revisions can disable the charger in software (e.g. nRFMicro 1.3), other versions need desoldering the PROG resistor (10K).
+You also could use non-chargeable batteries, setting PROG to float (disconnected) is the official way of disabling the charger. Some nRFMicro revisions can disable the charger in software (e.g. nRFMicro 1.3), other versions need desoldering the PROG resistor (10K).
 
 ## Misc
 
