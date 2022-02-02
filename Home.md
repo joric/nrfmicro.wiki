@@ -5,6 +5,8 @@ This is a DIY drop-in Pro Micro controller replacement to convert wired [Pro Mic
 * The latest official release is [[nRFMicro-1.4|Releases#nrfmicro-14]]. Join Discord chat (#nrfmicro channel) here: https://discord.gg/CHd6hUy
 * Wiki articles in the reading order: [[Releases]], [[Soldering]], [[Bootloader]], [[ZMK]], [[Pinout]], [[Batteries]], [[Sockets]], [[Alternatives]], [[PCBA]].
 
+![nrfmicro-1 2](https://user-images.githubusercontent.com/852547/136052828-7e8c5e5a-bf60-4805-b5f9-ffaaf6725221.jpg)
+
 Also check out the [Jorne keyboard wiki](https://github.com/joric/jorne/wiki) about a keyboard I made to test this controller.
 
 ## Disclaimer
@@ -66,16 +68,9 @@ Pro Micro | 18x35x3.75 | limited by topmount Micro USB height
 nice!nano | 18x33x3.20 | limited by midmount USB-C for 1.6 mm PCBs
 [nRFMicro-1.4](https://github.com/joric/nrfmicro/wiki/Releases#nrfmicro-14) | 18x34x3.20 | no shielding, 0.8 mm PCB, limited by midmount USB-C
 
-## Pictures
-
-Generic nRFMicro 1.2 without the shielding
-
-![nrfmicro-1 2](https://user-images.githubusercontent.com/852547/136052828-7e8c5e5a-bf60-4805-b5f9-ffaaf6725221.jpg)
-
 nRFMicro 1.2 with 1.6 mm PCB and midmount USB connector, shielding (on the last picture) adds 1+ mm so better remove it.
 
 ![picture-sizes](https://i.imgur.com/RJkMWJZ.jpg)
-
 
 ## Preassembled boards
 
