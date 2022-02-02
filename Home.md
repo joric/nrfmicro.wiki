@@ -56,14 +56,6 @@ Proton-C | STM32F303CCT6 | 32-bit Cortex M4 | 72 Mhz | 256 kB | 40 kB
 
 ## Size comparison
 
-Generic nRFMicro 1.2 without the shielding:
-
-![nrfmicro-1 2](https://user-images.githubusercontent.com/852547/136052828-7e8c5e5a-bf60-4805-b5f9-ffaaf6725221.jpg)
-
-nRFMicro 1.2 with 1.6 mm PCB and midmount USB connector, shielding (on the last picture) adds 1+ mm so better remove it:
-
-![picture-sizes](https://i.imgur.com/RJkMWJZ.jpg)
-
 Board| Size (mm) | Comment
 ---|---|---
 [nRFMicro-1.1](https://github.com/joric/nrfmicro/wiki/Archive#nrfmicro-11) | 18x33x6.35 | height is limited by double-sided SMT and topmount USB-C
@@ -73,6 +65,17 @@ Pro Micro | 18x35x3.75 | limited by topmount Micro USB height
 [nRFMicro-1.3](https://github.com/joric/nrfmicro/wiki/Releases#nrfmicro-13) | 18x33x3.45 | no shielding, limited by ceramic antenna and 1.6 mm PCB
 nice!nano | 18x33x3.20 | limited by midmount USB-C for 1.6 mm PCBs
 [nRFMicro-1.4](https://github.com/joric/nrfmicro/wiki/Releases#nrfmicro-14) | 18x34x3.20 | no shielding, 0.8 mm PCB, limited by midmount USB-C
+
+## Pictures
+
+Generic nRFMicro 1.2 without the shielding
+
+![nrfmicro-1 2](https://user-images.githubusercontent.com/852547/136052828-7e8c5e5a-bf60-4805-b5f9-ffaaf6725221.jpg)
+
+nRFMicro 1.2 with 1.6 mm PCB and midmount USB connector, shielding (on the last picture) adds 1+ mm so better remove it.
+
+![picture-sizes](https://i.imgur.com/RJkMWJZ.jpg)
+
 
 ## Preassembled boards
 
