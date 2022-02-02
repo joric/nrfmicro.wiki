@@ -56,7 +56,7 @@ Proton-C | STM32F303CCT6 | 32-bit Cortex M4 | 72 Mhz | 256 kB | 40 kB
 
 ## Size comparison
 
-Generic nRFMicro 1.2 with shielding removed:
+Generic nRFMicro 1.2 without the shielding:
 
 ![nrfmicro-1 2](https://user-images.githubusercontent.com/852547/136052828-7e8c5e5a-bf60-4805-b5f9-ffaaf6725221.jpg)
 
