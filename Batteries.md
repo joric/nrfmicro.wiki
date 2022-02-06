@@ -70,9 +70,7 @@ The battery pack is open-source, see https://github.com/jpconstantineau/NRF52-Bo
 
 ### 03962A Charger
 
-The discharge limit for the unprotected 18650s (or coin cells) is 2.5V. If they go lower it causes permanent damage to the cell. Even worse, if you don't realize you severely overdischarged a Li-Ion cell and try to recharge it, there's a significant chance of thermal runaway (that means explosion).
-
-Neither TP4054 nor BQ24072 introduced in nicenano V2 don't provide overdischarge protection. BQ24072 provides short-circuit protection but not over-discharge protection. 
+Neither TP4054 nor BQ24072 (introduced in nicenano V2) provide overdischarge protection. BQ24072 provides short-circuit protection but not the overdischarge protection. The discharge limit for the unprotected 18650s (or coin cells) is 2.5V. If they go lower it causes permanent damage to the cell. Even worse, if you don't realize you severely overdischarged a Li-Ion cell and try to recharge it, there's a significant chance of thermal runaway (that means explosion).
 
 * https://e2e.ti.com/support/power-management-group/power-management/f/power-management-forum/742371/bq24072-battery-over-discharge-shutdown
 
