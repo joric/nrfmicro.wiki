@@ -99,4 +99,4 @@ See [[Alternatives]] article about alternative boards.
 * [nrfmicro board set](https://imgur.com/a/Gko7TXv) (imgur album)
 * https://habr.com/ru/post/566784 (Corne build guide, Russian)
 * https://devpew.com/blog/corne-rus (Corne Bluetooth guide, Russian)
-
+* https://youtu.be/EtowP7j7D5I Building an nrfmicro controller (by Keyboard Kitchen)
