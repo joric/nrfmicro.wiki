@@ -6,6 +6,10 @@ These bootloaders support both UF2 Mass Storage updates and DFU serial, press RE
 
 Apparently, 2G4M08S1E (nRF52833-based) modules need another (pca10100) bootloader. See [[ZMK#nrf52833]]. Also see [releases](https://github.com/joric/nrfmicro/releases) for 833 bootloaders.
 
+There's also this reset firmware that erases bonds, I never used it but I put it here just in case:
+
+* [erase_flash.ino.uf2](https://github.com/joric/zmk/releases/download/jorne-0.02/erase_flash.ino.uf2)
+
 ## SWD Programmers
 
 To flash the bootloader you need J-Link or ST-Link or the Bluepill board or Raspberry Pi. Original J-Link is pretty expensive. ST-LINK/V2 needs [CMSIS-DAP](https://stackoverflow.com/a/52723152/1191438) patch or Blackmagic firmware. The cheapest option is a Bluepill board as a Blackmagic probe.
