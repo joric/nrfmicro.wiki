@@ -6,7 +6,7 @@ These bootloaders support both UF2 Mass Storage updates and DFU serial, press RE
 
 Apparently, 2G4M08S1E (nRF52833-based) modules need another (pca10100) bootloader. See [[ZMK#nrf52833]]. Also see [releases](https://github.com/joric/nrfmicro/releases) for 833 bootloaders.
 
-There's also this reset firmware that erases bonds, I never used it but I put it here just in case: [erase_flash.ino.uf2](https://github.com/joric/zmk/releases/download/jorne-0.02/erase_flash.ino.uf2)
+There's also this reset firmware that erases bonds for ZMK, I never used it but I put it here just in case: [erase_flash.ino.uf2](https://github.com/joric/zmk/releases/download/jorne-0.02/erase_flash.ino.uf2)
 
 ## SWD Programmers
 
