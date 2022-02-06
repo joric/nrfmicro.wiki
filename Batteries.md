@@ -76,7 +76,7 @@ The 03962A schematic provides both overcharge and overdischarge protection with 
 
 ![03962A-schematic](https://www.best-microcontroller-projects.com/image-files/tp4056-breakout-boad-schematic-enh.jpg)
 
-* https://www.best-microcontroller-projects.com/dw01a.html
+* IC that does protection: https://www.best-microcontroller-projects.com/dw01a.html
 
 You can use 03962A charger for LIR2032s either, but you must to replace RProg. TP4056 current is calculated differently from TP4054, it's `Icharge = 1200V/Rprog`, so closest R is 34K (you can buy 33K) at 35 mA.
 
