@@ -62,7 +62,7 @@ There are 18650s with discharge protection but they are a little bit larger and 
 
 Those coin cells don't have over-discharge protection either, this is the main concern with the coin cell batteries. Mind that nominal capacity is just 40 mAh, while regular non-chargeable CR2032 cells offer 250 mAh. Nominal charging current is 35 mA, they probably can be charged at 100 mA (2.8C rate) but you may replace the PROG resistor to 27K (1000/27 ~ 37 mA) for safety.
 
-* LIR2032 battery pack: https://store.jpconstantineau.com/#/item/LIR2032 (holders are Keystone 1058)
+* LIR2032 battery backpack: https://store.jpconstantineau.com/#/item/LIR2032 (holders are Keystone 1058)
 
 The battery pack is open-source, see https://github.com/jpconstantineau/NRF52-Board/tree/master/BatteryPack it doesn't add much to the charger except the battery holder and the ON/OFF switch but it still might be handy. It also adds the physical reset button.
 
