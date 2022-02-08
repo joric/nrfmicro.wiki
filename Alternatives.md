@@ -629,6 +629,15 @@ There also were pathetic attempts such as Unigo66 https://geekhack.org/index.php
 
 ![unigo-66](https://user-images.githubusercontent.com/852547/145695083-8cf41c85-c9a7-4ae6-b4cb-57af4d5703b8.jpg)
 
+### Bluetosis
+
+Not a hardware but rather nRF51822 firmware that supports both Bluetooth host and RF (Gazell) protocol and can switch between them. Originally written for Mitosis, hence the name. Not QMK-compatible. Left half is RF, right half is BT+RF. True wireless, doesn't need a receiver but supports RF receiver as well.
+
+* https://github.com/joric/bluetosis
+* https://github.com/joric/bluetosis/wiki
+
+![bluetosis](https://repository-images.githubusercontent.com/144367289/d28ddb00-1761-11ea-96f8-3e8996c8989d)
+
 ## Bluetooth Adapters
 
 ### UART Bluetooth HID Adapters
