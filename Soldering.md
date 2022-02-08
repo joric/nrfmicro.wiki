@@ -99,7 +99,7 @@ I use NC-559-ASM flux (it apparently has 2M resistance but I had no problems), a
 
 ![soldering_irons](https://user-images.githubusercontent.com/852547/142472540-3ffe1ec4-f750-4789-bbdc-b3d5a9d4e00e.jpg)
 
-Regarding Pinecil iron: https://wiki.pine64.org/wiki/Pinecil "After some heated discussion on the discussion group, it was decided that it would be downgraded to 12-21V.". Pinecil schematic shorts DC to USB-PD which is rated to 21V max. There's a hardware mod, you just need to cut one trace on the  PCB, and then you will have a 24V capable Pinecil. Cut the trace in one spot anywhere between the red arrows and you will have a 24V Pinecil, see photo here [pinecil 24V mod](https://user-images.githubusercontent.com/852547/152982613-67f20937-dec9-40f7-b471-07d20916f4c3.jpg), [discord](https://discord.com/channels/463237927984693259/769635442969542676/940573979054317620).
+Regarding Pinecil iron: https://wiki.pine64.org/wiki/Pinecil "After some heated discussion on the discussion group, it was decided that it would be downgraded to 12-21V.". Pinecil schematic shorts DC to USB-PD which is rated to 21V max. There's a hardware mod, you just need to cut one trace on the  PCB, and then you will have a 24V capable Pinecil. Cut the trace in one spot anywhere between the red arrows and you will have a 24V Pinecil, see photo [here](https://user-images.githubusercontent.com/852547/152982613-67f20937-dec9-40f7-b471-07d20916f4c3.jpg) ([discord](https://discord.com/channels/463237927984693259/769635442969542676/940573979054317620)).
 
 ## Videos
 
