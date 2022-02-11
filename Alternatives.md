@@ -685,6 +685,13 @@ USB Bluetooth adapters are easier to use but the battery life is not good. You n
 
 ![sci2](https://i.imgur.com/gsgf1hL.jpg)
 
+There's also a new version (BT-500):
+
+![](http://handheldsci.com/wp/wp-content/uploads/adapter_6.png)
+
+![](http://handheldsci.com/wp/wp-content/uploads/arch_v5_1.png)
+
+
 #### Taobao Adapter
 
 * TaoBao Adapter, $20: https://world.taobao.com/item/542300386181.htm +$3 wakeup touch module https://world.taobao.com/item/548629862732.htm
