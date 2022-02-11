@@ -97,7 +97,7 @@ You can remove paint from the outer layer of the aluminum can using a hard spong
 
 I use NC-559-ASM flux (it apparently has 2M resistance but I had no problems), and Indium 0.5 mm solder (SN62/PB36/AG2). My irons (I'm mostly using Bakon T12 and JBC T210, don't really like the other ones):
 
-![soldering_irons](https://user-images.githubusercontent.com/852547/142472540-3ffe1ec4-f750-4789-bbdc-b3d5a9d4e00e.jpg)
+![soldering_irons](https://user-images.githubusercontent.com/852547/153619027-36603d75-9549-4b6b-85ce-bb5d0f951afa.jpg)
 
 #### Pinecil
 
