@@ -5,9 +5,9 @@ This is a DIY drop-in Pro Micro controller replacement to convert wired [Pro Mic
 * The latest official release is [[nRFMicro-1.4|Releases#nrfmicro-14]]. Join Discord chat (#nrfmicro channel) here: https://discord.gg/CHd6hUy
 * Wiki articles in the reading order: [[Releases]], [[Soldering]], [[Bootloader]], [[ZMK]], [[Pinout]], [[Batteries]], [[Sockets]], [[Alternatives]], [[PCBA]].
 
-![nrfmicro-1 2](https://user-images.githubusercontent.com/852547/136052828-7e8c5e5a-bf60-4805-b5f9-ffaaf6725221.jpg)
-
 Also check out the [Jorne keyboard wiki](https://github.com/joric/jorne/wiki) about a keyboard I made to test this controller.
+
+![nrfmicro-1 2](https://user-images.githubusercontent.com/852547/136052828-7e8c5e5a-bf60-4805-b5f9-ffaaf6725221.jpg)
 
 ## Disclaimer
 
