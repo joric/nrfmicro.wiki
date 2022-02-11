@@ -109,7 +109,7 @@ you need black MicroUSB Pro Micros for that. Video:
 
 Also see https://redd.it/as3cdh
 
-Blue USB-C (old revision only) may fit but I'm not 100% sure. ([Comparison with nRFNano, not my picture](https://user-images.githubusercontent.com/852547/147657785-0c1a81a9-c965-4abd-8b87-d1385484f070.jpg))
+Blue USB-C (old revision only) may fit but I'm not 100% sure. ([Comparison with nRFMicro, not my picture](https://user-images.githubusercontent.com/852547/147657785-0c1a81a9-c965-4abd-8b87-d1385484f070.jpg))
 
 **Upd.**  _filterpaper: Just tested, both blue ones, old and new AVR chip fit the con-through._ ([discord](https://discord.com/channels/675924128108118016/675924130163458051/925715941352951839))
 
