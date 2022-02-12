@@ -702,6 +702,8 @@ Looks like there's no separate USB host (MAX3421E) on the PCB so that QFN contro
 
 There's also a funny thing, wake up touch module ($3) https://world.taobao.com/item/548629862732.htm Looks like people use it with the module above. According to the description you don't even need a physical button it's rather a proximity sensor (probably TTP223B based).
 
+* GH60 thread: https://geekhack.org/index.php?topic=40514
+
 ![taobao](https://i.imgur.com/rD3nOa2.jpg)
 
 ![taobao2](https://i.imgur.com/xzJtcMY.png)
