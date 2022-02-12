@@ -678,6 +678,7 @@ The USB host-based adapters are the last resort if you don't have access to the 
 USB Bluetooth adapters are easier to use but the battery life is not good. You need either MAX3421e or PIC32 or STM32F105 for the USB host. Note some keyboards can work from 3V some won't even start (e.g. CM Novatouch needs 5V) so those adapters use 3.7V-5V DC-DC voltage booster for all the keyboards.
 
 * GH60 thread: https://geekhack.org/index.php?topic=40514
+* Imgur album: https://imgur.com/a/eIk8Y
 
 ![dirty_bullshit](https://i.imgur.com/Pawr7h9.png)
 
