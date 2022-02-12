@@ -640,6 +640,8 @@ Not a hardware but rather nRF51822 firmware that supports both Bluetooth host an
 
 ## Bluetooth Adapters
 
+![dirty_bullshit](https://i.imgur.com/Pawr7h9.png)
+
 ### UART Bluetooth HID Adapters
 
 UART means you can control them from QMK as daughter modules to the wired controller. They understand a set of modem-like commands sent via the standard terminal (you just need a couple of free GPIO pins), handle Bluetooth pairing and send key codes via the Bluetooth HID protocol.
@@ -701,6 +703,8 @@ Looks like there's no separate USB host (MAX3421E) on the PCB so that QFN contro
 There's also a funny thing, wake up touch module ($3) https://world.taobao.com/item/548629862732.htm Looks like people use it with the module above. According to the description you don't even need a physical button it's rather a proximity sensor (probably TTP223B based).
 
 ![taobao](https://i.imgur.com/rD3nOa2.jpg)
+
+![taobao2](https://i.imgur.com/xzJtcMY.png)
 
 #### USB2BT
 
