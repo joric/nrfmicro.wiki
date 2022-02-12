@@ -640,8 +640,6 @@ Not a hardware but rather nRF51822 firmware that supports both Bluetooth host an
 
 ## Bluetooth Adapters
 
-![dirty_bullshit](https://i.imgur.com/Pawr7h9.png)
-
 ### UART Bluetooth HID Adapters
 
 UART means you can control them from QMK as daughter modules to the wired controller. They understand a set of modem-like commands sent via the standard terminal (you just need a couple of free GPIO pins), handle Bluetooth pairing and send key codes via the Bluetooth HID protocol.
@@ -679,6 +677,10 @@ It's probably also possible to use Adafruit Bluefruit LE UART Friend HID firmare
 The USB host-based adapters are the last resort if you don't have access to the controller or do not want to open the keyboard. You could do much better with UART Bluetooth HID modules, as they don't use USB, they don't need 3.3V to 5V boost converter and much more battery friendly.
 USB Bluetooth adapters are easier to use but the battery life is not good. You need either MAX3421e or PIC32 or STM32F105 for the USB host. Note some keyboards can work from 3V some won't even start (e.g. CM Novatouch needs 5V) so those adapters use 3.7V-5V DC-DC voltage booster for all the keyboards.
 
+* GH60 thread: https://geekhack.org/index.php?topic=40514
+
+![dirty_bullshit](https://i.imgur.com/Pawr7h9.png)
+
 #### Handheld SCI
 
 * Handheld SCI Bluetooth Keyboard Adapter, $39: http://handheldsci.com/kb
@@ -701,8 +703,6 @@ There's also a new version (BT-500):
 Looks like there's no separate USB host (MAX3421E) on the PCB so that QFN controller could actually be STM32F105 (USB host and client) and the module on the rear side definitely looks like a CC2541 clone (I have a similar one).
 
 There's also a funny thing, wake up touch module ($3) https://world.taobao.com/item/548629862732.htm Looks like people use it with the module above. According to the description you don't even need a physical button it's rather a proximity sensor (probably TTP223B based).
-
-* GH60 thread: https://geekhack.org/index.php?topic=40514
 
 ![taobao](https://i.imgur.com/rD3nOa2.jpg)
 
