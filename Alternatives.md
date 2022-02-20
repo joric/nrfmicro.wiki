@@ -212,6 +212,8 @@ You can buy it here:
 
 ![](https://files.seeedstudio.com/wiki/XIAO-BLE/102010469_Front-14.jpg)
 
+![](https://files.seeedstudio.com/wiki/XIAO-BLE/pinout2.png)
+
 ### Adafruit ItsyBitsy nRF52840 Express
 
 * https://www.adafruit.com/product/4481
