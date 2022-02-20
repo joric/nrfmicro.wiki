@@ -3,7 +3,7 @@ There are a lot of preassembled boards, I mostly list single MCU nRF52840-based 
 ## Pro Micro Compatible
 
 ### BLE-Micro-Pro
-vi
+
 A board that started it all. Runs QMK firmware (open source [nrf52 branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52)). Pro-Micro compatible. Uses [Lairdtech BL654](#lairdtech-bl654) module, assembled board sells for about $36. Schematic is open, but no PCB gerbers available for this board. Very hard to assemble at home, the module has a lot of small underside pins. A single 32Mhz 4-pin oscillator on the module, no external XTAL.
 
 * https://nogikes.booth.pm (Online shop, sells for 4000 JPY, about $36)
@@ -190,6 +190,27 @@ I have to note though, that contrary to a popular belief, putting FCC certified 
 ![atlas](https://user-images.githubusercontent.com/852547/137966080-15f1eff1-2da1-4ed2-a89c-bd3430cc2829.jpg)
 
 ## Non Pro Micro Compatible
+
+### Seeeduino XIAO BLE (Sense)
+
+nRF52840-based with onboard Li-Po charger. 11 PWM pins, 6 analog pins, 17 pins total.
+
+* Powerful wireless capabilities: Bluetooth 5.0 with onboard antenna
+* Powerful CPU: Nordic nRF52840, ARM® Cortex®-M4 32-bit processor with FPU, 64 MHz
+* Ultra-Low Power: Standby power consumption is less than 5μA
+* Battery charging chip: Supports lithium battery charge and discharge management
+* Onboard 2 MB flash
+* Onboard PDM microphone (only in XIAO BLE Sense)
+* Onboard 6-axis LSM6DS3TR-C IMU (only in XIAO BLE Sense)
+* Ultra Small Size: 20 x 17.5mm, XIAO series classic form-factor for wearable devices
+* Rich interfaces: 1xUART, 1xI2C, 1xSPI, 1xNFC, 1xSWD, 11xGPIO(PWM), 6xADC
+* Single-sided components, surface mounting design
+
+You can buy it here:
+
+* https://wiki.seeedstudio.com/XIAO-BLE-Sense-Getting-Started/
+
+![](https://files.seeedstudio.com/wiki/XIAO-BLE/102010469_Front-14.jpg)
 
 ### Adafruit ItsyBitsy nRF52840 Express
 
