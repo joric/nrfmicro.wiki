@@ -211,8 +211,9 @@ You can buy it here:
 * https://wiki.seeedstudio.com/XIAO-BLE-Sense-Getting-Started/
 
 ![](https://files.seeedstudio.com/wiki/XIAO-BLE/102010469_Front-14.jpg)
-
+![](https://files.seeedstudio.com/wiki/XIAO-BLE/front-pinout-4.jpg)
 ![](https://files.seeedstudio.com/wiki/XIAO-BLE/pinout2.png)
+![](https://files.seeedstudio.com/wiki/XIAO-BLE/back-pinout-5.jpg)
 
 ### Adafruit ItsyBitsy nRF52840 Express
 
