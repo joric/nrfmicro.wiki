@@ -208,6 +208,7 @@ nRF52840-based with onboard Li-Po charger. 11 GPIO pins plus 2 NFC pins on the b
 
 You can buy it here:
 
+* https://www.seeedstudio.com/Seeed-XIAO-BLE-nRF52840-p-5201.html ($10 for BLE, $16 for BLE sense with a mic)
 * https://wiki.seeedstudio.com/XIAO-BLE-Sense-Getting-Started/
 
 ![](https://files.seeedstudio.com/wiki/XIAO-BLE/102010469_Front-14.jpg)
