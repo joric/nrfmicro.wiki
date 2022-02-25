@@ -187,7 +187,7 @@ Despite the semi-conical shape they work pretty unreliably, need switch plate an
 
 Upd. checked out 1.3x3.5mm rivets, they are pretty loose. I don't know what the hell I was thinking. Maybe try shorter ones.
 
-## Other
+## Misc
 
 40 percent club has a few good articles about various sockets:
 
