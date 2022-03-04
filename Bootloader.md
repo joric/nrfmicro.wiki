@@ -151,24 +151,24 @@ Paste the following contents comment / uncomment stuff for your particular setup
 adapter driver bcm2835gpio
 
 # Raspi1 peripheral_base address
-# bcm2835gpio_peripheral_base 0x20000000
+# bcm2835gpio peripheral_base 0x20000000
 # Raspi2 and Raspi3 peripheral_base address
-bcm2835gpio_peripheral_base 0x3F000000
+bcm2835gpio peripheral_base 0x3F000000
 # Raspi4 peripheral_base address 
-# bcm2835gpio_peripheral_base 0xFE000000
+# bcm2835gpio peripheral_base 0xFE000000
 
 
 # Raspi1 BCM2835: (700Mhz)
-# bcm2835gpio_speed_coeffs 113714 28
+# bcm2835gpio speed_coeffs 113714 28
 # Raspi2 BCM2836 (900Mhz):
-# bcm2835gpio_speed_coeffs 146203 36
+# bcm2835gpio speed_coeffs 146203 36
 # Raspi3 BCM2837 (1200Mhz): 
-bcm2835gpio_speed_coeffs 194938 48
+bcm2835gpio speed_coeffs 194938 48
 # Raspi4 BCM2711 (1500Mhz):
-# bcm2835gpio_speed_coeffs 236181 60
+# bcm2835gpio speed_coeffs 236181 60
 
 # SWD GPIO set: swclk swdio
-bcm2835gpio_swd_nums 25 24
+bcm2835gpio swd_nums 25 24
 
 transport select swd
 
