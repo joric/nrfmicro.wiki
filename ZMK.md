@@ -107,9 +107,9 @@ TL;DR: trackpoints work with ps/2 Arduino library at 3.3V just fine. There's no 
 
 ### nRF52833
 
-(Taken from https://github.com/ci-bus/zmk-nrf52833, also see https://github.com/zmkfirmware/zmk/pull/912)
+Instructions on how to configure ZMK to work with nrf52833.
 
-Instructions on how to configure ZMK to work with nrf52833
+Taken from https://github.com/ci-bus/zmk-nrf52833, also see https://github.com/zmkfirmware/zmk/pull/912.
 
 Let's first see some differences between E73 2G4M08SIE (nrf52833) and E73 2G4M08S1C (nrf52840)
 
