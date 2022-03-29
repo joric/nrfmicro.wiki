@@ -7,7 +7,7 @@ This is a DIY drop-in Pro Micro controller replacement to convert wired [Pro Mic
 
 Also check out the [Jorne keyboard wiki](https://github.com/joric/jorne/wiki) about a keyboard I made to test this controller.
 
-![nrfmicro-1.2 with shield removed](https://user-images.githubusercontent.com/852547/136052828-7e8c5e5a-bf60-4805-b5f9-ffaaf6725221.jpg)
+![nRFMicro-1.2 with shield removed](https://user-images.githubusercontent.com/852547/136052828-7e8c5e5a-bf60-4805-b5f9-ffaaf6725221.jpg)
 
 ## Disclaimer
 
