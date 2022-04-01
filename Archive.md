@@ -347,7 +347,7 @@ That didn't help. I got absolutely no results whatsoever. Not yet tried (in no p
 * Desoldering RGB LEDs or trying a new keyboard without RGB (doesn't seem related)
 * Replacing all the keyboard matrix diodes from 1N5819 I use to 1n4148 or something (works fine with Pro Micro though)
 
-**Upd. reportedly changing diode direction to col2row fixes the issue. You may change it if you swap col and row pins.**
+**Upd. reportedly changing diode direction in software to col2row fixes the issue. Then swap col and row pins.**
 
 ### Capacitors issue
 
