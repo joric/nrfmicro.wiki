@@ -1,5 +1,7 @@
 There are a lot of preassembled boards, I mostly list single MCU nRF52840-based ones, they support both USB and Bluetooth.
 
+This article also covers other possible approaches including RF adapters and USB to BT converters.
+
 ## Pro Micro Compatible
 
 ### BLE-Micro-Pro
