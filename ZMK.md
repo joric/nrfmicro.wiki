@@ -46,7 +46,7 @@ You may also need erasing the flash to reset bonds if nothing else helps:
 
 Direct link to releases section:
 
-* https://github.com/joric/zmk/releases (sorry I'm not maintaining it very actively)
+* https://github.com/joric/zmk/releases (sorry I'm not maintaining it too actively)
 
 This firmware supports OLED screens, per-key RGB leds and VCC power saving.
 
