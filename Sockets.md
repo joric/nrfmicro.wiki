@@ -9,7 +9,7 @@ I mostly use these for all my keyboard builds. They are 4.5mm tall sockets, perf
 
 ![](https://ae01.alicdn.com/kf/HTB1StOUJwHqK1RjSZJnq6zNLpXaO.jpg)
 
-With these sockets I use RGBW 4-pin or 5-pin headers that you can loot for pins and they're very cheap (cheaper than the brass wire):
+With these sockets I use RGBW 4-pin or 5-pin headers that you can loot for pins and they're very cheap (cheaper than wire):
 
 ![](https://i.imgur.com/I1IknvY.jpg)
 
