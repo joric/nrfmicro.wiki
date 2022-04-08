@@ -702,6 +702,10 @@ It's probably also possible to use Adafruit Bluefruit LE UART Friend HID firmare
 
 * https://github.com/joric/qmk/wiki/hhkb_ble My HHKB Pro 2 wireless mod (Pro-Micro based, so also could be wired)
 
+![](https://camo.githubusercontent.com/d104dc332aefb140ace2daaeed75c64e2acbe8c2a4a165300b04be27991e006e/68747470733a2f2f692e696d6775722e636f6d2f447267636e45692e6a7067)
+
+QMK supports Pro Micro as HHKB controller out of the box, see https://github.com/qmk/qmk_firmware/tree/master/keyboards/hhkb
+
 ### USB-to-BT Bluetooth Adapters
 
 The USB host-based adapters are the last resort if you don't have access to the controller or do not want to open the keyboard. You could do much better with UART Bluetooth HID modules, as they don't use USB, they don't need 3.3V to 5V boost converter and much more battery friendly.
