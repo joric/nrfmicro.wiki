@@ -2,9 +2,9 @@ This article is about nRFMicro socketing. Read the [[Batteries]] article about s
 
 ## Machine Pin Socket
 
-I mostly use these for all my keyboard builds.
+I mostly use these for all my keyboard builds. They are 4.5mm tall sockets, perfect for [[301230 batteries|Batteries]]).
 
-* https://www.aliexpress.com/item/32980406694.html (4.5mm tall sockets for [[301230 batteries|Batteries]]), $1.75 for 10 pcs
+* https://www.aliexpress.com/item/32980406694.html (black ones, $1.75 for 10 pcs)
 * https://www.aliexpress.com/item/32758270537.html (white ones)
 
 ![](https://ae01.alicdn.com/kf/HTB1StOUJwHqK1RjSZJnq6zNLpXaO.jpg)
