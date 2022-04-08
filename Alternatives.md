@@ -247,6 +247,7 @@ You can buy it here:
 * https://wiki.seeedstudio.com/XIAO-BLE-Sense-Getting-Started/
 * https://www.aliexpress.com/item/1005004021078832.html ($23.52)
 * https://www.aliexpress.com/item/1005003993016972.html ($17.55)
+* https://www.aliexpress.com/popular/seeeduino-xiao-ble.html (search)
 
 ![](https://files.seeedstudio.com/wiki/XIAO-BLE/102010469_Front-14.jpg)
 ![](https://files.seeedstudio.com/wiki/XIAO-BLE/front-pinout-4.jpg)
