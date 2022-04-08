@@ -698,6 +698,10 @@ It's probably also possible to use Adafruit Bluefruit LE UART Friend HID firmare
 
 * world's smallest keyboard: https://github.com/joric/cc2540-keyboard
 
+#### HHKB Pro 2 Wireless Mod
+
+* https://github.com/joric/qmk/wiki/hhkb_ble My HHKB Pro 2 wireless mod (Pro-Micro based, so also could be wired)
+
 ### USB-to-BT Bluetooth Adapters
 
 The USB host-based adapters are the last resort if you don't have access to the controller or do not want to open the keyboard. You could do much better with UART Bluetooth HID modules, as they don't use USB, they don't need 3.3V to 5V boost converter and much more battery friendly.
@@ -754,8 +758,6 @@ Note you absolutely need an USB-host capable microcontroller such as MAX3421E, A
 ![diy-hid-relay](https://i.imgur.com/XjJU5Ov.jpg)
 
 Also see the infamous GH60 thread: https://geekhack.org/index.php?topic=40514
-
-Also check out my HHKB Pro 2 wireless mod (in progress): https://github.com/joric/qmk/wiki/hhkb_ble
 
 ## References
 
