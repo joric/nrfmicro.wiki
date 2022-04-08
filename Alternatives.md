@@ -703,11 +703,9 @@ It's probably also possible to use Adafruit Bluefruit LE UART Friend HID firmare
 
 #### HHKB Pro 2 Wireless Mod
 
-* https://github.com/joric/qmk/wiki/hhkb_ble My HHKB Pro 2 wireless mod (Pro-Micro based, so also could be wired)
+* https://github.com/joric/qmk/wiki/hhkb_ble HHKB Pro 2 wireless mod (Pro-Micro based, so also could be wired)
 
 ![](https://camo.githubusercontent.com/d104dc332aefb140ace2daaeed75c64e2acbe8c2a4a165300b04be27991e006e/68747470733a2f2f692e696d6775722e636f6d2f447267636e45692e6a7067)
-
-QMK supports Pro Micro as HHKB controller out of the box, see https://github.com/qmk/qmk_firmware/tree/master/keyboards/hhkb
 
 ### USB-to-BT Bluetooth Adapters
 
