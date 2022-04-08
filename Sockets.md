@@ -9,6 +9,22 @@ I mostly use these for all my keyboard builds.
 
 ![](https://ae01.alicdn.com/kf/HTB1StOUJwHqK1RjSZJnq6zNLpXaO.jpg)
 
+There are also RGBW 4-pin or 5-pin headers that you can loot for pins and they're very cheap (even cheaper than the wire):
+
+![](https://i.imgur.com/I1IknvY.jpg)
+
+The pins are 10.0 x 0.6mm, gold plated, very sturdy and fit snugly. Cut them in half to get 5mm long pins for machined sockets.
+
+* https://www.aliexpress.com/item/4001190583655.html (cheaper ones, 50 pcs lot, ~$1 for 50 pcs, tested, best!)
+* https://www.aliexpress.com/item/32858430771.html (100 pcs lot, $3.79 for 100 pcs, tested)
+* https://www.aliexpress.com/item/32836910511.html ($0.65 for 20 pcs, $2.60 for 100 pcs, untested)
+
+![](https://i.imgur.com/kOk95gV.jpg)
+
+Don't use the plastic headers, pull out the pins and throw the rest out. I usually cut pins in half to 5 mm and solder them flush.
+
+![pins](https://user-images.githubusercontent.com/852547/134752770-df31e2d4-cf82-4b01-af16-f50cb5e5af5f.jpg)
+
 You can also buy pins along with millmax low profile sockets here:
 
 * https://keycapsss.com/keyboard-parts/parts/100/single-row-socket-headers-pins-mill-max-series-315
@@ -33,22 +49,6 @@ Careful about buying the "Gold Color" decorative wire ([this one](https://www.al
 * https://www.aliexpress.com/item/32826904328.html 0.5mm industrial H62 brass wire, good quality, $1 per meter
 
 ![image](https://user-images.githubusercontent.com/852547/124357482-0dedd580-dc35-11eb-9eb4-4f0580bc63d2.png)
-
-There are also RGBW 4-pin or 5-pin headers that you can loot for pins and they're very cheap (even cheaper than the wire):
-
-![](https://i.imgur.com/I1IknvY.jpg)
-
-The pins are 10.0 x 0.6mm, gold plated, very sturdy and fit snugly. Cut them in half to get 5mm long pins for machined sockets.
-
-* https://www.aliexpress.com/item/4001190583655.html (cheaper ones, 50 pcs lot, ~$1 for 50 pcs, tested, best!)
-* https://www.aliexpress.com/item/32858430771.html (100 pcs lot, $3.79 for 100 pcs, tested)
-* https://www.aliexpress.com/item/32836910511.html ($0.65 for 20 pcs, $2.60 for 100 pcs, untested)
-
-![](https://i.imgur.com/kOk95gV.jpg)
-
-Don't use the plastic headers, pull out the pins and throw the rest out. I usually cut pins in half to 5 mm and solder them flush.
-
-![pins](https://user-images.githubusercontent.com/852547/134752770-df31e2d4-cf82-4b01-af16-f50cb5e5af5f.jpg)
 
 **DO NOT BUY THESE ON THE PICTURE BELOW**
 
@@ -114,7 +114,7 @@ Also see https://redd.it/as3cdh
 
 Blue USB-C (old revision only) may fit but I'm not 100% sure. ([Comparison with nRFMicro, not my picture](https://user-images.githubusercontent.com/852547/147657785-0c1a81a9-c965-4abd-8b87-d1385484f070.jpg))
 
-**Upd.**  _filterpaper: Just tested, both blue ones, old and new AVR chip fit the con-through._ ([discord](https://discord.com/channels/675924128108118016/675924130163458051/925715941352951839))
+**Upd.**  _@filterpaper: Just tested, both blue ones, old and new AVR chip fit the con-through._ ([discord](https://discord.com/channels/675924128108118016/675924130163458051/925715941352951839))
 
 Con-through will fit, but the USB port is too thick to use them face down.
 
