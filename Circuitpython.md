@@ -4,7 +4,7 @@ With Circuitpython it's possible to write software without compiling, simply by 
 
 Download nRFMicro .uf2 firmware here (I [forked](https://github.com/joric/circuitpython/tree/nrfmicro) the repository but haven't submitted the PR just yet):
 
-* [adafruit-circuitpython-nrfmicro-en_US-6.0.0-beta.2.uf2](https://github.com/joric/circuitpython/releases/download/nrfmicro/adafruit-circuitpython-nrfmicro-en_US-6.0.0-beta.2.uf2) (includes precompiled BLE/HID/OLED/Neopixel modules)
+* [adafruit-circuitpython-nrfmicro-en_US-6.0.0-beta.2-fixed.uf2](https://github.com/joric/circuitpython/releases/download/nrfmicro-fixed/adafruit-circuitpython-nrfmicro-en_US-6.0.0-beta.2-fixed.uf2) (includes precompiled BLE/HID/OLED/Neopixel modules)
 
 To flash .uf2 firmware to nRFMicro just press reset twice within 500 ms and copy the file to the USB drive.
 
