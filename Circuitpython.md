@@ -82,7 +82,7 @@ cd ports/nrf
 make BOARD=nrfmicro
 ```
 
-Binary is saved to `ports/nrf/build-nrfmicro/firmware.uf2`. Configuration is in `ports/nrf/boards/nrfmicro` (I added more pins and removed XTAL requirement). This binary is basically chip-agnostic for all nRF52840-based boards, all pins are available.
+Binary is saved to `ports/nrf/build-nrfmicro/firmware.uf2`. Configuration is in `ports/nrf/boards/nrfmicro` (I added more pins and removed XTAL requirement). This binary is basically chip-agnostic for all nRF52840-based boards, all pins are available. It contains frozen modules (see below).
 
 ```python
 Adafruit CircuitPython 6.0.0-beta.2-dirty on 2020-10-14; nrfmicro with nRF52840
