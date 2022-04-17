@@ -76,6 +76,7 @@ git checkout nrfmicro
 git submodule sync
 git submodule update --init
 sudo apt install gettext
+sudo pip install mpy-cross
 make -C mpy-cross
 cd ports/nrf
 make BOARD=nrfmicro
