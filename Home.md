@@ -23,7 +23,7 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 
 ## FAQ
 
-* Q. **How many GPIO pins does nRFMicro have?**
+* Q. **How many free GPIO pins does nRFMicro have?**
 * A. It's 18 pins on the sides and 10 GPIO pins on the bottom, 28 pins total, see [[Pinout]].
 * Q. **Do you sell them?**
 * A. No. It's a DIY project for kids. It's NOT suitable for mass production. See [[PCBA]] and [[Alternatives]].
