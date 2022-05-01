@@ -8,7 +8,7 @@ Note that nRF52833-based modules such as 2G4M08S1E need another (pca10100) bootl
 
 * [nrfmicro_833_bootloader-0.6.2-12-ga93b31d-dirty_s140_6.1.1.hex](https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro_833_bootloader-0.6.2-12-ga93b31d-dirty_s140_6.1.1.hex) (nRF52833-based, e.g. 2G4M08S1E modules)
 
-There's also reset firmware that erases bonds for [[ZMK]], never used it but just in case (needs bootloader): [erase_flash.ino.uf2](https://github.com/joric/zmk/releases/download/jorne-0.02/erase_flash.ino.uf2)
+There's also reset firmware that erases bonds for [[ZMK]], never used it but just in case: [erase_flash.ino.uf2](https://github.com/joric/zmk/releases/download/jorne-0.02/erase_flash.ino.uf2)
 
 ## SWD Programmers
 
