@@ -53,6 +53,7 @@ This firmware supports OLED screens, per-key RGB leds and VCC power saving.
 ### Code
 
 * https://github.com/joric/zmk/tree/jorne (my base repository)
+* https://github.com/joric/jorne-zmk-config (zmk config for jorne)
 
 ### Patches
 
