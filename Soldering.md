@@ -11,12 +11,20 @@ USB connector solders just fine with a drag-soldering technique. Spread a small 
 
 ## Bluetooth module
 
+### Trimming the module
+
+Modules might need sanding off ~0.1 mm from the sides before soldering. They are a little bit too wide ([picture](https://i.imgur.com/0ePD3N0.jpg)) to fit between two PLC headers when the board is flipped.
+
+[![](http://img.youtube.com/vi/ckfX9zsFPag/hqdefault.jpg)](https://youtu.be/ckfX9zsFPag)
+
+### Soldering the module
+
 Inner pads use through-holes for hand-soldering. Pre-tin and flux all the pads both on the module and the PCB. Use solder wick to remove excess solder and level the module. After soldering the outer pads, add solder to the inner pads from the other side. If there's no connection, reach the pad with a fine soldering tip (e.g. T12-ILS) through the hole and add more solder and flux if needed (you can also use a thin wire, e.g. diode leg to scrape the pad surface via the hole, it usually helps).
 
 My latest way to solder the modules is to use stencil, soldering paste and a hot air reflow gun but I still have to fix all the inner pads with T12-ILS tip because hot air gun can't heat up the PCB evenly so it ends resting on a cold paste underneath. You can try either a reflow oven or a heating plate 
 like this one: https://www.aliexpress.com/item/1005002074028476.html
 
-### Connect Underpads
+#### Connect Underpads
 
 If you think the underpad solder is not touching, you can try this:
 
@@ -27,12 +35,6 @@ If you think the underpad solder is not touching, you can try this:
 I use this method to solve some of my connection issue and it works out quite well, make sure you do it quick and dont heat the pad too long, you might kill the module / that IO pin. Personally I try not to heat a joint more than 5 seconds. ([source](https://discord.com/channels/675924128108118016/718844332760760422/896339159596298272))
 
 The key here is to transfer the heat (and the solder) to the underside pad, you can't do that if there's a air gap.
-
-### Trimming the module
-
-Modules might need sanding off ~0.1 mm from the sides before soldering. They are a little bit too wide ([picture](https://i.imgur.com/0ePD3N0.jpg)) to fit between two PLC headers when the board is flipped.
-
-[![](http://img.youtube.com/vi/ckfX9zsFPag/hqdefault.jpg)](https://youtu.be/ckfX9zsFPag)
 
 ### Unshielding the module
 
