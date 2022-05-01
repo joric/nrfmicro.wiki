@@ -37,13 +37,16 @@ I built ZMK firmware for my [Jorne keyboard](https://github.com/joric/jorne/wiki
 
 #### ZMK-Config
 
-This is the latest ZMK (clone the repo to rebuild). Prebuilt files (firmware.zip, unzip to get uf2):
+This is the latest ZMK (clone the repo to rebuild).
+
+* https://github.com/joric/jorne-zmk-config
+
+Prebuilt files (firmware.zip, unzip to get uf2):
 
 * https://github.com/joric/jorne-zmk-config/releases/latest
 
-Source:
+Keymap editor:
 
-* https://github.com/joric/jorne-zmk-config (official ZMK config for Jorne, with releases section)
 * https://nickcoutsos.github.io/keymap-editor (Visual keymap editor for ZMK, new! Clone and use zmk-config above.)
 
 #### My fork
