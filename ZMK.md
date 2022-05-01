@@ -56,8 +56,8 @@ This firmware supports OLED screens, per-key RGB leds and VCC power saving.
 
 ### ZMK-Config
 
-* https://github.com/joric/zmk-config-jorne (official ZMK config for Jorne, with releases section)
-* https://nickcoutsos.github.io/keymap-editor (Visual keymap editor for ZMK, new!)
+* https://github.com/joric/jorne-zmk-config (official ZMK config for Jorne, with releases section)
+* https://nickcoutsos.github.io/keymap-editor (Visual keymap editor for ZMK, new! Clone and use zmk-config above.)
 
 ### Patches
 
