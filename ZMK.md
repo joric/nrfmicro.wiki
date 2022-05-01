@@ -41,9 +41,9 @@ This is the latest ZMK (clone the repo to rebuild and download artifacts, or get
 
 * https://github.com/joric/jorne-zmk-config
 
-Keymap editor:
+Keymap editor (fork the repository above and use it on your fork):
 
-* https://nickcoutsos.github.io/keymap-editor (Visual keymap editor for ZMK, new! Clone and use zmk-config above.)
+* https://nickcoutsos.github.io/keymap-editor
 
 #### My fork
 
