@@ -39,7 +39,7 @@ I built ZMK firmware for my [Jorne keyboard](https://github.com/joric/jorne/wiki
 
 Prebuilt files made with zmk-config:
 
-* https://github.com/joric/jorne-zmk-config/releases/download/latest
+* https://github.com/joric/jorne-zmk-config/releases/latest
 
 Source:
 
