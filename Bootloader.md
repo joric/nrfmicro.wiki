@@ -4,7 +4,7 @@ E73 modules sell without bootloader and also write-protection locked (latest bat
 
 These bootloaders support both UF2 Mass Storage updates and DFU serial, press RESET (short RST with GND) twice within 500 ms for the update mode. You don't need to flash softdevice separately, it's already merged into the .hex file.
 
-nRF52833-based modules such as 2G4M08S1E need another (pca10100) bootloader. See [releases](https://github.com/joric/nrfmicro/releases) for 833 bootloaders. Also see [[ZMK#nrf52833]] if something goes wrong.
+Note that nRF52833-based modules such as 2G4M08S1E need another (pca10100) bootloader. See [releases](https://github.com/joric/nrfmicro/releases) for 833 bootloaders. Also see [[ZMK#nrf52833]] if something goes wrong.
 
 * [nrfmicro_833_bootloader-0.6.2-12-ga93b31d-dirty_s140_6.1.1.hex](https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro_833_bootloader-0.6.2-12-ga93b31d-dirty_s140_6.1.1.hex)
 
