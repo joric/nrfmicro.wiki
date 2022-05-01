@@ -37,7 +37,7 @@ I built ZMK firmware for my [Jorne keyboard](https://github.com/joric/jorne/wiki
 
 #### ZMK-Config
 
-Prebuilt files made with zmk-config:
+Prebuilt files made with zmk-config (firmware.zip, unzip to get uf2):
 
 * https://github.com/joric/jorne-zmk-config/releases/latest
 
