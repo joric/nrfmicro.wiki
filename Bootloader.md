@@ -4,13 +4,13 @@ E73 modules sell without bootloader and also write-protection locked (latest bat
 
 These bootloaders support both UF2 Mass Storage updates and DFU serial, press RESET (short RST with GND) twice within 500 ms for the update mode. You don't need to flash softdevice separately, it's already merged into the .hex file.
 
+There's also reset firmware that erases bonds for [[ZMK]], never used it but just in case: [erase_flash.ino.uf2](https://github.com/joric/zmk/releases/download/jorne-0.02/erase_flash.ino.uf2)
+
 Note that nRF52833-based modules such as 2G4M08S1E need another (pca10100) bootloader. See [releases](https://github.com/joric/nrfmicro/releases) for 833 bootloaders. Also see [[ZMK#nrf52833]] if something goes wrong.
 
 * [nrfmicro_833_bootloader-0.6.2-12-ga93b31d-dirty_s140_6.1.1.hex](https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro_833_bootloader-0.6.2-12-ga93b31d-dirty_s140_6.1.1.hex) (nRF52833-based, e.g. 2G4M08S1E modules)
 
 **Upd.** That bootloader probably needs to be rebuilt to include https://github.com/adafruit/Adafruit_nRF52_Bootloader/pull/256 since ZMK/Zephyr both use 0x621e937a for nRF52833.
-
-There's also reset firmware that erases bonds for [[ZMK]], never used it but just in case: [erase_flash.ino.uf2](https://github.com/joric/zmk/releases/download/jorne-0.02/erase_flash.ino.uf2)
 
 ## SWD Programmers
 
