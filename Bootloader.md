@@ -1,12 +1,12 @@
 E73 modules sell without bootloader and also write-protection locked (latest batches are sometimes unlocked) so you might have to remove protection and write a bootloader. Use either [standard pca10056 bootloader](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.2.11/pca10056_bootloader-0.2.11_s140_6.1.1.hex) from the [Adafruit nRF52 Bootloader releases section](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases) or nRFMicro bootloader that blinks and supports OTA (maps LED to 1.10 and DFU to 1.02):
 
-* [pca10056_bootloader-0.5.0-dirty_s140_6.1.1.hex](https://github.com/joric/nrfmicro/releases/download/1.4/pca10056_bootloader-0.5.0-dirty_s140_6.1.1.hex) (nRF52840-based 2G4M08S1C modules only, see [patch](https://gist.github.com/joric/7226eda8d5fdba44bc64d4520825a11d))
+* [pca10056_bootloader-0.5.0-dirty_s140_6.1.1.hex](https://github.com/joric/nrfmicro/releases/download/1.4/pca10056_bootloader-0.5.0-dirty_s140_6.1.1.hex) (nRF52840-based, e.g. 2G4M08S1C modules, see [patch](https://gist.github.com/joric/7226eda8d5fdba44bc64d4520825a11d))
 
 These bootloaders support both UF2 Mass Storage updates and DFU serial, press RESET (short RST with GND) twice within 500 ms for the update mode. You don't need to flash softdevice separately, it's already merged into the .hex file.
 
 Note that nRF52833-based modules such as 2G4M08S1E need another (pca10100) bootloader. See [releases](https://github.com/joric/nrfmicro/releases) for 833 bootloaders. Also see [[ZMK#nrf52833]] if something goes wrong.
 
-* [nrfmicro_833_bootloader-0.6.2-12-ga93b31d-dirty_s140_6.1.1.hex](https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro_833_bootloader-0.6.2-12-ga93b31d-dirty_s140_6.1.1.hex) (nRF52833-based 2G4M08S1E modules only)
+* [nrfmicro_833_bootloader-0.6.2-12-ga93b31d-dirty_s140_6.1.1.hex](https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro_833_bootloader-0.6.2-12-ga93b31d-dirty_s140_6.1.1.hex) (nRF52833-based, e.g. 2G4M08S1E modules)
 
 There's also reset firmware that erases bonds for [[ZMK]], never used it but just in case (needs bootloader): [erase_flash.ino.uf2](https://github.com/joric/zmk/releases/download/jorne-0.02/erase_flash.ino.uf2)
 
