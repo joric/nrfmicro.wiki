@@ -69,7 +69,8 @@ Super-low-profile sockets for 0.45 - 0.51mm pins max, min outer diameter is 1mm.
 
 **Peel-A-Way are NOT RGBW pins compatible as well. They need 0.51 mm pins max, RGBW pins are 0.6 mm.**
 
-![](https://cdn.shopify.com/s/files/1/1851/5125/products/image_7c7481c9-fce2-4f3f-9fc9-67f311ccc2cd_530x@2x.jpg)
+![peel-a-way](https://user-images.githubusercontent.com/852547/166153912-e11fb88a-720a-41f9-a8a5-9add0ff6d9ea.jpg)
+
 
 
 ## Dupont (PBS) headers
