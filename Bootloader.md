@@ -1,6 +1,6 @@
 E73 modules sell without bootloader and also write-protection locked (latest batches are sometimes unlocked) so you might have to remove protection and write a bootloader. Use either [standard pca10056 bootloader](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.2.11/pca10056_bootloader-0.2.11_s140_6.1.1.hex) from the [Adafruit nRF52 Bootloader releases section](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases) or nRFMicro bootloader that blinks and supports OTA (maps LED to 1.10 and DFU to 1.02):
 
-* [pca10056_bootloader-0.5.0-dirty_s140_6.1.1.hex](https://github.com/joric/nrfmicro/releases/download/1.4/pca10056_bootloader-0.5.0-dirty_s140_6.1.1.hex) for nRFMicro 1.3-1.4 and less (nRF52840 2G4M08S1C modules only, [patch](https://gist.github.com/joric/7226eda8d5fdba44bc64d4520825a11d))
+* [pca10056_bootloader-0.5.0-dirty_s140_6.1.1.hex](https://github.com/joric/nrfmicro/releases/download/1.4/pca10056_bootloader-0.5.0-dirty_s140_6.1.1.hex) nRFMicro 1.0-1.4 (nRF52840 2G4M08S1C modules only, [patch](https://gist.github.com/joric/7226eda8d5fdba44bc64d4520825a11d))
 
 These bootloaders support both UF2 Mass Storage updates and DFU serial, press RESET (short RST with GND) twice within 500 ms for the update mode. You don't need to flash softdevice separately, it's already merged into the .hex file.
 
