@@ -47,7 +47,7 @@ Keymap editor (fork the repository above and use it on your fork):
 
 #### My ZMK fork
 
-This is really outdated and includes patches that are already in the mainstream ZMK but you can get RGB configuration from here.
+This is really outdated and includes patches that are already in the mainstream ZMK but you can peek RGB configuration here.
 
 Direct links to the latest release with RGB sync (this is for nRFMicro 1.3+, double press reset and upload .uf2 to disk as usual):
 
