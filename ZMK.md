@@ -35,6 +35,19 @@ I built ZMK firmware for my [Jorne keyboard](https://github.com/joric/jorne/wiki
 
 ### Downloads
 
+#### ZMK-Config
+
+Prebuilt files made with zmk-config:
+
+* https://github.com/joric/jorne-zmk-config/releases/download/latest
+
+Source:
+
+* https://github.com/joric/jorne-zmk-config (official ZMK config for Jorne, with releases section)
+* https://nickcoutsos.github.io/keymap-editor (Visual keymap editor for ZMK, new! Clone and use zmk-config above.)
+
+#### My fork
+
 Direct links to the latest release with RGB sync (this is for nRFMicro 1.3+, double press reset and upload .uf2 to disk as usual):
 
 * [jorne_left_nrfmicro_13_rgb.uf2](https://github.com/joric/zmk/releases/latest/download/jorne_left_nrfmicro_13_rgb.uf2) (central)
@@ -53,11 +66,6 @@ This firmware supports OLED screens, per-key RGB leds and VCC power saving.
 ### Code
 
 * https://github.com/joric/zmk/tree/jorne (my base repository)
-
-### ZMK-Config
-
-* https://github.com/joric/jorne-zmk-config (official ZMK config for Jorne, with releases section)
-* https://nickcoutsos.github.io/keymap-editor (Visual keymap editor for ZMK, new! Clone and use zmk-config above.)
 
 ### Patches
 
