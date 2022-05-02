@@ -33,9 +33,7 @@ See https://github.com/joric/nrfmicro/wiki/Batteries#zmk
 
 I built ZMK firmware for my [Jorne keyboard](https://github.com/joric/jorne/wiki). You may download binares and code.
 
-### Downloads
-
-#### ZMK-Config
+## ZMK-Config
 
 This is the latest ZMK (clone the repo to rebuild and download artifacts, or get firmware.zip from releases):
 
