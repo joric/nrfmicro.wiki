@@ -45,7 +45,7 @@ Keymap editor (fork the repository above and use it on your fork):
 
 * https://nickcoutsos.github.io/keymap-editor
 
-#### Build from scratch
+#### RGB mod
 
 This is really outdated and includes patches that are already in the mainstream ZMK but you can peek RGB configuration here.
 
