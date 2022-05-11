@@ -1,6 +1,8 @@
+## Downloads
+
 E73 modules sell without bootloader and also write-protection locked (latest batches are sometimes unlocked) so you might have to remove protection and write a bootloader.
 
-## nRF52840
+### nRF52840
 
 Use either [standard pca10056 bootloader](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.2.11/pca10056_bootloader-0.2.11_s140_6.1.1.hex) from the [Adafruit nRF52 Bootloader releases section](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases) or nRFMicro bootloader that blinks and supports OTA (maps LED to 1.10 and DFU to 1.02):
 
@@ -10,7 +12,7 @@ These bootloaders support both UF2 Mass Storage updates and DFU serial, press RE
 
 There's also reset firmware that erases bonds for [[ZMK]], never used it but just in case: [erase_flash.ino.uf2](https://github.com/joric/zmk/releases/download/jorne-0.02/erase_flash.ino.uf2)
 
-## nRF52833
+### nRF52833
 
 Note that nRF52833-based modules such as 2G4M08S1E need another (pca10100) bootloader. See [releases](https://github.com/joric/nrfmicro/releases) for 833 bootloaders. Also see [[ZMK#nrf52833]] if something goes wrong.
 
