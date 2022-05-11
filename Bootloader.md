@@ -20,7 +20,7 @@ Note that nRF52833-based modules such as 2G4M08S1E need another (pca10100) bootl
 
 **Upd.** probably need to include https://github.com/adafruit/Adafruit_nRF52_Bootloader/pull/256 since ZMK/Zephyr both use 0x621e937a for nRF52833.
 
-Bootloader update for nRF52833:
+Bootloader update for nRF52833 (also see [releases](https://github.com/joric/nrfmicro/releases) section for updates):
 
 * [nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_s140_6.1.1.hex](https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_s140_6.1.1.hex)
 * [update-nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_nosd.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/update-nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_nosd.uf2)
