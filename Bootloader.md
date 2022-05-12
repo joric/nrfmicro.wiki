@@ -18,6 +18,7 @@ Note that nRF52833-based modules such as 2G4M08S1E need another (pca10100) bootl
 
 * [nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_s140_6.1.1.hex](https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_s140_6.1.1.hex) (nRF52833-based, e.g. 2G4M08S1E modules)
 * [update-nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_nosd.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/update-nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_nosd.uf2)
+* [833_reset.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/833_reset.uf2)
 * https://github.com/krikun98/zmk/tree/nrf52833
 
 ## SWD Programmers
