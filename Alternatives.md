@@ -762,6 +762,15 @@ Note you absolutely need an USB-host capable microcontroller such as MAX3421E, A
 
 ![diy-hid-relay](https://i.imgur.com/XjJU5Ov.jpg)
 
+USB Host Shield in question (costed about $5): https://aliexpress.ru/item/32942427334.html
+
+![usb-host-shield](https://user-images.githubusercontent.com/852547/168311998-17638e22-6120-48f3-9cb1-4192d5734930.png)
+
+You can also make wired USB to QMK converter out of it:
+
+* https://geekhack.org/index.php?topic=69169.0
+* https://testchamber.one/posts/qmk-usb-usb-converter
+
 Also see the infamous GH60 thread: https://geekhack.org/index.php?topic=40514
 
 ## References
