@@ -1,6 +1,6 @@
-## Downloads
-
 E73 modules sell without bootloader and also write-protection locked (latest batches are sometimes unlocked) so you might have to remove protection and write a bootloader.
+
+## Downloads
 
 ### nRF52840
 
