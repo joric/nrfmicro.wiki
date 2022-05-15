@@ -226,22 +226,33 @@ It's also uses global 3.3V power and apparently overclocked at 16 MHz because NR
 
 ## Non Pro Micro Compatible
 
-### Seeeduino XIAO BLE (Sense)
+### Seeeduino XIAO
+
+There are 3 versions: Wired, BLE, BLE Sense.
+
+#### Seeduino XIAO BLE (Sense)
 
 nRF52840-based with onboard Li-Po charger. 11 GPIO pins plus 2 NFC pins on the back side, so 13 GPIO pins total. 11 pins give us 6x5 = 30 key matrix, should be enough for a split keyboard (maybe we can have OLED screen hooked up on NFC pins).
 
+* Onboard PDM microphone MSM261D3526H1CPM (only in XIAO BLE Sense)
+* Onboard 6-axis Gyroscope LSM6DS3TR-C IMU (only in XIAO BLE Sense)
 * Powerful wireless capabilities: Bluetooth 5.0 with onboard antenna
 * Powerful CPU: Nordic nRF52840, ARM® Cortex®-M4 32-bit processor with FPU, 64 MHz
-* Ultra-Low Power: Standby power consumption is less than 5μA
+* Ultra-Low Power: Standby power consumption is less than 5 uA
 * Battery charging chip: Supports lithium battery charge and discharge management
 * Onboard 2 MB flash
-* Onboard PDM microphone (only in XIAO BLE Sense)
-* Onboard 6-axis LSM6DS3TR-C IMU (only in XIAO BLE Sense)
 * Ultra Small Size: 20 x 17.5mm, XIAO series classic form-factor for wearable devices
 * Rich interfaces: 1xUART, 1xI2C, 1xSPI, 1xNFC, 1xSWD, 11xGPIO(PWM), 6xADC
 * Single-sided components, surface mounting design
 
-Schematic is open source: https://files.seeedstudio.com/wiki/XIAO-BLE/Seeed-XIAO-nRF52840-v1.0-SCH.zip
+Schematic is open: https://files.seeedstudio.com/wiki/XIAO-BLE/Seeed-XIAO-nRF52840-v1.0-SCH.zip
+
+* Battery charger: BQ25100
+* Red charging LED (pin 0.16)
+* RGB LED on board (common anode), pins 0.26, 0.30, 0.06
+* Switchable power source, P-MOS 1x0.35mm
+* 4-pin 3.3V regulator (U6, unknown type)
+* QSPI flash (2MB)
 
 You can buy it here:
 
@@ -255,6 +266,21 @@ You can buy it here:
 ![](https://files.seeedstudio.com/wiki/XIAO-BLE/front-pinout-4.jpg)
 ![](https://files.seeedstudio.com/wiki/XIAO-BLE/pinout2.png)
 ![](https://files.seeedstudio.com/wiki/XIAO-BLE/back-pinout-5.jpg)
+
+#### Seeduino XIAO (Wired)
+
+Miniature Pro Micro clone with USB-C connector.
+Non-wireless Used in [Zaphod Lite](https://twitter.com/petejohanson/status/1454596075235459079) keyboard along with a GPIO expander
+(there are just too few GPIO pins for a keyboard). See https://wiki.seeedstudio.com/Seeeduino-XIAO/
+
+* Powerful CPU: ARM® Cortex®-M0+ 32bit 48MHz microcontroller(SAMD21G18) with 256KB Flash,32KB SRAM.
+* Flexible compatibility: Compatible with Arduino IDE.
+* Easy project operation: Breadboard-friendly.
+* Small size: As small as a thumb(20x17.5mm) for wearable devices and small projects.
+* Multiple development interfaces: 11 digital/analog pins, 10 PWM Pins, 1 DAC output, 1 SWD Bonding pad interface, 1 I2C interface, 1 UART interface, 1 SPI interface.
+
+![xiao](https://files.seeedstudio.com/wiki/Seeeduino-XIAO/img/Seeeduino-XIAO-preview-1.jpg)
+
 
 ### Adafruit ItsyBitsy nRF52840 Express
 
@@ -535,14 +561,6 @@ Custom, closed source (apparently) Pro Micro with USB-C board branded by https:/
 ![](https://keycapsss.com/media/image/67/a7/2d/puchi-c-pro-micro-atmega32u4-1.jpg)
 
 ![](https://keycapsss.com/media/image/0f/7e/0f/puchi-c-pinout-front.png)
-
-### Seeeduino XIAO
-
-Miniature Pro Micro clone with USB-C connector. Non-wireless Used in [Zaphod Lite](https://twitter.com/petejohanson/status/1454596075235459079) keyboard along with a GPIO expander (there are just too few GPIO pins for a keyboard).
-
-* https://wiki.seeedstudio.com/Seeeduino-XIAO/
-
-![xiao](https://files.seeedstudio.com/wiki/Seeeduino-XIAO/img/Seeeduino-XIAO-preview-1.jpg)
 
 ### Nuvoton-based
 
