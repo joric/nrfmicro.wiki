@@ -241,6 +241,8 @@ nRF52840-based with onboard Li-Po charger. 11 GPIO pins plus 2 NFC pins on the b
 * Rich interfaces: 1xUART, 1xI2C, 1xSPI, 1xNFC, 1xSWD, 11xGPIO(PWM), 6xADC
 * Single-sided components, surface mounting design
 
+Schematic is open source: https://files.seeedstudio.com/wiki/XIAO-BLE/Seeed-XIAO-nRF52840-v1.0-SCH.zip
+
 You can buy it here:
 
 * https://www.seeedstudio.com/Seeed-XIAO-BLE-nRF52840-p-5201.html ($10 for BLE, $16 for BLE sense with a mic)
