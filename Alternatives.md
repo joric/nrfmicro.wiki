@@ -248,7 +248,7 @@ nRF52840-based with onboard Li-Po charger. 11 GPIO pins plus 2 NFC pins on the b
 Schematic is open: https://files.seeedstudio.com/wiki/XIAO-BLE/Seeed-XIAO-nRF52840-v1.0-SCH.zip
 
 * MCU: nRF52840 (BLE) or ATSAMD21G18A-MU (wired)
-* Battery charger: BQ25100
+* Battery charger: BQ25100, uses battery divider 1M/510K (pins 0.31/AIN7, 0.14/pulldown)
 * Red charging LED (pin 0.16), common anode RGB LED (pins 0.26, 0.30, 0.06)
 * Switchable power source, uses P-MOS (1x0.35mm) and Schottky diode.
 * Low leak 3.3V regulator (XC6206P332MR)
