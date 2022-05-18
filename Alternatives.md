@@ -790,7 +790,7 @@ You can also make wired USB to QMK converter out of it:
 
 * https://geekhack.org/index.php?topic=69169.0 (Hasu's USB2USB converter, costs $80)
 * https://geekhack.org/index.php?topic=80421.0 (DIY from pro micro and USB host shield)
-* https://testchamber.one/posts/qmk-usb-usb-converter
+* https://testchamber.one/posts/qmk-usb-usb-converter (DIY instruction in Russian)
 
 Also see the infamous GH60 thread: https://geekhack.org/index.php?topic=40514
 
