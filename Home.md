@@ -44,8 +44,10 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 * A. It's NOT automated assembly compatible at all. It's just trying to be as thin as Pro Micro.
 * Q. **I'm designing my keyboard specifically for your controller, where to get footprints?**
 * A. Please stop. This board is nothing but a drop-in Pro Micro replacement, use Pro Micro footprints.
+* Q. **What are the B+ and B-? Are they the same pins as RAW and GND?**
+* A. Yes. It's charger pins for the battery, normally 4.2V. Never connect RAW to VCC. GND is common.
 * Q. **What are the EXT_VCC and EXT_GND? Are they the same pins as VCC and GND?**
-* A. Yes. It's power output-only, sofware-controlled to save battery (RGB LEDs draw up to 1 mA each when off).
+* A. Yes. It's 3.3V output, sofware-controlled to save battery (RGB LEDs draw up to 1 mA each when off).
 * Q. **What are you using to render pictures for GitHub?**
 * A. I used [kicadScripts](https://github.com/gregdavill/kicadScripts) both for pictures and gerbers, now I use [Kikit](https://github.com/yaqwsx/KiKit).
 
