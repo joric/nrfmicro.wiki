@@ -770,7 +770,7 @@ You can also make wired USB to QMK converter out of it:
 
 Also see the infamous GH60 thread: https://geekhack.org/index.php?topic=40514
 
-### Logitech Unifying Receiver
+#### Logitech Unifying Receiver
 
 A guy named [_spindle](https://www.reddit.com/user/_spindle) managed to reflash unifying reciever with a tmk-like firmware. You can't reverse-engineer Logitech firmware but you can just overwrite it if you need a compact receiver. He also used a couple of 328p and 24l01+ for the halves (you need 328p as a GPIO extender and a host for 24l01+). The Unifying Receiver uses nRF24LU1+ (single chip solution for compact USB dongles, 8051-based CPU with 16/32 kB FLASH, 512b RAM, he was able to flash his own [TMK fork](https://github.com/ahtn/tmk_keyboard/tree/wireless/keyboard/split_keyboard) on it).
 
@@ -785,7 +785,7 @@ There also were pathetic attempts such as Unigo66 https://geekhack.org/index.php
 
 ![unigo-66](https://user-images.githubusercontent.com/852547/145695083-8cf41c85-c9a7-4ae6-b4cb-57af4d5703b8.jpg)
 
-### Bluetosis
+#### Bluetosis
 
 Not a hardware but rather nRF51822 firmware that supports both Bluetooth host and RF (Gazell) protocol and can switch between them. Originally written for Mitosis, hence the name. Not QMK-compatible. Left half is RF, right half is BT+RF. True wireless, supports custom RF receiver as well. Does NOT support 24l01+ (Gazell only).
 
