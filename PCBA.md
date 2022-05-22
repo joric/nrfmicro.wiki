@@ -88,11 +88,11 @@ JLCPCB placement rendering ought to be better this time. I ditched PCB edge conn
 
 Ordered nRFNano 2.0 from ALLPCB for free (normally it costs $5 for 20 boards and $13 for stencil + shipping ~ $39 total):
 
-![nrfnano-20-footprint](https://user-images.githubusercontent.com/852547/169696826-43efe1d5-c7bc-42d2-8fce-c97052f3f04b.jpg)
-
 ![nrfnano-20-stencil](https://user-images.githubusercontent.com/852547/169696828-deac9e3f-73b7-4ce1-bd46-bc41dd3b761e.jpg)
 
-Got them in january 2022. Still couldn't find time to build and test them, too busy at work.
+![nrfnano-20-footprint](https://user-images.githubusercontent.com/852547/169696826-43efe1d5-c7bc-42d2-8fce-c97052f3f04b.jpg)
+
+Got them in january 2022. Got all components from Aliexpress. Still couldn't find time to build and test them, too busy at work.
 
 ##### nRFNano 2.0 BOM
 
