@@ -663,30 +663,6 @@ _We did it, everyone! SparkFun’s Artemis Module has earned approval from the F
 
 ![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/9/0/9/Artemis-Footprint.jpg)
 
-### Logitech Unifying Receiver
-
-A guy named [_spindle](https://www.reddit.com/user/_spindle) managed to reflash unifying reciever with a tmk-like firmware. You can't reverse-engineer Logitech firmware but you can just overwrite it if you need a compact receiver. He also used a couple of 328p and 24l01+ for the halves (you need 328p as a GPIO extender and a host for 24l01+). The Unifying Receiver uses nRF24LU1+ (single chip solution for compact USB dongles, 8051-based CPU with 16/32 kB FLASH, 512b RAM, he was able to flash his own [TMK fork](https://github.com/ahtn/tmk_keyboard/tree/wireless/keyboard/split_keyboard) on it).
-
-* https://www.reddit.com/r/MechanicalKeyboards/comments/57vf0w/photos_i_got_my_split_wireless_build_to_run_off_a/
-* https://www.reddit.com/r/MechanicalKeyboards/comments/4r13ab/modification_my_3way_split_keyboard_setup/
-* https://imgur.com/a/obCG2
-* https://github.com/ahtn/tmk_keyboard/tree/wireless/keyboard/split_keyboard
-
-![image](https://external-preview.redd.it/e8GlBaCFuiRSTHX2nTZzSc8Gj6CJJBHda-gshYcPR0A.jpg?width=995&auto=webp&s=99dc55541627699d87bea8561e82d6f19d6c48cd)
-
-There also were pathetic attempts such as Unigo66 https://geekhack.org/index.php?topic=97565 They used two unified receivers plugged in Hasu usb2usb adapter for the receiver part and two brand new Logitech k230 (cheapest keyboards they could find, about $25 each) broken and looted for the transmitter part. It didn't go well, there were a lot of complaints about bad reception and signal interference. They didn't modify the radio part, they just used MAX3421e USB host and Atmega32U4 with TMK on it to transcode HID USB traffic from two Logitech k230 controllers.
-
-![unigo-66](https://user-images.githubusercontent.com/852547/145695083-8cf41c85-c9a7-4ae6-b4cb-57af4d5703b8.jpg)
-
-### Bluetosis
-
-Not a hardware but rather nRF51822 firmware that supports both Bluetooth host and RF (Gazell) protocol and can switch between them. Originally written for Mitosis, hence the name. Not QMK-compatible. Left half is RF, right half is BT+RF. True wireless, supports custom RF receiver as well. Does NOT support 24l01+ (Gazell only).
-
-* https://github.com/joric/bluetosis
-* https://github.com/joric/bluetosis/wiki
-
-![bluetosis](https://repository-images.githubusercontent.com/144367289/d28ddb00-1761-11ea-96f8-3e8996c8989d)
-
 ## Bluetooth Adapters
 
 ### UART Bluetooth HID Adapters
@@ -793,6 +769,30 @@ You can also make wired USB to QMK converter out of it:
 * https://testchamber.one/posts/qmk-usb-usb-converter (DIY instruction in Russian)
 
 Also see the infamous GH60 thread: https://geekhack.org/index.php?topic=40514
+
+### Logitech Unifying Receiver
+
+A guy named [_spindle](https://www.reddit.com/user/_spindle) managed to reflash unifying reciever with a tmk-like firmware. You can't reverse-engineer Logitech firmware but you can just overwrite it if you need a compact receiver. He also used a couple of 328p and 24l01+ for the halves (you need 328p as a GPIO extender and a host for 24l01+). The Unifying Receiver uses nRF24LU1+ (single chip solution for compact USB dongles, 8051-based CPU with 16/32 kB FLASH, 512b RAM, he was able to flash his own [TMK fork](https://github.com/ahtn/tmk_keyboard/tree/wireless/keyboard/split_keyboard) on it).
+
+* https://www.reddit.com/r/MechanicalKeyboards/comments/57vf0w/photos_i_got_my_split_wireless_build_to_run_off_a/
+* https://www.reddit.com/r/MechanicalKeyboards/comments/4r13ab/modification_my_3way_split_keyboard_setup/
+* https://imgur.com/a/obCG2
+* https://github.com/ahtn/tmk_keyboard/tree/wireless/keyboard/split_keyboard
+
+![image](https://external-preview.redd.it/e8GlBaCFuiRSTHX2nTZzSc8Gj6CJJBHda-gshYcPR0A.jpg?width=995&auto=webp&s=99dc55541627699d87bea8561e82d6f19d6c48cd)
+
+There also were pathetic attempts such as Unigo66 https://geekhack.org/index.php?topic=97565 They used two unified receivers plugged in Hasu usb2usb adapter for the receiver part and two brand new Logitech k230 (cheapest keyboards they could find, about $25 each) broken and looted for the transmitter part. It didn't go well, there were a lot of complaints about bad reception and signal interference. They didn't modify the radio part, they just used MAX3421e USB host and Atmega32U4 with TMK on it to transcode HID USB traffic from two Logitech k230 controllers.
+
+![unigo-66](https://user-images.githubusercontent.com/852547/145695083-8cf41c85-c9a7-4ae6-b4cb-57af4d5703b8.jpg)
+
+### Bluetosis
+
+Not a hardware but rather nRF51822 firmware that supports both Bluetooth host and RF (Gazell) protocol and can switch between them. Originally written for Mitosis, hence the name. Not QMK-compatible. Left half is RF, right half is BT+RF. True wireless, supports custom RF receiver as well. Does NOT support 24l01+ (Gazell only).
+
+* https://github.com/joric/bluetosis
+* https://github.com/joric/bluetosis/wiki
+
+![bluetosis](https://repository-images.githubusercontent.com/144367289/d28ddb00-1761-11ea-96f8-3e8996c8989d)
 
 ## References
 
