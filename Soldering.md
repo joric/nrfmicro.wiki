@@ -27,7 +27,7 @@ Soldering with a stencil and a fan (nRFMicro 1.3 assembly and testing):
 
 My latest way to solder the modules is to use stencil, soldering paste and a hot air reflow gun but I still have to fix all the inner pads with T12-ILS tip because hot air gun can't heat up the PCB evenly so it ends resting on a cold paste underneath. You can use either a reflow oven or a heating plate, you won't need to fix the board then. 
 
-Soldering with a [BGA Demolition](https://www.aliexpress.com/item/1005002074028476.html) device (nRFMicro 1.4 PCB connector version):
+Soldering with a [BGA Demolition](https://aliexpress.ru/wholesale?SearchText=bga%20demolition) device (nRFMicro 1.4 PCB connector version):
 
 [![](http://img.youtube.com/vi/d9fXjE2FuQg/hqdefault.jpg)](https://youtu.be/d9fXjE2FuQg)
 
