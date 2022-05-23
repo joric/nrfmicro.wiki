@@ -21,7 +21,15 @@ Modules might need sanding off ~0.1 mm from the sides before soldering. They are
 
 Inner pads use through-holes for hand-soldering. Pre-tin and flux all the pads both on the module and the PCB. Use solder wick to remove excess solder and level the module. After soldering the outer pads, add solder to the inner pads from the other side. If there's no connection, reach the pad with a fine soldering tip (e.g. T12-ILS) through the hole and add more solder and flux if needed (you can also use a thin wire, e.g. diode leg to scrape the pad surface via the hole, it usually helps).
 
+Soldering with a stencil and a fan (nRFMicro 1.3 assembly and testing):
+
+[![](http://img.youtube.com/vi/HHN1oMOVxyI/hqdefault.jpg)](https://youtu.be/HHN1oMOVxyI)
+
 My latest way to solder the modules is to use stencil, soldering paste and a hot air reflow gun but I still have to fix all the inner pads with T12-ILS tip because hot air gun can't heat up the PCB evenly so it ends resting on a cold paste underneath. You can use either a reflow oven or a heating plate, you won't need to fix the board then. 
+
+Soldering with a [BGA Demolition](https://www.aliexpress.com/item/1005002074028476.html) device (nRFMicro 1.4 PCB connector version):
+
+[![](http://img.youtube.com/vi/d9fXjE2FuQg/hqdefault.jpg)](https://youtu.be/d9fXjE2FuQg)
 
 #### Connect Underpads
 
@@ -103,16 +111,6 @@ I use NC-559-ASM flux (it apparently has 2M resistance but I had no problems), a
 #### Pinecil
 
 Regarding Pinecil iron: https://wiki.pine64.org/wiki/Pinecil *After some heated discussion on the discussion group, it was decided that it would be downgraded to 12-21V.* Pinecil DC goes through USB-PD which is rated to 21V max. There's a hardware mod, you just need to cut one trace on the  PCB, and then you will have a 24V capable Pinecil. Cut the trace in one spot anywhere between the red arrows and you will have a 24V Pinecil, see photo [here](https://user-images.githubusercontent.com/852547/152982613-67f20937-dec9-40f7-b471-07d20916f4c3.jpg) ([discord](https://discord.com/channels/463237927984693259/769635442969542676/940573979054317620)).
-
-## Videos
-
-Soldering with a stencil and a fan (nRFMicro 1.3 assembly and testing):
-
-[![](http://img.youtube.com/vi/HHN1oMOVxyI/hqdefault.jpg)](https://youtu.be/HHN1oMOVxyI)
-
-Soldering with a [BGA Demolition](https://www.aliexpress.com/item/1005002074028476.html) device (nRFMicro 1.4 PCB connector version):
-
-[![](http://img.youtube.com/vi/d9fXjE2FuQg/hqdefault.jpg)](https://youtu.be/d9fXjE2FuQg)
 
 ## References
 
