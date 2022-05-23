@@ -1,6 +1,6 @@
 Please don't miss the [[Soldering#testing]] section about testing the soldering on the module, it's super important!
 
-## Guidest
+## Guides
 
 * https://likipiki.gitlab.io/posts/nrfbuild/ Гайд по сборке NRFMicro 1.4 (russian)
 * [Getting nRFMicro to work](https://gist.github.com/ramonimbao/46084d633f37828eec351433d4ecaaa7) (from https://rmi-kb.com)
