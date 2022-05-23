@@ -31,6 +31,8 @@ Album with experimental branches: https://imgur.com/a/9GKIXj0
 
 Aliexpress Saver shipping is combined with the Standard shipping now, so use Saver where possible to get everyhing at once.
 
+Most of the parts are from the same shop (Vanxy) so you don't really have to pay extra for shipping.
+
 This revision essentially uses nRFMicro-1.3 components plus a red LED for the charger and an optional crystal.
 
 There's currently a shortage of 2G4M08S1C modules, see [[Components#alternative-modules]].
