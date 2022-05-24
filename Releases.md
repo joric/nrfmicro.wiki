@@ -30,12 +30,9 @@ Album with experimental branches: https://imgur.com/a/9GKIXj0
 ### Bill of materials
 
 Aliexpress Saver shipping is combined with the Standard shipping now, so use Saver where possible to get everyhing at once.
+Most of the stuff is from the same shop (Vanxy) so you don't really have to pay extra for shipping.
 
-Most of the parts are from the same shop (Vanxy) so you don't really have to pay extra for shipping.
-
-This revision essentially uses nRFMicro-1.3 components plus a red LED for the charger and an optional crystal.
-
-There's currently a shortage of 2G4M08S1C modules, see [[Components#alternative-modules]].
+* There's currently a shortage of 2G4M08S1C modules, see [[Components#alternative-modules]].
 
 Name | LCSC PN | Qty | Package | Value | Description | Aliexpress
 ---|---|:-:|---|---|---|---
@@ -55,6 +52,7 @@ U2   |C51118 |1|SOT-23-5|AP2112K-3.3|VCC Regulator|[$0.81 / 10](https://www.alie
 U3   |C32574 |1|SOT-23-5|TP4054|Li-Po Charger |[$0.60 / 20](https://www.aliexpress.com/item/32714940184.html)
 X1   |C93230|1|1610|32.768 kHz|Crystal (opt.)|[$3.37 / 10](https://www.aliexpress.com/item/33012635917.html)
 
+* This revision essentially uses nRFMicro-1.3 components plus a red LED for the charger and an optional crystal.
 * Note the 0.8 mm PCB option (requires 0.8 mm USB-C) makes the board 0.25 mm thinner but super-fragile.
 * This BOM was made backward compatible so you could reuse old components. You can improve the board using with more expensive substitute components from the [[Components]] article. E.g. XC6220 gives you just 8 uA quescent current instead of 55 uA as with AP2112. Also there are better diodes, e.g. BAT60B is 3A instead of 350 mA as 1N5819.
 
