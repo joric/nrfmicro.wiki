@@ -237,7 +237,7 @@ switch to the power bus. The only source of power on the keyboard is the keyboar
 
 It's either EXT_VCC or EXT_GND, not both. Note keyswitch matrix works no matter what, because it's wired directly to gpio pins.
 
-#### P-MOSFET-based switch for EXT_VCC
+### P-MOSFET-based switch for EXT_VCC
 
 You could try disabling external VCC bus with a P-MOSFET. The 2M pull-down resistor keeps the switch open by default. There's a tradeoff in battery leak (I = 3.3V/2M = ~1.65 uA) vs mosfet opening time (t = 3nC/3.3V*2M = ~1800uS) for the 2M resistor.
 
@@ -247,7 +247,7 @@ TL;DR: this switch works in reverse, high level on the POWER_PIN sets low level 
 
 ![](https://i.imgur.com/x4iiw9G.jpg)
 
-#### N-MOSFET-based switch for EXT_GND
+### N-MOSFET-based switch for EXT_GND
 
 nRFMicro boards prior to 1.2 were cutting off external GND (not VCC). The schematic (taken from Hasu Alt controller) is somewhat flawed, it leaks current if the pin is not in the Hi-Z state (set the pin to input to save power). You can significantly reduce battery leak with 100K, 1M or even 2M resistor.
 
