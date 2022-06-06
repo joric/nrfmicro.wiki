@@ -214,7 +214,7 @@ Sadly MCP73811 are kind of rare and expensive, the cheapest I could find cost $0
 
 * Nicenano V2 and Mikoto use BQ24075 in VQFN-16 package.
 
-### RGB
+## RGB
 
 RGB is fully supported by [[ZMK]] now. Video:
 
@@ -265,7 +265,7 @@ You can replace R = 10K with R = 2M (gate charge q = 3nС max, at Vgs = 4.5V). A
 ![](https://i.imgur.com/iUnn78r.jpg)
 
 
-#### LDO-based switch (EN pin)
+### LDO-based switch (EN pin)
 
 Another possible solution is to use a single 3.3V or 5V LDO (Low Dropout Regulator) to control VCC output. There's EN pin on the regulator that enables output voltage at a logical High, so you get both regulated output and a trigger without pull-up resistors. The problem is to use it you would need a second LDO (or use an internal LDO if any) to power MCU separately.
 
@@ -273,7 +273,7 @@ You can use AP2112K-3.3-TRG1 in SOT-23-5 package, they cost just $6 for 100 pcs,
 
 * https://www.aliexpress.com/item/32527338845.html (AP2112K-3.3, $6 for 100 pcs, marked 4A2D, probably XC6204)
 
-#### Other methods
+### Other methods
 
 You can also try adding power switching circuit to the keyboard. It could be problematic but possible to cut through the VCC line for the LEDs on the keyboard and to add a digital switch. You can cut off the OLED screen as well.
 
@@ -335,7 +335,7 @@ SC1301A/B.
 
 Possible LDO solution in SOT-23-5: AP2112K-3.3-TRG1, XC6220B331MR-G, generally all the LDO regulators with the EN pin.
 
-#### Diode overheating issue
+### Diode overheating issue
 
 **Upd.** Apparently diode is not responsible that much, see [even I connect 1N5819W(SOD123) directly to these two pad, the board still hot while I turn on the RGB](https://discord.com/channels/675924128108118016/718844332760760422/896350518853664788).
 
@@ -371,7 +371,6 @@ Also see related issue here:
 Also read the story about the old Elite-C thing, bad diode choice (good read):
 
 * https://medium.com/@keebio/the-case-of-the-wayward-elite-c-73f0fd691f88
-
 
 ## Battery Life
 
