@@ -44,7 +44,7 @@ You could try 5mm rather than 3.5mm to account for 3mm battery with USB socket o
 
 ![](https://ae01.alicdn.com/kf/HTB1_JLevbZnBKNjSZFhq6A.oXXa4/10PCS-2-54mm-1X40P-Female-Header-Single-Row-Straight-0-1-Pitch-40-Pin-3-5mm.jpg)
 
-They are all compatible with the PLS pins you usually get with Pro Micros by default:
+They are all compatible with the PLS pins you usually get with Pro Micros (you don't need the plastic headers though):
 
 ![MICRO-MINI-TYPE-C-USB-Pro-Micro-for-arduino-ATmega32U4-5V-16MHz-Module-with-2-row](https://user-images.githubusercontent.com/852547/174649350-98c0a551-6ea1-421a-b4d6-9a8155b3de09.jpg)
 
