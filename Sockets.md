@@ -46,7 +46,7 @@ You could try 5mm rather than 3.5mm to account for 3mm battery with USB socket o
 
 They are all compatible with the PLS pins you usually get with Pro Micros by default:
 
-![PBS pins](https://user-images.githubusercontent.com/852547/174558887-29e48360-1248-40fd-b84d-5ecbd87e3de3.jpg)
+![PLS pins](https://user-images.githubusercontent.com/852547/174649160-7c36ad33-d625-4377-88e8-2b5a7727b142.jpg)
 
 ## Millmax Low Profile
 
