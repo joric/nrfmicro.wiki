@@ -27,10 +27,10 @@ Don't use the plastic headers, pull out the pins and throw the rest out. I usual
 
 Most 40-pin headers have thick barrel-like profile machined pins (the thinnest part of the barrel is 1.5mm) so they don't fit:
 
-* https://www.aliexpress.com/item/32740192299.html (don't buy these
+* https://www.aliexpress.com/item/32740192299.html (don't buy these)
 * https://www.aliexpress.com/item/32803164240.html (don't buy these also)
 
-**DO NOT BUY THEM**
+**DO NOT BUY THEM!!!**
 
 ![](https://i.imgur.com/LBjWf2R.jpg)
 
