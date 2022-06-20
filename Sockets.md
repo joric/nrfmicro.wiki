@@ -41,6 +41,8 @@ They are all compatible with the PLS pins you usually get with Pro Micros by def
 
 ## Millmax Low Profile
 
+Those are really expensive and overall pretty shitty. Not recommended.
+
 * https://keycapsss.com/keyboard-parts/parts/100/single-row-socket-headers-pins-mill-max-series-315
 
 Mill max pins are pretty expensive (about $5 for 50 pins, shipping is not included). Pins are 0.51 x 6.35 mm:
