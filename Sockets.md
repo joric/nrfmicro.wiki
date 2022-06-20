@@ -129,7 +129,7 @@ Headers are just 2.5mm tall, topmount USB-C is 3.2 mm tall so headers are not ta
 
 ![too-long-too-tall](https://user-images.githubusercontent.com/852547/147670009-314b38bb-9cba-451c-851f-efcb4b782c8d.jpg)
 
-## Millmax
+## Millmax 7305/0305
 
 CAUTION! Millmax/Holtite/Rivets only work for holes >=1.5mm, Corne uses just 0.85mm for Pro Micro.
 
