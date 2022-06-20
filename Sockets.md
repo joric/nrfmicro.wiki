@@ -25,7 +25,17 @@ Don't use the plastic headers, pull out the pins and throw the rest out. I usual
 
 ![pins](https://user-images.githubusercontent.com/852547/134752770-df31e2d4-cf82-4b01-af16-f50cb5e5af5f.jpg)
 
-You can also buy pins along with millmax low profile sockets here:
+## Dupont (PBS) headers
+
+Those sockets work with regular square PLS pins. Also ompatible with PBD/PLD (double row) and BLS/BLD crimp connectors.
+
+* https://www.aliexpress.com/item/32888288845.html (3.5mm sockets for regular PLS square pins, used them for ProMicros)
+
+You could try 5mm rather than 3.5mm to account for 3mm battery with USB socket on top but 3.5mm hold fine too.
+
+![](https://ae01.alicdn.com/kf/HTB1_JLevbZnBKNjSZFhq6A.oXXa4/10PCS-2-54mm-1X40P-Female-Header-Single-Row-Straight-0-1-Pitch-40-Pin-3-5mm.jpg)
+
+## Millmax Low Profile
 
 * https://keycapsss.com/keyboard-parts/parts/100/single-row-socket-headers-pins-mill-max-series-315
 
@@ -70,16 +80,6 @@ Super-low-profile sockets for 0.45 - 0.51mm pins max, min outer diameter is 1mm.
 ![peel-a-way](https://user-images.githubusercontent.com/852547/166153912-e11fb88a-720a-41f9-a8a5-9add0ff6d9ea.jpg)
 
 **Peel-A-Way are NOT RGBW pins compatible as well. They need 0.51 mm pins max, RGBW pins are 0.6 mm.**
-
-## Dupont (PBS) headers
-
-Those sockets work with regular square PLS pins. Also ompatible with PBD/PLD (double row) and BLS/BLD crimp connectors.
-
-* https://www.aliexpress.com/item/32888288845.html (3.5mm sockets for regular PLS square pins, used them for ProMicros)
-
-You could try 5mm rather than 3.5mm to account for 3mm battery with USB socket on top but 3.5mm hold fine too.
-
-![](https://ae01.alicdn.com/kf/HTB1_JLevbZnBKNjSZFhq6A.oXXa4/10PCS-2-54mm-1X40P-Female-Header-Single-Row-Straight-0-1-Pitch-40-Pin-3-5mm.jpg)
 
 ## Spring Pin Headers
 
