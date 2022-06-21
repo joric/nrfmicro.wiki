@@ -25,7 +25,7 @@ Don't use the plastic headers, pull out the pins and throw the rest out. I usual
 
 ![pins](https://user-images.githubusercontent.com/852547/134752770-df31e2d4-cf82-4b01-af16-f50cb5e5af5f.jpg)
 
-You solder them like this (not the best picture and not mine, but you got the idea):
+You solder them like this (not the best picture and not mine, but you got the idea, [sauce](https://discord.com/channels/719497620560543766/785533287049330729/978830443526881290)):
 
 ![corne-solder](https://user-images.githubusercontent.com/852547/174740492-32fb7888-8eab-4471-bb17-55e966312ed4.jpg)
 
