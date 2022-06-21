@@ -54,7 +54,7 @@ They are all compatible with the PLS pins you usually get with Pro Micros (you w
 
 ## Millmax Low Profile
 
-Those are really expensive and overall pretty shitty. Not recommended.
+Those are really expensive and may be too low profile (301230 battery needs 1mm more clearance). Not recommended.
 
 * https://keycapsss.com/keyboard-parts/parts/100/single-row-socket-headers-pins-mill-max-series-315
 
