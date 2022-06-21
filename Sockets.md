@@ -135,9 +135,9 @@ Headers are just 2.5mm tall, topmount USB-C is 3.2 mm tall so headers are not ta
 
 ## Millmax 7305/0305
 
-CAUTION! Millmax/Holtite/Rivets only work for holes >=1.5mm, Corne uses just 0.85mm for Pro Micro.
+Millmax are mostly used FOR SWITCHES (not Pro Micros). Sometimes cost more than switches (you need two per switch).
 
-Millmax are expensive sockets mostly used for switches. Sometimes cost more than switches (you need two per switch).
+**CAUTION! Millmax/Holtite/Rivets only work for holes >=1.5mm, Corne uses just 0.85mm for Pro Micro.**
 
 * https://keycapsss.com/keyboard-parts/parts/73/mill-max-0305-holtite-for-switches-hotswap-sockets ($0.20 a pcs)
 
