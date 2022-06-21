@@ -31,7 +31,7 @@ You solder them like this (don't mind the gap, not the best picture and not mine
 
 You may also use diode legs as in this video (make sure diode legs are thick enough to hold reliably):
 
-[![](http://img.youtube.com/vi/l7OQ1A3-x5I/hqdefault.jpg)](https://youtu.be/l7OQ1A3-x5I)
+[![](http://img.youtube.com/vi/l7OQ1A3-x5I/maxresdefault.jpg)](https://youtu.be/l7OQ1A3-x5I)
 
 Most 40-pin headers have thick barrel-like profile machined pins (the thinnest part of the barrel is 1.5mm) so they don't fit:
 
