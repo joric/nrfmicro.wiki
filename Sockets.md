@@ -3,7 +3,7 @@ This article is about nRFMicro socketing. Read the [[Batteries]] article about s
 ## Machine Pin Socket
 
 I mostly use these for all my keyboard builds. They are 4.5mm tall sockets, perfect for 301230 [[Batteries]].
-
+3
 * https://www.aliexpress.com/item/32980406694.html (black ones, $1.75 for 10 pcs + shipping)
 * https://www.aliexpress.com/item/32758270537.html (white ones, if you got white PCBs)
 
@@ -56,7 +56,7 @@ They are all compatible with the PLS pins you usually get with Pro Micros (you w
 
 ![MICRO-MINI-TYPE-C-USB-Pro-Micro-for-arduino-ATmega32U4-5V-16MHz-Module-with-2-row](https://user-images.githubusercontent.com/852547/174649350-98c0a551-6ea1-421a-b4d6-9a8155b3de09.jpg)
 
-Video (3.5 mm is a little bit too low if you mount nRFMicro upside down, but you can close the gap with headers):
+Video:
 
 [![](https://i.imgur.com/ZJabnat.jpg)](https://youtu.be/CsANtp6a3YU?t=166)
 
