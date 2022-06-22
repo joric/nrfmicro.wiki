@@ -56,7 +56,7 @@ They are all compatible with the PLS pins you usually get with Pro Micros (you w
 
 ![MICRO-MINI-TYPE-C-USB-Pro-Micro-for-arduino-ATmega32U4-5V-16MHz-Module-with-2-row](https://user-images.githubusercontent.com/852547/174649350-98c0a551-6ea1-421a-b4d6-9a8155b3de09.jpg)
 
-Video:
+Video (this one uses nRFMicro with shielding, but you usually mount it upside down, so there will be a little gap):
 
 [![](https://i.imgur.com/ZJabnat.jpg)](https://youtu.be/CsANtp6a3YU?t=166)
 
