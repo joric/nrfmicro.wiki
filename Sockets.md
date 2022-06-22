@@ -29,7 +29,7 @@ You solder like this to use 10 mm standoffs for the OLED cover (picture is [not 
 
 ![corne-solder](https://user-images.githubusercontent.com/852547/174740492-32fb7888-8eab-4471-bb17-55e966312ed4.jpg)
 
-You may also use diode legs as in this video (make sure they are thick enough to hold reliably, most of them are too thin):
+You may also use diode legs as in this video (make sure they are thick enough to hold reliably, most of them are too flimsy):
 
 [![](http://img.youtube.com/vi/l7OQ1A3-x5I/maxresdefault.jpg)](https://youtu.be/l7OQ1A3-x5I)
 
