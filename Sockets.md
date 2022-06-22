@@ -58,7 +58,7 @@ They are all compatible with the PLS pins you usually get with Pro Micros (you w
 
 Video (you usually mount nRFMicro upside down, so there may be a gap where battery meets the controller, try 5mm sockets):
 
-[![](https://i.imgur.com/ZJabnat.jpg)](https://youtu.be/CsANtp6a3YU?t=166)
+[![](https://i.imgur.com/ZJabnat.jpg)](https://youtu.be/CsANtp6a3YU?t=184)
 
 ## Millmax Low Profile
 
