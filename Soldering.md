@@ -13,7 +13,7 @@ USB connector solders just fine with a drag-soldering technique. Spread a small 
 
 ### Trimming the module
 
-Modules might need sanding off ~0.1 mm from the sides before soldering. They are a little bit too wide ([picture](https://i.imgur.com/0ePD3N0.jpg)) to fit between two PLC headers when the board is flipped.
+Modules might need sanding off ~0.1 mm from the sides before soldering. They are a little bit too wide ([picture](https://user-images.githubusercontent.com/852547/175787685-fa2f4721-6c3e-4ae3-b363-ba976c31bc06.jpg)) to fit between two PLC headers when the board is flipped.
 
 [![](http://img.youtube.com/vi/ckfX9zsFPag/hqdefault.jpg)](https://youtu.be/ckfX9zsFPag)
 
