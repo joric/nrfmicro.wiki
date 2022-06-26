@@ -62,7 +62,7 @@ Video (you usually mount nRFMicro upside down, so there may be a gap where batte
 
 ## Millmax Low Profile
 
-Those are really expensive and may be too low profile (301230 battery may need more clearance).
+Those are really expensive and may be too low profile (301230 battery needs more clearance).
 
 * https://keycapsss.com/keyboard-parts/parts/100/single-row-socket-headers-pins-mill-max-series-315
 
