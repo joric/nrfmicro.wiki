@@ -799,6 +799,10 @@ There also were pathetic attempts such as Unigo66 https://geekhack.org/index.php
 
 ![unigo-66](https://user-images.githubusercontent.com/852547/145695083-8cf41c85-c9a7-4ae6-b4cb-57af4d5703b8.jpg)
 
+Video (This wireless split is wireless junk):
+
+[![](http://img.youtube.com/vi/pcNMLgUGfqg/maxresdefault.jpg)](https://youtu.be/pcNMLgUGfqg)
+
 There's also a true reverse-engineered firmware that works with real unified receivers (New!)
 
 * https://github.com/bilogic/logitech-unifying-device
