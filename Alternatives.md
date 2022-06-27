@@ -430,6 +430,10 @@ nRF52840-based, 18x13.5x1.6mm, sells for $10.11 ($5 on alibaba). Very interestin
 
 ![](https://i.imgur.com/LXunUEr.jpg)
 
+Note that Holyot already has the DC-DC inductivity soldered in so you don't need to solder 3V LDO. If you want to run off a raw module, don't buy E73, buy Holyot.
+
+![image](https://user-images.githubusercontent.com/852547/175941650-385f4d05-44d4-4e5c-af34-02b7c1d4c98c.png)
+
 ### SKYLAB SKB501
 
 nRF52840-based, 13.7x14.7mm, sells for $8.53 ($6 in bulks)
