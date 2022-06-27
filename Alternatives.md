@@ -707,6 +707,16 @@ It's probably also possible to use Adafruit Bluefruit LE UART Friend HID firmare
 
 ![](https://camo.githubusercontent.com/d104dc332aefb140ace2daaeed75c64e2acbe8c2a4a165300b04be27991e006e/68747470733a2f2f692e696d6775722e636f6d2f447267636e45692e6a7067)
 
+#### Bluetosis
+
+Not a hardware but rather nRF51822 firmware that supports both Bluetooth host and RF (Gazell) protocol and can switch between them. Originally written for Mitosis, hence the name. Not QMK-compatible. Left half is RF, right half is BT+RF. True wireless, supports custom RF receiver as well. Does NOT support 24l01+ (Gazell only).
+
+* https://github.com/joric/bluetosis
+* https://github.com/joric/bluetosis/wiki
+
+![bluetosis](https://repository-images.githubusercontent.com/144367289/d28ddb00-1761-11ea-96f8-3e8996c8989d)
+
+
 ### USB-to-BT Bluetooth Adapters
 
 The USB host-based adapters are the last resort if you don't have access to the controller or do not want to open the keyboard. You could do much better with UART Bluetooth HID modules, as they don't use USB, they don't need 3.3V to 5V boost converter and much more battery friendly.
@@ -792,15 +802,6 @@ There also were pathetic attempts such as Unigo66 https://geekhack.org/index.php
 There's also a true reverse-engineered firmware that works with real unified receivers (New!)
 
 * https://github.com/bilogic/logitech-unifying-device
-
-#### Bluetosis
-
-Not a hardware but rather nRF51822 firmware that supports both Bluetooth host and RF (Gazell) protocol and can switch between them. Originally written for Mitosis, hence the name. Not QMK-compatible. Left half is RF, right half is BT+RF. True wireless, supports custom RF receiver as well. Does NOT support 24l01+ (Gazell only).
-
-* https://github.com/joric/bluetosis
-* https://github.com/joric/bluetosis/wiki
-
-![bluetosis](https://repository-images.githubusercontent.com/144367289/d28ddb00-1761-11ea-96f8-3e8996c8989d)
 
 ## References
 
