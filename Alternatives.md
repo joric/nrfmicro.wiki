@@ -789,6 +789,10 @@ There also were pathetic attempts such as Unigo66 https://geekhack.org/index.php
 
 ![unigo-66](https://user-images.githubusercontent.com/852547/145695083-8cf41c85-c9a7-4ae6-b4cb-57af4d5703b8.jpg)
 
+There's also a true reverse-engineered firmware that works with real unified receivers (New!)
+
+* https://github.com/bilogic/logitech-unifying-device
+
 #### Bluetosis
 
 Not a hardware but rather nRF51822 firmware that supports both Bluetooth host and RF (Gazell) protocol and can switch between them. Originally written for Mitosis, hence the name. Not QMK-compatible. Left half is RF, right half is BT+RF. True wireless, supports custom RF receiver as well. Does NOT support 24l01+ (Gazell only).
