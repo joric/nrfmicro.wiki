@@ -813,6 +813,8 @@ Unigo66 MCU and components (I guess this nRF24LE1 was desoldered from k320 unles
 
 ![unigo66](https://user-images.githubusercontent.com/852547/175961348-04cb65c0-36d3-40ee-93a8-5b0ec202fa20.jpg)
 
+* https://hackaday.com/2021/06/04/an-exercise-in-firmware-dumping-with-the-greatfet (dumping nRF24LE1)
+
 ##### Unified Firmware
 
 There's also a true reverse-engineered firmware that works with real unified receivers (New!)
