@@ -2,7 +2,7 @@
 
 Non chargeable batteries (CR2032, AA, etc.) are usually a better choice. They have larger capacity (e.g. CR2032 is 250 mAh as opposed to LIR2032 with 45 mAh, AA batteries are typically 2500 mAh, and smaller than similar Li-Po), they have no thermal runaway issue (i.e. explosion), they also have much smaller drain and they last much longer than a fully charged Li-Po.
 
-You could use non-chargeable batteries with nRFMicro as well, setting PROG to float (disconnected) is the official way of disabling the charger. Some nRFMicro revisions can disable the charger in software (e.g. nRFMicro 1.3), other versions need desoldering the PROG resistor (10K).
+You could use non-chargeable batteries with nRFMicro, setting PROG to float (disconnected) is the official way of disabling the charger. Some nRFMicro revisions can disable the charger in software (e.g. nRFMicro 1.3), other versions need desoldering the PROG resistor (10K).
 
 ## Chargeable batteries
 
