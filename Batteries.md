@@ -52,22 +52,6 @@ The battery pack is open-source, see https://github.com/jpconstantineau/NRF52-Bo
 
 ![lir2032](https://user-images.githubusercontent.com/852547/136074046-940e47d6-83c0-4f02-a26a-fc3992da75ee.jpg)
 
-#### 03962A Charger
-
-Neither TP4054 nor BQ24072 (introduced in nicenano V2) provide overdischarge protection. BQ24072 [provides short-circuit protection](https://e2e.ti.com/support/power-management-group/power-management/f/power-management-forum/742371/bq24072-battery-over-discharge-shutdown) but not the overdischarge protection. The discharge limit for the unprotected 18650s (or coin cells) is 2.5V. If they go lower it causes permanent damage to the cell. Even worse, if you don't realize you severely overdischarged a Li-Ion cell and try to recharge it, there's a significant chance of thermal runaway (explosion). Li-Po packs are safe but not the coin cells.
-
-The 03962A schematic provides both overcharge and overdischarge protection with DW01A, R3 is RProg (charging current):
-
-![03962A-schematic](https://www.best-microcontroller-projects.com/image-files/tp4056-breakout-boad-schematic-enh.jpg)
-
-* Overdischarge protection IC is DW01A: https://www.best-microcontroller-projects.com/dw01a.html
-
-You can use 03962A charger for LIR2032s either, but you must to replace RProg. TP4056 current is calculated differently from TP4054, it's `Icharge = 1200V/Rprog`, so closest R is 34K (you can buy 33K) at 35 mA.
-
-![charger](https://user-images.githubusercontent.com/852547/136074068-6f8b8e7f-edb2-44a1-bdb8-11167ddd5a0f.jpg)
-
-* http://www.dothediy.com/2018/08/dual-lir2032-charger.html
-
 ### Cellphone Batteries
 
 You can use Li-Po/Li-Ion batteries from the old phones, they have about the same chemistry as Li-Po packs and the same protection circuit. Just solder to + and - terminals, ignore the third one (it's usually 1-wire interface for the battery info). You can't use NiMh/NiCd batteries because they are not compatible with the Li-Po charger. All newer batteries (e.g. starting from Nokia BL 5C/6C) should work.
@@ -95,6 +79,22 @@ nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_PULLDOWN); // onboard resistor and 13K
 ```
 
 ![](https://i.imgur.com/BFLW5bb.jpg)
+
+#### 03962A Charger
+
+Neither TP4054 nor BQ24072 (introduced in nicenano V2) provide overdischarge protection. BQ24072 [provides short-circuit protection](https://e2e.ti.com/support/power-management-group/power-management/f/power-management-forum/742371/bq24072-battery-over-discharge-shutdown) but not the overdischarge protection. The discharge limit for the unprotected 18650s (or coin cells) is 2.5V. If they go lower it causes permanent damage to the cell. Even worse, if you don't realize you severely overdischarged a Li-Ion cell and try to recharge it, there's a significant chance of thermal runaway (explosion). Li-Po packs are safe but not the coin cells.
+
+The 03962A schematic provides both overcharge and overdischarge protection with DW01A, R3 is RProg (charging current):
+
+![03962A-schematic](https://www.best-microcontroller-projects.com/image-files/tp4056-breakout-boad-schematic-enh.jpg)
+
+* Overdischarge protection IC is DW01A: https://www.best-microcontroller-projects.com/dw01a.html
+
+You can use 03962A charger for LIR2032s either, but you must to replace RProg. TP4056 current is calculated differently from TP4054, it's `Icharge = 1200V/Rprog`, so closest R is 34K (you can buy 33K) at 35 mA.
+
+![charger](https://user-images.githubusercontent.com/852547/136074068-6f8b8e7f-edb2-44a1-bdb8-11167ddd5a0f.jpg)
+
+* http://www.dothediy.com/2018/08/dual-lir2032-charger.html
 
 
 ### Measuring battery capacity
