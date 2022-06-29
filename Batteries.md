@@ -98,7 +98,7 @@ You can use 03962A charger for LIR2032s either, but you must to replace RProg. T
 
 * http://www.dothediy.com/2018/08/dual-lir2032-charger.html
 
-You can use that as an external charger for LIR2032 or 18650s batteries.
+You can use that as an external charger for LIR2032 or 18650s batteries. You would have to disable the built-in nRFMicro charger by desoldering the PROG resistion and route VBUS separately using provided VBUS/GND pins, then solder the battery and the charger to the B+/B- pins.
 
 ### Measuring battery capacity
 
