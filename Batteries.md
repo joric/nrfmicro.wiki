@@ -6,7 +6,7 @@ You could use non-chargeable batteries with nRFMicro, setting PROG to float (dis
 
 ## Chargeable batteries
 
-This section only covers Li-Po batteries. Other batteries such as Ni-Mh, Ni-Cd, Li-Fe-Po use different charging current and voltage, I'm not using those.
+This section only covers Li-Po batteries. Other batteries such as Ni-Mh, Ni-Cd, Li-Fe-Po, etc. use different charging current and voltage, I'm not using those.
 
 ### 301230
 
