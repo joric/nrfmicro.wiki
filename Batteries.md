@@ -1,6 +1,6 @@
 ## Non-chargeable batteries
 
-Non chargeable batteries (CR2032, AA, etc.) are usually a better choice. They usually have larger capacity (e.g. CR2032 is 250 mAh as opposed to LIR2032 with 45 mAh, AA batteries are typically 2500 mAh, same as large Li-Po), they have no thermal runaway issue (i.e. explosion), they also have much smaller leak so they last longer than a fully charged Li-Po.
+Non chargeable batteries (CR2032, AA, etc.) are usually a better choice. They have larger capacity at the same volume (e.g. CR2032 is 250 mAh as opposed to LIR2032 with 45 mAh, AA batteries are typically 2500 mAh, same as large Li-Po), they have no thermal runaway issue (i.e. explosion), they also have much smaller leak so they last longer than a fully charged Li-Po.
 
 Setting PROG pin to float (disconnected) is the official way of disabling the nRFMicro charger. Some nRFMicro revisions can disable the charger in software (e.g. nRFMicro 1.3), other versions (nRFMicro 1.4) need desoldering the PROG resistor (10K).
 
