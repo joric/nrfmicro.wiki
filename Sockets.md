@@ -36,7 +36,7 @@ You may also use diode legs as in this video (make sure they are thick enough to
 You can cut your own needle pins from 0.5-0.6 mm brass wire (0.6mm pins hold a little bit better).
 Careful about buying the "Gold Color" decorative wire ([this one](https://www.aliexpress.com/item/32757090678.html)), it's lacquered and non-conductive until you scrape the gold paint off it. Search for H62 brass wire or phosphor bronze wire.
 
-* https://www.aliexpress.com/item/32826904328.html 0.5mm industrial H62 brass wire, good quality, $1 per meter
+* https://www.aliexpress.com/item/32826904328.html 0.5mm industrial H62 brass wire, tested, good quality, $1 per meter
 
 ![image](https://user-images.githubusercontent.com/852547/124357482-0dedd580-dc35-11eb-9eb4-4f0580bc63d2.png)
 
