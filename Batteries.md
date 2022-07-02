@@ -6,7 +6,7 @@ Setting PROG pin to float (disconnected) is the official way of disabling the nR
 
 ## Chargeable batteries
 
-This section only covers Li-Po/Li-Ion batteries. Other batteries such as Ni-Mh, Ni-Cd, Li-Fe-Po, etc. use different charging current and voltage, I'm not using those, nRFMicro charger doesn't support them.
+This section only covers Li-Po/Li-Ion batteries. Other batteries such as Ni-Mh, Ni-Cd, Li-Fe-Po, etc. use different charging current and voltage, I don't use these, and nRFMicro charger doesn't support them.
 
 
 ### 301230
