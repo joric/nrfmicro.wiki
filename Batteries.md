@@ -96,7 +96,7 @@ You can use 03962A charger for LIR2032s (35 mA max charging current) either, but
 
 ![charger](https://user-images.githubusercontent.com/852547/136074068-6f8b8e7f-edb2-44a1-bdb8-11167ddd5a0f.jpg)
 
-Using default R3 = 1.2K (1000 mA) or 10K (120 mA) for LIR2032 batteries is not safe.
+Using default R3 = 1.2K (1000 mA) or 10K (120 mA) for LIR2032 batteries (rated at 35 mA max) is not safe.
 
 * http://www.dothediy.com/2018/08/dual-lir2032-charger.html
 
