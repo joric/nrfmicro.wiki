@@ -100,7 +100,7 @@ Using default R6 = 1K (1200 mA) or 10K (120 mA) for LIR2032 batteries is not saf
 
 * http://www.dothediy.com/2018/08/dual-lir2032-charger.html
 
-You can use that as an external charger for 18650s batteries. You would have to disable the built-in nRFMicro charger by desoldering the PROG resistor, solder VBUS to the charger and solder the output to B+/B- pins.
+You can use that as an external charger for 18650s batteries. You would have to disable the built-in nRFMicro charger by desoldering the PROG resistor, solder VBUS to the charger and solder OUT+/OUT- to B+/B- pins.
 
 ### Measuring battery capacity
 
