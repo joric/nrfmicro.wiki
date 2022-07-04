@@ -58,11 +58,9 @@ You can use Li-Po/Li-Ion batteries from the old phones, they have about the same
 
 ![batt_360](https://user-images.githubusercontent.com/852547/152047244-4202fd5a-62ec-4ff0-a800-4b436b6cea6a.jpg)
 
-## Misc
+## Charging
 
-### Charging
-
-#### nRFMicro Charger
+### nRFMicro Charger
 
 Charging current is set by the PROG pull-down resistor, `Icharge = 1000V/Rprog`. Safe charging current in mA roughly equals battery capacity in mAh ([1C rate](https://www.large.net/news/8du43qb.html)) and default batteries are 100 mAh so charging current is 100 mA and PROG resistor is 10K.
 
@@ -82,7 +80,7 @@ nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_PULLDOWN); // onboard resistor and 13K
 
 ![](https://i.imgur.com/BFLW5bb.jpg)
 
-#### 03962A Charger
+### 03962A Charger
 
 Neither TP4054 nor BQ24072 (introduced in nicenano V2) provide overdischarge protection. BQ24072 [provides short-circuit protection](https://e2e.ti.com/support/power-management-group/power-management/f/power-management-forum/742371/bq24072-battery-over-discharge-shutdown) but not the overdischarge protection. Unprotected 18650s (or coin cells) can't go lower than is 2.5V or they die. If they go lower it causes permanent damage to the cell. Even worse, if you don't realize you severely overdischarged a Li-Ion cell and try to recharge it, there's a significant chance of thermal runaway (explosion). Li-Po packs are safe but not the coin cells.
 
@@ -102,13 +100,13 @@ Using default R3 = 1.2K (1000 mA) or 10K (120 mA) for LIR2032 batteries (rated a
 
 You can use that as an external charger for 18650s batteries. You would have to disable the built-in nRFMicro charger by desoldering the PROG resistor, solder USB 5V+/GND to +/- and solder OUT+/OUT- to B+/B- pins of the nRFMicro.
 
-### Measuring battery capacity
+## Measuring battery capacity
 
 You can measure either battery voltage with voltage divider or both battery current and voltage (also temperature) with fuel gauges.
 
 Note that nRFMicro 1.1 uses 10K/13K divider (external pull up/internal pull-down). That'd give us about 4.2 V / 26 K = 0.16 mA leak (that's quite a lot), however it can be controlled from firmware (internal pull down can be turned off). Also the battery can be disconnected through the physical on/off switch. nRFMicro 1.2 introduces 800K/2M battery divider so the leak is almost non-existent (1.5 uA, or 0.0015 mA).
 
-#### Voltage divider
+### Voltage divider
 
 There are two versions of the battery voltage measuring circuit pointed out here:
 
@@ -123,7 +121,7 @@ The leakage current with this configuration will be:
 4.2 V / 2.8 MΩ = 1.5 uA
 If you are using lower Vdd, R2 will have to be smaller and the leakage current will increase.
 
-##### Usable ADC resolution
+#### Usable ADC resolution
 
 If we assume that the voltage range of the Lithium battery is 2.7 V - 4.2 V, i.e. 2.7 V when empty and 4.2 V when fully charged, then the voltage range on the ADC AIN input pin is:
 
@@ -145,7 +143,7 @@ You can also try using a pfet controlled by a mcu pin with a capacitor in series
 
 ![](https://i.imgur.com/hNSugwp.png)
 
-#### Fuel gauge
+### Fuel gauge
 
 * There are things like [STC3100](https://www.st.com/resource/en/datasheet/stc3100.pdf) with a built in battery gauge (current in/current out over time), but it's controlled via I2C, so that might be too complicated and it's pretty expensive overall: STC3100 costs $1-$1.5. Current gives way more accurate measurement in terms of battery capacity though, voltage is [superflat](https://devzone.nordicsemi.com/cfs-file/__key/communityserver-discussions-components-files/4/e3e3e3e3.png) almost the entire discharge time:
 
@@ -161,14 +159,13 @@ Note that the nRF52 chips have a temperature sensor embedded. We don't call it i
 
 * https://infocenter.nordicsemi.com/index.jsp?topic=%2Fcom.nordic.infocenter.nrf52832.ps.v1.1%2Ftemp.html
 
-#### Discharge rates
+### Discharge rates
 
 More realistic charge for RC batteries (from http://learningrc.com/lipo-battery):
 
 ![](https://i.imgur.com/Qd6xtjB.png)
 
-
-### Disabling the charger
+## Disabling the charger
 
 It's possible to monitor battery voltage accurately while charging. You'd need to disable the charger to see the lipo's actual value.
 
@@ -210,7 +207,7 @@ Sadly MCP73811 are kind of rare and expensive, the cheapest I could find cost $0
 
 * https://www.aliexpress.com/item/32977687533.html (MCP73811T-420IOT, $10 for 20 pcs)
 
-### Other chargers
+## Other chargers
 
 * There's also MCP73812, it has CE pin but doesn't have digital power selector (charging current is Rprog-controlled).
 
@@ -219,7 +216,6 @@ Sadly MCP73811 are kind of rare and expensive, the cheapest I could find cost $0
 * You could try to get rid of the battery measuring voltage divider altogether (minus 2 resistors) and use internal input [VDDHDIV5](https://devzone.nordicsemi.com/f/nordic-q-a/46513/how-to-measure-battery-voltage-4-2v-3-0v-without-external-resistors-on-nrf52840) of SAADC (still needs 10 uH inductor for the high voltage mode). Sadly, without the divider you can't measure the battery when the USB is on because power selector switches to USB.
 
 * Nicenano V2 and Mikoto use BQ24075 in VQFN-16 package.
-
 
 ## Battery Life
 
