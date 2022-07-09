@@ -1,7 +1,7 @@
 Converting nRFMicro to a PCBA-frienly board will need some effort from your side, it's currently DIY handsoldering only. PCBA (Printed Circuit Board Assembly), or SMT (Surface Mount Technology) assembly is required for mass production. PCBA can be done by many fabs, the easiest to deal with are JLCPCB, Elecrow and PCBWay. This article covers a few PCBA issues.
 
 * **As of 2 May 2020 PCBA branch got too much attention and went closed source. Please make your own board.**
-* It needs a quite a few iterations and months of time. Each iteration costed me around $50 (it's closer to $100 now).
+* It needs quite a few iterations and months of time. Each iteration costed me around $50 (it's closer to $100 now).
 * A great starting point would be nRF52832-based [BlueNano 2.0](https://github.com/jpconstantineau/NRF52-Board/tree/master/BlueNano/BlueNano%202.0) (naked chip version) or [Mikoto](https://github.com/zhiayang/mikoto) (nRF52840-based).
 
 ## TL;DR
