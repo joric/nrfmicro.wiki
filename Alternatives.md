@@ -232,7 +232,7 @@ It's also uses global 3.3V power and apparently overclocked at 16 MHz because NR
 
 ### Seeeduino XIAO
 
-There are 3 versions: Wired, BLE, BLE Sense.
+There are 3 versions: Wired, BLE, BLE Sense. They are really nice, and highly recommended for small split keyboards.
 
 #### Seeduino XIAO BLE (Sense)
 
