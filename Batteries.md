@@ -92,11 +92,11 @@ The 03962A schematic provides both overcharge and overdischarge protection with 
 
 You can use 03962A charger for LIR2032s (35 mA max charging current) either, but you must to replace R3 = RProg. TP4056 current is calculated differently from TP4054, it's `Icharge = 1200V/Rprog`, so closest R is 34K at 35 mA (you can buy 33K).
 
+* http://www.dothediy.com/2018/08/dual-lir2032-charger.html
+
 ![charger](https://user-images.githubusercontent.com/852547/136074068-6f8b8e7f-edb2-44a1-bdb8-11167ddd5a0f.jpg)
 
 Using default R3 = 1.2K (1000 mA) or 10K (120 mA) for coin cell LIR2032 batteries (rated at 35 mA max) is not safe.
-
-* http://www.dothediy.com/2018/08/dual-lir2032-charger.html
 
 You can use that as an external charger for 18650s batteries. You would have to disable the built-in nRFMicro charger by desoldering the PROG resistor, solder USB 5V+/GND to +/- and solder OUT+/OUT- to B+/B- pins of the nRFMicro.
 
