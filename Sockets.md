@@ -49,6 +49,12 @@ Careful about buying the "Gold Color" decorative wire ([this one](https://www.al
 
 ![image](https://user-images.githubusercontent.com/852547/124357482-0dedd580-dc35-11eb-9eb4-4f0580bc63d2.png)
 
+There are also 0.6x15mm pins on TaoBao (untested):
+
+* https://item.taobao.com/item.htm?id=589838076159
+
+![](https://gd3.alicdn.com/imgextra/i3/2811251322/O1CN01Stds8D1LdW6gRwx8J_!!2811251322.jpg)
+
 ## Dupont (PBS) headers
 
 Those sockets work with regular square PLS pins. Also ompatible with PBD/PLD (double row) and BLS/BLD crimp connectors.
@@ -80,12 +86,6 @@ Mill max pins are pretty expensive (about $5 for 50 pins, shipping is not includ
 ![](https://keycapsss.com/media/image/53/3e/23/through-hole-connector-single-row-socket-headers-series-315-0.jpg)
 
 ![](https://i.imgur.com/O1C84cu.png)
-
-There are also 0.6x15mm pins on TaoBao (untested):
-
-* https://item.taobao.com/item.htm?id=589838076159
-
-![](https://gd3.alicdn.com/imgextra/i3/2811251322/O1CN01Stds8D1LdW6gRwx8J_!!2811251322.jpg)
 
 ## Peel-A-Way
 
