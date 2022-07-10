@@ -7,8 +7,6 @@ Download nRFMicro .uf2 firmware here (I [forked](https://github.com/joric/circui
 * [adafruit-circuitpython-nrfmicro-en_US-6.0.0-beta.2-fixed.uf2](https://github.com/joric/circuitpython/releases/download/nrfmicro-fixed/adafruit-circuitpython-nrfmicro-en_US-6.0.0-beta.2-fixed.uf2) (includes precompiled BLE/HID/OLED/Neopixel modules)
 * [nrfmicro-circuitpython-8.0.0-alpha.1-40-gf95bd243c.uf2](https://github.com/joric/circuitpython/releases/download/nrfmicro-fixed/nrfmicro-circuitpython-8.0.0-alpha.1-40-gf95bd243c.uf2) (latest alpha)
 
-Latest release fixes pin 28. See [releases](https://github.com/joric/circuitpython/releases) section for details.
-
 To flash .uf2 firmware to nRFMicro just press reset twice within 500 ms and copy the file to the USB drive.
 
 * After flashing the Python firmware, just copy your Python code to the code.py file in the USB root, it runs automatically.
