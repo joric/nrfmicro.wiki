@@ -100,6 +100,13 @@ Using default R3 = 1.2K (1000 mA) or 10K (120 mA) for coin cell LIR2032 batterie
 
 You can use that as an external charger for 18650s batteries. You would have to disable the built-in nRFMicro charger by desoldering the PROG resistor, solder USB 5V+/GND to +/- and solder OUT+/OUT- to B+/B- pins of the nRFMicro.
 
+### Other chargers
+
+* There's also MCP73812, it has CE pin but doesn't have digital power selector (charging current is Rprog-controlled).
+* There's a whole bunch of SOT-23-5 chargers it seems ([TP4054, TP4055, TP4065](https://www.aliexpress.com/item/4001017358928.html)), all SOT-23-5 all MCP73831 clones. Using MCP73831 at the time probably was a bad decision, it's just that Adafruit feather uses it. It's worth to go with TP4054 next time. The cheapest substitute with the english datasheet is LN2054Y42AMR.
+* You could try to get rid of the battery measuring voltage divider altogether (minus 2 resistors) and use internal input [VDDHDIV5](https://devzone.nordicsemi.com/f/nordic-q-a/46513/how-to-measure-battery-voltage-4-2v-3-0v-without-external-resistors-on-nrf52840) of SAADC (still needs 10 uH inductor for the high voltage mode). Sadly, without the divider you can't measure the battery when the USB is on because power selector switches to USB.
+* Nicenano V2 and Mikoto use BQ24075 in VQFN-16 package.
+
 ## Measuring battery capacity
 
 You can measure either battery voltage with voltage divider or both battery current and voltage (also temperature) with fuel gauges.
@@ -165,7 +172,7 @@ More realistic charge for RC batteries (from http://learningrc.com/lipo-battery)
 
 ![](https://i.imgur.com/Qd6xtjB.png)
 
-## Disabling the charger
+### Disabling the charger
 
 It's possible to monitor battery voltage accurately while charging. You'd need to disable the charger to see the lipo's actual value.
 
@@ -206,13 +213,6 @@ selects a 450 mA charge current.
 Sadly MCP73811 are kind of rare and expensive, the cheapest I could find cost $0.50 a piece:
 
 * https://www.aliexpress.com/item/32977687533.html (MCP73811T-420IOT, $10 for 20 pcs)
-
-## Other chargers
-
-* There's also MCP73812, it has CE pin but doesn't have digital power selector (charging current is Rprog-controlled).
-* There's a whole bunch of SOT-23-5 chargers it seems ([TP4054, TP4055, TP4065](https://www.aliexpress.com/item/4001017358928.html)), all SOT-23-5 all MCP73831 clones. Using MCP73831 at the time probably was a bad decision, it's just that Adafruit feather uses it. It's worth to go with TP4054 next time. The cheapest substitute with the english datasheet is LN2054Y42AMR.
-* You could try to get rid of the battery measuring voltage divider altogether (minus 2 resistors) and use internal input [VDDHDIV5](https://devzone.nordicsemi.com/f/nordic-q-a/46513/how-to-measure-battery-voltage-4-2v-3-0v-without-external-resistors-on-nrf52840) of SAADC (still needs 10 uH inductor for the high voltage mode). Sadly, without the divider you can't measure the battery when the USB is on because power selector switches to USB.
-* Nicenano V2 and Mikoto use BQ24075 in VQFN-16 package.
 
 ## Battery Life
 
