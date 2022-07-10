@@ -107,13 +107,13 @@ You can use that as an external charger for 18650s batteries. You would have to 
 * You could try to get rid of the battery measuring voltage divider altogether (minus 2 resistors) and use internal input [VDDHDIV5](https://devzone.nordicsemi.com/f/nordic-q-a/46513/how-to-measure-battery-voltage-4-2v-3-0v-without-external-resistors-on-nrf52840) of SAADC (still needs 10 uH inductor for the high voltage mode). Sadly, without the divider you can't measure the battery when the USB is on because power selector switches to USB.
 * Nicenano V2 and Mikoto use BQ24075 in VQFN-16 package.
 
-## Measuring battery capacity
+### Measuring battery capacity
 
 You can measure either battery voltage with voltage divider or both battery current and voltage (also temperature) with fuel gauges.
 
 Note that nRFMicro 1.1 uses 10K/13K divider (external pull up/internal pull-down). That'd give us about 4.2 V / 26 K = 0.16 mA leak (that's quite a lot), however it can be controlled from firmware (internal pull down can be turned off). Also the battery can be disconnected through the physical on/off switch. nRFMicro 1.2 introduces 800K/2M battery divider so the leak is almost non-existent (1.5 uA, or 0.0015 mA).
 
-### Voltage divider
+#### Voltage divider
 
 There are two versions of the battery voltage measuring circuit pointed out here:
 
@@ -150,7 +150,7 @@ You can also try using a pfet controlled by a mcu pin with a capacitor in series
 
 ![](https://i.imgur.com/hNSugwp.png)
 
-### Fuel gauge
+#### Fuel gauge
 
 * There are things like [STC3100](https://www.st.com/resource/en/datasheet/stc3100.pdf) with a built in battery gauge (current in/current out over time), but it's controlled via I2C, so that might be too complicated and it's pretty expensive overall: STC3100 costs $1-$1.5. Current gives way more accurate measurement in terms of battery capacity though, voltage is [superflat](https://devzone.nordicsemi.com/cfs-file/__key/communityserver-discussions-components-files/4/e3e3e3e3.png) almost the entire discharge time:
 
