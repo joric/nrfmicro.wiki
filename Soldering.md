@@ -37,7 +37,9 @@ I use this method to solve some of my connection issue and it works out quite we
 
 The key here is to transfer the heat (and the solder) to the underside pad, you can't do that if there's a air gap.
 
-## Stencil
+## Components
+
+The board does not need a hot air station, and can be done entirely with a soldering iron. You can also use stencil and soldering paste.
 
 Soldering with a stencil and a hot air gun (nRFMicro 1.3):
 
@@ -48,6 +50,8 @@ My latest way to solder the modules is to use stencil, soldering paste and a hot
 Soldering with a [BGA Demolition device](https://aliexpress.ru/wholesale?SearchText=bga%20demolition) (nRFMicro 1.4):
 
 [![](http://img.youtube.com/vi/d9fXjE2FuQg/hqdefault.jpg)](https://youtu.be/d9fXjE2FuQg)
+
+### Stencil
 
 You can order a production-grade stencil on JLCPCB (additional $7). JLCPCB and other fabs use F.Paste layer from the gerber.
 
