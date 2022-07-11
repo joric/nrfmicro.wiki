@@ -45,7 +45,7 @@ Choose components with the largest forward current and smallest QC (leak), e.g. 
 * 1N5819 Schottky diode (350 mA) is replaceable with 3A BAT60B (still heats up pretty substantially with 10+ RGB LEDs).
 * LTC4054 charger (600 mA) is replaceable with more reliable 500 mA MCP73831 (noname China vs USA Microchip).
 
-Note that on charge complete the STAT pin on MCP73831 goes HIGH where as on MCP73832 it becomes High-Z. Hasu uses MCP73832 https://github.com/tmk/HHKB_controller to avoid leak back to VUSB but we don't really need it here.
+Note that on charge complete the STAT pin on MCP73831 goes HIGH where as on MCP73832 it becomes High-Z. Hasu uses MCP73832 https://github.com/tmk/HHKB_controller to avoid leak back to VUSB but it doesn't really matter here.
 
 ### Looting
 
