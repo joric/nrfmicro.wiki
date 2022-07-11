@@ -31,6 +31,18 @@ Soldering with a [BGA Demolition device](https://aliexpress.ru/wholesale?SearchT
 
 [![](http://img.youtube.com/vi/d9fXjE2FuQg/hqdefault.jpg)](https://youtu.be/d9fXjE2FuQg)
 
+#### Connect Underpads
+
+If you think the underpad solder is not touching, you can try this:
+
+1. Find a piece of fine wire (single core enamel works best).
+2. ???
+4. Poke into the hole, add some flux, heat it up and wiggle around, that should bridge the pads together.
+
+I use this method to solve some of my connection issue and it works out quite well, make sure you do it quick and dont heat the pad too long, you might kill the module / that IO pin. Personally I try not to heat a joint more than 5 seconds. ([source](https://discord.com/channels/675924128108118016/718844332760760422/896339159596298272))
+
+The key here is to transfer the heat (and the solder) to the underside pad, you can't do that if there's a air gap.
+
 #### Stencil
 
 You can download .svg files for the handmade stencil in the [releases](https://github.com/joric/nrfmicro/releases) section. **Try printing from inkscape to match the scale.**
@@ -46,17 +58,7 @@ How to etch your own stencil:
 
 You can remove paint from the outer layer of the aluminum can using a hard sponge ([video](https://youtu.be/z2z9qSiVNJQ)), then use magazine paper for toner transfer. Do not afraid to scratch the aluminum, toner will stick to anything. You can leave the inner layer coated and save on scotch tape. For etching I'm using solution made from hydrogen peroxide, citric acid and salt, it works fine with aluminum.
 
-#### Connect Underpads
-
-If you think the underpad solder is not touching, you can try this:
-
-1. Find a piece of fine wire (single core enamel works best).
-2. ???
-4. Poke into the hole, add some flux, heat it up and wiggle around, that should bridge the pads together.
-
-I use this method to solve some of my connection issue and it works out quite well, make sure you do it quick and dont heat the pad too long, you might kill the module / that IO pin. Personally I try not to heat a joint more than 5 seconds. ([source](https://discord.com/channels/675924128108118016/718844332760760422/896339159596298272))
-
-The key here is to transfer the heat (and the solder) to the underside pad, you can't do that if there's a air gap.
+![stencil2](https://user-images.githubusercontent.com/852547/178273099-02a2d43e-ef76-4c93-bb01-24007e3f08d6.jpg)
 
 ### Unshielding the module
 
