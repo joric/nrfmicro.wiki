@@ -45,7 +45,7 @@ The key here is to transfer the heat (and the solder) to the underside pad, you 
 
 #### Stencil
 
-You can order a production-grade stencil on JLCPCB (additional $7). JLCPCB and other fabs use F.Paste layer from the gerber, no more files needed.
+You can order a production-grade stencil on JLCPCB (additional $7). JLCPCB and other fabs use F.Paste layer from the gerber.
 
 For the handmade stencil you can download .svg files in the [releases](https://github.com/joric/nrfmicro/releases) section. **Try printing from inkscape to match the scale.**
 
