@@ -37,7 +37,7 @@ I use this method to solve some of my connection issue and it works out quite we
 
 The key here is to transfer the heat (and the solder) to the underside pad, you can't do that if there's a air gap.
 
-#### Stencil
+### Stencil
 
 Soldering with a stencil and a hot air gun (nRFMicro 1.3):
 
