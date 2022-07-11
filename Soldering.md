@@ -47,16 +47,16 @@ The key here is to transfer the heat (and the solder) to the underside pad, you 
 
 You can order a production-grade stencil on JLCPCB (additional $7). JLCPCB and other fabs use F.Paste layer from the gerber.
 
-For the handmade stencil you can download .svg files in the [releases](https://github.com/joric/nrfmicro/releases) section. **Try printing from inkscape to match the scale.**
-
-There are also .stl ones (made with [KiKit](https://github.com/yaqwsx/KiKit/blob/master/doc/stencil.md)), you can try printing them in 3d but it doesn't always end well even on [DLP printers with layer 0.15](https://i.imgur.com/J16EGSi.jpg). FDM printers need some tuning but it sometimes work with [0.4/0.2 nozzle and layer 0.12](https://user-images.githubusercontent.com/852547/144860988-7fa648eb-2170-4c66-8335-ad601b6a3fb7.jpg).
-
 How to etch your own stencil:
 
 * https://lowpowerlab.com/2013/02/11/diy-smd-metal-stencils-the-definitive-tutorial DIY SMD metal stencils (text)
 * https://youtu.be/JWUJtmgh55M DIY stencil tutorial (video)
 
 You can remove paint from the outer layer of the aluminum can using a hard sponge ([video](https://youtu.be/z2z9qSiVNJQ)), then use magazine paper for toner transfer. Do not afraid to scratch the aluminum, toner will stick to anything. You can leave the inner layer coated and save on scotch tape. For etching I'm using solution made from hydrogen peroxide, citric acid and salt, it works fine with aluminum.
+
+For the handmade stencil you can download .svg files in the [releases](https://github.com/joric/nrfmicro/releases) section. **Try printing from inkscape to match the scale.**
+
+There are also .stl ones (made with [KiKit](https://github.com/yaqwsx/KiKit/blob/master/doc/stencil.md)), you can try printing them in 3d but it doesn't always end well even on [DLP printers with layer 0.15](https://i.imgur.com/J16EGSi.jpg). FDM printers need some tuning but it sometimes work with [0.4/0.2 nozzle and layer 0.12](https://user-images.githubusercontent.com/852547/144860988-7fa648eb-2170-4c66-8335-ad601b6a3fb7.jpg).
 
 ![stencil2](https://user-images.githubusercontent.com/852547/178273099-02a2d43e-ef76-4c93-bb01-24007e3f08d6.jpg)
 
