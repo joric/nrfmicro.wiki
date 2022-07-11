@@ -47,7 +47,7 @@ The key here is to transfer the heat (and the solder) to the underside pad, you 
 
 You can order a production-grade stencil on JLCPCB (additional $7). JLCPCB and other fabs use F.Paste layer from the gerber.
 
-How to etch your own stencil:
+You can also make your own stencil:
 
 * https://lowpowerlab.com/2013/02/11/diy-smd-metal-stencils-the-definitive-tutorial DIY SMD metal stencils (text)
 * https://youtu.be/JWUJtmgh55M DIY stencil tutorial (video)
