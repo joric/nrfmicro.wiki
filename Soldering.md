@@ -39,7 +39,7 @@ The key here is to transfer the heat (and the solder) to the underside pad, you 
 
 ## Components
 
-The board does not need a hot air station, and can be done entirely with a soldering iron, but you can also use stencil, hotplate / hot air gun and soldering paste.
+The board does not need a hot air station, and can be done entirely with a soldering iron, but you can also use stencil, soldering paste and a hot air gun or a hotplate.
 
 Soldering with a stencil and a hot air gun (nRFMicro 1.3):
 
