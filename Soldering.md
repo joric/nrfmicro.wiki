@@ -51,7 +51,7 @@ Soldering with a [BGA Demolition device](https://aliexpress.ru/wholesale?SearchT
 
 [![](http://img.youtube.com/vi/d9fXjE2FuQg/hqdefault.jpg)](https://youtu.be/d9fXjE2FuQg)
 
-Also see (haven't tested):
+Also see (untested):
 
 * https://github.com/AfterEarthLTD/Solder-Reflow-Plate (PCB hotplate, aka hotbed, [video](https://youtu.be/QarizoUnRfk))
 * https://www.aliexpress.com/wholesale?SearchText=mhp30 MHP30 hotplate (30x30 mm and costs ~$100)
