@@ -44,7 +44,7 @@ There are 18650s with discharge protection but they are a little bit larger and 
 
 ### LIR2032
 
-Those coin cells don't have over-discharge protection either, this is the main concern with the coin cell batteries. Mind that nominal capacity is just 40 mAh, while regular non-chargeable CR2032 cells offer 250 mAh. Nominal charging current is 35 mA, they probably can be charged at 100 mA (2.8C rate) but you may replace the PROG resistor to 27K (1000/27 ~ 37 mA) for safety.
+Those coin cells don't have over-discharge protection either, this is the main concern with the coin cell batteries. Mind that nominal capacity is just 40 mAh, while regular non-chargeable CR2032 cells offer 250 mAh. Nominal charging current is 35 mA, they probably can be charged at 100 mA (2.8C rate) but you may replace the PROG resistor to 22K (1000/22 ~ 45 mA) for safety.
 
 * LIR2032 battery backpack: https://store.jpconstantineau.com/#/item/LIR2032 (holders are Keystone 1058)
 
