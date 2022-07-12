@@ -2,7 +2,7 @@
 
 Non-chargeable batteries are usually a better choice than chargeable batteries. They have larger capacity for the same volume (CR2032 is 250 mAh as opposed to LIR2032's 45 mAh, AA batteries are typically 2500 mAh, same as large Li-Po), they have no deep discharge or thermal runaway issue, they also have much smaller leak and they last longer than a fully charged Li-Po.
 
-Setting PROG pin to float (disconnected) is the official way of disabling the TP4054 charger. Some nRFMicro revisions can disable the charger in software (e.g. nRFMicro 1.3), other versions (nRFMicro 1.4) need desoldering the PROG resistor (10K).
+Setting PROG pin to float (disconnected) is the official way of disabling the TP4054/MCP73831 charger. Some nRFMicro revisions can disable the charger in software (1.3), other versions (1.4) need desoldering the PROG resistor (10K).
 
 ## Chargeable batteries
 
