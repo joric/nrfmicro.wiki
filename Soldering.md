@@ -1,4 +1,4 @@
-Please don't miss the [[Soldering#testing]] section about testing the soldering on the module, it's super important!
+Please don't miss the [[Soldering#testing]] section about testing the soldering on the module, it's super-important!
 
 ## Guides
 
