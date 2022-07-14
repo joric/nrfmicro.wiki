@@ -6,7 +6,7 @@ To use them, set PROG pin to float (disconnected), it's the official way of disa
 
 ## Chargeable batteries
 
-This section only covers Li-Po/Li-Ion batteries. Other batteries such as Ni-Mh, Ni-Cd, Li-Fe-Po, etc. use totally different charging strategy, current and voltage, I don't use these, and nRFMicro charger doesn't support them.
+This section only covers Li-Po/Li-Ion batteries. Other batteries such as Ni-Mh, Ni-Cd, Li-Fe-Po, etc. use totally different charging strategy, current and voltage, I don't use them and nRFMicro charger doesn't support them.
 
 
 ### 301230
