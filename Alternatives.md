@@ -774,8 +774,7 @@ Note you absolutely need an USB-host capable microcontroller such as MAX3421E, A
 
 * DIY HID Relay (Arduino Mini + USB Host Shield, MAX3421E based): https://hackaday.com/2016/09/04/convert-any-usb-keyboard-to-bluetooth/
 
-![Pwkp1Xr](https://user-images.githubusercontent.com/852547/179070011-c03b07ab-6830-41bf-a735-ae6bb4aa4ada.jpg)
-
+![hid-relay-breadboard](https://user-images.githubusercontent.com/852547/179070352-be90cfa3-c9dd-4fb4-bcde-6c709a6e1c53.jpg)
 
 ![diy-hid-relay](https://i.imgur.com/XjJU5Ov.jpg)
 
