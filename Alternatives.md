@@ -782,6 +782,8 @@ USB Host Shield in question (costed about $5): https://www.aliexpress.com/item/3
 
 ![usb-host-shield](https://user-images.githubusercontent.com/852547/168311998-17638e22-6120-48f3-9cb1-4192d5734930.png)
 
+The battery doesn't last long because of RN-42 and 5V booster but you can try optimizing the firmware/using 3V power.
+
 You can also make wired USB to QMK converter out of it:
 
 * https://geekhack.org/index.php?topic=69169.0 (Hasu's USB2USB converter, costs $80)
