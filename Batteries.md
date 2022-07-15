@@ -1,6 +1,6 @@
 ## Non-chargeable batteries
 
-Non-chargeable batteries are not that bad. They have larger capacity than chargeable batteries of the same size (CR2032 is 250 mAh while LIR2032 is just 45 mAh, AA batteries are typically 2500 mAh, same as large Li-Po), they have no deep discharge or thermal runaway issue, they also have much smaller leak and they last much longer than a fully charged Li-Po.
+Regular batteries are not that bad. They have larger capacity than chargeable batteries of the same size (CR2032 is 250 mAh while LIR2032 is just 45 mAh, AA batteries are typically 2500 mAh, same as large Li-Po), they have no deep discharge or thermal runaway issue, they also have much smaller leak and they last much longer than a fully charged Li-Po. If anything you could always use AA-sized Ni-Mh cells.
 
 To use them, set PROG pin to float (disconnected), it's the official way of disabling the TP4054/MCP73831 charger. Some nRFMicro revisions can disable the charger in software (1.3), other versions (1.4) need desoldering the PROG resistor (10K).
 
