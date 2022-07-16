@@ -19,7 +19,7 @@ Note that nRF52833-based modules such as 2G4M08S1E need another (pca10100) bootl
 
 * [pca10100_bootloader-0.7.0_s140_7.2.0.hex](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.7.0/pca10100_bootloader-0.7.0_s140_7.2.0.hex) (standard pca10100 Adafruit bootloader for nRF52833)
 * [nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_s140_6.1.1.hex](https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_s140_6.1.1.hex) (customized nRFMicro nRF52833 bootloader)
-* [update-nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_nosd.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/update-nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_nosd.uf2) (customized pca10100 update in UF2)
+* [update-nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_nosd.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/update-nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_nosd.uf2) (nRFMicro-customized pca10100 update in UF2)
 
 Also there is a reset firmware for nRF52833: [833_reset.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/833_reset.uf2).
 
