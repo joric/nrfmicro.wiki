@@ -17,7 +17,7 @@ There's also reset firmware that erases bonds for [[ZMK]], never used it but jus
 
 Note that nRF52833-based modules such as 2G4M08S1E need another (pca10100) bootloader. Also see [[ZMK#nrf52833]] if something goes wrong. Also see [releases](https://github.com/joric/nrfmicro/releases) section for updates. Also see https://github.com/krikun98/zmk/tree/nrf52833.
 
-* [pca10100_bootloader-0.7.0_s140_7.2.0.hex](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.7.0/pca10100_bootloader-0.7.0_s140_7.2.0.hex) (standard pca10100 Adafruit bootloader for nRF52833)
+* [pca10100_bootloader-0.6.3_s140_6.1.1.hex](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.6.3/pca10100_bootloader-0.6.3_s140_6.1.1.hex) (standard pca10100 Adafruit bootloader for nRF52833)
 * [nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_s140_6.1.1.hex](https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_s140_6.1.1.hex) (customized nRFMicro nRF52833 bootloader)
 * [update-nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_nosd.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/update-nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_nosd.uf2) (standard pca10100 to nRFMicro update in UF2)
 
