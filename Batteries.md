@@ -4,7 +4,7 @@ Regular batteries are pretty good. They have larger capacity than chargeable bat
 
 To use them, set PROG pin to float (disconnected), it's the official way of disabling the TP4054/MCP73831 charger. Some nRFMicro revisions can disable the charger in software (1.3), other versions (1.4) need desoldering the PROG resistor (10K).
 
-You can also use a set of chargeable AA Ni-Mh batteries (i.e. Panasonic Eneloop) with a wall charger, but they usually self-discharge in a month. See https://en.wikipedia.org/wiki/Self-discharge _Li-ion absorb the least amount of self-discharge (around 2% to 3% discharge per month) than lead-acid at 4% to 6%, while nickel-based batteries are more seriously affected by the phenomenon (NiCad, 15% to 20%; NiMH, 30%). Primary batteries, which aren't designed for recharging between manufacturing and use, have much lower self-discharge rates, with shelf lives of 2 to 3 years for zinc–carbon batteries, 5 years for alkaline._ 
+You can also use a set of chargeable AA Ni-Mh batteries (i.e. Panasonic Eneloop) with a wall charger, but they typically self-discharge in a month. See https://en.wikipedia.org/wiki/Self-discharge _Li-ion absorb the least amount of self-discharge (around 2% to 3% discharge per month) than lead-acid at 4% to 6%, while nickel-based batteries are more seriously affected by the phenomenon (NiCad, 15% to 20%; NiMH, 30%). Primary batteries, which aren't designed for recharging between manufacturing and use, have much lower self-discharge rates, with shelf lives of 2 to 3 years for zinc–carbon batteries, 5 years for alkaline._ 
 
 ## Chargeable batteries
 
