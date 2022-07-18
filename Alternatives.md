@@ -711,7 +711,7 @@ It's probably also possible to use Adafruit Bluefruit LE UART Friend HID firmare
 
 ![](https://camo.githubusercontent.com/d104dc332aefb140ace2daaeed75c64e2acbe8c2a4a165300b04be27991e006e/68747470733a2f2f692e696d6775722e636f6d2f447267636e45692e6a7067)
 
-There's also ZMK version for Nicenano, wiring is a bit different but it's even better than mine, uses only one side.
+There's also ZMK version for Nicenano, wiring is a bit different, uses only one side.
 
 * https://github.com/kanru/hhkb-nicenano-zmk
 
