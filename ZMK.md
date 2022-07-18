@@ -235,6 +235,8 @@ Super cool guide by @ebastier (features Holyiot 18010 and overdischarge protecti
 * https://github.com/kanru/hhkb-nicenano-zmk (ZMK HHKB Pro 2 firmware for nicenano 2.0)
 * https://github.com/joric/qmk/wiki/hhkb_ble (My take on HHKB Pro 2 QMK firmware/nRFMicro)
 
+![hhkb-nicenano-zmk](https://user-images.githubusercontent.com/852547/179525907-a264173c-3d8a-4136-b62d-0f9a502b0f8a.jpg)
+
 ## References
 
 * https://deploy-preview-312--zmk.netlify.app/power-profiler/ ZMK power profiler
