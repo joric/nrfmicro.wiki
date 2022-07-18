@@ -11,7 +11,7 @@ You can use either a standard pca10056 bootloader from the [Adafruit nRF52 Bootl
 
 These bootloaders support both UF2 Mass Storage updates and DFU serial, press RESET (short RST with GND) twice within 500 ms for the update mode. You don't need to flash softdevice separately, it's already merged into the .hex file.
 
-There's also reset firmware that erases bonds for [[ZMK]], never used it but just in case: [erase_flash.ino.uf2](https://github.com/joric/zmk/releases/download/jorne-0.02/erase_flash.ino.uf2)
+There's also reset firmware that erases bonds for [[ZMK]], never used it but just in case: [erase_flash.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/erase_flash.uf2)
 
 ### nRF52833
 
