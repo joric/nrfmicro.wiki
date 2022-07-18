@@ -711,11 +711,12 @@ It's probably also possible to use Adafruit Bluefruit LE UART Friend HID firmare
 
 ![](https://camo.githubusercontent.com/d104dc332aefb140ace2daaeed75c64e2acbe8c2a4a165300b04be27991e006e/68747470733a2f2f692e696d6775722e636f6d2f447267636e45692e6a7067)
 
-There's also ZMK version for Nicenano, wiring is a bit different, uses only one side (top 2 pairs are crossed because GND).
+There's also ZMK version for Nicenano, wiring is a bit different, uses only one side (top 2 pairs are crossed because of GND pins).
 
 * https://github.com/kanru/hhkb-nicenano-zmk
 
-![hhkb-nicenano-zmk](https://user-images.githubusercontent.com/852547/179495062-3690c2f4-714e-4810-b17b-00c21faed5f2.jpg)
+![zmk-nicenano-hhkb](https://user-images.githubusercontent.com/852547/179525907-a264173c-3d8a-4136-b62d-0f9a502b0f8a.jpg)
+
 
 #### Bluetosis
 
