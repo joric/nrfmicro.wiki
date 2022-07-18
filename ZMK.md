@@ -54,7 +54,7 @@ Direct links to the latest release with RGB sync (this is for nRFMicro 1.3+, dou
 
 You may also need erasing the flash to reset bonds if nothing else helps:
 
-* [erase_flash.ino.uf2](https://github.com/joric/zmk/releases/download/jorne-0.02/erase_flash.ino.uf2)
+* [erase_flash.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/erase_flash.uf2)
 
 Direct link to releases section:
 
