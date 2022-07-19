@@ -215,6 +215,22 @@ Sadly MCP73811 are kind of rare and expensive, the cheapest I could find cost $0
 
 * https://www.aliexpress.com/item/32977687533.html (MCP73811T-420IOT, $10 for 20 pcs)
 
+## Reverse polarity protection
+
+Neither nRFMicro nor Nice!nano have reverse polarity protection. Same goes for most DIY boards, i.e. HASU and YDKB controllers. Battery connectors do not have a standard either. There is no rule for that the connecter MUST BE. Hasu polarity is used by Particle, Sparkfun and Adafruit. Reverse polarity is used by Aliexpress sellers and Varmilo VB87M. Even in China, batteries from taobao are not always the same.
+
+* https://community.particle.io/t/why-isnt-battery-polarity-always-the-same-in-jst-pins/44474/2
+
+![bh4uwuJ](https://user-images.githubusercontent.com/852547/179790170-3947d0ea-fd24-43c5-a18c-31812596e01d.jpg)
+
+Inserting a battery with reversed polarity results in a momentary death of a charger ICU (typically MCP73831). To protect the board you can use a single N-FET (not P-FET!) after the battery (ala Mitosis hardware):
+
+![image](https://user-images.githubusercontent.com/852547/179790825-701b8c39-39ea-4877-ab1c-0155aa24d784.png)
+
+Given some space you could even have autodetected/arbitrary polarity:
+
+![image](https://user-images.githubusercontent.com/852547/179790955-e7baad5f-1f1b-483d-a080-874428efa543.png)
+
 ## Battery Life
 
 ### QMK
