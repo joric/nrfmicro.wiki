@@ -223,9 +223,11 @@ Same goes for the majority of DIY boards, e.g. HASU and YDKB controllers. This i
 
 * https://community.particle.io/t/why-isnt-battery-polarity-always-the-same-in-jst-pins/44474/2
 
-Battery connectors do not really have a standard. There is no rule for a proper connector orientation. Even in China, batteries from Taobao aren't always the same. You can flip the contacts in the connector without desoldering, if needed. Hasu polarity is used by Particle, Sparkfun and Adafruit. YDKB polarity is used by Aliexpress sellers and Varmilo VB87M.
+Battery connectors do not really have a standard. There is no rule for a proper connector orientation. Even in China, batteries from Taobao aren't always the same. Hasu polarity is used by Particle, Sparkfun and Adafruit. YDKB polarity is used by Aliexpress sellers and Varmilo VB87M.
 
 ![bh4uwuJ](https://user-images.githubusercontent.com/852547/179790170-3947d0ea-fd24-43c5-a18c-31812596e01d.jpg)
+
+You can flip the contacts in the connector without desoldering, if needed.
 
 To protect the board you can use a single N-FET (not P-FET!) after the battery (ala Mitosis hardware):
 
