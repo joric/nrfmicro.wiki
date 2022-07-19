@@ -223,11 +223,9 @@ Same goes for the majority of DIY boards, e.g. HASU and YDKB controllers. This i
 
 * https://community.particle.io/t/why-isnt-battery-polarity-always-the-same-in-jst-pins/44474/2
 
-Hasu polarity is used by Particle, Sparkfun and Adafruit. YDKB polarity is used by Aliexpress sellers and Varmilo VB87M.
+Hasu polarity is used by Particle, Sparkfun and Adafruit. YDKB polarity is used by Aliexpress sellers and Varmilo VB87M. Luckily you can flip the contacts in the connector mechanically without desoldering.
 
 ![bh4uwuJ](https://user-images.githubusercontent.com/852547/179790170-3947d0ea-fd24-43c5-a18c-31812596e01d.jpg)
-
-Luckily you can flip the contacts in the connector mechanically, without desoldering.
 
 To protect the board you can use a single N-FET (not P-FET!) after the battery (ala Mitosis hardware):
 
