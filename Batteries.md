@@ -217,7 +217,9 @@ Sadly MCP73811 are kind of rare and expensive, the cheapest I could find cost $0
 
 ## Reverse polarity protection
 
-Neither nRFMicro nor Nice!nano have reverse polarity protection. Same goes for most DIY boards, i.e. HASU and YDKB controllers. Battery connectors do not have a standard either. There is no rule for that the connecter MUST BE. Hasu polarity is used by Particle, Sparkfun and Adafruit. Reverse polarity is used by Aliexpress sellers and Varmilo VB87M. Even in China, batteries from taobao are not always the same.
+Neither nRFMicro nor Nice!nano have reverse polarity protection. Same goes for most DIY boards, i.e. HASU and YDKB controllers. Battery connectors do not have a standard either. There is no rule for that the connecter MUST BE. Even in China, batteries from taobao are not always the same.
+
+Hasu polarity is used by Particle, Sparkfun and Adafruit. Reverse polarity is used by Aliexpress sellers and Varmilo VB87M. 
 
 * https://community.particle.io/t/why-isnt-battery-polarity-always-the-same-in-jst-pins/44474/2
 
