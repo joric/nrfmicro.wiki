@@ -223,6 +223,8 @@ Hasu polarity is used by Particle, Sparkfun and Adafruit. YDKB polarity is used 
 
 * https://community.particle.io/t/why-isnt-battery-polarity-always-the-same-in-jst-pins/44474/2
 
+Note the battery connector has different orientation for different controllers:
+
 ![bh4uwuJ](https://user-images.githubusercontent.com/852547/179790170-3947d0ea-fd24-43c5-a18c-31812596e01d.jpg)
 
 Inserting a battery with reversed polarity results in a momentary death of a charger ICU (typically MCP73831). To protect the board you can use a single N-FET (not P-FET!) after the battery (ala Mitosis hardware):
