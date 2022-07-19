@@ -217,7 +217,7 @@ Sadly MCP73811 are kind of rare and expensive, the cheapest I could find cost $0
 
 ## Reverse polarity protection
 
-This is about a case when you accidentally connect the battery in reverse. Neither nRFMicro nor Nice!nano 1.0/2.0 have reverse polarity protection (BQ24073 doesn't have it either).
+You may accidentally connect the battery in reverse. Neither nRFMicro nor Nice!nano 1.0/2.0 have reverse polarity protection (BQ24073 doesn't have it either). Connecting a battery in reverse results in a momentary death of a charger ICU (typically MCP73831). 
 
 Same goes for the majority of DIY boards, e.g. HASU and YDKB controllers. This is especially dangerous, considering battery connector has different polarity on different boards: Hasu polarity is used by Particle, Sparkfun and Adafruit. YDKB polarity is used by Aliexpress sellers and Varmilo VB87M.
 
@@ -227,7 +227,7 @@ Battery connectors do not really have a standard. There is no rule for a proper 
 
 ![bh4uwuJ](https://user-images.githubusercontent.com/852547/179790170-3947d0ea-fd24-43c5-a18c-31812596e01d.jpg)
 
-Inserting a battery with reversed polarity results in a momentary death of a charger ICU (typically MCP73831). To protect the board you can use a single N-FET (not P-FET!) after the battery (ala Mitosis hardware):
+To protect the board you can use a single N-FET (not P-FET!) after the battery (ala Mitosis hardware):
 
 ![image](https://user-images.githubusercontent.com/852547/179790825-701b8c39-39ea-4877-ab1c-0155aa24d784.png)
 
