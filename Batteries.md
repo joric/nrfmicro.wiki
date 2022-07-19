@@ -227,7 +227,7 @@ Hasu polarity is used by Particle, Sparkfun and Adafruit. YDKB polarity is used 
 
 ![bh4uwuJ](https://user-images.githubusercontent.com/852547/179790170-3947d0ea-fd24-43c5-a18c-31812596e01d.jpg)
 
-You can flip the contacts in the connector without desoldering, if needed.
+Luckily you can flip the contacts in the connector mechanically, without desoldering.
 
 To protect the board you can use a single N-FET (not P-FET!) after the battery (ala Mitosis hardware):
 
