@@ -225,7 +225,7 @@ Hasu polarity is used by Particle, Sparkfun and Adafruit. YDKB polarity is used 
 
 * https://community.particle.io/t/why-isnt-battery-polarity-always-the-same-in-jst-pins/44474/2
 
-Note the battery connector has different orientation:
+Note the battery connector has different orientation on different boards:
 
 ![bh4uwuJ](https://user-images.githubusercontent.com/852547/179790170-3947d0ea-fd24-43c5-a18c-31812596e01d.jpg)
 
