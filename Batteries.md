@@ -219,7 +219,7 @@ Sadly MCP73811 are kind of rare and expensive, the cheapest I could find cost $0
 
 You may accidentally connect the battery in reverse. Neither nRFMicro nor Nice!nano 1.0/2.0 have reverse polarity protection (BQ24073 doesn't have it either). Connecting a battery in reverse results in a momentary death of a charger ICU (typically MCP73831). 
 
-Same goes for the majority of DIY boards, e.g. HASU and YDKB controllers. This is especially dangerous, considering battery connector has different polarity on different boards. Battery connectors do not really have a standard. There is no rule for a proper connector orientation. Even in China, batteries from Taobao aren't always the same.
+Same goes for the majority of DIY boards, e.g. HASU and YDKB controllers. This is a very common mistake, considering battery connector has different polarity on different boards. Battery connectors do not really have a standard. There is no rule for a proper connector orientation. Even in China, batteries from Taobao aren't always the same.
 
 * https://community.particle.io/t/why-isnt-battery-polarity-always-the-same-in-jst-pins/44474/2
 
