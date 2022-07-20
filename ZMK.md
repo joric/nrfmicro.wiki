@@ -143,8 +143,7 @@ Let's first see some differences between E73 2G4M08SIE (nrf52833) and E73 2G4M08
 
 #### Loading the bootloader
 
-1. Flash the [pca10100_bootloader-0.6.2_s140_6.1.1.hex](https://github.com/joric/nrfmicro/releases/download/1.4/pca10100_bootloader-0.6.2_s140_6.1.1.hex) file from this repository
-2. Connected by USB it should appear as a memory or pendrive, copy the file [update-pca10100_bootloader-0.6.2_nosd.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/update-pca10100_bootloader-0.6.2_nosd.uf2)
+Flash the [pca10100_bootloader-0.6.2_s140_6.1.1.hex](https://github.com/joric/nrfmicro/releases/download/1.4/pca10100_bootloader-0.6.2_s140_6.1.1.hex) file from this repository
 
 Since with nrf52833 we only have 428kB available it will not be possible to have a screen, or if you have one it must be with a very limited code, the basic zmk code for a 60% keyboard with two layers working via usb and bluetooth needs 312kB, if a that we add the functionality of rgb underglow rises to 328kB
 
