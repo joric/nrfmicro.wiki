@@ -215,7 +215,7 @@ Sadly MCP73811 are kind of rare and expensive, the cheapest I could find cost $0
 
 * https://www.aliexpress.com/item/32977687533.html (MCP73811T-420IOT, $10 for 20 pcs)
 
-## Reverse polarity protection
+### Reverse polarity protection
 
 You may accidentally connect the battery in reverse. Neither nRFMicro nor Nice!nano 1.0/2.0 have reverse polarity protection (BQ24073 doesn't have it either). Connecting a battery in reverse results in a momentary death of a charger ICU (typically MCP73831). 
 
