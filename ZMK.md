@@ -203,7 +203,7 @@ The bootloader comes from the adafruit repo, to flash the micro you must press r
 
 #### Alternative bootloaders
 
-There are nRFMicro-customized bootloaders (nRF52833 only, for 2G4M08S1E modules).
+There are nRFMicro-customized bootloaders (nRF52833 only, for 2G4M08S1E modules) in the releases.
 
 Displays seem to work with the latest ZMK, and there's apparently some program space left for RGB as well.
 
