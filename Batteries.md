@@ -231,6 +231,16 @@ To protect the board you can use a single N-FET (not P-FET!) after the battery (
 
 ![image](https://user-images.githubusercontent.com/852547/179790825-701b8c39-39ea-4877-ab1c-0155aa24d784.png)
 
+You could also use a P-FET and a Schottky diode as here:
+
+* https://components101.com/articles/design-guide-pmos-mosfet-for-reverse-voltage-polarity-protection
+
+before|after
+---|---
+![image](https://user-images.githubusercontent.com/852547/179869522-8f9bfd8e-1f45-4768-afd5-1ca4735e0399.png)|![image](https://user-images.githubusercontent.com/852547/179869526-d7cf5ffd-99be-4649-8384-e96a30734e30.png)
+
+
+
 Given some space you could even have autodetected/arbitrary polarity:
 
 ![image](https://user-images.githubusercontent.com/852547/179790955-e7baad5f-1f1b-483d-a080-874428efa543.png)
