@@ -1,5 +1,7 @@
 Welcome to the nRFMicro wiki!
 
+**New!** There's a HHKB Pro 2 wireless firmware for nRFMicro-like boards, see https://github.com/joric/qmk/wiki/hhkb_ble
+
 This is a DIY drop-in Pro Micro controller replacement to convert wired [Pro Micro-based keyboards](https://mechdb.net/keyboards?controller=Pro%20Micro) to the true wireless ones.
 
 * The latest official release is [[nRFMicro-1.4|Releases#nrfmicro-14]]. Join Discord chat (#nrfmicro channel) here: https://discord.gg/CHd6hUy
