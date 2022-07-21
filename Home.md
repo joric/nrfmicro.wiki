@@ -1,6 +1,6 @@
 Welcome to the nRFMicro wiki!
 
-* **New!** ZMK firmware for HHKB Pro 2 (nRFMicro as a controller), see https://github.com/joric/qmk/wiki/hhkb_ble
+* **New!** ZMK firmware for HHKB Pro 2 (with nRFMicro as a controller), see https://github.com/joric/qmk/wiki/hhkb_ble
 
 This is a DIY drop-in Pro Micro controller replacement to convert wired [Pro Micro-based keyboards](https://mechdb.net/keyboards?controller=Pro%20Micro) to the true wireless ones.
 
