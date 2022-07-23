@@ -1,8 +1,3 @@
-There are a lot of preassembled boards, I mostly list single MCU nRF52840-based ones, they support both USB and Bluetooth.
-This article also covers other possible approaches including RF adapters and USB to BT converters.
-
-## Disclaimer
-
 First of all, you DON'T really need a breakout board, you only need a Bluetooth module, it already has most of the stuff. Solder USB to VBUS/GND/D-/D+, solder VBUS (and/or BAT+) to VDDH and you're good to go (nRF52840 has an internal LDO and it will run at 1.8V core). The whole purpose of a ProMicro-sized breakout board is compatibility with ProMicro-based keyboards, such as Corne. You don't really need a built-in charger either (read the [[Batteries]] article about chargers and battery types).
 
 ## Pro Micro Compatible
