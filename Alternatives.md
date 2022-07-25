@@ -637,6 +637,22 @@ Non-wireless, Atmega32u4 based. Heavily-modified Goldfish Rev. C. by Ariamelon.
 
 ![](https://preview.redd.it/4blu42yq28w61.jpg?width=4000&format=pjpg&auto=webp&s=b2afd2cae5443d1e2c3cec0aaeae2d72f6273030)
 
+### Splinky
+
+* https://github.com/plut0nium/0xB2
+
+Pro-Micro/Elite-C replacement with USB-C and RP2040. 
+
+* Pro-micro / Sparkfun RP2040 compatible footprint, with 5 extra pins at bottom (Elite-C style)
+* Raspberry Pi RP2040 MCU
+* Up to 16MB flash memory (depending on component selection and availability)
+* User LED & USB VBUS detect
+* Low profile USB-C mid-mount connector
+* Designed to be manufactured and assembled by all common PCBA services (including JLCPCB)
+
+![splinky_v1_photo](https://user-images.githubusercontent.com/852547/180704365-58ff6f5b-2bcb-4fb7-8ac7-713272c6ba97.jpg)
+
+
 ## Misc
 
 ### STM32WB55
