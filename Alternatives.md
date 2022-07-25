@@ -229,6 +229,11 @@ It's also uses global 3.3V power and apparently overclocked at 16 MHz because NR
 
 There are 3 versions: Wired, BLE, BLE Sense. They are really nice, and highly recommended for small split keyboards.
 
+Example keyboards:
+
+* https://github.com/lehmanju/corne-xiao
+* https://github.com/PJE66/hummingbird
+
 #### Seeduino XIAO BLE (Sense)
 
 nRF52840-based with onboard Li-Po charger. 11 GPIO pins plus 2 NFC pins on the back side, so 13 GPIO pins total. 11 pins give us 6x5 = 30 key matrix, should be enough for a split keyboard (maybe we can have OLED screen hooked up on NFC pins).
