@@ -657,36 +657,6 @@ Pro-Micro/Elite-C replacement with USB-C and RP2040.
 
 ![splinky_v1_photo](https://user-images.githubusercontent.com/852547/180704365-58ff6f5b-2bcb-4fb7-8ac7-713272c6ba97.jpg)
 
-
-## Misc
-
-### STM32WB55
-
-Not a board, but rather an STM32 microcontroller with BLE/ZigBee/Thread/802.15.4 support.
-
-Two cores: Cortex-M4 (64 Mhz) and Cortex-M0+ (radio, 32 Mhz), USB, 1M Flash, 256Kb RAM.
-
-* https://www.st.com/en/microcontrollers-microprocessors/stm32wb-series.html
-* https://www.aliexpress.com/item/32989918160.html ($62 for P-NUCLEO-WB55 SDK).
-
-Not widely available but have a higher chance to be merged into QMK (better licence than Nordic).
- Not QMK firmware tested. (Upd. Nope, not gonna happen, firmware blob license appears to be even funkier than Nordic's).
-
-![](https://media.digikey.com/Photos/STMicro%20Photos/MFG_P-NUCLEO-WB55.jpg)
-
-### SparkFun Artemis Module
-
-An interesting module by SparkFun (NOT nRF52840-based, just Cortex-M4F with BLE 5.0). No hardware USB so it kind of sucks a little bit. All breakout boards are UART/CH340-only.
-
-_We did it, everyone! SparkFun’s Artemis Module has earned approval from the Federal Communications Commission (FCC) and Industry Canada (IC), making it the first open-source, US-manufactured, FCC/IC-certified BLE module on the market._
-
-* https://www.sparkfun.com/news/3082
-* https://github.com/sparkfun/SparkFun_Artemis
-* https://cdn.sparkfun.com/assets/5/c/b/3/c/SparkFun_Artemis.pdf
-* https://learn.sparkfun.com/tutorials/designing-with-the-sparkfun-artemis/all
-
-![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/9/0/9/Artemis-Footprint.jpg)
-
 ## Bluetooth Adapters
 
 ### UART Bluetooth HID Adapters
@@ -790,7 +760,38 @@ Also see the infamous GH60 thread: https://geekhack.org/index.php?topic=40514
 
 ### Misc
 
+## Misc
+
+### STM32WB55
+
+Not a board, but rather an STM32 microcontroller with BLE/ZigBee/Thread/802.15.4 support.
+
+Two cores: Cortex-M4 (64 Mhz) and Cortex-M0+ (radio, 32 Mhz), USB, 1M Flash, 256Kb RAM.
+
+* https://www.st.com/en/microcontrollers-microprocessors/stm32wb-series.html
+* https://www.aliexpress.com/item/32989918160.html ($62 for P-NUCLEO-WB55 SDK).
+
+Not widely available but have a higher chance to be merged into QMK (better licence than Nordic).
+ Not QMK firmware tested. (Upd. Nope, not gonna happen, firmware blob license appears to be even funkier than Nordic's).
+
+![](https://media.digikey.com/Photos/STMicro%20Photos/MFG_P-NUCLEO-WB55.jpg)
+
+### SparkFun Artemis Module
+
+An interesting module by SparkFun (NOT nRF52840-based, just Cortex-M4F with BLE 5.0). No hardware USB so it kind of sucks a little bit. All breakout boards are UART/CH340-only.
+
+_We did it, everyone! SparkFun’s Artemis Module has earned approval from the Federal Communications Commission (FCC) and Industry Canada (IC), making it the first open-source, US-manufactured, FCC/IC-certified BLE module on the market._
+
+* https://www.sparkfun.com/news/3082
+* https://github.com/sparkfun/SparkFun_Artemis
+* https://cdn.sparkfun.com/assets/5/c/b/3/c/SparkFun_Artemis.pdf
+* https://learn.sparkfun.com/tutorials/designing-with-the-sparkfun-artemis/all
+
+![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/9/0/9/Artemis-Footprint.jpg)
+
 #### CC254x-based
+
+You can unofficially (licensing is expensive) code/program a keyboard using CC245x modules (same as used in HM-10/HM-11).
 
 * world's smallest keyboard: https://github.com/joric/cc2540-keyboard
 
