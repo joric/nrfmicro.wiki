@@ -760,9 +760,7 @@ Also see the infamous GH60 thread: https://geekhack.org/index.php?topic=40514
 
 ### Misc
 
-## Misc
-
-### STM32WB55
+#### STM32WB55
 
 Not a board, but rather an STM32 microcontroller with BLE/ZigBee/Thread/802.15.4 support.
 
@@ -776,7 +774,7 @@ Not widely available but have a higher chance to be merged into QMK (better lice
 
 ![](https://media.digikey.com/Photos/STMicro%20Photos/MFG_P-NUCLEO-WB55.jpg)
 
-### SparkFun Artemis Module
+#### SparkFun Artemis Module
 
 An interesting module by SparkFun (NOT nRF52840-based, just Cortex-M4F with BLE 5.0). No hardware USB so it kind of sucks a little bit. All breakout boards are UART/CH340-only.
 
