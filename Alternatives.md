@@ -494,6 +494,18 @@ nRF52822-based, no shielding. Too large for the Pro Micro footprint (size 24.3 x
 
 ![](https://i.imgur.com/NSQgCma.jpg)
 
+#### SparkFun Artemis Module
+
+An interesting module by SparkFun (NOT nRF52840-based, just Cortex-M4F with BLE 5.0). No hardware USB so it kind of sucks a little bit. All breakout boards are UART/CH340-only.
+
+_We did it, everyone! SparkFun’s Artemis Module has earned approval from the Federal Communications Commission (FCC) and Industry Canada (IC), making it the first open-source, US-manufactured, FCC/IC-certified BLE module on the market._
+
+* https://www.sparkfun.com/news/3082
+* https://github.com/sparkfun/SparkFun_Artemis
+* https://cdn.sparkfun.com/assets/5/c/b/3/c/SparkFun_Artemis.pdf
+* https://learn.sparkfun.com/tutorials/designing-with-the-sparkfun-artemis/all
+
+![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/9/0/9/Artemis-Footprint.jpg)
 
 ### Comparison table
 
@@ -773,19 +785,6 @@ Not widely available but have a higher chance to be merged into QMK (better lice
  Not QMK firmware tested. (Upd. Nope, not gonna happen, firmware blob license appears to be even funkier than Nordic's).
 
 ![](https://media.digikey.com/Photos/STMicro%20Photos/MFG_P-NUCLEO-WB55.jpg)
-
-#### SparkFun Artemis Module
-
-An interesting module by SparkFun (NOT nRF52840-based, just Cortex-M4F with BLE 5.0). No hardware USB so it kind of sucks a little bit. All breakout boards are UART/CH340-only.
-
-_We did it, everyone! SparkFun’s Artemis Module has earned approval from the Federal Communications Commission (FCC) and Industry Canada (IC), making it the first open-source, US-manufactured, FCC/IC-certified BLE module on the market._
-
-* https://www.sparkfun.com/news/3082
-* https://github.com/sparkfun/SparkFun_Artemis
-* https://cdn.sparkfun.com/assets/5/c/b/3/c/SparkFun_Artemis.pdf
-* https://learn.sparkfun.com/tutorials/designing-with-the-sparkfun-artemis/all
-
-![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/9/0/9/Artemis-Footprint.jpg)
 
 #### CC254x-based
 
