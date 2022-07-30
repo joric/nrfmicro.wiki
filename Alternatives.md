@@ -717,33 +717,6 @@ It's probably also possible to use Adafruit Bluefruit LE UART Friend HID firmare
 * https://learn.adafruit.com/introducing-the-adafruit-bluefruit-le-uart-friend/software
 * https://learn.adafruit.com/introducing-the-adafruit-bluefruit-le-uart-friend/hidkeyboard
 
-#### CC254x-based
-
-* world's smallest keyboard: https://github.com/joric/cc2540-keyboard
-
-#### HHKB Pro 2 Wireless Mod
-
-* https://github.com/joric/qmk/wiki/hhkb_ble HHKB Pro 2 wireless mod (Pro-Micro based, so also could be wired)
-
-![](https://camo.githubusercontent.com/d104dc332aefb140ace2daaeed75c64e2acbe8c2a4a165300b04be27991e006e/68747470733a2f2f692e696d6775722e636f6d2f447267636e45692e6a7067)
-
-There's also ZMK version for Nicenano, wiring is a bit different, uses only one side (top 2 pairs are crossed because of GND pins).
-
-* https://github.com/kanru/hhkb-nicenano-zmk
-
-![zmk-nicenano-hhkb](https://user-images.githubusercontent.com/852547/179525907-a264173c-3d8a-4136-b62d-0f9a502b0f8a.jpg)
-
-
-#### Bluetosis
-
-Not a hardware but rather nRF51822 firmware that supports both Bluetooth host and RF (Gazell) protocol and can switch between them. Originally written for Mitosis, hence the name. Not QMK-compatible. Left half is RF, right half is BT+RF. True wireless, supports custom RF receiver as well. Does NOT support 24l01+ (Gazell only).
-
-* https://github.com/joric/bluetosis
-* https://github.com/joric/bluetosis/wiki
-
-![bluetosis](https://repository-images.githubusercontent.com/144367289/d28ddb00-1761-11ea-96f8-3e8996c8989d)
-
-
 ### USB-to-BT Bluetooth Adapters
 
 The USB host-based adapters are the last resort if you don't have access to the controller or do not want to open the keyboard. You could do much better with UART Bluetooth HID modules, as they don't use USB, they don't need 3.3V to 5V boost converter and much more battery friendly.
@@ -814,6 +787,33 @@ You can also make wired USB to QMK converter out of it:
 * https://testchamber.one/posts/qmk-usb-usb-converter (DIY instruction in Russian)
 
 Also see the infamous GH60 thread: https://geekhack.org/index.php?topic=40514
+
+### Misc
+
+#### CC254x-based
+
+* world's smallest keyboard: https://github.com/joric/cc2540-keyboard
+
+#### HHKB Pro 2 Wireless Mod
+
+* https://github.com/joric/qmk/wiki/hhkb_ble HHKB Pro 2 wireless mod (Pro-Micro based, so also could be wired)
+
+![](https://camo.githubusercontent.com/d104dc332aefb140ace2daaeed75c64e2acbe8c2a4a165300b04be27991e006e/68747470733a2f2f692e696d6775722e636f6d2f447267636e45692e6a7067)
+
+There's also ZMK version for Nicenano, wiring is a bit different, uses only one side (top 2 pairs are crossed because of GND pins).
+
+* https://github.com/kanru/hhkb-nicenano-zmk
+
+![zmk-nicenano-hhkb](https://user-images.githubusercontent.com/852547/179525907-a264173c-3d8a-4136-b62d-0f9a502b0f8a.jpg)
+
+#### Bluetosis
+
+Not a hardware but rather nRF51822 firmware that supports both Bluetooth host and RF (Gazell) protocol and can switch between them. Originally written for Mitosis, hence the name. Not QMK-compatible. Left half is RF, right half is BT+RF. True wireless, supports custom RF receiver as well. Does NOT support 24l01+ (Gazell only).
+
+* https://github.com/joric/bluetosis
+* https://github.com/joric/bluetosis/wiki
+
+![bluetosis](https://repository-images.githubusercontent.com/144367289/d28ddb00-1761-11ea-96f8-3e8996c8989d)
 
 #### Logitech Unifying Receiver
 
