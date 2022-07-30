@@ -494,7 +494,7 @@ nRF52822-based, no shielding. Too large for the Pro Micro footprint (size 24.3 x
 
 ![](https://i.imgur.com/NSQgCma.jpg)
 
-#### SparkFun Artemis Module
+### SparkFun Artemis Module
 
 An interesting module by SparkFun (NOT nRF52840-based, just Cortex-M4F with BLE 5.0). No hardware USB so it kind of sucks a little bit. All breakout boards are UART/CH340-only.
 
