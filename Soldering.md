@@ -37,13 +37,13 @@ I use this method to solve some of my connection issue and it works out quite we
 
 The key here is to transfer the heat (and the solder) to the underside pad, you can't do that if there's a air gap.
 
+## Hotplate
+
 The board does not need a hot air station, and can be done entirely with a soldering iron, but you can also use stencil, soldering paste and a hot air gun or a hotplate.
 
 Soldering with a stencil and a hot air gun (nRFMicro 1.3):
 
 [![](http://img.youtube.com/vi/HHN1oMOVxyI/hqdefault.jpg)](https://youtu.be/HHN1oMOVxyI)
-
-## Hotplate
 
 My latest way to solder the modules is to use stencil, soldering paste and a hot air reflow gun but I still have to fix all the inner pads with T12-ILS tip because hot air gun can't heat up the PCB evenly so it ends resting on a cold paste underneath. You can use either a reflow oven or a heating plate, you won't need to fix the board then. 
 
