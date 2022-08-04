@@ -53,6 +53,7 @@ Soldering with a [BGA Demolition device](https://aliexpress.ru/wholesale?SearchT
 
 Also see (untested):
 
+* https://github.com/makermoekoe/Hotplate-Soldering-Iron (Alternative hotplate, hacky but interesting)
 * https://github.com/AfterEarthLTD/Solder-Reflow-Plate (PCB hotplate, aka hotbed, [video](https://youtu.be/QarizoUnRfk))
 * https://www.aliexpress.com/wholesale?SearchText=mhp30 MHP30 hotplate (30x30 mm and costs ~$100)
 
@@ -126,4 +127,3 @@ Pinecil is probably the best USB iron but DC goes through USB-PD which is rated 
 ## References
 
 * https://github.com/joric/nrfmicro/issues/39 (LED polarity explained)
-* https://github.com/makermoekoe/Hotplate-Soldering-Iron (Alternative hotplate, hacky but interesting)
