@@ -323,6 +323,9 @@ Also read the story about the old Elite-C thing, bad diode choice (good read):
 
 * https://medium.com/@keebio/the-case-of-the-wayward-elite-c-73f0fd691f88
 
+![welcome](https://user-images.githubusercontent.com/852547/182926397-8dd71cf8-a2f8-4ab6-ad0d-625445ea6d42.png)
+
+
 ## References
 
 * http://www.smdmark.com (probably the best SMD codes lookup site, in Chinese, understands ABx notation)
