@@ -61,7 +61,7 @@ You can use Li-Po/Li-Ion batteries from the old phones, they have about the same
 
 ## Charging
 
-This section went to the [[Components]] article.
+This section went to the [[Components]] article. You may also learn about reverse polarity protection and battery connectors there.
 
 ## Battery Life
 
