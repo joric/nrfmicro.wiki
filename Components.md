@@ -1,6 +1,6 @@
 This article is NOT about Bill of Materials, it's about substitute parts. See [[Releases]] article for BOM. Also see [[Soldering]].
 
-![welcome](https://user-images.githubusercontent.com/852547/182926397-8dd71cf8-a2f8-4ab6-ad0d-625445ea6d42.png)
+![welcome](https://user-images.githubusercontent.com/852547/183239355-e16e9c48-2163-46ca-b9f7-9fcf8997a277.png)
 
 ## Codes
 
