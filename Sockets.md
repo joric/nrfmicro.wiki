@@ -145,7 +145,7 @@ Also keep out of the "New" USB-C Pro Micro revisions, they are even longer than 
 
 * https://aliexpress.com/item/32840365436.html?sku_id=12000016336828198
 
-![image](https://user-images.githubusercontent.com/852547/183240409-9f68d0e1-4cd9-4b78-ac80-12a3904f1518.png)
+![new-usb-c-revision](https://user-images.githubusercontent.com/852547/183240450-cbab3d70-d168-42bd-9371-874b457dc2c6.jpg)
 
 ## Millmax 7305/0305
 
