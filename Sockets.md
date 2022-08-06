@@ -141,6 +141,12 @@ Headers are just 2.5mm tall, topmount USB-C is 3.2 mm tall so headers are not ta
 
 ![too-long-too-tall](https://user-images.githubusercontent.com/852547/147670009-314b38bb-9cba-451c-851f-efcb4b782c8d.jpg)
 
+Also keep out of the "New" USB-C Pro Micro revisions, they are even longer than the first USB-C version.
+
+* https://aliexpress.com/item/32840365436.html?sku_id=12000016336828198
+
+![image](https://user-images.githubusercontent.com/852547/183240409-9f68d0e1-4cd9-4b78-ac80-12a3904f1518.png)
+
 ## Millmax 7305/0305
 
 Millmax are mostly used FOR SWITCHES (not Pro Micros). Sometimes cost more than switches (you need two per switch).
