@@ -143,7 +143,7 @@ Headers are just 2.5mm tall, topmount USB-C is 3.2 mm tall so headers are not ta
 
 Also keep out of the "New" USB-C Pro Micro revisions, they are even longer than the first USB-C version.
 
-* https://aliexpress.com/item/32840365436.html?sku_id=12000016336828198
+* https://aliexpress.com/item/32840365436.html
 
 ![new-usb-c-revision](https://user-images.githubusercontent.com/852547/183240450-cbab3d70-d168-42bd-9371-874b457dc2c6.jpg)
 
