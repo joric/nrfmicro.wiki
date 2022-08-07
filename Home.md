@@ -6,6 +6,8 @@ This is a DIY drop-in Pro Micro controller replacement to convert wired [Pro Mic
 * Wiki articles in the reading order: [[Alternatives]], [[Releases]], [[Soldering]], [[Bootloader]], [[ZMK]], [[Pinout]], [[Batteries]], [[Sockets]], [[PCBA]].
 * **New!** ZMK firmware for HHKB Pro 2 (nRFMicro as the only controller), see https://github.com/joric/qmk/wiki/hhkb_ble
 
+The best prebuilt alternative to this controller would be [Seeed XIAO BLE](https://www.seeedstudio.com/Seeed-XIAO-BLE-nRF52840-p-5201.html) (with a built in charger), see [1](https://github.com/lehmanju/corne-xiao) [2](https://github.com/PJE66/hummingbird) [3](https://www.seeedstudio.com/seeed-fusion-diy-xiao-mechanical-keyboard-contest.html).
+
 Also check out the [Jorne keyboard wiki](https://github.com/joric/jorne/wiki) about a keyboard I use to test this project.
 
 ![nRFMicro-1.2 with shield removed](https://user-images.githubusercontent.com/852547/136052828-7e8c5e5a-bf60-4805-b5f9-ffaaf6725221.jpg)
