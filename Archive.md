@@ -263,6 +263,8 @@ Item | Pcs | Total | Paid | Shipped | Received | Days
 
 ## nRFMicro 0.01
 
+![](https://camo.githubusercontent.com/84be44b58daa0f41a380dd9deded9f931b05c237ad5cc4cfb72ca8e6aeb1d816/68747470733a2f2f692e696d6775722e636f6d2f6a6f4e534c424b2e6a7067)
+
 * https://oshpark.com/shared_projects/Oe5Xs77v
 * Hardware USB support with E73-2G4M08S1C (nRF52840), both Micro-USB and USB-C
 * Small size MCP73831 (SOT23) and AP2112K-3.3-based LiPo charger and power circuit
