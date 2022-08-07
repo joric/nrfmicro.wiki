@@ -226,7 +226,7 @@ Same goes for the majority of DIY boards, e.g. Hasu and YDKB controllers. This i
 
 Hasu polarity is used by Particle, Sparkfun and Adafruit. YDKB polarity is used by Aliexpress sellers and Varmilo VB87M. Luckily you can change the order of the wires in the connector without recrimping or resoldering (there are plastic latches).
 
-HHKB Pro 2 boards use 2-pin JST-PH (2.0 mm pitch) battery connectors and 13-pin JST-ZH (1.5 mm pitch) switchboard connectors.
+These boards use 2-pin JST-PH (2.0 mm pitch) battery connectors and 13-pin JST-ZH (1.5 mm pitch) switchboard connectors.
 
 ![bh4uwuJ](https://user-images.githubusercontent.com/852547/179790170-3947d0ea-fd24-43c5-a18c-31812596e01d.jpg)
 
