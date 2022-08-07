@@ -27,7 +27,7 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 ## FAQ
 
 * Q. **How many free GPIO pins does nRFMicro have?**
-* A. 28 free routed out GPIO pins (18 side pins, 2 XTAL/data pins at the top, 8 through-hole pads at the bottom).
+* A. 28 free GPIO routed out pins (18 side pins, 2 XTAL/data pins at the top, 8 through-hole pads at the bottom).
 * Q. **Do you sell them?**
 * A. No. It's a DIY project for kids. It's NOT suitable for mass production. See [[PCBA]] and [[Alternatives]].
 * Q. **Do I still need TRRS cable for the wireless split keyboard?**
