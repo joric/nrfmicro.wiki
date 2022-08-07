@@ -93,6 +93,7 @@ If you're not too skilled at soldering there are stores that sell compatible wir
 * https://splitkb.com
 * https://dailyclack.com
 * https://www.tokopedia.com/ampastore
+* https://m.tb.cn/h.fBQiWIV?tk=bMf32sDg8tj
 
 See [[Alternatives]] article about alternative boards.
 ## References
