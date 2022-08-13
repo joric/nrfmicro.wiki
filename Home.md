@@ -77,9 +77,9 @@ Board| Size (mm) | Comment
 [nice!nano](https://nicekeyboards.com/nice-nano) | 18x33x3.20 | limited by midmount USB-C for 1.6 mm PCBs
 [nRFMicro-1.4](https://github.com/joric/nrfmicro/wiki/Releases#nrfmicro-14) | 18x34x3.15 | no shielding, 0.8 mm PCB, limited by midmount USB-C
 
-nRFMicro 1.2 with 1.6 mm PCB and midmount USB connector, shielding (on the last picture) adds 1+ mm so better remove it.
-
 ![picture-sizes](https://i.imgur.com/RJkMWJZ.jpg)
+
+nRFMicro 1.2 with 1.6 mm PCB and midmount USB connector, shielding (on the last picture) adds 1+ mm so better remove it.
 
 ## Preassembled boards
 
