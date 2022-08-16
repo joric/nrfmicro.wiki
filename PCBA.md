@@ -450,7 +450,7 @@ Note **the C3 capacitor should be connected separately from the common ground** 
 
 ![](https://i.imgur.com/1jE5SVE.png)
 
-I don't know how that matters, but it is somehow important. Note it STILL CONNECTED to the ground plane from the other side:
+I don't know how that matters, but it is somehow important. Note it's still connected to the heatsink plane but only to it:
 
 ![](https://i.imgur.com/nNsj1Tu.png)
 
