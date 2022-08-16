@@ -11,7 +11,7 @@ You can use either a standard pca10056 bootloader from the [Adafruit nRF52 Bootl
 
 These bootloaders support both UF2 Mass Storage updates and DFU serial, press RESET (short RST with GND) twice within 500 ms for the update mode. Don't flash softdevice (Nordic Bluetooth stack) separately, it's already merged into the .hex file.
 
-There's also reset firmware that erases bonds for [[ZMK]], never used it but just in case: [erase_flash.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/erase_flash.uf2)
+There's also reset firmware for [[ZMK]] that erases bonds: [erase_flash.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/erase_flash.uf2).  Note that ZMK does not need softdevice (it uses Zephyr).
 
 ### nRF52833
 
@@ -21,7 +21,7 @@ Note that nRF52833-based modules such as 2G4M08S1E need another (pca10100) bootl
 * [nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_s140_6.1.1.hex](https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_s140_6.1.1.hex) (customized nRFMicro nRF52833 bootloader)
 * [update-nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_nosd.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/update-nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_nosd.uf2) (nRFMicro bootloader in uf2, no softdevice)
 
-Also there is a reset firmware for nRF52833: [833_reset.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/833_reset.uf2). Note that ZMK does not need softdevice (it uses Zephyr).
+Also there is a reset firmware for nRF52833: [833_reset.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/833_reset.uf2).
 
 ## SWD Programmers
 
