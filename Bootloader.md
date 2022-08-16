@@ -21,7 +21,7 @@ Note that nRF52833-based modules such as 2G4M08S1E need another (pca10100) bootl
 * [nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_s140_6.1.1.hex](https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_s140_6.1.1.hex) (customized nRFMicro nRF52833 bootloader)
 * [update-nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_nosd.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/update-nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_nosd.uf2) (nRFMicro bootloader in uf2, no softdevice)
 
-Also there is a reset firmware for nRF52833: [833_reset.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/833_reset.uf2).
+Also there is a ZMK reset firmware for nRF52833: [833_reset.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/833_reset.uf2).
 
 ## SWD Programmers
 
