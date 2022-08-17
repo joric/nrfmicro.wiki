@@ -222,7 +222,7 @@ It's very rare in non-consumer electronics, so good luck with that. There are fa
 
 * https://www.ti.com/lit/ds/symlink/bq2054.pdf
 
-There is fast charger on aliexpress, IP2312-based, supports up to 3A from USB-C. It also wants strictly 5V:
+There is fast charger on aliexpress, IP2312-based, supports up to 3A from USB-C. It also wants strictly 5V on input:
 
 * https://aliexpress.com/item/1005004376020851.html
 
