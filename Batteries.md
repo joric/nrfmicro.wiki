@@ -216,7 +216,7 @@ Sadly MCP73811 are kind of rare and expensive, the cheapest I could find cost $0
 
 * https://www.aliexpress.com/item/32977687533.html (MCP73811T-420IOT, $10 for 20 pcs)
 
-## Fast Charge
+### Fast Charging
 
 It's never been done in non-consumer electronics AFAIR. It would require either a QC or PD-capable PSU, a QC or PD Controller to switch between 5-9-12-20V (QC may be done with bit-banging but there is no software PD) and a fast charge IC such as bq2054:
 
