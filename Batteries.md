@@ -218,9 +218,15 @@ Sadly MCP73811 are kind of rare and expensive, the cheapest I could find cost $0
 
 ### Fast Charging
 
-It's very rare in non-consumer electronics, so good luck with that. It would require either a QC or PD-capable PSU, a QC or PD Controller to switch between 5-9-12-20V (QC may be done with bit-banging but there is no software PD) and a fast charge IC such as bq2054:
+It's very rare in non-consumer electronics, so good luck with that. There are fast charge IC such as bq2054, they all require 5V.
 
 * https://www.ti.com/lit/ds/symlink/bq2054.pdf
+
+There is fast charger on aliexpress, IP2312-based, supports up to 3A from USB-C. It's also strictly 5V according to specs, so no QC/PD.
+
+* https://aliexpress.com/item/1005004376020851.html
+
+![charger](https://user-images.githubusercontent.com/852547/185157664-96e407dc-e345-4f34-8626-1d55673e8b90.jpg)
 
 ## Reverse polarity protection
 
