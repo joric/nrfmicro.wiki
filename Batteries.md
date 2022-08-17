@@ -216,6 +216,14 @@ Sadly MCP73811 are kind of rare and expensive, the cheapest I could find cost $0
 
 * https://www.aliexpress.com/item/32977687533.html (MCP73811T-420IOT, $10 for 20 pcs)
 
+## Fast Charge
+
+It's never been done in non-consumer electronics AFAIR. It would require either a QC or PD-capable PSU, a QC or PD Controller to switch between 5-9-12-20V (QC may be done with bit-banging but there is no software PD) and a fast charge IC such as bq2054:
+
+* https://www.ti.com/lit/ds/symlink/bq2054.pdf?ts=1660745116138&ref_url=https%253A%252F%252Fwww.google.com%252F
+
+Good luck with that.
+
 ## Reverse polarity protection
 
 You may accidentally connect the battery in reverse. Neither nRFMicro nor Nice!nano 1.0/2.0 have reverse polarity protection (BQ24073 doesn't have it either). Connecting a battery in reverse results in a momentary death of a charger IC (typically MCP73831). 
