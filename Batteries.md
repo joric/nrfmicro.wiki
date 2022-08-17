@@ -218,11 +218,9 @@ Sadly MCP73811 are kind of rare and expensive, the cheapest I could find cost $0
 
 ### Fast Charging
 
-It's never been done in non-consumer electronics AFAIR. It would require either a QC or PD-capable PSU, a QC or PD Controller to switch between 5-9-12-20V (QC may be done with bit-banging but there is no software PD) and a fast charge IC such as bq2054:
+It's never been done in non-consumer electronics AFAIR, so good luck with that. It would require either a QC or PD-capable PSU, a QC or PD Controller to switch between 5-9-12-20V (QC may be done with bit-banging but there is no software PD) and a fast charge IC such as bq2054:
 
-* https://www.ti.com/lit/ds/symlink/bq2054.pdf?ts=1660745116138&ref_url=https%253A%252F%252Fwww.google.com%252F
-
-Good luck with that.
+* https://www.ti.com/lit/ds/symlink/bq2054.pdf
 
 ## Reverse polarity protection
 
