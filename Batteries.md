@@ -218,11 +218,11 @@ Sadly MCP73811 are kind of rare and expensive, the cheapest I could find cost $0
 
 ### Fast Charging
 
-It's very rare in non-consumer electronics, so good luck with that. There are fast charge IC such as bq2054 (it requires 5V):
+It's very rare in non-consumer electronics, so good luck with that. There are fast charge IC such as bq2054 (5V):
 
 * https://www.ti.com/lit/ds/symlink/bq2054.pdf
 
-There is fast charger on aliexpress, IP2312-based, supports up to 3A from USB-C. It also wants strictly 5V on input:
+There is fast charger on aliexpress, IP2312-based, supports up to 3A from USB-C. It also uses 5V input (not QC/PD):
 
 * https://aliexpress.com/item/1005004376020851.html
 
