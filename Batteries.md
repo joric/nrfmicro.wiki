@@ -102,6 +102,19 @@ Using default R3 = 1.2K (1000 mA) or 10K (120 mA) for coin cell LIR2032 batterie
 
 You can use that as an external charger for 18650s batteries. You would have to disable the built-in nRFMicro charger by desoldering the PROG resistor, solder USB 5V+/GND to +/- and solder OUT+/OUT- to B+/B- pins of the nRFMicro.
 
+### Fast Chargers
+
+It's very rare in non-consumer electronics, so good luck with that. There are fast charge IC such as bq2054 (it is 5V):
+
+* https://www.ti.com/lit/ds/symlink/bq2054.pdf
+
+There is fast charger on aliexpress, IP2312-based, supports up to 3A from USB-C. It also uses 5V input (not QC/PD):
+
+* https://aliexpress.com/item/1005004376020851.html
+
+![charger](https://user-images.githubusercontent.com/852547/185157664-96e407dc-e345-4f34-8626-1d55673e8b90.jpg)
+
+
 ### Other chargers
 
 * There's also MCP73812, it has CE pin but doesn't have digital power selector (charging current is Rprog-controlled).
@@ -215,18 +228,6 @@ selects a 450 mA charge current.
 Sadly MCP73811 are kind of rare and expensive, the cheapest I could find cost $0.50 a piece:
 
 * https://www.aliexpress.com/item/32977687533.html (MCP73811T-420IOT, $10 for 20 pcs)
-
-### Fast Charging
-
-It's very rare in non-consumer electronics, so good luck with that. There are fast charge IC such as bq2054 (it is 5V):
-
-* https://www.ti.com/lit/ds/symlink/bq2054.pdf
-
-There is fast charger on aliexpress, IP2312-based, supports up to 3A from USB-C. It also uses 5V input (not QC/PD):
-
-* https://aliexpress.com/item/1005004376020851.html
-
-![charger](https://user-images.githubusercontent.com/852547/185157664-96e407dc-e345-4f34-8626-1d55673e8b90.jpg)
 
 ## Reverse polarity protection
 
