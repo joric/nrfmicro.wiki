@@ -11,8 +11,6 @@ The closest alternatives you can buy preassembled (all of them are supported by 
 * [Nice!nano](https://nicekeyboards.com/nice-nano) (Pro Micro-compatible layout). Join Discord chat (#nicenano channel) here: https://discord.gg/CHd6hUy
 * [Seeed XIAO BLE](https://www.seeedstudio.com/Seeed-XIAO-BLE-nRF52840-p-5201.html) (non Pro Micro-compatible, see [Corne-Xiao](https://github.com/lehmanju/corne-xiao), [Hummingbird](https://github.com/PJE66/hummingbird), [Kretsträd](https://www.reddit.com/r/olkb/comments/whqcsr/kretstrad_a_seeeduino_xiao_ble_based_34_keys/), [Slice 36](https://github.com/MReavley/Slice36), [Keyboard Contest](https://www.seeedstudio.com/seeed-fusion-diy-xiao-mechanical-keyboard-contest.html))
 
-![nRFMicro-1.2 with shield removed](https://user-images.githubusercontent.com/852547/136052828-7e8c5e5a-bf60-4805-b5f9-ffaaf6725221.jpg)
-
 Also check out the [Jorne keyboard wiki](https://github.com/joric/jorne/wiki) about a keyboard I use to test this wireless controller.
 
 ## Disclaimer
@@ -20,6 +18,8 @@ Also check out the [Jorne keyboard wiki](https://github.com/joric/jorne/wiki) ab
 The sole purpose of this board is to serve as a Pro Micro drop-in replacement for the existing Pro Micro shields. If you DON'T have a Pro Micro-ready shield, you DON'T really need a Pro Micro compatible board. Bare Bluetooth modules already have everything you need. Solder USB to VBUS/GND/D-/D+, solder VBUS (and/or BAT+) to VDDH and you're good to go (nRF52840 has an internal LDO that runs core at 1.8V). You don't really need a built-in charger, there are charger modules (see [[Batteries]]).
 
 The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro) board and [nrf52 QMK firmware branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52) by [sekigon-gonnoc](https://github.com/sekigon-gonnoc). I've made my version using the cheapest nRF52840 bluetooth module available and the cheapest available components instead of rare japanese ones. I've also added Li-Po charger, USB Type-C and a physical ON/OFF switch on board. There's almost no room on a board this size so I had to remap GPIO pins to the closest physical positions (see [[Pinout]]). The rest is taken from the [Adafruit Feather schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png) almost verbatim (see [[Alternatives]]), considering that modules I use have different layout and different set of pins.
+
+![nRFMicro-1.2 with shield removed](https://user-images.githubusercontent.com/852547/136052828-7e8c5e5a-bf60-4805-b5f9-ffaaf6725221.jpg)
 
 ## nRFMicro Features
 * Built in KiCad and fully autorouted with [Freerouting](https://freerouting.org) (shouldn't be a problem to modify)
