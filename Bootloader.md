@@ -34,11 +34,11 @@ Bluepill flashed into Blackmagic won't need OpenOCD and also provides an extra v
 * [Bluepill - STM32F103C8T6 ARM STM32 Minimum System Development Board](https://www.aliexpress.com/wholesale?catId=0&SearchText=STM32F103C8T6+ARM+STM32+board) ($1.56)
 * [CP2102-based Micro USB to UART TTL Module](https://www.aliexpress.com/item//32650897782.html) ($0.98, if you don't have an UART adapter)
 
+Beware of STM32F103C6T6A Bluepills (32K), should be STM32F103C8T6 (64K), see https://github.com/joric/nrfmicro/issues/61
+
 ![](https://i.imgur.com/ds9N8w1.jpg)
 
 **If you build Blackmagic from scratch it needs to be stripped down to 57kb as [here](https://primalcortex.wordpress.com/2017/06/13/building-a-black-magic-debug-probe/) (only stm32f1 and nrf5x supported)**
-
-Beware of STM32F103C6T6A Bluepills (32K), should be STM32F103C8T6 (64K), see https://github.com/joric/nrfmicro/issues/61
 
 #### Downloads
 
