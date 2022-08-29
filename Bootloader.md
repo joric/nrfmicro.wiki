@@ -38,7 +38,7 @@ Bluepill flashed into Blackmagic won't need OpenOCD and also provides an extra v
 
 **If you build Blackmagic from scratch it needs to be stripped down to 57kb as [here](https://primalcortex.wordpress.com/2017/06/13/building-a-black-magic-debug-probe/) (only stm32f1 and nrf5x supported)**
 
-Beware of 32K bluepills (STM32F103C6T6A), see https://github.com/joric/nrfmicro/issues/61
+Beware of STM32F103C6T6A bluepills (32K), make sure it's STM32F103C8T6, see https://github.com/joric/nrfmicro/issues/61
 
 #### Downloads
 
