@@ -6,8 +6,8 @@ Preassembled Bluetooth modules such as E73 usually sell without bootloader and a
 
 You can use either a standard pca10056 bootloader from the [Adafruit nRF52 Bootloader releases section](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases) or a customized nRFMicro bootloader that blinks on reset and supports OTA (maps LED to 1.10 and DFU to 1.02):
 
+* [pca10056_bootloader-0.5.0-dirty_s140_6.1.1.hex](https://github.com/joric/nrfmicro/releases/download/1.4/pca10056_bootloader-0.5.0-dirty_s140_6.1.1.hex) (customized nRFMicro 1.x bootloader, [nRFMicro patch](https://gist.github.com/joric/7226eda8d5fdba44bc64d4520825a11d), recommended)
 * [pca10056_bootloader-0.2.11_s140_6.1.1.hex](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.2.11/pca10056_bootloader-0.2.11_s140_6.1.1.hex) (standard pca10056 Adafruit bootloader for nRF52840)
-* [pca10056_bootloader-0.5.0-dirty_s140_6.1.1.hex](https://github.com/joric/nrfmicro/releases/download/1.4/pca10056_bootloader-0.5.0-dirty_s140_6.1.1.hex) (customized nRFMicro 1.x bootloader, built with [nRFMicro patch](https://gist.github.com/joric/7226eda8d5fdba44bc64d4520825a11d))
 
 These bootloaders support both UF2 Mass Storage updates and DFU serial, press RESET (short RST with GND) twice within 500 ms for the update mode. Don't flash softdevice (sd, Nordic Bluetooth stack) separately, it's already merged into the .hex file.
 
@@ -17,8 +17,8 @@ There's also reset firmware for [[ZMK]] that erases bonds: [erase_flash.uf2](htt
 
 Note that nRF52833-based modules such as 2G4M08S1E need another (pca10100) bootloader. Also see [[ZMK#nrf52833]] if something goes wrong. Also see [releases](https://github.com/joric/nrfmicro/releases) section for updates. Also see https://github.com/krikun98/zmk/tree/nrf52833.
 
+* [nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_s140_6.1.1.hex](https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_s140_6.1.1.hex) (customized nRFMicro nRF52833 bootloader, recommended)
 * [pca10100_bootloader-0.6.3_s140_6.1.1.hex](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.6.3/pca10100_bootloader-0.6.3_s140_6.1.1.hex) (standard pca10100 Adafruit bootloader for nRF52833)
-* [nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_s140_6.1.1.hex](https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_s140_6.1.1.hex) (customized nRFMicro nRF52833 bootloader)
 
 ZMK reset: [833_reset.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/833_reset.uf2). Bootloader update in UF2: [update-nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_nosd.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/update-nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_nosd.uf2).
 
