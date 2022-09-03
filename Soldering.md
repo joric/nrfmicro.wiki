@@ -55,7 +55,7 @@ Also see (untested):
 
 * https://github.com/makermoekoe/Hotplate-Soldering-Iron (Alternative hotplate, hacky but interesting)
 * https://github.com/AfterEarthLTD/Solder-Reflow-Plate (PCB hotplate, aka hotbed, [video](https://youtu.be/QarizoUnRfk))
-* https://www.aliexpress.com/wholesale?SearchText=mhp30 MHP30 hotplate (30x30 mm and costs ~$100)
+* https://www.aliexpress.com/wholesale?SearchText=mhp30 Miniware MHP30 hotplate (30x30 mm, ~$100)
 
 ## Stencil
 
