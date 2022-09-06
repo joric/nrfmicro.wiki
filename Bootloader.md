@@ -80,12 +80,12 @@ License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
 
 ### ST-Link
 
-You can use ST-LINK/V2 with OpenOCD or use this tool to flash it via USB into a Blackmagic probe (you can revert it back):
+You can use this tool to flash ST-LINK/V2 via USB into a Blackmagic probe (you can revert it back):
 
 * https://github.com/UweBonnes/stlink-tool/tree/stlinkv21 (USB tool, no UART needed)
 * https://github.com/blacksphere/blackmagic/tree/master/src/platforms/stlink (firmware)
 
-It works as Blackmagic programmer, so you don't need OpenOCD. With [sakana280's fork](https://github.com/sakana280/stlink-tool) you can use it under Windows:
+It works as Blackmagic programmer and DOES NOT use OpenOCD. There's [sakana280's fork](https://github.com/sakana280/stlink-tool) for Windows:
 
 * https://github.com/sakana280/stlink-tool/releases/download/1.0-Win64/stlink-tool.exe
 * https://github.com/sakana280/stlink-tool/releases/download/1.0-Win64/blackmagic.bin
