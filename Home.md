@@ -30,7 +30,7 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 
 ## FAQ
 * Q. **Do RGB LEDs always consume up to 1 mA each even when switched off?**
-* A. No, if you use a special software swich to disable the VCC bus (supported in ZMK by default).
+* A. No, if you use a built in software swich to disable the VCC bus (supported in ZMK by default).
 * Q. **How many free GPIO pins does nRFMicro have?**
 * A. 28 free GPIO routed out pins (18 side pins, 2 XTAL/data pins at the top, 8 through-hole pads at the bottom).
 * Q. **Do you sell them?**
