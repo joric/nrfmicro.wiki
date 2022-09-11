@@ -30,7 +30,7 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 
 ## FAQ
 * Q. **Do keyboard LEDs always draw battery even when switched off?**
-* A. No, there's zero leak if you use software VCC switch (supported in ZMK by default).
+* A. No, there's zero leak if you use software VCC switch (supported by ZMK).
 * Q. **How many free GPIO pins does nRFMicro have?**
 * A. 18 side pins, 2 XTAL/data pins at the top, 8 through-hole pads at the bottom, so 28 free GPIO pins total.
 * Q. **Do you sell them?**
