@@ -29,7 +29,7 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 * Supports wired split keyboards via USB-C, MicroUSB and I2C/Serial extension cables
 
 ## FAQ
-* Q. **Do external addressable RGB LEDs always consume up to 1 mA each even when switched off?**
+* Q. **Do keyboard LEDs always consume power even when switched off?**
 * A. No, if you use nRFMicro built in software power switch to disable VCC bus (supported in ZMK by default).
 * Q. **How many free GPIO pins does nRFMicro have?**
 * A. 18 side pins, 2 XTAL/data pins at the top, 8 through-hole pads at the bottom, so 28 free GPIO pins total.
