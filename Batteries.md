@@ -88,7 +88,7 @@ Neither TP4054 nor BQ24072 (introduced in nicenano V2) provide overdischarge pro
 
 The 03962A schematic provides both overcharge and overdischarge protection with DW01A, R3 is RProg (charging current):
 
-![03962A-schematic](https://www.best-microcontroller-projects.com/image-files/tp4056-breakout-boad-schematic-enh.jpg)
+![tp4056-breakout-boad-schematic-enh](https://user-images.githubusercontent.com/852547/189865480-0ff53129-cd67-48dd-98f5-ea3e2d454dc9.jpg)
 
 * Overdischarge protection IC is DW01A: https://www.best-microcontroller-projects.com/dw01a.html
 
