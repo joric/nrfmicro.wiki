@@ -104,7 +104,7 @@ You can use that as an external charger for 18650s batteries. You would have to 
 
 ### Fast Chargers
 
-It's very rare in DIY electronics, so nRFMicro doesn't support it either. There are IC's such as bq2054 (it is 5V):
+It's very rare in DIY electronics, and nRFMicro doesn't support it either. There are IC's such as bq2054 (it is 5V):
 
 * https://www.ti.com/lit/ds/symlink/bq2054.pdf
 
