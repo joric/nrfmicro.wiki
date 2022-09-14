@@ -768,6 +768,13 @@ You can also make wired USB to QMK converter out of it:
 
 Also see the infamous GH60 thread: https://geekhack.org/index.php?topic=40514
 
+#### Aliexpress adapter
+
+* https://aliexpress.com/item/1005003539180801.html (costs about $15)
+* Video: https://www.youtube.com/watch?v=NLS1afRVkV8
+
+![aliexpress adapter](https://user-images.githubusercontent.com/852547/190231188-4f8270e5-55d7-4500-8da2-7776be0a2ef9.jpg)
+
 ### Misc
 
 #### STM32WB55
