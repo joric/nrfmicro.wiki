@@ -75,6 +75,8 @@ for i in range(leds):
 
 ## Building
 
+ONLY if you want to build your own custom python core. Use stock fimware above if you just want to run python.
+
 ### nRFMicro
 
 Normally you don't need to build anything, just download the .uf2 binary above, but if you want to build from scratch:
