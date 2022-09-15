@@ -12,6 +12,13 @@ To flash .uf2 firmware to nRFMicro just press reset twice within 500 ms and copy
 * After flashing the Python firmware, just copy your Python code to the code.py file in the USB root, it runs automatically.
 * To debug Python code, connect to virtual COM port at 115200, use Ctrl+C/Ctrl+D to break/reload and read the messages.
 
+## Debugging
+
+Put the main code into `code.py` file on the USB drive root. All changes apply instantly after saving the file, no reset needed.
+To debug you just connect to virtual COM port at 115200, and use Ctrl+C to break and/or Ctrl+D to reload and read the messages.
+
+![debugging](https://i.imgur.com/dR5yw2C.png)
+
 ## Examples
 
 ### Blink
@@ -165,14 +172,6 @@ To add external modules, download 6.x bundle from https://github.com/adafruit/Ad
 * /font5x8.bin
 
 ![disk structure](https://i.imgur.com/VszhdzD.png)
-
-## Debugging
-
-Put the main code into `code.py` file on the USB drive root. All changes apply instantly after saving the file, no reset needed.
-To debug you just connect to virtual COM port at 115200, and use Ctrl+C to break and/or Ctrl+D to reload and read the messages.
-
-![debugging](https://i.imgur.com/dR5yw2C.png)
-
 
 ## Keyboard firmware
 
