@@ -21,6 +21,8 @@ To debug you just connect to virtual COM port at 115200, and use Ctrl+C to break
 
 ## Examples
 
+Copy to USB root as code.py.
+
 ### Blink
 ```python
 import time
