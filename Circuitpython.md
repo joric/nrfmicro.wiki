@@ -15,7 +15,7 @@ To flash .uf2 firmware to nRFMicro just press reset twice within 500 ms and copy
 ## Debugging
 
 Put the main code into `code.py` file on the USB drive root. All changes apply instantly after saving the file, no reset needed.
-To debug you just connect to virtual COM port at 115200, and use Ctrl+C to break and/or Ctrl+D to reload and read the messages. See virtual COM in windows devices. I use Kitty (http://www.9bis.net/kitty) as a terminal.
+To debug you just connect to virtual COM port at 115200, and use Ctrl+C to break and/or Ctrl+D to reload and read the messages. See virtual COM port number in windows Device Manager. I use Kitty (http://www.9bis.net/kitty) as a terminal.
 
 ![debugging](https://i.imgur.com/dR5yw2C.png)
 
