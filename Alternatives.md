@@ -770,6 +770,8 @@ Also see the infamous GH60 thread: https://geekhack.org/index.php?topic=40514
 
 #### Aliexpress adapter
 
+Relatively cheap ($15), maybe cheaper than MAX3421E host shield and all the parts.
+
 * Keyboard only: https://aliexpress.com/item/1005003539180801.html
 * Keyboard+mouse: https://aliexpress.com/item/1005002351838917.html
 * Video: https://www.youtube.com/watch?v=NLS1afRVkV8
