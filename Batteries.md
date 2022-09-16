@@ -231,7 +231,7 @@ Sadly MCP73811 are kind of rare and expensive, the cheapest I could find cost $0
 
 ## Reverse polarity protection
 
-You may accidentally connect the battery in reverse. Neither nRFMicro nor Nice!nano 1.0/2.0 have reverse polarity protection (BQ24073 doesn't have it either). Connecting a battery in reverse results in a momentary death of a charger IC (typically MCP73831). 
+You may accidentally connect the battery in reverse. Neither nRFMicro nor Nice!nano 1.0/2.0 have reverse polarity protection (BQ24073 doesn't have it either). Connecting a battery in reverse leads to instant death of a charger IC (typically MCP73831). 
 
 Same goes for the majority of DIY boards, e.g. Hasu and YDKB controllers. This is a very common mistake, considering battery connectors do not really have a standard. There is no rule for a proper connector orientation. Even in China, batteries from Taobao aren't always the same.
 
