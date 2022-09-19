@@ -6,7 +6,7 @@ This is a DIY drop-in Pro Micro controller replacement to convert wired [Pro Mic
 * Wiki articles in the reading order: [[Alternatives]], [[Releases]], [[Soldering]], [[Bootloader]], [[ZMK]], [[Pinout]], [[Batteries]], [[Sockets]], [[PCBA]].
 * **New!** ZMK firmware for HHKB Pro 2 (nRFMicro as the only controller), see https://github.com/joric/qmk/wiki/hhkb_ble
 
-The closest substitutes (with a built-in Li-Po charger and [[ZMK]] support) that you can buy preassembled:
+Preassembled nRFMicros have been spotted [here](https://www.tokopedia.com/ampastore) and [here](https://m.tb.cn/h.fBQiWIV?tk=bMf32sDg8tj). Closest substitutes (with a built-in Li-Po charger and [[ZMK]] support):
 
 * [Nice!nano](https://nicekeyboards.com/nice-nano) (Pro Micro-compatible layout). Join Discord chat (#nicenano channel) here: https://discord.gg/CHd6hUy
 * [BlueMicro Store](http://store.jpconstantineau.com/) sells preassembled [BlueMicro840](https://github.com/jpconstantineau/NRF52-Board/tree/master/BlueMicro840) (open-source DIY, also Pro Micro-compatible) and other boards.
@@ -85,23 +85,8 @@ Board| Size (mm) | Comment
 
 nRFMicro 1.2 with 1.6 mm PCB and midmount USB connector, shielding (on the last picture) adds 1+ mm so better remove it.
 
-## Preassembled boards
-
-If you're not too skilled at soldering there are stores that sell compatible wireless controllers (I am not affiliated in any way):
-
-* https://nicekeyboards.com
-* https://store.jpconstantineau.com
-* https://pohjola.works
-* https://boardsource.xyz
-* https://keyhive.xyz
-* https://www.littlekeyboards.com
-* https://mechboards.co.uk
-* https://splitkb.com
-* https://dailyclack.com
-* https://www.tokopedia.com/ampastore
-* https://m.tb.cn/h.fBQiWIV?tk=bMf32sDg8tj
-
 See [[Alternatives]] article about alternative boards.
+
 ## References
 * https://imgur.com/a/zUSlpPi (my album of nRFMicro pictures)
 * [Adafruit Feather nRF52840 Express module reference hardware and schematics](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/downloads)
