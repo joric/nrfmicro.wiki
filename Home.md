@@ -85,8 +85,6 @@ Board| Size (mm) | Comment
 
 nRFMicro 1.2 with 1.6 mm PCB and midmount USB connector, shielding (on the last picture) adds 1+ mm so better remove it.
 
-See [[Alternatives]] article about alternative boards.
-
 ## References
 * https://imgur.com/a/zUSlpPi (my album of nRFMicro pictures)
 * [Adafruit Feather nRF52840 Express module reference hardware and schematics](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/downloads)
