@@ -1,10 +1,5 @@
 Please don't miss the [[Soldering#testing]] section about testing, it's super-important!
 
-## Guides
-
-* https://likipiki.gitlab.io/posts/nrfbuild/ Гайд по сборке NRFMicro 1.4 (russian)
-* [Getting nRFMicro to work](https://gist.github.com/ramonimbao/46084d633f37828eec351433d4ecaaa7) (from https://rmi-kb.com)
-
 ## USB connector
 
 USB connector solders just fine with a drag-soldering technique. Spread a small amount of flux paste over the pins and slowly drag the solder tip with a small amount of solder over them. You don't even really need to drag, just touch them up a little, it's better to not apply lateral force to the USB-C pins, they are super flimsy. Remove excess solder with an iron tip.
@@ -127,3 +122,5 @@ Pinecil is probably the best USB iron but DC goes through USB-PD which is rated 
 ## References
 
 * https://github.com/joric/nrfmicro/issues/39 (LED polarity explained)
+* https://likipiki.gitlab.io/posts/nrfbuild/ Гайд по сборке NRFMicro 1.4 (russian)
+* [Getting nRFMicro to work](https://gist.github.com/ramonimbao/46084d633f37828eec351433d4ecaaa7) (from https://rmi-kb.com)
