@@ -1,4 +1,4 @@
-Please don't miss the [[Soldering#testing]] section about testing, it's super-important!
+Please don't miss the [[Soldering#testing]] section about testing with a multimeter, it's super-important!
 
 ## USB connector
 
