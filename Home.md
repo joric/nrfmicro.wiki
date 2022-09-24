@@ -1,6 +1,6 @@
 Welcome to the nRFMicro wiki!
 
-This is a DIY drop-in Pro Micro controller replacement to convert wired [Pro Micro-based keyboards](https://mechdb.net/keyboards?controller=Pro%20Micro) to the true wireless ones.S
+This is a DIY drop-in Pro Micro controller replacement to convert wired [Pro Micro-based keyboards](https://mechdb.net/keyboards?controller=Pro%20Micro) to the true wireless ones.
 
 * The latest official release is [[nRFMicro-1.4|Releases#nrfmicro-14]] (BOM and soldering instructions).
 * Wiki articles in the reading order: [[Alternatives]], [[Releases]], [[Soldering]], [[Bootloader]], [[ZMK]], [[Pinout]], [[Batteries]], [[Sockets]], [[PCBA]].
