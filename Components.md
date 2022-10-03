@@ -158,14 +158,15 @@ Got this crystal on JLCPCB, see [[PCBA]] article, part number https://jlcpcb.com
 
 There are larger 2*6mm crystals, you can also solder them directly to the module (just two pins - XL1/XL2, also no polarity, no capacitors, and no grounding needed). 
 
+* https://devzone.nordicsemi.com/f/nordic-q-a/40627/zigbee-coordinator-production-configuration-missing-or-invalid/158061
 * https://www.aliexpress.com/item/32833684573.html (32.768 Khz crystal in cylindrical 2*6 mm package)
 
 ![crystal-barrel](https://user-images.githubusercontent.com/852547/134743507-b926fc2f-4d73-4602-95e9-75cca30a6fb6.jpg)
 
+
 #### Links
 
 * https://devzone.nordicsemi.com/f/nordic-q-a/19/what-s-the-benefit-of-having-an-external-32-khz-crystal
-* https://devzone.nordicsemi.com/f/nordic-q-a/40627/zigbee-coordinator-production-configuration-missing-or-invalid/158061
 
 ## RGB
 
