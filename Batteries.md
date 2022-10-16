@@ -2,7 +2,7 @@
 
 Non-chargeable batteries are cheap and convenient, they have larger capacity than the chargeable batteries of the same size (CR2032 is 250 mAh while LIR2032 is just 45 mAh, AA batteries are typically 2500 mAh, same as large Li-Po), they have no deep discharge or thermal runaway issue, they also have much smaller leak and they last much longer than a fully charged Li-Po.
 
-To use them, set PROG pin to float (disconnected), it's the official way of disabling the TP4054/MCP73831 charger. Some nRFMicro revisions can disable the charger in software (1.3), other versions (1.4) need desoldering the PROG resistor (10K).
+To use them, desolder the PROG resistor (10K) to set PROG pin to float (disconnected), it's the official way of disabling the TP4054/MCP73831 charger. Some nRFMicro revisions (1.3) can disable the charger in software.
 
 You can also use chargeable AA Ni-Mh batteries (i.e. Panasonic Eneloop) and a separate wall charger, but they self-discharge in about a month. See https://en.wikipedia.org/wiki/Self-discharge _Li-ion absorb the least amount of self-discharge (around 2% to 3% discharge per month) than lead-acid at 4% to 6%, while nickel-based batteries are more seriously affected by the phenomenon (NiCad, 15% to 20%; NiMH, 30%). Primary batteries, which aren't designed for recharging between manufacturing and use, have much lower self-discharge rates, with shelf lives of 2 to 3 years for zinc–carbon batteries, 5 years for alkaline._ 
 
