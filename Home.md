@@ -6,7 +6,7 @@ This is a DIY drop-in Pro Micro controller replacement to convert wired [Pro Mic
 * Wiki articles in the reading order: [[Alternatives]], [[Releases]], [[Soldering]], [[Bootloader]], [[ZMK]], [[Pinout]], [[Batteries]], [[Sockets]], [[PCBA]].
 * ZMK firmware for HHKB Pro 2 (nRFMicro as the only controller), see https://github.com/joric/qmk/wiki/hhkb_ble
 * Automated assembly-ready if-nano by skxn (I am not affiliated in any way): https://github.com/joric/if-nano
-* **New!** ZMK config for a dongle-based setup (no master, better battery life) https://github.com/aroum/zmk-enki42-dongle
+* **New!** ZMK config for a dongle-based setup (better battery life) https://github.com/aroum/zmk-enki42-dongle
 
 Preassembled nRFMicros sell as [Puchi-BLE](https://keycapsss.com/keyboard-parts/mcu-controller/202/puchi-ble-wireless-microcontroller) in the [Keycapsss](https://keycapsss.com) store. Closest alternatives (with a Li-Po charger and [[ZMK]] support):
 
