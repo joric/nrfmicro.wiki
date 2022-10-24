@@ -243,7 +243,7 @@ These boards use 2-pin JST-PH (2.0 mm pitch) battery connectors and 13-pin JST-Z
 
 ![bh4uwuJ](https://user-images.githubusercontent.com/852547/179790170-3947d0ea-fd24-43c5-a18c-31812596e01d.jpg)
 
-To protect the board you can use a single N-FET (not P-FET!) after the battery (ala Mitosis hardware):
+To protect the board you can use a single N-FET after the battery (ala Mitosis hardware):
 
 ![image](https://user-images.githubusercontent.com/852547/179790825-701b8c39-39ea-4877-ab1c-0155aa24d784.png)
 
