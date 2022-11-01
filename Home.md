@@ -4,15 +4,16 @@ This is a DIY drop-in Pro Micro controller replacement to convert wired [Pro Mic
 
 * The latest official release is [[nRFMicro-1.4|Releases#nrfmicro-14]] (BOM and soldering instructions).
 * Wiki articles in the reading order: [[Alternatives]], [[Releases]], [[Soldering]], [[Bootloader]], [[ZMK]], [[Pinout]], [[Batteries]], [[Sockets]], [[PCBA]].
-* ZMK firmware for HHKB Pro 2 (nRFMicro as the only controller), see https://github.com/joric/qmk/wiki/hhkb_ble
-* Automated assembly-ready if-nano by skxn (I am not affiliated in any way): https://github.com/joric/if-nano
-* **New!** ZMK config for a dongle-based setup (better battery life) https://github.com/aroum/zmk-enki42-dongle
 
 Preassembled nRFMicros sell as [Puchi-BLE](https://keycapsss.com/keyboard-parts/mcu-controller/202/puchi-ble-wireless-microcontroller) in the [Keycapsss](https://keycapsss.com) store. Closest alternatives (with a Li-Po charger and [[ZMK]] support):
 
 * [Nice!nano](https://nicekeyboards.com/nice-nano) (Pro Micro-compatible layout). Join Discord chat (#nicenano channel) here: https://discord.gg/CHd6hUy
 * [Seeed XIAO BLE](https://www.seeedstudio.com/Seeed-XIAO-BLE-nRF52840-p-5201.html) (non Pro Micro-compatible, see [Corne-Xiao](https://github.com/lehmanju/corne-xiao), [Hummingbird](https://github.com/PJE66/hummingbird), [Kretsträd](https://www.reddit.com/r/olkb/comments/whqcsr/kretstrad_a_seeeduino_xiao_ble_based_34_keys/), [Slice 36](https://github.com/MReavley/Slice36), [Keyboard Contest](https://www.seeedstudio.com/seeed-fusion-diy-xiao-mechanical-keyboard-contest.html)).
 * [BlueMicro Store](http://store.jpconstantineau.com/) sells preassembled [BlueMicro840](http://store.jpconstantineau.com/#/item/BMicro840) (open-source DIY, also Pro Micro-compatible) and other boards.
+
+* ZMK firmware for HHKB Pro 2 (nRFMicro as the only controller), see https://github.com/joric/qmk/wiki/hhkb_ble
+* Automated assembly-ready if-nano by skxn (I am not affiliated in any way): https://github.com/joric/if-nano
+* **New!** ZMK config for a dongle-based setup (better battery life) https://github.com/aroum/zmk-enki42-dongle
 
 Also check out the [Jorne keyboard wiki](https://github.com/joric/jorne/wiki), it's about the keyboard I use to test this wireless controller.
 
