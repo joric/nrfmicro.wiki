@@ -11,13 +11,13 @@ Preassembled nRFMicros sell as [Puchi-BLE](https://keycapsss.com/keyboard-parts/
 * [Seeed XIAO BLE](https://www.seeedstudio.com/Seeed-XIAO-BLE-nRF52840-p-5201.html) (non Pro Micro-compatible, see [Corne-Xiao](https://github.com/lehmanju/corne-xiao), [Hummingbird](https://github.com/PJE66/hummingbird), [Kretsträd](https://www.reddit.com/r/olkb/comments/whqcsr/kretstrad_a_seeeduino_xiao_ble_based_34_keys/), [Slice 36](https://github.com/MReavley/Slice36), [Keyboard Contest](https://www.seeedstudio.com/seeed-fusion-diy-xiao-mechanical-keyboard-contest.html)).
 * [BlueMicro Store](http://store.jpconstantineau.com/) sells preassembled [BlueMicro840](http://store.jpconstantineau.com/#/item/BMicro840) (open-source DIY, also Pro Micro-compatible) and other boards.
 
+![nRFMicro-1.2 with shield removed](https://user-images.githubusercontent.com/852547/136052828-7e8c5e5a-bf60-4805-b5f9-ffaaf6725221.jpg)
+
 * ZMK firmware for HHKB Pro 2 (nRFMicro as the only controller), see https://github.com/joric/qmk/wiki/hhkb_ble
 * Automated assembly-ready if-nano by skxn (I am not affiliated in any way): https://github.com/joric/if-nano
 * **New!** ZMK config for a dongle-based setup (better battery life) https://github.com/aroum/zmk-enki42-dongle
 
 Also check out the [Jorne keyboard wiki](https://github.com/joric/jorne/wiki), it's about the keyboard I use to test this wireless controller.
-
-![nRFMicro-1.2 with shield removed](https://user-images.githubusercontent.com/852547/136052828-7e8c5e5a-bf60-4805-b5f9-ffaaf6725221.jpg)
 
 ## Disclaimer
 
