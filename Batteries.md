@@ -241,7 +241,12 @@ Hasu polarity is used by Particle, Sparkfun and Adafruit. YDKB polarity is used 
 
 These boards use 2-pin JST-PH (2.0 mm pitch) battery connectors and 13-pin JST-ZH (1.5 mm pitch) switchboard connectors.
 
-![bh4uwuJ](https://user-images.githubusercontent.com/852547/179790170-3947d0ea-fd24-43c5-a18c-31812596e01d.jpg)
+![hasu vs ydkb](https://user-images.githubusercontent.com/852547/179790170-3947d0ea-fd24-43c5-a18c-31812596e01d.jpg)
+
+My battery, 785251 2600 mAh http://www.ebay.com/itm/261625368941 (probably largest possible). 10 mm batteries don't fit, let alone 18650s.
+
+![HPpi5Erl](https://user-images.githubusercontent.com/852547/200574601-c405ed49-6572-4c76-a841-eaf9f49217a9.jpg)
+
 
 To protect the board you can use a single N-FET after the battery (ala Mitosis hardware):
 
