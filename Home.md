@@ -4,7 +4,6 @@ This is a DIY drop-in Pro Micro controller replacement to convert wired [Pro Mic
 
 * The latest official release is [[nRFMicro-1.4|Releases#nrfmicro-14]] (BOM and soldering instructions).
 * Wiki articles in the reading order: [[Alternatives]], [[Releases]], [[Soldering]], [[Bootloader]], [[ZMK]], [[Pinout]], [[Batteries]], [[Sockets]], [[PCBA]].
-* Build guide by @likipiki https://likipiki.gitlab.io/posts/nrfbuild/ (russian)
 
 Preassembled nRFMicros sell as [Puchi-BLE](https://keycapsss.com/keyboard-parts/mcu-controller/202/puchi-ble-wireless-microcontroller) in the [Keycapsss](https://keycapsss.com) store. Closest alternatives (with a Li-Po charger and [[ZMK]] support):
 
@@ -102,3 +101,4 @@ nRFMicro 1.2 with 1.6 mm PCB and midmount USB connector, shielding (on the last 
 * https://devpew.com/blog/corne-rus (Corne Bluetooth guide, Russian)
 * https://youtu.be/EtowP7j7D5I Building an nrfmicro controller (by Keyboard Kitchen)
 * https://www.tokopedia.com/ampastore preassembled nRFMicros spotted here
+* Build guide by @likipiki https://likipiki.gitlab.io/posts/nrfbuild/ (russian)
