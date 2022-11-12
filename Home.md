@@ -101,4 +101,4 @@ nRFMicro 1.2 with 1.6 mm PCB and midmount USB connector, shielding (on the last 
 * https://devpew.com/blog/corne-rus (Corne Bluetooth guide, Russian)
 * https://youtu.be/EtowP7j7D5I Building an nrfmicro controller (by Keyboard Kitchen)
 * https://www.tokopedia.com/ampastore preassembled nRFMicros spotted here
-* Build guide by @likipiki https://likipiki.gitlab.io/posts/nrfbuild/ (russian)
+* https://likipiki.gitlab.io/posts/nrfbuild/ Build guide by @likipiki (russian)
