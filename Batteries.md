@@ -4,7 +4,7 @@ Non-chargeable batteries are cheap and convenient, they have larger capacity tha
 
 To use them, desolder the PROG resistor (10K) to set PROG pin to float (disconnected), it's the official way of disabling the TP4054/MCP73831 charger. Some nRFMicro revisions (1.3) can disable the charger in software.
 
-You can also use chargeable AA Ni-Mh batteries (i.e. Panasonic Eneloop) and a separate wall charger, but they self-discharge in about a month. See https://en.wikipedia.org/wiki/Self-discharge about NiMH batteries.
+You can also use chargeable AA Ni-Mh batteries (i.e. Panasonic Eneloop) and a separate wall charger, but they self-discharge in about 1-2 months. See https://en.wikipedia.org/wiki/Self-discharge about NiMH batteries.
 ## Chargeable batteries
 
 Note that nRFMicro charger only supports Li-Po/Li-Ion batteries. Other batteries such as Ni-Mh, Ni-Cd, Li-Fe-Po, etc. use totally different charging strategy, current and voltage, I don't use them and nRFMicro charger doesn't support them.
