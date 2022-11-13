@@ -188,7 +188,7 @@ More realistic charge for RC batteries (from http://learningrc.com/lipo-battery)
 
 ### Disabling the charger
 
-It's possible to monitor battery voltage accurately while charging. You'd need to disable the charger to see the lipo's actual value.
+It's possible to monitor battery voltage accurately while charging. You'd need to disable the charger to see the lipo's actual voltage.
 
 _you will need to occasionally stop the charge current to read the battery voltage at open load. This will help you correctly find the actual State Of Charge (SOC)_
 
