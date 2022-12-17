@@ -9,7 +9,7 @@ Also check out the [Jorne keyboard wiki](https://github.com/joric/jorne/wiki), i
 
 ## Shops
 
-* [Puchi-BLE](https://keycapsss.com/keyboard-parts/mcu-controller/202/puchi-ble-wireless-microcontroller) in the [Keycapsss](https://keycapsss.com) store (it is the official distributor of the preassembled nRFMicro 1.4).
+* [Puchi-BLE](https://keycapsss.com/keyboard-parts/mcu-controller/202/puchi-ble-wireless-microcontroller) in the [Keycapsss](https://keycapsss.com) store (it is the official trademarked name of the of the preassembled nRFMicro 1.4).
 * [Nice!nano](https://nicekeyboards.com/nice-nano) (Pro Micro-compatible layout). Join Discord chat (#nicenano channel) here: https://discord.gg/CHd6hUy
 * [Seeed XIAO BLE](https://www.seeedstudio.com/Seeed-XIAO-BLE-nRF52840-p-5201.html) (non Pro Micro-compatible, see [Corne-Xiao](https://github.com/lehmanju/corne-xiao), [Hummingbird](https://github.com/PJE66/hummingbird), [Kretsträd](https://www.reddit.com/r/olkb/comments/whqcsr/kretstrad_a_seeeduino_xiao_ble_based_34_keys/), [Slice 36](https://github.com/MReavley/Slice36), [Keyboard Contest](https://www.seeedstudio.com/seeed-fusion-diy-xiao-mechanical-keyboard-contest.html)).
 * [BlueMicro Store](http://store.jpconstantineau.com/) sells preassembled [BlueMicro840](http://store.jpconstantineau.com/#/item/BMicro840) (open-source DIY, also Pro Micro-compatible) and other boards.
