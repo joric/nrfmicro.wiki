@@ -22,14 +22,11 @@ Preassembled nRFMicros sell as [Puchi-BLE](https://keycapsss.com/keyboard-parts/
 
 ![nRFMicro-1.2 with shield removed](https://user-images.githubusercontent.com/852547/136052828-7e8c5e5a-bf60-4805-b5f9-ffaaf6725221.jpg)
 
-<details>
-<summary>Disclaimer</summary>
+## Disclaimer
 
 The sole purpose of this board is to work as a Pro Micro drop-in replacement for the existing Pro Micro shields. If you DON'T have a Pro Micro-ready shield, you DON'T need a Pro Micro compatible board, you just need a bare Bluetooth module - solder USB to VBUS/GND/D-/D+, solder VBUS (and/or BAT+) to VDDH and you're good to go (nRF52840 has an internal LDO that runs core at 1.8V). You don't need a built-in charger either, there are charger modules (see [[Batteries]]).
 
 The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro) board and [nrf52 QMK firmware branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52) by [sekigon-gonnoc](https://github.com/sekigon-gonnoc). I've made my version using the cheapest nRF52840 bluetooth module available and the cheapest available components instead of rare japanese ones. I've also added Li-Po charger, USB Type-C and a physical ON/OFF switch on board. There's almost no room on a board this size so I had to remap GPIO pins to the closest physical positions (see [[Pinout]]). The rest is taken from the [Adafruit Feather schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png) almost verbatim (see [[Alternatives]]), considering that modules I use have different layout and different set of pins.
-
-</details>
 
 ## nRFMicro Features
 * Built in KiCad and fully autorouted with [Freerouting](https://freerouting.org) (shouldn't be a problem to modify)
@@ -90,9 +87,15 @@ Board| Size (mm) | Comment
 [nice!nano](https://nicekeyboards.com/nice-nano) | 18x33x3.20 | limited by midmount USB-C for 1.6 mm PCBs
 [nRFMicro-1.4](https://github.com/joric/nrfmicro/wiki/Releases#nrfmicro-14) | 18x34x3.15 | limited by midmount USB-C for 0.8 mm PCBs (no shielding)
 
+
+<details>
+<summary>Size Comparison Photos</summary>
+
 ![picture-sizes](https://i.imgur.com/RJkMWJZ.jpg)
 
 nRFMicro 1.2 with 1.6 mm PCB and midmount USB connector, shielding (on the last picture) adds 1+ mm so better remove it.
+
+</details>
 
 ## References
 * https://imgur.com/a/zUSlpPi (my album of nRFMicro pictures)
