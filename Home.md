@@ -12,7 +12,7 @@ Preassembled nRFMicros sell as [Puchi-BLE](https://keycapsss.com/keyboard-parts/
 
 * [Nice!nano](https://nicekeyboards.com/nice-nano) (Pro Micro-compatible layout). Join Discord chat (#nicenano channel) here: https://discord.gg/CHd6hUy
 * [Seeed XIAO BLE](https://www.seeedstudio.com/Seeed-XIAO-BLE-nRF52840-p-5201.html) (non Pro Micro-compatible, see [Corne-Xiao](https://github.com/lehmanju/corne-xiao), [Hummingbird](https://github.com/PJE66/hummingbird), [Kretsträd](https://www.reddit.com/r/olkb/comments/whqcsr/kretstrad_a_seeeduino_xiao_ble_based_34_keys/), [Slice 36](https://github.com/MReavley/Slice36), [Keyboard Contest](https://www.seeedstudio.com/seeed-fusion-diy-xiao-mechanical-keyboard-contest.html)).
-* [BlueMicro Store](http://store.jpconstantineau.com/) sells preassembled [BlueMicro840](http://store.jpconstantineau.com/#/item/BMicro840) (open-source DIY, also Pro Micro-compatible) and other boards.
+* [BlueMicro840](http://store.jpconstantineau.com/#/item/BMicro840) sells preassembled by the [BlueMicro Store](http://store.jpconstantineau.com/) (open-source DIY, also Pro Micro-compatible).
 
 ## Related Projects
 
