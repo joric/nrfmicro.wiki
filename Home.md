@@ -5,7 +5,7 @@ This is a DIY drop-in Pro Micro controller replacement to convert wired [Pro Mic
 * The latest official release is [[nRFMicro-1.4|Releases#nrfmicro-14]] (BOM and soldering instructions).
 * Wiki articles in the reading order: [[Alternatives]], [[Releases]], [[Soldering]], [[Bootloader]], [[ZMK]], [[Pinout]], [[Batteries]], [[Sockets]], [[PCBA]].
 
-Also check out the [Jorne keyboard wiki](https://github.com/joric/jorne/wiki), it's about the keyboard I use to test this wireless controller.
+Also check out the [Jorne keyboard wiki](https://github.com/joric/jorne/wiki) about the keyboard I use to test this wireless controller.
 
 ## Shops
 Preassembled nRFMicros sell as [Puchi-BLE](https://keycapsss.com/keyboard-parts/mcu-controller/202/puchi-ble-wireless-microcontroller) in the [Keycapsss](https://keycapsss.com) store. Closest alternatives (with a Li-Po charger and [ZMK](https://github.com/joric/nrfmicro/wiki/ZMK) support):
