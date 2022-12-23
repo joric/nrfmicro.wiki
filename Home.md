@@ -7,7 +7,6 @@ This is a DIY drop-in Pro Micro controller replacement to convert wired [Pro Mic
 
 Also check out the [Jorne keyboard wiki](https://github.com/joric/jorne/wiki) about the keyboard I use to test this wireless controller.
 
-## Shops
 Preassembled nRFMicros sell as [Puchi-BLE](https://keycapsss.com/keyboard-parts/mcu-controller/202/puchi-ble-wireless-microcontroller) in the [Keycapsss](https://keycapsss.com) store. Closest alternatives (with a Li-Po charger and [ZMK](https://github.com/joric/nrfmicro/wiki/ZMK) support):
 
 * [Nice!nano](https://nicekeyboards.com/nice-nano) (Pro Micro-compatible layout). Join Discord chat (#nicenano channel) here: https://discord.gg/CHd6hUy
