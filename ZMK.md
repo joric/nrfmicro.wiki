@@ -1,3 +1,8 @@
+New!
+
+* ZMK firmware for HHKB Pro 2 (nRFMicro as the only controller), see https://github.com/joric/qmk/wiki/hhkb_ble
+* **New!** ZMK config for a dongle-based setup (better battery life) https://github.com/aroum/zmk-enki42-dongle
+
 Modern, open source [Zephyr](https://www.zephyrproject.org)-based wireless keyboard firmware. Probaby the best choice for now. Also see [[QMK]].
 
 * https://zmkfirmware.dev (official site)
