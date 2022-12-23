@@ -17,8 +17,6 @@ Preassembled nRFMicros sell as [Puchi-BLE](https://keycapsss.com/keyboard-parts/
 ## Related Projects
 
 * Automated assembly-ready 2-layer [If-Nano](https://github.com/joric/if-nano) by skxn, 4-layer [Mikoto](https://github.com/zhiayang/mikoto) by zhiayang (I am not affiliated in any way).
-* ZMK firmware for HHKB Pro 2 (nRFMicro as the only controller), see https://github.com/joric/qmk/wiki/hhkb_ble
-* **New!** ZMK config for a dongle-based setup (better battery life) https://github.com/aroum/zmk-enki42-dongle
 
 ![nRFMicro-1.2 with shield removed](https://user-images.githubusercontent.com/852547/136052828-7e8c5e5a-bf60-4805-b5f9-ffaaf6725221.jpg)
 
