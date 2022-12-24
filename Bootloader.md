@@ -30,7 +30,7 @@ To flash the bootloader you need J-Link or ST-Link or the Bluepill board or Rasp
 
 You can flash Bluepill into Blackmagic probe. It's much better than stock ST-LINK, as it is cheaper, it provides an extra virtual COM port for debugging and it does not use OpenOCD (there is an embedded GDB in the Blackmagic firmware). Beware of the resistor issue in the latest boards: https://github.com/joric/bluetosis/issues/13.
 
-You will also need UART adapter but just once (to upgrade Bluepill to the Blackmagic probe). Direct links to the Aliexpress shop:
+You will also need UART adapter but just once (to upgrade Bluepill to the Blackmagic probe). Direct links to Aliexpress:
 
 * [Bluepill - STM32F103C8T6 ARM STM32 Minimum System Development Board](https://www.aliexpress.com/wholesale?catId=0&SearchText=STM32F103C8T6+ARM+STM32+board) ($1.56)
 * [CP2102-based Micro USB to UART TTL Module](https://www.aliexpress.com/item//32650897782.html) ($0.98, if you don't have an UART adapter)
