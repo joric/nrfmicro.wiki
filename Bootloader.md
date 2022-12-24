@@ -28,9 +28,7 @@ To flash the bootloader you need J-Link or ST-Link or the Bluepill board or Rasp
 
 ### Bluepill
 
-You can flash Bluepill into Blackmagic probe. It's much better than stock ST-LINK, as it is cheaper, it provides an extra virtual COM port for debugging and it does not use OpenOCD (there is an embedded GDB in the Blackmagic firmware). You will also need UART adapter but just once (to upgrade Bluepill to the Blackmagic probe).
-
-Beware of the resistor issue in the latest boards: https://github.com/joric/bluetosis/issues/13
+You can flash Bluepill into Blackmagic probe. It's much better than stock ST-LINK, as it is cheaper, it provides an extra virtual COM port for debugging and it does not use OpenOCD (there is an embedded GDB in the Blackmagic firmware). You will also need UART adapter but just once (to upgrade Bluepill to the Blackmagic probe). Beware of the resistor issue in the latest boards: https://github.com/joric/bluetosis/issues/13.
 
 Direct links to the Aliexpress shop:
 
