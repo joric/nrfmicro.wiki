@@ -131,6 +131,8 @@ This is the last resort, the very expensive option (starts from $30, segger clon
 * Unlock: `nrfjprog --recover --log`
 * Flash: `nrfjprog -f nrf52 --program bootloader.hex --sectorerase`
 
+There's a guide on J-Link here: https://github.com/Ladniy/jiran-ble-lite/wiki/Firmware
+
 ## Flashing the nRF52's bootloader using Raspberry Pi's GPIO and OpenOCD
 
 Confirmed working on Raspberry Pi 3 Model B rev 1.3 with latest software / firmware at the time of the writing but should work on any other Raspberry Pi.
