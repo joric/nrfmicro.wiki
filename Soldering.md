@@ -16,6 +16,8 @@ Modules might need sanding off ~0.1 mm from the sides before soldering. They are
 
 Bluetooth module shielding is taller than everything else on the board, except top-mount USB-C. With the midmount USB-C, shielding adds about 1.15 mm overall, that's quite a lot ([picture](https://i.imgur.com/RJkMWJZ.jpg)), see [[Home]] for height comparison. I usually stick tweezers into one of the corners and use them as a tension wrench, then heat shielding with a hot air gun and remove it from the board. I usually do that AFTER soldering the module.
 
+[![unshielding](https://user-images.githubusercontent.com/852547/210063725-a11839f8-124d-4568-8fe2-8f02b259ccba.jpg)](https://youtu.be/HHN1oMOVxyI?t=109)
+
 ### Soldering the module
 
 Inner pads use through-holes for hand-soldering. Pre-tin and flux all the pads both on the module and the PCB. Use solder wick to remove excess solder and level the module. After soldering the outer pads, add solder to the inner pads from the other side. If there's no connection, reach the pad with a fine soldering tip (e.g. T12-ILS) through the hole and add more solder and flux if needed (you can also use a thin wire, e.g. diode leg to scrape the pad surface via the hole, it usually helps).
