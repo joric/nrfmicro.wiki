@@ -77,7 +77,7 @@ There are also .stl ones (made with [KiKit](https://github.com/yaqwsx/KiKit/blob
 
 #### Multimeter
 
-This test actually tests soldering quality. DON'T power up the module! You can test inner pads with a multimeter in a DIODE mode (NOT the continuity mode!). Disconnect the power source, put red (!) probe on any ground pad, and black probe goes to the pad you want to test. Multimeter shows 0.6-0.9V drop voltage if the pad is connected firmly to GPIO, 0 indicates bad soldering, 0.01 is shorted to ground. You can test all GPIO pins this way.
+This test actually tests soldering quality. DON'T power up the module! You can test inner pads with a multimeter in a DIODE mode (NOT the continuity mode!). Disconnect the power source, put red (!) probe on GND pad, and black probe goes to the GPIO pad you want to test. Multimeter shows 0.6-0.9V drop voltage if the pad is connected firmly to GPIO, 0 indicates bad soldering, 0.01 is shorted to ground. You can test all GPIO pins this way.
 
 ![multimeter](https://user-images.githubusercontent.com/852547/134384242-8c0693a9-4de8-4e39-9609-a9816d65c95e.jpg)
 
