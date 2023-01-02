@@ -5,8 +5,9 @@ This is a DIY drop-in Pro Micro controller replacement to convert wired [Pro Mic
 * The latest official release is [[nRFMicro-1.4|Releases#nrfmicro-14]] (BOM and soldering instructions).
 * Wiki articles in the reading order: [[Alternatives]], [[Releases]], [[Soldering]], [[Bootloader]], [[ZMK]], [[Pinout]], [[Batteries]], [[Sockets]], [[PCBA]].
 
-Preassembled nRFMicros sell as [Puchi-BLE](https://keycapsss.com/keyboard-parts/mcu-controller/202/puchi-ble-wireless-microcontroller) in the [Keycapsss](https://keycapsss.com) store. Closest alternatives (with a Li-Po charger and [ZMK](https://github.com/joric/nrfmicro/wiki/ZMK) support):
+Preassembled nRFMicros and closest alternatives (with a Li-Po charger and [ZMK](https://github.com/joric/nrfmicro/wiki/ZMK) support):
 
+* [Puchi-BLE](https://keycapsss.com/keyboard-parts/mcu-controller/202/puchi-ble-wireless-microcontroller), official preassembled nRFMicros, sell in the [Keycapsss](https://keycapsss.com) store.
 * [Nice!nano](https://nicekeyboards.com/nice-nano) (Pro Micro-compatible layout). Join Discord chat (#nicenano channel) here: https://discord.gg/CHd6hUy
 * [Seeed XIAO BLE](https://www.seeedstudio.com/Seeed-XIAO-BLE-nRF52840-p-5201.html) (non Pro Micro-compatible, see [Corne-Xiao](https://github.com/lehmanju/corne-xiao), [Hummingbird](https://github.com/PJE66/hummingbird), [Kretsträd](https://www.reddit.com/r/olkb/comments/whqcsr/kretstrad_a_seeeduino_xiao_ble_based_34_keys/), [Slice 36](https://github.com/MReavley/Slice36), [Keyboard Contest](https://www.seeedstudio.com/seeed-fusion-diy-xiao-mechanical-keyboard-contest.html)).
 * [BlueMicro840](http://store.jpconstantineau.com/#/item/BMicro840) sells preassembled by the [BlueMicro Store](http://store.jpconstantineau.com/) (open-source DIY, also Pro Micro-compatible).
