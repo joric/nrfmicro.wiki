@@ -117,6 +117,9 @@ I use NC-559-ASM flux (it apparently has 2M resistance but I had no problems), a
 
 ![soldering_irons](https://user-images.githubusercontent.com/852547/202850684-40ce5b58-2daa-4545-a20c-4f038575dfba.jpg)
 
+![CowsCuV](https://user-images.githubusercontent.com/852547/211210833-175781ad-40a0-4080-85c5-240cee74496d.jpg)
+
+
 #### Pinecil
 
 Pinecil is probably the best USB iron but DC goes through USB-PD which is rated to 21V max ([wiki](https://wiki.pine64.org/wiki/Pinecil)). There's a hardware mod, you just need to cut one trace on the  PCB, and then you will have a 24V capable Pinecil. Cut the trace in one spot anywhere between the red arrows and you will have a 24V Pinecil via DC, see photo [here](https://user-images.githubusercontent.com/852547/152982613-67f20937-dec9-40f7-b471-07d20916f4c3.jpg) ([discord](https://discord.com/channels/463237927984693259/769635442969542676/940573979054317620)), USB-C still works after this mod. There's also an official guide here: https://www.pine64.org/2022/02/15/february-update-chat-with-the-machine/ 
