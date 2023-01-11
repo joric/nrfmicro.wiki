@@ -38,7 +38,7 @@ D3   |C84263 |1|0603|Red LED  | SMD LED            |[$0.87 / 100](https://www.al
 Q1,Q2|C351408|2|SOT-23-3  |AO3407| P-MOSFET   |[$0.95 / 50](https://www.aliexpress.com/item/32491247912.html)
 U2   |C51118 |1|SOT-23-5|AP2112K-3.3|VCC Regulator|[$0.81 / 10](https://www.aliexpress.com/item/32884059737.html)
 U3   |C32574 |1|SOT-23-5|TP4054|Li-Po Charger |[$0.60 / 20](https://www.aliexpress.com/item/32714940184.html)
-X1   |C93230|1|1610|32.768 kHz|Crystal (optional*)|[$3.37 / 10](https://www.aliexpress.com/item/33012635917.html)
+X1   |C93230|1|1610|32.768 kHz|Crystal (optional *)|[$3.37 / 10](https://www.aliexpress.com/item/33012635917.html)
 
 * nRFMicro doesn't really need a crystal (it's experimental), the default ZMK configuration doesn't use it.
 * Note the 0.8 mm PCB option (requires 0.8 mm USB-C) makes the board 0.25 mm thinner but super-fragile.
