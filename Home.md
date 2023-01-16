@@ -2,7 +2,7 @@ Welcome to the nRFMicro wiki!
 
 This is a DIY drop-in Pro Micro controller replacement to convert wired [Pro Micro-based keyboards](https://mechdb.net/keyboards?controller=Pro%20Micro) to true wireless.
 
-* The latest official release is [[nRFMicro-1.4|Releases#nrfmicro-14]] ([ibom](https://htmlpreview.github.io/?https://github.com/joric/nrfmicro/blob/main/hardware/ibom/ibom.html)). 1.4.x adds nRF52833 jumper (pin 1.04).
+* The latest official release is [[nRFMicro-1.4|Releases#nrfmicro-14]]. 1.4.x ([ibom](https://htmlpreview.github.io/?https://github.com/joric/nrfmicro/blob/main/hardware/ibom/ibom.html)) adds nRF52833 jumper (pin 1.04).
 * Wiki articles in the reading order: [[Alternatives]], [[Releases]], [[Soldering]], [[Bootloader]], [[ZMK]], [[Pinout]], [[Batteries]], [[Sockets]], [[PCBA]].
 
 Preassembled nRFMicros and closest alternatives (with a Li-Po charger and [ZMK](https://github.com/joric/nrfmicro/wiki/ZMK) support):
