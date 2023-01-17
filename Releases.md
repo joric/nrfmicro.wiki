@@ -2,7 +2,7 @@ This article is about the latest working revisions of nRFMicro. For the older re
 
 See [[Pinout]] article for the board pinout and free (unassigned) pins (there are about 30 general purpose pins that you can use).
 
-Latest 1.4.x is the main branch (adds nRF52833 switch):
+Latest 1.4.x is the main branch (adds nRF52833 jumper for pin 1.04):
 
 * Latest gerbers: https://github.com/joric/nrfmicro/releases/latest/download/nrfmicro-main-gerbers.zip
 * iBOM: https://htmlpreview.github.io/?https://github.com/joric/nrfmicro/blob/main/hardware/ibom/ibom.html
