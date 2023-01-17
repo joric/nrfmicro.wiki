@@ -2,6 +2,10 @@ This article is about the latest working revisions of nRFMicro. For the older re
 
 See [[Pinout]] article for the board pinout and free (unassigned) pins (there are about 30 general purpose pins that you can use).
 
+iBOM for the latest 1.4.x:
+
+* https://htmlpreview.github.io/?https://github.com/joric/nrfmicro/blob/main/hardware/ibom/ibom.html
+
 ## nRFMicro 1.4
 
 1.4 is a very new board, made in collaboration with [Ariamelon](https://github.com/Ariamelon). It is compatible with 1.3 firmware, but also has [[Crystal|https://github.com/joric/nrfmicro/wiki/Parts#crystal]], full USB/SWD pinout and other improvements: charger and power pins pulled down to avoid floating, added charging LED and removed software charging current control, so less code needed (for that you may build nRFMicro-1.3, it's a bit cheaper).
@@ -21,7 +25,6 @@ Aliexpress Saver shipping is combined with the Standard shipping now, so use Sav
 Most of the stuff is from the same shop (Vanxy) so you don't really have to pay extra for shipping.
 
 * There's currently a shortage of 2G4M08S1C modules, see [[Components#alternative-modules]].
-* You can use iBOM for 1.4.x https://htmlpreview.github.io/?https://github.com/joric/nrfmicro/blob/main/hardware/ibom/ibom.html
 
 Name | LCSC PN | Qty | Package | Value | Description | Aliexpress
 ---|---|:-:|---|---|---|---
