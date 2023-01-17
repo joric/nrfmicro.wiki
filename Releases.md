@@ -21,6 +21,7 @@ Aliexpress Saver shipping is combined with the Standard shipping now, so use Sav
 Most of the stuff is from the same shop (Vanxy) so you don't really have to pay extra for shipping.
 
 * There's currently a shortage of 2G4M08S1C modules, see [[Components#alternative-modules]].
+* You can use iBOM for 1.4.x https://htmlpreview.github.io/?https://github.com/joric/nrfmicro/blob/main/hardware/ibom/ibom.html
 
 Name | LCSC PN | Qty | Package | Value | Description | Aliexpress
 ---|---|:-:|---|---|---|---
