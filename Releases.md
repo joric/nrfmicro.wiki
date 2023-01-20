@@ -81,10 +81,11 @@ PCB below is 0.8 mm (needs [0.8 mm USB-C connector](https://www.aliexpress.com/i
 ![Aq4ipJs](https://user-images.githubusercontent.com/852547/133888368-01bb3262-916f-4497-a104-2da3007b72cc.jpg)
 
 
-LED polarity: **align square bracket on the PCB and green paint on the front of the LED**. it's a standard SMD LED footprint nobody redraws that from scratch (see https://github.com/joric/nrfmicro/issues/39). You do not really need to look at the diode back, ever. Here's a picture:
+LED polarity: **align square bracket on the PCB and green paint on the front of the LED**
 
 ![polarity](https://user-images.githubusercontent.com/852547/213743414-1289320e-da65-451b-a440-3047a316a011.jpg)
 
+it's the standard SMD LED footprint, nobody redraws that from scratch (see https://github.com/joric/nrfmicro/issues/39, https://github.com/joric/nrfmicro/issues/17). You do not really need to look at the diode back, ever.
 
 ### References
 
