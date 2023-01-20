@@ -80,6 +80,11 @@ PCB below is 0.8 mm (needs [0.8 mm USB-C connector](https://www.aliexpress.com/i
 
 ![Aq4ipJs](https://user-images.githubusercontent.com/852547/133888368-01bb3262-916f-4497-a104-2da3007b72cc.jpg)
 
+
+LED polarity (see https://github.com/joric/nrfmicro/issues/39):
+
+![polarity](https://user-images.githubusercontent.com/852547/213741128-1942ca95-c0c2-4376-a596-020105d6b032.jpg)
+
 ### References
 
 * https://likipiki.gitlab.io/posts/nrfbuild/ Гайд по сборке NRFMicro 1.4 (russian)
