@@ -85,7 +85,7 @@ LED polarity: **align square bracket on the PCB and green paint on the front of 
 
 ![polarity](https://user-images.githubusercontent.com/852547/213743414-1289320e-da65-451b-a440-3047a316a011.jpg)
 
-The negative electrode of the LED is marked by the green color on the front. The negative electrode of the PCB pad is marked by a silk screen 匚 frame. it's the standard SMD LED footprint, nobody redraws that from scratch (see https://github.com/joric/nrfmicro/issues/39, https://github.com/joric/nrfmicro/issues/17). You do not really need to look at the diode back, ever.
+The negative electrode of the LED is marked by the green color on the front. The negative electrode of the PCB pad is marked by a silk screen 匚 frame. it's the standard SMD LED footprint, nobody redraws that from scratch (see [#17](https://github.com/joric/nrfmicro/issues/17), [#39](https://github.com/joric/nrfmicro/issues/39)). You do not really need to look at the diode back, ever.
 
 ### References
 
