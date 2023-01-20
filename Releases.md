@@ -85,7 +85,8 @@ LED polarity (see https://github.com/joric/nrfmicro/issues/39):
 
 TL;DR: align square bracket on the PCB and green paint on the front of the LED. it's a standard SMD SMD footprint nobody redraws that from scratch. You do not really need to look at the diode back, ever. Here's a picture:
 
-![polarity](https://user-images.githubusercontent.com/852547/213741128-1942ca95-c0c2-4376-a596-020105d6b032.jpg)
+![polarity](https://user-images.githubusercontent.com/852547/213743414-1289320e-da65-451b-a440-3047a316a011.jpg)
+
 
 ### References
 
