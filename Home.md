@@ -13,7 +13,7 @@ Preassembled nRFMicros and closest alternatives (with a Li-Po charger and [ZMK](
 * [BlueMicro840](http://store.jpconstantineau.com/#/item/BMicro840) sells preassembled by the [BlueMicro Store](http://store.jpconstantineau.com/) (open-source DIY, also Pro Micro-compatible).
 * [If-Nano](https://github.com/joric/if-nano) (2-layer) by skxn and [Mikoto](https://github.com/zhiayang/mikoto) (4-layer) by zhiayang support automated assembly (I am not affiliated in any way).
 
-Also check out the [Jorne keyboard wiki](https://github.com/joric/jorne/wiki) I use to test this controller. Also check out [DAO BLE](https://github.com/yumagulovrn/dao-choc-ble) keyboard based on this design.
+Also check out the [Jorne Keyboard](https://github.com/joric/jorne/wiki) I use to test this controller. Also check out [DAO BLE Keyboard](https://github.com/yumagulovrn/dao-choc-ble) keyboard based on this design.
 
 ![nRFMicro-1.2 with shield removed](https://user-images.githubusercontent.com/852547/136052828-7e8c5e5a-bf60-4805-b5f9-ffaaf6725221.jpg)
 
