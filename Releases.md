@@ -64,9 +64,11 @@ Album with experimental branches: https://imgur.com/a/9GKIXj0
 
 ### Soldering
 
-This board does not need a hot air station, and can be done entirely with a soldering iron. Inner module pads are through-hole, so you can solder from the other side. Read the [[Soldering]] article about assembly, testing and unshielding the module.
+Read the separate [[Soldering]] article about assembly, testing and unshielding the module.
 
 ![image](https://user-images.githubusercontent.com/852547/133888471-838cb6b4-baf9-4594-94ac-018e49062012.png)
+
+This board does not need a hot air station, and can be done entirely with a soldering iron. Inner module pads are through-hole, so you can solder from the other side. 
 
 ### Pictures
 
