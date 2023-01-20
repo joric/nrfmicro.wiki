@@ -2,7 +2,7 @@ Welcome to the nRFMicro wiki!
 
 This is a DIY drop-in Pro Micro controller replacement to convert wired [Pro Micro-based keyboards](https://mechdb.net/keyboards?controller=Pro%20Micro) to true wireless.
 
-* The latest official release is [[nRFMicro-1.4|Releases#nrfmicro-14]] (BOM, gerbers and soldering instructions).
+* The latest official release is [[nRFMicro-1.4|Releases#nrfmicro-14]] (BOM, and soldering instructions).
 * Wiki articles in the reading order: [[Alternatives]], [[Releases]], [[Soldering]], [[Bootloader]], [[ZMK]], [[Pinout]], [[Batteries]], [[Sockets]], [[PCBA]].
 
 Preassembled nRFMicros and closest alternatives (with a Li-Po charger and [ZMK](https://github.com/joric/nrfmicro/wiki/ZMK) support):
@@ -13,9 +13,9 @@ Preassembled nRFMicros and closest alternatives (with a Li-Po charger and [ZMK](
 * [BlueMicro840](http://store.jpconstantineau.com/#/item/BMicro840) sells preassembled by the [BlueMicro Store](http://store.jpconstantineau.com/) (open-source DIY, also Pro Micro-compatible).
 * [If-Nano](https://github.com/joric/if-nano) (2-layer) by skxn and [Mikoto](https://github.com/zhiayang/mikoto) (4-layer) by zhiayang support automated assembly (I am not affiliated in any way).
 
-![nRFMicro-1.2 with shield removed](https://user-images.githubusercontent.com/852547/136052828-7e8c5e5a-bf60-4805-b5f9-ffaaf6725221.jpg)
+Also check out the [Jorne keyboard wiki](https://github.com/joric/jorne/wiki) about the keyboard I use to test this wireless controller. Also see [DAO BLE](https://github.com/yumagulovrn/dao-choc-ble) keyboard based on this design.
 
-Also check out the [Jorne keyboard wiki](https://github.com/joric/jorne/wiki) about the keyboard I use to test this wireless controller.
+![nRFMicro-1.2 with shield removed](https://user-images.githubusercontent.com/852547/136052828-7e8c5e5a-bf60-4805-b5f9-ffaaf6725221.jpg)
 
 ## Disclaimer
 
