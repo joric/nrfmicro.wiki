@@ -15,9 +15,9 @@ Preassembled nRFMicros and closest alternatives (with a Li-Po charger and [ZMK](
 
 Also check out my [Jorne Keyboard](https://github.com/joric/jorne/wiki) I use to test this board. Also see [Dao Choc BLE Keyboard](https://github.com/yumagulovrn/dao-choc-ble) for the integrated controller.
 
-![nRFMicro-1.2 with shield removed](https://user-images.githubusercontent.com/852547/136052828-7e8c5e5a-bf60-4805-b5f9-ffaaf6725221.jpg)-
+![nRFMicro-1.2 with shield removed](https://user-images.githubusercontent.com/852547/136052828-7e8c5e5a-bf60-4805-b5f9-ffaaf6725221.jpg)
 
-__nRFMicro-1.2 with shield removed__
+_nRFMicro-1.2 with removed shield_
 
 ## Disclaimer
 
