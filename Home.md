@@ -17,7 +17,7 @@ Also check out my [Jorne Keyboard](https://github.com/joric/jorne/wiki) I use to
 
 ![nRFMicro-1.2 with shield removed](https://user-images.githubusercontent.com/852547/136052828-7e8c5e5a-bf60-4805-b5f9-ffaaf6725221.jpg)
 
-_nRFMicro-1.2 with shield removed_
+_[nRFMicro-1.2](https://github.com/joric/nrfmicro/wiki/Archive#nrfmicro-12) with shield removed_
 
 ## Disclaimer
 
