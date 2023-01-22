@@ -71,6 +71,10 @@ For the handmade stencil you can download .svg files in the [releases](https://g
 
 There are also .stl ones (made with [KiKit](https://github.com/yaqwsx/KiKit/blob/master/doc/stencil.md)), you can try printing them in 3d but it's not recommended, even on [DLP printers with layer 0.15](https://i.imgur.com/J16EGSi.jpg). FDM printers need some tuning but it sometimes work with [0.4/0.2 nozzle and layer 0.12](https://user-images.githubusercontent.com/852547/144860988-7fa648eb-2170-4c66-8335-ad601b6a3fb7.jpg). Doesn't really worth it.
 
+### SMD
+
+See [[Components#led-polarity]] about soldering LEDs.
+
 ## Testing
 
 ### Testing GPIO pins
