@@ -87,6 +87,14 @@ Looks like it's also possible to solder ceramic antenna in place of connector ([
 * 100K in the power selector may be replaced with 820K or 2M, it only affects opening time (t = 3nC/5V*2M = ~1200uS)
 * 10K in the charger (100 mA current) may be replaced to 2K (max) if you have > 500 mAh batteries (1C rate is 1000/R)
 
+### LED Polarity
+
+LED polarity: **align square bracket on the PCB and the side of the LED painted green**.
+
+![polarity](https://user-images.githubusercontent.com/852547/213743414-1289320e-da65-451b-a440-3047a316a011.jpg)
+
+The negative electrode of the LED is marked by the green color on the front. The negative electrode of the PCB pad is marked by a silk screen 匚 frame. You do not really need to look at the diode back, ever. It's the standard SMD LED footprint, nobody changes that (see [#17](https://github.com/joric/nrfmicro/issues/17), [#39](https://github.com/joric/nrfmicro/issues/39)).
+
 ### LDO
 
 #### AP2112K
