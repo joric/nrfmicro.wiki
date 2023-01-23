@@ -82,7 +82,7 @@ PCB below is 0.8 mm (needs [0.8 mm USB-C connector](https://www.aliexpress.com/i
 
 ![Aq4ipJs](https://user-images.githubusercontent.com/852547/133888368-01bb3262-916f-4497-a104-2da3007b72cc.jpg)
 
-See [[Components#led-polarity]] about soldering LEDs.
+See [[Components#led-polarity]] about LED polarity.
 
 ### References
 
