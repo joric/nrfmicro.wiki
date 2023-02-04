@@ -25,13 +25,6 @@ The sole purpose of this board is to work as a Pro Micro drop-in replacement for
 
 The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro) board and [nrf52 QMK firmware branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52) by [sekigon-gonnoc](https://github.com/sekigon-gonnoc). I've made my version using the cheapest nRF52840 bluetooth module available and the cheapest available components instead of rare japanese ones. I've also added Li-Po charger, USB Type-C and a physical ON/OFF switch on board. There's almost no room on a board this size so I had to remap GPIO pins to the closest physical positions (see [[Pinout]]). The rest is taken from the [Adafruit Feather schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png) almost verbatim (see [[Alternatives]]), considering that modules I use have different layout and different set of pins.
 
-## nRFMicro Features
-* Built in KiCad and fully autorouted with [Freerouting](https://freerouting.org) (shouldn't be a problem to modify)
-* Same size as Pro Micro (18x33mm), has both MicroUSB and Type-C, Li-Po charger and BT 5.0
-* Runs full-featured [[QMK]] software (nrf52 fork) and [[ZMK]], uses USB Mass Storage for firmware updates
-* Runs true wireless split keyboards over Bluetooth, does NOT need TRRS cables or receivers
-* Supports wired split keyboards via USB-C, MicroUSB and I2C/Serial extension cables
-
 ## FAQ
 * Q. **Do keyboard LEDs always draw battery?**
 * A. No, there's zero leak if you use software VCC switch for RGB LEDs (ZMK supports it by default).
@@ -62,6 +55,13 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 * A. Yes. It's 3.3V output, sofware-controlled to save battery (RGB LEDs draw up to 1 mA each when off).
 * Q. **What are you using to render pictures for GitHub?**
 * A. I used [kicadScripts](https://github.com/gregdavill/kicadScripts) both for pictures and gerbers, now I use [Kikit](https://github.com/yaqwsx/KiKit).
+
+## nRFMicro Features
+* Built in KiCad and fully autorouted with [Freerouting](https://freerouting.org) (shouldn't be a problem to modify)
+* Same size as Pro Micro (18x33mm), has both MicroUSB and Type-C, Li-Po charger and BT 5.0
+* Runs full-featured [[QMK]] software (nrf52 fork) and [[ZMK]], uses USB Mass Storage for firmware updates
+* Runs true wireless split keyboards over Bluetooth, does NOT need TRRS cables or receivers
+* Supports wired split keyboards via USB-C, MicroUSB and I2C/Serial extension cables
 
 ## MCU comparison
 
