@@ -1,4 +1,4 @@
-If you don't have a Pro Micro shield, you can just use a bare Bluetooth module - solder USB to VBUS/GND/D-/D+, solder VBUS (and/or BAT+) to VDDH and you're good to go (nRF52840 has an internal LDO that runs core at 1.8V).
+If you don't have a Pro Micro shield, you can just use a bare Bluetooth module - solder USB to VBUS/GND/D-/D+, solder VBUS (and/or BAT+) to VDDH (nRF52840 has an internal LDO that runs core at 1.8V). You can also add charger (see [[Batteries#charging]]).
 
 ## Non-chargeable batteries
 
