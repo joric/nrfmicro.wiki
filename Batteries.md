@@ -1,5 +1,3 @@
-If you don't have a Pro Micro shield, you can just use a bare Bluetooth module - solder USB to VBUS/GND/D-/D+, solder VBUS (and/or BAT+) to VDDH (nRF52840 has an internal 1.8V LDO). You can also add an external charger (see [[Batteries#charging]]).
-
 ## Non-chargeable batteries
 
 Non-chargeable batteries are cheap and convenient, they have larger capacity than the chargeable batteries of the same size (CR2032 is 250 mAh while LIR2032 is just 45 mAh, AA batteries are typically 2500 mAh, same as large Li-Po), they have no deep discharge or thermal runaway issue, they also have much smaller leak and they last much longer than a fully charged Li-Po.
