@@ -21,7 +21,7 @@ _[nRFMicro-1.2](https://github.com/joric/nrfmicro/wiki/Archive#nrfmicro-12) (int
 
 ## Disclaimer
 
-It is a Pro Micro drop-in replacement for the existing Pro Micro shields. If you don't have a shield, you don't need this, just use a bare bluetoth module (nRF52840 has an internal 1.8V LDO so just solder VBUS and/or BAT+ to VDDH). You don't need a built-in charger either, there are charger modules (see [[Batteries]]).
+It is a Pro Micro drop-in replacement for the existing Pro Micro shields. If you don't have a shield, just use a bare bluetoth module (nRF52840 has an internal 1.8V LDO so just solder VBUS and/or BAT+ to VDDH). You don't need a built-in charger either, there are charger modules (see [[Batteries]]).
 
 The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro) board and [nrf52 QMK firmware branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52) by [sekigon-gonnoc](https://github.com/sekigon-gonnoc). I've made my version using the cheapest nRF52840 bluetooth module available and the cheapest available components instead of rare japanese ones. I've also added Li-Po charger, USB Type-C and a physical ON/OFF switch on board. There's almost no room on a board this size so I had to remap GPIO pins to the closest physical positions (see [[Pinout]]). The rest is taken from the [Adafruit Feather schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png) almost verbatim (see [[Alternatives]]), considering that modules I use have different layout and different set of pins.
 
