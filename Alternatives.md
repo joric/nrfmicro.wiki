@@ -232,12 +232,6 @@ Example keyboards:
 * https://github.com/lehmanju/corne-xiao
 * https://github.com/PJE66/hummingbird
 
-The board is much smaller than Pro Micro, pins don't match either. XIAO to Pro micro overlay for comparison:
-
-![photo_2022-09-21_23-19-07](https://user-images.githubusercontent.com/852547/191581182-1a5bbad6-e280-443d-a2c7-1f3781c53f90.jpg)
-![photo_2022-09-21_23-13-13](https://user-images.githubusercontent.com/852547/191581196-df1eb8a4-d4ba-4e40-9104-1113387b5204.jpg)
-
-
 #### Seeduino XIAO BLE (Sense)
 
 nRF52840-based with onboard Li-Po charger. 11 GPIO pins plus 2 NFC pins on the back side, so 13 GPIO pins total. 11 pins give us 6x5 = 30 key matrix, should be enough for a split keyboard (maybe we can have OLED screen hooked up on NFC pins).
@@ -288,6 +282,25 @@ Non-wireless Used in [Zaphod Lite](https://twitter.com/petejohanson/status/14545
 * Multiple development interfaces: 11 digital/analog pins, 10 PWM Pins, 1 DAC output, 1 SWD Bonding pad interface, 1 I2C interface, 1 UART interface, 1 SPI interface.
 
 ![xiao](https://files.seeedstudio.com/wiki/Seeeduino-XIAO/img/Seeeduino-XIAO-preview-1.jpg)
+
+#### Seeduino XIAO BLE Shield
+
+The board is much smaller than Pro Micro, pins don't match either. XIAO to Pro micro overlay for comparison:
+
+![photo_2022-09-21_23-19-07](https://user-images.githubusercontent.com/852547/191581182-1a5bbad6-e280-443d-a2c7-1f3781c53f90.jpg)
+![photo_2022-09-21_23-13-13](https://user-images.githubusercontent.com/852547/191581196-df1eb8a4-d4ba-4e40-9104-1113387b5204.jpg)
+
+Someone did a Pro Micro-compatible shield based on the schematic above ([avito](https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/para_bluetooth_kontrollerov_dlya_corne_ili_jorne_2727119191)). The hardware is closed source.
+
+Description (rus):
+
+_Беспроводной Bluetooth контроллер, для Corne, Jorne и других клавиатур использующих те же пины, который может заменить nice nano (N!N) и nRFmicro.
+Контроллер не поддерживает RGB и OLED на плате клавиатуры (они потребляют очень быстро высаживают батарейку, на контроллере распаян свой RGB светодиод, при желание можно использовать его), а также кнопки сброса на плате клавиатуре (есть встроенная кнопка сброса на контроллере). Тумблер питания расположен снизу контроллера._
+
+![1](https://user-images.githubusercontent.com/852547/218299375-90a05cd4-8082-4028-9c3b-710ecc6b027f.jpg)
+
+![2](https://user-images.githubusercontent.com/852547/218299378-3239bdf3-3aee-437b-929e-883616d842c2.jpg)
+
 
 
 ### Adafruit ItsyBitsy nRF52840 Express
