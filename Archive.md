@@ -43,6 +43,10 @@ The only requirement is that you also populate a 10µH and a 15nH inductor betwe
 
 * http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip
 
+### Bootloader flashing issues
+
+To flash the board you have to power it from VCC/GND pins directly, it won't flash in 1.8V mode. This is very annoying, considering there's no VCC testpoint on 1.2 so you have to solder 3.3V from the programmer directly to the VCC pin of the module.
+
 ### Onboard LED issues
 
 Due to the low 1.8V core voltage we can't use regular onboard LED, voltage drop is too high. Blue LEDs don't work, green LEDs are super-dim, the best brightness you get with the red onboard LED.
