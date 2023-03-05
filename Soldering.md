@@ -105,7 +105,7 @@ Note that blinker only blinks on nRFMicro-related GPIOs, it doesn't blink on ALL
 
 Use any spare through-hole LED for testing. Connect LED+ to VCC pin and test all the Pro Micro GPIO pins consequently via 1K resistor. If it doesn't blink, it's mostly bad soldering on the underside pads. To reach underside pads through the holes, use fine soldering tip (such as T12-ILS) or a piece of copper wire, add more flux, add more solder, and heat them well to fill the gaps.
 
-## Equipment
+## Consumables
 
 ### Solder
 
@@ -119,7 +119,7 @@ I use NC-559-ASM flux (it apparently has 2M resistance but I had no problems), a
 
 ![flux](https://user-images.githubusercontent.com/852547/222956437-2c9c1eb6-95f3-41e2-be83-a7ef9d0dbf0b.jpg)
 
-### My Tools
+## Tools
 
 My irons (I'm mostly using Bakon 950d, don't really like the other ones):
 
