@@ -113,7 +113,8 @@ I use NC-559-ASM flux (it apparently has 2M resistance but I had no problems),
 
 And Indium 0.5 mm solder (SN62/PB36/AG2):
 
-![indium](https://user-images.githubusercontent.com/852547/222956440-bc30460f-954f-4ec3-9a40-f43f849f7291.jpg)
+![indium](https://user-images.githubusercontent.com/852547/222956499-15713c14-1027-4dcf-a6be-2eb24c964b1c.jpg)
+
 
 ### My Tools
 
