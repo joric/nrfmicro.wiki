@@ -107,9 +107,13 @@ Use any spare through-hole LED for testing. Connect LED+ to VCC pin and test all
 
 ## Equipment
 
-I use NC-559-ASM flux (it apparently has 2M resistance but I had no problems), and Indium 0.5 mm solder (SN62/PB36/AG2).
+I use NC-559-ASM flux (it apparently has 2M resistance but I had no problems), 
 
-![N0pmCNYl](https://user-images.githubusercontent.com/852547/222956144-a44c335c-af5e-4e51-a02e-aa5aed16a89b.jpg)
+![flux](https://user-images.githubusercontent.com/852547/222956437-2c9c1eb6-95f3-41e2-be83-a7ef9d0dbf0b.jpg)
+
+And Indium 0.5 mm solder (SN62/PB36/AG2):
+
+![indium](https://user-images.githubusercontent.com/852547/222956440-bc30460f-954f-4ec3-9a40-f43f849f7291.jpg)
 
 ### My Tools
 
