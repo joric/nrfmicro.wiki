@@ -34,26 +34,6 @@ I use this method to solve some of my connection issue and it works out quite we
 
 The key here is to transfer the heat (and the solder) to the underside pad, you can't do that if there's a air gap.
 
-## Hotplate
-
-The board does not need a hot air station, and can be done entirely with a soldering iron, but you can also use stencil, soldering paste and a hot air gun or a hotplate.
-
-Soldering with a stencil and a hot air gun (nRFMicro 1.3):
-
-[![](http://img.youtube.com/vi/HHN1oMOVxyI/hqdefault.jpg)](https://youtu.be/HHN1oMOVxyI)
-
-My latest way to solder the modules is to use stencil, soldering paste and a hot air reflow gun but I still have to fix all the inner pads with T12-ILS tip because hot air gun can't heat up the PCB evenly so it ends resting on a cold paste underneath. You can use either a reflow oven or a heating plate, you won't need to fix the board then. 
-
-Soldering with a [BGA Demolition device](https://aliexpress.ru/wholesale?SearchText=bga%20demolition) (nRFMicro 1.4):
-
-[![](http://img.youtube.com/vi/d9fXjE2FuQg/hqdefault.jpg)](https://youtu.be/d9fXjE2FuQg)
-
-Also see (untested):
-
-* https://github.com/makermoekoe/Hotplate-Soldering-Iron (Alternative hotplate, hacky but interesting)
-* https://github.com/AfterEarthLTD/Solder-Reflow-Plate (PCB hotplate, aka hotbed, [video](https://youtu.be/QarizoUnRfk))
-* https://www.aliexpress.com/wholesale?SearchText=mhp30 Miniware MHP30 hotplate (30x30 mm, ~$100)
-
 ## Stencil
 
 You can order a production-grade stencil on JLCPCB (additional $7). JLCPCB and other fabs use F.Paste layer from the gerber.
@@ -148,6 +128,27 @@ Pinecil is probably the best USB iron but DC goes through USB-PD which is rated 
 * https://aliexpress.com/item/1005004883610424.html L245 (T245 tips)
 * https://aliexpress.com/item/1005004924680357.html GD300 (T65 tips)
 * https://aliexpress.com/item/1005004988476370.html S60 (T210 tips, recommended with IS type tips)
+
+### Hotplate
+
+The board does not need a hot air station, and can be done entirely with a soldering iron, but you can also use stencil, soldering paste and a hot air gun or a hotplate.
+
+Soldering with a stencil and a hot air gun (nRFMicro 1.3):
+
+[![](http://img.youtube.com/vi/HHN1oMOVxyI/hqdefault.jpg)](https://youtu.be/HHN1oMOVxyI)
+
+My latest way to solder the modules is to use stencil, soldering paste and a hot air reflow gun but I still have to fix all the inner pads with T12-ILS tip because hot air gun can't heat up the PCB evenly so it ends resting on a cold paste underneath. You can use either a reflow oven or a heating plate, you won't need to fix the board then. 
+
+Soldering with a [BGA Demolition device](https://aliexpress.ru/wholesale?SearchText=bga%20demolition) (nRFMicro 1.4):
+
+[![](http://img.youtube.com/vi/d9fXjE2FuQg/hqdefault.jpg)](https://youtu.be/d9fXjE2FuQg)
+
+Also see (untested):
+
+* https://github.com/makermoekoe/Hotplate-Soldering-Iron (Alternative hotplate, hacky but interesting)
+* https://github.com/AfterEarthLTD/Solder-Reflow-Plate (PCB hotplate, aka hotbed, [video](https://youtu.be/QarizoUnRfk))
+* https://www.aliexpress.com/wholesale?SearchText=mhp30 Miniware MHP30 hotplate (30x30 mm, ~$100)
+
 
 ## References
 
