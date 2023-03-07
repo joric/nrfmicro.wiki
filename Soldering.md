@@ -65,6 +65,7 @@ This test actually tests soldering quality. DON'T power up the module! You can t
 
 ![multimeter](https://user-images.githubusercontent.com/852547/134384242-8c0693a9-4de8-4e39-9609-a9816d65c95e.jpg)
 
+* https://www.aliexpress.com/item/32884093657.html Mastech MS8229 (expensive, see any multimeter with diode mode)
 
 ### Testing power circuit
 
@@ -117,14 +118,12 @@ Pinecil is probably the best USB iron but DC goes through USB-PD which is rated 
 
 **Upd**. Pinecil V2 doesn't have this issue anymore (also has [bluetooth](https://github.com/joric/pinecil) and [shorter](https://pine64.com/product/pinecil-soldering-short-tip-set-fine/) [tips](https://pine64.com/product/pinecil-soldering-short-tip-set-gross/), almost the same lenght as Bakon 950d).
 
-#### Other Irons and Tools
+Hot air stations:
 
-* https://www.aliexpress.com/item/32884093657.html Mastech MS8229 (expensive, see any multimeter with diode mode)
-* https://www.aliexpress.com/item/1005002074028476.html "BGA Demolition plate", 220V/50Hz, 260+/-10 C, works great
 * https://www.aliexpress.com/item/1005002253807041.html Chinese JBC station $50 clone (uses superfine T210 tips)
 * https://www.aliexpress.com/item/32921622250.html Kaisi 8858 Fan (PSU built in), also search for 8858 sort by price
 
-Irons I haven't tried yet:
+Other irons:
 
 * https://aliexpress.com/item/1005004051976049.html T65 (T65 tips, T13 compatible, a bit shorter)
 * https://aliexpress.com/item/1005004925265696.html Xiaomi Youpin (T65 tips)
@@ -145,6 +144,8 @@ My latest way to solder the modules is to use stencil, soldering paste and a hot
 Soldering with a [BGA Demolition device](https://aliexpress.ru/wholesale?SearchText=bga%20demolition) (nRFMicro 1.4):
 
 [![](http://img.youtube.com/vi/d9fXjE2FuQg/hqdefault.jpg)](https://youtu.be/d9fXjE2FuQg)
+
+* https://www.aliexpress.com/item/1005002074028476.html "BGA Demolition plate", 220V/50Hz, 260+/-10 C, works great
 
 Also see (untested):
 
