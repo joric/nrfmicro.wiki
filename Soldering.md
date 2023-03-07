@@ -110,8 +110,9 @@ My irons (I'm mostly using Bakon 950d, don't really like the other ones):
 
 * https://www.aliexpress.com/item/1005001323205364.html Bakon 950d I use (tips I use are T12-K, T12-D24, T12-ILS)
 * https://www.aliexpress.com/item/1005001868376803.html SH72, cheap $11 soldering iron (T13 tips, needs 12-24V PSU)
-* https://pine64.com/product/pinecil-smart-mini-portable-soldering-iron has both USB-C and DC, supports QC/PD/DC.
 * https://www.aliexpress.com/item/1005002253807041.html Chinese JBC station $50 clone (uses superfine T210 tips)
+* https://aliexpress.com/item/32921622250.html Kaisi 8858 Fan (PSU built in), also search for 8856/8858 stations
+* https://pine64.com/product/pinecil-smart-mini-portable-soldering-iron has both USB-C and DC, supports QC/PD/DC.
 
 #### Pinecil
 
@@ -119,9 +120,8 @@ Pinecil is probably the best USB iron but DC goes through USB-PD which is rated 
 
 **Upd**. Pinecil V2 doesn't have this issue anymore (also has [bluetooth](https://github.com/joric/pinecil) and [shorter](https://pine64.com/product/pinecil-soldering-short-tip-set-fine/) [tips](https://pine64.com/product/pinecil-soldering-short-tip-set-gross/), almost the same lenght as Bakon 950d).
 
-Other irons and hot air stations:
+Other irons:
 
-* https://aliexpress.com/item/32921622250.html Kaisi 8858 Fan (PSU built in), also search for 8858 sort by price
 * https://aliexpress.com/item/1005004051976049.html T65 (T65 tips, T13 compatible, a bit shorter)
 * https://aliexpress.com/item/1005004925265696.html Xiaomi Youpin (T65 tips)
 * https://aliexpress.com/item/1005004883610424.html L245 (T245 tips)
