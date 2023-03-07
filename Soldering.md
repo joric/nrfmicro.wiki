@@ -120,7 +120,7 @@ Pinecil is probably the best USB iron but DC goes through USB-PD which is rated 
 
 **Upd**. Pinecil V2 doesn't have this issue anymore (also has [bluetooth](https://github.com/joric/pinecil) and [shorter](https://pine64.com/product/pinecil-soldering-short-tip-set-fine/) [tips](https://pine64.com/product/pinecil-soldering-short-tip-set-gross/), almost the same lenght as Bakon 950d).
 
-Other irons:
+#### Other irons
 
 * https://aliexpress.com/item/1005004051976049.html T65 (T65 tips, T13 compatible, a bit shorter)
 * https://aliexpress.com/item/1005004925265696.html Xiaomi Youpin (T65 tips)
