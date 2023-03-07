@@ -65,7 +65,7 @@ This test actually tests soldering quality. DON'T power up the module! You can t
 
 ![multimeter](https://user-images.githubusercontent.com/852547/134384242-8c0693a9-4de8-4e39-9609-a9816d65c95e.jpg)
 
-* https://www.aliexpress.com/item/32884093657.html Mastech MS8229 (expensive, see any multimeter with diode mode)
+* https://aliexpress.com/item/32884093657.html Mastech MS8229 (expensive, see any multimeter with diode mode)
 
 ### Testing power circuit
 
@@ -109,9 +109,9 @@ My irons (I'm mostly using Bakon 950d, don't really like the other ones):
 ![soldering_irons](https://user-images.githubusercontent.com/852547/202850684-40ce5b58-2daa-4545-a20c-4f038575dfba.jpg)
 
 * https://aliexpress.com/item/32921622250.html Kaisi 8858 Fan (PSU built in), also search for Youyue 8856/8858 stations
-* https://www.aliexpress.com/item/1005001868376803.html SH72, cheap $11 soldering iron (T13 tips, needs 12-24V PSU)
-* https://www.aliexpress.com/item/1005001323205364.html Bakon 950d I use (tips I use are T12-K, T12-D24, T12-ILS)
-* https://www.aliexpress.com/item/1005002253807041.html Chinese JBC station $50 clone (uses superfine T210 tips)
+* https://aliexpress.com/item/1005001868376803.html SH72, cheap $11 soldering iron (T13 tips, needs 12-24V PSU)
+* https://aliexpress.com/item/1005001323205364.html Bakon 950d I use (tips I use are T12-K, T12-D24, T12-ILS)
+* https://aliexpress.com/item/1005002253807041.html Chinese JBC station $50 clone (uses superfine T210 tips)
 * https://pine64.com/product/pinecil-smart-mini-portable-soldering-iron has both USB-C and DC, supports QC/PD/DC.
 
 #### Pinecil
@@ -142,13 +142,13 @@ Soldering with a [BGA Demolition device](https://aliexpress.ru/wholesale?SearchT
 
 [![](http://img.youtube.com/vi/d9fXjE2FuQg/hqdefault.jpg)](https://youtu.be/d9fXjE2FuQg)
 
-* https://www.aliexpress.com/item/1005002074028476.html "BGA Demolition plate", 220V/50Hz, 260+/-10 C, works great
+* https://aliexpress.com/item/1005002074028476.html "BGA Demolition plate", 220V/50Hz, 260+/-10 C, works great
 
 Also see (untested):
 
 * https://github.com/makermoekoe/Hotplate-Soldering-Iron (Alternative hotplate, hacky but interesting)
 * https://github.com/AfterEarthLTD/Solder-Reflow-Plate (PCB hotplate, aka hotbed, [video](https://youtu.be/QarizoUnRfk))
-* https://www.aliexpress.com/wholesale?SearchText=mhp30 Miniware MHP30 hotplate (30x30 mm, ~$100)
+* https://aliexpress.com/wholesale?SearchText=mhp30 Miniware MHP30 hotplate (30x30 mm, ~$100)
 
 
 ## References
