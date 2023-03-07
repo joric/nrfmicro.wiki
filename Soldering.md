@@ -95,7 +95,7 @@ I use Indium 0.5 mm solder, 62% tin, 36% lead, 2% silver (SN62/PB36/AG2), made i
 
 ### Flux
 
-I use NC-559-ASM flux (it apparently has 2M resistance but I had no problems), also made in USA, Colifomia:
+I use NC-559-ASM flux (it apparently has [2M resistance](https://youtu.be/vNPWo_mAOaY?t=1312) but I had no problems), also made in USA, Colifomia:
 
 ![flux](https://user-images.githubusercontent.com/852547/222956437-2c9c1eb6-95f3-41e2-be83-a7ef9d0dbf0b.jpg)
 
