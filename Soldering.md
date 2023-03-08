@@ -124,11 +124,11 @@ Pinecil is probably the best USB iron but DC goes through USB-PD which is rated 
 
 #### Other irons
 
+* https://aliexpress.com/item/1005004988476370.html S60 (T210 tips, recommended! with IS type tips)
 * https://aliexpress.com/item/1005004051976049.html T65 (T65 tips, T13 compatible, a bit shorter)
 * https://aliexpress.com/item/1005004925265696.html Xiaomi Youpin (T65 tips)
 * https://aliexpress.com/item/1005004883610424.html L245 (T245 tips)
 * https://aliexpress.com/item/1005004924680357.html GD300 (T65 tips)
-* https://aliexpress.com/item/1005004988476370.html S60 (T210 tips, recommended with IS type tips)
 
 ### Hotplate
 
