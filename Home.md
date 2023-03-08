@@ -5,6 +5,10 @@ This is a DIY drop-in Pro Micro controller replacement to convert wired [Pro Mic
 * The latest official release is [[nRFMicro-1.4|Releases#nrfmicro-14]] (BOM, gerbers, and soldering instructions).
 * Wiki articles in the reading order: [[Alternatives]], [[Releases]], [[Soldering]], [[Bootloader]], [[ZMK]], [[Pinout]], [[Batteries]], [[Sockets]], [[PCBA]].
 
+![nRFMicro-1.2 with shield removed](https://user-images.githubusercontent.com/852547/136052828-7e8c5e5a-bf60-4805-b5f9-ffaaf6725221.jpg)
+
+_[nRFMicro-1.2](https://github.com/joric/nrfmicro/wiki/Archive#nrfmicro-12) (internal LDO version) with shield removed_
+
 Preassembled nRFMicros and closest alternatives (with a Li-Po charger and [ZMK](https://github.com/joric/nrfmicro/wiki/ZMK) support):
 
 * [Puchi-BLE](https://keycapsss.com/keyboard-parts/mcu-controller/202/puchi-ble-wireless-microcontroller), officialy endorsed preassembled nRFMicros, selling in the [Keycapsss](https://keycapsss.com) store.
@@ -14,10 +18,6 @@ Preassembled nRFMicros and closest alternatives (with a Li-Po charger and [ZMK](
 * [If-Nano](https://github.com/joric/if-nano) (2-layer) by skxn and [Mikoto](https://github.com/zhiayang/mikoto) (4-layer) by zhiayang, both are PCBA ready (I am not affiliated in any way).
 
 Also check out my [Jorne Keyboard](https://github.com/joric/jorne/wiki) I use to test this board. Also see [Dao Choc BLE Keyboard](https://github.com/yumagulovrn/dao-choc-ble) for the integrated controller.
-
-![nRFMicro-1.2 with shield removed](https://user-images.githubusercontent.com/852547/136052828-7e8c5e5a-bf60-4805-b5f9-ffaaf6725221.jpg)
-
-_[nRFMicro-1.2](https://github.com/joric/nrfmicro/wiki/Archive#nrfmicro-12) (internal LDO version) with shield removed_
 
 ## Disclaimer
 
