@@ -6,7 +6,6 @@ This is a DIY drop-in Pro Micro controller replacement to convert wired [Pro Mic
 * Wiki articles in the reading order: [[Alternatives]], [[Releases]], [[Soldering]], [[Bootloader]], [[ZMK]], [[Pinout]], [[Batteries]], [[Sockets]], [[PCBA]].
 
 ![nRFMicro-1.2 with shield removed](https://user-images.githubusercontent.com/852547/136052828-7e8c5e5a-bf60-4805-b5f9-ffaaf6725221.jpg)
-
 _[nRFMicro-1.2](https://github.com/joric/nrfmicro/wiki/Archive#nrfmicro-12) (internal LDO version) with shield removed_
 
 Preassembled nRFMicros and closest alternatives (with a Li-Po charger and [ZMK](https://github.com/joric/nrfmicro/wiki/ZMK) support):
