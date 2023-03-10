@@ -141,7 +141,7 @@ Also see (untested):
 
 ### Solder
 
-I use Indium 0.5 mm solder, 62% tin, 36% lead, 2% silver (SN62/PB36/AG2). Best I had so far. Made in USA:
+I use Indium 0.5 mm solder, 62% tin, 36% lead, 2% silver (SN62/PB36/AG2). Best I had so far. 0.5 mm is ideal. Made in USA:
 
 ![indium](https://user-images.githubusercontent.com/852547/222956499-15713c14-1027-4dcf-a6be-2eb24c964b1c.jpg)
 
