@@ -69,15 +69,6 @@ This test actually tests soldering quality. DON'T power up the module! You can t
 
 * https://aliexpress.com/item/32884093657.html Mastech MS8229 (expensive, see any multimeter with diode mode)
 
-### Testing power circuit
-
-Connect USB-C and check the battery charger using pads at the very top, B- (square pad) and B+ (round pad) without connecting the battery, there should be about 4.2V. Red LED (if present) is usually on or flashing. Blue LED is usually off (it's controlled by the user firmware). You can also check voltage between GND and VCC pin there should be 3.3V.
-
-Note that in revision 1.3 charging voltage and output voltage should be explicitly enabled in firmware, so voltages may be off. The only way to check 1.3 voltages is to upload firmware that sets POWER_PIN and PROG_PIN to ground (see [[Pinout]] article).
-
-When something's wrong it's mostly charger (it fries first, usually after reverse polarity), try replacing the charger (TP4054).
-
-
 #### Test firmware
 
 You can use this firmware file to test GPIO (you need to flash the bootloader first, see [[Bootloader]] article):
@@ -87,6 +78,14 @@ You can use this firmware file to test GPIO (you need to flash the bootloader fi
 Note that blinker only blinks on nRFMicro-related GPIOs, it doesn't blink on ALL GPIOs, so it can't be used for other boards.
 
 Use any spare through-hole LED for testing. Connect LED+ to VCC pin and test all the Pro Micro GPIO pins consequently via 1K resistor. If it doesn't blink, it's mostly bad soldering on the underside pads. To reach underside pads through the holes, use fine soldering tip (such as T12-ILS) or a piece of copper wire, add more flux, add more solder, and heat them well to fill the gaps.
+
+### Testing power circuit
+
+Connect USB-C and check the battery charger using pads at the very top, B- (square pad) and B+ (round pad) without connecting the battery, there should be about 4.2V. Red LED (if present) is usually on or flashing. Blue LED is usually off (it's controlled by the user firmware). You can also check voltage between GND and VCC pin there should be 3.3V.
+
+Note that in revision 1.3 charging voltage and output voltage should be explicitly enabled in firmware, so voltages may be off. The only way to check 1.3 voltages is to upload firmware that sets POWER_PIN and PROG_PIN to ground (see [[Pinout]] article).
+
+When something's wrong it's mostly charger (it fries first, usually after reverse polarity), try replacing the charger (TP4054).
 
 ## Consumables
 
