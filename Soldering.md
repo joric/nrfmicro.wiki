@@ -87,20 +87,6 @@ Note that in revision 1.3 charging voltage and output voltage should be explicit
 
 When something's wrong it's mostly charger (it fries first, usually after reverse polarity), try replacing the charger (TP4054).
 
-## Consumables
-
-### Solder
-
-I use Indium 0.5 mm solder, 62% tin, 36% lead, 2% silver (SN62/PB36/AG2), made in USA:
-
-![indium](https://user-images.githubusercontent.com/852547/222956499-15713c14-1027-4dcf-a6be-2eb24c964b1c.jpg)
-
-### Flux
-
-I use NC-559-ASM flux (it apparently has [2M resistance](https://youtu.be/vNPWo_mAOaY?t=1312) but I had no problems), also made in USA, Colifomia:
-
-![flux](https://user-images.githubusercontent.com/852547/222956437-2c9c1eb6-95f3-41e2-be83-a7ef9d0dbf0b.jpg)
-
 ## Tools
 
 ### Irons
@@ -151,6 +137,19 @@ Also see (untested):
 * https://github.com/AfterEarthLTD/Solder-Reflow-Plate (PCB hotplate, aka hotbed, [video](https://youtu.be/QarizoUnRfk))
 * https://aliexpress.com/wholesale?SearchText=mhp30 Miniware MHP30 hotplate (30x30 mm, ~$100)
 
+## Consumables
+
+### Solder
+
+I use Indium 0.5 mm solder, 62% tin, 36% lead, 2% silver (SN62/PB36/AG2), made in USA:
+
+![indium](https://user-images.githubusercontent.com/852547/222956499-15713c14-1027-4dcf-a6be-2eb24c964b1c.jpg)
+
+### Flux
+
+I use NC-559-ASM flux (it apparently has [2M resistance](https://youtu.be/vNPWo_mAOaY?t=1312) but I had no problems), also made in USA, Colifomia:
+
+![flux](https://user-images.githubusercontent.com/852547/222956437-2c9c1eb6-95f3-41e2-be83-a7ef9d0dbf0b.jpg)
 
 ## References
 
