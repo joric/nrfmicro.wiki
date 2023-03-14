@@ -283,9 +283,9 @@ Non-wireless Used in [Zaphod Lite](https://twitter.com/petejohanson/status/14545
 
 ![xiao](https://files.seeedstudio.com/wiki/Seeeduino-XIAO/img/Seeeduino-XIAO-preview-1.jpg)
 
-#### Seeduino XIAO BLE Shield
+#### ProXiao 
 
-AKA ProXiao 
+Seeduino XIAO BLE Shield
 
 * https://github.com/aroum/proXiao
 
