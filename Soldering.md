@@ -139,13 +139,12 @@ Also see (untested):
 
 ## Consumables
 
-Solder | Flux
----|---
-![indium](https://user-images.githubusercontent.com/852547/222956499-15713c14-1027-4dcf-a6be-2eb24c964b1c.jpg) | ![flux](https://user-images.githubusercontent.com/852547/222956437-2c9c1eb6-95f3-41e2-be83-a7ef9d0dbf0b.jpg)
-
 * Solder: Indium 500g, 0.5 mm, 62% tin, 36% lead, 2% silver (SN62/PB36/AG2), made in USA.
 * Flux: NC-559-ASM 100g (apparently has [2M resistance](https://youtu.be/vNPWo_mAOaY?t=1312) but I had no problems), also made in USA (Colifomia).
 
+Solder | Flux
+---|---
+![indium](https://user-images.githubusercontent.com/852547/222956499-15713c14-1027-4dcf-a6be-2eb24c964b1c.jpg) | ![flux](https://user-images.githubusercontent.com/852547/222956437-2c9c1eb6-95f3-41e2-be83-a7ef9d0dbf0b.jpg)
 
 ## References
 
