@@ -288,6 +288,7 @@ Non-wireless Used in [Zaphod Lite](https://twitter.com/petejohanson/status/14545
 Seeduino XIAO BLE Shield
 
 * https://github.com/aroum/proXiao
+* Where to buy: search https://www.reddit.com/r/ru_mechmarket/
 
 The board is much smaller than Pro Micro, pins don't match either. XIAO to Pro micro overlay for comparison:
 
