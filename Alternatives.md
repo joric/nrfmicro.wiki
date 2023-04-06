@@ -294,22 +294,20 @@ The board is much smaller than Pro Micro, pins don't match either. XIAO to Pro m
 ![photo_2022-09-21_23-19-07](https://user-images.githubusercontent.com/852547/191581182-1a5bbad6-e280-443d-a2c7-1f3781c53f90.jpg)
 ![photo_2022-09-21_23-13-13](https://user-images.githubusercontent.com/852547/191581196-df1eb8a4-d4ba-4e40-9104-1113387b5204.jpg)
 
-Someone did a Pro Micro-compatible shield based on the schematic above ([avito](https://www.avito.ru/sankt-peterburg/tovary_dlya_kompyutera/para_bluetooth_kontrollerov_dlya_corne_ili_jorne_2727119191)). The hardware is closed source.
+Someone did a Pro Micro-compatible shield based on the schematic above The hardware is closed source.
 
-Description (rus):
+Supports a lot of keyboards:
 
-_Беспроводной Bluetooth контроллер, для Corne, Jorne и других клавиатур использующих те же пины, который может заменить nice nano (N!N) и nRFmicro.
-Контроллер не поддерживает RGB и OLED на плате клавиатуры (они потребляют очень быстро высаживают батарейку, на контроллере распаян свой RGB светодиод, при желание можно использовать его), а также кнопки сброса на плате клавиатуре (есть встроенная кнопка сброса на контроллере). Тумблер питания расположен снизу контроллера._
+![image](https://user-images.githubusercontent.com/852547/230464871-6215037c-5f12-4827-a656-f032cb5658a5.png)
+
+More photos:
 
 ![1](https://user-images.githubusercontent.com/852547/218299375-90a05cd4-8082-4028-9c3b-710ecc6b027f.jpg)
-
 ![2](https://user-images.githubusercontent.com/852547/218299378-3239bdf3-3aee-437b-929e-883616d842c2.jpg)
-
 ![photo_2023-03-08_14-32-09](https://user-images.githubusercontent.com/852547/225121227-d9716e74-edd4-402f-9d7a-490231bc1f3c.jpg)
 ![photo_2023-03-08_14-32-10 (2)](https://user-images.githubusercontent.com/852547/225121231-fd648f5e-b006-44cf-8d73-9dd6ae3fd9ac.jpg)
 ![photo_2023-03-08_14-32-10](https://user-images.githubusercontent.com/852547/225121239-b73ef374-222b-4268-90de-8dfc3d009d11.jpg)
 ![photo_2023-03-10_18-03-33](https://user-images.githubusercontent.com/852547/225121240-03015b38-d5fe-4abe-bcf2-0660927d2f40.jpg)
-
 
 ### Adafruit ItsyBitsy nRF52840 Express
 
