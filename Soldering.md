@@ -107,6 +107,8 @@ Pinecil is probably the best USB iron but DC goes through USB-PD which is rated 
 
 **Upd**. Pinecil V2 doesn't have this issue anymore (also has [bluetooth](https://github.com/joric/pinecil) and [shorter](https://pine64.com/product/pinecil-soldering-short-tip-set-fine/) [tips](https://pine64.com/product/pinecil-soldering-short-tip-set-gross/), almost the same lenght as Bakon 950d).
 
+You can also solder an optional SOT-23-5 Hall Effect sensor to V1 and V2: https://wiki.pine64.org/wiki/Pinecil_Hall_Effect_Sensor
+
 #### Other irons
 
 * https://aliexpress.com/item/1005004988476370.html S60 (T210 tips, recommended! with IS type tips)
