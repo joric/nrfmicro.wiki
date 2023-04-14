@@ -122,6 +122,17 @@ See my article about trackpoints: https://github.com/joric/jorne/wiki/Trackpoint
 
 TL;DR: trackpoints work with ps/2 Arduino library at 3.3V just fine. There's no ZMK support just yet.
 
+Update: Keyboard Minimalists (discord: https://discord.gg/zUsWqq9ggb) ran ZMK touchpad and trackball:
+
+* https://discord.com/channels/977736372054003712/979881424612126820/1031022110384062466 (photos)
+* https://discord.com/channels/977736372054003712/1001676854995984385/1033681617895571507 (firmware)
+* https://discord.com/channels/977736372054003712/1001676854995984385/1036821343406141480 (touchpad video)
+* https://discord.com/channels/977736372054003712/1001676854995984385/1035377810874843160 (trackball video)
+
+Firmware is here:
+
+* https://github.com/ufan/zmk/tree/ptdevice-refactor
+
 ### nRF52833
 
 Instructions on how to configure ZMK to work with nrf52833.
