@@ -48,7 +48,7 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 * Q. **I'm designing my keyboard specifically for your controller, where to get footprints?**
 * A. Please stop. This board is nothing but a drop-in Pro Micro replacement, use Pro Micro footprints.
 * Q. **What are the B+ and B-? Are they the same pins as RAW and GND?**
-* A. Yes. It's 4.2V power input for the battery. Make sure RAW is separate from VCC on your keyboard.
+* A. Yes. It's 4.2V power input for the battery. Make sure RAW and VCC are the separate circuits on your keyboard.
 * Q. **What are the EXT_VCC and EXT_GND? Are they the same pins as VCC and GND?**
 * A. Yes. It's 3.3V output, sofware-controlled to save battery (RGB LEDs draw up to 1 mA each when off).
 * Q. **What are you using to render pictures for GitHub?**
