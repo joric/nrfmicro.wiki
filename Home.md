@@ -41,9 +41,6 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 * A. BLE devices can reach a latency of 1.3 ms, so no, there's virtually no lag.
 * Q. **Can it switch between bluetooth devices?**
 * A. Both QMK and ZMK support at least up to 5 bluetooth profiles.
-
-## Advanced FAQ
-
 * Q. **Why there are no capacitors on the board (in the latest revisions)?**
 * A. No room. It reuses capacitors from the bluetooth module (there are two large 4.7uF ones).
 * Q. **Why the board is single sided, is it for the automated assembly?**
