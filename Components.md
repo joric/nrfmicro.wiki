@@ -1,4 +1,4 @@
-This article is NOT about Bill of Materials, it's mostly about component substitutes. See [[Releases]] article for BOM. Also see [[Soldering]].
+This article is NOT about Bill of Materials, it's about component substitutes. See [[Releases]] article for BOM. Also see [[Soldering]].
 
 ![welcome](https://user-images.githubusercontent.com/852547/183291284-29a564aa-333b-44a5-8adb-f0035c38dde9.png)
 
