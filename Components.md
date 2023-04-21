@@ -8,10 +8,10 @@ This table helps to check part codes and spot a substitute part. Make sure that 
 
 Datasheet | Code | Package | Description | Comment | Aliexpress | nRFMicro
 ---|---|---|---|---|---|---
-[2G4M08S1C](http://www.ebyte.com/en/downpdf.aspx?id=445) | S1C | SMD | nRF52840| 1M Flash / 256K RAM | [$3-$5 / 1](https://www.aliexpress.com/wholesale?SearchText=E73%202G4M08S1C)| Any
-[2G4M08S1CX](https://www.ebyte.com/downpdf.aspx?id=1320) | S1CX | SMD + IPEX | nRF52840 | 1M Flash / 256K RAM | [$6-$9 / 1](https://www.aliexpress.com/wholesale?SearchText=E73%202G4M08S1CX)| Any
-[2G4M08S1E](https://www.ebyte.com/en/downpdf.aspx?id=1035) | S1E | SMD | nRF52833 ([issues](https://github.com/joric/nrfmicro/wiki/Components#alternative-modules)) | 512K Flash / 128K RAM | [$5-$6 / 1](https://www.aliexpress.com/wholesale?SearchText=E73%202G4M08S1E)| Any
-[2G4M08S1EX](https://www.ebyte.com/en/downpdf.aspx?id=1035) | S1EX | SMD + IPEX | nRF52833 ([issues](https://github.com/joric/nrfmicro/wiki/Components#alternative-modules)) | 512K Flash / 128K RAM | [$5-$6 / 1](https://www.aliexpress.com/wholesale?SearchText=E73%202G4M08S1E)| Any
+[2G4M08S1C](http://www.ebyte.com/en/downpdf.aspx?id=445) | S1C | SMD | nRF52840| 1M Flash / 256K RAM | [$3-$5 / 1](https://www.aliexpress.com/wholesale?SearchText=E73%202G4M08S1C)| All
+[2G4M08S1CX](https://www.ebyte.com/downpdf.aspx?id=1320) | S1CX | SMD + IPEX | nRF52840 | 1M Flash / 256K RAM | [$6-$9 / 1](https://www.aliexpress.com/wholesale?SearchText=E73%202G4M08S1CX)| All
+[2G4M08S1E](https://www.ebyte.com/en/downpdf.aspx?id=1035) | S1E | SMD | nRF52833 ([issues](https://github.com/joric/nrfmicro/wiki/Components#alternative-modules)) | 512K Flash / 128K RAM | [$5-$6 / 1](https://www.aliexpress.com/wholesale?SearchText=E73%202G4M08S1E)| All
+[2G4M08S1EX](https://www.ebyte.com/en/downpdf.aspx?id=1035) | S1EX | SMD + IPEX | nRF52833 ([issues](https://github.com/joric/nrfmicro/wiki/Components#alternative-modules)) | 512K Flash / 128K RAM | [$5-$6 / 1](https://www.aliexpress.com/wholesale?SearchText=E73%202G4M08S1E)| All
 [1N5819](https://www.diodes.com/assets/Datasheets/ds23001.pdf) |  S4 |SOD-323 | Schottky diode | 20V, 350 mA | [$0.84 / 100](https://www.aliexpress.com/item/32849879904.html) | >=1.2
 [BAT60B](https://www.infineon.com/dgdl/Infineon-BAT60BSERIES-DS-v01_01-en.pdf?fileId=db3a304314dca3890115195908c50f0b) |  SL | SOD-323 | Schottky diode | 10V, 3A | [$0.94 / 20](https://www.aliexpress.com/item/1005001498312983.html) | >=1.2
 [B0540WS-7](https://www.diodes.com/assets/Datasheets/B0540WS.pdf) | SF | SOD-323 | Schottky diode | 40V, 500 mA | [$2.00 / 10](https://www.aliexpress.com/item/4000546274459.html) | >=1.2
@@ -19,24 +19,22 @@ Datasheet | Code | Package | Description | Comment | Aliexpress | nRFMicro
 [AO3406](http://www.aosmd.com/pdfs/datasheet/AO3406.pdf) | A69T | SOT-23-3 | N-MOSFET | 30V, 4.1A | [$0.95 / 50](https://www.aliexpress.com/item/33020379198.html) |  <=1.1
 [2n7002e](https://www.vishay.com/docs/70860/70860.pdf) | 7ERBC | SOT-23-3 | N-MOSFET | 60V, 240 mA | [$6.32 / 50](https://www.aliexpress.com/item/32908683685.html) | <=1.1
 [Si2302](https://www.vishay.com/docs/70628/70628.pdf) | A7SHB | SOT-23-3 | N-MOSFET | 20V, 2.8A | [$0.95 / 50](https://www.aliexpress.com/item/33014985354.html) | <=1.1
-[Si2301](https://www.vishay.com/docs/70627/70627.pdf)| A1SHB |SOT-23-3|P-MOSFET|20V, 2.3A | [$0.75 / 50](https://www.aliexpress.com/item/33014985354.html) | Any
-[Si2305](https://www.vishay.com/docs/70833/70833.pdf)| A5SHB |SOT-23-3|P-MOSFET|20V, 3.5A | [$1.50 / 50](https://www.aliexpress.com/item/33014985354.html) | Any
-[AO3407](http://www.aosmd.com/pdfs/datasheet/AO3407.pdf) | A79T | SOT-23-3 | P-MOSFET | 30V, 4.1A | [$0.95 / 50](https://www.aliexpress.com/item/32491247912.html) | Any
-[TP4054](http://images.100y.com.tw/pdf_file/38-TP-TP4054x.pdf) | 54b6 | SOT-23-5 | Charger IC | up to 800 mA | [$0.78 / 10](https://www.aliexpress.com/item/32903061307.html) | Any
-[LTC4054](http://www.kontest.ru/datasheet/liner/ltc405442.pdf) | LTH7 | SOT-23-5 | Charger IC | up to 600 mA | [$0.60 / 20](https://www.aliexpress.com/item/32714940184.html) | Any
-[MCP73831](https://ww1.microchip.com/downloads/en/DeviceDoc/MCP73831-Family-Data-Sheet-DS20001984H.pdf) | KD** | SOT-23-5 | Charger IC | up to 500 mA | [$1.02 / 10](https://www.aliexpress.com/item//32714249253.html) | Any
+[Si2301](https://www.vishay.com/docs/70627/70627.pdf)| A1SHB |SOT-23-3|P-MOSFET|20V, 2.3A | [$0.75 / 50](https://www.aliexpress.com/item/33014985354.html) | All
+[Si2305](https://www.vishay.com/docs/70833/70833.pdf)| A5SHB |SOT-23-3|P-MOSFET|20V, 3.5A | [$1.50 / 50](https://www.aliexpress.com/item/33014985354.html) | All
+[AO3407](http://www.aosmd.com/pdfs/datasheet/AO3407.pdf) | A79T | SOT-23-3 | P-MOSFET | 30V, 4.1A | [$0.95 / 50](https://www.aliexpress.com/item/32491247912.html) | All
+[TP4054](http://images.100y.com.tw/pdf_file/38-TP-TP4054x.pdf) | 54b6 | SOT-23-5 | Charger IC | up to 800 mA | [$0.78 / 10](https://www.aliexpress.com/item/32903061307.html) | All
+[LTC4054](http://www.kontest.ru/datasheet/liner/ltc405442.pdf) | LTH7 | SOT-23-5 | Charger IC | up to 600 mA | [$0.60 / 20](https://www.aliexpress.com/item/32714940184.html) | All
+[MCP73831](https://ww1.microchip.com/downloads/en/DeviceDoc/MCP73831-Family-Data-Sheet-DS20001984H.pdf) | KD** | SOT-23-5 | Charger IC | up to 500 mA | [$1.02 / 10](https://www.aliexpress.com/item//32714249253.html) | All
 [MCP73832](https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP73831-Family-Data-Sheet-DS20001984H.pdf) | KR** | SOT-23-5 | Charger IC | up to 500 mA (High-Z) | [$1.99 / 10](https://aliexpress.ru/item/33016908513.html) | *
-[LN2054](https://datasheet.lcsc.com/szlcsc/NATLINEAR-LN2054Y42AMR_C141406.pdf) | 2YL6 | SOT-23-5 | Charger IC | up to 500 mA | [$0.99 / 10](https://www.aliexpress.com/item/32834325642.html) | Any
+[LN2054](https://datasheet.lcsc.com/szlcsc/NATLINEAR-LN2054Y42AMR_C141406.pdf) | 2YL6 | SOT-23-5 | Charger IC | up to 500 mA | [$0.99 / 10](https://www.aliexpress.com/item/32834325642.html) | All
 [MCP73811](http://ww1.microchip.com/downloads/en/devicedoc/22036b.pdf) | KSB7 | SOT-23-5 | Charger IC (digital) | Switchable 85/450 mA | [$10.34 / 20](https://www.aliexpress.com/item/32977687533.html) | 1.2 only
-[AP2112K-3.3](https://www.diodes.com/assets/Datasheets/AP2112.pdf) | G3P | SOT-23-5 | LDO Regulator | 3.3V 600 mA, QC 55 uA | [$0.92 / 10](https://www.aliexpress.com/item/32884059737.html) | Any
-[LD3985](https://www.st.com/resource/en/datasheet/ld3985.pdf) | 4A2D  | SOT-23-5 | LDO Regulator | 3.3V 150 mA, QC 70 uA | [$0.82 / 10](https://www.aliexpress.com/item/4000046333275.html) | Any
-[XC6220](https://www.torexsemi.com/file/xc6220/XC6220.pdf) | H633P | SOT-23-5 | LDO Regulator | 3.3V 1A max, QC 8 uA | [$4.00 / 30](https://www.aliexpress.com/item/4000271612572.html) | Any
-[MIC5216](https://www.mouser.com/datasheet/2/268/mic5216-1082365.pdf) | LH33 | SOT-23-5 | LDO Regulator | 3.3V 500 mA, QC 3-8 uA | [$6.54 / 20](https://aliexpress.com/item/32603509778.html) | Any
+[AP2112K-3.3](https://www.diodes.com/assets/Datasheets/AP2112.pdf) | G3P | SOT-23-5 | LDO Regulator | 3.3V 600 mA, QC 55 uA | [$0.92 / 10](https://www.aliexpress.com/item/32884059737.html) | All
+[LD3985](https://www.st.com/resource/en/datasheet/ld3985.pdf) | 4A2D  | SOT-23-5 | LDO Regulator | 3.3V 150 mA, QC 70 uA | [$0.82 / 10](https://www.aliexpress.com/item/4000046333275.html) | All
+[XC6220](https://www.torexsemi.com/file/xc6220/XC6220.pdf) | H633P | SOT-23-5 | LDO Regulator | 3.3V 1A max, QC 8 uA | [$4.00 / 30](https://www.aliexpress.com/item/4000271612572.html) | All
+[MIC5216](https://www.mouser.com/datasheet/2/268/mic5216-1082365.pdf) | LH33 | SOT-23-5 | LDO Regulator | 3.3V 500 mA, QC 3-8 uA | [$6.54 / 20](https://aliexpress.com/item/32603509778.html) | All
 [FC1610AN](https://www5.epsondevice.com/en/products/crystal_unit/fc1610an.html)|A***L|1610|32.768 kHz Crystal|1.65x1.05mm|[$3.37 / 10](https://www.aliexpress.com/item/33012635917.html) | 1.4
 [FC-12M](https://datasheet.lcsc.com/lcsc/1810251322_KDS-Daishinku-1TJG125DR1A0019_C93231.pdf)|DA***|2012|32.768 kHz Crystal|2.0x1.2mm|[$2.67 / 10](https://www.aliexpress.com/item/32991925425.html) | 1.4
 [FC-135](https://jlcpcb.com/parts/componentSearch?searchTxt=C32346)|A****|3215|32.768 kHz Crystal|3.2x1.5mm|[$1.90 / 10](https://www.aliexpress.com/item/1005003008025686.html) | 1.4
-
-
 
 * Aliexpress is mostly Vanxy store because of combined shipping (beware, he often ships LTC4054 as TP4054).
 
