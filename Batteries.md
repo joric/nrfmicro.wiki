@@ -176,7 +176,7 @@ You can also try using a pfet controlled by a mcu pin with a capacitor in series
 
 ![LC709203 wiring](https://i.imgur.com/E0r67xy.png)
 
-Note that the nRF52 chips have a temperature sensor embedded. We don't call it in our keyboard software but it would be relatively easy to add. Perhaps a bit more difficult than just adding a library for the DHT temp sensor:
+Note that the nRF52 chips have a temperature sensor embedded. ZMK doesn't use it in the keyboard software but it would be relatively easy to add. Perhaps a bit more difficult than just adding a library for the DHT temp sensor:
 
 * https://infocenter.nordicsemi.com/index.jsp?topic=%2Fcom.nordic.infocenter.nrf52832.ps.v1.1%2Ftemp.html
 
