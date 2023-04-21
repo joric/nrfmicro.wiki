@@ -142,7 +142,7 @@ Also see (untested):
 ## Solder and Flux
 
 * My solder: Indium 500g, 0.5 mm, 62% tin, 36% lead, 2% silver (SN62/PB36/AG2), made in USA.
-* My flux: NC-559-ASM 100g (apparently has [2M resistance](https://youtu.be/vNPWo_mAOaY?t=1312) but I had no problems), also made in USA (Colifomia).
+* My flux: NC-559-ASM 100g (apparently has [2M residue resistance](https://youtu.be/vNPWo_mAOaY?t=1312) but I had no problems), also made in USA (Colifomia).
 
 Solder | Flux
 ---|---
