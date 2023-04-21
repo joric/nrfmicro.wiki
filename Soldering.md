@@ -139,7 +139,7 @@ Also see (untested):
 * https://github.com/AfterEarthLTD/Solder-Reflow-Plate (PCB hotplate, aka hotbed, [video](https://youtu.be/QarizoUnRfk))
 * https://aliexpress.com/wholesale?SearchText=mhp30 Miniware MHP30 hotplate (30x30 mm, ~$100)
 
-## Consumables
+## Solder and Flux
 
 * My solder: Indium 500g, 0.5 mm, 62% tin, 36% lead, 2% silver (SN62/PB36/AG2), made in USA.
 * My flux: NC-559-ASM 100g (apparently has [2M resistance](https://youtu.be/vNPWo_mAOaY?t=1312) but I had no problems), also made in USA (Colifomia).
