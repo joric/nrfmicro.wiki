@@ -30,7 +30,7 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 * Q. **Do keyboard LEDs always draw battery?**
 * A. No, there's zero leak if you use nRFMicro's built in software VCC switch (supported by ZMK).
 * Q. **How many free GPIO pins does nRFMicro have?**
-* A. 18 side pins, 2 XTAL/data pins at the top, 8 through-hole pads at the bottom, so 28 free GPIO pins total.
+* A. 28 free GPIO pins total (18 side pins, 2 XTAL/data pins at the top, 8 through-hole pads at the bottom).
 * Q. **Do you sell them?**
 * A. No. It's a DIY project for kids. It's NOT suitable for mass production. See [[PCBA]] and [[Alternatives]].
 * Q. **Do I still need TRRS cable for the wireless split keyboard?**
