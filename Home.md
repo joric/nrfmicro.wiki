@@ -84,7 +84,7 @@ Board| Size (mm) | Comment
 
 
 <details>
-<summary>Size Comparison Photos</summary>
+<summary>Photos</summary>
 
 ![picture-sizes](https://i.imgur.com/RJkMWJZ.jpg)
 
