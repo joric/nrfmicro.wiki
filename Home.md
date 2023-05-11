@@ -84,7 +84,7 @@ Board| Size (mm) | Comment
 
 
 <details>
-<summary>Photos</summary>
+<summary>Pictures</summary>
 
 ![picture-sizes](https://i.imgur.com/RJkMWJZ.jpg)
 
