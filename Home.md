@@ -80,7 +80,7 @@ Board| Size (mm) | Comment
 [Pro Micro](https://www.sparkfun.com/products/12640) | 18x35x3.75 | limited by topmount Micro USB height
 [nRFMicro-1.3](https://github.com/joric/nrfmicro/wiki/Releases#nrfmicro-13) | 18x33x3.45 | limited by ceramic antenna and 1.6 mm PCB (no shielding)
 [nice!nano](https://nicekeyboards.com/nice-nano) | 18x33x3.20 | limited by midmount USB-C for 1.6 mm PCBs
-[nRFMicro-1.4](https://github.com/joric/nrfmicro/wiki/Releases#nrfmicro-14) | 18x34x3.15 | limited by midmount USB-C for 0.8 mm PCBs (no shielding)
+[nRFMicro-1.4](https://github.com/joric/nrfmicro/wiki/Releases#nrfmicro-14) | 18x33x3.15 | limited by midmount USB-C for 0.8 mm PCBs (no shielding)
 
 
 <details>
