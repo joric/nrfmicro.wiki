@@ -16,7 +16,7 @@ Preassembled nRFMicros and closest alternatives (with a Li-Po charger and [ZMK](
 * [Nice!nano](https://nicekeyboards.com/nice-nano) (Pro Micro-compatible layout), sells at [many stores](https://nicekeyboards.com/nice-nano/#find-a-store), has a Discord chat: https://discord.gg/CHd6hUy
 * [BlueMicro840](http://store.jpconstantineau.com/#/item/BMicro840) sells preassembled by the [BlueMicro Store](http://store.jpconstantineau.com/) (open-source DIY, also Pro Micro-compatible).
 * [Seeed XIAO BLE](https://www.seeedstudio.com/Seeed-XIAO-BLE-nRF52840-p-5201.html) (non Pro Micro-compatible, see [Corne-Xiao](https://github.com/lehmanju/corne-xiao), [Hummingbird](https://github.com/PJE66/hummingbird), [Kretsträd](https://www.reddit.com/r/olkb/comments/whqcsr/kretstrad_a_seeeduino_xiao_ble_based_34_keys/), [Slice 36](https://github.com/MReavley/Slice36), [Keyboard Contest](https://www.seeedstudio.com/seeed-fusion-diy-xiao-mechanical-keyboard-contest.html)).
-* [If-Nano](https://github.com/joric/if-nano) (2-layer) by skxn and [Mikoto](https://github.com/zhiayang/mikoto) (4-layer) by zhiayang, both are PCBA ready (I am not affiliated in any way).
+* [If-Nano](https://github.com/joric/if-nano) (2-layer) by skxn and [Mikoto](https://github.com/zhiayang/mikoto) (4-layer) by zhiayang, not preassembled but both are PCBA ready (I am not affiliated).
 
 Also check out my [Jorne Keyboard](https://github.com/joric/jorne/wiki) I use to test this board. Also see [Dao Choc BLE Keyboard](https://github.com/yumagulovrn/dao-choc-ble) for the integrated controller.
 
