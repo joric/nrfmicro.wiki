@@ -122,7 +122,7 @@ Adafruit CircuitPython 6.0.0-beta.2 on 2020-10-05; nice!nano with nRF52840
 'P1_13', 'P1_15', 'RX', 'SCK', 'SCL', 'SDA', 'SPI', 'TX', 'UART', 'VCC_OFF']
 ```
 
-## Internal modules
+## Frozen modules
 
 It's much faster to run modules from the Circuitpython binary rather than from the filesystem.
 They also need less RAM.
