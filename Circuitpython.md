@@ -1,4 +1,4 @@
-With Circuitpython it's possible to write software without compiling, simply by editing text files on the USB drive. nRF52840 has 256K RAM and 1M flash so you get about 300K free for your source code, even more with [[frozen modules|Circuitpython#frozen-modules]] (you can store large modules i.e. OLED display or RGB in ROM). So you do NOT really need an external RAM, the main issue is that Python is super slow, booting takes about 5-10 seconds, depending on your code, considering wake up after sleep is basically rebooting that may be very annoying.
+With Circuitpython it's possible to write software without compiling, simply by editing text files on the USB drive. nRF52840 has 256K RAM and 1M flash so you get about 300K free for your source code, even more with [[frozen modules|Circuitpython#frozen-modules]] (you can store large modules in ROM). So you do NOT really need an external RAM, the main issue is that Python is super slow, booting takes about 5-10 seconds, depending on your code, considering wake up after sleep is basically rebooting that may be very annoying.
 
 ## Downloads
 
