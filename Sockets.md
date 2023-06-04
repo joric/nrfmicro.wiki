@@ -97,9 +97,9 @@ Super-low-profile sockets for 0.45 - 0.51mm pins max, min outer diameter is 1mm.
 
 **Peel-A-Way are NOT Corne PCBs compatible. They need 1mm holes, but Corne v2 and v3 have 0.85mm holes.**
 
-![peel-a-way](https://user-images.githubusercontent.com/852547/166153912-e11fb88a-720a-41f9-a8a5-9add0ff6d9ea.jpg)
+* **Peel-A-Way are NOT RGBW pins compatible as well. They need 0.51 mm pins max, RGBW pins are 0.6 mm.**
 
-**Peel-A-Way are NOT RGBW pins compatible as well. They need 0.51 mm pins max, RGBW pins are 0.6 mm.**
+![peel-a-way](https://user-images.githubusercontent.com/852547/166153912-e11fb88a-720a-41f9-a8a5-9add0ff6d9ea.jpg)
 
 ## Spring Pin Headers
 
@@ -210,9 +210,9 @@ Despite the semi-conical shape they work pretty bad and unreliably, need switch 
 * https://www.aliexpress.com/item/33062607708.html another that sells 1000 pcs (1.3x3mm ones) for $2.80
 * https://www.aliexpress.com/item/32760681240.html also works with EN0506 terminals (you can find cheaper ones)
 
-![](https://i.imgur.com/IQd2p52.jpg)
-
 Upd. checked out 1.3x3.5mm rivets, they are pretty loose. I don't know what the hell I was thinking. Maybe try shorter ones.
+
+![](https://i.imgur.com/IQd2p52.jpg)
 
 ## Misc
 
