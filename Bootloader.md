@@ -1,4 +1,4 @@
-Preassembled Bluetooth modules (E73) usually sell without bootloader and also write-protection locked so you'd have to remove protection (latest E73 batches are sometimes unlocked) and write a bootloader.
+Preassembled Bluetooth modules (E73) usually sell without bootloader and also write-protection locked so you'd have to remove protection, if needed (latest E73 batches are sometimes unlocked) and write a bootloader.
 
 ## Downloads
 
