@@ -197,7 +197,7 @@ nrf52840 corne zmk蓝牙主控模块无线分体机械键盘DIY主控 开发板
 * https://item.taobao.com/item.htm?spm=a230r.1.14.34.70a713ce8xCC6X&id=714225655665&ns=1&abbucket=9#detail/
 * https://item.taobao.com/item.htm?spm=a21dvs.23580594.0.0.1d293d0dUkJbBi&ft=t&id=729260528560
 
- 1 |  2 |  3
+ Supermini NRF52840 front |  Supermini NRF52840 back |  Supermini NRF52840 pins
 ---|----|---
 ![photo_2023-07-27_15-52-33](https://github.com/joric/nrfmicro/assets/852547/db0f3f7e-7e11-4edf-8acc-4cdc738eb0c3)|![photo_2023-07-27_16-59-44](https://github.com/joric/nrfmicro/assets/852547/791a9018-bc59-43b4-8581-0e667dbda448)|![photo_2023-07-27_16-59-55](https://github.com/joric/nrfmicro/assets/852547/c26894bb-01c9-4686-8c2c-0c9a693c7432)
 
