@@ -166,6 +166,14 @@ Mikoto soldering video:
 
 There’s no official ZMK support, and the charger is software controlled. Won’t charge if you don’t pull down at least one of the control lines.
 
+### IFNano
+
+Another open source board, 2-layer
+
+* https://github.com/joric/if-nano
+
+https://github.com/joric/if-nano/raw/main/img/top.png
+
 ### Atlas Micro BLE
 
 * https://www.tindie.com/products/yhkeyboards/atlas-micro-ble/
