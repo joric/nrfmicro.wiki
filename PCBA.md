@@ -2,7 +2,7 @@ Converting nRFMicro to a PCBA-frienly board will need some effort from your side
 
 * **As of 2 May 2020 PCBA branch got too much attention and went closed source. Please make your own board.**
 * It needs quite a few iterations and months of time. Each iteration costed me around $50 (it's closer to $100 now).
-* A great starting point would be nRF52832-based [BlueNano 2.0](https://github.com/jpconstantineau/NRF52-Board/tree/master/BlueNano/BlueNano%202.0) (naked chip version) or [Mikoto](https://github.com/zhiayang/mikoto) (nRF52840-based).
+* A great starting point would be [Mikoto](https://github.com/zhiayang/mikoto) or [IF-Nano](https://github.com/joric/if-nano).
 
 ## TL;DR
 
