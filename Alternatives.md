@@ -556,6 +556,18 @@ _We did it, everyone! SparkFun’s Artemis Module has earned approval from the F
 
 ![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/9/0/9/Artemis-Footprint.jpg)
 
+### MicroMod nRF52840 Processor (m2-compatible)
+
+A module that reuses M2-connectors. Not compatible with actual m2 as it doesn't have PCI or SATA bus, but it routes out up to 74 pins, may be useful.
+
+* https://learn.sparkfun.com/tutorials/micromod-nrf52840-processor-hookup-guide
+
+
+![image](https://github.com/joric/nrfmicro/assets/852547/d2838a4a-0902-434c-a7df-b9e64b8b4d0c)
+
+![image](https://github.com/joric/nrfmicro/assets/852547/f516d37b-f1a9-46e1-b18b-4b27d360fd81)
+
+
 ### Comparison table
 
 A brief comparison of nRF52840 modules from Alibaba sorted by the width of their smallest module with antenna and certs (smw), ssmw is the same but with side pins (taken from [here](https://discord.com/channels/719497620560543766/763848253996793856/778238401324908574)).
