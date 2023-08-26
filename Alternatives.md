@@ -415,7 +415,7 @@ Reduced size, unoriginal nRF52840-based USB Dongle. Does NOT have a Li-Po charge
 
 ![image](https://user-images.githubusercontent.com/852547/130370644-7e6b5f21-fb21-41f0-af1c-10a0c9b4e6b1.png)
 
-### MicroMod nRF52840 Processor (M2)
+### SparkFun MicroMod nRF52840 Processor (M2)
 
 A module that reuses M2-connectors. Not compatible with an actual M2 as it doesn't have PCI or SATA bus, but it routes out up to 74 pins, may be useful. Used on some DIY Korean or Chinese keyboards.
 
