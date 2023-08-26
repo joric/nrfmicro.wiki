@@ -556,12 +556,13 @@ _We did it, everyone! SparkFun’s Artemis Module has earned approval from the F
 
 ![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/9/0/9/Artemis-Footprint.jpg)
 
-### MicroMod nRF52840 Processor (m2-compatible)
+### MicroMod nRF52840 Processor (M2)
 
-A module that reuses M2-connectors. Not compatible with actual m2 as it doesn't have PCI or SATA bus, but it routes out up to 74 pins, may be useful.
+A module that reuses M2-connectors. Not compatible with an actual M2 as it doesn't have PCI or SATA bus, but it routes out up to 74 pins, may be useful.
 
 * https://learn.sparkfun.com/tutorials/micromod-nrf52840-processor-hookup-guide
 
+Used on some DIY Korean or Chinese keyboards.
 
 ![image](https://github.com/joric/nrfmicro/assets/852547/d2838a4a-0902-434c-a7df-b9e64b8b4d0c)
 
