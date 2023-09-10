@@ -266,6 +266,16 @@ Reset the chip with `reset run`.
 
 It should mount as USB storage and you'll be able to drag and drop or use wget download and flash the firmware.
 
+### Picoprobe
+
+For flashing the bootloader, you can also use a raspberrypi pico with picoprobe firmware. This command line will work on ubuntu:
+
+```sh
+openocd -d2 -f interface/cmsis-dap.cfg -f target/nrf52.cfg -s tcl
+```
+
+* https://github.com/raspberrypi/picoprobe
+* https://github.com/joric/nrfmicro/issues/67
 
 ## Linux guide
 
