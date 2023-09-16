@@ -116,7 +116,7 @@ You can also solder an optional SOT-23-5 Hall Effect sensor to V1 and V2: https:
 * https://aliexpress.com/item/1005004925265696.html Xiaomi Youpin (T65 tips)
 * https://aliexpress.com/item/1005004883610424.html L245 (T245 tips)
 * https://aliexpress.com/item/1005004924680357.html GD300 (T65 tips)
-* https://aliexpress.сщь/item/1005004599195489.html SI012 (both T12 and TS100 tips)
+* https://aliexpress.com/item/1005004599195489.html SI012 (both T12 and TS100 tips)
 
 ### Hotplate
 
