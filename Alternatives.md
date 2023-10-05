@@ -200,6 +200,7 @@ I have to note though, that contrary to a popular belief, putting FCC certified 
 Something obscure from Taobao (on Aliexpress since Sep 2023). nRF52840 compatible Has a ceramic antenna on board. Has 2 versions. 
 
 * http://wiki.icbbuy.com/doku.php?id=developmentboard:nrf52840 wiki (New!)
+* https://www.reddit.com/r/ErgoMechKeyboards/comments/16q5b2c/supermini_nrf52840_a_6_nicenano_20_compatible_mcu/
 
 Supermini NRF52840 development board compatible with nice!nano V2.0 with Bluetooth charging management nrf52840 corne zmk Bluetooth main control module wireless split mechanical keyboard DIY main control development board
 
