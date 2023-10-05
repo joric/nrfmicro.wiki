@@ -197,12 +197,13 @@ I have to note though, that contrary to a popular belief, putting FCC certified 
 
 ### Supermini NRF52840
 
-Something obscure from Taobao (can't even view without an account). nRF52840 compatible Has a ceramic antenna on board. Has 2 versions. 
+Something obscure from Taobao (on Aliexpress since Sep 2023). nRF52840 compatible Has a ceramic antenna on board. Has 2 versions. 
 
 Supermini NRF52840 development board compatible with nice!nano V2.0 with Bluetooth charging management nrf52840 corne zmk Bluetooth main control module wireless split mechanical keyboard DIY main control development board
 
 * https://item.taobao.com/item.htm?spm=a230r.1.14.34.70a713ce8xCC6X&id=714225655665&ns=1&abbucket=9#detail/ v1 37..44 CNY
 * https://item.taobao.com/item.htm?spm=a21dvs.23580594.0.0.1d293d0dUkJbBi&ft=t&id=729260528560 v2 36.8 CNY (5.15 USD) 
+* https://aliexpress.com/item/1005006035505133.html (6 USD)
 
  Supermini NRF52840 v2 front |  Supermini NRF52840 v2 back |  Supermini NRF52840 v1
 ---|----|---
