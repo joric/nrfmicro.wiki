@@ -228,6 +228,11 @@ It's been reported that they don't support [Japanese con-through spring pins](ht
 
 More pictures: https://imgur.com/a/WVsA1NP
 
+Reddit: https://www.reddit.com/r/ErgoMechKeyboards/comments/16q5b2c/supermini_nrf52840_a_6_nicenano_20_compatible_mcu/k3pj764/
+
+The LDO is actually this one https://www.lcsc.com/product-detail/Linear-Voltage-Regulators-LDO_MICRONE-Nanjing-Micro-One-Elec-ME6217C33M5G_C427602.html (thanks to [/u/MickiusMousius](https://www.reddit.com/u/MickiusMousius) for the photos)
+According to the official page, it has a quiescent current of 100uA.
+
 ## Partially Pro-Micro Compatible
 
 ### BlueDuino Rev2
