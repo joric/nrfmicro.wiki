@@ -208,6 +208,8 @@ Supermini NRF52840 development board compatible with nice!nano V2.0 with Bluetoo
 * https://item.taobao.com/item.htm?spm=a21dvs.23580594.0.0.1d293d0dUkJbBi&ft=t&id=729260528560 v2 36.8 CNY (5.15 USD) 
 * https://aliexpress.com/item/1005006035505133.html (6 USD)
 
+It's been reported that they don't support Japanese con-through spring pins as pin holes are 1.0mm (need 0.85mm).
+
  Supermini NRF52840 v2 front |  Supermini NRF52840 v2 back |  Supermini NRF52840 v1
 ---|----|---
 ![photo_2023-07-27_15-52-33](https://github.com/joric/nrfmicro/assets/852547/db0f3f7e-7e11-4edf-8acc-4cdc738eb0c3)|![photo_2023-07-27_16-59-44](https://github.com/joric/nrfmicro/assets/852547/791a9018-bc59-43b4-8581-0e667dbda448)|![photo_2023-07-27_16-59-55](https://github.com/joric/nrfmicro/assets/852547/c26894bb-01c9-4686-8c2c-0c9a693c7432)
