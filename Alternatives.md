@@ -224,7 +224,7 @@ New version from Aliexpress features MCU rotated by 45:
 
 ![image](https://github.com/joric/nrfmicro/assets/852547/f7cd8efc-45d3-4f3e-aa1c-da8cc2007cb1)
 
-It's been reported that they don't support Japanese con-through spring pins as pin holes are 1.0mm (need 0.85mm).
+It's been reported that they don't support [Japanese con-through spring pins](https://github.com/joric/nrfmicro/wiki/Sockets#spring-pin-headers) as pin holes are 1.0mm (need 0.85mm).
 
 ## Partially Pro-Micro Compatible
 
