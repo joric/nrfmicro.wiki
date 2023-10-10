@@ -149,7 +149,7 @@ Also keep out of the "New" USB-C Pro Micro revisions, they are even longer than 
 
 ![new-usb-c-revision](https://user-images.githubusercontent.com/852547/183240450-cbab3d70-d168-42bd-9371-874b457dc2c6.jpg)
 
-Note that some USB-C Pro-Micros don't support CC-cables, see https://github.com/joric/jorne/issues/19
+Note that some USB-C Pro-Micros (longer ones) don't have 5.1K pull-downs so they don't support CC-cables, see https://github.com/joric/jorne/issues/19
 
 ## Millmax 7305/0305
 
