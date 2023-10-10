@@ -226,16 +226,7 @@ New version from Aliexpress features MCU rotated by 45:
 
 It's been reported that they don't support [Japanese con-through spring pins](https://github.com/joric/nrfmicro/wiki/Sockets#spring-pin-headers) as pin holes are 1.0mm (need 0.85mm).
 
-More pictures:
-
-![photo_2023-10-10_20-53-15 (2)](https://github.com/joric/nrfmicro/assets/852547/9ad8dda9-33d9-4994-be68-c5a34179b797)
-![photo_2023-10-10_20-53-15](https://github.com/joric/nrfmicro/assets/852547/61ac7b46-a902-464e-af64-691a0dec5112)
-![photo_2023-10-10_20-53-16](https://github.com/joric/nrfmicro/assets/852547/1deecdfa-3d22-40d5-85bc-919c98f66fc1)
-![photo_2023-10-10_20-53-18](https://github.com/joric/nrfmicro/assets/852547/cca770cd-ab61-42d6-9598-c55b6a14bd19)
-![photo_2023-10-10_20-53-20](https://github.com/joric/nrfmicro/assets/852547/d8598a72-6226-4a28-afed-4b0aef8b0367)
-![photo_2023-10-10_20-53-22](https://github.com/joric/nrfmicro/assets/852547/8decc2ca-a0e5-4cfc-8de5-e49d706c01de)
-![photo_2023-10-10_20-53-23](https://github.com/joric/nrfmicro/assets/852547/efcacb63-fa0b-41c4-8909-fc9f2dabfd7f)
-
+More pictures: https://imgur.com/a/WVsA1NP
 
 ## Partially Pro-Micro Compatible
 
