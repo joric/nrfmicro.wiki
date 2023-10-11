@@ -204,6 +204,8 @@ Something obscure from Taobao (on Aliexpress since Sep 2023). nRF52840 compatibl
 
 Supermini NRF52840 development board compatible with nice!nano V2.0 with Bluetooth charging management nrf52840 corne zmk Bluetooth main control module wireless split mechanical keyboard DIY main control development board
 
+V2 features LPS BMCU3 (LP4057 Battery Management Chip in SOT23-6), a small 6-pin ESD protection chip and no external LDO.
+
 * https://item.taobao.com/item.htm?spm=a230r.1.14.34.70a713ce8xCC6X&id=714225655665&ns=1&abbucket=9#detail/ v1 37..44 CNY
 * https://item.taobao.com/item.htm?spm=a21dvs.23580594.0.0.1d293d0dUkJbBi&ft=t&id=729260528560 v2 36.8 CNY (5.15 USD) 
 
