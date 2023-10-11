@@ -9,6 +9,8 @@ This is a DIY drop-in Pro Micro controller replacement for converting wired [Pro
 ![nRFMicro-1.2 with shield removed](https://user-images.githubusercontent.com/852547/136052828-7e8c5e5a-bf60-4805-b5f9-ffaaf6725221.jpg)
 _[nRFMicro-1.2](https://github.com/joric/nrfmicro/wiki/Archive#nrfmicro-12) (internal LDO version) with shield removed_
 
+Also check out my [Jorne Keyboard](https://github.com/joric/jorne/wiki) I use to test this board. Also see [Dao Choc BLE Keyboard](https://github.com/yumagulovrn/dao-choc-ble) for the integrated controller.
+
 ## Preassembled boards
 
 Preassembled nRFMicros and closest alternatives (with a Li-Po charger and [ZMK](https://github.com/joric/nrfmicro/wiki/ZMK) support):
@@ -18,8 +20,6 @@ Preassembled nRFMicros and closest alternatives (with a Li-Po charger and [ZMK](
 * [BlueMicro840](http://store.jpconstantineau.com/#/item/BMicro840) sells preassembled by the [BlueMicro Store](http://store.jpconstantineau.com/) (open-source DIY, also Pro Micro-compatible).
 * [Seeed XIAO BLE](https://www.seeedstudio.com/Seeed-XIAO-BLE-nRF52840-p-5201.html) (non Pro Micro-compatible, see [Corne-Xiao](https://github.com/lehmanju/corne-xiao), [Hummingbird](https://github.com/PJE66/hummingbird), [Kretsträd](https://www.reddit.com/r/olkb/comments/whqcsr/kretstrad_a_seeeduino_xiao_ble_based_34_keys/), [Slice 36](https://github.com/MReavley/Slice36), [Keyboard Contest](https://www.seeedstudio.com/seeed-fusion-diy-xiao-mechanical-keyboard-contest.html)).
 * [If-Nano](https://github.com/joric/if-nano) (2-layer) by skxn and [Mikoto](https://github.com/zhiayang/mikoto) (4-layer) by zhiayang, not preassembled, but PCBA-ready.
-
-Also check out my [Jorne Keyboard](https://github.com/joric/jorne/wiki) I use to test this board. Also see [Dao Choc BLE Keyboard](https://github.com/yumagulovrn/dao-choc-ble) for the integrated controller.
 
 ## Disclaimer
 
