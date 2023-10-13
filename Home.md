@@ -56,7 +56,7 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 * A. Yes. It's 3.3V output, sofware-controlled to save battery (RGB LEDs draw up to 1 mA each when off).
 * Q. **What are you using to render pictures for GitHub?**
 * A. I used [kicadScripts](https://github.com/gregdavill/kicadScripts) both for pictures and gerbers, now I use [Kikit](https://github.com/yaqwsx/KiKit).
-* Q. **Why it doesn't use internal LDO or DC-DC?**
+* Q. **Why it doesn't use internal LDO or internal DC-DC?**
 * A. There was [nRFMicro 1.2](https://github.com/joric/nrfmicro/wiki/Archive#nrfmicro-12), see [issues](https://github.com/joric/nrfmicro/wiki/Archive#issues). We may reuse 1.2 schematics in 1.5 (with an external LDO for OLED/RGB).
 
 ## nRFMicro Features
