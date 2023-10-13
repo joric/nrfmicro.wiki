@@ -4,7 +4,7 @@ This is a DIY drop-in Pro Micro controller replacement for converting wired [Pro
 
 * The latest official release is [[nRFMicro-1.4|Releases#nrfmicro-14]] (BOM, gerbers, and soldering instructions).
 * Wiki articles in the reading order: [[Releases]], [[Alternatives]], [[Soldering]], [[Bootloader]], [[ZMK]], [[Pinout]], [[Batteries]], [[Sockets]], [[PCBA]].
-* New! ZMK config for a dongle-based setup (better battery life) https://github.com/aroum/zmk-enki42-dongle
+* New! ZMK config for a dongle-based setup (3 nRFMicros, better battery life) https://github.com/aroum/zmk-enki42-dongle
 
 ![nRFMicro-1.2 with shield removed](https://user-images.githubusercontent.com/852547/136052828-7e8c5e5a-bf60-4805-b5f9-ffaaf6725221.jpg)
 _[nRFMicro-1.2](https://github.com/joric/nrfmicro/wiki/Archive#nrfmicro-12) (internal LDO version) with shield removed_
