@@ -57,7 +57,7 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 * Q. **What are you using to render pictures for GitHub?**
 * A. I used [kicadScripts](https://github.com/gregdavill/kicadScripts) both for pictures and gerbers, now I use [Kikit](https://github.com/yaqwsx/KiKit).
 * Q. **Why it doesn't use internal LDO or DC-DC?**
-* A. There was [nRFMicro 1.2](https://github.com/joric/nrfmicro/wiki/Archive#nrfmicro-12), see [issues](https://github.com/joric/nrfmicro/wiki/Archive#issues). We may get back to this in 1.5 (with an external LDO for OLED/RGB).
+* A. There was [nRFMicro 1.2](https://github.com/joric/nrfmicro/wiki/Archive#nrfmicro-12), see [issues](https://github.com/joric/nrfmicro/wiki/Archive#issues). We may reuse 1.2 schematics in 1.5 (with an external LDO for OLED/RGB).
 
 ## nRFMicro Features
 * Built in KiCad and fully autorouted with [Freerouting](https://freerouting.org) (shouldn't be a problem to modify)
