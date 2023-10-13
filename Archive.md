@@ -31,6 +31,8 @@ This board uses high voltage mode (it is a Nordic term meaning we're using 5V di
 * Normal voltage mode - Powers the device through the VDD pin
 * High voltage mode - Powers the device through the VDDH pin and 10 uH inductor
 
+Note you don't need 10 uH inductor for LDO mode, it's DC-DC mode only (must be enabled in firmware). It seems there's no real benefits in using internal LDO vs DC-DC, the latter better handles high load spikes but we don't really need that if we route high current load (OLED/RGB) separately.
+
 ### Related topics
 
 * https://devzone.nordicsemi.com/f/nordic-q-a/19527/shall-i-leave-the-lc-filter-attached-to-dcch-pin-alone - 
@@ -42,12 +44,13 @@ The only requirement is that you also populate a 10µH and a 15nH inductor betwe
 ### Reference layouts
 
 * http://infocenter.nordicsemi.com/pdf/nRF52840-QIAA_Ref_Layout_v0.5.zip
+### Issues
 
-### Bootloader flashing issues
+#### Bootloader flashing issues
 
 To flash the board you have to power it from VCC/GND pins directly, it won't flash in 1.8V mode. This is very annoying, considering there's no VCC testpoint on 1.2 so you have to solder 3.3V from the programmer directly to the VCC pin of the module.
 
-### Onboard LED issues
+#### Onboard LED issues
 
 Due to the low 1.8V core voltage we can't use regular onboard LED, voltage drop is too high. Blue LEDs don't work, green LEDs are super-dim, the best brightness you get with the red onboard LED.
 
@@ -58,13 +61,13 @@ Due to the low 1.8V core voltage we can't use regular onboard LED, voltage drop 
 
 **Upd. 0603 blue LED consumes 0.694 mA via 1K resistor with 3.3V core voltage, green LED consumes 0.910 mA.**
 
-### Internal regulator issues
+#### Internal regulator issues
 
 The internal regulator power is up to 25 mA. If you use it as VCC for RGB keyboards (up to 500mA) it will probably burn. One could just pass through the lipo to the keyboard LEDs and OLED screens. 3-5V range should be fine.
 
 * https://devzone.nordicsemi.com/f/nordic-q-a/44051/nrf52840-internal-regulated-power-supply
 
-### Power Switch issues
+#### Power Switch issues
 
 Power MOSFET can't close 5V output at 1.8V core (-3.2V base). Works with 3.3V core/3.8V battery.
 
@@ -86,7 +89,7 @@ It only closes at about 3.8V on the battery and 3.3V core voltage. Video:
 
 [![](http://img.youtube.com/vi/_Vfgp7auMtI/maxresdefault.jpg)](https://youtu.be/_Vfgp7auMtI)
 
-### Unregulated output issues
+#### Unregulated output issues
 
 * Some keyboards (e.g. HHKB Pro 2, see [hhkb_ble](https://github.com/joric/qmk/wiki/hhkb_ble)) want regulated 3.3V for the peripherals to work reliably. That would need an LDO voltage regulator on the board. The advantage of LDO is that there's EN pin so you could get rid of the power mosfet, the disadvantage is that LDO doesn't work in reverse so you would need to add another schottky diode for the TRRS input.
 
