@@ -56,6 +56,8 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 * A. Yes. It's 3.3V output, sofware-controlled to save battery (RGB LEDs draw up to 1 mA each when off).
 * Q. **What are you using to render pictures for GitHub?**
 * A. I used [kicadScripts](https://github.com/gregdavill/kicadScripts) both for pictures and gerbers, now I use [Kikit](https://github.com/yaqwsx/KiKit).
+* Q. **Why it doesn't use internal LDO or DC-DC?**
+* A. [nRFMicro 1.2](https://github.com/joric/nrfmicro/wiki/Archive#nrfmicro-12), see [issues](https://github.com/joric/nrfmicro/wiki/Archive#high-voltage-mode-in-12). Also only nRF52840 supports this, nRF52833 modules don't support 5V input.
 
 ## nRFMicro Features
 * Built in KiCad and fully autorouted with [Freerouting](https://freerouting.org) (shouldn't be a problem to modify)
