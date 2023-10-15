@@ -11,7 +11,7 @@ A board that started it all. Runs QMK firmware (open source [nrf52 branch](https
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52
 * https://discord.gg/MqufYtS (Ble-Micro-Pro Discord channel, ask @_gonnoc)
 
-Currently ships with midmount USB-C and a preinstalled bootloader (BLE-Micro-Pro Default Firmware, see [[QMK#BMPAPI]]) that allows editing keyboard layouts and keyboard options as easy as editing text files on the internal USB drive.
+Currently ships with midmount USB-C and a preinstalled bootloader (BLE-Micro-Pro Default Firmware, see [[QMK#BMPAPI]]) that allows editing keyboard layouts and keyboard options via text files on the internal USB drive.
 
 ![](https://i.imgur.com/NcWXZKb.jpg)
 
