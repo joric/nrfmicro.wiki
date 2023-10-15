@@ -108,7 +108,7 @@ MCP78311 charger (marked KSB7) doesn't work as expected (see [jorne_ble.c](https
 
 #### Voltage drop issues
 
-I'm using body diode of the P-MOSFET to power the keyboard from TRRS. Voltage drop is about the same 0.7-1V as on regular diodes (it is also fairly slow). Dedicated 1N5819 would be 0.6V max.
+This it the case when you power the other half via TRRS. There's a P-MOSFET body diode on the way. Voltage drop is about the same 0.7-1V as on regular diodes (it is also fairly slow). Dedicated 1N5819 (if any) would be 0.6V max. Probably doesn't worth it.
 
 * Simulation: http://tinyurl.com/y8qwgr9a
 
