@@ -30,7 +30,7 @@ This board uses high voltage mode (it is a Nordic term meaning we're using 5V di
 
 * Normal voltage mode - VDD pin (1.8-3.3V)
 * Internal DC-DC mode - VDDH pin (up to 5.5V, 10 uH between DCCH and VCC, optional BOARD_ENABLE_DCDC_HV)
-* Internal LDO mode - VDDH pin (up to 5.5V, no inductor)
+* Internal LDO mode - VDDH pin (up to 5.5V, no inductor needed)
 
 Note you don't need 10 uH inductor for LDO mode, it's DC-DC mode only (must be enabled in firmware). It seems there's no real benefits in using internal LDO vs DC-DC, the latter better handles high load spikes but we don't really need that if we power high current components (OLED/RGB) separately.
 
