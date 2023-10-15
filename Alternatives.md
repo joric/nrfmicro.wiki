@@ -172,7 +172,7 @@ Another open source board, 2-layer
 
 * https://github.com/joric/if-nano
 
-https://github.com/joric/if-nano/raw/main/img/top.png
+![](https://github.com/joric/if-nano/raw/main/img/top.png)
 
 ### Atlas Micro BLE
 
