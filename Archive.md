@@ -29,7 +29,7 @@ Note CHG_EN (the proper name would be STAT_PIN) does NOT enable or disable the T
 This board uses high voltage mode (it is a Nordic term meaning we're using 5V directly from USB, without an external voltage regulator, there's an internal one in the MCU, usually set to 1.8V). There's no regulator on the board, meaning VCC output is unregulated 3-5V from the battery/USB selector. I can't use internal regulator for VCC output because it's only 25 mA and it won't fly with RGB LEDs.
 
 * Normal voltage mode - VDD pin (1.8-3.3V)
-* Internal DC-DC mode - VDDH pin (up to 5.5V, 10 uH between DCCH and VCC, optional BOARD_ENABLE_DCDC_HV)
+* Internal DC-DC mode - VDDH pin (up to 5.5V, needs 10 uH between DCCH and VCC and BOARD_ENABLE_DCDC_HV)
 * Internal LDO mode - VDDH pin (up to 5.5V, no inductor needed)
 
 Note you don't need 10 uH inductor for LDO mode, it's DC-DC mode only (must be enabled in firmware). It seems there's no real benefits in using internal LDO vs DC-DC, the latter better handles high load spikes but we don't really need that if we power high current components (OLED/RGB) separately.
