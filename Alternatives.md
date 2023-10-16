@@ -241,6 +241,10 @@ It's possible to reduce leak by replacing the selector pull-down from 5.1K to 10
 
 ![image](https://github.com/joric/nrfmicro/assets/852547/1de7f140-4381-47a3-ba1a-4fe95dd6d0af)
 
+V2 from Taobao:
+
+![image](https://github.com/joric/nrfmicro/assets/852547/64e0c326-06a9-48b2-a573-0ba2b1cb0cb8)
+
 ## Partially Pro-Micro Compatible
 
 ### BlueDuino Rev2
