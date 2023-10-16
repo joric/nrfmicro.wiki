@@ -205,11 +205,9 @@ Something obscure from Taobao (on Aliexpress since Sep 2023). nRF52840 compatibl
 * http://wiki.icbbuy.com/doku.php?id=developmentboard:nrf52840 wiki (New!)
 * https://redd.it/16q5b2c (Reddit - $6 nice!nano 2.0 compatible MCU)
 
-![superminiv1](https://github.com/joric/nrfmicro/assets/852547/0bcc1d8b-cb14-4c3e-9240-72eba7586f70)
+![image](https://github.com/joric/nrfmicro/assets/852547/f7cd8efc-45d3-4f3e-aa1c-da8cc2007cb1)
 
 ![image](https://github.com/joric/nrfmicro/assets/852547/4de1aa46-7577-4f9c-bd95-f9337ae62cf9)
-
-![image](https://github.com/joric/nrfmicro/assets/852547/f7cd8efc-45d3-4f3e-aa1c-da8cc2007cb1)
 
 It's been reported that they don't support [Japanese con-through spring pins](https://github.com/joric/nrfmicro/wiki/Sockets#spring-pin-headers) as pin holes are 1.0mm (need 0.85mm).
 
