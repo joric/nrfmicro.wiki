@@ -229,10 +229,13 @@ It's possible to reduce leak by replacing the selector pull-down from 5.1K to 10
 
 Previously referred as Supermini NRF52840 V2 (Taobao version). It seems they are from different manufacturers.
 
+* 52840nano [Taobao](https://item.taobao.com/item.htm?spm=a230r.1.14.34.70a713ce8xCC6X&id=714225655665&ns=1&abbucket=9#detail/)
+
+![nrf52840nano](https://github.com/joric/nrfmicro/assets/852547/115b3e15-d356-4666-9223-c8a2d93a2486)
+
 Features LPS BMCU3 (LP4057 Battery Management Chip in SOT23-6), a small 6-pin ESD protection chip and no external LDO.
 Only sells on Taobao, I was unable to find it on Aliexpress.
 
-* 52840nano [Taobao](https://item.taobao.com/item.htm?spm=a230r.1.14.34.70a713ce8xCC6X&id=714225655665&ns=1&abbucket=9#detail/)
 
 front | back
 ---|---
