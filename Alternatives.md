@@ -231,8 +231,7 @@ Previously referred as Supermini NRF52840 V2 (Taobao version). It seems they are
 ![nrf52840nano](https://github.com/joric/nrfmicro/assets/852547/115b3e15-d356-4666-9223-c8a2d93a2486)
 
 Features LPS BMCU3 (LP4057 Battery Management Chip in SOT23-6), a small 6-pin ESD protection chip and no external LDO.
-Only sells on Taobao, I was unable to find it on Aliexpress.
-
+Only sells on Taobao, I was unable to find it on Aliexpress. Sells with an original MCU and refurbished MCU (cheaper).
 
 front | back
 ---|---
