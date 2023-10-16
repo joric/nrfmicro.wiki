@@ -28,6 +28,7 @@ It is a Pro Micro drop-in replacement for the existing Pro Micro shields. If you
 The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro) board and [nrf52 QMK firmware branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52) by [sekigon-gonnoc](https://github.com/sekigon-gonnoc). I've made my version using the cheapest nRF52840 bluetooth module available and the cheapest available components instead of rare japanese ones. I've also added Li-Po charger, USB Type-C and a physical ON/OFF switch on board. There's almost no room on a board this size so I had to remap GPIO pins to the closest physical positions (see [[Pinout]]). The rest is taken from the [Adafruit Feather schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png) almost verbatim (see [[Alternatives]]), considering that modules I use have different layout and different set of pins.
 
 ## FAQ
+
 * Q. **Do keyboard LEDs always draw battery?**
 * A. No, there's zero leak if you use nRFMicro's built in software VCC switch (supported by ZMK).
 * Q. **How many free GPIO pins does nRFMicro have?**
@@ -42,6 +43,9 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 * A. BLE devices can reach a latency of 1.3 ms, so no, there's virtually no lag.
 * Q. **Can it switch between bluetooth devices?**
 * A. Both QMK and ZMK support at least up to 5 bluetooth profiles.
+
+## Advanced FAQ
+
 * Q. **Why there are no capacitors on the board (in the latest revisions)?**
 * A. No room. It reuses capacitors from the bluetooth module (there are two large 4.7uF ones).
 * Q. **Why the board is single sided, is it for the automated assembly?**
