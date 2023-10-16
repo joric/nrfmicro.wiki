@@ -197,11 +197,9 @@ I have to note though, that contrary to a popular belief, putting FCC certified 
 
 ### Supermini NRF52840
 
-Something obscure from Taobao (on Aliexpress since Sep 2023). nRF52840 compatible Has a ceramic antenna on board. Has two versions. 
+Something obscure from Taobao (on Aliexpress since Sep 2023). nRF52840 compatible Has a ceramic antenna on board.
 
-**Supermini NRF52840 V1 (Aliexpress version)**
-
-* Supermini NRF52840 V1 [Taobao](https://item.taobao.com/item.htm?spm=a21dvs.23580594.0.0.1d293d0dUkJbBi&ft=t&id=729260528560) |  [Aliexpress](https://aliexpress.ru/item/1005006035505133.html) | [Aliexpress (cheaper)](https://aliexpress.ru/item/1005006035267231.html) | [Aliexpress (search)](https://aliexpress.ru/wholesale?SearchText=supermini+nrf52840&spellChecked=true)
+* Supermini NRF52840 [Taobao](https://item.taobao.com/item.htm?spm=a21dvs.23580594.0.0.1d293d0dUkJbBi&ft=t&id=729260528560) |  [Aliexpress](https://aliexpress.ru/item/1005006035505133.html) | [Aliexpress (cheaper)](https://aliexpress.ru/item/1005006035267231.html) | [Aliexpress (search)](https://aliexpress.ru/wholesale?SearchText=supermini+nrf52840&spellChecked=true)
 * http://wiki.icbbuy.com/doku.php?id=developmentboard:nrf52840 wiki (New!)
 * https://redd.it/16q5b2c (Reddit - $6 nice!nano 2.0 compatible MCU)
 
@@ -229,36 +227,16 @@ It's possible to reduce leak by replacing the selector pull-down from 5.1K to 10
 
 **Supermini NRF52840 V2 (Taobao version)**
 
-V2 features LPS BMCU3 (LP4057 Battery Management Chip in SOT23-6), a small 6-pin ESD protection chip and no external LDO.
+### 52840nano
+
+Features LPS BMCU3 (LP4057 Battery Management Chip in SOT23-6), a small 6-pin ESD protection chip and no external LDO.
 Only sells on Taobao, I was unable to find it on Aliexpress.
 
-* Supermini NRF52840 V2 [Taobao](https://item.taobao.com/item.htm?spm=a230r.1.14.34.70a713ce8xCC6X&id=714225655665&ns=1&abbucket=9#detail/)
+* 52840nano [Taobao](https://item.taobao.com/item.htm?spm=a230r.1.14.34.70a713ce8xCC6X&id=714225655665&ns=1&abbucket=9#detail/)
 
-Supermini NRF52840 v2 front |  Supermini NRF52840 v2 back
+front | back
 ---|---
 ![photo_2023-07-27_15-52-33](https://github.com/joric/nrfmicro/assets/852547/db0f3f7e-7e11-4edf-8acc-4cdc738eb0c3)|![photo_2023-07-27_16-59-44](https://github.com/joric/nrfmicro/assets/852547/791a9018-bc59-43b4-8581-0e667dbda448)
-
-**Autotranslated Supermini V2 review (from Chinese)**
-
-Supermini NRF52840 development board compatible with nice!nano V2.0 with Bluetooth charging management nrf52840 corne zmk Bluetooth main control module wireless split mechanical keyboard DIY main control development board
-
-A small module using the nRF52840 main control chip of nordic company. Both hardware and software are compatible with nice!nano V2, pintopin is compatible with promicro. The charging speed is 180mah. You can change the resistance by yourself to modify the charging speed.
-
-There are two versions. 
-
-1. this batch uses the original brand-new chip and the price is more expensive (37-44 CNY)
-2. this batch refurbishes the chip and re-prints the batch number on the surface of the old chip (36.5 CNY)
-
-The board uses immersion gold technology, 4-layer board, CNC gong edge technology, and the four corners are rounded. It uses the Johnson ceramic antenna with the best signal strength under the same volume. To the minimum, the Samsung used for RC. What is the difference between the refurbished chip and the original brand new chip? The use is the same, and the life of the refurbished chip may be shorter.
-
-There will be no difference in kernel lifetime, there are 2 real differences.
-
-1. The old chip may modify the value crazily due to multiple variables, resulting in shortened FLASH life. Although the compiler will automatically offset the address, the number of repeated flashing of the program is quite amazing. This is just a possibility, not a big problem.
-2. Not resistant to falling, afraid of vibration, this is the defect of 52840 package, easy to drop the pad. Maybe a certain bump will make a certain pin pad fall off, and this pin will fail.
-
-I personally think it’s okay, the difference in recognition given by the market is their price difference.
-
-The refurbished chip is 8 yuan cheaper than the original brand new one, which is probably the evaluation of their poor value by most engineers in the market. So the selling price is also seven or eight dollars. If I use it myself, I will use a new one or two. Otherwise, if you flash the compiled program, you will wonder if it is a hardware problem. My program is doing very well. With brand new, there will be less hesitation. If I were to make a batch of mesh sensors, I'd probably go with the cheap ones. I can use a new one because of program verification. There is also a nice!view adapted to zmk, with a power consumption of 4uA.
 
 ![sm](https://github.com/joric/nrfmicro/assets/852547/08cf61a1-b4aa-4b94-8973-a338baa2dbdf)
 
