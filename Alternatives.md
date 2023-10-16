@@ -213,7 +213,7 @@ Supermini NRF52840 v1| Supermini NRF52840 v2 front |  Supermini NRF52840 v2 back
 ---|----|---
 ![](http://wiki.icbbuy.com/lib/exe/fetch.php?cache=&w=700&h=700&tok=b5aa13&media=developmentboard:s523f241efa674831ba4796424c4a8f3a6.jpg)|![photo_2023-07-27_15-52-33](https://github.com/joric/nrfmicro/assets/852547/db0f3f7e-7e11-4edf-8acc-4cdc738eb0c3)|![photo_2023-07-27_16-59-44](https://github.com/joric/nrfmicro/assets/852547/791a9018-bc59-43b4-8581-0e667dbda448)
 
-#### Autotranslated Supermini V2 review (from Chinese)
+**Autotranslated Supermini V2 review (from Chinese)**
 
 A small module using the nRF52840 main control chip of nordic company. Both hardware and software are compatible with nice!nano V2, pintopin is compatible with promicro. The charging speed is 180mah. You can change the resistance by yourself to modify the charging speed.
 
