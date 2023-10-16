@@ -197,7 +197,7 @@ I have to note though, that contrary to a popular belief, putting FCC certified 
 
 ### Supermini NRF52840
 
-Something obscure from Taobao (on Aliexpress since Sep 2023). nRF52840-compatible. Has a ceramic antenna on board.
+Something obscure from Taobao (on Aliexpress since Sep 2023). nRF52840-compatible. Has a ceramic antenna on board. Nice!nano v2 clone.
 Features ESD protection chip, battery charger IC (LTH7R in SOT-23-6), and external LDO (J2WD, ME6217C33M5G wtih quescent current 100uA), Works with nice_nano_v2 shield from ZMK.
 
 * Supermini NRF52840 [Taobao](https://item.taobao.com/item.htm?spm=a21dvs.23580594.0.0.1d293d0dUkJbBi&ft=t&id=729260528560) |  [Aliexpress](https://aliexpress.ru/item/1005006035505133.html) | [Aliexpress (cheaper)](https://aliexpress.ru/item/1005006035267231.html) | [Aliexpress (search)](https://aliexpress.ru/wholesale?SearchText=supermini+nrf52840&spellChecked=true)
