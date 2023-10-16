@@ -213,9 +213,9 @@ Supermini NRF52840 v1| Supermini NRF52840 v2 front |  Supermini NRF52840 v2 back
 ---|----|---
 ![](http://wiki.icbbuy.com/lib/exe/fetch.php?cache=&w=700&h=700&tok=b5aa13&media=developmentboard:s523f241efa674831ba4796424c4a8f3a6.jpg)|![photo_2023-07-27_15-52-33](https://github.com/joric/nrfmicro/assets/852547/db0f3f7e-7e11-4edf-8acc-4cdc738eb0c3)|![photo_2023-07-27_16-59-44](https://github.com/joric/nrfmicro/assets/852547/791a9018-bc59-43b4-8581-0e667dbda448)
 
-Autotranslated Supermini V2 review (from Chinese):
+#### Autotranslated Supermini V2 review (from Chinese)
 
-_A small module using the nRF52840 main control chip of nordic company. Both hardware and software are compatible with nice!nano V2, pintopin is compatible with promicro. The charging speed is 180mah. You can change the resistance by yourself to modify the charging speed.
+A small module using the nRF52840 main control chip of nordic company. Both hardware and software are compatible with nice!nano V2, pintopin is compatible with promicro. The charging speed is 180mah. You can change the resistance by yourself to modify the charging speed.
 
 There are two versions. 
 
@@ -228,9 +228,10 @@ There will be no difference in kernel lifetime, there are 2 real differences.
 
 1. The old chip may modify the value crazily due to multiple variables, resulting in shortened FLASH life. Although the compiler will automatically offset the address, the number of repeated flashing of the program is quite amazing. This is just a possibility, not a big problem.
 2. Not resistant to falling, afraid of vibration, this is the defect of 52840 package, easy to drop the pad. Maybe a certain bump will make a certain pin pad fall off, and this pin will fail.
-3. I personally think it’s okay, the difference in recognition given by the market is their price difference.
 
-The refurbished chip is 8 yuan cheaper than the original brand new one, which is probably the evaluation of their poor value by most engineers in the market. So the selling price is also seven or eight dollars. If I use it myself, I will use a new one or two. Otherwise, if you flash the compiled program, you will wonder if it is a hardware problem. My program is doing very well. With brand new, there will be less hesitation. If I were to make a batch of mesh sensors, I'd probably go with the cheap ones. I can use a new one because of program verification. There is also a nice!view adapted to zmk, with a power consumption of 4uA._
+I personally think it’s okay, the difference in recognition given by the market is their price difference.
+
+The refurbished chip is 8 yuan cheaper than the original brand new one, which is probably the evaluation of their poor value by most engineers in the market. So the selling price is also seven or eight dollars. If I use it myself, I will use a new one or two. Otherwise, if you flash the compiled program, you will wonder if it is a hardware problem. My program is doing very well. With brand new, there will be less hesitation. If I were to make a batch of mesh sensors, I'd probably go with the cheap ones. I can use a new one because of program verification. There is also a nice!view adapted to zmk, with a power consumption of 4uA.
 
 Aliexpress version:
 
