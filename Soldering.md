@@ -1,5 +1,7 @@
 Warning! Don't miss the [[Soldering#testing]] section about testing with a multimeter, it's super-important!
 
+* iBOM for the latest revision: https://htmlpreview.github.io/?https://github.com/joric/nrfmicro/blob/main/hardware/ibom/ibom.html
+
 ## USB connector
 
 USB connector solders just fine with a drag-soldering technique. Spread a small amount of flux paste over the pins and slowly drag the solder tip with a small amount of solder over them. You don't even really need to drag, just touch them up a little, it's better to not apply lateral force to the USB-C pins, they are super flimsy. Remove excess solder with an iron tip.
