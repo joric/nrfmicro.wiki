@@ -217,13 +217,10 @@ https://www.reddit.com/r/crkbd/comments/16teax1/supermini_nrf52840_development_b
 * The LDO is actually this one https://www.lcsc.com/product-detail/Linear-Voltage-Regulators-LDO_MICRONE-Nanjing-Micro-One-Elec-ME6217C33M5G_C427602.html (thanks to [/u/MickiusMousius](https://www.reddit.com/u/MickiusMousius) for the photos)
 According to the official page, it has a quiescent current of 100uA. https://www.reddit.com/r/ErgoMechKeyboards/comments/16q5b2c/supermini_nrf52840_a_6_nicenano_20_compatible_mcu/k3pj764/
 
-It's possible to reduce leak by replacing the selector pull-down from 5.1K to 10M as on n!n. Looks like they reused 5.1K resistors there to save on parts.
-
-* https://t.me/devAlphaSierra/460
+It's possible to reduce leak by replacing the selector pull-down from 5.1K to 10M as on n!n. Looks like they reused 5.1K resistors there to save on parts, see https://t.me/devAlphaSierra/460. Desoldering the resistor reduces quiescent current from 3mA to 3uA.
 
 ![image](https://github.com/joric/nrfmicro/assets/852547/61df41cd-d453-45be-ab43-694896cd5dce)
 
-![image](https://github.com/joric/nrfmicro/assets/852547/1de7f140-4381-47a3-ba1a-4fe95dd6d0af)
 
 ### 52840nano
 
