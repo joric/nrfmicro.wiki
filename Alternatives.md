@@ -237,6 +237,8 @@ According to the official page, it has a quiescent current of 100uA. https://www
 
 It's possible to reduce leak by replacing the selector pull-down from 5.1K to 10M as on n!n. Looks like they reused 5.1K resistors there to save on parts.
 
+* https://t.me/devAlphaSierra/460
+
 ![image](https://github.com/joric/nrfmicro/assets/852547/61df41cd-d453-45be-ab43-694896cd5dce)
 
 ![image](https://github.com/joric/nrfmicro/assets/852547/1de7f140-4381-47a3-ba1a-4fe95dd6d0af)
