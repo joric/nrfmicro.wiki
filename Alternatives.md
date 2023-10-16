@@ -200,6 +200,8 @@ I have to note though, that contrary to a popular belief, putting FCC certified 
 Something obscure from Taobao (on Aliexpress since Sep 2023). nRF52840-compatible. Has a ceramic antenna on board.
 Features ESD protection chip, battery charger IC (LTH7R in SOT-23-6), and external LDO (J2WD, ME6217C33M5G wtih quescent current 100uA). Mimics nicenano v2. Works with nice_nano_v2 shield from ZMK.
 
+Does not support [Japanese con-through spring pins](https://github.com/joric/nrfmicro/wiki/Sockets#spring-pin-headers), pin holes are 1.0mm (need 0.85mm).
+
 * Supermini NRF52840 [Taobao](https://item.taobao.com/item.htm?spm=a21dvs.23580594.0.0.1d293d0dUkJbBi&ft=t&id=729260528560) |  [Aliexpress](https://aliexpress.ru/item/1005006035505133.html) | [Aliexpress (cheaper)](https://aliexpress.ru/item/1005006035267231.html) | [Aliexpress (search)](https://aliexpress.ru/wholesale?SearchText=supermini+nrf52840&spellChecked=true)
 * http://wiki.icbbuy.com/doku.php?id=developmentboard:nrf52840 wiki (New!)
 * https://redd.it/16q5b2c (Reddit - $6 nice!nano 2.0 compatible MCU)
@@ -207,8 +209,6 @@ Features ESD protection chip, battery charger IC (LTH7R in SOT-23-6), and extern
 ![image](https://github.com/joric/nrfmicro/assets/852547/f7cd8efc-45d3-4f3e-aa1c-da8cc2007cb1)
 
 ![image](https://github.com/joric/nrfmicro/assets/852547/4de1aa46-7577-4f9c-bd95-f9337ae62cf9)
-
-It's been reported that they don't support [Japanese con-through spring pins](https://github.com/joric/nrfmicro/wiki/Sockets#spring-pin-headers) as pin holes are 1.0mm (need 0.85mm).
 
 More pictures: https://imgur.com/a/WVsA1NP
 
