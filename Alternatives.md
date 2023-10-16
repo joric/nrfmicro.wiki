@@ -206,8 +206,8 @@ Supermini NRF52840 development board compatible with nice!nano V2.0 with Bluetoo
 
 V2 features LPS BMCU3 (LP4057 Battery Management Chip in SOT23-6), a small 6-pin ESD protection chip and no external LDO.
 
-* Supermini NRF52840 V1 [Taobao](https://item.taobao.com/item.htm?spm=a230r.1.14.34.70a713ce8xCC6X&id=714225655665&ns=1&abbucket=9#detail/) |  [Aliexpress](https://aliexpress.ru/item/1005006035505133.html) | [Aliexpress (cheaper)](https://aliexpress.ru/item/1005006035267231.html) | [Aliexpress (search)](https://aliexpress.ru/wholesale?SearchText=supermini+nrf52840&spellChecked=true)
-* Supermini NRF52840 V2 [Taobao](https://item.taobao.com/item.htm?spm=a21dvs.23580594.0.0.1d293d0dUkJbBi&ft=t&id=729260528560) (Could not find that on Aliexpress)
+* Supermini NRF52840 V1 [Taobao](https://item.taobao.com/item.htm?spm=a21dvs.23580594.0.0.1d293d0dUkJbBi&ft=t&id=729260528560) |  [Aliexpress](https://aliexpress.ru/item/1005006035505133.html) | [Aliexpress (cheaper)](https://aliexpress.ru/item/1005006035267231.html) | [Aliexpress (search)](https://aliexpress.ru/wholesale?SearchText=supermini+nrf52840&spellChecked=true)
+* Supermini NRF52840 V2 [Taobao](https://item.taobao.com/item.htm?spm=a230r.1.14.34.70a713ce8xCC6X&id=714225655665&ns=1&abbucket=9#detail/) (Could not find that on Aliexpress)
 
 Supermini NRF52840 v1| Supermini NRF52840 v2 front |  Supermini NRF52840 v2 back
 ---|----|---
