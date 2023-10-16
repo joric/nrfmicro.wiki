@@ -55,10 +55,10 @@ X1   |C93230|1|1610|32.768 kHz|Crystal (optional *)|[$3.37 / 10](https://www.ali
 There are also slightly tested experimental branches. USB-C PCB edge connector (needs 0.8 mm PCBs). If you break the middle leaf off it also allows to solder mid-mount USB-C. The switch is [12C02](https://www.aliexpress.com/wholesale?SearchText=MSK-12C02), top-mount USB-C is [TYPE-C-31-M-12](https://www.aliexpress.com/item/32840308311.html)). The switch adds 1.4 mm, the top-mount USB-C adds 3.2 mm to the PCB (stock 1.4 is 3.2 mm overall,
 regular Pro Micro is 3.75 mm).
 
-* https://github.com/joric/nrfmicro/tree/devel-1.4-pcb-connector (PCB connector, no switch, ~3.2 mm, [tested](https://user-images.githubusercontent.com/852547/118369875-97cadc00-b5be-11eb-94eb-f19a87e1503f.png))
-* https://github.com/joric/nrfmicro/tree/devel-1.4-switch-bottom (PCB connector, switch at the bottom, ~4.6 mm, [tested](https://user-images.githubusercontent.com/852547/123136885-ddf04680-d46c-11eb-99ca-936d6bf064fb.png))
-* https://github.com/joric/nrfmicro/tree/devel-1.4-switch-middle (PCB connector, switch at the middle, ~4.6 mm, [tested](https://user-images.githubusercontent.com/852547/123136957-efd1e980-d46c-11eb-940c-0067e7e4a33c.png))
-* https://github.com/joric/nrfmicro/tree/devel-1.4-topmount (top-mount USB-C, top switch, [tested](https://i.imgur.com/EO0N06o.jpg) VERY TALL ~6.2mm)
+* https://github.com/joric/nrfmicro/tree/devel-1.4-pcb-connector (PCB connector, no switch, ~3.2 mm, [photo](https://user-images.githubusercontent.com/852547/118369875-97cadc00-b5be-11eb-94eb-f19a87e1503f.png))
+* https://github.com/joric/nrfmicro/tree/devel-1.4-switch-bottom (PCB connector, switch at the bottom, ~4.6 mm, [photo](https://user-images.githubusercontent.com/852547/123136885-ddf04680-d46c-11eb-99ca-936d6bf064fb.png))
+* https://github.com/joric/nrfmicro/tree/devel-1.4-switch-middle (PCB connector, switch at the middle, ~4.6 mm, [photo](https://user-images.githubusercontent.com/852547/123136957-efd1e980-d46c-11eb-940c-0067e7e4a33c.png))
+* https://github.com/joric/nrfmicro/tree/devel-1.4-topmount (top-mount USB-C, top switch, [photo](https://i.imgur.com/EO0N06o.jpg) VERY TALL ~6.2mm)
 
 Album with experimental branches: https://imgur.com/a/9GKIXj0
 
