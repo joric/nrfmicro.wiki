@@ -209,9 +209,9 @@ V2 features LPS BMCU3 (LP4057 Battery Management Chip in SOT23-6), a small 6-pin
 * https://item.taobao.com/item.htm?spm=a230r.1.14.34.70a713ce8xCC6X&id=714225655665&ns=1&abbucket=9#detail/ v1 37..44 CNY
 * https://item.taobao.com/item.htm?spm=a21dvs.23580594.0.0.1d293d0dUkJbBi&ft=t&id=729260528560 v2 36.8 CNY (5.15 USD) 
 
- Supermini NRF52840 v2 front |  Supermini NRF52840 v2 back |  Supermini NRF52840 v1
+Supermini NRF52840 v1| Supermini NRF52840 v2 front |  Supermini NRF52840 v2 back
 ---|----|---
-![photo_2023-07-27_15-52-33](https://github.com/joric/nrfmicro/assets/852547/db0f3f7e-7e11-4edf-8acc-4cdc738eb0c3)|![photo_2023-07-27_16-59-44](https://github.com/joric/nrfmicro/assets/852547/791a9018-bc59-43b4-8581-0e667dbda448)|![photo_2023-07-27_16-59-55](https://github.com/joric/nrfmicro/assets/852547/c26894bb-01c9-4686-8c2c-0c9a693c7432)
+![](http://wiki.icbbuy.com/lib/exe/fetch.php?cache=&w=700&h=700&tok=b5aa13&media=developmentboard:s523f241efa674831ba4796424c4a8f3a6.jpg)|![photo_2023-07-27_15-52-33](https://github.com/joric/nrfmicro/assets/852547/db0f3f7e-7e11-4edf-8acc-4cdc738eb0c3)|![photo_2023-07-27_16-59-44](https://github.com/joric/nrfmicro/assets/852547/791a9018-bc59-43b4-8581-0e667dbda448)
 
 Autotranslated from Chinese:
 
