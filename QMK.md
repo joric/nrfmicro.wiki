@@ -313,9 +313,9 @@ nRFMicro 1.1 vs QMK nrf52 - RGB Sync
 
 ## BMPAPI
 
-If you're not interested in reverse-engineering BLE-Micro-Pro and its bootloader just skip this chapter.
+This API is very specific to a single Japanese board, BLE-Micro-Pro by sekigon-gonnok. If you're not interested in reverse-engineering this board and its bootloader just skip this chapter, use [[ZMK]] or [[QMK]] instead.
 
-BMPAPI stands for BLE-Micro-Pro API. My open source version **doesn't work** for now, see [[QMK]] for working stuff.
+BMPAPI stands for BLE-Micro-Pro API. My open source version **doesn't work** for now, see [[ZMK]] or [[QMK]] for the working stuff.
 
 There's a QMK [dev/ble_micro_pro branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/dev/ble_micro_pro) (based on the abandoned [nrf52 branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52))
 that can import JSON keyboard layouts from the USB drive. It needs a binary blob
