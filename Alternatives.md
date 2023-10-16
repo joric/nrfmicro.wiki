@@ -197,15 +197,15 @@ I have to note though, that contrary to a popular belief, putting FCC certified 
 
 ### Supermini NRF52840
 
-Something obscure from Taobao (on Aliexpress since Sep 2023). nRF52840 compatible Has a ceramic antenna on board. Has 2 versions. 
+Something obscure from Taobao (on Aliexpress since Sep 2023). nRF52840 compatible Has a ceramic antenna on board. Has two versions. 
 
 **Supermini NRF52840 V1 (Aliexpress version)**
 
 * Supermini NRF52840 V1 [Taobao](https://item.taobao.com/item.htm?spm=a21dvs.23580594.0.0.1d293d0dUkJbBi&ft=t&id=729260528560) |  [Aliexpress](https://aliexpress.ru/item/1005006035505133.html) | [Aliexpress (cheaper)](https://aliexpress.ru/item/1005006035267231.html) | [Aliexpress (search)](https://aliexpress.ru/wholesale?SearchText=supermini+nrf52840&spellChecked=true)
 * http://wiki.icbbuy.com/doku.php?id=developmentboard:nrf52840 wiki (New!)
-* https://www.reddit.com/r/ErgoMechKeyboards/comments/16q5b2c/supermini_nrf52840_a_6_nicenano_20_compatible_mcu/
+* https://redd.it/16q5b2c (Reddit - $6 nice!nano 2.0 compatible MCU)
 
-![](http://wiki.icbbuy.com/lib/exe/fetch.php?cache=&w=700&h=700&tok=b5aa13&media=developmentboard:s523f241efa674831ba4796424c4a8f3a6.jpg)|
+![superminiv1](https://github.com/joric/nrfmicro/assets/852547/0bcc1d8b-cb14-4c3e-9240-72eba7586f70)
 
 Aliexpress version:
 
