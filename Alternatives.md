@@ -224,7 +224,7 @@ It's possible to reduce leak by replacing the selector pull-down from 5.1K to 10
 
 ### 52840nano
 
-Previously referred as Supermini NRF52840 V2 (Taobao version). It seems they are from different manufacturers.
+Erroneously referred as Supermini NRF52840 V2 (Taobao version), but it's a different board from a different manufacturer.
 
 * 52840nano [Taobao](https://item.taobao.com/item.htm?spm=a230r.1.14.34.70a713ce8xCC6X&id=714225655665&ns=1&abbucket=9#detail/)
 
