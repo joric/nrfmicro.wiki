@@ -227,7 +227,7 @@ It's possible to reduce leak by replacing the selector pull-down from 5.1K to 10
 Erroneously referred as Supermini NRF52840 V2 (Taobao version), but it's a different board from a different manufacturer.
 Only sells on Taobao, I was unable to find it on Aliexpress. There are batches with new MCU and refurbished MCU (cheaper).
 Features LPS BMCU3 (LP4057 Battery Management Chip in SOT23-6), a small 6-pin ESD protection chip and no external LDO
-(so the output is limited to 25mA, no OLED/RGB support).
+(so the output is limited to 25mA, so no real OLED/RGB support).
 
 * 52840nano [Taobao](https://item.taobao.com/item.htm?spm=a230r.1.14.34.70a713ce8xCC6X&id=714225655665&ns=1&abbucket=9#detail/)
 
