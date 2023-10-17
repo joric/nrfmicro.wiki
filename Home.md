@@ -17,14 +17,17 @@ Preassembled nRFMicros and closest alternatives (with a Li-Po charger and [ZMK](
 
 * [Puchi-BLE](https://keycapsss.com/keyboard-parts/mcu-controller/202/puchi-ble-wireless-microcontroller), officialy endorsed preassembled nRFMicros, selling in the [Keycapsss](https://keycapsss.com) store.
 * [Nice!nano](https://nicekeyboards.com/nice-nano) (Pro Micro-compatible layout), sells at [many stores](https://nicekeyboards.com/nice-nano/#find-a-store), has a Discord chat: https://discord.gg/CHd6hUy
-* [BlueMicro840](http://store.jpconstantineau.com/#/item/BMicro840) sells preassembled by the [BlueMicro Store](http://store.jpconstantineau.com/) (open-source DIY, also Pro Micro-compatible).
-* [Seeed XIAO BLE](https://www.seeedstudio.com/Seeed-XIAO-BLE-nRF52840-p-5201.html) (non Pro Micro-compatible, see [Corne-Xiao](https://github.com/lehmanju/corne-xiao), [Hummingbird](https://github.com/PJE66/hummingbird), [Kretsträd](https://www.reddit.com/r/olkb/comments/whqcsr/kretstrad_a_seeeduino_xiao_ble_based_34_keys/), [Slice 36](https://github.com/MReavley/Slice36), [Keyboard Contest](https://www.seeedstudio.com/seeed-fusion-diy-xiao-mechanical-keyboard-contest.html)).
-* [If-Nano](https://github.com/joric/if-nano) (2-layer) by skxn and [Mikoto](https://github.com/zhiayang/mikoto) (4-layer) by zhiayang, not preassembled, but PCBA-ready.
 
 Also there are chinese clones (popped up on Aliexpress since Oct 2023), see [[Alternatives]] for details.
 
 * [Supermini NRF54840](https://aliexpress.com/item/1005006035267231.html) (similar to n!n V1, recommended)
 * [52840nano](https://aliexpress.com/item/1005006112197135.html) (no external LDO, unregulated output)
+
+Other boards:
+
+* [BlueMicro840](http://store.jpconstantineau.com/#/item/BMicro840) sells preassembled by the [BlueMicro Store](http://store.jpconstantineau.com/) (open-source DIY, also Pro Micro-compatible).
+* [Seeed XIAO BLE](https://www.seeedstudio.com/Seeed-XIAO-BLE-nRF52840-p-5201.html) (non Pro Micro-compatible, see [Corne-Xiao](https://github.com/lehmanju/corne-xiao), [Hummingbird](https://github.com/PJE66/hummingbird), [Kretsträd](https://www.reddit.com/r/olkb/comments/whqcsr/kretstrad_a_seeeduino_xiao_ble_based_34_keys/), [Slice 36](https://github.com/MReavley/Slice36), [Keyboard Contest](https://www.seeedstudio.com/seeed-fusion-diy-xiao-mechanical-keyboard-contest.html)).
+* [If-Nano](https://github.com/joric/if-nano) (2-layer) by skxn and [Mikoto](https://github.com/zhiayang/mikoto) (4-layer) by zhiayang, not preassembled, but PCBA-ready.
 
 ## Disclaimer
 
