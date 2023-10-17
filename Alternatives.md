@@ -219,7 +219,7 @@ It's possible to reduce leak by replacing the selector pull-down from 5.1K to 10
 
 ### 52840nano
 
-Something obscure from Taobao. Referred as Supermini NRF52840 V2, but it's really called 52840nano, a different board from a different manufacturer. Features LPS BMCU3 (LP4057 Battery Management Chip in SOT23-6), a small 6-pin ESD protection chip and no external LDO (VCC output is limited to 25mA, so no real OLED/RGB support). Works with nice_nano_v2 shield.
+Something obscure from Taobao. Referred as Supermini NRF52840 V2, but it's really called 52840nano, a different board from a different manufacturer. Features LPS BMCU3 (LP4057 Battery Management Chip in SOT23-6), a small 6-pin ESD protection chip and no external LDO (routes VBAT/VUSB directly to output VCC). Works with nice_nano_v2 shield.
 
 Sells in 2 similar versions, the only difference is new vs refurbished MCU (cheaper).
 
