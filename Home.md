@@ -26,7 +26,7 @@ Also there are cheap Chinese clones (popped up on Aliexpress since Oct 2023), se
 Other boards:
 
 * [[BlueMicro840|Alternatives#bluemicro]] sells preassembled by the [BlueMicro Store](http://store.jpconstantineau.com/#/item/BMicro840) (open-source DIY, also Pro Micro-compatible).
-* [[Seeduino XIAO BLE|Alternatives#seeeduino-xiao]] (non Pro Micro-compatible, see [Corne-Xiao](https://github.com/lehmanju/corne-xiao), [Hummingbird](https://github.com/PJE66/hummingbird), [Kretsträd](https://www.reddit.com/r/olkb/comments/whqcsr/kretstrad_a_seeeduino_xiao_ble_based_34_keys/), [Slice 36](https://github.com/MReavley/Slice36), [Keyboard Contest](https://www.seeedstudio.com/seeed-fusion-diy-xiao-mechanical-keyboard-contest.html)). ([Official store](https://www.seeedstudio.com/Seeed-XIAO-BLE-nRF52840-p-5201.html))
+* [[Seeduino XIAO BLE|Alternatives#seeeduino-xiao]] (non Pro Micro-compatible, see [Corne-Xiao](https://github.com/lehmanju/corne-xiao), [Hummingbird](https://github.com/PJE66/hummingbird), [Kretsträd](https://www.reddit.com/r/olkb/comments/whqcsr/kretstrad_a_seeeduino_xiao_ble_based_34_keys/), [Slice 36](https://github.com/MReavley/Slice36), [Contest](https://www.seeedstudio.com/seeed-fusion-diy-xiao-mechanical-keyboard-contest.html)), [Store](https://www.seeedstudio.com/Seeed-XIAO-BLE-nRF52840-p-5201.html).
 * [[If-Nano|Alternatives#if-nano]] (2-layer) by skxn ([GitHub](https://github.com/joric/if-nano)) and [[Mikoto|Alternatives#mikoto]] (4-layer) by zhiayang ([GitHub](https://github.com/zhiayang/mikoto)), PCBA-ready.
 
 ## Disclaimer
