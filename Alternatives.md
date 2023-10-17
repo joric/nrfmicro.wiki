@@ -15,14 +15,6 @@ Currently ships with midmount USB-C and a preinstalled bootloader (BLE-Micro-Pro
 
 ![](https://i.imgur.com/NcWXZKb.jpg)
 
-### Puchi-BLE
-
-Officialy endorsed preassembled nRFMicros.
-
-* https://keycapsss.com/keyboard-parts/mcu-controller/202/puchi-ble-wireless-microcontroller-pro-micro-replacement
-
-![puchi-ble-with-switch-nrf52840-pro-micro-1](https://github.com/joric/nrfmicro/assets/852547/da3bd587-c9b2-4110-8352-dd8298acef81)
-
 ### nice!nano
 
 Pro-Micro compatible. Uses midmount USB-C connector. Has nRF52840 soldered on board. Built in Li-Po charger (MCP73831-based in V1). Has 3+ extra GPIO pins. Has external XTAL. Runs QMK firmware. Closed source hardware (based on the reference nRF52840 QIAA layout with the PCB antenna). The board height is about 3.2 mm (0.55mm thinner than Pro Micro).
@@ -202,6 +194,14 @@ Uses FCC certified and Nordic semiconductor certified module partner's module.
 I have to note though, that contrary to a popular belief, putting FCC certified module on the board doesn't make the whole product FCC certified.
 
 ![atlas](https://user-images.githubusercontent.com/852547/137966080-15f1eff1-2da1-4ed2-a89c-bd3430cc2829.jpg)
+
+### Puchi-BLE
+
+Officialy endorsed preassembled nRFMicros (version 1.4+ with a built in hardware switch).
+
+* https://keycapsss.com/keyboard-parts/mcu-controller/202/puchi-ble-wireless-microcontroller-pro-micro-replacement
+
+![puchi](https://github.com/joric/nrfmicro/assets/852547/8c67d6ae-08ff-42c7-ad39-172c28953114)
 
 ### Supermini NRF52840
 
