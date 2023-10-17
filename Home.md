@@ -16,7 +16,7 @@ Also check out my [Jorne Keyboard](https://github.com/joric/jorne/wiki) I use to
 Preassembled nRFMicros and closest alternatives (with a Li-Po charger and [ZMK](https://github.com/joric/nrfmicro/wiki/ZMK) support):
 
 * [[Puchi-BLE|Alternatives#puchi-ble]], officialy endorsed preassembled nRFMicros. ([Keycapsss store](https://keycapsss.com/keyboard-parts/mcu-controller/202/puchi-ble-wireless-microcontroller)).
-* [[Nice!nano|Alternatives#nicenano]] (Pro Micro-compatible layout), sells at many stores, has a Discord chat: https://discord.gg/CHd6hUy. ([Official site](https://nicekeyboards.com/nice-nano/#find-a-store))
+* [[Nice!nano|Alternatives#nicenano]] (Pro Micro-compatible layout), sells at [many stores](https://nicekeyboards.com/nice-nano/#find-a-store), has a Discord chat: https://discord.gg/CHd6hUy.
 
 Also there are cheap Chinese clones (popped up on Aliexpress since Oct 2023), see [[Alternatives]] for details.
 
