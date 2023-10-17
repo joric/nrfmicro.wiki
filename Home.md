@@ -5,8 +5,6 @@ This is a DIY drop-in Pro Micro controller replacement for converting wired [Pro
 * The latest official release is [[nRFMicro-1.4|Releases#nrfmicro-14]] (BOM, gerbers, and soldering instructions).
 * Wiki articles in the reading order: [[Releases]], [[Alternatives]], [[Soldering]], [[Bootloader]], [[ZMK]], [[Pinout]], [[Batteries]], [[Sockets]], [[PCBA]].
 * New! Dongle-based ZMK config (3 nRFMicros, better battery life) https://github.com/aroum/zmk-enki42-dongle
-* New! https://aliexpress.com/item/1005006035267231.html Supermini NRF54840 (similar to n!n V1, recommended)
-* New! https://aliexpress.com/item/1005006112197135.html 52840nano (no external LDO, unregulated output)
 
 ![nRFMicro-1.2 with shield removed](https://user-images.githubusercontent.com/852547/136052828-7e8c5e5a-bf60-4805-b5f9-ffaaf6725221.jpg)
 _[nRFMicro-1.2](https://github.com/joric/nrfmicro/wiki/Archive#nrfmicro-12) (internal LDO version) with shield removed_
@@ -22,6 +20,12 @@ Preassembled nRFMicros and closest alternatives (with a Li-Po charger and [ZMK](
 * [BlueMicro840](http://store.jpconstantineau.com/#/item/BMicro840) sells preassembled by the [BlueMicro Store](http://store.jpconstantineau.com/) (open-source DIY, also Pro Micro-compatible).
 * [Seeed XIAO BLE](https://www.seeedstudio.com/Seeed-XIAO-BLE-nRF52840-p-5201.html) (non Pro Micro-compatible, see [Corne-Xiao](https://github.com/lehmanju/corne-xiao), [Hummingbird](https://github.com/PJE66/hummingbird), [Kretsträd](https://www.reddit.com/r/olkb/comments/whqcsr/kretstrad_a_seeeduino_xiao_ble_based_34_keys/), [Slice 36](https://github.com/MReavley/Slice36), [Keyboard Contest](https://www.seeedstudio.com/seeed-fusion-diy-xiao-mechanical-keyboard-contest.html)).
 * [If-Nano](https://github.com/joric/if-nano) (2-layer) by skxn and [Mikoto](https://github.com/zhiayang/mikoto) (4-layer) by zhiayang, not preassembled, but PCBA-ready.
+
+Also there are chinese clones popped up on Aliexpress:
+
+* New! https://aliexpress.com/item/1005006035267231.html Supermini NRF54840 (similar to n!n V1, recommended)
+* New! https://aliexpress.com/item/1005006112197135.html 52840nano (no external LDO, unregulated output)
+
 
 ## Disclaimer
 
