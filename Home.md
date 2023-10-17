@@ -21,6 +21,11 @@ Preassembled nRFMicros and closest alternatives (with a Li-Po charger and [ZMK](
 * [Seeed XIAO BLE](https://www.seeedstudio.com/Seeed-XIAO-BLE-nRF52840-p-5201.html) (non Pro Micro-compatible, see [Corne-Xiao](https://github.com/lehmanju/corne-xiao), [Hummingbird](https://github.com/PJE66/hummingbird), [Kretsträd](https://www.reddit.com/r/olkb/comments/whqcsr/kretstrad_a_seeeduino_xiao_ble_based_34_keys/), [Slice 36](https://github.com/MReavley/Slice36), [Keyboard Contest](https://www.seeedstudio.com/seeed-fusion-diy-xiao-mechanical-keyboard-contest.html)).
 * [If-Nano](https://github.com/joric/if-nano) (2-layer) by skxn and [Mikoto](https://github.com/zhiayang/mikoto) (4-layer) by zhiayang, not preassembled, but PCBA-ready.
 
+Also there are new chinese boards (very cheap, cheaper than the production cost), buy these:
+
+* https://aliexpress.ru/item/1005006035267231.html Supermini NRF54840 (similar to n!n V1, recommended)
+* https://aliexpress.com/item/1005006112197135.html 52840nano (no external LDO, unregulated output)
+
 ## Disclaimer
 
 It is a Pro Micro drop-in replacement for the existing Pro Micro shields. If you don't have a shield, use a bare bluetooth module (nRF52840 has an internal 1.8V LDO so just solder VBUS and/or BAT+ to VDDH), use optional charger module (see [[Batteries]]).
