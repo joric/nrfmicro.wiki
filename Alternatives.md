@@ -205,7 +205,7 @@ Officialy endorsed preassembled nRFMicros (version 1.4+ with a built in hardware
 
 ### Supermini NRF52840
 
-Chinese Nicenano V2 clone. nRF52840-compatible. Uses ceramic antenna. Features ESD protection chip, battery charger IC (LTH7R in SOT-23-6), and external LDO (J2WD, ME6217C33M5G wtih quiescent current 100uA). Works with nice_nano_v2 shield from ZMK. Does not support [Japanese con-through spring pins](https://github.com/joric/nrfmicro/wiki/Sockets#spring-pin-headers), pin holes are 1.0mm (need 0.85mm).
+Chinese Nicenano V2 clone. nRF52840-compatible. Uses ceramic antenna. Features ESD protection chip, battery charger IC (LTH7R in SOT-23-6), and external LDO (J2WD, ME6217C33M5G wtih quiescent current 100uA). Works with nice_nano_v2 shield from ZMK.
 
 * Supermini NRF52840 [Taobao](https://item.taobao.com/item.htm?spm=a21dvs.23580594.0.0.1d293d0dUkJbBi&ft=t&id=729260528560) |  [Aliexpress](https://aliexpress.ru/item/1005006035505133.html) | [Aliexpress (cheaper)](https://aliexpress.ru/item/1005006035267231.html) | [Aliexpress (search)](https://aliexpress.ru/wholesale?SearchText=supermini+nrf52840&spellChecked=true)
 * http://wiki.icbbuy.com/doku.php?id=developmentboard:nrf52840 wiki (New!)
@@ -224,6 +224,9 @@ It's possible to reduce leak by replacing the selector pull-down from 5.1K to 10
 
 ![image](https://github.com/joric/nrfmicro/assets/852547/61df41cd-d453-45be-ab43-694896cd5dce)
 
+Apparently supports [Japanese con-through spring pins](https://github.com/joric/nrfmicro/wiki/Sockets#spring-pin-headers).
+
+![photo_2023-10-18_00-18-06](https://github.com/joric/nrfmicro/assets/852547/5cc21074-9c02-4236-a2ba-24789eba6d81)
 
 ### 52840nano
 
