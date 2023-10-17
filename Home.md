@@ -21,7 +21,7 @@ Preassembled nRFMicros and closest alternatives (with a Li-Po charger and [ZMK](
 Also there are chinese clones (popped up on Aliexpress since Oct 2023), see [[Alternatives]] for details.
 
 * [Supermini NRF54840](https://aliexpress.com/item/1005006035267231.html) (similar to n!n V1, recommended)
-* [52840nano](https://aliexpress.com/item/1005006112197135.html) (no external LDO, unregulated output)
+* [52840nano](https://aliexpress.com/item/1005006112197135.html) (same but no external LDO, unregulated output)
 
 Other boards:
 
