@@ -20,7 +20,7 @@ Preassembled nRFMicros and closest alternatives (with a Li-Po charger and [ZMK](
 
 Also there are cheap Chinese clones (popped up on Aliexpress in Oct 2023):
 
-* [[Supermini NRF54840|Alternatives#supermini-nrf52840]] Similar to Nice!nano V2, recommended! Does not support [spring pins](https://github.com/joric/nrfmicro/wiki/Sockets#spring-pin-headers). ([Aliexpress](https://aliexpress.com/item/1005006035267231.html))
+* [[Supermini NRF54840|Alternatives#supermini-nrf52840]] Similar to Nice!nano V2. Does not support [spring pins](https://github.com/joric/nrfmicro/wiki/Sockets#spring-pin-headers). ([Aliexpress](https://aliexpress.com/item/1005006035267231.html))
 * [[52840nano|Alternatives#52840nano]] Similar to Nice!nano V2. No external LDO so EXT_VCC is unregulated, 2.5-4.5V). ([Aliexpress](https://aliexpress.com/item/1005006112197135.html))
 
 Other boards:
