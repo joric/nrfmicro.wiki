@@ -20,7 +20,7 @@ Preassembled nRFMicros and closest alternatives (with a Li-Po charger and [ZMK](
 
 Also there are cheap Chinese clones (popped up on Aliexpress in Oct 2023):
 
-* [[Supermini NRF54840|Alternatives#supermini-nrf52840]] Similar to Nice!nano V2, supports nice_nano_v2 ZMK shield. ([Aliexpress](https://aliexpress.com/item/1005006035267231.html))
+* [[SuperMini NRF54840|Alternatives#supermini-nrf52840]] Similar to Nice!nano V2, supports nice_nano_v2 ZMK shield. ([Aliexpress](https://aliexpress.com/item/1005006035267231.html))
 * [[52840nano|Alternatives#52840nano]] Similar to Nice!nano V2 but EXT_VCC is unregulated (2.5-4.5V). ([Aliexpress](https://aliexpress.com/item/1005006112197135.html))
 
 Other boards:
