@@ -67,7 +67,7 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 * Q. **What are you using to render pictures for GitHub?**
 * A. I used [kicadScripts](https://github.com/gregdavill/kicadScripts) both for pictures and gerbers, now I use [Kikit](https://github.com/yaqwsx/KiKit).
 * Q. **Does it support Japanese solderless con-through (spring) pins?**
-* A. Yes. Pin holes are 0.85 mm so they fit snugly (unlike Super-Mini nRF52840 controllers with 1.0 mm holes).
+* A. Yes. Pin holes are 0.85 mm so they fit snugly (beware of the boards with 1.0+ mm holes, e.g. green Pro Micros).
 * Q. **Why it doesn't use internal LDO or internal DC-DC?**
 * A. There was [nRFMicro 1.2](https://github.com/joric/nrfmicro/wiki/Archive#nrfmicro-12), see [issues](https://github.com/joric/nrfmicro/wiki/Archive#issues). I may reuse 1.2 schematics in 1.5 (with an external LDO for OLED/RGB).
 
