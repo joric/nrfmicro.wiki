@@ -224,9 +224,11 @@ It's possible to reduce leak by replacing the selector pull-down from 5.1K to 10
 
 ![image](https://github.com/joric/nrfmicro/assets/852547/61df41cd-d453-45be-ab43-694896cd5dce)
 
-Apparently supports [Japanese con-through spring pins](https://github.com/joric/nrfmicro/wiki/Sockets#spring-pin-headers).
+Apparently supports [Japanese con-through spring pins](https://github.com/joric/nrfmicro/wiki/Sockets#spring-pin-headers) and they hold pretty well.
 
-![photo_2023-10-18_00-18-06](https://github.com/joric/nrfmicro/assets/852547/5cc21074-9c02-4236-a2ba-24789eba6d81)
+Pins | Board
+---|---
+![](https://camo.githubusercontent.com/c3622da778088d66b42ed66246df71c129a9ba02b69fc8c76e7dc9307efe86a0/68747470733a2f2f6b65796361707373732e636f6d2f6d656469612f696d6167652f35392f36652f34362f737072696e672d6c6f616465642d70696e2d686561646572732d31322d70696e2d636f6e7468726f7567682d312e6a7067)|![photo_2023-10-18_00-18-06](https://github.com/joric/nrfmicro/assets/852547/5cc21074-9c02-4236-a2ba-24789eba6d81)
 
 ### 52840nano
 
