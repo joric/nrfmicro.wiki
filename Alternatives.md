@@ -203,11 +203,11 @@ Officialy endorsed preassembled nRFMicros (version 1.4+ with a built in hardware
 
 ![puchi](https://github.com/joric/nrfmicro/assets/852547/8c67d6ae-08ff-42c7-ad39-172c28953114)
 
-### Supermini NRF52840
+### SuperMini NRF52840
 
 Chinese Nicenano V2 clone. nRF52840-compatible. Uses ceramic antenna. Features ESD protection chip, battery charger IC (LTH7R in SOT-23-6), and external LDO (J2WD, ME6217C33M5G wtih quiescent current 100uA). Works with nice_nano_v2 shield from ZMK.
 
-* Supermini NRF52840 [Taobao](https://item.taobao.com/item.htm?spm=a21dvs.23580594.0.0.1d293d0dUkJbBi&ft=t&id=729260528560) |  [Aliexpress](https://aliexpress.ru/item/1005006035505133.html) | [Aliexpress (cheaper)](https://aliexpress.ru/item/1005006035267231.html) | [Aliexpress (search)](https://aliexpress.ru/wholesale?SearchText=supermini+nrf52840&spellChecked=true)
+* Shops: [Taobao](https://item.taobao.com/item.htm?spm=a21dvs.23580594.0.0.1d293d0dUkJbBi&ft=t&id=729260528560) |  [Aliexpress](https://aliexpress.ru/item/1005006035505133.html) | [Aliexpress (cheaper)](https://aliexpress.ru/item/1005006035267231.html) | [Aliexpress (search)](https://aliexpress.ru/wholesale?SearchText=supermini+nrf52840&spellChecked=true)
 * http://wiki.icbbuy.com/doku.php?id=developmentboard:nrf52840 wiki (New!)
 * https://redd.it/16q5b2c (Reddit - $6 nice!nano 2.0 compatible MCU)
 
@@ -232,7 +232,7 @@ Pins | Board
 
 ### 52840nano
 
-Something obscure from Taobao. Sometimes referred as Supermini NRF52840, but it's called 52840nano, a different board from a different manufacturer. Features LPS BMCU3 (LP4057 Battery Management Chip in SOT23-6), a small 6-pin ESD protection chip and no external LDO (routes VBAT/VUSB directly to EXT_VCC). Works with nice_nano_v2 shield.
+Something obscure from Taobao. Sometimes referred as SuperMini NRF52840, but it's called 52840nano, a different board from a different manufacturer. Features LPS BMCU3 (LP4057 Battery Management Chip in SOT23-6), a small 6-pin ESD protection chip and no external LDO (routes VBAT/VUSB directly to EXT_VCC). Works with nice_nano_v2 shield.
 
 * https://aliexpress.com/item/1005006112197135.html (New!)
 * https://item.taobao.com/item.htm?spm=a230r.1.14.34.70a713ce8xCC6X&id=714225655665&ns=1&abbucket=9#detail/
