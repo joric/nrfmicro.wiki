@@ -313,7 +313,7 @@ nRFMicro 1.1 vs QMK nrf52 - RGB Sync
 
 ## BMPAPI
 
-This API is very specific to one and only Japanese board, "BLE-Micro-Pro" by sekigon-gonnok. If you're not interested in reverse-engineering this board and its bootloader just skip this chapter, use [[ZMK]] or [[QMK]] instead.
+This API is very specific to the only Japanese board, "BLE-Micro-Pro" by sekigon. If you're not interested in reverse-engineering this board and its bootloader just skip this chapter, use [[ZMK]] or [[QMK]] instead.
 
 BMPAPI stands for BLE-Micro-Pro API. My open source version **doesn't work** for now, see [[ZMK]] or [[QMK]] for the working stuff.
 
