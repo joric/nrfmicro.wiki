@@ -241,15 +241,15 @@ As explained in the Taobao lot, there are two batches, one with a refirbished/re
 
 ![nrf52840nano](https://github.com/joric/nrfmicro/assets/852547/115b3e15-d356-4666-9223-c8a2d93a2486)
 
-VCC output seems unregulated (there's no external LDO), so we get up to 4.5V from VUSB after shottky diode, up to 4.2V from the battery:
-
-![image](https://github.com/joric/nrfmicro/assets/852547/bc4711b2-a260-475f-a6f0-7f24b5b9008d)
-
 front | back
 ---|---
 ![photo_2023-07-27_15-52-33](https://github.com/joric/nrfmicro/assets/852547/db0f3f7e-7e11-4edf-8acc-4cdc738eb0c3)|![photo_2023-07-27_16-59-44](https://github.com/joric/nrfmicro/assets/852547/791a9018-bc59-43b4-8581-0e667dbda448)
 
 ![sm](https://github.com/joric/nrfmicro/assets/852547/08cf61a1-b4aa-4b94-8973-a338baa2dbdf)
+
+VCC output seems unregulated (there's no external LDO), so we get up to 4.5V from VUSB after shottky diode, up to 4.2V from the battery:
+
+![image](https://github.com/joric/nrfmicro/assets/852547/bc4711b2-a260-475f-a6f0-7f24b5b9008d)
 
 ## Partially Pro-Micro Compatible
 
