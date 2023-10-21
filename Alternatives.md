@@ -1,3 +1,5 @@
+The cheapest and the most popular board up to date is probably [SuperMini NRF52840](#supermini-52840) (Pro-Micro compatible, about $6, cheaper in bulks).
+
 ## Pro Micro Compatible
 
 ### BLE-Micro-Pro
