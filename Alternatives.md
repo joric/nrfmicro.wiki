@@ -207,7 +207,7 @@ Officialy endorsed preassembled nRFMicros (version 1.4+ with a built in hardware
 
 ### SuperMini NRF52840
 
-Chinese Nicenano V2 clone. nRF52840-compatible. Uses ceramic antenna. Features ESD protection chip, battery charger IC (LTH7R in SOT-23-6), and external LDO (J2WD, ME6217C33M5G wtih quiescent current 100uA). Works with nice_nano_v2 shield from ZMK.
+Chinese Nicenano V2 clone. nRF52840-compatible. Uses ceramic antenna. Features ESD protection chip, battery charger IC (LTH7R in SOT-23-6), and external LDO (ME6217C33M5G, marked J2WD). Works with nice_nano_v2 shield from ZMK.
 
 * Shops: [Taobao](https://item.taobao.com/item.htm?spm=a21dvs.23580594.0.0.1d293d0dUkJbBi&ft=t&id=729260528560) |  [Aliexpress](https://aliexpress.ru/item/1005006035505133.html) | [Aliexpress (cheaper)](https://aliexpress.ru/item/1005006035267231.html) | [Aliexpress (search)](https://aliexpress.ru/wholesale?SearchText=supermini+nrf52840&spellChecked=true)
 * http://wiki.icbbuy.com/doku.php?id=developmentboard:nrf52840 wiki (New!)
