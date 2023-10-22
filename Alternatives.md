@@ -887,7 +887,7 @@ Those pass-through adapters allow to use QMK firmware on any USB keyboard. They 
 
 Made by Hasu. Uses MAX3421e for the USB host.
 
-https://deskthority.net/viewtopic.php?t=13976
+* https://deskthority.net/viewtopic.php?t=13976
 
 ![Hasu_USB-USB_Converter](https://github.com/joric/nrfmicro/assets/852547/d2499472-dd92-4b74-9d52-905f25a17e96)
 
