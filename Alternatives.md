@@ -879,6 +879,27 @@ Relatively cheap ($15), maybe cheaper than MAX3421E host shield and all the part
 
 ![aliexpress adapter](https://user-images.githubusercontent.com/852547/190231188-4f8270e5-55d7-4500-8da2-7776be0a2ef9.jpg)
 
+### USB-to-USB Adapters
+
+Those pass-through adapters allow to use QMK firmware on any USB keyboard. They usually use a dedicated chip for the USB host, MAX3421e (Atmega 32U4 doesn't have USB host, only USB client). 
+
+#### Hasu USB-USB Converter
+
+Made by Hasu. Uses MAX3421e for the USB host.
+
+https://deskthority.net/viewtopic.php?t=13976
+
+![Hasu_USB-USB_Converter](https://github.com/joric/nrfmicro/assets/852547/d2499472-dd92-4b74-9d52-905f25a17e96)
+
+#### VIA Software Module
+
+Arrived on Aliepress in Oct 2023. Pretty small size. Costs about $20.
+
+* https://aliexpress.com/item/1005005819074397.html
+
+![photo_2023-10-22_07-25-53](https://github.com/joric/nrfmicro/assets/852547/ae72fe05-1a27-4c7d-b844-87fe6418a212)
+
+
 ### Misc
 
 #### STM32WB55
