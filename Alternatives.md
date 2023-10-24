@@ -773,7 +773,7 @@ Pro-Micro/Elite-C replacement with USB-C and RP2040.
 
 ![splinky_v1_photo](https://user-images.githubusercontent.com/852547/180704365-58ff6f5b-2bcb-4fb7-8ac7-713272c6ba97.jpg)
 
-## Bluetooth Adapters
+## Adapters
 
 ### UART Bluetooth HID Adapters
 
