@@ -22,7 +22,7 @@ Features:
 
 Issues:
 
-* All recent boards have red and blue LEDs swapped (red is Bluetooth and blue is charging).
+* All recent boards (Oct 2023) have red and blue LEDs swapped (red is Bluetooth and blue is charging).
 * It has higher leak than nin/nrfmicro, deep sleep uses 700uA. The nice!nano uses about 20uA. ([reddit](https://www.reddit.com/r/crkbd/comments/16teax1/supermini_nrf52840_development_board_compatible/))
 
 Workarounds:
