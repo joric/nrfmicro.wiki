@@ -905,9 +905,9 @@ Arrived on Aliepress in Oct 2023. Pretty small size. Costs about $20.
 ![photo_2023-10-22_07-25-53](https://github.com/joric/nrfmicro/assets/852547/ae72fe05-1a27-4c7d-b844-87fe6418a212)
 
 
-### Misc
+## Misc
 
-#### STM32WB55
+### STM32WB55
 
 Not a board, but rather an STM32 microcontroller with BLE/ZigBee/Thread/802.15.4 support.
 
@@ -921,7 +921,7 @@ Not widely available but have a higher chance to be merged into QMK (better lice
 
 ![](https://media.digikey.com/Photos/STMicro%20Photos/MFG_P-NUCLEO-WB55.jpg)
 
-#### CC254x-based
+### CC254x-based
 
 You can unofficially (licensing is expensive) code/program a keyboard using CC245x modules (same as used in HM-10/HM-11).
 
@@ -929,7 +929,7 @@ You can unofficially (licensing is expensive) code/program a keyboard using CC24
 
 ![World's smallest keyboard](https://camo.githubusercontent.com/fd4894a30fe0041ad47d50f8bab24249f2fb65ae364c4a89404a9200db128144/687474703a2f2f696d672e796f75747562652e636f6d2f76692f7a6272504f6961454f54672f302e6a7067)
 
-#### HHKB Pro 2 Wireless Mod
+### HHKB Pro 2 Wireless Mod
 
 * https://github.com/joric/qmk/wiki/hhkb_ble HHKB Pro 2 wireless mod (Pro-Micro based, so also could be wired)
 
@@ -941,7 +941,7 @@ There's also ZMK version for Nicenano, wiring is a bit different, uses only one 
 
 ![zmk-nicenano-hhkb](https://user-images.githubusercontent.com/852547/179525907-a264173c-3d8a-4136-b62d-0f9a502b0f8a.jpg)
 
-#### Bluetosis
+### Bluetosis
 
 Not a hardware but rather nRF51822 firmware that supports both Bluetooth host and RF (Gazell) protocol and can switch between them. Originally written for Mitosis, hence the name. Not QMK-compatible. Left half is RF, right half is BT+RF. True wireless, supports custom RF receiver as well. Does NOT support 24l01+ (Gazell only supported in nRF5x).
 
@@ -950,7 +950,7 @@ Not a hardware but rather nRF51822 firmware that supports both Bluetooth host an
 
 ![bluetosis](https://repository-images.githubusercontent.com/144367289/d28ddb00-1761-11ea-96f8-3e8996c8989d)
 
-#### Logitech Unifying Receiver
+### Logitech Unifying Receiver
 
 A guy named [_spindle](https://www.reddit.com/user/_spindle) managed to reflash unifying reciever with a tmk-like firmware. You can't reverse-engineer Logitech firmware but you can just overwrite it if you need a compact receiver. He also used a couple of 328p and 24l01+ for the halves (you need 328p as a GPIO extender and a host for 24l01+). The Unifying Receiver uses nRF24LU1+ (single chip solution for compact USB dongles, 8051-based CPU with 16/32 kB FLASH, 512b RAM, he was able to flash his own [TMK fork](https://github.com/ahtn/tmk_keyboard/tree/wireless/keyboard/split_keyboard) on it).
 
@@ -964,7 +964,7 @@ https://devzone.nordicsemi.com/f/nordic-q-a/13878/any-advice-for-nrf52832-to-nrf
 
 ![image](https://external-preview.redd.it/e8GlBaCFuiRSTHX2nTZzSc8Gj6CJJBHda-gshYcPR0A.jpg?width=995&auto=webp&s=99dc55541627699d87bea8561e82d6f19d6c48cd)
 
-##### Unigo66
+#### Unigo66
 
 There also were attempts such as Unigo66 https://geekhack.org/index.php?topic=97565 They used two unified receivers plugged in Hasu usb2usb adapter for the receiver part and two brand new Logitech k230 (cheapest keyboards they could find, about $25 each) broken and looted for the transmitter part. It didn't go well, there were a lot of complaints about bad reception and signal interference. They didn't modify the radio part, they just used MAX3421e USB host and Atmega32U4 with TMK on it to transcode HID USB traffic from two Logitech k230 controllers.
 
@@ -987,7 +987,7 @@ Unigo66 MCU and components (I guess this nRF24LE1 was desoldered from k320 unles
 
 Since Unigo66 was made/sold in 2018/2019 before those articles came out I tend to believe they resoldered the chips.
 
-##### Unified Firmware
+#### Unified Firmware
 
 There's also a true reverse-engineered firmware that works with real unified receivers (New!)
 
