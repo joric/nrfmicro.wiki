@@ -2,6 +2,50 @@ The cheapest and the most popular board up to date is probably [SuperMini NRF528
 
 ## Pro Micro Compatible
 
+### SuperMini NRF52840
+
+Chinese Nicenano V2 clone. nRF52840-compatible. Uses ceramic antenna. Features ESD protection chip, battery charger IC (LTH7R in SOT-23-6), and external LDO (ME6217C33M5G, marked J2WD). Works with nice_nano_v2 shield from ZMK.
+
+* Shops: [Taobao](https://item.taobao.com/item.htm?spm=a21dvs.23580594.0.0.1d293d0dUkJbBi&ft=t&id=729260528560) |  [Aliexpress](https://aliexpress.ru/item/1005006035505133.html) | [Aliexpress (cheaper)](https://aliexpress.ru/item/1005006035267231.html) | [Aliexpress (search)](https://aliexpress.ru/wholesale?SearchText=supermini+nrf52840&spellChecked=true)
+* http://wiki.icbbuy.com/doku.php?id=developmentboard:nrf52840 wiki (New!)
+* https://redd.it/16q5b2c (Reddit - $6 nice!nano 2.0 compatible MCU)
+
+![image](https://github.com/joric/nrfmicro/assets/852547/f7cd8efc-45d3-4f3e-aa1c-da8cc2007cb1)
+
+![image](https://github.com/joric/nrfmicro/assets/852547/4de1aa46-7577-4f9c-bd95-f9337ae62cf9)
+
+More pictures: https://imgur.com/a/WVsA1NP
+
+* It has higher leak than nin/nrfmicro, deep sleep uses 700uA. The nice!nano uses about 20uA. ([reddit](https://www.reddit.com/r/crkbd/comments/16teax1/supermini_nrf52840_development_board_compatible/))
+* The LDO is [ME6217C33M5G](https://www.lcsc.com/product-detail/Linear-Voltage-Regulators-LDO_MICRONE-Nanjing-Micro-One-Elec-ME6217C33M5G_C427602.html). According to the official page, it has a quiescent current of 100uA. ([reddit](https://www.reddit.com/r/ErgoMechKeyboards/comments/16q5b2c/supermini_nrf52840_a_6_nicenano_20_compatible_mcu/k3pj764/))
+
+It's possible to reduce leak by replacing the selector pull-down from 5.1K to 10M as on n!n. Looks like they reused 5.1K resistors there to save on parts, see https://t.me/devAlphaSierra/460. Desoldering the resistor reduces quiescent current from over 700uA to under 20uA.
+
+![image](https://github.com/joric/nrfmicro/assets/852547/61df41cd-d453-45be-ab43-694896cd5dce)
+
+Supports [Japanese con-through spring pins](https://github.com/joric/nrfmicro/wiki/Sockets#spring-pin-headers) and they hold pretty well ([photo](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/275974277-5cc21074-9c02-4236-a2ba-24789eba6d81.jpg) | [video](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/276197738-43bc9e0d-7ce6-426c-8fa6-b85e37c6c367.mp4)).
+
+### 52840nano
+
+Something obscure from Taobao. Sometimes referred as SuperMini NRF52840, but it's called 52840nano, a different board from a different manufacturer. Features LPS BMCU3 (LP4057 Battery Management Chip in SOT23-6), a small 6-pin ESD protection chip and no external LDO (routes VDDH voltage directly to EXT_VCC). Works with nice_nano_v2 shield.
+
+* https://aliexpress.com/item/1005006112197135.html (New!)
+* https://item.taobao.com/item.htm?spm=a230r.1.14.34.70a713ce8xCC6X&id=714225655665&ns=1&abbucket=9#detail/
+
+As explained in the Taobao lot, there are two batches, one with a refirbished/relabeled MCU (cheaper).
+
+![nrf52840nano](https://github.com/joric/nrfmicro/assets/852547/115b3e15-d356-4666-9223-c8a2d93a2486)
+
+front | back
+---|---
+![photo_2023-07-27_15-52-33](https://github.com/joric/nrfmicro/assets/852547/db0f3f7e-7e11-4edf-8acc-4cdc738eb0c3)|![photo_2023-07-27_16-59-44](https://github.com/joric/nrfmicro/assets/852547/791a9018-bc59-43b4-8581-0e667dbda448)
+
+![sm](https://github.com/joric/nrfmicro/assets/852547/08cf61a1-b4aa-4b94-8973-a338baa2dbdf)
+
+VCC output seems unregulated (there's no external LDO), so we get up to 4.5V from VUSB after shottky diode, up to 4.2V from the battery:
+
+![image](https://github.com/joric/nrfmicro/assets/852547/bc4711b2-a260-475f-a6f0-7f24b5b9008d)
+
 ### BLE-Micro-Pro
 
 A board that started it all. Runs QMK firmware (open source [nrf52 branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52)). Pro-Micro compatible. Uses [Lairdtech BL654](#lairdtech-bl654) module, assembled board sells for about $36. Schematic is open, but no PCB gerbers available for this board. Very hard to assemble at home, the module has a lot of small underside pins. A single 32Mhz 4-pin oscillator on the module, no external XTAL. Does NOT have a battery charger.
@@ -204,50 +248,6 @@ Officialy endorsed preassembled nRFMicros (version 1.4+ with a built in hardware
 * https://keycapsss.com/keyboard-parts/mcu-controller/202/puchi-ble-wireless-microcontroller-pro-micro-replacement
 
 ![puchi](https://github.com/joric/nrfmicro/assets/852547/8c67d6ae-08ff-42c7-ad39-172c28953114)
-
-### SuperMini NRF52840
-
-Chinese Nicenano V2 clone. nRF52840-compatible. Uses ceramic antenna. Features ESD protection chip, battery charger IC (LTH7R in SOT-23-6), and external LDO (ME6217C33M5G, marked J2WD). Works with nice_nano_v2 shield from ZMK.
-
-* Shops: [Taobao](https://item.taobao.com/item.htm?spm=a21dvs.23580594.0.0.1d293d0dUkJbBi&ft=t&id=729260528560) |  [Aliexpress](https://aliexpress.ru/item/1005006035505133.html) | [Aliexpress (cheaper)](https://aliexpress.ru/item/1005006035267231.html) | [Aliexpress (search)](https://aliexpress.ru/wholesale?SearchText=supermini+nrf52840&spellChecked=true)
-* http://wiki.icbbuy.com/doku.php?id=developmentboard:nrf52840 wiki (New!)
-* https://redd.it/16q5b2c (Reddit - $6 nice!nano 2.0 compatible MCU)
-
-![image](https://github.com/joric/nrfmicro/assets/852547/f7cd8efc-45d3-4f3e-aa1c-da8cc2007cb1)
-
-![image](https://github.com/joric/nrfmicro/assets/852547/4de1aa46-7577-4f9c-bd95-f9337ae62cf9)
-
-More pictures: https://imgur.com/a/WVsA1NP
-
-* It has higher leak than nin/nrfmicro, deep sleep uses 700uA. The nice!nano uses about 20uA. ([reddit](https://www.reddit.com/r/crkbd/comments/16teax1/supermini_nrf52840_development_board_compatible/))
-* The LDO is [ME6217C33M5G](https://www.lcsc.com/product-detail/Linear-Voltage-Regulators-LDO_MICRONE-Nanjing-Micro-One-Elec-ME6217C33M5G_C427602.html). According to the official page, it has a quiescent current of 100uA. ([reddit](https://www.reddit.com/r/ErgoMechKeyboards/comments/16q5b2c/supermini_nrf52840_a_6_nicenano_20_compatible_mcu/k3pj764/))
-
-It's possible to reduce leak by replacing the selector pull-down from 5.1K to 10M as on n!n. Looks like they reused 5.1K resistors there to save on parts, see https://t.me/devAlphaSierra/460. Desoldering the resistor reduces quiescent current from over 700uA to under 20uA.
-
-![image](https://github.com/joric/nrfmicro/assets/852547/61df41cd-d453-45be-ab43-694896cd5dce)
-
-Supports [Japanese con-through spring pins](https://github.com/joric/nrfmicro/wiki/Sockets#spring-pin-headers) and they hold pretty well ([photo](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/275974277-5cc21074-9c02-4236-a2ba-24789eba6d81.jpg) | [video](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/276197738-43bc9e0d-7ce6-426c-8fa6-b85e37c6c367.mp4)).
-
-### 52840nano
-
-Something obscure from Taobao. Sometimes referred as SuperMini NRF52840, but it's called 52840nano, a different board from a different manufacturer. Features LPS BMCU3 (LP4057 Battery Management Chip in SOT23-6), a small 6-pin ESD protection chip and no external LDO (routes VDDH voltage directly to EXT_VCC). Works with nice_nano_v2 shield.
-
-* https://aliexpress.com/item/1005006112197135.html (New!)
-* https://item.taobao.com/item.htm?spm=a230r.1.14.34.70a713ce8xCC6X&id=714225655665&ns=1&abbucket=9#detail/
-
-As explained in the Taobao lot, there are two batches, one with a refirbished/relabeled MCU (cheaper).
-
-![nrf52840nano](https://github.com/joric/nrfmicro/assets/852547/115b3e15-d356-4666-9223-c8a2d93a2486)
-
-front | back
----|---
-![photo_2023-07-27_15-52-33](https://github.com/joric/nrfmicro/assets/852547/db0f3f7e-7e11-4edf-8acc-4cdc738eb0c3)|![photo_2023-07-27_16-59-44](https://github.com/joric/nrfmicro/assets/852547/791a9018-bc59-43b4-8581-0e667dbda448)
-
-![sm](https://github.com/joric/nrfmicro/assets/852547/08cf61a1-b4aa-4b94-8973-a338baa2dbdf)
-
-VCC output seems unregulated (there's no external LDO), so we get up to 4.5V from VUSB after shottky diode, up to 4.2V from the battery:
-
-![image](https://github.com/joric/nrfmicro/assets/852547/bc4711b2-a260-475f-a6f0-7f24b5b9008d)
 
 ## Partially Pro-Micro Compatible
 
