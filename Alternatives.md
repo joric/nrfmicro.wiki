@@ -6,7 +6,7 @@ The cheapest and the most popular board up to date is probably [SuperMini NRF528
 
 Chinese Nicenano V2 clone. nRF52840-compatible. Uses ceramic antenna. Features ESD protection chip, battery charger IC (LTH7R in SOT-23-6), and external LDO (ME6217C33M5G, marked J2WD). Works with nice_nano_v2 shield from ZMK.
 
-* Shops: [Taobao](https://item.taobao.com/item.htm?spm=a21dvs.23580594.0.0.1d293d0dUkJbBi&ft=t&id=729260528560) |  [Aliexpress](https://aliexpress.ru/item/1005006035505133.html) | [Aliexpress (cheaper)](https://aliexpress.ru/item/1005006035267231.html) | [Aliexpress (search)](https://aliexpress.ru/wholesale?SearchText=supermini+nrf52840&spellChecked=true)
+* Shops: [Taobao](https://item.taobao.com/item.htm?spm=a21dvs.23580594.0.0.1d293d0dUkJbBi&ft=t&id=729260528560) |  [Aliexpress](https://aliexpress.ru/item/1005006035505133.html) | [Aliexpress (cheaper)](https://aliexpress.ru/item/1005006035267231.html) | [Aliexpress (search)](https://aliexpress.ru/wholesale?SearchText=supermini+nrf52840&spellChecked=true&SortType=total_tranpro_desc)
 * http://wiki.icbbuy.com/doku.php?id=developmentboard:nrf52840 wiki (New!)
 * https://redd.it/16q5b2c (Reddit - $6 nice!nano 2.0 compatible MCU)
 
