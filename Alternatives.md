@@ -14,8 +14,6 @@ Chinese Nicenano V2 clone. nRF52840-compatible. Uses ceramic antenna. Features E
 
 ![image](https://github.com/joric/nrfmicro/assets/852547/4de1aa46-7577-4f9c-bd95-f9337ae62cf9)
 
-More pictures: https://imgur.com/a/WVsA1NP
-
 * Supports [Japanese con-through spring pins](https://github.com/joric/nrfmicro/wiki/Sockets#spring-pin-headers) and they hold pretty well ([photo](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/275974277-5cc21074-9c02-4236-a2ba-24789eba6d81.jpg) | [video](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/276197738-43bc9e0d-7ce6-426c-8fa6-b85e37c6c367.mp4)).
 * Some boards have red and blue LEDs swapped (red is Bluetooth and blue is charging).
 * It has higher leak than nin/nrfmicro, deep sleep uses 700uA. The nice!nano uses about 20uA. ([reddit](https://www.reddit.com/r/crkbd/comments/16teax1/supermini_nrf52840_development_board_compatible/))
@@ -23,6 +21,8 @@ More pictures: https://imgur.com/a/WVsA1NP
 * It's possible to reduce leak by replacing the selector pull-down from 5.1K to 10M as on n!n. Looks like they reused 5.1K resistors there to save on parts, see https://t.me/devAlphaSierra/460. Desoldering the resistor reduces quiescent current from over 700uA to under 20uA.
 
 ![image](https://github.com/joric/nrfmicro/assets/852547/61df41cd-d453-45be-ab43-694896cd5dce)
+
+More pictures: https://imgur.com/a/WVsA1NP
 
 ### 52840nano
 
