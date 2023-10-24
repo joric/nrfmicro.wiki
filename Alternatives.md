@@ -4,7 +4,7 @@ The cheapest and the most popular board up to date is probably [SuperMini NRF528
 
 ### SuperMini NRF52840
 
-Chinese Nicenano V2 clone. nRF52840-compatible. Uses ceramic antenna. Features ESD protection chip, battery charger IC (LTH7R in SOT-23-6), and external LDO ([ME6217C33M5G](https://www.lcsc.com/product-detail/Linear-Voltage-Regulators-LDO_MICRONE-Nanjing-Micro-One-Elec-ME6217C33M5G_C427602.html), marked J2WD with [quiescent current 100mA](https://www.reddit.com/r/ErgoMechKeyboards/comments/16q5b2c/supermini_nrf52840_a_6_nicenano_20_compatible_mcu/k3pj764/)). Works with nice_nano_v2 shield from ZMK.
+Chinese Nicenano V2 clone. nRF52840-compatible. Uses ceramic antenna. Works with nice_nano_v2 shield from ZMK. Features ESD protection chip, battery charger IC (LTH7R in SOT-23-6), and external LDO ([ME6217C33M5G](https://www.lcsc.com/product-detail/Linear-Voltage-Regulators-LDO_MICRONE-Nanjing-Micro-One-Elec-ME6217C33M5G_C427602.html), marked J2WD with [quiescent current 100mA](https://www.reddit.com/r/ErgoMechKeyboards/comments/16q5b2c/supermini_nrf52840_a_6_nicenano_20_compatible_mcu/k3pj764/)).
 
 * Shops: [Taobao](https://item.taobao.com/item.htm?spm=a21dvs.23580594.0.0.1d293d0dUkJbBi&ft=t&id=729260528560) |  [Aliexpress](https://aliexpress.ru/item/1005006035505133.html) | [Aliexpress (cheaper)](https://aliexpress.ru/item/1005006035267231.html) | [Aliexpress (search)](https://aliexpress.ru/wholesale?SearchText=supermini+nrf52840&spellChecked=true&SortType=total_tranpro_desc)
 * http://wiki.icbbuy.com/doku.php?id=developmentboard:nrf52840 wiki (New!)
