@@ -1,5 +1,3 @@
-The cheapest and the most popular board up to date is probably [SuperMini NRF52840](#supermini-nrf52840) (full-featured, costs about $6).
-
 ## Pro Micro Compatible
 
 ### SuperMini NRF52840
