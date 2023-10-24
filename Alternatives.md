@@ -16,7 +16,7 @@ Chinese Nicenano V2 clone. nRF52840-compatible. Uses ceramic antenna. Works with
 
 Features:
 
-* Supports charger boost jumper (100mA to 300mA) on the back side (0R 0402 resistor footprint).
+* Supports charger boost jumper (100mA to 300mA) on the back side (0402 footprint for 0R resistor).
 * Supports VCC cutoff control (set P0.13 to low to turn VCC off).
 * Supports [Japanese con-through spring pins](https://github.com/joric/nrfmicro/wiki/Sockets#spring-pin-headers) and they hold pretty well. ([photo](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/275974277-5cc21074-9c02-4236-a2ba-24789eba6d81.jpg)) ([video](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/276197738-43bc9e0d-7ce6-426c-8fa6-b85e37c6c367.mp4))
 
