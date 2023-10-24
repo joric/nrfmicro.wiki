@@ -97,6 +97,14 @@ Revision 2.0:
 
 ![image](https://user-images.githubusercontent.com/852547/126173110-567e52e8-c17b-4cf4-972f-d72eefa814dd.png)
 
+### Puchi-BLE
+
+Officialy endorsed preassembled nRFMicros (version 1.4+ with a built in hardware switch).
+
+* https://keycapsss.com/keyboard-parts/mcu-controller/202/puchi-ble-wireless-microcontroller-pro-micro-replacement
+
+![puchi](https://github.com/joric/nrfmicro/assets/852547/8c67d6ae-08ff-42c7-ad39-172c28953114)
+
 ### BLE-Micro-Pro
 
 A board that started it all. Runs QMK firmware (open source [nrf52 branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52)). Pro-Micro compatible. Uses [Lairdtech BL654](#lairdtech-bl654) module, assembled board sells for about $36. Schematic is open, but no PCB gerbers available for this board. Very hard to assemble at home, the module has a lot of small underside pins. A single 32Mhz 4-pin oscillator on the module, no external XTAL. Does NOT have a battery charger.
@@ -245,14 +253,6 @@ Uses FCC certified and Nordic semiconductor certified module partner's module.
 I have to note though, that contrary to a popular belief, putting FCC certified module on the board doesn't make the whole product FCC certified.
 
 ![atlas](https://user-images.githubusercontent.com/852547/137966080-15f1eff1-2da1-4ed2-a89c-bd3430cc2829.jpg)
-
-### Puchi-BLE
-
-Officialy endorsed preassembled nRFMicros (version 1.4+ with a built in hardware switch).
-
-* https://keycapsss.com/keyboard-parts/mcu-controller/202/puchi-ble-wireless-microcontroller-pro-micro-replacement
-
-![puchi](https://github.com/joric/nrfmicro/assets/852547/8c67d6ae-08ff-42c7-ad39-172c28953114)
 
 ## Partially Pro-Micro Compatible
 
