@@ -48,7 +48,10 @@ front | back
 
 ![sm](https://github.com/joric/nrfmicro/assets/852547/08cf61a1-b4aa-4b94-8973-a338baa2dbdf)
 
-VCC output seems unregulated (there's no external LDO), so we get up to 4.5V from VUSB after shottky diode, up to 4.2V from the battery:
+Issues:
+
+* Revision 3.2 has two blue LEDs instead of red/blue ([video](https://github.com/joric/nrfmicro/assets/852547/6ce3a881-7674-4542-a687-b8e0d0fd4a27))
+* VCC output is unregulated (there's no external LDO), so we get up to 4.5V from VUSB after shottky diode, up to 4.2V from the battery
 
 ![image](https://github.com/joric/nrfmicro/assets/852547/bc4711b2-a260-475f-a6f0-7f24b5b9008d)
 
