@@ -117,7 +117,7 @@ You usually don't need Unlock for already preflashed boards. Also most boards co
 
 Explanation: target 2 is protected and "mon erase_mass" is the only available command on target 1. After erasing with "mon erase_mass" on target 1, the next scan should recognize target 1 as Nordic nRF52. COM5 in this example is the first virtual port in the device manager (the second port is UART for debugging). Some versions mix targets up, try "att 2" instead of "att 1".
 
-Console log (see https://github.com/AndruPol/nrf52832-recover/issues/1#issuecomment-478393782):
+Console log for unblocking (see https://github.com/AndruPol/nrf52832-recover/issues/1#issuecomment-478393782):
 
 ```sh
 arm-none-eabi-gdb.exe
@@ -162,6 +162,8 @@ Detaching from program: , Remote target
                                                         
 C:\SDK\gcc-arm-none-eabi-8-2018-q4-major-win32\bin>    
 ```
+
+Actual "erase_mass" took just a moment (I guess it just removed the protection bits). After that it becomes fully programmable.
 
 ### ST-LINK/V2
 
