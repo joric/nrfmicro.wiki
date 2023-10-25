@@ -117,6 +117,52 @@ You usually don't need Unlock for already preflashed boards. Also most boards co
 
 Explanation: target 2 is protected and "mon erase_mass" is the only available command on target 1. After erasing with "mon erase_mass" on target 1, the next scan should recognize target 1 as Nordic nRF52. COM5 in this example is the first virtual port in the device manager (the second port is UART for debugging). Some versions mix targets up, try "att 2" instead of "att 1".
 
+Example log:
+
+```sh
+arm-none-eabi-gdb.exe
+For help, type "help".                                                                
+Type "apropos word" to search for commands related to "word".                         
+(gdb) target extended-remote \\.\COM8                                                 
+Remote debugging using \\.\COM8                                                       
+(gdb) mon swdp_scan                                                                   
+Target voltage: unknown                                                               
+Available Targets:                                                                    
+No. Att Driver                                                                        
+ 1      ARM Cortex-M                                                                  
+ 2      Nordic nRF52 Access Port                                                      
+(gdb) attach 2                                                                        
+Attaching to Remote target                                                            
+warning: while parsing target description: no element found                           
+warning: Could not load XML target description; ignoring                              
+PC register is not available                                                          
+(gdb) mon help                                                                        
+General commands:                                                                     
+        version -- Display firmware version info                                      
+        help -- Display help for monitor commands                                     
+        jtag_scan -- Scan JTAG chain for devices                                      
+        swdp_scan -- Scan SW-DP for devices                                           
+        targets -- Display list of available targets                                  
+        morse -- Display morse error message                                          
+        halt_timeout -- Timeout (ms) to wait until Cortex-M is halted: (Default 2000) 
+        connect_srst -- Configure connect under SRST: (enable|disable)                
+        hard_srst -- Force a pulse on the hard SRST line - disconnects target         
+        traceswo -- Start trace capture [(baudrate) for async swo]                    
+Nordic nRF52 Access Port specific commands:                                           
+        erase_mass -- Erase entire flash memory                                       
+(gdb) mon erase_mass                                                                  
+(gdb) quit                                              
+A debugging session is active.                          
+                                                        
+        Inferior 1 [Remote target] will be detached.    
+                                                        
+Quit anyway? (y or n) y                                 
+Detaching from program: , Remote target                 
+[Inferior 1 (Remote target) detached]                   
+                                                        
+C:\SDK\gcc-arm-none-eabi-8-2018-q4-major-win32\bin>    
+```
+
 ### ST-LINK/V2
 
 I recommend flashing ST-LINK/V2 into a blackmagic probe as above. If you prefer generic ST-LINK/V2 with an OpenOCD client software mind that it needs a [CMSIS-DAP](https://stackoverflow.com/a/52723152/1191438) patch to unlock the chip. Possible OpenOCD commands (untested):
