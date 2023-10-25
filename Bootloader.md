@@ -117,7 +117,7 @@ You usually don't need Unlock for already preflashed boards. Also most boards co
 
 Explanation: target 2 is protected and "mon erase_mass" is the only available command on target 1. After erasing with "mon erase_mass" on target 1, the next scan should recognize target 1 as Nordic nRF52. COM5 in this example is the first virtual port in the device manager (the second port is UART for debugging). Some versions mix targets up, try "att 2" instead of "att 1".
 
-#### Log
+Console log:
 
 ```sh
 arm-none-eabi-gdb.exe
