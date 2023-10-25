@@ -25,7 +25,7 @@ Issues:
 
 Workarounds:
 
-* It's possible to reduce leak by replacing the selector pull-down from 5.1K to 10M as on n!n. Looks like they reused 5.1K resistors there to save on parts, see https://t.me/devAlphaSierra/460. Desoldering the resistor reduces quiescent current from over 700uA to under 20uA.
+* It's possible to reduce leak by replacing the selector pull-down from 5.1K to 10M as on n!n. Looks like they reused 5.1K resistors there to save on parts, see https://t.me/devAlphaSierra/460. Desoldering the resistor brings quiescent current from over 700uA to under 20uA.
 
 ![image](https://github.com/joric/nrfmicro/assets/852547/61df41cd-d453-45be-ab43-694896cd5dce)
 
