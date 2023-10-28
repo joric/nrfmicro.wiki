@@ -43,7 +43,7 @@ As explained in the Taobao lot, there are two batches, one with a refirbished/re
 ![nrf52840nano](https://github.com/joric/nrfmicro/assets/852547/115b3e15-d356-4666-9223-c8a2d93a2486)
 
 Issues:
-* There's no EXT_VCC control (and no pulldown resistor) so it leaks less if there's no peripheral. However it will leak IMMENSELY with RGB/OLED.
+* There's no EXT_VCC control (and no pulldown resistor) so it leaks less if there's no peripheral. However it will leak IMMENSELY with RGB/OLED (1mA x number of LEDs, the battery will completely discharge in a few minutes).
 * Revision 3.2 has two blue LEDs instead of red/blue ([video](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/277726747-6ce3a881-7674-4542-a687-b8e0d0fd4a27.mp4)).
 * VCC output is unregulated (no external LDO), so we get 4.5V from VUSB after diode, up to 4.2V from battery ([image](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/276870936-bc4711b2-a260-475f-a6f0-7f24b5b9008d.jpg)). It WILL burn your peripherals if it's not 5V tolerant.
 
