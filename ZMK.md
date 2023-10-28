@@ -246,9 +246,9 @@ Super cool guide by @ebastier (features Holyiot 18010 and overdischarge protecti
 * https://github.com/kanru/hhkb-nicenano-zmk (ZMK HHKB Pro 2 firmware for nicenano 2.0)
 * https://github.com/joric/qmk/wiki/hhkb_ble (My take on HHKB Pro 2 QMK firmware/nRFMicro)
 
-![hhkb-nicenano-zmk](https://user-images.githubusercontent.com/852547/179525907-a264173c-3d8a-4136-b62d-0f9a502b0f8a.jpg)
+There was something along the lines that it powers the entire HHKB switchboard through a GPIO pin (probably due to the fact that VCC cutoff requires a Kconfig change so you cannot control everything in the overlay). Internal LDO is 25 mA max and GPIO power is 15 mA max, so that probably needs revisiting.
 
-There was something along the lines that it powers the entire HHKB switchboard through a GPIO pin (probably due to the fact that VCC cutoff requires a Kconfig change so you cannot control everything in the overlay). Internal LDO is 25 mA max and GPIO power is 15 mA max, so that probably needs revisiting. 
+![hhkb-nicenano-zmk](https://user-images.githubusercontent.com/852547/179525907-a264173c-3d8a-4136-b62d-0f9a502b0f8a.jpg)
 
 ## References
 
