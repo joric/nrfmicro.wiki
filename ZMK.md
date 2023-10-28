@@ -1,4 +1,7 @@
-* **New!** ZMK config for a dongle-based setup (better battery life) https://github.com/aroum/zmk-enki42-dongle
+**New!**
+
+* ZMK config for a dongle-based setup (better battery life) https://github.com/aroum/zmk-enki42-dongle
+* ZMK config for HHKB Pro 2, see [[HHKB Pro 2|ZMK#hhkb-pro-2]].
 
 ZMK is modern, open source [Zephyr](https://www.zephyrproject.org)-based wireless keyboard firmware. Probaby the best choice for now. Also see [[QMK]]. 
 
