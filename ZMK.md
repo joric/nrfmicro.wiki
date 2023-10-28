@@ -1,6 +1,3 @@
-New!
-
-* ZMK firmware for HHKB Pro 2 (nRFMicro as the only controller), see https://github.com/joric/qmk/wiki/hhkb_ble
 * **New!** ZMK config for a dongle-based setup (better battery life) https://github.com/aroum/zmk-enki42-dongle
 
 ZMK is modern, open source [Zephyr](https://www.zephyrproject.org)-based wireless keyboard firmware. Probaby the best choice for now. Also see [[QMK]]. 
@@ -250,6 +247,8 @@ Super cool guide by @ebastier (features Holyiot 18010 and overdischarge protecti
 * https://github.com/joric/qmk/wiki/hhkb_ble (My take on HHKB Pro 2 QMK firmware/nRFMicro)
 
 ![hhkb-nicenano-zmk](https://user-images.githubusercontent.com/852547/179525907-a264173c-3d8a-4136-b62d-0f9a502b0f8a.jpg)
+
+There was something along the lines you power the entire HHKB switchboard through a GPIO pin (probably due to the fact that VCC cutoff requires a Kconfig change so you cannot control everything in the overlay). Internal LDO is 25 mA max and GPIO power is 15 mA max, so that probably needs revisiting. 
 
 ## References
 
