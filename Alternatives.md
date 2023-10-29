@@ -33,7 +33,7 @@ More pictures: https://imgur.com/a/WVsA1NP
 
 ### 52840nano
 
-Something obscure from Taobao. Sometimes referred as SuperMini NRF52840, but it's called 52840nano, a different board from a different manufacturer. Features LPS BMCU3 (LP4057 Battery Management Chip in SOT23-6), a small 6-pin ESD protection chip and no external LDO (routes VDDH voltage directly to EXT_VCC). Works with nice_nano_v2 shield.
+Something obscure from Taobao. Sometimes referred as SuperMini NRF52840, but it's 52840nano, a different board from a different manufacturer. Features LPS BMCU3 (LP4057 Battery Management Chip in SOT23-6), a small 6-pin ESD protection chip and no external LDO (routes VDDH voltage directly to EXT_VCC). Works with nice_nano_v2 shield.
 
 * https://aliexpress.com/item/1005006112197135.html (New!)
 * https://item.taobao.com/item.htm?spm=a230r.1.14.34.70a713ce8xCC6X&id=714225655665&ns=1&abbucket=9#detail/
