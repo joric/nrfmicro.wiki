@@ -91,19 +91,7 @@ License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
 
 ### ST-Link
 
-You can use this tool to flash ST-LINK/V2 via USB into a Blackmagic probe (you can revert it back):
-
-* https://github.com/UweBonnes/stlink-tool/tree/stlinkv21 (USB tool, no UART needed)
-* https://github.com/blacksphere/blackmagic/tree/master/src/platforms/stlink (firmware)
-
-It works as Blackmagic programmer and DOES NOT use OpenOCD. There's [sakana280's fork](https://github.com/sakana280/stlink-tool) for Windows:
-
-* https://github.com/sakana280/stlink-tool/releases/download/1.0-Win64/stlink-tool.exe
-* https://github.com/sakana280/stlink-tool/releases/download/1.0-Win64/blackmagic.bin
-
-Newer stlink-tool (31 oct 2023):
-
-* https://github.com/GabyPCgeeK/stlink-tool
+You can use ST-Link either with OpenOCD or with blackmagic (see links above).
 
 You can buy ST-Link/V2 for about $2 on Aliexpress:
 
@@ -112,6 +100,20 @@ You can buy ST-Link/V2 for about $2 on Aliexpress:
 ST-LINK/V2 apparently resets after power off (this is expected behavior), so you have to reflash it with `stlink-tool` each time.
 
 ![](https://camo.githubusercontent.com/c898cc9f2ec98b52deac0f10eb663612fd6f7afa1a65ff51607471e8e5f37f0d/68747470733a2f2f692e696d6775722e636f6d2f5755434b6261532e706e67)
+
+This tool flashes ST-LINK/V2 via USB into a Blackmagic probe (you can revert it back):
+
+* https://github.com/UweBonnes/stlink-tool/tree/stlinkv21 (USB tool, no UART needed)
+* https://github.com/blacksphere/blackmagic/tree/master/src/platforms/stlink (firmware)
+
+There's [sakana280's fork](https://github.com/sakana280/stlink-tool) for Windows:
+
+* https://github.com/sakana280/stlink-tool/releases/download/1.0-Win64/stlink-tool.exe
+* https://github.com/sakana280/stlink-tool/releases/download/1.0-Win64/blackmagic.bin
+
+Newer stlink-tool (31 oct 2023):
+
+* https://github.com/GabyPCgeeK/stlink-tool
 
 ## Unlocking nRF52 and flashing bootloader
 
