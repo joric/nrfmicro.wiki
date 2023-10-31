@@ -93,7 +93,7 @@ License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
 
 You can use ST-Link either with OpenOCD or with blackmagic. You can buy ST-Link/V2 for about $2 on Aliexpress:
 
-* https://www.aliexpress.com/wholesale?SearchText=st-link
+* https://aliexpress.ru/wholesale?SearchText=st-link&spellChecked=true&SortType=total_tranpro_desc
 
 ![](https://camo.githubusercontent.com/c898cc9f2ec98b52deac0f10eb663612fd6f7afa1a65ff51607471e8e5f37f0d/68747470733a2f2f692e696d6775722e636f6d2f5755434b6261532e706e67)
 
