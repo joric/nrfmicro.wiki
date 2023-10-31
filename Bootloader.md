@@ -7,7 +7,7 @@ Preassembled Bluetooth modules (E73) usually sell without bootloader and also wr
 For 2G4M08S1C modules you can use either a standard pca10056 bootloader from the [Adafruit nRF52 Bootloader releases section](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases) or a customized pca10056 with [nRFMicro patch](https://gist.github.com/joric/7226eda8d5fdba44bc64d4520825a11d) that blinks and supports OTA (maps LED to 1.10 and DFU to 1.02):
 
 * [nrfmicro_nrf52840_bootloader-0.8.0-dirty_nosd.hex](https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro_nrf52840_bootloader-0.8.0-dirty_nosd.hex) (newer nRFMicro bootloader, no softdevice, recommended)
-* [nrfmicro_nrf52840_bootloader-0.5.0-dirty_s140_6.1.1.hex](https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro_nrf52840_bootloader-0.5.0-dirty_s140_6.1.1.hex) (legacy nRFMicro bootloader with sd)
+* [nrfmicro_nrf52840_bootloader-0.5.0-dirty_s140_6.1.1.hex](https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro_nrf52840_bootloader-0.5.0-dirty_s140_6.1.1.hex) (legacy nRFMicro bootloader with softdevice)
 * [pca10056_bootloader-0.2.11_s140_6.1.1.hex](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.2.11/pca10056_bootloader-0.2.11_s140_6.1.1.hex) (standard pca10056 bootloader, direct link to Adafruit releases)
 
 These bootloaders support both UF2 Mass Storage updates and DFU serial, press RESET (short RST with GND) twice within 500 ms for the update mode. ZMK doesn't need softdevice (sd, Nordic Bluetooth stack) but you can flash it separately, if needed.
