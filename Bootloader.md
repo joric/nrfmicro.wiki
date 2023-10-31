@@ -91,7 +91,7 @@ License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
 
 ### ST-Link
 
-You can use ST-Link either with OpenOCD or with blackmagic (see links above).
+You can use ST-Link either with OpenOCD or with blackmagic.
 
 You can buy ST-Link/V2 for about $2 on Aliexpress:
 
