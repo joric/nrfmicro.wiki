@@ -22,6 +22,9 @@ The "ears" are just to fit the minimal size requirement which is 20mm, they are 
 
 First revision failed. One of the boards heated up, I've tried to resolder MCU but it was dead. Maybe needs ENIG for precision. The other board worked but didn't have radio (probably because I missed N24 cap and VSS_PA grounding).
 
+![nrfnano-1 0](https://github.com/joric/nrfmicro/assets/852547/3bc54ac4-d5bf-498d-9d5f-cac27a57cd13)
+
+
 ##### nRFNano 1.0 beta
 
 I had to fix VSS_PA and N24 and redo MCU footprint. MCU cost skyrocketed so I decided to assemble the board at home.
