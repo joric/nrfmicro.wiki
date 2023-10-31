@@ -45,7 +45,7 @@ Avoid STM32F103C6T6A-based bluepills (32K), buy STM32F103C8T6 (64K). See https:/
 #### Downloads
 
 * [blackmagic_dfu.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic_dfu.bin) (Blackmagic DFU bootloader)
-* [blackmagic.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic.bin) (Blackmagic firmware 1.10.0 stripped down to 57K)
+* [blackmagic.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic.bin) (Blackmagic firmware 1.10.0, stripped down to 57K)
 * [GNU Arm Embedded Toolchain](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm) (arm-none-eabi-gdb)
 * [STM32 Flash loader demonstrator](https://www.st.com/en/development-tools/flasher-stm32.html) (official STM32 flasher)
 * [Zadig](https://zadig.akeo.ie) (USB drivers)
