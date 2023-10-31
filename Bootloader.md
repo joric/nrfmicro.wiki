@@ -99,6 +99,10 @@ It works as Blackmagic programmer and DOES NOT use OpenOCD. There's [sakana280's
 * https://github.com/sakana280/stlink-tool/releases/download/1.0-Win64/stlink-tool.exe
 * https://github.com/sakana280/stlink-tool/releases/download/1.0-Win64/blackmagic.bin
 
+Newer stlink-tool (31 oct 2023):
+
+* https://github.com/GabyPCgeeK/stlink-tool
+
 You can buy ST-Link/V2 for about $2 on Aliexpress:
 
 * https://www.aliexpress.com/wholesale?SearchText=st-link
