@@ -54,7 +54,7 @@ Avoid STM32F103C6T6A-based bluepills (32K), buy STM32F103C8T6 (64K). See https:/
 
 * [blackmagic_dfu.bin](https://github.com/joric/nrfmicro/releases/download/1.4/blackmagic_dfu.bin) (same as blackmagic_dfu.bin above).
 * [blackmagic_v1.6.1.bin](https://github.com/joric/nrfmicro/releases/download/1.4/blackmagic_v1.6.1.bin) (same as blackmagic.bin above).
-* [blackmagic_v1.8.3.bin](https://github.com/joric/nrfmicro/releases/download/1.4/blackmagic_v1.8.3.bin) (newer binary, doesn't fit 64K MCUs, but supports newer gdb).
+* [blackmagic_v1.8.3.bin](https://github.com/joric/nrfmicro/releases/download/1.4/blackmagic_v1.8.3.bin) (newer binary, doesn't fit 64K MCUs, but supports newer gdb, used for st-link).
 
 #### Bluepill upgrade on Windows
 
