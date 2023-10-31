@@ -4,7 +4,7 @@ Preassembled Bluetooth modules (E73) usually sell without bootloader and also wr
 
 ### nRF52840
 
-For 2G4M08S1C modules you can use either a standard pca10056 bootloader from the [Adafruit nRF52 Bootloader releases section](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases) or a customized bootloader ([nRFMicro patch](https://gist.github.com/joric/7226eda8d5fdba44bc64d4520825a11d)) that blinks on reset and supports OTA (maps LED to 1.10 and DFU to 1.02):
+For 2G4M08S1C modules you can use either a standard pca10056 bootloader from the [Adafruit nRF52 Bootloader releases section](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases) or a customized with an [nRFMicro patch](https://gist.github.com/joric/7226eda8d5fdba44bc64d4520825a11d) that blinks on reset and supports OTA (maps LED to 1.10 and DFU to 1.02):
 
 * [nrfmicro_nrf52840_bootloader-0.8.0-dirty_nosd.hex](https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro_nrf52840_bootloader-0.8.0-dirty_nosd.hex) (newer pca10056/nRFMicro bootloader, w/o sd, recommended)
 * [nrfmicro_nrf52840_bootloader-0.5.0-dirty_s140_6.1.1.hex](https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro_nrf52840_bootloader-0.5.0-dirty_s140_6.1.1.hex) (legacy pca10056/nRFMicro bootloader with sd)
