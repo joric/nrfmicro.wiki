@@ -97,8 +97,6 @@ You can buy ST-Link/V2 for about $2 on Aliexpress:
 
 * https://www.aliexpress.com/wholesale?SearchText=st-link
 
-ST-LINK/V2 apparently resets after power off (this is expected behavior), so you have to reflash it with `stlink-tool` each time.
-
 ![](https://camo.githubusercontent.com/c898cc9f2ec98b52deac0f10eb663612fd6f7afa1a65ff51607471e8e5f37f0d/68747470733a2f2f692e696d6775722e636f6d2f5755434b6261532e706e67)
 
 This tool flashes ST-LINK/V2 via USB into a Blackmagic probe (you can revert it back):
@@ -114,6 +112,8 @@ There's [sakana280's fork](https://github.com/sakana280/stlink-tool) for Windows
 Newer stlink-tool (31 oct 2023):
 
 * https://github.com/GabyPCgeeK/stlink-tool
+
+Blackmagic apparently resets after power off (this is expected behavior), so you have to reflash it with `stlink-tool` each time.
 
 ## Unlocking nRF52 and flashing bootloader
 
