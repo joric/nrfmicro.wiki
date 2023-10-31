@@ -52,6 +52,7 @@ Avoid STM32F103C6T6A-based bluepills (32K), buy STM32F103C8T6 (64K). See https:/
 
 **(New)** Locally hosted blackmagic binaries, just in case:
 
+* [blackmagic_dfu.bin](https://github.com/joric/nrfmicro/releases/download/1.4/blackmagic_dfu.bin) (same as blackmagic_dfu.bin above).
 * [blackmagic_v1.10.0.bin](https://github.com/joric/nrfmicro/releases/download/1.4/blackmagic_v1.10.0.bin) (same as blackmagic.bin above).
 * [blackmagic_v1.8.3.bin](https://github.com/joric/nrfmicro/releases/download/1.4/blackmagic_v1.8.3.bin) (newer binary for STM32 MCU with 128k FLASH, unstripped).
 
