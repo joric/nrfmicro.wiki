@@ -45,7 +45,7 @@ As explained in the Taobao lot, there are two batches, one with a refirbished/re
 Issues:
 
 * Revision 3.2 has two blue LEDs instead of red/blue ([video](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/277726747-6ce3a881-7674-4542-a687-b8e0d0fd4a27.mp4)).
-* There's no EXT_VCC control and no pulldown resistor, so it leaks less if there's no peripheral. However it will leak IMMENSELY with RGB/OLED connected to the power bus (110 mAh battery completely discharges in a few hours).
+* There's no EXT_VCC control and no pulldown resistor, so it leaks less if there's no peripheral. However it will leak IMMENSELY with RGB/OLED connected to the power bus.
 * VCC output is unregulated (no external LDO), so we get 4.5V from VUSB after the diode, and up to 4.2V from the battery ([image](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/276870936-bc4711b2-a260-475f-a6f0-7f24b5b9008d.jpg)). It WILL burn your peripherals if they are not 5V tolerant (e.g. niceview).
 
 front | back
