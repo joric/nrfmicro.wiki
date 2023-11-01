@@ -95,9 +95,8 @@ Super-low-profile sockets for 0.45 - 0.51mm pins max, min outer diameter is 1mm.
 
 * https://keeb.io/products/peel-a-way-sockets-for-pro-micros ($2.49 a strip of 82 pins)
 
-**Peel-A-Way are NOT Corne PCBs compatible. They need 1mm holes, but Corne v2 and v3 have 0.85mm holes.**
-
-* **Peel-A-Way are NOT RGBW pins compatible as well. They need 0.51 mm pins max, RGBW pins are 0.6 mm.**
+Peel-A-Way are NOT Corne PCBs compatible. They need 1mm holes, but Corne v2 and v3 have 0.85mm holes.
+They are NOT RGBW pins compatible as well. They need 0.51 mm pins max, RGBW pins are 0.6 mm.
 
 ![peel-a-way](https://user-images.githubusercontent.com/852547/166153912-e11fb88a-720a-41f9-a8a5-9add0ff6d9ea.jpg)
 
