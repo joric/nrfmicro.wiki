@@ -586,6 +586,9 @@ nRF52822-based (BT 5.2 SoC, same as nRF52840 but half the ram, half the flash an
 
 ![](https://ae01.alicdn.com/kf/Hd90111d7389346149aa2c9197d6894660.jpg)
 
+![wKgaomURSriAPUUZAAEZ9O_WaL0975](https://github.com/joric/nrfmicro/assets/852547/4929c1bc-adfa-4ff8-b54c-c45096ec2d20)
+
+
 ### MS88SF3
 
 There are also MS88SF3 modules, they are smaller but but they're impossible to solder with an iron.
