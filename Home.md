@@ -2,7 +2,7 @@ Welcome to the nRFMicro wiki!
 
 This is a DIY drop-in Pro Micro controller replacement for converting wired [Pro Micro-based keyboards](https://mechdb.net/keyboards?controller=Pro%20Micro) to true wireless.
 
-* The latest official release is [[nRFMicro-1.4|Releases]] with 28 routed out free GPIO pins (BOM, gerbers, and instructions).
+* The latest official release is [[nRFMicro-1.4|Releases]] with 28 available GPIO pins (BOM, gerbers, and soldering instructions).
 * Wiki articles in reading order: [[Releases]], [[Alternatives]], [[Soldering]], [[Bootloader]], [[ZMK]], [[Pinout]], [[Batteries]], [[Sockets]], [[PCBA]].
 * **New!** [[SuperMini NRF54840|Alternatives#supermini-nrf52840]] Similar to Nice!nano V2, supports nice_nano_v2 ZMK shield, costs $6 ([Aliexpress](https://aliexpress.ru/wholesale?SearchText=supermini+nrf52840&spellChecked=true&SortType=total_tranpro_desc)).
 
