@@ -18,7 +18,7 @@ Preassembled nRFMicros and closest alternatives (with a Li-Po charger and [ZMK](
 * [[Puchi-BLE|Alternatives#puchi-ble]], officialy endorsed preassembled nRFMicros. ([Keycapsss store](https://keycapsss.com/keyboard-parts/mcu-controller/202/puchi-ble-wireless-microcontroller)).
 * [[Nice!nano|Alternatives#nicenano]] (Pro Micro-compatible layout), sells at [many stores](https://nicekeyboards.com/nice-nano/#find-a-store), discord chat: https://discord.gg/CHd6hUy.
 
-Also there are Chinese clones (popped up on Aliexpress in Oct 2023, very cheap, about $6):
+Also there are Chinese clones (popped up on Aliexpress in Oct 2023, very cheap, about $5):
 
 * [[SuperMini NRF54840|Alternatives#supermini-nrf52840]] Similar to Nice!nano V2, supports nice_nano_v2 ZMK shield. ([Aliexpress](https://aliexpress.com/item/1005006035267231.html))
 * [[52840nano|Alternatives#52840nano]] Similar to Nice!nano V2 but EXT_VCC is unregulated (2.5-4.5V). ([Aliexpress](https://aliexpress.com/item/1005006112197135.html))
