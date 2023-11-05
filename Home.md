@@ -70,7 +70,7 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 * A. Yes. Pin holes are 0.85 mm so they fit snugly (beware of the boards with 1.0+ mm holes, e.g. green Pro Micros).
 * Q. **Why it doesn't use internal LDO or internal DC-DC?**
 * A. There was [nRFMicro 1.2](https://github.com/joric/nrfmicro/wiki/Archive#nrfmicro-12), see [issues](https://github.com/joric/nrfmicro/wiki/Archive#issues). I may reuse 1.2 schematics in 1.5 (with an external LDO for OLED/RGB).
-* Q. **Can I power RGB/OLED through internal nRF52840 LDO or a GPIO pin?**
+* Q. **Can I power RGB/OLED via internal nRF52840 LDO or via a GPIO pin?**
 * A. Internal LDO is 25 mA and GPIO is 15 mA, so it's not recommended. Use dedicated power bus (EXT_VCC).
 
 ## nRFMicro Features
