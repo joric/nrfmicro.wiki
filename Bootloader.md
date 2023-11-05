@@ -12,7 +12,7 @@ For 2G4M08S1C modules you can use either a standard pca10056 bootloader from the
 
 These bootloaders support both UF2 Mass Storage updates and DFU serial, press RESET (short RST with GND) twice within 500 ms for the update mode. ZMK doesn't need softdevice (sd, Nordic Bluetooth stack) but you can flash it separately, if needed.
 
-There's reset firmware for [[ZMK]] that erases bonds (updated 31 oct 2023): [zmk_clear.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/zmk_clear.uf2) (also an old one here: [erase_flash.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/erase_flash.uf2)).
+There's reset firmware for [[ZMK]] that erases bonds (updated 31 oct 2023): [zmk_clear.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/zmk_clear.uf2) (also an old one: [erase_flash.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/erase_flash.uf2)).
 
 ### nRF52833
 
