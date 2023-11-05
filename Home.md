@@ -71,7 +71,7 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 * Q. **Why it doesn't use internal LDO or internal DC-DC?**
 * A. There was [nRFMicro 1.2](https://github.com/joric/nrfmicro/wiki/Archive#nrfmicro-12), see [issues](https://github.com/joric/nrfmicro/wiki/Archive#issues). I may reuse 1.2 schematics in 1.5 (with an external LDO for OLED/RGB).
 * Q. **Can I power RGB/OLED through internal nRF52840 LDO or a GPIO pin?**
-* A. Internal LDO is 25 mA and GPIO is 15 mA, so no, it's not recommended, use a dedicated power circuit.
+* A. Internal LDO is 25 mA and GPIO is 15 mA, so no, it's not recommended, use a dedicated power circuit (EXT_VCC).
 
 ## nRFMicro Features
 * Built in KiCad and fully autorouted with [Freerouting](https://freerouting.org) (shouldn't be a problem to modify)
