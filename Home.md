@@ -70,8 +70,8 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 * A. Yes. Pin holes are 0.85 mm so they fit snugly (beware of the boards with 1.0+ mm holes, e.g. green Pro Micros).
 * Q. **Why it doesn't use internal LDO or internal DC-DC?**
 * A. There was [nRFMicro 1.2](https://github.com/joric/nrfmicro/wiki/Archive#nrfmicro-12), see [issues](https://github.com/joric/nrfmicro/wiki/Archive#issues). I may reuse 1.2 schematics in 1.5 (with an external LDO for OLED/RGB).
-* Q. **Can I power an external switchboard/peripherals through a GPIO pin?**
-* A. Internal LDO is 25 mA max (in 1.2) and GPIO power is 15 mA max, so no, it's not recommended, use EXT_VCC.
+* Q. **Can I power an external switchboard/peripherals through internal LDO or a GPIO pin?**
+* A. Internal LDO is 25 mA and GPIO is 15 mA, so no, it's not recommended, use a separate power circuit.
 
 ## nRFMicro Features
 * Built in KiCad and fully autorouted with [Freerouting](https://freerouting.org) (shouldn't be a problem to modify)
