@@ -648,13 +648,7 @@ Black ones have tougher connector, you can buy them here: https://www.aliexpress
 
 ![](https://i.imgur.com/OKET3Tf.png)
 
-Large ugly USB-C boards don't support C-C cables, see https://github.com/joric/jorne/issues/19
-
-![](https://user-images.githubusercontent.com/852547/273964723-6b5bf727-3921-4935-80b6-061aff83c186.png)
-
-### Pro Micro with USB-C
-
-Recent board, mass produced, fully compatible with black Pro Micros but with top-mount USB-C (makes it ~ 1 mm taller than MicroUSB versions, about 1.6+3.2=4.8 mm overall, connector takes 3.2 mm so you can't use it with the Japanese 2.5mm con-through headers). Only comes in blue color up to date. The board is also ~ 2 mm longer to account for the USB-C connector.
+There are also USB-C boards, fully compatible with black Pro Micros but with top-mount USB-C (makes it ~ 1 mm taller than MicroUSB versions, about 1.6+3.2=4.8 mm overall, connector takes 3.2 mm so you can't use it with the Japanese 2.5mm con-through headers). Only comes in blue color up to date. The board is also ~ 2 mm longer to account for the USB-C connector.
 
 * https://www.aliexpress.com/item/1005003227933812.html
 
@@ -662,6 +656,12 @@ Recent board, mass produced, fully compatible with black Pro Micros but with top
 
 Note that Purple Pro Micros with USB-C (Blue probably too) are incompatible with Japanese Con-Through (spring) pins, see
 [[Sockets#spring-pin-headers]].
+
+Large ugly USB-C boards don't support C-C cables, see https://github.com/joric/jorne/issues/19
+
+* https://www.aliexpress.com/item/32840365436.html
+
+![](https://user-images.githubusercontent.com/852547/273964723-6b5bf727-3921-4935-80b6-061aff83c186.png)
 
 ### Elite-C
 
