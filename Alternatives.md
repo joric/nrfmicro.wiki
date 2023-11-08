@@ -657,7 +657,7 @@ There are also USB-C boards, fully compatible with black Pro Micros but with top
 Note that Purple Pro Micros with USB-C (Blue probably too) are incompatible with Japanese Con-Through (spring) pins, see
 [[Sockets#spring-pin-headers]].
 
-Large ugly USB-C boards don't support C-C cables, see https://github.com/joric/jorne/issues/19
+Larger USB-C boards don't have 5.1K pull-downs so they don't support C-C cables, see https://github.com/joric/jorne/issues/19
 
 * https://www.aliexpress.com/item/32840365436.html
 
