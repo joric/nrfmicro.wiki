@@ -631,7 +631,7 @@ Dingcheng|50000	|96	|39	|4.9	|96.5	|13	|13
 Raytac	|-	|-	|-	|-	|-	|10.5	|-
 ShenzhenWireless-Tag|3000|9|2|5|96.2	        |18.4   |18.4
 
-## Non-wireless commercial boards
+## Wired commercial boards
 
 This section is for reference
 
@@ -723,7 +723,7 @@ $6 a piece including shipping/fees from 3 different vendors. Not bad._
 
 You could also try [STM32F030F4P6](https://www.aliexpress.com/item/1005001394707028.html), [CKS32F030F4P6](https://www.aliexpress.com/item/4001111127571.html), [CS32F103RBT6](https://www.aliexpress.com/item/32995168104.html) and related MCUs, they cost about $0.4 a pcs.
 
-## Non-wireless open-source boards
+## Wired open-source boards
 
 ### Goldfish
 
