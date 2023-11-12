@@ -246,7 +246,7 @@ Super cool guide by @ebastier (features Holyiot 18010 and overdischarge protecti
 
 There's a working ZMK firmware for HHKB Pro 2 and nicenano (possibly nRFMicro too if you change the shield):
 
-* https://github.com/kanru/hhkb-zmk (renamed repo)
+* **New!** _I got the prototype board from @4pplet and I got it working. I figured out how to make Zephyr out-of-tree modules and define gpio nexus nodes in devicetree. Now the code is pushed to the renamed repo https://github.com/kanru/hhkb-zmk and most of the HHKB Pro2 kscan code is extracted to its own shield that can be reused by any boards easily._ ([discord](https://discord.com/channels/719497620560543766/781271311455748136/1173181698851225601))
 * https://github.com/kanru/hhkb-nicenano-zmk (ZMK HHKB Pro 2 firmware for nicenano 2.0)
 * https://github.com/joric/qmk/wiki/hhkb_ble (My take on HHKB Pro 2 QMK firmware/nRFMicro)
 
