@@ -246,6 +246,7 @@ Super cool guide by @ebastier (features Holyiot 18010 and overdischarge protecti
 
 There's a working ZMK firmware for HHKB Pro 2 and nicenano (possibly nRFMicro too if you change the shield):
 
+* https://github.com/kanru/hhkb-zmk (renamed repo)
 * https://github.com/kanru/hhkb-nicenano-zmk (ZMK HHKB Pro 2 firmware for nicenano 2.0)
 * https://github.com/joric/qmk/wiki/hhkb_ble (My take on HHKB Pro 2 QMK firmware/nRFMicro)
 
