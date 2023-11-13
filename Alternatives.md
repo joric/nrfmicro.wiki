@@ -33,11 +33,15 @@ More pictures: https://imgur.com/a/WVsA1NP
 
 #### SuperMini NRF52840 XIAO
 
-I don't quite know how to call it (name pending) it's also called SuperMini NRF52840 but in [[XIAO|#seeeduino-xiao]] form factor. Costs about the same as big SuperMini.
+I don't quite know how to call it (name pending) it's also called SuperMini NRF52840 but in [[#seeeduino-xiao|XIAO]] form factor. Costs about the same as big SuperMini.
 
 * https://aliexpress.com/item/1005006064293401.html
 
 ![Screenshot 2023-11-13 213508](https://github.com/joric/nrfmicro/assets/852547/ce8e1e0a-0850-4f26-85ee-3f1c4244b3f6)
+
+![S45d49603df694fcdbb6da829e60e1c13j](https://github.com/joric/nrfmicro/assets/852547/aff60d45-6c29-40dc-9d7a-35b80324fccb)
+![S82aa3c8d07784c10b9c2ef50d044606dv](https://github.com/joric/nrfmicro/assets/852547/0292a34c-c31a-450a-9a93-490e727d07d4)
+
 
 ### 52840nano
 
