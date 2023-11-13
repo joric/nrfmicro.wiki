@@ -144,7 +144,7 @@ Also see (untested):
 * https://github.com/AfterEarthLTD/Solder-Reflow-Plate (PCB hotplate, aka hotbed, [video](https://youtu.be/QarizoUnRfk))
 * https://aliexpress.com/wholesale?SearchText=mhp30 Miniware MHP30 hotplate (30x30 mm, ~$100)
 
-Also there's MHP30 clone with a larger area but it costs 10x less, may be good:
+Also there's MHP30 clone with a larger area but it costs 10x less (untested), may be good:
 
 * https://aliexpress.com/item/1005005982970654.html ($10)
 
