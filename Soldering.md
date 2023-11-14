@@ -150,6 +150,11 @@ Also there's MHP30 clone with a larger area but it costs 10x less (untested), ma
 
 ![Ae5a64807a25e4d898ad655c64a0e0b25c](https://github.com/joric/nrfmicro/assets/852547/c52bcb0c-5553-4d75-98dd-8e7dbb4fba73)
 
+Reviews:
+
+* https://youtu.be/ExcY5Aqhq5w
+* https://youtu.be/oJUh5mUzVkE
+
 ## Solder and Flux
 
 * My solder: Indium 500g, 0.5 mm, 62% tin, 36% lead, 2% silver (SN62/PB36/AG2), made in USA.
