@@ -31,7 +31,7 @@ Workarounds:
 
 More pictures: https://imgur.com/a/WVsA1NP
 
-#### SuperMini NRF52840 XIAO
+### SuperMini NRF52840 XIAO
 
 I don't quite know how to call it (name pending) it's also called SuperMini NRF52840 but in [[XIAO|Alternatives#seeeduino-xiao]] form factor (more specific, RP2040, note the bottom row of pins). Costs about the same as a Pro Micro-sized SuperMini.
 
@@ -42,6 +42,13 @@ I don't quite know how to call it (name pending) it's also called SuperMini NRF5
 ![S45d49603df694fcdbb6da829e60e1c13j](https://github.com/joric/nrfmicro/assets/852547/aff60d45-6c29-40dc-9d7a-35b80324fccb)
 ![S82aa3c8d07784c10b9c2ef50d044606dv](https://github.com/joric/nrfmicro/assets/852547/0292a34c-c31a-450a-9a93-490e727d07d4)
 
+### nRF52840 Core Board
+
+Something obscure from the same seller (ICBuy). Costs the same as Supermini nRF52840. Claims to support ZMK (NRF52840 Core, Bluetooth module with ZMK support Tool IO Full Lead Out)
+
+* https://aliexpress.com/item/1005006208113251.html 
+
+![nRF52840 Core Board](https://github.com/joric/nrfmicro/assets/852547/07433f05-5788-4d1a-8ed6-2a2e57a55c14)
 
 ### 52840nano
 
