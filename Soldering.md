@@ -147,13 +147,10 @@ Also see (untested):
 Also there's MHP30 clone with a larger area but it costs 10x less (untested), may be good (needs 20V PD):
 
 * https://aliexpress.com/item/1005005982970654.html ($10)
-
-![Ae5a64807a25e4d898ad655c64a0e0b25c](https://github.com/joric/nrfmicro/assets/852547/c52bcb0c-5553-4d75-98dd-8e7dbb4fba73)
-
-Reviews:
-
 * https://youtu.be/ExcY5Aqhq5w
 * https://youtu.be/oJUh5mUzVkE
+
+![Ae5a64807a25e4d898ad655c64a0e0b25c](https://github.com/joric/nrfmicro/assets/852547/c52bcb0c-5553-4d75-98dd-8e7dbb4fba73)
 
 ## Solder and Flux
 
