@@ -1,4 +1,4 @@
-Most keyboards are [Pro Micro-based](https://mechdb.net/keyboards?controller=Pro%20Micro), so I emphasize on that, but the smaller the board the more space for the battery.
+Most keyboards are [Pro Micro-based](https://mechdb.net/keyboards?controller=Pro%20Micro), so I emphasize on that, but the smaller the board - the more space for the battery.
 
 ## Pro Micro Compatible
 
