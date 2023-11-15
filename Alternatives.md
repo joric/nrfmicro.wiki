@@ -33,7 +33,7 @@ Workarounds:
 
 More pictures: https://imgur.com/a/WVsA1NP
 
-Power draw by @Lucordes ([discord](https://discord.com/channels/675924128108118016/718847575234445453/1174284159309598731)):
+Supermini power draw by @Lucordes ([discord](https://discord.com/channels/675924128108118016/718847575234445453/1174284159309598731)):
 
 |  Power draw ua  |  psu     |  Resistor  |  state        |  side   |
 |:----------------|:---------|:-----------|:--------------|:--------|
@@ -54,9 +54,8 @@ Vcc battery 3.46V
 Custom PSU xc6220
 Custom resistor 10Mohm
 
-Right custom custom normal 200ua to 100ua
-
 Nice Nano
+
 | Power draw ua | psu   | Resistor | state  | side |
 | ------------- | ----- | -------- | ------ | ---- |
 | 380           | stock |
