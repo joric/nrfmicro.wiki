@@ -147,20 +147,6 @@ Attaching to Remote target
 warning: while parsing target description: no element found                           
 warning: Could not load XML target description; ignoring                              
 PC register is not available                                                          
-(gdb) mon help                                                                        
-General commands:                                                                     
-        version -- Display firmware version info                                      
-        help -- Display help for monitor commands                                     
-        jtag_scan -- Scan JTAG chain for devices                                      
-        swdp_scan -- Scan SW-DP for devices                                           
-        targets -- Display list of available targets                                  
-        morse -- Display morse error message                                          
-        halt_timeout -- Timeout (ms) to wait until Cortex-M is halted: (Default 2000) 
-        connect_srst -- Configure connect under SRST: (enable|disable)                
-        hard_srst -- Force a pulse on the hard SRST line - disconnects target         
-        traceswo -- Start trace capture [(baudrate) for async swo]                    
-Nordic nRF52 Access Port specific commands:                                           
-        erase_mass -- Erase entire flash memory                                       
 (gdb) mon erase_mass                                                                  
 (gdb) quit                                              
 A debugging session is active.                          
