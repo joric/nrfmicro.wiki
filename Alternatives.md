@@ -35,7 +35,7 @@ More pictures: https://imgur.com/a/WVsA1NP
 
 ### SuperMini NRF52840 XIAO
 
-I don't quite know how to call it (name pending) it's also called SuperMini NRF52840 but in [[XIAO|Alternatives#seeeduino-xiao]] form factor (more specific, RP2040, note the bottom row of pins). Costs about the same as a Pro Micro-sized SuperMini. Untested.
+I don't quite know how to call it (name pending) it's also called SuperMini NRF52840 but in [[XIAO|Alternatives#seeeduino-xiao]] form factor (more specific, RP2040, note the bottom row of pins). Costs about the same as a Pro Micro-sized SuperMini. It's NOT compatible with XIAO BLE layout. Untested.
 
 * https://aliexpress.com/item/1005006064293401.html
 
