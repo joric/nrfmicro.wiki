@@ -33,6 +33,34 @@ Workarounds:
 
 More pictures: https://imgur.com/a/WVsA1NP
 
+Power draw by @Lucordes ([discord](https://discord.com/channels/675924128108118016/718847575234445453/1174284159309598731)):
+
+|  Power draw ua  |  psu     |  Resistor  |  state        |  side   |
+|:----------------|:---------|:-----------|:--------------|:--------|
+|  3500           |  stock   |  stock     |  normal       |  left   |
+|  2500           |  custom  |  stock     |  normal       |  left   |
+|  605            |  stock   |  stock     | deepsleep     |  left   |
+|  665            |  custom  |  stock     | deepsleep     |  left   |
+|  260            |  stock   |  stock     |  normal       |  right  |
+|  570            |  stock   |  stock     | deepsleep     |  right  |
+|             120 | stock    | custom     | normal/typing | right   |
+|             100 | stock    | custom     | normal        | right   |
+|             2.5 | stock    | custom     | deepsleep     | right   |
+|            2500 | custom   | custom     | normal        | left    |
+|              54 | custom   | custom     | deepsleep     | left    |
+
+Vcc battery 3.46V
+
+Custom PSU xc6220
+Custom resistor 10Mohm
+
+Right custom custom normal 200ua to 100ua
+
+Nice Nano
+| Power draw ua | psu   | Resistor | state  | side |
+| ------------- | ----- | -------- | ------ | ---- |
+| 380           | stock |
+
 ### SuperMini NRF52840 XIAO
 
 I don't quite know how to call it (name pending) it's also called SuperMini NRF52840 but in [[XIAO|Alternatives#seeeduino-xiao]] form factor (more specific, RP2040, note the bottom row of pins). Costs about the same as a Pro Micro-sized SuperMini. It's NOT compatible with XIAO BLE layout. Untested.
