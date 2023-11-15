@@ -6,7 +6,7 @@ This is a DIY drop-in Pro Micro controller replacement for converting wired [Pro
 * Wiki articles in reading order: [[Releases]], [[Alternatives]], [[Soldering]], [[Bootloader]], [[ZMK]], [[Pinout]], [[Batteries]], [[Sockets]], [[PCBA]].
 * **New!** [[SuperMini NRF54840|Alternatives#supermini-nrf52840]] Similar to Nice!nano V2, supports nice_nano_v2 ZMK shield, costs $5 ([Aliexpress](https://aliexpress.ru/wholesale?SearchText=supermini+nrf52840&spellChecked=true&SortType=total_tranpro_desc)).
 
-Also check out my [Jorne Keyboard Wiki](https://github.com/joric/jorne/wiki). Also see [Dao Choc BLE Keyboard](https://github.com/yumagulovrn/dao-choc-ble), [Skean](https://github.com/krikun98/Skean), [Jorian 840](https://github.com/krikun98/jorian840) for the integrated controller.
+Also check out my [Jorne Keyboard Wiki](https://github.com/joric/jorne/wiki). Also see [Dao Choc BLE Keyboard](https://github.com/yumagulovrn/dao-choc-ble), [Jorian 840](https://github.com/krikun98/jorian840), [Skean](https://github.com/krikun98/Skean) for the integrated controller.
 
 ![nRFMicro-1.2 with shield removed](https://user-images.githubusercontent.com/852547/136052828-7e8c5e5a-bf60-4805-b5f9-ffaaf6725221.jpg)
 _[nRFMicro-1.2](https://github.com/joric/nrfmicro/wiki/Archive#nrfmicro-12) (internal LDO version) with shield removed_
