@@ -1,3 +1,5 @@
+Most keyboards are [Pro Micro-based](https://mechdb.net/keyboards?controller=Pro%20Micro), so I emphasize on that, but [[XIAO|Alternatives#seeeduino-xiao]] boards are getting popular as well.
+
 ## Pro Micro Compatible
 
 ### SuperMini NRF52840
