@@ -487,7 +487,7 @@ A module that reuses M2-connectors. Not compatible with an actual M2 as it doesn
 
 ## Modules
 
-### Supermini nRF52840 Core Board
+### nRF52840 Core Board
 
 Something obscure from the seller of Supermini ICBuy. Costs the same as Supermini nRF52840. Claims to support ZMK (NRF52840 Core, Bluetooth module with ZMK support Tool IO Full Lead Out). Untested.
 
