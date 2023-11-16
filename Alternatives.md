@@ -319,6 +319,7 @@ Example keyboards:
 
 * https://github.com/lehmanju/corne-xiao
 * https://github.com/PJE66/hummingbird
+* https://github.com/ergonautkb/one
 
 #### Seeduino XIAO BLE (Sense)
 
