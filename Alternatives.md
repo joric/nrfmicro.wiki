@@ -33,7 +33,7 @@ Workarounds:
 
 More pictures: https://imgur.com/a/WVsA1NP
 
-Also board from this manufacturer: [[SuperMini XIAO|Alternatives#supermini-nrf52840-xiao]], [[nRF52840 Core Board|Alternatives#nrf52840-core-board]]
+Also from this manufacturer: [[SuperMini XIAO|Alternatives#supermini-nrf52840-xiao]], [[nRF52840 Core Board|Alternatives#nrf52840-core-board]]
 
 ### 52840nano
 
