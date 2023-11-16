@@ -311,7 +311,7 @@ It's also uses global 3.3V power and apparently overclocked at 16 MHz because NR
 
 ## Non Pro Micro Compatible
 
-### Seeeduino XIAO
+### XIAO
 
 There are 3 versions: Wired, BLE, BLE Sense. They are really nice, and highly recommended for small split keyboards.
 
