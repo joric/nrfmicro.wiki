@@ -33,25 +33,6 @@ Workarounds:
 
 More pictures: https://imgur.com/a/WVsA1NP
 
-### SuperMini NRF52840 XIAO
-
-I don't quite know how to call it (name pending) it's also called SuperMini NRF52840 but in [[XIAO|Alternatives#seeeduino-xiao]] form factor (more specific, RP2040, note the bottom row of pins). Costs about the same as a Pro Micro-sized SuperMini. It's NOT compatible with XIAO BLE layout. Untested.
-
-* https://aliexpress.com/item/1005006064293401.html
-
-![Screenshot 2023-11-13 213508](https://github.com/joric/nrfmicro/assets/852547/ce8e1e0a-0850-4f26-85ee-3f1c4244b3f6)
-
-![S45d49603df694fcdbb6da829e60e1c13j](https://github.com/joric/nrfmicro/assets/852547/aff60d45-6c29-40dc-9d7a-35b80324fccb)
-![S82aa3c8d07784c10b9c2ef50d044606dv](https://github.com/joric/nrfmicro/assets/852547/0292a34c-c31a-450a-9a93-490e727d07d4)
-
-### nRF52840 Core Board
-
-Something obscure from the same seller (ICBuy). Costs the same as Supermini nRF52840. Claims to support ZMK (NRF52840 Core, Bluetooth module with ZMK support Tool IO Full Lead Out). Untested.
-
-* https://aliexpress.com/item/1005006208113251.html 
-
-![nRF52840 Core Board](https://github.com/joric/nrfmicro/assets/852547/07433f05-5788-4d1a-8ed6-2a2e57a55c14)
-
 ### 52840nano
 
 Something obscure from Taobao. Sometimes referred as SuperMini NRF52840, but it's 52840nano, a different board from a different manufacturer. Features LPS BMCU3 (LP4057 Battery Management Chip in SOT23-6), a small 6-pin ESD protection chip and no external LDO (routes VDDH voltage directly to EXT_VCC). Works with nice_nano_v2 shield.
@@ -399,6 +380,18 @@ More photos:
 ![photo_2023-03-08_14-32-10](https://user-images.githubusercontent.com/852547/225121239-b73ef374-222b-4268-90de-8dfc3d009d11.jpg)
 ![photo_2023-03-10_18-03-33](https://user-images.githubusercontent.com/852547/225121240-03015b38-d5fe-4abe-bcf2-0660927d2f40.jpg)
 
+#### SuperMini NRF52840 XIAO
+
+I don't quite know how to call it (name pending) it's also called SuperMini NRF52840 but in [[XIAO|Alternatives#seeeduino-xiao]] form factor (more specific, RP2040, note the bottom row of pins). Costs about the same as a Pro Micro-sized SuperMini. It's NOT compatible with XIAO BLE layout. Untested.
+
+* https://aliexpress.com/item/1005006064293401.html
+
+![Screenshot 2023-11-13 213508](https://github.com/joric/nrfmicro/assets/852547/ce8e1e0a-0850-4f26-85ee-3f1c4244b3f6)
+
+![S45d49603df694fcdbb6da829e60e1c13j](https://github.com/joric/nrfmicro/assets/852547/aff60d45-6c29-40dc-9d7a-35b80324fccb)
+![S82aa3c8d07784c10b9c2ef50d044606dv](https://github.com/joric/nrfmicro/assets/852547/0292a34c-c31a-450a-9a93-490e727d07d4)
+
+
 ### Adafruit ItsyBitsy nRF52840 Express
 
 * https://www.adafruit.com/product/4481
@@ -493,6 +486,14 @@ A module that reuses M2-connectors. Not compatible with an actual M2 as it doesn
 
 
 ## Modules
+
+### Supermini nRF52840 Core Board
+
+Something obscure from the seller of Supermini ICBuy. Costs the same as Supermini nRF52840. Claims to support ZMK (NRF52840 Core, Bluetooth module with ZMK support Tool IO Full Lead Out). Untested.
+
+* https://aliexpress.com/item/1005006208113251.html 
+
+![nRF52840 Core Board](https://github.com/joric/nrfmicro/assets/852547/07433f05-5788-4d1a-8ed6-2a2e57a55c14)
 
 ### E73-2G4M08S1C
 
