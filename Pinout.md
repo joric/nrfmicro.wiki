@@ -204,7 +204,7 @@ nRF52840 can use either internal LDO (LDO mode) or internal DC-DC (HV mode). The
 
 ![image](https://github.com/joric/nrfmicro/assets/852547/565ad73c-409c-44e2-8959-af3982ce5bc3)
 
-Some modules (e.g. Holyot) don't have VDDH pin so you can't use internal LDO, you have to use external LDO on VDD pin.
+Some modules (e.g. Holyot) don't even have VDDH pin routed out, they only have VDD, so you're limited to external LDO.
 
 ## References
 
