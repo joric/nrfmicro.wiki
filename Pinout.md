@@ -201,7 +201,7 @@ nRF52840 can use either external LDO (VDD mode), internal LDO (LDO mode) or inte
 
 * VDD mode needs VDD pin (1.8-3.6V).
 * Internal LDO mode needs VDDH pin (1.8-5.5V). Core voltage is set in firmware, 1.8V (default) - 3.6V.
-* High voltage mode needs VDDH pin, DCCH pin, 10uH inductor and BOARD_ENABLE_DCDC_HV enabled in firmware.
+* High voltage mode needs VDDH pin, DCCH pin, 10uH inductor and BOARD_ENABLE_DCDC_HV set in firmware.
 
 ![image](https://github.com/joric/nrfmicro/assets/852547/565ad73c-409c-44e2-8959-af3982ce5bc3)
 
