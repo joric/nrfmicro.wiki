@@ -199,8 +199,8 @@ So it would still need PCB mod (or a wire jumper) and a firmware patch (there's 
 
 nRF52840 can use either external LDO (VDD mode), internal LDO (LDO mode) or internal DC-DC (HV mode). 
 
-* External LDO mode is powered via VDD pin (1.8-3.6V).
-* Internal LDO mode is powered via VDDH pin (1.8-5.5V). Core voltage is set in firmware, 1.8V (default) - 3.6V.
+* External LDO mode needs VDD pin (1.8-3.6V).
+* Internal LDO mode needs VDDH pin (1.8-5.5V). Core voltage is set in firmware, 1.8V (default) - 3.6V.
 * High voltage mode needs VDDH pin, 10uH inductor on DCCH pin and BOARD_ENABLE_DCDC_HV enabled in firmware.
 
 ![image](https://github.com/joric/nrfmicro/assets/852547/565ad73c-409c-44e2-8959-af3982ce5bc3)
