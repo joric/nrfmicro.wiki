@@ -195,7 +195,7 @@ Since pad 1 - P1.11 is NC - Not Connected on E73-2G4M08S1E, you can add a connec
 
 So it would still need PCB mod (or a wire jumper) and a firmware patch (there's also too little Flash). ZMK support was added just recently.
 
-### High Voltage mode
+### Internal LDO
 
 nRF52840 can use either internal LDO (LDO mode) or internal DC-DC (HV mode).
 
