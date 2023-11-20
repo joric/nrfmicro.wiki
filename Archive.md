@@ -54,9 +54,13 @@ Due to the low 1.8V core voltage we can't use regular onboard LED, voltage drop 
 
 #### Internal regulator issues
 
-The internal regulator power is up to 25 mA. If you use it as VCC for RGB keyboards (up to 500mA) it will probably burn. One could just pass through the lipo to the keyboard LEDs and OLED screens. 3-5V range should be fine.
+There's no regulator on the board, meaning VCC output is unregulated 3-5V from the battery/USB selector.
+
+The internal regulator (usually set to 1.8V core) power is up to 25 mA. If you use it as VCC for RGB keyboards (up to 500mA) it will probably burn. One could just pass through the lipo to the keyboard LEDs and OLED screens. 3-5V range should be fine.
 
 * https://devzone.nordicsemi.com/f/nordic-q-a/44051/nrf52840-internal-regulated-power-supply
+
+Also see [[Pinout]] for details.
 
 #### Power Switch issues
 
