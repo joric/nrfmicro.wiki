@@ -211,7 +211,7 @@ It seems there's no real benefits in using internal LDO vs DC-DC, the latter bet
 
 ![image](https://github.com/joric/nrfmicro/assets/852547/565ad73c-409c-44e2-8959-af3982ce5bc3)
 
-Some modules (e.g. Holyot) don't have VDDH pin so you can't use internal LDO or internal DC-DC.
+Some modules (e.g. Holyot) don't have VDDH pin so you can't use neither internal LDO nor internal DC-DC.
 
 ## References
 
