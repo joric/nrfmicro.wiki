@@ -52,7 +52,9 @@ Due to the low 1.8V core voltage we can't use regular onboard LED, voltage drop 
 
 **Upd. 0603 blue LED consumes 0.694 mA via 1K resistor with 3.3V core voltage, green LED consumes 0.910 mA.**
 
-#### Internal regulator issues
+#### Internal LDO issues
+
+nRFMicro schematics supposed to work in High Voltage Mode (there's 10 uH inductor), but internal DC-DC is not enabled since BOARD_ENABLE_DCDC_HV is not enabled in firmware so it uses internal LDO instead of DC-DC.
 
 There's no regulator on the board, meaning VCC output is unregulated 3-5V from the battery/USB selector.
 
