@@ -207,7 +207,7 @@ nRF52840 can use either external LDO (VDD mode), internal LDO (LDO mode) or inte
 
 If you don't have 10uH inductor just use internal LDO mode and leave DDCH and VDD pins hanging. There is no upside in using HV mode (DC-DC). It handles high load spikes better but we don't really need that if we power high current components (OLED/RGB) separately (via a separate power bus). Internal regulators only support up to 25 mA.
 
-Some modules (e.g. Holyot) don't have neither DCCH/VDDH pins (VDDH is shorted to VDD), so you have to use an external LDO.
+Some modules (e.g. Holyot) don't have neither DCCH nor VDDH pins, so you have to use an external LDO.
 
 nRFMicro 1.4 historically uses external LDO mode schematics, but it's up to change in future versions.
 
