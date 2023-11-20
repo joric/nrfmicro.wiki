@@ -206,6 +206,8 @@ It seems there's no real benefits in using DC-DC, it better handles high load sp
 
 ![image](https://github.com/joric/nrfmicro/assets/852547/565ad73c-409c-44e2-8959-af3982ce5bc3)
 
+You only need VDDH pin for the internal LDO mode, you don't need DCCH pin and an inductor for that.
+
 Some modules (e.g. Holyot) don't have VDDH pin so you can't use internal LDO, you have to use external LDO on VDD pin.
 
 ## References
