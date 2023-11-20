@@ -199,9 +199,8 @@ So it would still need PCB mod (or a wire jumper) and a firmware patch (there's 
 
 Let's clear up some things about HV mode vs LDO mode.
 
-nRF52840 can use either internal LDO (internal LDO mode) or internal DC-DC (high voltage mode).
+nRF52840 can use either an external 3.3V on VDD pin or internal LDO (LDO mode) or internal DC-DC (HV mode).
 
-* Normal voltage mode - VDD pin (up to 3.3V, requires external LDO for Li-Po batteries)
 * Internal DC-DC mode - VDDH pin (up to 5.5V, needs 10 uH between DCCH and VCC, needs BOARD_ENABLE_DCDC_HV)
 * Internal LDO mode - VDDH pin (up to 5.5V, no inductor needed)
 
