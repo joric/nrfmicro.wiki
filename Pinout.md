@@ -197,7 +197,7 @@ So it would still need PCB mod (or a wire jumper) and a firmware patch (there's 
 
 ### High Voltage mode
 
-There's no need in using an external LDO. nRF52840 can use either internal LDO (LDO mode) or internal DC-DC (HV mode).
+nRF52840 can use either internal LDO (LDO mode) or internal DC-DC (HV mode).
 
 It seems there's no real benefits in using DC-DC, it better handles high load spikes but we don't really need that if we power high current components (OLED/RGB) separately.
 
@@ -206,7 +206,7 @@ It seems there's no real benefits in using DC-DC, it better handles high load sp
 
 ![image](https://github.com/joric/nrfmicro/assets/852547/565ad73c-409c-44e2-8959-af3982ce5bc3)
 
-Some modules (e.g. Holyot) don't have VDDH pin so you can't use neither internal LDO nor internal DC-DC.
+Some modules (e.g. Holyot) don't have VDDH pin so you can't use internal LDO, you have to use 3.3V source on VDD pin.
 
 ## References
 
