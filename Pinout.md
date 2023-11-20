@@ -199,7 +199,7 @@ So it would still need PCB mod (or a wire jumper) and a firmware patch (there's 
 
 nRF52840 can use either internal LDO (LDO mode) or internal DC-DC (HV mode). There are no real benefits in using DC-DC. It better handles high load spikes but we don't really need that if we power high current components (OLED/RGB) separately.
 
-* Internal LDO mode needs VDDH pin (just route VUSB or battery there).
+* Internal LDO mode needs VDDH pin (just route VUSB or battery there). It's the best choice in most cases.
 * High voltage mode needs VDDH pin, 10uH inductor on DCCH pin and BOARD_ENABLE_DCDC_HV enabled in firmware.
 
 ![image](https://github.com/joric/nrfmicro/assets/852547/565ad73c-409c-44e2-8959-af3982ce5bc3)
