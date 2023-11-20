@@ -207,7 +207,7 @@ nRF52840 can use either external LDO (VDD mode), internal LDO (LDO mode) or inte
 
 There are no real benefits in using DC-DC. It better handles high load spikes but we don't really need that if we power high current components (OLED/RGB) separately.
 
-Some modules (e.g. Holyot) don't have neither DCCH nor VDDH pins, so you have to power them via VDD pin (1.8-3.3V).
+Some modules (e.g. Holyot) don't have neither DCCH nor VDDH pins, so you have to power them via VDD pin.
 
 ## References
 
