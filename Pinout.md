@@ -199,15 +199,15 @@ So it would still need PCB mod (or a wire jumper) and a firmware patch (there's 
 
 nRF52840 can use either external LDO (VDD mode), internal LDO (LDO mode) or internal DC-DC (HV mode). 
 
-* External LDO mode uses VDD pin (1.8-3.6V).
-* Internal LDO mode uses VDDH pin (1.8-5.5V). Core voltage is set in firmware, 1.8V (default) - 3.3V.
+* External LDO mode uses VDD pin shorted with VDDH pin (1.8-3.6V).
+* Internal LDO mode uses VDDH pin only (1.8-5.5V). Core voltage is set in firmware, 1.8V (default) - 3.3V.
 * High Voltage mode uses VDDH pin, DCCH pin, 10uH inductor and BOARD_ENABLE_DCDC_HV set in firmware.
 
 ![image](https://github.com/joric/nrfmicro/assets/852547/565ad73c-409c-44e2-8959-af3982ce5bc3)
 
 If you don't have 10uH inductor just use internal LDO mode and leave DDCH and VDD pins hanging. There is no upside in using HV mode (DC-DC). It handles high load spikes better but we don't really need that if we power high current components (OLED/RGB) separately (via a separate power bus). Internal regulators only support up to 25 mA.
 
-Some modules (e.g. Holyot) don't have neither DCCH nor VDDH pins, so you have to use an external LDO.
+Some modules (e.g. Holyot) don't have neither DCCH/VDDH pins (VDDH is shorted to VDD), so you have to use an external LDO.
 
 nRFMicro 1.4 historically uses external LDO mode schematics, but it's up to change in future versions.
 
