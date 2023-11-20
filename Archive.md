@@ -24,7 +24,7 @@ This is the only board that uses internal nRF5x voltage regulator (VDDH mode). T
 
 Note CHG_EN (the proper name would be STAT_PIN) does NOT enable or disable the TP4054 or MCP73831/2 charger, it only matters for MCP73811 (rare digital charger). You can forget about this pin if you're using TP4054, the only charger pin that matters is CHG_PROG aka PROG_PIN (same method as in 1.3, except there's no pulldown resistor, so it's either float or pull-down with internal 13K, never zero).
 
-### High Voltage mode in 1.2
+### High Voltage mode
 
 This board uses high voltage mode (it is a Nordic term meaning we're using 5V directly from USB, without an external voltage regulator, there's an internal one in the MCU, usually set to 1.8V). There's no regulator on the board, meaning VCC output is unregulated 3-5V from the battery/USB selector. I can't use internal regulator for VCC output because it's only 25 mA and it won't fly with RGB LEDs.
 
