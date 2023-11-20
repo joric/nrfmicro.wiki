@@ -205,7 +205,7 @@ nRF52840 can use either external LDO (VDD mode), internal LDO (LDO mode) or inte
 
 ![image](https://github.com/joric/nrfmicro/assets/852547/565ad73c-409c-44e2-8959-af3982ce5bc3)
 
-There are no real benefits in using DC-DC. It better handles high load spikes but we don't really need that if we power high current components (OLED/RGB) separately (e.g. via a separate power bus with an extra 3.3V LDO).
+There are no real benefits in using DC-DC. It better handles high load spikes but we don't really need that if we power high current components (OLED/RGB) separately (via a separate power bus). Internal regulator only supports up to 25 mA.
 
 Some modules (e.g. Holyot) don't have neither DCCH nor VDDH pins, so you have to add an external LDO.
 
