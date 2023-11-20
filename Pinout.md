@@ -206,11 +206,10 @@ Note you don't need 10 uH inductor for the internal LDO mode, it's DC-DC mode on
 
 It seems there's no real benefits in using internal LDO vs DC-DC, the latter better handles high load spikes but we don't really need that if we power high current components (OLED/RGB) separately.
 
+* Internal LDO mode only needs VDDH pin (just route VUSB or battery there).
 * High voltage mode needs VDDH pin, 10uH inductor on DCCH pin and BOARD_ENABLE_DCDC_HV enabled in firmware.
 
 ![image](https://github.com/joric/nrfmicro/assets/852547/565ad73c-409c-44e2-8959-af3982ce5bc3)
-
-* Internal LDO mode only needs VDDH pin (just route VUSB or battery there).
 
 Some modules (e.g. Holyot) don't have VDDH pin so you can't use internal LDO or internal DC-DC.
 
