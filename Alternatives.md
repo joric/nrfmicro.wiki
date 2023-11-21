@@ -27,7 +27,7 @@ Issues:
 
 Workarounds:
 
-* It's possible to reduce leak by replacing the selector pull-up resistor from 5.1K to 10M as on n!n. Looks like they reused 5.1K resistors there to save on parts, see https://t.me/devAlphaSierra/460. Desoldering the resistor brings quiescent current from over 700uA to under 20uA. Desolder resistor on the picture and/or replace it with 10M (see n!n 2 schematics). It's to prevent floating, it's not really needed, and it's confirmed to work fine without the resistor. Also see ZMK discord [here](https://discord.com/channels/719497620560543766/1157825408130101349/1168742350680494101).
+* It's possible to reduce leak by replacing the selector pull-up resistor from 5.1K to 10M as on n!n. Looks like they reused 5.1K resistors there to save on parts, see https://t.me/devAlphaSierra/460. Desoldering the resistor brings quiescent current from over 700uA to under 20uA. Desolder resistor on the picture and/or replace it with 10M (see n!n 2 schematics). It's confirmed to work fine without the resistor. Also see ZMK discord [here](https://discord.com/channels/719497620560543766/1157825408130101349/1168742350680494101).
 
 ![image](https://github.com/joric/nrfmicro/assets/852547/61df41cd-d453-45be-ab43-694896cd5dce)
 
