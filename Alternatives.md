@@ -31,7 +31,7 @@ Workarounds:
 
 ![image](https://github.com/joric/nrfmicro/assets/852547/61df41cd-d453-45be-ab43-694896cd5dce)
 
-Schematics is essentially the same as Nice!nano V2, but with ESD protection and a different Li-Po charger.
+The rest of the schematics is essentially the same as Nice!nano V2, but with ESD protection and a different Li-Po charger.
 
 More pictures: https://imgur.com/a/WVsA1NP
 
