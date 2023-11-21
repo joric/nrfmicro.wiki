@@ -69,7 +69,7 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 * Q. **Does it support Japanese solderless con-through (spring) pins?**
 * A. Yes. Pin holes are 0.85 mm so they fit snugly (beware of the boards with 1.0+ mm holes, e.g. green Pro Micros).
 * Q. **Why it doesn't use internal LDO or internal DC-DC?**
-* A. There was [nRFMicro 1.2](https://github.com/joric/nrfmicro/wiki/Archive#nrfmicro-12), with issues. I may use internal LDO in future versions (with an external LDO for OLED/RGB).
+* A. There was [nRFMicro 1.2](https://github.com/joric/nrfmicro/wiki/Archive#nrfmicro-12), with issues. I may use HV mode in future versions (with an external LDO for OLED/RGB).
 * Q. **Can I power RGB/OLED via internal nRF52840 LDO or via a GPIO pin?**
 * A. Internal LDO is 25 mA and GPIO is 15 mA, so it's not recommended. Use dedicated power bus (EXT_VCC).
 
