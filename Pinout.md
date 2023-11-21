@@ -209,7 +209,7 @@ If you don't have 10uH inductor just use internal LDO mode and leave DDCH and VD
 
 Some modules (e.g. Holyot) don't have DCCH and VDDH pins, so you have to use an external LDO.
 
-nRFMicro 1.4 historically uses external LDO mode schematics, but it's up to change in future versions.
+nRFMicro 1.4 historically uses external LDO, but it's up to change in future versions.
 
 ## References
 
