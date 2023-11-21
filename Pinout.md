@@ -207,7 +207,7 @@ nRF52840 supports Normal and High Voltage (internal LDO or internal DC-DC) power
 
 If you don't want to add 10uH inductor you can use internal LDO and leave DDCH and VDD pins hanging. There is no much upside in using DC-DC, it handles high load spikes better but we don't really need that if we power high current components (OLED/RGB) separately (via a separate power bus). Internal regulators only support up to 25 mA.
 
-Note that USB won't work from a single VUSB pin, you also have to supply power to the core using methods above.
+Note that USB won't work from a single VUSB pin, you also have to supply power to the core with one of the methods above.
 
 Some modules (e.g. [[Holyot|Alternatives#holyot-yj-18010]]) don't have either DCCH and VDDH pins, so you have to use an external regulator.
 
