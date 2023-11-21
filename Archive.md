@@ -62,7 +62,7 @@ The internal regulator (usually set to 1.8V core) power is up to 25 mA. If you u
 
 * https://devzone.nordicsemi.com/f/nordic-q-a/44051/nrf52840-internal-regulated-power-supply
 
-Also see [[Pinout]] for details.
+Also see [[Pinout#power-pins]] for details.
 
 #### Power Switch issues
 
