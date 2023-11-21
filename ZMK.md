@@ -252,6 +252,8 @@ There's a working ZMK firmware for HHKB Pro 2 and nicenano (possibly nRFMicro to
 
 ![hhkb-nicenano-zmk](https://user-images.githubusercontent.com/852547/179525907-a264173c-3d8a-4136-b62d-0f9a502b0f8a.jpg)
 
+![](https://github.com/kanru/hhkb-zmk/raw/main/docs/images/hhkb_nicenano_v2_Schematics.png)
+
 Disclaimer: there was something along the lines that it powers the entire HHKB switchboard through a GPIO pin in the high power sourcing mode (probably due to the fact that VCC cutoff requires a Kconfig change so you cannot control everything in the overlay). Note that internal LDO is 25 mA max and GPIO power is just 15 mA max. Considering HHKB is a notorious power hog (0.8W, about 1/5 of a laptop) that power configuration probably needs revisiting, maybe adding an adapter PCB and an USB Hub, e.g. FE1.1 as here https://github.com/4pplet/SHKB/releases/tag/A1_lite_mini_bt
 
 ## References
