@@ -211,7 +211,7 @@ Note that USB won't work from a single VUSB pin, you also have to supply power t
 
 Some modules (e.g. [[Holyot|Alternatives#holyot-yj-18010]]) don't have either DCCH and VDDH pins, so you have to use an external regulator.
 
-nRFMicro 1.4 historically uses external LDO, but it's subject to change for the future versions.
+nRFMicro 1.4 historically uses external LDO, but it's a subject to change for the future versions.
 
 ## References
 
