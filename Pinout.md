@@ -201,7 +201,7 @@ nRF52840 supports Normal and High Voltage (internal LDO or internal DC-DC) power
 
 * Normal mode uses VDD pin shorted with VDDH pin. It's usually powered via an external LDO (1.8-3.6V).
 * Internal LDO uses VDDH pin only (1.8-5.5V), you get custom core voltage (1.8V-3.3V) you can adjust in firmware.
-* Internal DC-DC uses VDDH pin, DCCH pin, VDD pin, 10uH inductor and BOARD_ENABLE_DCDC_HV firmware setting.
+* Internal DC-DC uses VDDH, DCCH and VDD pins, 10uH inductor and BOARD_ENABLE_DCDC_HV, it's more efficient than LDO.
 
 ![image](https://github.com/joric/nrfmicro/assets/852547/565ad73c-409c-44e2-8959-af3982ce5bc3)
 
