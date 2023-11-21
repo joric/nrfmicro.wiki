@@ -207,7 +207,7 @@ nRF52840 supports Normal and High Voltage (internal LDO or internal DC-DC) power
 
 If you don't want to add 10uH inductor you can just leave DDCH and VDD pins hanging and use internal LDO. There is no much upside in using DC-DC, it handles high load spikes better but we don't really need that if we power high current components (OLED/RGB) separately (via a separate power bus). Internal regulators only support up to 25 mA.
 
-Some modules (e.g. Holyot) don't have DCCH and VDDH pins, so you have to use external LDO.
+Some modules (e.g. Holyot) don't have either DCCH and VDDH pins, so you have to use external LDO.
 
 nRFMicro 1.4 historically uses external LDO, but it's up to change in future versions.
 
