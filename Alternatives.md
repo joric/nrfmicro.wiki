@@ -37,9 +37,9 @@ Workarounds:
 
 The only piece of the original schematics I got so far is this ([discord](https://discord.com/channels/719497620560543766/1157825408130101349/1175776962644557864), [forum](https://chat.nologo.tech/d/80/5)), it's the original resolution:
 
-The rest of the schematics must be the same as Nice!nano V2, but with ESD protection and a different Li-Po charger.
-
 ![image](https://github.com/joric/nrfmicro/assets/852547/05560237-1097-4598-8443-7dacbcd23dd2)
+
+The rest of the schematics must be the same as Nice!nano V2, but with ESD protection and a different Li-Po charger.
 
 More photos of the board: https://imgur.com/a/WVsA1NP
 
