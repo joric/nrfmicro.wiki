@@ -208,8 +208,9 @@ nRF52840 supports Normal and High Voltage power supply modes. The latter uses ei
 If you don't want to add 10uH inductor you can use internal LDO and leave DCCH and VDD pins hanging. There is no much upside in using DC-DC, it handles high load spikes better but we don't really need that if we power high current components (OLED/RGB) separately (via a separate power bus). Internal regulators only support up to 25 mA.
 
 * Note that USB won't power up from a single VUSB pin, you also have to supply power to the core using methods above.
-* Some modules (e.g. [[Holyot YJ-18010|Alternatives#holyot-yj-18010]]) don't route out DCCH and VDDH pins, so you have to use an external regulator.
-* Some Nordic products (e.g. nRF52833) have no DC-DC and no DCCH pin so you limited to an internal LDO and VDD.
+* Some Nordic products (e.g. nRF52833) have no DC-DC and no DCCH pin so you're limited to an internal LDO and VDD.
+* Some modules (e.g. [[Holyot YJ-18010|Alternatives#holyot-yj-18010]]) don't route out DCCH and VDDH pins, so you're limited to external LDO.
+
 
 nRFMicro 1.4 historically uses external LDO, but it's a subject to change for the future versions.
 
