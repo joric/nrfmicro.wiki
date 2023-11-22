@@ -31,7 +31,7 @@ Issues:
 
 Workarounds:
 
-* It's possible to reduce leak by replacing the selector pull-up resistor from 5.1K to 10M as on n!n. Looks like they reused 5.1K resistors there to save on parts, see https://t.me/devAlphaSierra/460. Also see ZMK discord [here](https://discord.com/channels/719497620560543766/1157825408130101349/1168742350680494101). Desoldering the resistor brings quiescent current from over 700uA to under 20uA. Desolder resistor on the picture and/or replace it with 10M (see n!n 2 schematics). It's confirmed to work fine without the resistor (it's just a pull-up to prevent floating).
+* It's possible to reduce leak by replacing the selector pull-up resistor from 5.1K to 10M as on n!n. Looks like they reused 5.1K resistors there to save on parts, see https://t.me/devAlphaSierra/460 (also see ZMK discord [here](https://discord.com/channels/719497620560543766/1157825408130101349/1168742350680494101)), so when we enable VCC cut-off and set control pin to GND (zero) we get 5.1K from VDDH to GND. Desoldering the resistor brings quiescent current from over 700uA to under 20uA. Desolder resistor on the picture and/or replace it with 10M (see n!n 2 schematics). It's confirmed to work fine without the resistor (it's just a pull-up to prevent floating).
 
 ![image](https://github.com/joric/nrfmicro/assets/852547/61df41cd-d453-45be-ab43-694896cd5dce)
 
