@@ -41,7 +41,7 @@ The only piece of schematics I got so far is this ([discord](https://discord.com
 
 ![image](https://github.com/joric/nrfmicro/assets/852547/05560237-1097-4598-8443-7dacbcd23dd2)
 
-More pictures: https://imgur.com/a/WVsA1NP
+More photos of the board: https://imgur.com/a/WVsA1NP
 
 Also from this manufacturer: [[SuperMini XIAO|Alternatives#supermini-nrf52840-xiao]], [[nRF52840 Core Board|Alternatives#nrf52840-core-board]]
 
