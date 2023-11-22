@@ -212,7 +212,7 @@ If you don't want to add 10uH inductor you can use internal LDO and leave DCCH a
 * Some modules (e.g. [[Holyot YJ-18010|Alternatives#holyot-yj-18010]]) don't route out DCCH and VDDH pins, so you're limited to VDD.
 
 
-nRFMicro 1.4 historically uses external LDO, but it's a subject to change for the future versions.
+nRFMicro 1.4 historically uses VDD (external LDO), but it's a subject to change for the future versions.
 
 ## References
 
