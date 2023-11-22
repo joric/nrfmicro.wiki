@@ -37,6 +37,10 @@ Workarounds:
 
 The rest of the schematics is essentially the same as Nice!nano V2, but with ESD protection and a different Li-Po charger.
 
+The only piece of schematics I got so far is this ([discord](https://discord.com/channels/719497620560543766/1157825408130101349/1175776962644557864), [forum](https://chat.nologo.tech/d/80/5)):
+
+![image](https://github.com/joric/nrfmicro/assets/852547/05560237-1097-4598-8443-7dacbcd23dd2)
+
 More pictures: https://imgur.com/a/WVsA1NP
 
 Also from this manufacturer: [[SuperMini XIAO|Alternatives#supermini-nrf52840-xiao]], [[nRF52840 Core Board|Alternatives#nrf52840-core-board]]
