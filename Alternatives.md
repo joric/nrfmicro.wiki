@@ -10,6 +10,9 @@ Nice!nano V2 compatible. Uses ceramic antenna. Features ESD protection chip, bat
 * http://wiki.icbbuy.com/doku.php?id=developmentboard:nrf52840 wiki (New!)
 * https://redd.it/16q5b2c (Reddit - $6 nice!nano 2.0 compatible MCU)
 * https://www.nologo.tech/product/otherboard/NRF52840.html renamed to "ProMicro NRF52840" since 28 Sep 2023
+* Bootloader update: https://pan.baidu.com/s/11IbfDyghf24xts8tqBz2Nw?pwd=8888 (nicenano bootloader in hex).
+
+They use blinker by default, there's no bootloader update in uf2, so you'd have to use J-Link or something to update.
 
 ![image](https://github.com/joric/nrfmicro/assets/852547/f7cd8efc-45d3-4f3e-aa1c-da8cc2007cb1)
 
