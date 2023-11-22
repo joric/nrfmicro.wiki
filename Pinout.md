@@ -181,7 +181,7 @@ E73-2G4M08S1CX schematic (with the IPEX antenna) is IDENTICAL. Does not need an 
 
 ### E73-2G4M08S1E
 
-nRF52833-based (half the Flash, so no Python). Lacks pin 1.11 so it's not 100% compatible. Also no DCCH so no HV mode.
+nRF52833-based (half the Flash, so no Python). Lacks pin 1.11 so it's not 100% compatible. Also no DCCH so DC-DC mode.
 
 Other changes for nRF52833 module is that 1.10 is now 0.25 (blue led) and 1.13 is now 1.05 (standard gpio).
 
