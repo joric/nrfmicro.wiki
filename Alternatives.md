@@ -12,7 +12,7 @@ Nice!nano V2 compatible. Uses ceramic antenna. Features ESD protection chip, bat
 * https://www.nologo.tech/product/otherboard/NRF52840.html renamed to "ProMicro NRF52840" since 28 Sep 2023
 * https://pan.baidu.com/s/11IbfDyghf24xts8tqBz2Nw?pwd=8888 bootloader update (nicenano bootloader in hex)
 
-They use blinker by default, there's no uf2 update, so you'd have to use J-Link or leave blinker as is.
+They use blinker bootloader by default, there's no uf2 update, so you'd have to use J-Link or leave blinker as is.
 
 ![image](https://github.com/joric/nrfmicro/assets/852547/f7cd8efc-45d3-4f3e-aa1c-da8cc2007cb1)
 
