@@ -9,7 +9,7 @@ Nice!nano V2 compatible. Uses ceramic antenna. Features ESD protection chip, bat
 * Shops: [Taobao](https://item.taobao.com/item.htm?spm=a21dvs.23580594.0.0.1d293d0dUkJbBi&ft=t&id=729260528560) |  [Aliexpress (official)](https://aliexpress.ru/item/1005006035505133.html) | [Aliexpress (cheaper)](https://aliexpress.ru/item/1005006035267231.html) | [Aliexpress (search)](https://aliexpress.ru/wholesale?SearchText=supermini+nrf52840&spellChecked=true&SortType=total_tranpro_desc)
 * http://wiki.icbbuy.com/doku.php?id=developmentboard:nrf52840 wiki (New!)
 * https://redd.it/16q5b2c (Reddit - $6 nice!nano 2.0 compatible MCU)
-* https://www.nologo.tech/product/otherboard/NRF52840.html Supermini has been renamed to "ProMicro NRF52840"
+* https://www.nologo.tech/product/otherboard/NRF52840.html renamed to "ProMicro NRF52840" since 28 Sep 2023
 
 ![image](https://github.com/joric/nrfmicro/assets/852547/f7cd8efc-45d3-4f3e-aa1c-da8cc2007cb1)
 
