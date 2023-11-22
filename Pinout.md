@@ -209,7 +209,7 @@ If you don't want to add 10uH inductor you can use internal LDO and leave DDCH a
 
 * Note that USB won't work from a single VUSB pin, you also have to supply power to the core using methods above.
 * Some Nordic products (e.g. nRF52833) don't have DCCH pin and have no DC-DC so you limited to internal LDO.
-* Some modules (e.g. [[Holyot|Alternatives#holyot-yj-18010]]) don't route out DCCH/VDDH pins and short VDD and VDDH, so you have to use an external regulator.
+* Some modules (e.g. [[Holyot|Alternatives#holyot-yj-18010]]) don't route out DCCH and VDDH pins, so you have to use an external regulator.
 
 nRFMicro 1.4 historically uses external LDO, but it's a subject to change for the future versions.
 
