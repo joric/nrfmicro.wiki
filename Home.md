@@ -127,3 +127,4 @@ nRFMicro 1.2 with 1.6 mm PCB and midmount USB connector, shielding (on the last 
 * https://likipiki.gitlab.io/posts/nrfbuild/ Build guide by @likipiki (russian)
 * https://imgur.com/a/6Q52AY5 highres nRFMicro 1.4 pics (from [Reddit](https://www.reddit.com/r/ru_mechmarket/comments/1112s56/%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0_%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D0%BB%D0%B5%D1%80%D1%8B_nrfmicro_14/))
 * https://github.com/ebastler/zmk-designguide awesome wireless hardware documentation
+* https://kbd.news/Ripping-the-wires-out-of-relics-1800.html
