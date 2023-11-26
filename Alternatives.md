@@ -35,7 +35,7 @@ Workarounds:
 
 ![image](https://github.com/joric/nrfmicro/assets/852547/61df41cd-d453-45be-ab43-694896cd5dce)
 
-Why the resistor leaks? When we enable VCC cut-off and set control pin to GND (zero) we get 5.1K from VDDH to GND, this is about 3.6V/5.1K ~ 0.706 mA just from this resistor alone. It's confirmed to work without the resistor (it is just to prevent floating and disable VCC cut-off when the control pin is uninitialized).
+Why the resistor leaks? When we enable VCC cut-off and set control pin to GND (zero) we get 5.1K from VDDH to GND, this is about 3.6V/5.1K ~ 0.706 mA just from this resistor alone. It's confirmed to work without the resistor (it's there to prevent floating and disable VCC cut-off when the control pin is uninitialized).
 
 The only piece of the original schematics I got so far is this ([discord](https://discord.com/channels/719497620560543766/1157825408130101349/1175776962644557864), [forum](https://chat.nologo.tech/d/80/5)), it's the original resolution:
 
