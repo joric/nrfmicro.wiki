@@ -12,8 +12,6 @@ Nice!nano V2 compatible. Uses ceramic antenna. Features ESD protection chip, bat
 * https://www.nologo.tech/product/otherboard/NRF52840.html renamed to "ProMicro NRF52840" since 28 Sep 2023
 * https://pan.baidu.com/s/11IbfDyghf24xts8tqBz2Nw?pwd=8888 bootloader update (stock nice!nano bootloaders in hex)
 
-They use blinker bootloader by default, there's no uf2, so either use SWD programmer to update or leave blinker as is.
-
 ![image](https://github.com/joric/nrfmicro/assets/852547/f7cd8efc-45d3-4f3e-aa1c-da8cc2007cb1)
 
 ![image](https://github.com/joric/nrfmicro/assets/852547/4de1aa46-7577-4f9c-bd95-f9337ae62cf9)
@@ -27,6 +25,7 @@ Features:
 Issues:
 
 * Recent boards (Oct 2023) have red and blue LEDs swapped (red is Bluetooth and blue is charging).
+* Recent boards use blinker bootloader, there's no uf2, so either use SWD programmer or leave blinker as is.
 * It has higher leak than nin/nrfmicro, deep sleep uses 700uA. The nice!nano uses about 20uA. ([reddit](https://www.reddit.com/r/crkbd/comments/16teax1/supermini_nrf52840_development_board_compatible/))
 
 Workarounds:
