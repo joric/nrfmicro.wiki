@@ -41,7 +41,7 @@ The only piece of the original schematics I got so far is this ([discord](https:
 
 ![image](https://github.com/joric/nrfmicro/assets/852547/05560237-1097-4598-8443-7dacbcd23dd2)
 
-The rest of the schematics must be the same as Nice!nano V2, but with ESD protection and a different (LTH7R) Li-Po charger. Nice!nano uses BQ24072 and when it charges, VDDH is battery voltage +0.2V so it raises as battery charges, Supermini seem to be 5V all the time.
+The rest of the schematics must be the same as Nice!nano V2, but with ESD protection and a different (LTH7R) Li-Po charger. Nice!nano uses BQ24072 and when it charges, VDDH is battery voltage +0.2V so it raises as battery charges, but Supermini seem to use 5V VUSB the entire time.
 
 More photos of the board: https://imgur.com/a/WVsA1NP
 
