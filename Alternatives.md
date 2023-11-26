@@ -624,8 +624,7 @@ nRF52822-based (BT 5.2 SoC, same as nRF52840 but half the ram, half the flash an
 
 ![](https://ae01.alicdn.com/kf/Hd90111d7389346149aa2c9197d6894660.jpg)
 
-![Screenshot 2023-11-02 142056](https://github.com/joric/nrfmicro/assets/852547/6389b8a8-aef8-4399-b3cb-6eb482d049a2)
-
+![MS88SF3-pinout](https://github.com/joric/nrfmicro/assets/852547/9652d9e9-52eb-4f51-81d0-de205c146956)
 
 ### MS88SF3
 
