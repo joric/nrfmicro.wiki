@@ -122,6 +122,22 @@ Bluetooth transmission is about 1.2-1.6 mA peak so we're mostly going to be in t
 
 * https://www.aliexpress.com/item/4000271612572.html XC6220B331MR-G, AP2112K-3.3 substitute (8uA vs 55uA leak).
 
+#### TPS7A2633
+
+Alternative to the XC6220, seems cheaper with 1/4th the quiescent. TPS7A2633 is the specific chip with 3.3 output
+
+* https://www.ti.com/lit/ds/symlink/tps7a26.pdf
+
+Only concerning piece is it looks like the quiescent spikes when you're within 1V of the output
+
+![image](https://github.com/joric/nrfmicro/assets/852547/0f49eb74-c88e-469b-9b4e-5fe3628c4026)
+
+I wonder if this is the same for the 3.3V one, batteries really live in that 1V difference.
+
+Another interesting alternative: https://www.st.com/resource/en/datasheet/ld39130s.pdf
+
+Probably the winner: https://www.richtek.com/assets/product_file/RT9080/DS9080-07.pdf
+
 #### Misc
 
 Looking at the graphs makes the xc6504 even more interesting though, seems like for 1-2 mA Bluetooth transmissions it could actually be as low as 1 uA working current, and the xc6504 is quite cheap on lcsc.
