@@ -614,7 +614,11 @@ nRF52840-based, costs $3-$4. Too large for the Pro Micro footprint (17.4mm wide,
 ![](https://i.imgur.com/a18a35S.png)
 ![](https://ae01.alicdn.com/kf/Hf4608dfee1464fb0a14ef910bf637c57U.png)
 
+### MS88SF3
+
 There are also MS88SF3 modules, they are smaller but but they're impossible to solder with an iron.
+
+![MS88SF3](https://github.com/joric/nrfmicro/assets/852547/57d7a162-5e66-4d86-84f9-180d3bbe6e85)
 
 ### PTR9618
 
