@@ -614,6 +614,8 @@ nRF52840-based, costs $3-$4. Too large for the Pro Micro footprint (17.4mm wide,
 ![](https://i.imgur.com/a18a35S.png)
 ![](https://ae01.alicdn.com/kf/Hf4608dfee1464fb0a14ef910bf637c57U.png)
 
+There are also MS88SF3 modules, they are smaller but but they're impossible to solder with an iron.
+
 ### PTR9618
 
 nRF52822-based (BT 5.2 SoC, same as nRF52840 but half the ram, half the flash and with BT 5.1 direction finding). Seems too large for the Pro Micro footprint (685 mil = 17.3 mm, need 13mm).
@@ -624,11 +626,7 @@ nRF52822-based (BT 5.2 SoC, same as nRF52840 but half the ram, half the flash an
 
 ![](https://ae01.alicdn.com/kf/Hd90111d7389346149aa2c9197d6894660.jpg)
 
-![MS88SF3-pinout](https://github.com/joric/nrfmicro/assets/852547/9652d9e9-52eb-4f51-81d0-de205c146956)
-
-### MS88SF3
-
-There are also MS88SF3 modules, they are smaller but but they're impossible to solder with an iron.
+![PTR9618-pinout](https://github.com/joric/nrfmicro/assets/852547/9652d9e9-52eb-4f51-81d0-de205c146956)
 
 ### PTR9813
 
