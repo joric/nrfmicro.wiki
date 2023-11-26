@@ -111,6 +111,8 @@ Revision 2.0:
 
 2021-07-19: Actually, it's bq24075. See new schematic https://nicekeyboards.com/docs/nice-nano/pinout-schematic
 
+![pinout-v2](https://github.com/joric/nrfmicro/assets/852547/90c4191b-288d-408e-807a-1830091e33ce)
+
 ![image](https://user-images.githubusercontent.com/852547/126173110-567e52e8-c17b-4cf4-972f-d72eefa814dd.png)
 
 ### Puchi-BLE
