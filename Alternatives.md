@@ -985,7 +985,7 @@ Seems like the WCH Bluetooth stack is supplied as a binary blob
 
 * https://github.com/openwch/ch583/tree/main/EVT/EXAM/BLE/LIB
 
-and various functions (such as https://github.com/openwch/ch583/blob/main/EVT/EXAM/BLE/LIB/CH58xBLE_ROM.h#L4213) are just calls to the blob at some address https://github.com/openwch/ch583/blob/main/EVT/EXAM/BLE/LIB/CH58xBLE_ROM.h#L2539
+and various [functions](https://github.com/openwch/ch583/blob/main/EVT/EXAM/BLE/LIB/CH58xBLE_ROM.h#L4213) are just calls to the blob at some [address](https://github.com/openwch/ch583/blob/main/EVT/EXAM/BLE/LIB/CH58xBLE_ROM.h#L2539).
 
 ### CC254x
 
