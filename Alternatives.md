@@ -12,9 +12,9 @@ Nice!nano V2 compatible. Uses ceramic antenna. Features ESD protection chip, bat
 * https://www.nologo.tech/product/otherboard/NRF52840.html renamed to "ProMicro NRF52840" since 28 Sep 2023
 * https://pan.baidu.com/s/11IbfDyghf24xts8tqBz2Nw?pwd=8888 bootloader update (stock nice!nano bootloaders in hex)
 
-![image](https://github.com/joric/nrfmicro/assets/852547/f7cd8efc-45d3-4f3e-aa1c-da8cc2007cb1)
+![image](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/272983805-f7cd8efc-45d3-4f3e-aa1c-da8cc2007cb1.png)
 
-![image](https://github.com/joric/nrfmicro/assets/852547/4de1aa46-7577-4f9c-bd95-f9337ae62cf9)
+![image](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/272983632-4de1aa46-7577-4f9c-bd95-f9337ae62cf9.png)
 
 Features:
 
