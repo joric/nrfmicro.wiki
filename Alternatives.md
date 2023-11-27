@@ -975,6 +975,12 @@ Also check out the dev board for this thing, it's Pro Micro sized, has USB-C but
 
 * https://aliexpress.com/item/1005004784988010.html
 
+ZMK does not support them yet but there's some early Zephyr work for a similar SoC (CH56x):
+
+* https://github.com/zephyrproject-rtos/zephyr/pull/64472
+
+But last I looked, datasheets were basically "sorry, not documented" on the registers for BLE hardware.
+
 ### CC254x
 
 You can unofficially (licensing is expensive) code/program a keyboard using CC245x modules (same as used in HM-10/HM-11).
