@@ -979,7 +979,13 @@ ZMK does not support them yet but there's some early Zephyr work for a similar S
 
 * https://github.com/zephyrproject-rtos/zephyr/pull/64472
 
-But last I looked, datasheets were basically "sorry, not documented" on the registers for BLE hardware.
+Last I looked, datasheets were basically "sorry, not documented" on the registers for BLE hardware. And 32KB of RAM on the CH582F would definitely be a challenge.
+
+Seems like the WCH Bluetooth stack is supplied as a binary blob
+
+* https://github.com/openwch/ch583/tree/main/EVT/EXAM/BLE/LIB
+
+and various functions (such as https://github.com/openwch/ch583/blob/main/EVT/EXAM/BLE/LIB/CH58xBLE_ROM.h#L4213) are just calls to the blob at some address https://github.com/openwch/ch583/blob/main/EVT/EXAM/BLE/LIB/CH58xBLE_ROM.h#L2539
 
 ### CC254x
 
