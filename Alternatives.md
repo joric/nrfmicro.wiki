@@ -971,6 +971,10 @@ Not widely available but have a higher chance to be merged into QMK (better lice
 
 _QMK has a CH582 port! It has BLE and there's a dev board for it on Aliexpress for about 2 bucks. That is, if you're willing to experiment since, as far as I'm aware, no keyboard has been designed with it and there's not a lot of users yet._
 
+Also check out the dev board for this thing, it's Pro Micro sized, has USB-C but costs less than $2.
+
+* https://aliexpress.com/item/1005004784988010.html
+
 ### CC254x
 
 You can unofficially (licensing is expensive) code/program a keyboard using CC245x modules (same as used in HM-10/HM-11).
