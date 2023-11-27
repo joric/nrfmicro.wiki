@@ -967,7 +967,14 @@ Not widely available but have a higher chance to be merged into QMK (better lice
 
 ![](https://media.digikey.com/Photos/STMicro%20Photos/MFG_P-NUCLEO-WB55.jpg)
 
-### CC254x-based
+### CH582
+
+* https://www.reddit.com/r/ErgoMechKeyboards/comments/16ufrsv/what_is_the_cheapest_wirelessbt_build_assuming/
+* https://github.com/O-H-M2/qmk_port_ch582
+
+_QMK has a CH582 port! It has BLE and there's a dev board for it on Aliexpress for about 2 bucks. That is, if you're willing to experiment since, as far as I'm aware, no keyboard has been designed with it and there's not a lot of users yet._
+
+### CC254x
 
 You can unofficially (licensing is expensive) code/program a keyboard using CC245x modules (same as used in HM-10/HM-11).
 
