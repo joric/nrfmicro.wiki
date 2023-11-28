@@ -209,7 +209,7 @@ There is no much upside in using DC-DC, it handles high load spikes better but w
 
 * Note that USB won't power up from a single VUSB pin, you also have to supply power to the core using methods above.
 * Some Nordic products (e.g. nRF52833) have no DC-DC and no DCCH pin so you're limited to an internal LDO and VDD.
-* Some modules (e.g. [[Holyot YJ-18010|Alternatives#holyot-yj-18010]]) don't route out both DCCH and VDDH pins, so you're limited to VDD.
+* Some modules (e.g. [[Holyot YJ-18010|Alternatives#holyot-yj-18010]]) don't route out DCCH and VDDH pins, so you're limited to VDD.
 
 
 nRFMicro 1.4 historically uses VDD (external LDO), but it's a subject to change for the future versions.
