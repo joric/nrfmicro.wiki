@@ -35,6 +35,16 @@ It is a Pro Micro drop-in replacement for the existing Pro Micro shields. If you
 
 The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro) board and [nrf52 QMK firmware branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52) by [sekigon-gonnoc](https://github.com/sekigon-gonnoc). I've made my version using the cheapest nRF52840 bluetooth module available and the cheapest available components instead of rare japanese ones. I've also added Li-Po charger, USB Type-C and a physical ON/OFF switch on board. There's almost no room on a board this size so I had to remap GPIO pins to the closest physical positions (see [[Pinout]]). The rest is taken from the [Adafruit Feather schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png) almost verbatim (see [[Alternatives]]), considering that modules I use have different layout and different set of pins.
 
+## Certification
+
+Certification is a complicated topic, the laws around complete products (things you take out the box, turn on and use) are unambiguous though, they are supposed to have FCC/CE certification (it's not limited to wireless products, wired keyboard have to be FCC certified also). See this post:
+
+* https://www.keebtalk.com/t/your-custom-keyboard-is-probably-illegal-a-long-post-on-radio-interference-testing-regulations-and-keyboards/16104
+
+Note that you have to pay $5000 up front to Bluetooth Consortium even to use the word "Bluetooth" in your products ("BLE" is free though).
+
+Contrary to popular belief, putting FCC certified module on the board doesn't make the whole product FCC certified. This is why DIY wireless boards (including ones that use raw chips) usually sell as "evaluation kits".
+
 ## FAQ
 
 * Q. **Do keyboard LEDs always draw battery?**
@@ -128,4 +138,3 @@ nRFMicro 1.2 with 1.6 mm PCB and midmount USB connector, shielding (on the last 
 * https://imgur.com/a/6Q52AY5 highres nRFMicro 1.4 pics (from [Reddit](https://www.reddit.com/r/ru_mechmarket/comments/1112s56/%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0_%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D0%BB%D0%B5%D1%80%D1%8B_nrfmicro_14/))
 * https://github.com/ebastler/zmk-designguide awesome wireless hardware documentation
 * https://kbd.news/Ripping-the-wires-out-of-relics-1800.html
-* https://www.keebtalk.com/t/your-custom-keyboard-is-probably-illegal-a-long-post-on-radio-interference-testing-regulations-and-keyboards/16104
