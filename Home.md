@@ -44,6 +44,7 @@ Certification is a complicated topic, the laws around complete products (things 
 * https://www.keebtalk.com/t/your-custom-keyboard-is-probably-illegal-a-long-post-on-radio-interference-testing-regulations-and-keyboards/16104
 
 Note that you have to pay $5000 up front to Bluetooth Consortium even to use the word "Bluetooth" in your products ("BLE" is free though).
+Then you'd have to pay the fee for the whole FCC certification process, price may vary.
 
 ## FAQ
 
