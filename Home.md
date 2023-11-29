@@ -41,7 +41,7 @@ This board is not certified. Contrary to popular belief, putting FCC certified m
 
 Certification is a complicated topic, the laws around complete products (things you take out the box, turn on and use) are unambiguous though, they are supposed to have FCC/CE certification (it's not limited to wireless products, wired keyboard have to be FCC certified also).
 
-To certify a Bluetooth product you have to pay $5000 to Bluetooth Consortium up front to use the word "Bluetooth" ("BLE" is free though).
+To certify a Bluetooth product you have to pay $5000 to Bluetooth Consortium up front to even use the word "Bluetooth" ("BLE" is free though).
 Then you have to pay for multiple tests for all kind of products, each test can run north of $2000.
 
 * https://www.keebtalk.com/t/your-custom-keyboard-is-probably-illegal-a-long-post-on-radio-interference-testing-regulations-and-keyboards/16104
