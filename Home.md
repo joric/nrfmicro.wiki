@@ -39,7 +39,7 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 
 This board is not certified. Contrary to popular belief, putting FCC certified module on the board doesn't make the whole product FCC certified. This is why DIY boards (including those that don't use modules) usually sell as "evaluation kits".
 
-Certification is a complicated topic, the laws around complete products (things you take out the box, turn on and use) are unambiguous though, they are supposed to have FCC/CE certification (it's not limited to wireless products, wired keyboard have to be FCC certified also).
+Certification is a complicated topic, the laws around complete products (things you take out the box, turn on and use) are unambiguous though, they are supposed to have FCC/CE certification (it's not limited to wireless products, wired keyboards have to be FCC certified also).
 
 To certify a Bluetooth product you have to pay $5000 to Bluetooth Consortium up front to even use the word "Bluetooth" ("BLE" is free though).
 Then you have to pay for multiple tests for all kind of products, each test can run north of $2000.
