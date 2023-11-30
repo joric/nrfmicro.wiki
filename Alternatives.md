@@ -48,7 +48,7 @@ Also from this manufacturer: [[SuperMini XIAO|Alternatives#supermini-nrf52840-xi
 
 * This seller seems the cheapest, took 19 days: https://aliexpress.com/item/1005006035267231.html
 
-"ProMicro" and "NRF52840" silk on the back. Bootloader shows NICENANO label on double reset, looks like stock nicenano bootloader. LEDs are swapped (Red is bluetooth, Blue is charging). 5.6K pull-up resistor between power pin and VDDH. Spring pins hold fine. All good.
+_"ProMicro" and "NRF52840" silk on the back. Bootloader shows NICENANO label on double reset, looks like stock nicenano bootloader. LEDs are swapped (Red is bluetooth, Blue is charging). 5.6K pull-up resistor between power pin and VDDH. Spring pins hold fine. All good._
 
 ![supermini](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/286828912-f2f975de-7e36-4639-a282-04576a979515.jpg)
 
