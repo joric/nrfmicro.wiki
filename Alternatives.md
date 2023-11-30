@@ -30,11 +30,11 @@ Issues:
 
 Workarounds:
 
-* It's possible to reduce leak by replacing the pull-up resistor. Looks like they reused 5.1K resistors to save on parts, see https://t.me/devAlphaSierra/460 (also see ZMK discord [here](https://discord.com/channels/719497620560543766/1157825408130101349/1168742350680494101)). Desoldering the resistor brings quiescent current from over 700uA to under 20uA. Desolder resistor on the picture and/or replace it with 10M (see n!n 2 schematics).
+* It's possible to reduce leak by replacing the pull-up resistor. Looks like they reused 5.6K resistors to save on parts, see https://t.me/devAlphaSierra/460 (also see ZMK discord [here](https://discord.com/channels/719497620560543766/1157825408130101349/1168742350680494101)). Desoldering the resistor brings quiescent current from over 700uA to under 20uA. Desolder resistor on the picture and/or replace it with 10M (see n!n 2 schematics).
 
 ![image](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/275300159-61df41cd-d453-45be-ab43-694896cd5dce.png)
 
-Why the resistor leaks? When we enable VCC cut-off and set control pin to GND (zero) we get 5.1K from VDDH to GND, this is about 3.6V/5.1K ~ 0.706 mA just from this resistor alone. It's confirmed to work fine without the resistor (it's there to prevent floating and enable LDO when the control pin is uninitialized).
+Why the resistor leaks? When we enable VCC cut-off and set control pin to GND (zero) we get 5.1K from VDDH to GND, this is about 3.6V/5.6K ~ 0.650 mA just from this resistor alone. It's confirmed to work fine without the resistor (it's there to prevent floating and enable LDO when the control pin is uninitialized).
 
 The only piece of the original schematics I got so far is this ([discord](https://discord.com/channels/719497620560543766/1157825408130101349/1175776962644557864), [forum](https://chat.nologo.tech/d/80/5)), it's the original resolution:
 
