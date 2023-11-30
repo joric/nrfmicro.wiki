@@ -46,7 +46,7 @@ More photos of the board: https://imgur.com/a/WVsA1NP
 
 Also from this manufacturer: [[SuperMini XIAO|Alternatives#supermini-nrf52840-xiao]], [[nRF52840 Core Board|Alternatives#nrf52840-core-board]]
 
-This seller seems the cheapest, took 19 days: https://aliexpress.com/item/1005006035267231.html
+* This seller seems the cheapest, took 19 days: https://aliexpress.com/item/1005006035267231.html
 
 "ProMicro" and "NRF52840" silk on the back. Bootloader shows NICENANO label on double reset, looks like stock nicenano bootloader. LEDs are swapped (Red is bluetooth, Blue is charging). 5.6K pull-up resistor between power pin and VDDH. Spring pins hold fine. All good.
 
