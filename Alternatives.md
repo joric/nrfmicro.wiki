@@ -46,6 +46,10 @@ More photos of the board: https://imgur.com/a/WVsA1NP
 
 Also from this manufacturer: [[SuperMini XIAO|Alternatives#supermini-nrf52840-xiao]], [[nRF52840 Core Board|Alternatives#nrf52840-core-board]]
 
+Bought here, it was the cheapest, took 19 days: https://aliexpress.com/item/1005006035267231.html
+
+![supermini](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/286828912-f2f975de-7e36-4639-a282-04576a979515.jpg)
+
 ### 52840nano
 
 Something obscure from Taobao. Sometimes referred as SuperMini NRF52840, but it's 52840nano, a different board from a different manufacturer. Features LPS BMCU3 (LP4057 Battery Management Chip in SOT23-6), a small 6-pin ESD protection chip and no external LDO (routes VDDH voltage directly to EXT_VCC). Works with nice_nano_v2 shield.
