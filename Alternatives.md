@@ -11,7 +11,7 @@ Nice!nano V2 compatible. Uses ceramic antenna. Features ESD protection chip, bat
 * Shops: [Taobao](https://item.taobao.com/item.htm?spm=a21dvs.23580594.0.0.1d293d0dUkJbBi&ft=t&id=729260528560) |  [Aliexpress (official)](https://www.aliexpress.us/item/1005006035267231.html?gatewayAdapt=glo2usa) | [Aliexpress (cheapest)](https://aliexpress.com/item/1005006074191337.html) | [Aliexpress (search)](https://aliexpress.ru/wholesale?SearchText=supermini+nrf52840&spellChecked=true&SortType=total_tranpro_desc)
 * Wiki: http://wiki.icbbuy.com/doku.php?id=developmentboard:nrf52840
 * Reddit: https://redd.it/16q5b2c $6 nice!nano 2.0 compatible MCU
-* Also from this manufacturer: [[SuperMini NRF52840 Light|Alternatives#supermini-nrf52840-light]], [[nRF52840 Core Board|Alternatives#nrf52840-core-board]]
+* Also from this manufacturer: [[SuperMini NRF52840 Zero|Alternatives#supermini-nrf52840-zero]], [[nRF52840 Core Board|Alternatives#nrf52840-core-board]]
 
 ![image](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/272983805-f7cd8efc-45d3-4f3e-aa1c-da8cc2007cb1.png)
 
@@ -403,7 +403,7 @@ More photos:
 ![photo_2023-03-08_14-32-10](https://user-images.githubusercontent.com/852547/225121239-b73ef374-222b-4268-90de-8dfc3d009d11.jpg)
 ![photo_2023-03-10_18-03-33](https://user-images.githubusercontent.com/852547/225121240-03015b38-d5fe-4abe-bcf2-0660927d2f40.jpg)
 
-#### SuperMini NRF52840 Light
+#### SuperMini NRF52840 Zero
 
 I don't quite know how to call it (name pending) it's also called SuperMini NRF52840 but in [Waveshare RP2040 Zero](https://www.waveshare.com/rp2040-zero.htm) form factor. Costs about the same as a Pro Micro-sized SuperMini. It's NOT compatible with XIAO BLE layout. Untested.
 
