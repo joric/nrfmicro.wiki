@@ -11,6 +11,7 @@ Nice!nano V2 compatible. Uses ceramic antenna. Features ESD protection chip, bat
 * Shops: [Taobao](https://item.taobao.com/item.htm?spm=a21dvs.23580594.0.0.1d293d0dUkJbBi&ft=t&id=729260528560) |  [Aliexpress (official)](https://www.aliexpress.us/item/1005006035267231.html?gatewayAdapt=glo2usa) | [Aliexpress (cheapest)](https://aliexpress.com/item/1005006074191337.html) | [Aliexpress (search)](https://aliexpress.ru/wholesale?SearchText=supermini+nrf52840&spellChecked=true&SortType=total_tranpro_desc)
 * Wiki: http://wiki.icbbuy.com/doku.php?id=developmentboard:nrf52840
 * Reddit: https://redd.it/16q5b2c $6 nice!nano 2.0 compatible MCU
+* Also from this manufacturer: [[SuperMini XIAO|Alternatives#supermini-nrf52840-xiao]], [[nRF52840 Core Board|Alternatives#nrf52840-core-board]]
 
 ![image](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/272983805-f7cd8efc-45d3-4f3e-aa1c-da8cc2007cb1.png)
 
@@ -42,8 +43,6 @@ The only piece of the original schematics I got so far is this ([discord](https:
 The rest of the schematics must be the same as Nice!nano V2, but with a different (LTH7R) Li-Po charger. Nice!nano uses BQ24072 and when it charges, VDDH is battery voltage +0.2V so it raises as battery charges, Supermini voltage may differ.
 
 More photos of the board: https://imgur.com/a/WVsA1NP
-
-Also from this manufacturer: [[SuperMini XIAO|Alternatives#supermini-nrf52840-xiao]], [[nRF52840 Core Board|Alternatives#nrf52840-core-board]]
 
 * This seller seems the cheapest, took 19 days: https://aliexpress.com/item/1005006074191337.html
 
