@@ -59,7 +59,7 @@ Something obscure from Taobao. Sometimes referred as SuperMini NRF52840, but it'
 
 As explained in the Taobao lot, there are two batches, one with a refirbished/relabeled MCU (cheaper).
 
-![nrf52840nano](https://github.com/joric/nrfmicro/assets/852547/115b3e15-d356-4666-9223-c8a2d93a2486)
+![nrf52840nano](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/275374730-115b3e15-d356-4666-9223-c8a2d93a2486.jpg)
 
 Issues:
 
