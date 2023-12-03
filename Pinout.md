@@ -200,7 +200,7 @@ So it would still need PCB mod (or a wire jumper) and a firmware patch (there's 
 nRF52840 supports Normal and High Voltage power supply modes. The latter is either internal LDO or internal DC-DC.
 
 * Normal mode uses VDD pin (shorted with VDDH pin). It's usually powered via an external LDO (1.8-3.6V).
-* Internal LDO uses VDDH pin only (1.8-5.5V) and 1.8V core voltage by default (up to 3.3V with UICR_REGOUT0_VOUT_3V3).
+* Internal LDO uses VDDH pin only (1.8-5.5V), sets 1.8V core voltage by default (up to 3.3V with UICR_REGOUT0_VOUT_3V3).
 * Internal DC-DC uses VDDH pin and 10uH inductor on DCCH and VDD, has to be enabled with BOARD_ENABLE_DCDC_HV.
 
 ![image](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/284236522-565ad73c-409c-44e2-8959-af3982ce5bc3.png)
