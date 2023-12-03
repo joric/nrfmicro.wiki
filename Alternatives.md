@@ -34,7 +34,7 @@ Workarounds:
 
 ![image](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/275300159-61df41cd-d453-45be-ab43-694896cd5dce.png)
 
-Why the resistor leaks? Because when we enable VCC cut-off and set power control pin to GND (zero) it pulls down VDDH to GND, it is about 3.6V/5.6K ~ 0.650 mA just from this resistor alone. It's confirmed to work fine without the resistor (it's there to prevent floating and enable LDO by default when the power control pin is uninitialized). Larger resistor only affects gate opening time which is R*C, it's still under a millisecond.
+Why the resistor leaks? Because when we enable VCC cut-off and set power control pin to GND (zero) it pulls down VDDH to GND, it is about 3.6V/5.6K ~ 0.650 mA just from this resistor alone. It's confirmed to work fine without the resistor (it's there to prevent floating and enable LDO by default when the power control pin is uninitialized). Larger resistor barely affects gate opening time, which is R*C.
 
 The only piece of the original schematics I got so far is this ([discord](https://discord.com/channels/719497620560543766/1157825408130101349/1175776962644557864), [forum](https://chat.nologo.tech/d/80/5)), it's the original resolution:
 
