@@ -68,8 +68,13 @@ Issues:
 * VCC output is unregulated (no external LDO), so we get 4.5V from VUSB after the diode, and up to 4.2V from the battery ([image](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/276870936-bc4711b2-a260-475f-a6f0-7f24b5b9008d.jpg)). It WILL burn your peripherals if they are not 5V tolerant. I'd rather prefer SuperMini NRF52840.
 * Uses voltage divider instead of sensing on VDDH, you need to use ZMK software patch, or the level would be off:
 
-![image](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/286831408-ade6c28d-720c-46bf-bef9-ea79a6ae9d6d.png)
-
+```
+If you want the power detection to be more accurate, just add a line of code for power detection in the device tree.
+vbatt:vbatt {compatible = "zmk, battery-voltage-divider";label = "BATTERY";
+io-channels = <&adc 2>;
+output-ohms =<2000000>:
+full-ohms = <(2000000 +806000)>;pintopin compatible promicro
+```
 
 front | back
 ---|---
