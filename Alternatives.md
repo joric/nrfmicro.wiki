@@ -69,7 +69,7 @@ Issues:
 * Uses voltage divider instead of sensing on VDDH, you need to use ZMK software patch, or the level would be off:
 
 ```
-If you want the power detection to be more accurate, just add a line of code for power detection in the device tree.
+If you want the power detection to be more accurate, add a line of code for power detection in the device tree.
 vbatt:vbatt {compatible = "zmk, battery-voltage-divider";label = "BATTERY";
 io-channels = <&adc 2>;
 output-ohms =<2000000>:
