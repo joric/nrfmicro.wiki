@@ -144,7 +144,7 @@ Also see (untested):
 * https://github.com/AfterEarthLTD/Solder-Reflow-Plate (PCB hotplate, aka hotbed, [video](https://youtu.be/QarizoUnRfk))
 * https://aliexpress.com/wholesale?SearchText=mhp30 Miniware MHP30 hotplate (30x30 mm, ~$100)
 
-Also there's a heater with a larger area (55x55mm) and it costs 1/10 of MHP30, it's pretty good (needs 20V PD):
+Also there's a heater that costs 1/10 of MHP30, with a larger area (55x55mm), and it's pretty good (needs 20V PD):
 
 * https://aliexpress.com/item/1005005982970654.html ($10)
 * https://youtu.be/ExcY5Aqhq5w
