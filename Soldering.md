@@ -152,6 +152,14 @@ Also there's a heater that costs 1/10 of MHP30, with a larger area (55x55mm), an
 
 ![Ae5a64807a25e4d898ad655c64a0e0b25c](https://github.com/joric/nrfmicro/assets/852547/c52bcb0c-5553-4d75-98dd-8e7dbb4fba73)
 
+Also there's a new Mini Hot Plate Preheater MHP50 from Miniware (50x50mm bed, fan, color LCD, 150W DC, costs $150):
+
+* https://aliexpress.com/item/1005006297252436.html
+* https://e-design.com.cn/en/Mini-Hot-Plate-Preheater-MHP50-PG9555615
+* https://www.reddit.com/r/flashlight/comments/18abu25/miniware_mhp50
+
+![mhp50](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/291051579-268dbdd9-d1e0-4480-848c-21684535f9be.jpg)
+
 ## Solder and Flux
 
 * My solder: Indium 500g, 0.5 mm, 62% tin, 36% lead, 2% silver (SN62/PB36/AG2), made in USA.
