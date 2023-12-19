@@ -772,7 +772,7 @@ Non Pro Micro-compatible. Very cheap (about $1). Works with QMK.
 * https://www.waveshare.com/rp2040-zero.htm
 * https://aliexpress.com/item/1005004967926448.html
 
-![rp-2040-zero](https://github.com/joric/nrfmicro/assets/852547/355288f7-8438-4e4a-8d0c-36a90b62d646)
+![RP2040-Zero-details-7](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/291580647-bb3d6f4e-ad19-442f-a99c-7d3dd26da96b.jpg)
 
 ## Wired DIY boards
 
