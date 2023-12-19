@@ -750,9 +750,7 @@ Custom, closed source (apparently) Pro Micro with USB-C board branded by https:/
 
 ![](https://keycapsss.com/media/image/0f/7e/0f/puchi-c-pinout-front.png)
 
-### RP2040-based
-
-#### RP-2040 Pro Micro
+### RP-2040 Pro Micro
 
 AKA Raspberry pi PICO RP2040. Pro Micro-compatible pinout. Works with QMK.
 
@@ -761,7 +759,7 @@ AKA Raspberry pi PICO RP2040. Pro Micro-compatible pinout. Works with QMK.
 
 ![pi_pico](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/291559371-c5fc7f75-1697-468c-84a6-b928f7cb51d3.jpg)
 
-#### RP2040 Zero
+### RP2040 Zero
 
 Non Pro Micro-compatible. Very cheap (about $1). Works with QMK.
 
