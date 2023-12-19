@@ -415,7 +415,7 @@ More photos:
 
 #### SuperMini NRF52840 Zero
 
-I don't quite know how to call it (name pending) it's also called SuperMini NRF52840 but in [[RP-2040 Zero|Alternatives#rp2040-zero]] form factor. Costs about the same as a Pro Micro-sized SuperMini. It's NOT compatible with XIAO BLE layout. Untested.
+I don't quite know how to call it (name pending) it's also called SuperMini NRF52840 but in [[RP2040 Zero|Alternatives#rp2040-zero]] form factor. Costs about the same as a Pro Micro-sized SuperMini. It's NOT compatible with XIAO BLE layout. Untested.
 
 
 * https://aliexpress.com/item/1005006064293401.html
@@ -756,7 +756,7 @@ Custom, closed source (apparently) Pro Micro with USB-C board branded by https:/
 
 ![](https://keycapsss.com/media/image/0f/7e/0f/puchi-c-pinout-front.png)
 
-### RP-2040 Pro Micro
+### RP2040 Pro Micro
 
 AKA Raspberry pi PICO RP2040. Pro Micro-compatible pinout. Works with QMK.
 
