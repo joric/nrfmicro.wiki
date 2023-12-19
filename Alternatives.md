@@ -720,6 +720,12 @@ Larger USB-C boards don't have 5.1K pull-downs so they don't support C-C cables,
 
 ![](https://user-images.githubusercontent.com/852547/273964723-6b5bf727-3921-4935-80b6-061aff83c186.png)
 
+There is also a double sided version (it's about 1 mm thicker).
+
+* https://aliexpress.com/item/1005004242820623.html
+
+![Sb2704a120c484214bc05f055b497f9f50](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/291564066-8c00a097-124d-4e4e-a618-dbfa3a20cf16.jpg)
+
 ### Elite-C
 
 Non-wireless, Atmega32u4 based. V4 version introduces midmount connector to make board thinner.
