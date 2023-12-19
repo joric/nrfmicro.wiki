@@ -752,12 +752,22 @@ Custom, closed source (apparently) Pro Micro with USB-C board branded by https:/
 
 ### RP2040-based
 
-Raspberry PI PICO. Untested. Reportedly works with QMK.
+#### RP-2040 Pro Micro
+
+AKA Raspberry pi PICO RP2040. Pro Micro-compatible pinout. Works with QMK.
 
 * https://aliexpress.com/item/1005006097129434.html
 * https://aliexpress.com/item/1005005881019149.html
 
 ![pi_pico](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/291559371-c5fc7f75-1697-468c-84a6-b928f7cb51d3.jpg)
+
+#### RP2040 Zero
+
+Non Pro Micro-compatible. Very cheap (about $1). Works with QMK.
+
+* https://aliexpress.com/item/1005004967926448.html
+
+![rp-2040-zero](https://github.com/joric/nrfmicro/assets/852547/355288f7-8438-4e4a-8d0c-36a90b62d646)
 
 ### Nuvoton-based
 
