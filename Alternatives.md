@@ -752,9 +752,7 @@ Custom, closed source (apparently) Pro Micro with USB-C board branded by https:/
 
 ### RP2040-based
 
-#### Raspberry PI PICO
-
-Untested. Reportedly works with QMK.
+Raspberry PI PICO. Untested. Reportedly works with QMK.
 
 * https://aliexpress.com/item/1005006097129434.html
 * https://aliexpress.com/item/1005005881019149.html
