@@ -750,6 +750,17 @@ Custom, closed source (apparently) Pro Micro with USB-C board branded by https:/
 
 ![](https://keycapsss.com/media/image/0f/7e/0f/puchi-c-pinout-front.png)
 
+### RPI-based
+
+#### Raspberry PI PICO
+
+Untested. Reportedly works with QMK.
+
+* https://aliexpress.com/item/1005006097129434.html
+* https://aliexpress.com/item/1005005881019149.html
+
+![pi_pico](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/291559371-c5fc7f75-1697-468c-84a6-b928f7cb51d3.jpg)
+
 ### Nuvoton-based
 
 [Nicell](https://github.com/Nicell) announced Nuvoton m4521-based board (@a_p_u_r_o from Japanese discord was the one who discovered those Nuvoton MCU's) that has a few SMD components and it's cheap to produce. It is NOT wireless. The board is intended to be opensource.
