@@ -769,37 +769,7 @@ Non Pro Micro-compatible. Very cheap (about $1). Works with QMK.
 
 ![rp-2040-zero](https://github.com/joric/nrfmicro/assets/852547/355288f7-8438-4e4a-8d0c-36a90b62d646)
 
-### Nuvoton-based
-
-[Nicell](https://github.com/Nicell) announced Nuvoton m4521-based board (@a_p_u_r_o from Japanese discord was the one who discovered those Nuvoton MCU's) that has a few SMD components and it's cheap to produce. It is NOT wireless. The board is intended to be opensource.
-
-* https://www.nuvoton.com/products/microcontrollers/arm-cortex-m4-mcus/m4521-usb-series
-* ARM® Cortex®-M4 with DSP and FPU
-* Max frequency of 72 MHz
-* 128 KB of Flash Memory
-* 32 KB of SRAM
-* 2-bit ADC ( up to 16 channels )
-* 16-bit PWM ( up to 12 channels )
-* 4 sets of 32-bit timers
-* RTC
-* USB 2.0 FS Host/Device
-* USB 2.0 FS Crystal-less at Device mode
-* Up to 4 UART s
-* Up to 2 SPI s ( 1x SPI + 1xQ SPI )
-* Up to 2 I²C s ( up to 1 MHz )
-* Smart card interfaces
-* 22.1184 MHz internal RC oscillator
-* 10 kHz internal RC oscillator
-
-_[2020-11-12](https://discord.com/channels/719497620560543766/763848253996793856/776196609369047071) Disclaimer: I have no clue if this works. It's called an m4521 from Nuvoton. Not a lot of software support, but I'm hoping to at least get Zephyr support for it.
-They're extremely cheap to produce. Let me see how much it's cost me to produce 5... One sec.
-$6 a piece including shipping/fees from 3 different vendors. Not bad._
-
-![](https://i.imgur.com/733E2yO.jpg)
-
-You could also try [STM32F030F4P6](https://www.aliexpress.com/item/1005001394707028.html), [CKS32F030F4P6](https://www.aliexpress.com/item/4001111127571.html), [CS32F103RBT6](https://www.aliexpress.com/item/32995168104.html) and related MCUs, they cost about $0.4 a pcs.
-
-## Wired open-source boards
+## Wired DIY boards
 
 ### Goldfish
 
@@ -855,6 +825,36 @@ Pro-Micro/Elite-C replacement with USB-C and RP2040.
 * Designed to be manufactured and assembled by all common PCBA services (including JLCPCB)
 
 ![splinky_v1_photo](https://user-images.githubusercontent.com/852547/180704365-58ff6f5b-2bcb-4fb7-8ac7-713272c6ba97.jpg)
+
+### Nuvoton-based
+
+[Nicell](https://github.com/Nicell) announced Nuvoton m4521-based board (@a_p_u_r_o from Japanese discord was the one who discovered those Nuvoton MCU's) that has a few SMD components and it's cheap to produce. It is NOT wireless. The board is intended to be opensource.
+
+* https://www.nuvoton.com/products/microcontrollers/arm-cortex-m4-mcus/m4521-usb-series
+* ARM® Cortex®-M4 with DSP and FPU
+* Max frequency of 72 MHz
+* 128 KB of Flash Memory
+* 32 KB of SRAM
+* 2-bit ADC ( up to 16 channels )
+* 16-bit PWM ( up to 12 channels )
+* 4 sets of 32-bit timers
+* RTC
+* USB 2.0 FS Host/Device
+* USB 2.0 FS Crystal-less at Device mode
+* Up to 4 UART s
+* Up to 2 SPI s ( 1x SPI + 1xQ SPI )
+* Up to 2 I²C s ( up to 1 MHz )
+* Smart card interfaces
+* 22.1184 MHz internal RC oscillator
+* 10 kHz internal RC oscillator
+
+_[2020-11-12](https://discord.com/channels/719497620560543766/763848253996793856/776196609369047071) Disclaimer: I have no clue if this works. It's called an m4521 from Nuvoton. Not a lot of software support, but I'm hoping to at least get Zephyr support for it.
+They're extremely cheap to produce. Let me see how much it's cost me to produce 5... One sec.
+$6 a piece including shipping/fees from 3 different vendors. Not bad._
+
+![](https://i.imgur.com/733E2yO.jpg)
+
+You could also try [STM32F030F4P6](https://www.aliexpress.com/item/1005001394707028.html), [CKS32F030F4P6](https://www.aliexpress.com/item/4001111127571.html), [CS32F103RBT6](https://www.aliexpress.com/item/32995168104.html) and related MCUs, they cost about $0.4 a pcs.
 
 ## Adapters
 
