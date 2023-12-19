@@ -750,7 +750,7 @@ Custom, closed source (apparently) Pro Micro with USB-C board branded by https:/
 
 ![](https://keycapsss.com/media/image/0f/7e/0f/puchi-c-pinout-front.png)
 
-### RPI-based
+### RP2040-based
 
 #### Raspberry PI PICO
 
