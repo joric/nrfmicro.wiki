@@ -416,7 +416,7 @@ More photos:
 
 #### SuperMini NRF52840 Zero
 
-I don't quite know how to call it (name pending) it's also called SuperMini NRF52840 but in [Waveshare RP2040 Zero](https://www.waveshare.com/rp2040-zero.htm) form factor. Costs about the same as a Pro Micro-sized SuperMini. It's NOT compatible with XIAO BLE layout. Untested.
+I don't quite know how to call it (name pending) it's also called SuperMini NRF52840 but in [[RP-2040 Zero]] form factor. Costs about the same as a Pro Micro-sized SuperMini. It's NOT compatible with XIAO BLE layout. Untested.
 
 * https://aliexpress.com/item/1005006064293401.html
 
@@ -763,6 +763,7 @@ AKA Raspberry pi PICO RP2040. Pro Micro-compatible pinout. Works with QMK.
 
 Non Pro Micro-compatible. Very cheap (about $1). Works with QMK.
 
+* https://www.waveshare.com/rp2040-zero.htm
 * https://aliexpress.com/item/1005004967926448.html
 
 ![rp-2040-zero](https://github.com/joric/nrfmicro/assets/852547/355288f7-8438-4e4a-8d0c-36a90b62d646)
