@@ -73,7 +73,7 @@ See [[Components#led-polarity]] about soldering LEDs. TL;DR: align square bracke
 
 #### Multimeter
 
-This test actually tests soldering quality. Put multimeter in a DIODE MODE (NOT the continuity mode!). DON'T power up the module! Put RED (!) probe on GND pad, BLACK probe to the GPIO pad you want to test. Multimeter shows 0.6-0.9V drop voltage if the pad is connected firmly to GPIO, 0 indicates bad soldering, 0.01 if it's shorted to ground.
+This test actually tests soldering quality. Put multimeter in a DIODE MODE (not the continuity mode!). DON'T power up the module! Put RED (!) probe on GND pad, BLACK probe to the GPIO pad you want to test. Multimeter shows 0.6-0.9V drop voltage if the pad is connected firmly to GPIO, 0 indicates bad soldering, 0.01 if it's shorted to ground.
 
 ![multimeter](https://user-images.githubusercontent.com/852547/134384242-8c0693a9-4de8-4e39-9609-a9816d65c95e.jpg)
 
