@@ -53,7 +53,7 @@ For the handmade stencil you can download .svg files in the [releases](https://g
 
 ![stencil2](https://user-images.githubusercontent.com/852547/178273099-02a2d43e-ef76-4c93-bb01-24007e3f08d6.jpg)
 
-There are also .stl ones (made with [KiKit](https://github.com/yaqwsx/KiKit/blob/master/doc/stencil.md)), you can try printing them in 3d but it's not recommended, even on [DLP printers with layer 0.15](https://i.imgur.com/J16EGSi.jpg). FDM printers need some tuning but it sometimes work with [0.4/0.2 nozzle and layer 0.12](https://user-images.githubusercontent.com/852547/144860988-7fa648eb-2170-4c66-8335-ad601b6a3fb7.jpg). Doesn't really worth it.
+There are also .stl ones (made with [KiKit](https://github.com/yaqwsx/KiKit/blob/master/doc/stencil.md)), you can try printing them in 3d but it's not recommended, even on [DLP printers with layer 0.15](https://i.imgur.com/J16EGSi.jpg). FDM printers need some tuning but it sometimes work with [0.4/0.2 nozzle and layer 0.12](https://user-images.githubusercontent.com/852547/144860988-7fa648eb-2170-4c66-8335-ad601b6a3fb7.jpg). Doesn't really work.
 
 ### LEDs
 
