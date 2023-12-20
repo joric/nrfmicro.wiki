@@ -61,7 +61,9 @@ See [[Components#led-polarity]] about soldering LEDs. TL;DR: align square bracke
 
 <details>
 <summary>Show picture</summary>
+
 ![leds-polarity](https://user-images.githubusercontent.com/852547/213743414-1289320e-da65-451b-a440-3047a316a011.jpg)
+
 </details>
 
 ## Testing
