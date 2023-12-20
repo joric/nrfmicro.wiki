@@ -59,7 +59,10 @@ There are also .stl ones (made with [KiKit](https://github.com/yaqwsx/KiKit/blob
 
 See [[Components#led-polarity]] about soldering LEDs. TL;DR: align square bracket on the PCB and the green paint on the front.
 
-![](https://user-images.githubusercontent.com/852547/213743414-1289320e-da65-451b-a440-3047a316a011.jpg)
+<details>
+<summary>Show picture</summary>
+![leds-polarity](https://user-images.githubusercontent.com/852547/213743414-1289320e-da65-451b-a440-3047a316a011.jpg)
+</details>
 
 ## Testing
 
