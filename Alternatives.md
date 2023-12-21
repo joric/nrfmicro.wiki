@@ -720,7 +720,7 @@ Larger USB-C boards don't have 5.1K pull-downs so they don't support C-C cables,
 
 ![](https://user-images.githubusercontent.com/852547/273964723-6b5bf727-3921-4935-80b6-061aff83c186.png)
 
-There is also a double sided version (it's about 1 mm thicker).
+There is also a double sided version (it's about 1 mm thicker). Doesn't have CC pull-downs so no C-C cables support.
 
 * https://aliexpress.com/item/1005004242820623.html
 
