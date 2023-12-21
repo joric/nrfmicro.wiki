@@ -724,7 +724,7 @@ There is also a double sided version (it's about 1 mm thicker).
 
 * https://aliexpress.com/item/1005004242820623.html
 
-![Sb2704a120c484214bc05f055b497f9f50](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/291564066-8c00a097-124d-4e4e-a618-dbfa3a20cf16.jpg)
+![pro-micro-double-sided](https://github.com/joric/nrfmicro/assets/852547/120d07b7-e518-418f-93ad-95829e142524)
 
 ### Elite-C
 
