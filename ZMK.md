@@ -249,13 +249,13 @@ There's a working ZMK firmware for HHKB Pro 2, see https://github.com/kanru/hhkb
 * You can make HHKB Pro 2 wireless with nRFMicro, Supermini or nice!nano, you just need to route the wires.
 * There's a work in progress by @4pplet on the ZMK-based controller board:
 
-_I got the prototype board from @4pplet and I got it working. I figured out how to make Zephyr out-of-tree modules and define gpio nexus nodes in devicetree. Now the code is pushed to the renamed repo https://github.com/kanru/hhkb-zmk and most of the HHKB Pro2 kscan code is extracted to its own shield that can be reused by any boards easily._ ([discord](https://discord.com/channels/719497620560543766/781271311455748136/1173181698851225601))
+@kahru: _I got the prototype board from @4pplet and I got it working. I figured out how to make Zephyr out-of-tree modules and define gpio nexus nodes in devicetree. Now the code is pushed to the renamed repo https://github.com/kanru/hhkb-zmk and most of the HHKB Pro2 kscan code is extracted to its own shield that can be reused by any boards easily._ ([discord](https://discord.com/channels/719497620560543766/781271311455748136/1173181698851225601))
+
+@kahru powers the entire HHKB switchboard through a GPIO pin in the high power sourcing mode (due to the fact that VCC cutoff requires a Kconfig change so you cannot control everything in the overlay). Internal LDO is 25 mA max and GPIO power is just 15 mA max. Considering HHKB consumes 0.8W (about 1/5 of a laptop) that power configuration probably needs revisiting. USB Hub on the adapter board can be done USB 2.0 controller (FE1.1 as here https://github.com/4pplet/SHKB/releases/tag/A1_lite_mini_bt)
 
 ![hhkb-nicenano-zmk](https://user-images.githubusercontent.com/852547/179525907-a264173c-3d8a-4136-b62d-0f9a502b0f8a.jpg)
 
 ![](https://github.com/kanru/hhkb-zmk/raw/main/docs/images/hhkb_nicenano_v2_Schematics.png)
-
-Disclaimer: there was something along the lines that it powers the entire HHKB switchboard through a GPIO pin in the high power sourcing mode (probably due to the fact that VCC cutoff requires a Kconfig change so you cannot control everything in the overlay). Note that internal LDO is 25 mA max and GPIO power is just 15 mA max. Considering HHKB is a notorious power hog (0.8W, about 1/5 of a laptop) that power configuration probably needs revisiting, maybe adding an adapter PCB and an USB Hub, e.g. FE1.1 as here https://github.com/4pplet/SHKB/releases/tag/A1_lite_mini_bt
 
 Also see https://github.com/joric/qmk/wiki/hhkb_ble (My take on HHKB Pro 2 QMK firmware/nRFMicro)
 
