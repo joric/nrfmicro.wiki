@@ -255,8 +255,6 @@ There's a working ZMK firmware for HHKB Pro 2, see https://github.com/kanru/hhkb
 
 ![hhkb-nicenano-zmk](https://user-images.githubusercontent.com/852547/179525907-a264173c-3d8a-4136-b62d-0f9a502b0f8a.jpg)
 
-![](https://github.com/kanru/hhkb-zmk/raw/main/docs/images/hhkb_nicenano_v2_Schematics.png)
-
 ![kahru-hhkb-schematics](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/292484924-c9099401-4e91-4e29-a11b-ea792e0ce4cc.png)
 
 Also see https://github.com/joric/qmk/wiki/hhkb_ble (My take on HHKB Pro 2 QMK firmware/nRFMicro)
