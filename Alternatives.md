@@ -579,7 +579,7 @@ Used in [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro), nRF528
 
 ![](https://i.imgur.com/IB5wYVI.jpg)
 
-### Holyot YJ-18010
+### Holyiot YJ-18010
 
 nRF52840-based, 18x13.5x1.6mm, sells for $10.11 ($5 on alibaba). Very interesting module! Has xtal on board. Theoretically fits Pro-Micro with a little bit of filing. Not too many underside pins. Used in [Corne-ish Zen](https://lowprokb.ca).
 
