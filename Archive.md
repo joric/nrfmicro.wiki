@@ -1,8 +1,8 @@
-This is the archived versions. Newer versions are in the [[Releases]].
+This is the archived versions. Newer versions are in the [[Releases]] article.
 
 ## nRFMicro 1.2
 
-Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/releases) section. 
+Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/releases) file section.
 
 This is the only board that uses internal nRF5x voltage regulator (VDDH mode). There's one kind of major issue - you can't flash bootloader via Bluepill without soldering power directly to 3.3V (it runs at 1.8V core voltage by default), there's no 3.3V testpoint so you have to solder directly to the top pad on the Bluetooth module. J-LINK programmers apparently don't have this issue.
 
