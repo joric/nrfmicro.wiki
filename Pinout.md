@@ -201,7 +201,7 @@ nRF52840 supports Normal and High Voltage power supply modes. The latter is eith
 
 * Normal mode uses VDD pin (shorted with VDDH pin). It's usually powered via an external LDO (1.8-3.6V).
 * HV Mode with internal LDO uses VDDH only (1.8-5.5V), sets 1.8V core voltage (3.3V with UICR_REGOUT0_VOUT_3V3).
-* HV Mode with internal DC-DC uses VDDH pin, 10uH on DCCH and VDD, enables with BOARD_ENABLE_DCDC_HV.
+* HV Mode with internal DC-DC uses VDDH pin and 10uH on DCCH and VDD (enabled with BOARD_ENABLE_DCDC_HV).
 
 ![image](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/292777973-fe6062a1-6152-4d24-a2d2-54b778077207.png)
 
