@@ -203,7 +203,7 @@ nRF52840 supports Normal and High Voltage power supply modes. The latter is eith
 * Internal LDO uses VDDH pin only (1.8-5.5V), sets 1.8V core voltage by default (up to 3.3V with UICR_REGOUT0_VOUT_3V3).
 * Internal DC-DC uses VDDH pin and 10uH inductor on DCCH and VDD, has to be enabled with BOARD_ENABLE_DCDC_HV.
 
-![image](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/284236522-565ad73c-409c-44e2-8959-af3982ce5bc3.png)
+![image](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/292777973-fe6062a1-6152-4d24-a2d2-54b778077207.png)
 
 If you don't want to add 10uH inductor you can use internal LDO and leave DCCH and VDD pins hanging. There are no real benefits in using internal DC-DC, it handles high load spikes better but we don't really need that if we power high current components (OLED/RGB) separately (via a separate power bus). Note that internal regulators only support up to 25 mA. 
 
