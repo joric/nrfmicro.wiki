@@ -63,7 +63,7 @@ You may also need erasing the flash to reset bonds if nothing else helps:
 
 * [erase_flash.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/erase_flash.uf2)
 
-Direct link to releases section:
+Direct link to the releases section:
 
 * https://github.com/joric/zmk/releases (sorry I'm not maintaining it too actively)
 
