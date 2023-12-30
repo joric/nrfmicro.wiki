@@ -260,3 +260,4 @@ _I got the prototype board from @4pplet and I got it working. I figured out how 
 ## References
 
 * https://deploy-preview-312--zmk.netlify.app/power-profiler/ ZMK power profiler
+* https://nickcoutsos.github.io/keymap-editor ZMK keymap editor
