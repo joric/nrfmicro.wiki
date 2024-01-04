@@ -191,8 +191,8 @@ LED sockets (too small for switch legs):
 
 Arrived in 2023 on Aliexpress. Slightly cheaper than real Millmax.
 
-* https://aliexpress.com/item/1005005368449984.html 1.50 x 4.00 mm, rim 2.50 mm, open
-* https://aliexpress.com/item/1005005570777236.html 1.50 x 4.00 mm, rim 2.50 mm, open
+* https://aliexpress.com/item/1005005368449984.html 1.45 x 4.00 mm, rim 2.50 mm, open
+* https://aliexpress.com/item/1005005570777236.html 1.45 x 4.00 mm, rim 2.50 mm, open
 * https://aliexpress.com/item/1005004950077521.html 1.50 x 4.00 mm, rim 2.00 mm, closed
 * https://aliexpress.com/item/1005005653876547.html 1.45 x 3.00 mm, rim 2.00 mm, open (tested, MX compatible)
 
