@@ -1049,6 +1049,14 @@ There's also ZMK version for Nicenano, wiring is a bit different, uses only one 
 
 ![zmk-nicenano-hhkb](https://user-images.githubusercontent.com/852547/179525907-a264173c-3d8a-4136-b62d-0f9a502b0f8a.jpg)
 
+### HHKB Classic Wireless Mod
+
+Something obscure from Taobao for HHKB Classic (two batteries, probably because there's no much space):
+
+* https://item.taobao.com/item.htm?spm=a21n57.1.0.0.578f523csL2FmJ&id=715088039960&ns=1&abbucket=9#detail
+
+![294517086-92d8f751-ff6c-4950-b322-1c81fbd5d079](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/294517262-a01c04d5-c88f-452b-9b73-6a6b80127aff.jpg)
+
 ### Bluetosis
 
 Not a hardware but rather nRF51822 firmware that supports both Bluetooth host and RF (Gazell) protocol and can switch between them. Originally written for Mitosis, hence the name. Not QMK-compatible. Left half is RF, right half is BT+RF. True wireless, supports custom RF receiver as well. Does NOT support 24l01+ (Gazell only supported in nRF5x).
