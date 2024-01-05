@@ -930,6 +930,8 @@ There's also a funny thing, wake up touch module ($3) https://world.taobao.com/i
 
 #### USB2BT
 
+Uses a standard Bluetooth dongle as Bluetooth HID. I have no idea how that works but apparently it works.
+
 * USB2BT Adapter (PIC-32 based), $60: https://www.amazon.com/dp/B00PI7ZDOI/
 * Schematics (japanese): http://sohta02.web.fc2.com/usb2bt.html
 * Unboxing: https://www.youtube.com/watch?v=SRSyqky-WWk
