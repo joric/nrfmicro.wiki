@@ -1041,7 +1041,10 @@ You can unofficially (licensing is expensive) code/program a keyboard using CC24
 
 * https://github.com/joric/qmk/wiki/hhkb_ble HHKB Pro 2 wireless mod (Pro-Micro based, so also could be wired)
 
-![](https://camo.githubusercontent.com/d104dc332aefb140ace2daaeed75c64e2acbe8c2a4a165300b04be27991e006e/68747470733a2f2f692e696d6775722e636f6d2f447267636e45692e6a7067)
+board|receiver front|receiver back
+---|---|---
+![](https://camo.githubusercontent.com/d104dc332aefb140ace2daaeed75c64e2acbe8c2a4a165300b04be27991e006e/68747470733a2f2f692e696d6775722e636f6d2f447267636e45692e6a7067)|![image](https://github.com/joric/nrfmicro/assets/852547/750c3d75-38b5-4c92-997b-5a8e07f19e69)|![image](https://github.com/joric/nrfmicro/assets/852547/090a1c55-9169-4f4a-a12a-149c3f16b846)
+
 
 There's also ZMK version for Nicenano, wiring is a bit different, uses only one side (top 2 pairs are crossed because of GND pins).
 
