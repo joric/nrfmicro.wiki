@@ -936,6 +936,10 @@ There's also a funny thing, wake up touch module ($3) https://world.taobao.com/i
 
 ![](https://i.imgur.com/xyvNatf.jpg)
 
+![image](https://github.com/joric/nrfmicro/assets/852547/3ebc8cc4-6eb3-4c6a-b1a6-01b19d242d50)
+
+![image](https://github.com/joric/nrfmicro/assets/852547/8abe5334-6eb6-4935-bb7f-fa5d8e63260f)
+
 #### DIY HID Relay
 
 This one is pretty cheap, recommended for starters. It uses $2 HC-06 module flashed into RN-42, $2 Arduino Mini and an $5 USB host Arduino shield.
