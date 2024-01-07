@@ -7,7 +7,7 @@ ZMK is modern, open source [Zephyr](https://www.zephyrproject.org)-based wireles
 
 * https://zmkfirmware.dev (official site)
 
-ZMK does not need Nordic softdevice in bootloaders (you don't have to remove softdevice if present).
+ZMK does not need Nordic softdevice in bootloaders (but you don't have to remove softdevice if present either).
 
 ## Repositories
 
