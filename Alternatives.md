@@ -1070,7 +1070,7 @@ board|receiver front|receiver back
 ---|---|---
 ![294517086-92d8f751-ff6c-4950-b322-1c81fbd5d079](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/294517262-a01c04d5-c88f-452b-9b73-6a6b80127aff.jpg)|![image](https://github.com/joric/nrfmicro/assets/852547/750c3d75-38b5-4c92-997b-5a8e07f19e69)|![image](https://github.com/joric/nrfmicro/assets/852547/090a1c55-9169-4f4a-a12a-149c3f16b846)
 
-Looks like they never managed to solder BT module to the [existing spot](https://imgur.com/a/1LP15OS).
+Looks like they never managed to solder BT module to the [existing spot](https://imgur.com/a/1LP15OS) and make it work. Too much reverse engineering.
 
 ### Bluetosis
 
