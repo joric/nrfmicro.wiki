@@ -13,7 +13,7 @@ Nice!nano V2 compatible. Uses ceramic antenna. Features ESD protection chip, bat
 * Reddit: https://redd.it/16q5b2c $6 nice!nano 2.0 compatible MCU
 * Also from this manufacturer: [[SuperMini NRF52840 Zero|Alternatives#supermini-nrf52840-zero]], [[nRF52840 Core Board|Alternatives#nrf52840-core-board]]
 
-![image](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/272983805-f7cd8efc-45d3-4f3e-aa1c-da8cc2007cb1.png)
+![Untitled-2](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/295010223-f64d5df7-c4ed-48b8-a9a8-abf54e014791.jpg)
 
 ![image](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/272983632-4de1aa46-7577-4f9c-bd95-f9337ae62cf9.png)
 
