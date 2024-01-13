@@ -257,6 +257,8 @@ _I got the prototype board from @4pplet and I got it working. I figured out how 
 
 ![kahru-hhkb-schematics](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/292484924-c9099401-4e91-4e29-a11b-ea792e0ce4cc.png)
 
+Also see [[Alternatives#hhkb-classic-wireless-mod]]
+
 ## References
 
 * https://deploy-preview-312--zmk.netlify.app/power-profiler/ ZMK power profiler
