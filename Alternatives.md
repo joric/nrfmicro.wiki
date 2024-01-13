@@ -1065,6 +1065,7 @@ There's also ZMK version for Nicenano, wiring is a bit different, uses only one 
 
 Something obscure from Taobao for HHKB Classic (two batteries, probably because there's no much space):
 
+* https://www.zfrontier.com/app/flow/ZlxXqkabX9JA
 * https://item.taobao.com/item.htm?spm=a21n57.1.0.0.578f523csL2FmJ&id=715088039960&ns=1&abbucket=9#detail
 
 board|receiver front|receiver back
