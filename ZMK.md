@@ -257,6 +257,9 @@ _I got the prototype board from @4pplet and I got it working. I figured out how 
 
 ![kahru-hhkb-schematics](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/292484924-c9099401-4e91-4e29-a11b-ea792e0ce4cc.png)
 
+![kahru-hhkb-view](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/296556809-5132bddf-4f18-4bd5-ac3e-457dd0578c6d.jpg)
+rd.jpg)
+
 Also see [[Alternatives#hhkb-classic-wireless-mod]]
 
 ## References
