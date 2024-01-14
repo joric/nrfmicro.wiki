@@ -121,7 +121,7 @@ You can also solder an optional SOT-23-5 Hall Effect sensor to V1 and V2: https:
 
 #### Other irons
 
-* https://aliexpress.com/item/1005004988476370.html S60 (T210 tips, recommended with IS type tips!)
+* https://aliexpress.com/item/1005004988476370.html Sequre S60 (T210 tips, recommended with IS type tips!)
 * https://aliexpress.com/item/1005005952587987.html Sequre S99 (T245 tips, up to 140W, recommended)
 * https://aliexpress.com/item/1005004051976049.html T65 (T65 tips, T13 compatible)
 * https://aliexpress.com/item/1005004925265696.html Xiaomi Youpin (T65 tips)
