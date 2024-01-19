@@ -12,7 +12,7 @@ This is absolutely the best alternative by far, full featured, has ESD and it co
 
 * Shops: [Taobao](https://item.taobao.com/item.htm?spm=a21dvs.23580594.0.0.1d293d0dUkJbBi&ft=t&id=729260528560) |  [Aliexpress (official)](https://www.aliexpress.us/item/1005006035267231.html?gatewayAdapt=glo2usa) | [Aliexpress (ediy)](https://aliexpress.com/item/1005006074191337.html) | [Aliexpress (tenstar)](https://aliexpress.com/item/1005006271779544.html) | [Aliexpress (search)](https://aliexpress.ru/wholesale?SearchText=supermini+nrf52840&spellChecked=true&SortType=total_tranpro_desc)
 * Wiki (new!): http://wiki.icbbuy.com/doku.php?id=developmentboard:nrf52840
-* Reddit: https://redd.it/16q5b2c $6 nice!nano 2.0 compatible MCU
+* Reddit: https://redd.it/16q5b2c a $6 nice!nano 2.0 compatible MCU
 * Also from this manufacturer: [[SuperMini NRF52840 Zero|Alternatives#supermini-nrf52840-zero]], [[nRF52840 Core Board|Alternatives#nrf52840-core-board]]
 
 ![Untitled-2](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/295010223-f64d5df7-c4ed-48b8-a9a8-abf54e014791.jpg)
