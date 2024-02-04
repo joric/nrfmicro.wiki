@@ -105,7 +105,7 @@ My irons (I'm mostly using Bakon 950d, don't really like the other ones):
 
 ![soldering_irons](https://user-images.githubusercontent.com/852547/202850684-40ce5b58-2daa-4545-a20c-4f038575dfba.jpg)
 
-* https://aliexpress.com/item/32921622250.html Kaisi 8858 Fan (PSU built in), also search for Youyue 8856/8858 stations
+* https://aliexpress.com/item/32818260663.html 858D Fan (PSU built in), also search for Kaisi and Youyue 8856/8858 stations
 * https://aliexpress.com/item/1005001868376803.html SH72, cheap $11 soldering iron (T13 tips, needs 12-24V PSU)
 * https://aliexpress.com/item/1005001323205364.html Bakon 950d I use (tips I use are T12-K, T12-D24, T12-ILS)
 * https://aliexpress.com/item/1005002253807041.html Chinese JBC station $50 clone (uses superfine T210 tips)
