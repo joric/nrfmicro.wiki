@@ -205,7 +205,7 @@ nRF52840 supports Normal and High Voltage power supply modes. The latter is eith
 
 ![image](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/292777973-fe6062a1-6152-4d24-a2d2-54b778077207.png)
 
-If you don't want to add 10uH inductor you can use internal LDO and leave DCCH and VDD pins hanging. There are no real benefits in using internal DC-DC, it handles high load spikes better but we don't really need that if we power high current components (OLED/RGB) separately (via a separate power bus). Note that internal regulators only support up to 25 mA. 
+If you don't want to add 10uH inductor you can use internal LDO and leave DCCH and VDD pins hanging. Using the internal DCDC is better when you have high current draws, such as the radio TX current spikes. We don't need that if we power high current components (OLED/RGB) separately (via a separate power bus). Note that internal regulators only support up to 25 mA. 
 
 * USB won't power up the board from a single VUSB pin, you also have to supply power to the core using methods above.
 * Some Nordic products (e.g. nRF52833) have no DC-DC and no DCCH pin so you're limited to internal LDO and VDD.
