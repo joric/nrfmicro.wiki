@@ -130,6 +130,8 @@ You can also solder an optional SOT-23-5 Hall Effect sensor to V1 and V2: https:
 * https://aliexpress.com/item/1005004924680357.html GD300 (T65 tips)
 * https://aliexpress.com/item/1005004599195489.html SI012 (both T12 and TS100 tips)
 
+![zt1pLDa](https://github.com/joric/nrfmicro/assets/852547/944ca949-2cae-4a9d-990f-1a3b2132ac56)
+
 ### Hotplate
 
 The board does not need a hot air station, and can be done entirely with a soldering iron, but you can also use stencil, soldering paste and a hot air gun or a hotplate.
@@ -176,10 +178,6 @@ Also there's a new Mini Hot Plate Preheater MHP50 from Miniware (50x50mm bed, fa
 Solder | Flux
 ---|---
 ![indium](https://user-images.githubusercontent.com/852547/222956499-15713c14-1027-4dcf-a6be-2eb24c964b1c.jpg) | ![flux](https://user-images.githubusercontent.com/852547/222956437-2c9c1eb6-95f3-41e2-be83-a7ef9d0dbf0b.jpg)
-
-## Pictures
-
-![zt1pLDa](https://github.com/joric/nrfmicro/assets/852547/944ca949-2cae-4a9d-990f-1a3b2132ac56)
 
 ## References
 
