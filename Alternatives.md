@@ -1120,7 +1120,7 @@ Ergonomics is also questionnable.
 
 Video (This wireless split is wireless junk): https://youtu.be/pcNMLgUGfqg
 
-[![](http://img.youtube.com/vi/pcNMLgUGfqg/maxresdefault.jpg)](https://youtu.be/pcNMLgUGfqg)
+[![](http://img.youtube.com/vi/pcNMLgUGfqg/hqdefault.jpg)](https://youtu.be/pcNMLgUGfqg)
 
 ## References
 
