@@ -1105,7 +1105,7 @@ A guy named [_spindle](https://www.reddit.com/user/_spindle) managed to reflash 
 
 There also were attempts such as Unigo66. They used two Unifying receivers plugged in something like Hasu usb2usb adapter (Atmega32U4 + MAX3421e + USB hub) for the receiver part and two Logitech k230 (cheapest Unifying keyboards on the market, about $25 each) broken and looted for the transmitter part.
 
-* https://geekhack.org/index.php?topic=97565 [GB] UniGo66 -- The Ultimate Wireless Ergo
+* https://geekhack.org/index.php?topic=97565 [GB] UniGo66 - The Ultimate Wireless Ergo
 
 Unigo66 front view | Unigo66 PCB
 ---|---
