@@ -1085,13 +1085,13 @@ Not a hardware but rather nRF51822 firmware that supports both Bluetooth host an
 
 DISCLAIMER: I do not recommend any of that, there's [[ZMK]] dongle setup if you prefer a receiver.
 
-#### Unified firmware
+#### Original Unified receiver firmware
 
 **New!** There's a true reverse-engineered firmware that works with real unified receivers
 
 * https://github.com/bilogic/logitech-unifying-device (uses ESP8266, NRF24L01+ and a 5v power board)
 
-#### Custom non-Unified firmware
+#### Custom Unified receiver firmware
 
 A guy named [_spindle](https://www.reddit.com/user/_spindle) managed to reflash unifying reciever with a tmk-like firmware. He also used a couple of 328p and 24l01+ for the halves (you need 328p as a GPIO extender and a host for 24l01+). The Unifying Receiver uses nRF24LU1+ (single chip solution for compact USB dongles, 8051-based CPU with 16/32 kB FLASH, 512b RAM, he was able to flash his own [TMK fork](https://github.com/ahtn/tmk_keyboard/tree/wireless/keyboard/split_keyboard) on it).
 
