@@ -1111,7 +1111,7 @@ Unigo66 front view | Unigo66 PCB
 ---|---
 ![unigo-66](https://user-images.githubusercontent.com/852547/145695083-8cf41c85-c9a7-4ae6-b4cb-57af4d5703b8.jpg)|![unigo66](https://user-images.githubusercontent.com/852547/175961348-04cb65c0-36d3-40ee-93a8-5b0ec202fa20.jpg)
 
-Since Unigo66 was made/sold in 2018/2019 before the articles about nRF24LE1 firmware dump came out, I tend to believe they resoldered the chips from the donor keyboards.
+Since Unigo66 was made/sold in 2018/2019 before the articles about nRF24LE1 firmware dump came out, I tend to believe they resoldered the original chips from the donor Logitech keyboards.
 
 * https://hackaday.com/2021/06/04/an-exercise-in-firmware-dumping-with-the-greatfet (dumping nRF24LE1)
 * https://jamchamb.net/2021/05/29/dumping-k360-firmware.html
