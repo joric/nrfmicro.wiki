@@ -1105,13 +1105,13 @@ A guy named [_spindle](https://www.reddit.com/user/_spindle) managed to reflash 
 
 * https://geekhack.org/index.php?topic=97565
 
-There also were attempts such as Unigo66. They used two Unifying receivers plugged in Hasu usb2usb adapter for the receiver part and two brand new Logitech k230 (cheapest keyboards they could find, about $25 each) broken and looted for the transmitter part. 
+There also were attempts such as Unigo66. They used two Unifying receivers plugged in something like Hasu usb2usb adapter (Atmega32U4 + MAX3421e + USB hub) for the receiver part and two Logitech k230 (cheapest Unifying keyboards on the market, about $25 each) broken and looted for the transmitter part.
 
 Unigo66 front view | Unigo66 PCB
 ---|---
 ![unigo-66](https://user-images.githubusercontent.com/852547/145695083-8cf41c85-c9a7-4ae6-b4cb-57af4d5703b8.jpg)|![unigo66](https://user-images.githubusercontent.com/852547/175961348-04cb65c0-36d3-40ee-93a8-5b0ec202fa20.jpg)
 
-It didn't go well, there were a lot of complaints about bad reception and signal interference. They didn't modify the radio part, they just used MAX3421e USB host and Atmega32U4 with TMK on it to transcode HID USB traffic from two Logitech k230 controllers.
+It didn't go well, there were a lot of complaints about bad reception and signal interference.
 
 I guess this nRF24LE1 was desoldered from k320 unless they managed to save a dump. Since Unigo66 was made/sold in 2018/2019 before those articles came out I tend to believe they resoldered the chips.
 
