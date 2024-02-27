@@ -1114,13 +1114,13 @@ I guess this nRF24LE1 was desoldered from k320 unless they managed to save a dum
 * https://hackaday.com/2021/06/04/an-exercise-in-firmware-dumping-with-the-greatfet (dumping nRF24LE1)
 * https://jamchamb.net/2021/05/29/dumping-k360-firmware.html
 
-Ergonomics is also questionnable.
-
-![Unigo66-thumbs](https://user-images.githubusercontent.com/852547/175958716-6ab9d136-9dd3-4a20-9eb2-131c705102ab.jpg)
-
 Video (This wireless split is wireless junk): https://youtu.be/pcNMLgUGfqg
 
 [![](http://img.youtube.com/vi/pcNMLgUGfqg/hqdefault.jpg)](https://youtu.be/pcNMLgUGfqg)
+
+Ergonomics is also questionnable.
+
+![Unigo66-thumbs](https://user-images.githubusercontent.com/852547/175958716-6ab9d136-9dd3-4a20-9eb2-131c705102ab.jpg)
 
 ## References
 
