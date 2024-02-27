@@ -1085,18 +1085,20 @@ Not a hardware but rather nRF51822 firmware that supports both Bluetooth host an
 
 DISCLAIMER: I do not recommend any of that, there's [[ZMK]] dongle setup if you prefer a receiver.
 
-#### Original Unifying Receiver Firmware
+The Unifying Receiver uses nRF24LU1+ (single chip solution for compact USB dongles, 8051-based CPU with 16/32 kB FLASH, 512b RAM).
 
-**New!** There's a true reverse-engineered firmware that works with the original Unifying receivers:
+It is possible to flash custom firmware on it, but it means losing compatibility with Logitech devices.
+
+It is possible for nRF52832 to communicate with nRF24LU1+ via Enhanced ShockBurst (ESB) protocol, apparently that's what MX Master mouse uses:
+https://devzone.nordicsemi.com/f/nordic-q-a/13878/any-advice-for-nrf52832-to-nrf24l01-communication
+
+**New!** There's a reverse-engineered Logitech devices firmware that works with the original Unifying receiver firmware:
 
 * https://github.com/bilogic/logitech-unifying-device (uses ESP8266, NRF24L01+ and a 5v power board)
 
 #### Custom Unifying Receiver Firmware
 
 A guy named [_spindle](https://www.reddit.com/user/_spindle) managed to reflash unifying reciever (nRF24LU1+) with his own **Logitech-incompatible** [TMK fork](https://github.com/ahtn/tmk_keyboard/tree/wireless/keyboard/split_keyboard). He used a couple of 328p and 24l01+ for the halves (you need 328p as a GPIO extender and a host for 24l01+).
-
-It is possible for nRF52832 to communicate with nRF24LU1+ via Enhanced ShockBurst (ESB) protocol, apparently that's what MX Master mouse uses:
-https://devzone.nordicsemi.com/f/nordic-q-a/13878/any-advice-for-nrf52832-to-nrf24l01-communication
 
 * https://www.reddit.com/r/MechanicalKeyboards/comments/57vf0w/photos_i_got_my_split_wireless_build_to_run_off_a/
 * https://www.reddit.com/r/MechanicalKeyboards/comments/4r13ab/modification_my_3way_split_keyboard_setup/
