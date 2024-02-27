@@ -873,20 +873,9 @@ You could also try [STM32F030F4P6](https://www.aliexpress.com/item/1005001394707
 
 UART means you can control them from QMK as daughter modules to the wired controller. They understand a set of modem-like commands sent via the standard terminal (you just need a couple of free GPIO pins), handle Bluetooth pairing and send key codes via the Bluetooth HID protocol.
 
-#### QMK-compatible modules
-
 * QMK-compatible modules: https://beta.docs.qmk.fm/using-qmk/hardware-features/feature_bluetooth
-
-#### RN42 HID Module
-
 * Turning HC-06 into RN-42 Bluetooth 2.0 HID module: https://imgur.com/a/1LHSR
-
-#### HM-10 HID Module
-
 * Turning HM-10, HM-11 into Bluetooth 4.0 HID modules: https://imgur.com/a/KWmz6
-
-#### nRF51822 HID Module
-
 * Turning NRF51822 into Bluetooth 4.0 HID module: https://imgur.com/a/ej9hD 
 
 #### Adafruit Bluefruit LE UART
