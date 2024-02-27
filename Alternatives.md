@@ -1087,7 +1087,7 @@ DISCLAIMER: I do not recommend any of that, there's [[ZMK]] dongle setup if you 
 
 #### Original Unifying Receiver Firmware
 
-**New!** There's a true reverse-engineered firmware that works with real unified receivers
+**New!** There's a true reverse-engineered firmware that works with the original Unifying receivers:
 
 * https://github.com/bilogic/logitech-unifying-device (uses ESP8266, NRF24L01+ and a 5v power board)
 
