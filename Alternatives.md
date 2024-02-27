@@ -1096,7 +1096,7 @@ A guy named [Spindle](https://www.reddit.com/user/_spindle) managed to flash uni
 
 * https://www.reddit.com/r/MechanicalKeyboards/comments/57vf0w/photos_i_got_my_split_wireless_build_to_run_off_a/
 * https://www.reddit.com/r/MechanicalKeyboards/comments/4r13ab/modification_my_3way_split_keyboard_setup/
-* https://imgur.com/a/obCG2
+* https://imgur.com/a/obCG2 (more pictures)
 * https://github.com/ahtn/tmk_keyboard/tree/wireless/keyboard/split_keyboard
 
 ![image](https://external-preview.redd.it/e8GlBaCFuiRSTHX2nTZzSc8Gj6CJJBHda-gshYcPR0A.jpg?width=995&auto=webp&s=99dc55541627699d87bea8561e82d6f19d6c48cd)
