@@ -1093,7 +1093,7 @@ DISCLAIMER: I do not recommend any of that, there's [[ZMK]] dongle setup if you 
 
 #### Custom Unifying Receiver Firmware
 
-A guy named [_spindle](https://www.reddit.com/user/_spindle) managed to reflash unifying reciever (nRF24LU1+) with his own [TMK fork](https://github.com/ahtn/tmk_keyboard/tree/wireless/keyboard/split_keyboard). He used a couple of 328p and 24l01+ for the halves (you need 328p as a GPIO extender and a host for 24l01+). **It is NOT compatible with Unifying Logitech devices.**
+A guy named [_spindle](https://www.reddit.com/user/_spindle) managed to reflash unifying reciever (nRF24LU1+) with his own **Logitech-incompatible** [TMK fork](https://github.com/ahtn/tmk_keyboard/tree/wireless/keyboard/split_keyboard). He used a couple of 328p and 24l01+ for the halves (you need 328p as a GPIO extender and a host for 24l01+).
 
 It is possible for nRF52832 to communicate with nRF24LU1+ via Enhanced ShockBurst (ESB) protocol, apparently that's what MX Master mouse uses:
 https://devzone.nordicsemi.com/f/nordic-q-a/13878/any-advice-for-nrf52832-to-nrf24l01-communication
