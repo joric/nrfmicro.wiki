@@ -1121,7 +1121,7 @@ Video (This wireless split is wireless junk): https://youtu.be/pcNMLgUGfqg
 
 [![](http://img.youtube.com/vi/pcNMLgUGfqg/hqdefault.jpg)](https://youtu.be/pcNMLgUGfqg)
 
-It didn't go well, there were complaints about signal interference. Ergonomics also was questionnable.
+TL;DR: it didn't go well, there were complaints about signal interference. Ergonomics also was questionnable.
 
 ![Unigo66-thumbs](https://user-images.githubusercontent.com/852547/175958716-6ab9d136-9dd3-4a20-9eb2-131c705102ab.jpg)
 
