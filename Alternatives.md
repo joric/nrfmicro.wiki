@@ -1041,8 +1041,6 @@ You can unofficially (licensing is expensive) code/program a keyboard using CC24
 
 * World's smallest keyboard: https://github.com/joric/cc2540-keyboard
 
-![World's smallest keyboard](https://camo.githubusercontent.com/fd4894a30fe0041ad47d50f8bab24249f2fb65ae364c4a89404a9200db128144/687474703a2f2f696d672e796f75747562652e636f6d2f76692f7a6272504f6961454f54672f302e6a7067)
-
 ### HHKB Pro 2 Wireless Mod
 
 * https://github.com/joric/qmk/wiki/hhkb_ble HHKB Pro 2 wireless mod (Pro-Micro based, so also could be wired)
