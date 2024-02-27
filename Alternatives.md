@@ -1078,7 +1078,7 @@ Looks like they never managed to solder BT module to the [existing spot](https:/
 
 ### Bluetosis
 
-Not a hardware but rather nRF51822 firmware that supports both Bluetooth host and RF (Gazell) protocol and can switch between them. Originally written for Mitosis, hence the name. Not QMK-compatible. Left half is RF, right half is BT+RF. True wireless, supports custom RF receiver as well. Does NOT support 24l01+ (Gazell only supported in nRF5x).
+Not a hardware but rather nRF51822 firmware that supports both Bluetooth host and RF (Gazell) protocol. **You can switch between Bluetooth and RF protocol in real time.** Originally written for Mitosis, hence the name. Not QMK-compatible. Left half is RF, right half is BT+RF. True wireless, supports custom RF receiver as well. Does NOT support 24l01+ (Gazell only supported in nRF5x).
 
 * https://github.com/joric/bluetosis
 * https://github.com/joric/bluetosis/wiki
