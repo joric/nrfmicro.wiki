@@ -1085,9 +1085,7 @@ Not a hardware but rather nRF51822 firmware that supports both Bluetooth host an
 
 DISCLAIMER: I do not recommend any of that, there's [[ZMK]] dongle setup if you prefer a receiver.
 
-The Unifying Receiver uses nRF24LU1+ (single chip solution for compact USB dongles, 8051-based CPU with 16/32 kB FLASH, 512b RAM).
-
-It is possible to flash custom firmware on it, but it means losing compatibility with Logitech devices.
+The Unifying Receiver uses nRF24LU1+ (single chip solution for compact USB dongles, 8051-based CPU with 16/32 kB FLASH, 512b RAM). It is possible to flash custom firmware on it, losing compatibility with Logitech devices.
 
 It is possible for nRF52832 to communicate with nRF24LU1+ via Enhanced ShockBurst (ESB) protocol, apparently that's what MX Master mouse uses:
 https://devzone.nordicsemi.com/f/nordic-q-a/13878/any-advice-for-nrf52832-to-nrf24l01-communication
