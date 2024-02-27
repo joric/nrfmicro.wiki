@@ -1096,7 +1096,7 @@ https://devzone.nordicsemi.com/f/nordic-q-a/13878/any-advice-for-nrf52832-to-nrf
 
 * https://github.com/bilogic/logitech-unifying-device (uses ESP8266, NRF24L01+ and a 5v power board)
 
-#### Custom Unifying Receiver Firmware
+#### Spindle
 
 A guy named [_spindle](https://www.reddit.com/user/_spindle) managed to reflash unifying reciever (nRF24LU1+) with his own **Logitech-incompatible** [TMK fork](https://github.com/ahtn/tmk_keyboard/tree/wireless/keyboard/split_keyboard). He used a couple of 328p and 24l01+ for the halves (you need 328p as a GPIO extender and a host for 24l01+).
 
