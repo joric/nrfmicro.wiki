@@ -1111,7 +1111,6 @@ Unigo66 front view | Unigo66 PCB
 ---|---
 ![unigo-66](https://user-images.githubusercontent.com/852547/145695083-8cf41c85-c9a7-4ae6-b4cb-57af4d5703b8.jpg)|![unigo66](https://user-images.githubusercontent.com/852547/175961348-04cb65c0-36d3-40ee-93a8-5b0ec202fa20.jpg)
 
-It didn't go well, there were a lot of complaints about bad reception and signal interference.
 
 I guess this nRF24LE1 was desoldered from k320 unless they managed to save a dump. Since Unigo66 was made/sold in 2018/2019 before those articles came out I tend to believe they resoldered the chips.
 
@@ -1122,7 +1121,7 @@ Video (This wireless split is wireless junk): https://youtu.be/pcNMLgUGfqg
 
 [![](http://img.youtube.com/vi/pcNMLgUGfqg/hqdefault.jpg)](https://youtu.be/pcNMLgUGfqg)
 
-Ergonomics also was pretty questionnable.
+It didn't go well, there were complaints about signal interference. Ergonomics also was questionnable.
 
 ![Unigo66-thumbs](https://user-images.githubusercontent.com/852547/175958716-6ab9d136-9dd3-4a20-9eb2-131c705102ab.jpg)
 
