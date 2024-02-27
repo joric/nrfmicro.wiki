@@ -68,7 +68,7 @@ As explained in the Taobao lot, there are two batches, one with a refirbished/re
 
 ![nrf52840nano](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/275374730-115b3e15-d356-4666-9223-c8a2d93a2486.jpg)
 
-This board is substantially worse than SuperMini NRF52840 by a number of reasons (no VCC control, etc.)
+This board is substantially worse than SuperMini NRF52840 by a number of reasons (no VCC off, unregulated voltage, etc.)
 
 Iesues:
 
