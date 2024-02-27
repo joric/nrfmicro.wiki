@@ -68,7 +68,7 @@ As explained in the Taobao lot, there are two batches, one with a refirbished/re
 
 ![nrf52840nano](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/275374730-115b3e15-d356-4666-9223-c8a2d93a2486.jpg)
 
-Issues:
+This board is substantially worse than Supermini by a number of reasons:
 
 * Revision 3.2 has two blue LEDs instead of red/blue ([video](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/277726747-6ce3a881-7674-4542-a687-b8e0d0fd4a27.mp4)).
 * There's no EXT_VCC control and no pull-up resistor, so it leaks less if there's no peripheral. However it will leak IMMENSELY with RGB/OLED connected to the power bus, e.g. 28 LEDs (even turned off) kill 100 mAh battery in about 3 hours.
