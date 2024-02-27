@@ -1122,7 +1122,7 @@ Video (This wireless split is wireless junk): https://youtu.be/pcNMLgUGfqg
 
 [![](http://img.youtube.com/vi/pcNMLgUGfqg/hqdefault.jpg)](https://youtu.be/pcNMLgUGfqg)
 
-Ergonomics is also questionnable.
+Ergonomics also was pretty questionnable.
 
 ![Unigo66-thumbs](https://user-images.githubusercontent.com/852547/175958716-6ab9d136-9dd3-4a20-9eb2-131c705102ab.jpg)
 
