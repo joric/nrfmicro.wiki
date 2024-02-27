@@ -1085,6 +1085,14 @@ Not a hardware but rather nRF51822 firmware that supports both Bluetooth host an
 
 DISCLAIMER: I do not recommend any of that, there's [[ZMK]] dongle setup if you prefer a receiver.
 
+#### Unified firmware
+
+**New!** There's a true reverse-engineered firmware that works with real unified receivers
+
+* https://github.com/bilogic/logitech-unifying-device (uses ESP8266, NRF24L01+ and a 5v power board)
+
+#### Custom non-Unified firmware
+
 A guy named [_spindle](https://www.reddit.com/user/_spindle) managed to reflash unifying reciever with a tmk-like firmware. He also used a couple of 328p and 24l01+ for the halves (you need 328p as a GPIO extender and a host for 24l01+). The Unifying Receiver uses nRF24LU1+ (single chip solution for compact USB dongles, 8051-based CPU with 16/32 kB FLASH, 512b RAM, he was able to flash his own [TMK fork](https://github.com/ahtn/tmk_keyboard/tree/wireless/keyboard/split_keyboard) on it).
 
 It is possible for nRF52832 to communicate with nRF24LU1+ via Enhanced ShockBurst (ESB) protocol, apparently that's what MX Master mouse uses:
@@ -1119,12 +1127,6 @@ Unigo66 MCU and components (I guess this nRF24LE1 was desoldered from k320 unles
 * https://jamchamb.net/2021/05/29/dumping-k360-firmware.html
 
 Since Unigo66 was made/sold in 2018/2019 before those articles came out I tend to believe they resoldered the chips.
-
-#### Unified Firmware
-
-There's also a true reverse-engineered firmware that works with real unified receivers (New!)
-
-* https://github.com/bilogic/logitech-unifying-device (uses ESP8266, NRF24L01+ and a 5v power board)
 
 ## References
 
