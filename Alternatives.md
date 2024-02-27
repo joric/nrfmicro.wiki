@@ -1055,8 +1055,9 @@ Another module from Taobao:
 
 * https://m.tb.cn/h.5Jzz3QhOqZgitwN?tk=KsUmW86gFm9
 
-![Screenshot 2024-01-28 132702](https://github.com/joric/nrfmicro/assets/852547/e317ab30-1487-447f-9d57-d9f2637679dc)
-![Screenshot 2024-01-28 132816](https://github.com/joric/nrfmicro/assets/852547/49908570-d7d8-47e4-abe7-3d9dd3a1fde7)
+board | rear view
+---|---
+![Screenshot 2024-01-28 132702](https://github.com/joric/nrfmicro/assets/852547/e317ab30-1487-447f-9d57-d9f2637679dc)|![Screenshot 2024-01-28 132816](https://github.com/joric/nrfmicro/assets/852547/49908570-d7d8-47e4-abe7-3d9dd3a1fde7)
 
 
 ### HHKB Classic Wireless Mod
@@ -1104,24 +1105,18 @@ A guy named [_spindle](https://www.reddit.com/user/_spindle) managed to reflash 
 
 There also were attempts such as Unigo66 https://geekhack.org/index.php?topic=97565 They used two Unifying receivers plugged in Hasu usb2usb adapter for the receiver part and two brand new Logitech k230 (cheapest keyboards they could find, about $25 each) broken and looted for the transmitter part. It didn't go well, there were a lot of complaints about bad reception and signal interference. They didn't modify the radio part, they just used MAX3421e USB host and Atmega32U4 with TMK on it to transcode HID USB traffic from two Logitech k230 controllers.
 
-![unigo-66](https://user-images.githubusercontent.com/852547/145695083-8cf41c85-c9a7-4ae6-b4cb-57af4d5703b8.jpg)
-
-Ergonomics is also questionnable:
-
-![Unigo66-thumbs](https://user-images.githubusercontent.com/852547/175958716-6ab9d136-9dd3-4a20-9eb2-131c705102ab.jpg)
-
 Video (This wireless split is wireless junk): https://youtu.be/pcNMLgUGfqg
 
-[![](http://img.youtube.com/vi/pcNMLgUGfqg/maxresdefault.jpg)](https://youtu.be/pcNMLgUGfqg)
+Ergonomics is also questionnable.
 
-Unigo66 MCU and components (I guess this nRF24LE1 was desoldered from k320 unless they managed to save a dump):
+Unigo66 | Ergonomics | Unigo66 PCB | Video
+---|---|---|---
+![unigo-66](https://user-images.githubusercontent.com/852547/145695083-8cf41c85-c9a7-4ae6-b4cb-57af4d5703b8.jpg)|![Unigo66-thumbs](https://user-images.githubusercontent.com/852547/175958716-6ab9d136-9dd3-4a20-9eb2-131c705102ab.jpg)|![unigo66](https://user-images.githubusercontent.com/852547/175961348-04cb65c0-36d3-40ee-93a8-5b0ec202fa20.jpg)|[![](http://img.youtube.com/vi/pcNMLgUGfqg/maxresdefault.jpg)](https://youtu.be/pcNMLgUGfqg)
 
-![unigo66](https://user-images.githubusercontent.com/852547/175961348-04cb65c0-36d3-40ee-93a8-5b0ec202fa20.jpg)
+I guess this nRF24LE1 was desoldered from k320 unless they managed to save a dump. Since Unigo66 was made/sold in 2018/2019 before those articles came out I tend to believe they resoldered the chips.
 
 * https://hackaday.com/2021/06/04/an-exercise-in-firmware-dumping-with-the-greatfet (dumping nRF24LE1)
 * https://jamchamb.net/2021/05/29/dumping-k360-firmware.html
-
-Since Unigo66 was made/sold in 2018/2019 before those articles came out I tend to believe they resoldered the chips.
 
 ## References
 
