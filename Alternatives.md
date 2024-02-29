@@ -1,4 +1,4 @@
-Most DIY keyboards are [Pro Micro-based](https://mechdb.net/keyboards?controller=Pro%20Micro), but the smaller the board - the more space for the battery.
+Most DIY keyboards are [Pro Micro-based](https://mechdb.net/keyboards?controller=Pro%20Micro), but it's worth noting that the smaller the board - the more space for the battery.
 
 ## Pro Micro Compatible
 
