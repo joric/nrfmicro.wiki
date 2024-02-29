@@ -1092,7 +1092,7 @@ DISCLAIMER: I do not recommend any of that, there's [[ZMK]] dongle setup (nRF52-
 
 #### Spindle
 
-A guy named [Spindle](https://www.reddit.com/user/_spindle) managed to flash unifying reciever (nRF24LU1+) with his own [TMK fork](https://github.com/ahtn/tmk_keyboard/tree/wireless/keyboard/split_keyboard). He used a couple of 24l01+ in conjunction with two 328p's as GPIO extenders.
+A guy named [Spindle](https://www.reddit.com/user/_spindle) managed to flash unifying reciever (nRF24LU1+) with his own [TMK fork](https://github.com/ahtn/tmk_keyboard/tree/wireless/keyboard/split_keyboard). For the keyboard halves he used two 24l01+ for the radio link and two 328p's as GPIO extenders for the keyboard matrix.
 
 * https://www.reddit.com/r/MechanicalKeyboards/comments/57vf0w/photos_i_got_my_split_wireless_build_to_run_off_a/
 * https://www.reddit.com/r/MechanicalKeyboards/comments/4r13ab/modification_my_3way_split_keyboard_setup/
