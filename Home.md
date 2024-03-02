@@ -128,7 +128,7 @@ nRFMicro 1.2 with 1.6 mm PCB and midmount USB connector, shielding (on the last 
 * [Another BLE corne in the stable](https://www.reddit.com/r/ErgoMechKeyboards/comments/hs45rq/another_ble_corne_in_the_stable/) (A build by Lenbok, also [imgur album](https://imgur.com/a/IgRxhXj))
 * [Hardwired Atreus50 wireless + hotswap](https://www.reddit.com/r/MechanicalKeyboards/comments/ii1xnl/hardwired_atreus50_wireless_hotswap/) (reddit)
 * [wireless ortho 40% split](https://imgur.com/gallery/oM1E9ty) (imgur album)
-* [nrfmicro board set](https://imgur.com/a/Gko7TXv) (imgur album)
+* [nrfmicro board set](https://imgur.com/a/Gko7TXv) (testing radio signal, imgur album)
 * https://habr.com/ru/post/566784 (Corne build guide, Russian)
 * https://devpew.com/blog/corne-rus (Corne Bluetooth guide, Russian)
 * https://youtu.be/EtowP7j7D5I Building an nrfmicro controller (by Keyboard Kitchen)
