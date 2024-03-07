@@ -1053,6 +1053,8 @@ Another module from Taobao:
 
 * https://m.tb.cn/h.5Jzz3QhOqZgitwN?tk=KsUmW86gFm9
 
+Uses nRF52840 and USB-C on board. Unfortunately, there's no USB-hub so you have to use stickers to cover the holes.
+
 board | rear view
 ---|---
 ![Screenshot 2024-01-28 132702](https://github.com/joric/nrfmicro/assets/852547/e317ab30-1487-447f-9d57-d9f2637679dc)|![Screenshot 2024-01-28 132816](https://github.com/joric/nrfmicro/assets/852547/49908570-d7d8-47e4-abe7-3d9dd3a1fde7)
