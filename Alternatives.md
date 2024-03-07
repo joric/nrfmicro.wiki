@@ -1053,11 +1053,15 @@ Another module from Taobao:
 
 * https://m.tb.cn/h.5Jzz3QhOqZgitwN?tk=KsUmW86gFm9
 
+![photo_2024-01-28_16-51-26 (3)](https://github.com/joric/nrfmicro/assets/852547/0edf5e01-5df3-45f8-b199-e10ad501efdb)
+
 Uses nRF52840 and USB-C on board. Unfortunately, there's no USB-hub so you have to use stickers to cover the holes.
 
-board | rear view
+board | rear view 
 ---|---
-![Screenshot 2024-01-28 132702](https://github.com/joric/nrfmicro/assets/852547/e317ab30-1487-447f-9d57-d9f2637679dc)|![Screenshot 2024-01-28 132816](https://github.com/joric/nrfmicro/assets/852547/49908570-d7d8-47e4-abe7-3d9dd3a1fde7)
+
+![photo_2024-01-28_16-51-26](https://github.com/joric/nrfmicro/assets/852547/7fac5bd2-8ea0-42ca-8a7f-969cf3dcff05)
+![photo_2024-01-28_16-51-26 (2)](https://github.com/joric/nrfmicro/assets/852547/072cd26a-013e-443e-ac54-25983e8af3b2)
 
 
 ### HHKB Classic Wireless Mod
