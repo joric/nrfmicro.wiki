@@ -3,7 +3,7 @@ Most DIY keyboards are [Pro Micro-based](https://mechdb.net/keyboards?controller
 ## Pro Micro Compatible
 ### SuperMini NRF52840
 
-These are absolutely the best nRFMicro alternative by far, have ESD and cost only $6. I strongly recommend buying these.
+These are absolutely the best nRFMicro alternative by far, full featured and cost only $6. I strongly recommend buying these.
 
 AKA "ProMicro NRF52840" since 28 Sep 2023, see https://www.nologo.tech/product/otherboard/NRF52840.html
 re
