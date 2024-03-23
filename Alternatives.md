@@ -3,7 +3,7 @@ Most DIY keyboards are [Pro Micro-based](https://mechdb.net/keyboards?controller
 ## Pro Micro Compatible
 ### SuperMini NRF52840
 
-This is absolutely the best nRFMicro replacement by far, full featured, and costs only $6. I strongly recommend buying these.
+This is absolutely the best nRFMicro replacement by far, full featured, and costs only $6. I strongly recommend buying it.
 
 AKA "ProMicro NRF52840" since 28 Sep 2023, see https://www.nologo.tech/product/otherboard/NRF52840.html
 re
