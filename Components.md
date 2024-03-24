@@ -353,4 +353,4 @@ Also read the story about the old Elite-C thing, bad diode choice (good read):
 * http://www.smdmark.com (probably the best SMD codes lookup site, in Chinese, understands ABx notation)
 * http://caxapa.ru/codebook another SMD codes search
 * [Methods preventing reverse current in LDOs](https://e2e.ti.com/blogs_/b/powerhouse/archive/2018/07/25/ldo-basics-preventing-reverse-current-in-ldos)
-
+* https://connectorbook.com/identification.html Connector identification chart
