@@ -25,7 +25,7 @@ Datasheet | Code | Package | Description | Comment | Aliexpress | nRFMicro
 [TP4054](http://images.100y.com.tw/pdf_file/38-TP-TP4054x.pdf) | 54b6 | SOT-23-5 | Charger IC | up to 800 mA | [$0.78 / 10](https://www.aliexpress.com/item/32903061307.html) | All
 [LTC4054](http://www.kontest.ru/datasheet/liner/ltc405442.pdf) | LTH7 | SOT-23-5 | Charger IC | up to 600 mA | [$0.60 / 20](https://www.aliexpress.com/item/32714940184.html) | All
 [MCP73831](https://ww1.microchip.com/downloads/en/DeviceDoc/MCP73831-Family-Data-Sheet-DS20001984H.pdf) | KD** | SOT-23-5 | Charger IC | up to 500 mA | [$1.02 / 10](https://www.aliexpress.com/item//32714249253.html) | All
-[MCP73832](https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP73831-Family-Data-Sheet-DS20001984H.pdf) | KR** | SOT-23-5 | Charger IC | up to 500 mA (*High-Z)| [$1.99 / 10](https://aliexpress.ru/item/33016908513.html) | All
+[MCP73832](https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP73831-Family-Data-Sheet-DS20001984H.pdf) | KR** | SOT-23-5 | Charger IC | up to 500 mA ([High-Z](#Chargers))| [$1.99 / 10](https://aliexpress.ru/item/33016908513.html) | All
 [LN2054](https://datasheet.lcsc.com/szlcsc/NATLINEAR-LN2054Y42AMR_C141406.pdf) | 2YL6 | SOT-23-5 | Charger IC | up to 500 mA | [$0.99 / 10](https://www.aliexpress.com/item/32834325642.html) | All
 [MCP73811](http://ww1.microchip.com/downloads/en/devicedoc/22036b.pdf) | KSB7 | SOT-23-5 | Charger IC (digital) | Switchable 85/450 mA | [$10.34 / 20](https://www.aliexpress.com/item/32977687533.html) | 1.2 only
 [AP2112K-3.3](https://www.diodes.com/assets/Datasheets/AP2112.pdf) | G3P | SOT-23-5 | LDO Regulator | 3.3V 600 mA, QC 55 uA | [$0.92 / 10](https://www.aliexpress.com/item/32884059737.html) | All
@@ -46,7 +46,9 @@ Choose components with the largest forward current and smallest QC (leak), e.g. 
 * 1N5819 Schottky diode (350 mA) is replaceable with 3A BAT60B (still heats up pretty substantially with 10+ RGB LEDs).
 * LTC4054 charger (600 mA) is replaceable with more reliable 500 mA MCP73831 (noname China vs USA Microchip).
 
-Note that on charge complete the STAT pin on MCP73831 goes HIGH where as on MCP73832 it becomes High-Z. Hasu uses MCP73832 in his [HHKB controller](https://github.com/tmk/HHKB_controller) to avoid leaking back to VUSB but it doesn't really seem to matter here.
+### Chargers
+
+Note that on charge complete the STAT pin on MCP73831 goes HIGH where as on MCP73832 it becomes High-Z (high impedance, i.e. floating). Hasu uses MCP73832 in his [HHKB controller](https://github.com/tmk/HHKB_controller) to avoid leaking back to VUSB but it doesn't really seem to matter here, I used MCP73832 without any issues.
 
 ### Looting
 
