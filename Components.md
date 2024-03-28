@@ -48,7 +48,7 @@ Choose components with the largest forward current and smallest QC (leak), e.g. 
 
 ### Chargers
 
-Note that on charge complete the STAT pin on MCP73831 goes HIGH where as on MCP73832 it becomes High-Z (high impedance, i.e. it becomes disconnected). Hasu uses MCP73832 in his [HHKB controller](https://github.com/tmk/HHKB_controller) to avoid leaking back to VUSB but it doesn't really seem to matter here, I used both MCP73831 and MCP73832 (should be better) without any issues. LEDs behave simularly (turn off when charging is done).
+Note that on charge complete the STAT pin on MCP73831 goes HIGH where as on MCP73832 it becomes High-Z (high impedance, i.e. it becomes disconnected). Hasu uses MCP73832 in his [HHKB controller](https://github.com/tmk/HHKB_controller) to avoid leaking back to VUSB but it doesn't really seem to matter here, I used both MCP73831 and MCP73832 (should be better) without any issues. There's no essential difference if there's HIGH on both ends or one end is floating, both turn LEDs off when charging is done.
 
 ### Looting
 
