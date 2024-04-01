@@ -132,11 +132,10 @@ You can also solder an optional SOT-23-5 Hall Effect sensor to V1 and V2: https:
 
 ![zt1pLDa](https://github.com/joric/nrfmicro/assets/852547/944ca949-2cae-4a9d-990f-1a3b2132ac56)
 
-New!  Soldering irons 2024: https://youtu.be/BaF2fTm9Yzw
+* **New!** Soldering irons 2024: S99, T65, T80/T80P, SH73, PTS200, S210 and TS1C (wireless with bluetooth, CH579-based)
 
 [![](http://img.youtube.com/vi/BaF2fTm9Yzw/hqdefault.jpg)](https://youtu.be/BaF2fTm9Yzw)
 
-* S99, T65, T80/T80P, SH73, PTS200, S210 and TS1C (wireless with bluetooth, CH579-based)
 
 ### Hotplate
 
