@@ -157,11 +157,11 @@ Also see (untested):
 * https://github.com/makermoekoe/Hotplate-Soldering-Iron (Alternative hotplate, hacky but interesting)
 * https://github.com/AfterEarthLTD/Solder-Reflow-Plate (PCB hotplate, aka hotbed, [video](https://youtu.be/QarizoUnRfk))
 
-#### Miniware MHP30
+#### MHP30
 
 * https://aliexpress.com/wholesale?SearchText=mhp30 Miniware MHP30 hotplate (30x30 mm, ~$100)
 
-#### Miniware MHP50
+#### MHP50
 
 Also there's a new Mini Hot Plate Preheater MHP50 from Miniware (50x50mm bed, fan, color LCD, 150W DC, costs $150):
 
