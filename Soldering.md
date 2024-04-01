@@ -121,6 +121,8 @@ You can also solder an optional SOT-23-5 Hall Effect sensor to V1 and V2: https:
 
 #### Other irons
 
+![zt1pLDa](https://github.com/joric/nrfmicro/assets/852547/944ca949-2cae-4a9d-990f-1a3b2132ac56)
+
 * https://aliexpress.com/item/1005004988476370.html Sequre S60 (small T210 tips, recommended with IS type tips!)
 * https://aliexpress.com/item/1005005952796746.html Sequre S60P (upgraded S60 - supports 21V, PPS and 60W output)
 * https://aliexpress.com/item/1005005952587987.html Sequre S99 (medium T245 tips, up to 140W, recommended)
@@ -129,8 +131,6 @@ You can also solder an optional SOT-23-5 Hall Effect sensor to V1 and V2: https:
 * https://aliexpress.com/item/1005004883610424.html L245 (T245 tips)
 * https://aliexpress.com/item/1005004924680357.html GD300 (T65 tips)
 * https://aliexpress.com/item/1005004599195489.html SI012 (both T12 and TS100 tips)
-
-![zt1pLDa](https://github.com/joric/nrfmicro/assets/852547/944ca949-2cae-4a9d-990f-1a3b2132ac56)
 
 * **New!** Soldering irons 2024: S99, T65, T80/T80P, SH73, PTS200, S210 and TS1C (wireless with bluetooth, CH579-based)
 
