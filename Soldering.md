@@ -144,6 +144,8 @@ Soldering with a stencil and a hot air gun (nRFMicro 1.3):
 
 My latest way to solder the modules is to use stencil, soldering paste and a hot air reflow gun but I still have to fix all the inner pads with T12-ILS tip because hot air gun can't heat up the PCB evenly so it ends resting on a cold paste underneath. You can use either a reflow oven or a heating plate, you won't need to fix the board then. 
 
+#### BGA Demolition Device
+
 Soldering with a [BGA Demolition device](https://aliexpress.ru/wholesale?SearchText=bga%20demolition) (nRFMicro 1.4):
 
 [![](http://img.youtube.com/vi/d9fXjE2FuQg/hqdefault.jpg)](https://youtu.be/d9fXjE2FuQg)
@@ -154,15 +156,12 @@ Also see (untested):
 
 * https://github.com/makermoekoe/Hotplate-Soldering-Iron (Alternative hotplate, hacky but interesting)
 * https://github.com/AfterEarthLTD/Solder-Reflow-Plate (PCB hotplate, aka hotbed, [video](https://youtu.be/QarizoUnRfk))
+
+#### Miniware MHP30
+
 * https://aliexpress.com/wholesale?SearchText=mhp30 Miniware MHP30 hotplate (30x30 mm, ~$100)
 
-Also there's a heater that costs 1/10 of MHP30, with a larger area (55x55mm), and it's pretty good (USB-C PD, costs $10):
-
-* https://aliexpress.com/item/1005005982970654.html
-* https://youtu.be/ExcY5Aqhq5w
-* https://youtu.be/oJUh5mUzVkE
-
-![Ae5a64807a25e4d898ad655c64a0e0b25c](https://github.com/joric/nrfmicro/assets/852547/c52bcb0c-5553-4d75-98dd-8e7dbb4fba73)
+#### Miniware MHP50
 
 Also there's a new Mini Hot Plate Preheater MHP50 from Miniware (50x50mm bed, fan, color LCD, 150W DC, costs $150):
 
@@ -171,6 +170,16 @@ Also there's a new Mini Hot Plate Preheater MHP50 from Miniware (50x50mm bed, fa
 * https://www.reddit.com/r/flashlight/comments/18abu25/miniware_mhp50
 
 ![mhp50](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/291051579-268dbdd9-d1e0-4480-848c-21684535f9be.jpg)
+
+#### GDCPH
+
+Also there's a heater that costs 1/10 of MHP30, with a larger area (55x55mm), and it's pretty good (USB-C PD, costs $10):
+
+* https://aliexpress.com/item/1005005982970654.html
+* https://youtu.be/ExcY5Aqhq5w
+* https://youtu.be/oJUh5mUzVkE
+
+![Ae5a64807a25e4d898ad655c64a0e0b25c](https://github.com/joric/nrfmicro/assets/852547/c52bcb0c-5553-4d75-98dd-8e7dbb4fba73)
 
 ## Solder and Flux
 
