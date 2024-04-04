@@ -155,7 +155,7 @@ Example Soldering with a BGA Demolition plate (nRFMicro 1.4):
 
 [![](http://img.youtube.com/vi/d9fXjE2FuQg/hqdefault.jpg)](https://youtu.be/d9fXjE2FuQg)
 
-* https://aliexpress.com/wholesale?SearchText=bga%20demolition (220V, 220C, works great)
+* https://aliexpress.com/wholesale?SearchText=bga%20demolition (220V/250C - works great for $3)
 
 Also see (untested):
 
