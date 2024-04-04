@@ -151,9 +151,11 @@ My latest way to solder the modules is to use stencil, soldering paste and a hot
 
 #### BGA Demolition Plate
 
-Soldering with a [BGA Demolition plate](https://aliexpress.com/wholesale?SearchText=bga%20demolition) (nRFMicro 1.4):
+Example Soldering with a BGA Demolition plate (nRFMicro 1.4):
 
 [![](http://img.youtube.com/vi/d9fXjE2FuQg/hqdefault.jpg)](https://youtu.be/d9fXjE2FuQg)
+
+* https://aliexpress.com/wholesale?SearchText=bga%20demolition (220V, 220C, works great)
 
 Also see (untested):
 
