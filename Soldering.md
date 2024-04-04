@@ -149,13 +149,11 @@ Soldering with a stencil and a hot air gun (nRFMicro 1.3):
 
 My latest way to solder the modules is to use stencil, soldering paste and a hot air reflow gun but I still have to fix all the inner pads with T12-ILS tip because hot air gun can't heat up the PCB evenly so it ends resting on a cold paste underneath. You can use either a reflow oven or a heating plate, you won't need to fix the board then. 
 
-#### BGA Demolition Device
+#### BGA Demolition Plate
 
-Soldering with a [BGA Demolition device](https://aliexpress.ru/wholesale?SearchText=bga%20demolition) (nRFMicro 1.4):
+Soldering with a [BGA Demolition plate](https://aliexpress.com/wholesale?SearchText=bga%20demolition) (nRFMicro 1.4):
 
 [![](http://img.youtube.com/vi/d9fXjE2FuQg/hqdefault.jpg)](https://youtu.be/d9fXjE2FuQg)
-
-* https://aliexpress.com/item/1005002074028476.html "BGA Demolition plate", 220V/50Hz, 260+/-10 C, works great
 
 Also see (untested):
 
