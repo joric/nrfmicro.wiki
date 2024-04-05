@@ -104,6 +104,7 @@ See full keymap here:
 [![](http://img.youtube.com/vi/5Eni0qIMtD0/hqdefault.jpg)](https://youtu.be/5Eni0qIMtD0)
 
 ## Misc
+
 ### E-ink
 
 * https://github.com/petejohanson/zephyr/tree/display/il0323-initial-driver (e-ink driver)
@@ -111,7 +112,10 @@ See full keymap here:
 * https://www.aliexpress.com/af/Waveshare-1.02inch.html 1.02" displays on aliexpress
 * [Version 3 of the e-ink boards are ordered. Third time's the charm, right?](https://discord.com/channels/719497620560543766/763848253996793856/808190002449612831) (discord)
 * https://github.com/Nicell/epaper-102 Nicell open sourced 1.02" display module PCB to use with ZMK
-* https://www.aliexpress.com/item/4000504958641.html Cheapest 1.02" display on Aliexpress
+* https://www.aliexpress.com/item/4000504958641.html Cheapest 1.02" display on Aliexpress (Sharp LS011B7DH03)
+
+### LCD
+
 * https://github.com/karnadii/sharp_memory_display_breakout LS011B7DH03 LCD display breakout (nice!view compatible)
 
 ### Trackpoint
