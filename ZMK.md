@@ -118,7 +118,12 @@ Nice!view uses LCD (Sharp LS011B7DH03), Corne-ish Zen uses E-ink (Sharp GDEW0102
 
 ### LCD
 
+* https://nicekeyboards.com/nice-view
 * https://github.com/karnadii/sharp_memory_display_breakout LS011B7DH03 LCD display breakout (nice!view compatible)
+
+Karnadii's repository mimics niceview but be careful with screens, they are usually out of stock. 
+If you buy screens with incompatible connector you'd have to solder it directory and it would need another breakout board.
+* https://aliexpress.ru/item/1005001809102193.html Karnadii-compatible Sharp LS011B7DH03 screens
 
 ### Trackpoint
 
