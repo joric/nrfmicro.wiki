@@ -123,6 +123,7 @@ Nice!view uses LCD (Sharp LS011B7DH03), Corne-ish Zen uses E-ink (Sharp GDEW0102
 
 Karnadii's repository mimics niceview but be careful with screens, they are usually out of stock. 
 If you buy screens with incompatible connector you'd have to solder it directory and it would need another breakout board.
+Karnadii's version is about 1 mm thicker than nice!view, because of the FPC connector. There's no board for soldering the LCD directly.
 * https://aliexpress.ru/item/1005001809102193.html Karnadii-compatible Sharp LS011B7DH03 screens
 
 ### Trackpoint
