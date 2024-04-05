@@ -122,7 +122,7 @@ Nice!view uses LCD (Sharp LS011B7DH03), Corne-ish Zen uses E-ink (Sharp GDEW0102
 * https://github.com/karnadii/sharp_memory_display_breakout LS011B7DH03 LCD display breakout (nice!view compatible)
 
 Karnadii's repository mimics niceview but be careful with screens, they are usually out of stock.
-Karnadii's version is about 1 mm thicker than nice!view, because of the FPC connector. There's no board for soldering the LCD directly.
+Karnadii's version is about 1 mm thicker than nice!view, because of the FPC connector. Last time I checked there were no open source board for soldering the LCD directly without a connector.
 * https://aliexpress.ru/item/1005001809102193.html Karnadii-compatible Sharp LS011B7DH03 screens
 
 ### Trackpoint
