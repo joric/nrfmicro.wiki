@@ -105,6 +105,8 @@ See full keymap here:
 
 ## Misc
 
+Nice!view uses LCD (Sharp LS011B7DH03), Corne-ish Zen uses E-ink (Sharp GDEW0102T4).
+
 ### E-ink
 
 * https://github.com/petejohanson/zephyr/tree/display/il0323-initial-driver (e-ink driver)
