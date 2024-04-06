@@ -370,8 +370,6 @@ There are nRFMicro-customized bootloaders (nRF52833 only, for 2G4M08S1E modules)
 
 Displays seem to work with the latest ZMK, and there's apparently some program space left for RGB as well.
 
-![nrf52833-displays](https://user-images.githubusercontent.com/852547/137604380-0545cb04-17ba-4195-8a5f-4bfcaf37b8f7.jpg)
-
 ```
 Memory region         Used Size  Region Size  %age Used
            FLASH:      265184 B       280 KB     92.49%
