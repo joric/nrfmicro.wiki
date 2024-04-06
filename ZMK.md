@@ -234,8 +234,8 @@ TL;DR: trackpoints work with ps/2 Arduino library at 3.3V just fine. There's no 
 
 Update: Keyboard Minimalists ran ZMK touchpad and trackball, links to discord (join at https://discord.gg/zUsWqq9ggb):
 
-* [photos](https://discord.com/channels/977736372054003712/979881424612126820/1031022110384062466) | [firmware](https://discord.com/channels/977736372054003712/1001676854995984385/1033681617895571507) | [touchpad video](https://discord.com/channels/977736372054003712/1001676854995984385/1036821343406141480) | [trackball video](https://discord.com/channels/977736372054003712/1001676854995984385/1035377810874843160)
-* https://github.com/ufan/zmk/tree/ptdevice-refactor Firmware
+* Media: [photos](https://discord.com/channels/977736372054003712/979881424612126820/1031022110384062466) | [firmware](https://discord.com/channels/977736372054003712/1001676854995984385/1033681617895571507) | [touchpad video](https://discord.com/channels/977736372054003712/1001676854995984385/1036821343406141480) | [trackball video](https://discord.com/channels/977736372054003712/1001676854995984385/1035377810874843160)
+* Firmware: https://github.com/ufan/zmk/tree/ptdevice-refactor
 
 ### Screen
 
