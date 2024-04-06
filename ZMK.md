@@ -103,52 +103,6 @@ See full keymap here:
 
 [![](http://img.youtube.com/vi/5Eni0qIMtD0/hqdefault.jpg)](https://youtu.be/5Eni0qIMtD0)
 
-## Misc
-
-Nice!view uses LCD (Sharp LS011B7DH03), Corne-ish Zen uses E-ink (Sharp GDEW0102T4).
-
-_@Nicell: always been the sharp display. I tinkered with the epaper, but was never happy with the performance so never released it as a product_ ((discord)[https://discord.com/channels/675924128108118016/991852441832259714/1226128264540590110])
-
-### E-ink
-
-* https://github.com/petejohanson/zephyr/tree/display/il0323-initial-driver (e-ink driver)
-* https://www.waveshare.com/wiki/1.02inch_e-paper_Module 1.02" displays used by Corne-ish Zen
-* https://www.aliexpress.com/af/Waveshare-1.02inch.html 1.02" displays on aliexpress
-* [Version 3 of the e-ink boards are ordered. Third time's the charm, right?](https://discord.com/channels/719497620560543766/763848253996793856/808190002449612831) (discord)
-* https://github.com/Nicell/epaper-102 Nicell open sourced 1.02" display module PCB to use with ZMK
-* https://www.aliexpress.com/item/4000504958641.html Cheapest 1.02" e-ink display on Aliexpress (GDEW0102T4)
-
-### LCD
-
-* https://nicekeyboards.com/nice-view
-* https://github.com/karnadii/sharp_memory_display_breakout LS011B7DH03 LCD display breakout (nice!view compatible)
-
-Karnadii's repository mimics niceview but be careful with screens, they are usually out of stock.
-Karnadii's version is about 1 mm thicker than nice!view, because of the FPC connector. Last time I checked there were no open source board for soldering the LCD directly without a connector.
-* https://aliexpress.ru/item/1005001809102193.html Karnadii-compatible Sharp LS011B7DH03 screens
-
-### Trackpoint
-
-See my article about trackpoints: https://github.com/joric/jorne/wiki/Trackpoint There are currently 2 problems:
-
-1. nobody tried trackpoint at 3.3v (edit: tried, it works)
-    * [Trying trackpoint on nrfmicro with arduino. Well just reading the ps2 data though, don't know how to make it move. Trying to dig bluemicro to make it work, but it seems complicated, I give up. But it definitely work with 3.3v](https://discord.com/channels/675924128108118016/718844332760760422/841939039938805770)
-2. all trackpoints are ps/2 and there's no ps/2 support in ZMK (there's ps/2 driver in zephyr though)
-    * https://docs.zephyrproject.org/latest/reference/peripherals/ps2.html (Zephyr ps/2 driver)
-
-TL;DR: trackpoints work with ps/2 Arduino library at 3.3V just fine. There's no ZMK support just yet.
-
-Update: Keyboard Minimalists ran ZMK touchpad and trackball, links to discord (join at https://discord.gg/zUsWqq9ggb):
-
-* [photos](https://discord.com/channels/977736372054003712/979881424612126820/1031022110384062466)
-* [firmware](https://discord.com/channels/977736372054003712/1001676854995984385/1033681617895571507)
-* [touchpad video](https://discord.com/channels/977736372054003712/1001676854995984385/1036821343406141480)
-* [trackball video](https://discord.com/channels/977736372054003712/1001676854995984385/1035377810874843160)
-
-Firmware is here:
-
-* https://github.com/ufan/zmk/tree/ptdevice-refactor
-
 ### nRF52833
 
 Instructions on how to configure ZMK to work with nrf52833.
@@ -274,6 +228,53 @@ _I got the prototype board from @4pplet and I got it working. I figured out how 
 ![kahru-hhkb-view](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/296556809-5132bddf-4f18-4bd5-ac3e-457dd0578c6d.jpg)
 
 Also see [[Alternatives#hhkb-classic-wireless-mod]]
+
+## Misc
+
+### Trackpoint
+
+See my article about trackpoints: https://github.com/joric/jorne/wiki/Trackpoint There are currently 2 problems:
+
+1. nobody tried trackpoint at 3.3v (edit: tried, it works)
+    * [Trying trackpoint on nrfmicro with arduino. Well just reading the ps2 data though, don't know how to make it move. Trying to dig bluemicro to make it work, but it seems complicated, I give up. But it definitely work with 3.3v](https://discord.com/channels/675924128108118016/718844332760760422/841939039938805770)
+2. all trackpoints are ps/2 and there's no ps/2 support in ZMK (there's ps/2 driver in zephyr though)
+    * https://docs.zephyrproject.org/latest/reference/peripherals/ps2.html (Zephyr ps/2 driver)
+
+TL;DR: trackpoints work with ps/2 Arduino library at 3.3V just fine. There's no ZMK support just yet.
+
+Update: Keyboard Minimalists ran ZMK touchpad and trackball, links to discord (join at https://discord.gg/zUsWqq9ggb):
+
+* [photos](https://discord.com/channels/977736372054003712/979881424612126820/1031022110384062466)
+* [firmware](https://discord.com/channels/977736372054003712/1001676854995984385/1033681617895571507)
+* [touchpad video](https://discord.com/channels/977736372054003712/1001676854995984385/1036821343406141480)
+* [trackball video](https://discord.com/channels/977736372054003712/1001676854995984385/1035377810874843160)
+
+Firmware is here:
+
+* https://github.com/ufan/zmk/tree/ptdevice-refactor
+### Screen
+
+Nice!view uses LCD (Sharp LS011B7DH03), Corne-ish Zen uses E-ink (Sharp GDEW0102T4).
+
+_@Nicell: always been the sharp display. I tinkered with the epaper, but was never happy with the performance so never released it as a product_ ((discord)[https://discord.com/channels/675924128108118016/991852441832259714/1226128264540590110])
+
+#### E-ink
+
+* https://github.com/petejohanson/zephyr/tree/display/il0323-initial-driver (e-ink driver)
+* https://www.waveshare.com/wiki/1.02inch_e-paper_Module 1.02" displays used by Corne-ish Zen
+* https://www.aliexpress.com/af/Waveshare-1.02inch.html 1.02" displays on aliexpress
+* [Version 3 of the e-ink boards are ordered. Third time's the charm, right?](https://discord.com/channels/719497620560543766/763848253996793856/808190002449612831) (discord)
+* https://github.com/Nicell/epaper-102 Nicell open sourced 1.02" display module PCB to use with ZMK
+* https://www.aliexpress.com/item/4000504958641.html Cheapest 1.02" e-ink display on Aliexpress (GDEW0102T4)
+
+#### LCD
+
+* https://nicekeyboards.com/nice-view
+* https://github.com/karnadii/sharp_memory_display_breakout LS011B7DH03 LCD display breakout (nice!view compatible)
+
+Karnadii's repository mimics niceview but be careful with screens, they are usually out of stock.
+Karnadii's version is about 1 mm thicker than nice!view, because of the FPC connector. Last time I checked there were no open source board for soldering the LCD directly without a connector.
+* https://aliexpress.ru/item/1005001809102193.html Karnadii-compatible Sharp LS011B7DH03 screens
 
 ## References
 
