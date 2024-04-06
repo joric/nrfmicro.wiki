@@ -364,6 +364,23 @@ That still needs a specialized software such as nRFGo Studio so it's not very co
 
 [![](http://img.youtube.com/vi/hTTLyR1nII0/hqdefault.jpg)](https://youtu.be/hTTLyR1nII0)
 
+#### Alternative bootloaders
+
+There are nRFMicro-customized bootloaders (nRF52833 only, for 2G4M08S1E modules) in the releases.
+
+Displays seem to work with the latest ZMK, and there's apparently some program space left for RGB as well.
+
+![nrf52833-displays](https://user-images.githubusercontent.com/852547/137604380-0545cb04-17ba-4195-8a5f-4bfcaf37b8f7.jpg)
+
+```
+Memory region         Used Size  Region Size  %age Used
+           FLASH:      265184 B       280 KB     92.49%
+            SRAM:       55791 B       128 KB     42.57%
+        IDT_LIST:          0 GB         2 KB      0.00%
+```
+
+There is no feature set in which the 833 bests the 840, but E73-C is just not available anymore, and E73-E is the same price now that the E73-C was before so there's basically no practical benefit to the 840.
+
 ## References
 
 * https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases
