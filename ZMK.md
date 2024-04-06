@@ -256,7 +256,7 @@ _@Nicell: always been the sharp display. I tinkered with the epaper, but was nev
 
 * https://nicekeyboards.com/nice-view
 * https://github.com/karnadii/sharp_memory_display_breakout LS011B7DH03 LCD display breakout (nice!view compatible)
-* https://aliexpress.ru/item/1005001809102193.html Karnadii-compatible Sharp LS011B7DH03 screens
+* https://aliexpress.ru/item/1005001809102193.html Karnadii-compatible Sharp LS011B7DH03 screens (for connector)
 
 Karnadii's board is nice!view compatible, it is about 1 mm thicker, because of the screen connector. Careful with the screens, you may mistakenly get screens for direct soldering, they have different pitch/spacing.
 
