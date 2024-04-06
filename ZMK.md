@@ -204,12 +204,6 @@ Memory region         Used Size  Region Size  %age Used
 
 There is no feature set in which the 833 bests the 840, but E73-C is just not available anymore, and E73-E is the same price now that the E73-C was before so there's basically no practical benefit to the 840.
 
-### ZMK hardware design guide
-
-Super cool guide by @ebastier (features Holyiot 18010 and overdischarge protection for 18650s)
-
-* https://github.com/ebastler/zmk-designguide
-
 ## HHKB Pro 2
 
 * You can make HHKB Pro 2 wireless with nRFMicro, Supermini or nice!nano https://github.com/kanru/hhkb-zmk
@@ -283,3 +277,4 @@ Karnadii's board is nice!view compatible, it is about 1 mm thicker, because of t
 
 * https://deploy-preview-312--zmk.netlify.app/power-profiler/ ZMK power profiler
 * https://nickcoutsos.github.io/keymap-editor ZMK keymap editor
+* https://github.com/ebastler/zmk-designguide ZMK hardware design guide (recommended!)
