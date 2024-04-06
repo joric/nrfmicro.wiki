@@ -272,10 +272,9 @@ _@Nicell: always been the sharp display. I tinkered with the epaper, but was nev
 
 * https://nicekeyboards.com/nice-view
 * https://github.com/karnadii/sharp_memory_display_breakout LS011B7DH03 LCD display breakout (nice!view compatible)
-
-Karnadii's repository mimics niceview but be careful with screens, they are usually out of stock.
-Karnadii's version is about 1 mm thicker than nice!view, because of the FPC connector. Last time I checked there were no open source board for soldering the LCD directly without a connector (it has a different pitch/spacing).
 * https://aliexpress.ru/item/1005001809102193.html Karnadii-compatible Sharp LS011B7DH03 screens
+
+Karnadii's breakout board mimics niceview. This version is about 1 mm thicker than nice!view, because of the onboard connector. Careful with screens, they are usually out of stock, you may run into screens for the direct soldering, they have different pitch/spacing.
 
 ## References
 
