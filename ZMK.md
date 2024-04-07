@@ -167,6 +167,8 @@ Nice!view | Karnadii
 ---|---
 ![niceview](https://github.com/joric/nrfmicro/assets/852547/11f38237-1468-464a-9758-922dcbdda76a)|![karnadii](https://github.com/joric/nrfmicro/assets/852547/f6188229-1314-4264-b58b-f176cf257b9f)
 
+Nice!view compatible version here: https://github.com/karnadii/sharp_memory_display_breakout/releases
+
 ## References
 
 * https://deploy-preview-312--zmk.netlify.app/power-profiler/ ZMK power profiler
