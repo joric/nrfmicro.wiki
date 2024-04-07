@@ -103,6 +103,8 @@ See full keymap here:
 
 [![](http://img.youtube.com/vi/5Eni0qIMtD0/hqdefault.jpg)](https://youtu.be/5Eni0qIMtD0)
 
+## Misc
+
 ### nRF52833
 
 See Instructions on how to configure ZMK to work with nrf52833.
@@ -110,7 +112,7 @@ See Instructions on how to configure ZMK to work with nrf52833.
 * https://github.com/ci-bus/zmk-nrf52833
 * https://github.com/zmkfirmware/zmk/pull/912.
 
-## HHKB Pro 2
+### HHKB Pro 2
 
 * You can make HHKB Pro 2 wireless with nRFMicro, Supermini or nice!nano https://github.com/kanru/hhkb-zmk
 * There's a [[Holyot|Alternatives#holyiot-yj-18010]] based WIP by @4pplet available here https://github.com/4pplet/SHKB/releases/tag/A1_lite_mini_bt
@@ -123,8 +125,6 @@ See Instructions on how to configure ZMK to work with nrf52833.
 _I got the prototype board from @4pplet and I got it working. I figured out how to make Zephyr out-of-tree modules and define gpio nexus nodes in devicetree. Now the code is pushed to the renamed repo https://github.com/kanru/hhkb-zmk and most of the HHKB Pro2 kscan code is extracted to its own shield that can be reused by any boards easily._ ([discord](https://discord.com/channels/719497620560543766/781271311455748136/1173181698851225601))
 
 ![hhkb-nicenano-zmk](https://user-images.githubusercontent.com/852547/179525907-a264173c-3d8a-4136-b62d-0f9a502b0f8a.jpg)
-
-## Misc
 
 ### Trackpoint
 
