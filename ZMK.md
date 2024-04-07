@@ -161,7 +161,7 @@ _@Nicell: always been the sharp display. I tinkered with the epaper, but was nev
 * https://github.com/karnadii/sharp_memory_display_breakout LS011B7DH03 LCD display breakout (nice!view compatible)
 * https://aliexpress.ru/item/1005001809102193.html Karnadii-compatible Sharp LS011B7DH03 screens (for connector)
 
-Careful with the screens, you can mistakenly buy screens for direct soldering, they have different pitch/spacing. Mind that open source board is about 1 mm thicker, because of another connector. Board dimensions are slightly different too. Main branch also has an incompatible pinout. Nice!view pinout: https://github.com/karnadii/sharp_memory_display_breakout/releases
+Careful with the screens, you can mistakenly buy screens for direct soldering, they have different pitch/spacing. Mind that open source board is about 1 mm thicker, because of another connector. Board dimensions are slightly different too. Main branch also has an incompatible pinout. Nice!view here: https://github.com/karnadii/sharp_memory_display_breakout/releases
 
 Nice!view | Karnadii
 ---|---
