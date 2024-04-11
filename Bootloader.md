@@ -1,4 +1,4 @@
-Generic Bluetooth modules such as E73 usually sell blank so you have to write your own bootloader (they also come write-protection locked so you'd have to remove protection, latest E73 batches are sometimes factory unlocked).
+Generic Bluetooth modules such as E73 usually sell blank so you have to write your own bootloader (they also come write-protection locked so you'd have to remove protection, latest E73 batches are sometimes factory-unlocked).
 
 ## Downloads
 
