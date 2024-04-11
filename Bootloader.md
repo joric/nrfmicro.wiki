@@ -40,7 +40,7 @@ Avoid STM32F103C6T6A-based bluepills (32K), buy STM32F103C8T6 (64K). See https:/
 
 ![](https://i.imgur.com/ds9N8w1.jpg)
 
-**If you build Blackmagic from scratch it needs to be stripped down to 57kb as [here](https://primalcortex.wordpress.com/2017/06/13/building-a-black-magic-debug-probe/) (only stm32f1 and nrf5x supported)**
+**If you build Blackmagic from scratch it needs to be stripped down to 64kb as [here](https://primalcortex.wordpress.com/2017/06/13/building-a-black-magic-debug-probe/) (only stm32f1 and nrf5x supported)**
 
 #### Downloads
 
