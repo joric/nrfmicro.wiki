@@ -52,7 +52,7 @@ The rest of the schematics must be the same as Nice!nano V2, but with a differen
 Got my 2 boards November 30, 2023. Shipping took 19 days. Link is dead by now, use Aliexpress search. _"ProMicro" and "NRF52840" silk on the back. Bootloader shows NICENANO label on double reset, looks like stock nicenano bootloader. LEDs are swapped (Red is bluetooth, Blue is charging). 5.6K pull-up resistor between power pin and VDDH._
 
 ![supermini](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/286828912-f2f975de-7e36-4639-a282-04576a979515.jpg)
-_Old revision SuperMini with swapped LEDs (RED is bootloader mode, BLUE is charging), RED is on the right side._
+_Old revision SuperMini comes with swapped LEDs (RED is bootloader mode, BLUE is charging), RED is on the right side._
 
 More photos of the board:
 
