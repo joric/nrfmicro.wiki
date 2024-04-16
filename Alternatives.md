@@ -3,7 +3,7 @@ Most DIY keyboards are [Pro Micro-based](https://mechdb.net/keyboards?controller
 ## Pro Micro Compatible
 ### SuperMini NRF52840
 
-* **New!** New revision has 10M pull-up resistor, no leak issues anymore (see [ZMK discord](https://discord.com/channels/719497620560543766/1157825408130101349/1228533671972311060)). LED's also have been fixed.
+* **New!** New revision has 10M pull-up resistor, no leak issues anymore (see [ZMK discord](https://discord.com/channels/719497620560543766/1157825408130101349/1228533671972311060)). LED's colors fixed also.
 
 **This is absolutely the best nRFMicro replacement by far, full featured, and costs only $6. I strongly recommend buying it.**
 
