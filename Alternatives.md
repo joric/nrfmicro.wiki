@@ -18,8 +18,12 @@ Nice!nano V2 compatible. Uses ceramic antenna. Features ESD protection chip, bat
 
 ![Untitled-2](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/295010223-f64d5df7-c4ed-48b8-a9a8-abf54e014791.jpg)
 
+<details>
+<summary>Manufacturer's Image (click to show)</summary>
+
 ![Sbd991c4c0fa24292818ae72e4d1f8cb6g](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/295010700-fceee5d3-37af-42c8-9759-53afc24bb667.jpg)
 
+</details>
 
 Features:
 
