@@ -56,7 +56,7 @@ _Old revision SuperMini comes with swapped LEDs (RED is bootloader mode, BLUE is
 
 LED issue, colors come swapped. Rapid blinking is charger without a load, slow blinking is user LED (blinker app):
 
-https://github.com/joric/nrfmicro/assets/852547/616aad1e-af02-46fd-90e4-cac88ddba889
+https://github.com/joric/nrfmicro/assets/852547/4e38f0fe-e59a-4019-854e-fe07597272c2
 
 More photos of the board:
 
