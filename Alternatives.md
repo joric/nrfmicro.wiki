@@ -54,7 +54,7 @@ Got my 2 boards November 30, 2023. Shipping took 19 days. Link is dead by now, u
 ![supermini](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/286828912-f2f975de-7e36-4639-a282-04576a979515.jpg)
 _Old revision SuperMini comes with swapped LEDs (RED is bootloader mode, BLUE is charging), RED is on the right side._
 
-LED issue, colors come swapped. Rapid blinking is charger without a load, slow blinking is a user LED (blinker app):
+LED issue, colors come swapped. Rapid blinking is charger without a load, slow blinking is user LED (blinker app):
 
 https://github.com/joric/nrfmicro/assets/852547/616aad1e-af02-46fd-90e4-cac88ddba889
 
