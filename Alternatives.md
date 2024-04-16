@@ -3,8 +3,6 @@ Most DIY keyboards are [Pro Micro-based](https://mechdb.net/keyboards?controller
 ## Pro Micro Compatible
 ### SuperMini NRF52840
 
-* **New!** New revision has 10M pull-up resistor, no leak issues anymore (see [ZMK discord](https://discord.com/channels/719497620560543766/1157825408130101349/1228533671972311060)). LED colors are still swapped.
-
 **This is absolutely the best nRFMicro replacement by far, full featured, and costs only $6. I strongly recommend buying it.**
 
 * Shops: [Taobao](https://item.taobao.com/item.htm?spm=a21dvs.23580594.0.0.1d293d0dUkJbBi&ft=t&id=729260528560) |  [Aliexpress (official)](https://www.aliexpress.us/item/1005006035267231.html?gatewayAdapt=glo2usa) | [Aliexpress (ediy)](https://aliexpress.com/item/1005006074191337.html) | [Aliexpress (tenstar)](https://aliexpress.com/item/1005006271779544.html) | [Aliexpress (search)](https://aliexpress.ru/wholesale?SearchText=supermini+nrf52840&spellChecked=true&SortType=total_tranpro_desc)
@@ -36,7 +34,7 @@ Issues:
 * Recent boards (Oct 2023) have red and blue LEDs swapped (red is Bluetooth and blue is charging).
 * It has higher leak than nin/nrfmicro, deep sleep uses 700uA with VCC off. The nin uses about 20uA. ([reddit](https://www.reddit.com/r/crkbd/comments/16teax1/supermini_nrf52840_development_board_compatible/))
 
-**Update**: The leak issue has been fixed in the latest revision, resistor is now 10M. LED color issue still persists.
+**New!** New revision has 10M pull-up resistor, no leak issues anymore (see [ZMK discord](https://discord.com/channels/719497620560543766/1157825408130101349/1228533671972311060)). LED colors are still swapped.
 
 Workarounds:
 
