@@ -37,7 +37,7 @@ Issues:
 **New!** New revision has 10M pull-up resistor, no leak issues anymore (see [ZMK discord](https://discord.com/channels/719497620560543766/1157825408130101349/1228533671972311060)). LED colors are still swapped.
 
 <details>
-<summary>Workarounds (click to show)</summary>
+<summary>Fixing issues (click to show)</summary>
 
 * It's possible to reduce leak by replacing the pull-up resistor. Looks like they reused 5.6K CC resistors to save on parts, see https://t.me/devAlphaSierra/460 (also see ZMK discord [here](https://discord.com/channels/719497620560543766/1157825408130101349/1168742350680494101)). Desoldering the resistor brings quiescent current from over 700uA to under 20uA. Desolder resistor on the picture and/or replace it with 10M (see n!n 2 schematics).
 
