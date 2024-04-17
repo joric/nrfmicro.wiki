@@ -1,6 +1,6 @@
 **Caution: nobody really uses or will use QMK for wireless keyboards, go [[ZMK]].**
 
-This article is about nrf52 QMK branch. It wasn't updated for a while. Not recommended in favor of [[ZMK]].
+This article is about an experimental nrf52 QMK branch. It wasn't updated for a while. Not recommended in favor of [[ZMK]].
 
 * There's an article about the new Zephyr-based ZMK firmware, it's work in progress but it's a standard de-facto: [[ZMK]]
 * There's an article about alternative firmware by [jpconstantineau](https://github.com/jpconstantineau), it's much simpler than QMK (recommended!): [[Bluemicro]]
