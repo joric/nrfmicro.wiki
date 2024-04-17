@@ -1,4 +1,4 @@
-**Caution: nobody uses QMK, go [[ZMK]]**
+**Caution: nobody uses QMK for the wireless keyboards, go [[ZMK]]**
 
 This article is about nrf52 QMK branch. It wasn't updated for a while. Not recommended in favor of [[ZMK]].
 
