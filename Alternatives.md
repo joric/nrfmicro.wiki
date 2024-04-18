@@ -34,7 +34,7 @@ Issues:
 * Recent boards (Oct 2023) have red and blue LEDs swapped (red is Bluetooth and blue is charging).
 * It has higher leak than nin/nrfmicro, deep sleep uses 700uA with VCC off. The nin uses about 20uA. ([reddit](https://www.reddit.com/r/crkbd/comments/16teax1/supermini_nrf52840_development_board_compatible/))
 
-**New!** 2024 revision has 10M pull-up resistor, no leak issues anymore (see [ZMK discord](https://discord.com/channels/719497620560543766/1157825408130101349/1228533671972311060)). LED colors are still swapped.
+**New!** April 2024 revision has 10M pull-up resistor, no leak issues anymore (see [ZMK discord](https://discord.com/channels/719497620560543766/1157825408130101349/1228533671972311060)). LED colors are still swapped.
 
 <details>
 <summary>Fixing issues (click to show)</summary>
