@@ -29,10 +29,10 @@ Features:
 * Supports VCC cutoff control (set P0.13 to low to turn VCC off).
 * Supports [Japanese con-through spring pins](https://github.com/joric/nrfmicro/wiki/Sockets#spring-pin-headers) and they hold pretty well. ([photo](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/275974277-5cc21074-9c02-4236-a2ba-24789eba6d81.jpg)) ([video](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/276197738-43bc9e0d-7ce6-426c-8fa6-b85e37c6c367.mp4))
 
-Issues:
+Issues (October 2023 revision):
 
-* Recent boards (Oct 2023) have red and blue LEDs swapped (red is Bluetooth and blue is charging).
 * It has higher leak than nin/nrfmicro, deep sleep uses 700uA with VCC off. The nin uses about 20uA. ([reddit](https://www.reddit.com/r/crkbd/comments/16teax1/supermini_nrf52840_development_board_compatible/))
+* LED colors are swapped, RED is Bluetooth (user LED), BLUE is charger, should be the other way around.
 
 **New!** April 2024 revision has 10M pull-up resistor, no leak issues anymore (see [ZMK discord](https://discord.com/channels/719497620560543766/1157825408130101349/1228533671972311060)). LED colors are still swapped.
 
