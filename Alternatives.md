@@ -56,7 +56,7 @@ Got my 2 boards November 30, 2023. Shipping took 19 days. Link is dead by now, u
 
 ![supermini](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/286828912-f2f975de-7e36-4639-a282-04576a979515.jpg)
 
-Colors are swapped. Rapid blinking on the left is charger (supposed to be RED), slow blinking is user LED (supposed to be BLUE):
+Rapid blinking is charger without a load (supposed to be RED), slow blinking is user LED (supposed to be BLUE):
 
 https://github.com/joric/nrfmicro/assets/852547/4e38f0fe-e59a-4019-854e-fe07597272c2
 
