@@ -144,7 +144,9 @@ Update: Keyboard Minimalists ran ZMK touchpad and trackball, links to discord (j
 
 ### Displays
 
-Nice!view uses LCD (Sharp LS011B7DH03), Corne-ish Zen uses E-ink (Sharp GDEW0102T4).
+Corne-ish Zen uses E-ink (Sharp GDEW0102T4). Nice!view uses LCD (Sharp LS011B7DH03).
+
+_@Nicell: always been the sharp display. I tinkered with the epaper, but was never happy with the performance so never released it as a product_ ([discord](https://discord.com/channels/675924128108118016/991852441832259714/1226128264540590110))
 
 #### E-ink
 
@@ -154,8 +156,6 @@ Nice!view uses LCD (Sharp LS011B7DH03), Corne-ish Zen uses E-ink (Sharp GDEW0102
 * https://www.aliexpress.com/item/4000504958641.html Cheapest 1.02" e-ink display on Aliexpress (GDEW0102T4)
 
 #### LCD
-
-_@Nicell: always been the sharp display. I tinkered with the epaper, but was never happy with the performance so never released it as a product_ ([discord](https://discord.com/channels/675924128108118016/991852441832259714/1226128264540590110))
 
 * https://nicekeyboards.com/nice-view
 * https://github.com/karnadii/sharp_memory_display_breakout LS011B7DH03 LCD display breakout (nice!view compatible)
