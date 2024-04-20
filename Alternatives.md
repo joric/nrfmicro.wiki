@@ -427,7 +427,8 @@ More photos:
 ![photo_2023-03-08_14-32-09](https://user-images.githubusercontent.com/852547/225121227-d9716e74-edd4-402f-9d7a-490231bc1f3c.jpg)
 ![photo_2023-03-08_14-32-10 (2)](https://user-images.githubusercontent.com/852547/225121231-fd648f5e-b006-44cf-8d73-9dd6ae3fd9ac.jpg)
 ![photo_2023-03-08_14-32-10](https://user-images.githubusercontent.com/852547/225121239-b73ef374-222b-4268-90de-8dfc3d009d11.jpg)
-![photo_2023-03-10_18-03-33](https://user-images.githubusercontent.com/852547/225121240-03015b38-d5fe-4abe-bcf2-0660927d2f40.jpg)
+![photo_2023-03-10_18-03-33](https://user-images.githubusercontent.com/852547/225121240-03015b38-d5fe-4abe-bcf2-0660927d2f40.jpg
+![prociao](https://github.com/joric/nrfmicro/assets/852547/cbde1de4-d031-4d9f-a74b-a277d7dc9bfa)
 
 ### SuperMini NRF52840 Zero
 
