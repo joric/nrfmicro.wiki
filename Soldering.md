@@ -139,6 +139,13 @@ You can also solder an optional SOT-23-5 Hall Effect sensor to V1 and V2: https:
 [![](http://img.youtube.com/vi/BaF2fTm9Yzw/hqdefault.jpg)](https://youtu.be/BaF2fTm9Yzw)
 
 
+**New!** A soldering iron with 0.96" Color HD OLED screen (FNIRSI HS-02A/B, supports JBC 245/210 tips)
+
+* https://aliexpress.com/item/1005006655028971.html
+
+![A82d6ac09c845461881e67fd301b6e3c8V jpg_800x800 jpeg_](https://github.com/joric/nrfmicro/assets/852547/16751adf-79b5-46c5-96c8-d95f12515ca1)
+
+
 ### Hotplate
 
 The board does not need a hot air station, and can be done entirely with a soldering iron, but you can also use stencil, soldering paste and a hot air gun or a hotplate.
