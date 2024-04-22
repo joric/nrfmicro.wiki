@@ -139,7 +139,7 @@ You can also solder an optional SOT-23-5 Hall Effect sensor to V1 and V2: https:
 [![](http://img.youtube.com/vi/BaF2fTm9Yzw/hqdefault.jpg)](https://youtu.be/BaF2fTm9Yzw)
 
 
-**New!** A soldering iron with 0.96" Color HD OLED screen (FNIRSI HS-02A/B, supports JBC 245/210 tips)
+**New!** A soldering iron with color screen (FNIRSI HS-02A/B, 0.96" Color HD OLED screen, JBC 245/210 tips)
 
 * https://aliexpress.com/item/1005006655028971.html
 
