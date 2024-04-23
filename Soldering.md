@@ -136,8 +136,9 @@ You can also solder an optional SOT-23-5 Hall Effect sensor to V1 and V2: https:
 
 * Soldering irons 2024: S99, T65, T80/T80P, SH73, PTS200, S210 and TS1C (wireless with bluetooth, CH579-based)
 
-[![](http://img.youtube.com/vi/BaF2fTm9Yzw/hqdefault.jpg)](https://youtu.be/BaF2fTm9Yzw)
+See youtube video:
 
+* https://youtu.be/BaF2fTm9Yzw
 
 **New!** A soldering iron with color screen (FNIRSI HS-02A/B, 0.96" Color HD OLED screen, JBC 245/210 tips)
 
