@@ -1,4 +1,4 @@
-Warning! Don't miss the [[Soldering#testing]] section about testing with a multimeter, it's super-important!
+Warning! Don't miss the [[testing section|Soldering#testing]] about testing with a multimeter, it's super-important!
 
 The best visual guide for soldering is iBOM (Interactive Bill Of Materials), here is one for the latest revision:
 
