@@ -144,6 +144,7 @@ See youtube video:
 
 * https://aliexpress.com/item/1005006655028971.html
 * https://github.com/Ralim/IronOS/issues/1614 (no IronOS yet)
+* https://www.ozon.ru/product/fnirsi-payalnik-100-vt-keramicheskiy-nagrevatel-1492194354/ (cheapest)
 
 ![A82d6ac09c845461881e67fd301b6e3c8V jpg_800x800 jpeg_](https://github.com/joric/nrfmicro/assets/852547/16751adf-79b5-46c5-96c8-d95f12515ca1)
 
