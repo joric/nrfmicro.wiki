@@ -140,7 +140,7 @@ See youtube video:
 
 * https://youtu.be/BaF2fTm9Yzw
 
-**New!** A soldering iron with color screen (FNIRSI HS-02A/B, 0.96" Color HD OLED screen, JBC 245/210 tips)
+**New!** FNIRSI HS-02A/B, 0.96" Color HD OLED screen, Beeper, Bluetooth (assuming CH571F MCU), JBC 245/210 tips.
 
 * https://aliexpress.com/item/1005006655028971.html
 * https://github.com/Ralim/IronOS/issues/1614 (no IronOS yet)
