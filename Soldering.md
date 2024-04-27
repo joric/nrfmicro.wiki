@@ -115,7 +115,7 @@ I'm mostly using Bakon 950d, don't really like the other ones.
 
 #### Other irons
 
-New notable irons worth checking will be added here.
+New notable soldering irons worth checking will be added here.
 
 * 2022-10-04 - SI012 (both T12 and TS100 tips), L245 (T245 tips) : [Aliexpress](https://aliexpress.com/item/1005004599195489.html), [GitHub](https://github.com/Ralim/IronOS/discussions/1301), [Aliexpress](https://aliexpress.com/item/1005004883610424.html)
 * 2023-01-17 - Sequre S99 / Sequre S60 and S60P (JBC 245/210 tips, 100W): [Alexpress](https://aliexpress.com/item/1005005952587987.html), [Aliexpress](https://aliexpress.com/item/1005004988476370.html), [Telegram](https://t.me/devAlphaSierra/555)
