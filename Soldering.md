@@ -101,7 +101,9 @@ When something's wrong it's mostly charger (it fries first, usually after revers
 
 ### Irons
 
-My irons (I'm mostly using Bakon 950d, don't really like the other ones):
+#### My irons
+
+I'm mostly using Bakon 950d, don't really like the other ones.
 
 ![soldering_irons](https://user-images.githubusercontent.com/852547/202850684-40ce5b58-2daa-4545-a20c-4f038575dfba.jpg)
 
