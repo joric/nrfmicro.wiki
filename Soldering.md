@@ -123,19 +123,13 @@ You can also solder an optional SOT-23-5 Hall Effect sensor to V1 and V2: https:
 
 ![zt1pLDa](https://github.com/joric/nrfmicro/assets/852547/944ca949-2cae-4a9d-990f-1a3b2132ac56)
 
-* https://aliexpress.com/item/1005004988476370.html Sequre S60 (small T210 tips, recommended with IS type tips!)
-* https://aliexpress.com/item/1005005952796746.html Sequre S60P (upgraded S60 - supports 21V, PPS and 60W output)
-* https://aliexpress.com/item/1005005952587987.html Sequre S99 (medium T245 tips, up to 140W, recommended)
-* https://aliexpress.com/item/1005004051976049.html T65 (T65 tips, T13 compatible)
-* https://aliexpress.com/item/1005004925265696.html Xiaomi Youpin (T65 tips)
-* https://aliexpress.com/item/1005004883610424.html L245 (T245 tips)
-* https://aliexpress.com/item/1005004924680357.html GD300 (T65 tips)
-* https://aliexpress.com/item/1005004599195489.html SI012 (both T12 and TS100 tips)
-
-#### New Irons
-
+* 2022-10-04 - SI012 (both T12 and TS100 tips): [Aliexpress](https://aliexpress.com/item/1005004599195489.html), [GitHub]
+(https://github.com/Ralim/IronOS/discussions/1301)
+* 2023-01-17 Sequre S99 / Sequre S60P (JBC 245/210 tips, 100W): [Alexpress](https://aliexpress.com/item/1005005952587987.html), [Aliexpress](https://aliexpress.com/item/1005004988476370.html), [Telegram](https://t.me/devAlphaSierra/555)
+* 2023-03-20 - L245 (T245 tips) [Aliexpress](https://aliexpress.com/item/1005004883610424.html)
+* 2023-10-08 T65 (T65 tips, T13 compatible), Xiaomi Youpin (T65 tips), GD300 (T65 tips): [Aliexpress](https://aliexpress.com/item/1005004051976049.html), [Aliexpress](https://aliexpress.com/item/1005004925265696.html), [Aliexpress](https://aliexpress.com/item/1005004924680357.html)
 * 2024-03-30 - S99, T65, T80/T80P, SH73, PTS200, S210 and TS1C (wireless with bluetooth, CH579-based): [Youtube](https://youtu.be/BaF2fTm9Yzw)
-* 2024-04-22 - FNIRSI HS-02A/B (JBC 245/210 tips, Color HD display, Beeper, BT - CH571F MCU): [Aliexpress](https://aliexpress.com/item/1005006655028971.html), [GitHub Issue](https://github.com/Ralim/IronOS/issues/1614)
+* 2024-04-22 - FNIRSI HS-02A/B (JBC 245/210 tips, Color HD display, Beeper, BT - CH571F MCU): [Aliexpress](https://aliexpress.com/item/1005006655028971.html), [GitHub](https://github.com/Ralim/IronOS/issues/1614)
 * 2024-04-26 - AIXUN T380 (JBC stand, 18650 pack), AIFEN A11 (JBC stand, OLED display): [Youtube](https://youtu.be/WKF5xf9vHiU), [Aliexpress](https://aliexpress.com/item/1005006845459714.html)
 
 ### Hotplate
