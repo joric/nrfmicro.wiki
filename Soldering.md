@@ -111,15 +111,7 @@ I'm mostly using Bakon 950d, don't really like the other ones.
 * https://aliexpress.com/item/1005001868376803.html SH72, cheap $11 soldering iron (T13 tips, needs 12-24V PSU)
 * https://aliexpress.com/item/1005001323205364.html Bakon 950d I use (tips I use are T12-K, T12-D24, T12-ILS)
 * https://aliexpress.com/item/1005002253807041.html Chinese JBC station $50 clone (uses superfine T210 tips)
-* https://pine64.com/product/pinecil-smart-mini-portable-soldering-iron has both USB-C and DC, supports QC/PD/DC.
-
-#### Pinecil
-
-Pinecil is probably the best USB iron but DC goes through USB-PD which is rated to 21V max ([wiki](https://wiki.pine64.org/wiki/Pinecil)). There's a hardware mod, you just need to cut one trace on the  PCB, and then you will have a 24V capable Pinecil. Cut the trace in one spot anywhere between the red arrows and you will have a 24V Pinecil via DC, see photo [here](https://user-images.githubusercontent.com/852547/152982613-67f20937-dec9-40f7-b471-07d20916f4c3.jpg) ([discord](https://discord.com/channels/463237927984693259/769635442969542676/940573979054317620)), USB-C still works after this mod. There's also an official guide here: https://www.pine64.org/2022/02/15/february-update-chat-with-the-machine/ 
-
-**Upd**. Pinecil V2 doesn't have this issue anymore (also has [bluetooth](https://github.com/joric/pinecil) and [shorter](https://pine64.com/product/pinecil-soldering-short-tip-set-fine/) [tips](https://pine64.com/product/pinecil-soldering-short-tip-set-gross/), almost the same lenght as Bakon 950d).
-
-You can also solder an optional SOT-23-5 Hall Effect sensor to V1 and V2: https://wiki.pine64.org/wiki/Pinecil_Hall_Effect_Sensor
+* https://pine64.com/product/pinecil-smart-mini-portable-soldering-iron has both USB-C and DC, supports QC/PD/DC. [Github](https://github.com/joric/pinecil)
 
 #### Other irons
 
