@@ -135,7 +135,7 @@ You can also solder an optional SOT-23-5 Hall Effect sensor to V1 and V2: https:
 #### New Irons
 
 * 2024-03-30 - S99, T65, T80/T80P, SH73, PTS200, S210 and TS1C (wireless with bluetooth, CH579-based): [Youtube](https://youtu.be/BaF2fTm9Yzw)
-* 2024-04-22 - FNIRSI HS-02A/B, JBC 245/210 tips, Color HD display, Beeper, BT (CH571F MCU): [Aliexpress](https://aliexpress.com/item/1005006655028971.html), [GitHub Issue](https://github.com/Ralim/IronOS/issues/1614)
+* 2024-04-22 - FNIRSI HS-02A/B (JBC 245/210 tips, Color HD display, Beeper, BT - CH571F MCU): [Aliexpress](https://aliexpress.com/item/1005006655028971.html), [GitHub Issue](https://github.com/Ralim/IronOS/issues/1614)
 * 2024-04-26 - AIXUN T380 (JBC stand, 18650 pack), AIFEN A11 (JBC stand, OLED display): [Youtube](https://youtu.be/WKF5xf9vHiU), [Aliexpress](https://aliexpress.com/item/1005006845459714.html)
 
 ### Hotplate
