@@ -121,7 +121,7 @@ You can also solder an optional SOT-23-5 Hall Effect sensor to V1 and V2: https:
 
 #### Other irons
 
-Notable irons worth checking and simply new irons will be added here.
+Notable irons worth checking (and simply new ones) will be added here.
 
 * 2022-10-04 - SI012 (both T12 and TS100 tips), L245 (T245 tips) : [Aliexpress](https://aliexpress.com/item/1005004599195489.html), [GitHub](https://github.com/Ralim/IronOS/discussions/1301), [Aliexpress](https://aliexpress.com/item/1005004883610424.html)
 * 2023-01-17 - Sequre S99 / Sequre S60 and S60P (JBC 245/210 tips, 100W): [Alexpress](https://aliexpress.com/item/1005005952587987.html), [Aliexpress](https://aliexpress.com/item/1005004988476370.html), [Telegram](https://t.me/devAlphaSierra/555)
