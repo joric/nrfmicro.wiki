@@ -34,7 +34,7 @@ Issues:
 * LED colors are swapped, RED is Bluetooth (user LED), BLUE is charger, should be the other way.
 
 <details>
-<summary>Pull-up resistor and other issues (click to show)</summary>
+<summary>Workarounds</summary>
 
 
 **New!** April 2024 revision has 10M pull-up resistor, no leak issues anymore (see [ZMK discord](https://discord.com/channels/719497620560543766/1157825408130101349/1228533671972311060))
