@@ -84,7 +84,7 @@ Then you have to pay for multiple FCC tests, each test can run north of $2000. I
 
 ## nRFMicro Features
 * Built in KiCad and fully autorouted with [Freerouting](https://freerouting.org) (shouldn't be a problem to modify)
-* Same size as Pro Micro (18x33mm), has both MicroUSB and Type-C, Li-Po charger and BT 5
+* Same size as Pro Micro (18x33mm), has both MicroUSB and Type-C, Li-Po charger and Bluetooth 5
 * Runs full-featured [[QMK]] software (nrf52 fork) and [[ZMK]], uses USB Mass Storage for firmware updates
 * Runs true wireless split keyboards over Bluetooth, does NOT need TRRS cables or receivers
 * Supports wired split keyboards via USB-C, MicroUSB and I2C/Serial extension cables
