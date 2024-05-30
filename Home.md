@@ -9,7 +9,7 @@ This is a DIY drop-in Pro Micro controller replacement for converting wired [Pro
 Also check out my [Jorne Keyboard Wiki](https://github.com/joric/jorne/wiki). Also see [Dao Choc BLE](https://github.com/yumagulovrn/dao-choc-ble), [Jorian 840](https://github.com/krikun98/jorian840), [Skean](https://github.com/krikun98/Skean), [Corne-WL](https://github.com/petejohanson/crkbd/tree/board/corne-ultralight/corne-ultralight), [Ergonaut One](https://github.com/ergonautkb/one) ([[XIAO|Alternatives#xiao]]-based).
 
 ## TL;DR
-You need two of those controllers to build a wireless split. Left half is central (connects to computer via Bluetooth), right half is peripheral (connects to central using a BLE service on the central). Buy two [[Superminis NRF52840|Alternatives]] for $6, it's the best nRFMicro alternative. Order two [Jorne](https://github.com/joric/jorne/wiki) PCBs, read this wiki for two weeks, get your hardware from mail. Use [[ZMK]] as firmware.
+You need two of those controllers to build a wireless split. Buy two [[Superminis NRF52840|Alternatives]] for $6, it's the best nRFMicro alternative. Order two [Jorne](https://github.com/joric/jorne/wiki) PCBs, read this wiki for two weeks, get your hardware from mail. Use [[ZMK]] as firmware. Left half is central (connects to computer via Bluetooth), right half is peripheral (connects to central using a BLE service on the central).
 
 ## Pictures
 
