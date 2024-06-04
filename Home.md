@@ -72,7 +72,7 @@ Then you have to pay for multiple FCC tests, each test can run north of $2000. I
 * A. No room. It reuses capacitors from the bluetooth module (there are two large 4.7uF ones).
 * Q. **Why the board is single sided, is it for the automated assembly?**
 * A. It's NOT automated assembly compatible at all. It's just trying to be as thin as Pro Micro.
-* Q. **I'm designing my keyboard specifically for your controller, where to get footprints?**
+* Q. **Where to get footprints? I'm designing my keyboard specially for your controller.**
 * A. Please stop. This board is nothing but a drop-in Pro Micro replacement, use Pro Micro footprints.
 * Q. **What are the B+ and B-? Are they the same pins as RAW and GND?**
 * A. Yes. It's 4.2V power input for the battery. Make sure RAW and VCC are not shorted together on your keyboard.
