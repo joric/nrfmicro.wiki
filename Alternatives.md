@@ -71,9 +71,9 @@ More photos of the board:
 
 ### 52840nano
 
-This board is substantially worse than SuperMini NRF52840 by a number of reasons (no VCC-off, unregulated voltage, etc.) NOT RECOMMENDED.
+This board is substantially worse than [[SuperMini NRF52840|Alternatives#supermini-nrf52840]] by a number of reasons (no VCC-off, unregulated voltage, etc.) NOT RECOMMENDED.
 
-Sometimes erroneously referred as [[SuperMini NRF52840|Alternatives#supermini-nrf52840]], but it's a totally different board from a different manufacturer. Features LPS BMCU3 (LP4057 Battery Management Chip in SOT23-6), a small 6-pin ESD protection chip and no external LDO (routes VDDH voltage directly to EXT_VCC). Works with nice_nano_v2 shield.
+Sometimes erroneously referred as SuperMini V2, but it's a totally different board from a different manufacturer. Features LPS BMCU3 (LP4057 Battery Management Chip in SOT23-6), a small 6-pin ESD protection chip and no external LDO (routes VDDH voltage directly to EXT_VCC). Works with nice_nano_v2 shield.
 
 * https://aliexpress.com/item/1005006112197135.html (New!)
 * https://item.taobao.com/item.htm?spm=a230r.1.14.34.70a713ce8xCC6X&id=714225655665&ns=1&abbucket=9#detail/
