@@ -84,7 +84,7 @@ Then you have to pay for multiple FCC tests, each test can run north of $2000. I
 * A. Yes. Pin holes are 0.85 mm so they fit snugly (beware of the boards with 1.0+ mm holes, e.g. green Pro Micros).
 * Q. **Why it doesn't use internal LDO or internal DC-DC?**
 * A. There was [nRFMicro 1.2](https://github.com/joric/nrfmicro/wiki/Archive#nrfmicro-12), with issues. I may use HV mode in future versions (with an external LDO for OLED/RGB).
-* Q. **Should I power RGB/OLED via internal nRF52840 LDO or via a GPIO pin?**
+* Q. **Could I power keyboard peripherals via internal nRF52840 LDO or via a GPIO pin?**
 * A. Internal LDO is only 25 mA and GPIO is 15 mA, so it's not recommended. Use dedicated power bus (VCC pin).
 
 ## nRFMicro Features
