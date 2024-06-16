@@ -36,7 +36,7 @@ You can control it it firmware though, and discharge rate in BLE is pretty low. 
 
 * https://www.aliexpress.com/wholesale?SearchText=03962A (search for 03962A chargers on Aliexpress)
 
-There are 18650s with discharge protection but they are a little bit larger and more expensive. You will also need to replace PROG resistor on the nRFMicro from 10K to 2K to boost charging current to 500 mA (100 mA just takes 5 times longer to charge, e.g. 100 mA charger takes 35 hours to charge the 3500 mAh battery, 500 mA charger takes 7 hours). Those batteries are about 5 mm longer and have a side wire (may be hidden).
+There are 18650s with discharge protection but they are a little bit larger and more expensive. You may also want to replace PROG resistor on the nRFMicro from 10K to 2K to boost charging current to 500 mA (100 mA just takes 5 times longer to charge, e.g. 100 mA charger takes 35 hours to charge the 3500 mAh battery, 500 mA charger takes 7 hours). Those batteries are about 5 mm longer and have a side wire (may be hidden).
 
 * https://www.aliexpress.com/item/32807032859.html (NCR18650B batteries with discharge protection)
 
