@@ -17,6 +17,7 @@ With these sockets I use RGBW 4-pin or 5-pin headers that you can loot for pins 
 
 The pins are 10.0 x 0.6mm, gold plated, very sturdy and fit snugly. Cut them in half to get 5mm long pins for machined sockets.
 
+* https://aliexpress.com/wholesale?SearchText=RGBW+pins (search)
 * https://www.aliexpress.com/item/4001190583655.html (cheaper ones, 50 pcs lot, ~$1 for 50 pcs, tested, best!)
 * https://www.aliexpress.com/item/32858430771.html (100 pcs lot, $3.79 for 100 pcs, tested)
 * https://www.aliexpress.com/item/32836910511.html ($0.65 for 20 pcs, $2.60 for 100 pcs, untested)
