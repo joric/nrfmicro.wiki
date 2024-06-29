@@ -411,8 +411,6 @@ Seeduino XIAO BLE Shield
 * https://github.com/aroum/proXiao
 * Where to buy: search https://www.reddit.com/r/ru_mechmarket/
 
-Someone did a semi-Pro Micro-compatible shield based on the schematic above 
-
 **Upd.** There's also an open-source version, called Xiao-Pro:
 
 * https://www.reddit.com/r/olkb/comments/1dq730z/xiao_to_pro_micro_conversion_board_open_source
@@ -423,7 +421,7 @@ The XIAO board is much smaller than Pro Micro, pins don't match either. XIAO to 
 ![photo_2022-09-21_23-19-07](https://user-images.githubusercontent.com/852547/191581182-1a5bbad6-e280-443d-a2c7-1f3781c53f90.jpg)
 ![photo_2022-09-21_23-13-13](https://user-images.githubusercontent.com/852547/191581196-df1eb8a4-d4ba-4e40-9104-1113387b5204.jpg)
 
-The hardware is closed source.
+Someone did a semi-Pro Micro-compatible shield based on the schematic above. The hardware is closed source.
 
 Supports a lot of keyboards:
 
