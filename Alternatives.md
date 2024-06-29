@@ -434,16 +434,14 @@ More photos:
 
 #### XiaoPro
 
-There's an open-source adapter shiedl, called Xiao-Pro (SMD only):
+There's an open-source XIAO to Pro Micro adapter shield, called Xiao-Pro (SMD only):
 
 * https://www.reddit.com/r/olkb/comments/1dq730z/xiao_to_pro_micro_conversion_board_open_source
 * https://github.com/gargum/Xiao-Pro
 
 Front | Back
 ---|---
-![0by0ri37n79d1](https://github.com/joric/nrfmicro/assets/852547/a0a0f0a0-85d5-44e3-bc55-6869373d4aaa)|![xf0dlwg6n79d1](https://github.com/joric/nrfmicro/assets/852547/08c27d2b-2549-4dea-9e23-d47e6850897d)
-
-
+![front](https://github.com/joric/nrfmicro/assets/852547/1de46570-3c62-4506-bc7e-a00d951ec7da)|![back](https://github.com/joric/nrfmicro/assets/852547/7e0f5a64-0973-46bc-9b75-f84230e69775)
 
 ### SuperMini NRF52840 Zero
 
