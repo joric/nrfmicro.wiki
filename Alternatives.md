@@ -411,7 +411,7 @@ Seeduino XIAO BLE Shield
 * https://github.com/aroum/proXiao
 * Where to buy: search https://www.reddit.com/r/ru_mechmarket/
 
-**Upd.** There's also an open-source version, called Xiao-Pro:
+**Upd.** There's also an open-source version, called Xiao-Pro (SMD only):
 
 * https://www.reddit.com/r/olkb/comments/1dq730z/xiao_to_pro_micro_conversion_board_open_source
 * https://github.com/gargum/Xiao-Pro
