@@ -411,6 +411,8 @@ Seeduino XIAO BLE Shield
 * https://github.com/aroum/proXiao
 * Where to buy: search https://www.reddit.com/r/ru_mechmarket/
 
+There is no external power pins and software power switch, but it still works pretty well.
+
 The XIAO board is much smaller than Pro Micro, pins don't match either. XIAO to Pro micro overlay for comparison:
 
 ![photo_2022-09-21_23-19-07](https://user-images.githubusercontent.com/852547/191581182-1a5bbad6-e280-443d-a2c7-1f3781c53f90.jpg)
