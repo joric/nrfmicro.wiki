@@ -421,7 +421,7 @@ The XIAO board is much smaller than Pro Micro, pins don't match either. XIAO to 
 ![photo_2022-09-21_23-19-07](https://user-images.githubusercontent.com/852547/191581182-1a5bbad6-e280-443d-a2c7-1f3781c53f90.jpg)
 ![photo_2022-09-21_23-13-13](https://user-images.githubusercontent.com/852547/191581196-df1eb8a4-d4ba-4e40-9104-1113387b5204.jpg)
 
-Someone did a semi-Pro Micro-compatible shield based on the schematic above. The hardware is closed source.
+Pro-Xiao is based on the schematic above. The hardware is closed source.
 
 Supports a lot of keyboards:
 
