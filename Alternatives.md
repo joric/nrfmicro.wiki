@@ -408,7 +408,7 @@ Non-wireless Used in [Zaphod Lite](https://twitter.com/petejohanson/status/14545
 
 Seeduino XIAO BLE Shield
 
-* GitHub: https://github.com/aroum/proXiao (dead link)
+* GitHub: https://github.com/aroum/proXiao (may be a dead link)
 * Where to buy: search https://www.reddit.com/r/ru_mechmarket/
 
 There is no external power pins and software power switch, but it still works pretty well.
