@@ -418,9 +418,15 @@ The XIAO board is much smaller than Pro Micro, pins don't match either. XIAO to 
 
 Someone did a semi-Pro Micro-compatible shield based on the schematic above The hardware is closed source.
 
+
 Supports a lot of keyboards:
 
 ![image](https://user-images.githubusercontent.com/852547/230464871-6215037c-5f12-4827-a656-f032cb5658a5.png)
+
+**Upd.** There's also an open-source Pro Xiao:
+
+* https://www.reddit.com/r/olkb/comments/1dq730z/xiao_to_pro_micro_conversion_board_open_source
+* https://github.com/gargum/Xiao-Pro
 
 More photos:
 
