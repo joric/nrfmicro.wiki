@@ -411,11 +411,6 @@ Seeduino XIAO BLE Shield
 * https://github.com/aroum/proXiao
 * Where to buy: search https://www.reddit.com/r/ru_mechmarket/
 
-**Upd.** There's also an open-source version, called Xiao-Pro (SMD only):
-
-* https://www.reddit.com/r/olkb/comments/1dq730z/xiao_to_pro_micro_conversion_board_open_source
-* https://github.com/gargum/Xiao-Pro
-
 The XIAO board is much smaller than Pro Micro, pins don't match either. XIAO to Pro micro overlay for comparison:
 
 ![photo_2022-09-21_23-19-07](https://user-images.githubusercontent.com/852547/191581182-1a5bbad6-e280-443d-a2c7-1f3781c53f90.jpg)
@@ -436,6 +431,20 @@ More photos:
 ![photo_2023-03-08_14-32-10](https://user-images.githubusercontent.com/852547/225121239-b73ef374-222b-4268-90de-8dfc3d009d11.jpg)
 ![photo_2023-03-10_18-03-33](https://user-images.githubusercontent.com/852547/225121240-03015b38-d5fe-4abe-bcf2-0660927d2f40.jpg)
 ![prociao](https://github.com/joric/nrfmicro/assets/852547/cbde1de4-d031-4d9f-a74b-a277d7dc9bfa)
+
+
+### XiaoPro
+
+There's an open-source adapter shiedl, called Xiao-Pro (SMD only):
+
+* https://www.reddit.com/r/olkb/comments/1dq730z/xiao_to_pro_micro_conversion_board_open_source
+* https://github.com/gargum/Xiao-Pro
+
+Front | Back
+---|---
+![0by0ri37n79d1](https://github.com/joric/nrfmicro/assets/852547/a0a0f0a0-85d5-44e3-bc55-6869373d4aaa)|![xf0dlwg6n79d1](https://github.com/joric/nrfmicro/assets/852547/08c27d2b-2549-4dea-9e23-d47e6850897d)
+
+
 
 ### SuperMini NRF52840 Zero
 
