@@ -432,8 +432,7 @@ More photos:
 ![photo_2023-03-10_18-03-33](https://user-images.githubusercontent.com/852547/225121240-03015b38-d5fe-4abe-bcf2-0660927d2f40.jpg)
 ![prociao](https://github.com/joric/nrfmicro/assets/852547/cbde1de4-d031-4d9f-a74b-a277d7dc9bfa)
 
-
-### XiaoPro
+#### XiaoPro
 
 There's an open-source adapter shiedl, called Xiao-Pro (SMD only):
 
