@@ -103,7 +103,7 @@ front | back
 
 More pictures: [52840nano](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/288345020-547a4f99-bb3e-4e50-b397-ee9d7c01785b.jpg)
 
-Update 2024-07-10: there's another edition with voltage regulator on board, reported 3V on VCC pin. Check pictures before buying.
+Update 2024-07-10: there's another edition with voltage regulator on board (and possibly VCC off function with active pin low, as on nice!nano v2), reported 3V on VCC pin. Check pictures before buying.
 
 Front | Back
 ---|--
