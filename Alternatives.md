@@ -73,7 +73,7 @@ More photos of the board:
 
 This board is substantially worse than [[SuperMini NRF52840|Alternatives#supermini-nrf52840]] by a number of reasons (no VCC-off, unregulated voltage, etc.), so it's NOT RECOMMENDED. **Upd.** there's a new revision with voltage regulator (since Jul 2024), see below.
 
-Sometimes erroneously referred as SuperMini V2, but it's a totally different board from a different manufacturer. Has LPS BMCU3 (LP4057 Battery Management Chip in SOT23-6), a 6-pin ESD protection chip and no external LDO (routes VDDH voltage directly to EXT_VCC). Works with nice_nano_v2 shield.
+Sometimes erroneously referred as SuperMini V2, but it's a totally different board from a different manufacturer. Has LPS BMCU3 (LP4057 Battery Management Chip in SOT23-6), a 6-pin ESD protection chip and no external LDO (routes VDDH voltage directly to EXT_VCC). Works with nice_nano_v2 board definition.
 
 * https://aliexpress.com/item/1005006112197135.html (New!)
 * https://item.taobao.com/item.htm?spm=a230r.1.14.34.70a713ce8xCC6X&id=714225655665&ns=1&abbucket=9#detail/
@@ -103,7 +103,7 @@ front | back
 
 More pictures: [52840nano](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/288345020-547a4f99-bb3e-4e50-b397-ee9d7c01785b.jpg)
 
-Update 2024-07-10: there's another edition with voltage regulator on board (if there's a VCC on/off function it's probably nice!nano v2 shield compatible with active pin high on P0.13), reported 3V on VCC pin. Check pictures before buying.
+Update 2024-07-10: there's another edition with voltage regulator on board (if there's a VCC on/off function it's probably nice!nano v2 compatible with active pin high on P0.13), reported 3V on VCC pin. Check pictures before buying.
 
 Front | Back
 ---|--
