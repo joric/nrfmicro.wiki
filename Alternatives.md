@@ -103,6 +103,13 @@ front | back
 
 More pictures: [52840nano](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/288345020-547a4f99-bb3e-4e50-b397-ee9d7c01785b.jpg)
 
+Update 2024-07-10: there's another edition with voltage regulator on board, reported 3V on VCC pin. Check pictures before buying.
+
+Front | Back
+---|--
+![front](https://github.com/joric/nrfmicro/assets/852547/4a368509-181f-417b-928a-dd2cbb49ea78) | ![back](https://github.com/joric/nrfmicro/assets/852547/a3ce20cd-1a3c-4ad2-b7a5-aa1f30107304)
+
+
 ### nice!nano
 
 Pro-Micro compatible. Uses midmount USB-C connector. Has nRF52840 soldered on board. Built in Li-Po charger (MCP73831-based in V1). Has 3+ extra GPIO pins. Has external XTAL. Runs QMK firmware. Closed source hardware (based on the reference nRF52840 QIAA layout with the PCB antenna). The board height is about 3.2 mm (0.55mm thinner than Pro Micro).
