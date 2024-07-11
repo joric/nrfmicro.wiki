@@ -106,7 +106,7 @@ More pictures: [52840nano](https://github-production-user-asset-6210df.s3.amazon
 
 There's another edition with voltage regulator on board. (there's a nice!nano v2 compatible VCC on/off function with active pin high on P0.13), and 3.3V on VCC pin. Check pictures before buying (note an extra SOT23-5 package). It also provides more GPIO pins than SuperMini ([discord](https://discord.com/channels/719497620560543766/1260555272414298293/1260555273970389094)).
 
-Basic version costs $3.90, SMA connector version costs $5.63 (includes external SMA antenna). Only sells in USA for now.
+Basic version costs $3.90, SMA connector version costs $5.63 (includes external SMA antenna). Only noticed in USA.
 
 * https://www.aliexpress.us/item/3256805975015643.html
 * https://www.aliexpress.us/item/3256806028890415.html (sold out)
