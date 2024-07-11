@@ -36,7 +36,6 @@ Issues:
 <details>
 <summary>Issue Fixes</summary>
 
-
 **New!** April 2024 revision has 10M pull-up resistor, no leak issues anymore (see [ZMK discord](https://discord.com/channels/719497620560543766/1157825408130101349/1228533671972311060))
 
 It's possible to reduce leak by replacing the pull-up resistor. Old revision reused 5.6K CC resistors to save on parts, see https://t.me/devAlphaSierra/460 (also see ZMK discord [here](https://discord.com/channels/719497620560543766/1157825408130101349/1168742350680494101)). Desoldering the resistor brings quiescent current from over 700uA to under 20uA. Desolder resistor on the picture and/or replace it with 10M (see n!n 2 schematics).
@@ -71,7 +70,7 @@ More photos of the board:
 
 ### 52840nano
 
-This board is substantially worse than [[SuperMini NRF52840|Alternatives#supermini-nrf52840]] by a number of reasons (no VCC-off, unregulated voltage, etc.), so it's NOT RECOMMENDED. **Upd.** there's a new revision with voltage regulator (since Jul 2024), see below ([discord](https://discord.com/channels/719497620560543766/1260555272414298293/1260555273970389094)).
+This board is substantially worse than [[SuperMini NRF52840|Alternatives#supermini-nrf52840]] by a number of reasons (no VCC-off, unregulated voltage, etc.), so it's NOT RECOMMENDED. **Upd.** (2024-07-10) there's a new revision with voltage regulator, see [[52840nano V2|Alternatives#52840nano-v2]].
 
 Sometimes erroneously referred as SuperMini V2, but it's a totally different board from a different manufacturer. Has LPS BMCU3 (LP4057 Battery Management Chip in SOT23-6), a 6-pin ESD protection chip and no external LDO (routes VDDH voltage directly to EXT_VCC). Works with nice_nano_v2 board definition.
 
@@ -103,12 +102,13 @@ front | back
 
 More pictures: [52840nano](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/288345020-547a4f99-bb3e-4e50-b397-ee9d7c01785b.jpg)
 
-**Upd.** (2024-07-10): there's another edition with voltage regulator on board (there's a nice!nano v2 compatible VCC on/off function with active pin high on P0.13), and 3.3V on VCC pin. Check pictures before buying (note an extra SOT23-5 package). It also provides more GPIO pins than SuperMini.
+### 52840nano V2
+
+There's another edition with voltage regulator on board (there's a nice!nano v2 compatible VCC on/off function with active pin high on P0.13), and 3.3V on VCC pin. Check pictures before buying (note an extra SOT23-5 package). It also provides more GPIO pins than SuperMini ([discord](https://discord.com/channels/719497620560543766/1260555272414298293/1260555273970389094)).
 
 Front | Back
 ---|--
 ![front](https://github.com/joric/nrfmicro/assets/852547/4a368509-181f-417b-928a-dd2cbb49ea78) | ![back](https://github.com/joric/nrfmicro/assets/852547/a3ce20cd-1a3c-4ad2-b7a5-aa1f30107304)
-
 
 ### nice!nano
 
