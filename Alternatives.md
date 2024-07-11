@@ -106,7 +106,7 @@ More pictures: [52840nano](https://github-production-user-asset-6210df.s3.amazon
 
 There's another edition with voltage regulator on board. (there's a nice!nano v2 compatible VCC on/off function with active pin high on P0.13), and 3.3V on VCC pin. Check pictures before buying (note an extra SOT23-5 package). It also provides more GPIO pins than SuperMini. First noticed 2024-07-10 ([discord](https://discord.com/channels/719497620560543766/1260555272414298293/1260555273970389094)).
 
-Aliexpress US sells basic version for $3.90, SMA antenna version for $5.63. Though prices start from ~$11 after logging in.
+Aliexpress US sells basic version for $3.90, IPEX antenna version for $5.63. Though prices start from ~$11 after logging in.
 
 * https://www.aliexpress.us/item/3256805975015643.html (us)
 * https://www.aliexpress.us/item/3256806028890415.html (us sold out)
@@ -120,7 +120,7 @@ Front | Back
 ---|--
 ![vebo_front](https://github.com/joric/nrfmicro/assets/852547/c114712b-92fc-4471-ac33-60b79ea608f7) | ![vebo_back](https://github.com/joric/nrfmicro/assets/852547/f3be892f-cc3b-4e38-b0a4-6aadf981d6cc)
 
-SMA connector version:
+SMA (IPEX) connector version:
 
 ![vebo_sma](https://github.com/joric/nrfmicro/assets/852547/e47b3899-5721-4b98-b987-112f94124abb)
 
