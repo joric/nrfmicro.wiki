@@ -469,7 +469,7 @@ It would seem you'd have to go beyond 0.15 tolerance to layout the RF block prop
 
 ### SMA socket
 
-SMA socket (or rather, uFL or i-PEX connector) placement example (from the Nordic DC):
+SMA socket (or rather, U.FL or IPEX connector) placement example (from the Nordic DC):
 
 ![](https://i.imgur.com/we8FpCS.jpg)
 
