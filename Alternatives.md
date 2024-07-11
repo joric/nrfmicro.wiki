@@ -119,6 +119,11 @@ Front | Back
 ---|--
 ![vebo_front](https://github.com/joric/nrfmicro/assets/852547/c114712b-92fc-4471-ac33-60b79ea608f7) | ![vebo_back](https://github.com/joric/nrfmicro/assets/852547/f3be892f-cc3b-4e38-b0a4-6aadf981d6cc)
 
+There's also an SMA connector version, sold here https://www.aliexpress.us/item/3256805975015643.html
+
+![vebo_sma](https://github.com/joric/nrfmicro/assets/852547/bddcf925-0ec3-44d1-a46f-7145781134b0)
+
+
 ### nice!nano
 
 Pro-Micro compatible. Uses midmount USB-C connector. Has nRF52840 soldered on board. Built in Li-Po charger (MCP73831-based in V1). Has 3+ extra GPIO pins. Has external XTAL. Runs QMK firmware. Closed source hardware (based on the reference nRF52840 QIAA layout with the PCB antenna). The board height is about 3.2 mm (0.55mm thinner than Pro Micro).
