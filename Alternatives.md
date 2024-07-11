@@ -71,7 +71,7 @@ More photos of the board:
 
 ### 52840nano
 
-This board is substantially worse than [[SuperMini NRF52840|Alternatives#supermini-nrf52840]] by a number of reasons (no VCC-off, unregulated voltage, etc.), so it's NOT RECOMMENDED. **Upd.** there's a new revision with voltage regulator (since Jul 2024), see below.
+This board is substantially worse than [[SuperMini NRF52840|Alternatives#supermini-nrf52840]] by a number of reasons (no VCC-off, unregulated voltage, etc.), so it's NOT RECOMMENDED. **Upd.** there's a new revision with voltage regulator (since Jul 2024), see below ([discord](https://discord.com/channels/719497620560543766/1260555272414298293/1260555273970389094)).
 
 Sometimes erroneously referred as SuperMini V2, but it's a totally different board from a different manufacturer. Has LPS BMCU3 (LP4057 Battery Management Chip in SOT23-6), a 6-pin ESD protection chip and no external LDO (routes VDDH voltage directly to EXT_VCC). Works with nice_nano_v2 board definition.
 
