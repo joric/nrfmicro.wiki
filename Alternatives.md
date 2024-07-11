@@ -121,7 +121,7 @@ Front | Back
 ---|--
 ![vebo_front](https://github.com/joric/nrfmicro/assets/852547/c114712b-92fc-4471-ac33-60b79ea608f7) | ![vebo_back](https://github.com/joric/nrfmicro/assets/852547/f3be892f-cc3b-4e38-b0a4-6aadf981d6cc)
 
-There's also an SMA connector version, sold here https://www.aliexpress.us/item/3256805975015643.html
+SMA connector version:
 
 ![vebo_sma](https://github.com/joric/nrfmicro/assets/852547/e47b3899-5721-4b98-b987-112f94124abb)
 
