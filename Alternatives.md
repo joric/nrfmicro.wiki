@@ -112,11 +112,7 @@ Aliexpress US sells basic version for $3.90, SMA antenna version for $5.63. Thou
 * https://www.aliexpress.us/item/3256806028890415.html (us sold out)
 * https://aliexpress.ru/item/1005006161330395.html (ru, ~$12)
 
-Front | Back
----|--
-![front](https://github.com/joric/nrfmicro/assets/852547/4a368509-181f-417b-928a-dd2cbb49ea78) | ![back](https://github.com/joric/nrfmicro/assets/852547/a3ce20cd-1a3c-4ad2-b7a5-aa1f30107304)
-
-Another set of pictures, note the marking that says Vebo (or Veto?)
+The marking says Vebo (or Veto?)
 
 Front | Back
 ---|--
