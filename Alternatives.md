@@ -103,7 +103,7 @@ front | back
 
 More pictures: [52840nano](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/288345020-547a4f99-bb3e-4e50-b397-ee9d7c01785b.jpg)
 
-Update 2024-07-10: there's another edition with voltage regulator on board (if there's a VCC on/off function it's probably nice!nano v2 compatible with active pin high on P0.13), reported 3V on VCC pin. Check pictures before buying.
+**Upd.** (2024-07-10): there's another edition with voltage regulator on board (there's a nice!nano v2 compatible VCC on/off function with active pin high on P0.13), and 3.3V on VCC pin. Check pictures before buying (note an extra SOT23-5 package).
 
 Front | Back
 ---|--
