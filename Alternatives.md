@@ -110,7 +110,7 @@ In Aliexpress USA basic version costs $3.90, SMA connector version costs $5.63 (
 
 * https://www.aliexpress.us/item/3256805975015643.html (us)
 * https://www.aliexpress.us/item/3256806028890415.html (us sold out)
-* https://aliexpress.ru/item/1005006161330395.html (ru, ~ 12 usd)
+* https://aliexpress.ru/item/1005006161330395.html (ru, ~$12)
 
 Front | Back
 ---|--
