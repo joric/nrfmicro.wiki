@@ -104,11 +104,17 @@ More pictures: [52840nano](https://github-production-user-asset-6210df.s3.amazon
 
 #### 52840nano V2
 
-There's another edition with voltage regulator on board (there's a nice!nano v2 compatible VCC on/off function with active pin high on P0.13), and 3.3V on VCC pin. Check pictures before buying (note an extra SOT23-5 package). It also provides more GPIO pins than SuperMini ([discord](https://discord.com/channels/719497620560543766/1260555272414298293/1260555273970389094)).
+There's another edition with voltage regulator on board. (there's a nice!nano v2 compatible VCC on/off function with active pin high on P0.13), and 3.3V on VCC pin. Check pictures before buying (note an extra SOT23-5 package). It also provides more GPIO pins than SuperMini ([discord](https://discord.com/channels/719497620560543766/1260555272414298293/1260555273970389094)).
 
 Front | Back
 ---|--
 ![front](https://github.com/joric/nrfmicro/assets/852547/4a368509-181f-417b-928a-dd2cbb49ea78) | ![back](https://github.com/joric/nrfmicro/assets/852547/a3ce20cd-1a3c-4ad2-b7a5-aa1f30107304)
+
+Another set of pictures, note the marking that says Vebo (or Veto?)
+
+Front | Back
+---|--
+![vebo_front](https://github.com/joric/nrfmicro/assets/852547/c114712b-92fc-4471-ac33-60b79ea608f7) | ![vebo_back](https://github.com/joric/nrfmicro/assets/852547/f3be892f-cc3b-4e38-b0a4-6aadf981d6cc)
 
 ### nice!nano
 
