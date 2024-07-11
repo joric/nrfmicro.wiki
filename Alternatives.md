@@ -121,7 +121,7 @@ Front | Back
 
 There's also an SMA connector version, sold here https://www.aliexpress.us/item/3256805975015643.html
 
-![vebo_sma](https://github.com/joric/nrfmicro/assets/852547/bddcf925-0ec3-44d1-a46f-7145781134b0)
+![vebo_sma](https://github.com/joric/nrfmicro/assets/852547/e47b3899-5721-4b98-b987-112f94124abb)
 
 
 ### nice!nano
