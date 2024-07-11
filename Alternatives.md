@@ -109,6 +109,7 @@ There's another edition with voltage regulator on board. (there's a nice!nano v2
 Basic version costs $3.90, SMA connector version costs $5.63 (includes external SMA antenna).
 
 * https://www.aliexpress.us/item/3256805975015643.html
+* https://www.aliexpress.us/item/3256806028890415.html (sold out)
 
 Front | Back
 ---|--
