@@ -112,7 +112,7 @@ Aliexpress US sells basic version for $3.90, SMA antenna version for $5.63. Thou
 * https://www.aliexpress.us/item/3256806028890415.html (us sold out)
 * https://aliexpress.ru/item/1005006161330395.html (ru, ~$12)
 
-The marking says Vebo (or Veto?)
+The marking says Vebo (or Veto?). P-FET is NCE3407, charger is LPS BMEm1 (LP4057), 3.3V LDO is VAXC (AP2122).
 
 Front | Back
 ---|--
