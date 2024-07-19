@@ -50,11 +50,6 @@ The only piece of the original schematics I got so far is this ([discord](https:
 
 ![image](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/284975845-05560237-1097-4598-8443-7dacbcd23dd2.png)
 
-</details>
-
-<details>
-<summary>Other Issues</summary>
-
 The rest of the schematics must be the same as Nice!nano V2, but with a different (LTH7R) Li-Po charger. Nice!nano uses BQ24072 and when it charges, VDDH is battery voltage +0.2V so it raises as battery charges, Supermini voltage may differ.
 
 Got my 2 boards November 30, 2023. Shipping took 19 days. Link is dead by now, use Aliexpress search. _"ProMicro" and "NRF52840" silk on the back. Bootloader shows NICENANO label on double reset, looks like stock nicenano bootloader. LEDs are swapped (Red is bluetooth, Blue is charging). 5.6K pull-up resistor between power pin and VDDH._
