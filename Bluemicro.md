@@ -13,7 +13,7 @@ For split keyboards just use "left" as master and "right" as slave.  There are u
 
 ### Prerequisites 
 * Install and run Arduino IDE from https://www.arduino.cc/
-* Open Preferences->Additional Boards Manager URLs, paste url: https://www.adafruit.com/package_adafruit_index.json
+* Open Preferences->Additional Boards Manager URLs, paste url: https://adafruit.github.io/arduino-board-index/package_adafruit_index.json
 * Open Tools->Board->Boards Manager, Search for "nrf", find "Adafruit nRF52 by Adafruit", hit "Install". Select Tools->Board->Nordic nRF52840DK (PC10056). If there's no board, make sure json is not blocked by the provider, rehost if needed.
 
 ### Building from Arduino IDE
