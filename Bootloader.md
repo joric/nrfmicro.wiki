@@ -14,7 +14,7 @@ These bootloaders support both UF2 Mass Storage updates and DFU serial, press RE
 
 There's reset firmware for [[ZMK]] that erases bonds (updated 31 oct 2023): [zmk_clear.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/zmk_clear.uf2), old one is here: [erase_flash.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/erase_flash.uf2).
 
-The nice!nano bootloader is in [official adafruit releases](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases), refer to [documentation](https://nicekeyboards.com/docs/nice-nano).
+The nice!nano bootloader is in [official adafruit releases](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases), documentation is here https://nicekeyboards.com/docs/nice-nano.
 
 ### nRF52833
 
