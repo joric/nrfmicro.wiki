@@ -14,6 +14,8 @@ These bootloaders support both UF2 Mass Storage updates and DFU serial, press RE
 
 There's reset firmware for [[ZMK]] that erases bonds (updated 31 oct 2023): [zmk_clear.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/zmk_clear.uf2), old one is here: [erase_flash.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/erase_flash.uf2).
 
+To flash nice!nano bootloader, refer to documentation here: https://nicekeyboards.com/docs/nice-nano
+
 ### nRF52833
 
 For 2G4M08S1E modules (nRF52833-based) you will need a pca10100-based bootloader. See [[ZMK#nrf52833]] if something goes wrong. See [releases](https://github.com/joric/nrfmicro/releases) section for updates. Also see https://github.com/krikun98/zmk/tree/nrf52833. 
