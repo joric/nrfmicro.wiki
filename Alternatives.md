@@ -16,7 +16,7 @@ Nice!nano V2 compatible. Uses ceramic antenna. Features ESD protection chip, bat
 ![Untitled-2](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/295010223-f64d5df7-c4ed-48b8-a9a8-abf54e014791.jpg)
 
 <details>
-<summary>Seller's description</summary>
+<summary>Seller's description (click to expand)</summary>
 
 ![Sbd991c4c0fa24292818ae72e4d1f8cb6g](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/295010700-fceee5d3-37af-42c8-9759-53afc24bb667.jpg)
 
@@ -34,7 +34,7 @@ Issues:
 * LED colors are swapped, RED is Bluetooth (user LED), BLUE is charger, should be vice-versa. Still not fixed in Jun 2024.
 
 <details>
-<summary>Issue Fixes</summary>
+<summary>Issue Fixes (click to expand)</summary>
 
 **New!** April 2024 revision has 10M pull-up resistor, no leak issues anymore (see [ZMK discord](https://discord.com/channels/719497620560543766/1157825408130101349/1228533671972311060))
 
