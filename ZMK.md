@@ -5,9 +5,7 @@
 
 ZMK is modern, open source [Zephyr](https://www.zephyrproject.org)-based wireless keyboard firmware. Probaby the best choice for now. Also see [[QMK]]. 
 
-* https://zmkfirmware.dev (official site)
-
-ZMK does not need Nordic softdevice (but you don't have to remove softdevice if present either).
+* https://zmkfirmware.dev (official site). ZMK does not need Nordic softdevice.
 
 ## TL;DR
 
