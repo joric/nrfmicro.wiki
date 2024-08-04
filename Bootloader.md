@@ -1,6 +1,6 @@
 Generic Bluetooth modules such as E73 usually sell blank so you have to write your own bootloader. They also come write-protection-locked so you have to remove protection (latest E73 batches are sometimes factory-unlocked).
 
-Pro Micro-compatible boards have a bootloader, so you may skip this page (use double reset to open USB drive).
+Pro Micro-compatible boards have a bootloader, so you may skip this page and go [[ZMK]] (use double reset to open USB drive).
 
 ## Downloads
 
