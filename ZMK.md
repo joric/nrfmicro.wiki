@@ -11,7 +11,7 @@ ZMK does not need Nordic softdevice (but you don't have to remove softdevice if 
 
 ## TL;DR
 
-Download Jorne firmware from [here](https://github.com/joric/jorne-zmk-config/releases), press reset twice, upload uf2 file to USB drive.
+Download Jorne firmware from [here](https://github.com/joric/jorne-zmk-config/releases), unzip the archive, press reset twice, upload uf2 file to USB drive.
 
 ## Repositories
 
