@@ -10,7 +10,7 @@ Latest 1.4.x is the main branch (adds nRF52833 jumper for pin 1.04), iBOM is 1.4
 
 ## nRFMicro 1.4
 
-1.4 is the newest board, made in collaboration with [Ariamelon](https://github.com/Ariamelon). It is compatible with 1.3 firmware, but also has [[Crystal|https://github.com/joric/nrfmicro/wiki/Parts#crystal]], full USB/SWD pinout and other improvements: charger and power pins pulled down to avoid floating, added charging LED, and removed software charging control, so less code needed (if you need charging current control, go for [[nRFMicro-1.3|Releases#nrfmicro-13]]).
+1.4 is the newest board, made in collaboration with [Ariamelon](https://github.com/Ariamelon). It is compatible with 1.3 firmware, but also has [[Crystal|https://github.com/joric/nrfmicro/wiki/Parts#crystal]], full USB/SWD pinout and other improvements: charger and power pins pulled down to avoid floating, added charging LED, and removed software charging control, so less code needed (if you need charging current control, go for [[nRFMicro-1.3|Releases#nrfmicro-13]], but note that it only have one LED, charging LED is removed).
 
 Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/releases) section. I recommend using [[ZMK]] on this board (or [[Circuitpython]], it's fun!)
 
