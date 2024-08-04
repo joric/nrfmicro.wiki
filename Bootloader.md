@@ -1,5 +1,7 @@
 Generic Bluetooth modules such as E73 usually sell blank so you have to write your own bootloader. They also come write-protection-locked so you have to remove protection (latest E73 batches are sometimes factory-unlocked).
 
+All Pro Micro-compatible boards come with a bootloader so you may skip this page.
+
 ## Downloads
 
 ### nRF52840
