@@ -1007,7 +1007,9 @@ You can also make wired USB to QMK converter out of it:
 
 Also see the infamous GH60 thread: https://geekhack.org/index.php?topic=40514
 
-#### Aliexpress adapter
+#### Aliexpress adapters
+
+##### Dongle Kit
 
 Relatively cheap ($15), maybe cheaper than MAX3421E host shield and all the parts.
 
@@ -1016,6 +1018,16 @@ Relatively cheap ($15), maybe cheaper than MAX3421E host shield and all the part
 * Video: https://www.youtube.com/watch?v=NLS1afRVkV8
 
 ![aliexpress adapter](https://user-images.githubusercontent.com/852547/190231188-4f8270e5-55d7-4500-8da2-7776be0a2ef9.jpg)
+
+![Sf9488a20fd1e497cb3de532aebcfd7c2X jpg_640x640](https://github.com/user-attachments/assets/bf807f1c-6301-4cb6-b3aa-e058d04d4677)
+
+##### Conversion Kit
+
+A good conversion kit, from the look of it. Costs about $15 as well.
+
+* https://aliexpress.ru/item/1005003718997070.html
+
+![Seced5e7b4b7c4baa89a35e74ed099942O](https://github.com/user-attachments/assets/c27c9a25-67cf-4cc9-bafe-6f6230a52f0c)
 
 ### USB-to-USB Adapters
 
