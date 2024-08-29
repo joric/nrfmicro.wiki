@@ -36,10 +36,11 @@ Issues:
 <details>
 <summary>Miscellaneous (click to expand)</summary>
 
-* August 2024 revision has a new LDO
+* August 2024 revision has a new LDO. It's either RT9013-33GB or TP2028-3.3YN5G.
 
-![photo_2024-08-30_02-22-27](https://github.com/user-attachments/assets/565312c2-2e82-47ea-9d84-0697b55f38a4)
-![-2147483648_-213062](https://github.com/user-attachments/assets/41629ddb-07e7-40d5-962f-004e80d23a8b)
+1|2|3
+---|---|---
+![photo_2024-08-30_02-22-27](https://github.com/user-attachments/assets/565312c2-2e82-47ea-9d84-0697b55f38a4)|![-2147483648_-213062](https://github.com/user-attachments/assets/41629ddb-07e7-40d5-962f-004e80d23a8b)|![photo_2024-08-30_02-25-08](https://github.com/user-attachments/assets/405f3af7-8ce2-4953-b4ee-e36011abca44)
 
 
 * April 2024 revision has 10M pull-up resistor, no leak issues anymore (see [ZMK discord](https://discord.com/channels/719497620560543766/1157825408130101349/1228533671972311060))
