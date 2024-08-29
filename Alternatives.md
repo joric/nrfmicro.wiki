@@ -34,9 +34,15 @@ Issues:
 * LED colors are swapped, RED is Bluetooth (user LED), BLUE is charger, should be vice-versa. Still not fixed in Jun 2024.
 
 <details>
-<summary>Issue Fixes (click to expand)</summary>
+<summary>Miscellaneous (click to expand)</summary>
 
-**New!** April 2024 revision has 10M pull-up resistor, no leak issues anymore (see [ZMK discord](https://discord.com/channels/719497620560543766/1157825408130101349/1228533671972311060))
+* August 2024 revision has a new LDO
+
+![photo_2024-08-30_02-22-27](https://github.com/user-attachments/assets/565312c2-2e82-47ea-9d84-0697b55f38a4)
+![-2147483648_-213062](https://github.com/user-attachments/assets/41629ddb-07e7-40d5-962f-004e80d23a8b)
+
+
+* April 2024 revision has 10M pull-up resistor, no leak issues anymore (see [ZMK discord](https://discord.com/channels/719497620560543766/1157825408130101349/1228533671972311060))
 
 It's possible to reduce leak by replacing the pull-up resistor. Old revision reused 5.6K CC resistors to save on parts, see https://t.me/devAlphaSierra/460 (also see ZMK discord [here](https://discord.com/channels/719497620560543766/1157825408130101349/1168742350680494101)). Desoldering the resistor brings quiescent current from over 700uA to under 20uA. Desolder resistor on the picture and/or replace it with 10M (see n!n 2 schematics).
 
