@@ -3,7 +3,7 @@ Most DIY keyboards are Pro Micro-based, so I emphasize on that, but the smaller 
 ## Pro Micro Compatible
 ### SuperMini NRF52840
 
-**This is absolutely the best nRFMicro replacement by far, full featured, and costs only $6. I strongly recommend buying it.**
+**This is absolutely the best nRFMicro replacement by far, full featured, and costs only $5. I strongly recommend buying it.**
 
 * Shops: [Taobao](https://item.taobao.com/item.htm?spm=a21dvs.23580594.0.0.1d293d0dUkJbBi&ft=t&id=729260528560) |  [Aliexpress (official)](https://www.aliexpress.us/item/1005006035267231.html?gatewayAdapt=glo2usa) | [Aliexpress (ediy)](https://aliexpress.com/item/1005006074191337.html) | [Aliexpress (tenstar)](https://aliexpress.com/item/1005006271779544.html) | [Aliexpress (search)](https://aliexpress.ru/wholesale?SearchText=supermini+nrf52840&spellChecked=true&SortType=total_tranpro_desc)
 * Wiki: http://wiki.icbbuy.com/doku.php?id=developmentboard:nrf52840
