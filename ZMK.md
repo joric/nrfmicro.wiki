@@ -2,6 +2,8 @@ ZMK is modern, open source [Zephyr](https://www.zephyrproject.org)-based wireles
 
 * https://zmkfirmware.dev (official site). Note that ZMK does not need Nordic softdevice.
 
+It supports wired connection as well but the communication between the halves is still wireles because developers are lazy.
+
 ## TL;DR
 
 Download Jorne firmware from [here](https://github.com/joric/jorne-zmk-config/releases), unzip the archive, press reset twice, upload uf2 file to USB drive.
