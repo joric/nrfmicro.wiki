@@ -10,7 +10,7 @@ This is a DIY drop-in Pro Micro controller replacement for converting wired Pro 
 Also check out my [Jorne Keyboard Wiki](https://github.com/joric/jorne/wiki). Also see [Dao Choc BLE](https://github.com/yumagulovrn/dao-choc-ble), [Jorian 840](https://github.com/krikun98/jorian840), [Skean](https://github.com/krikun98/Skean), [Corne-WL](https://github.com/petejohanson/crkbd/tree/board/corne-ultralight/corne-ultralight), [Ergonaut One](https://github.com/ergonautkb/one) ([[XIAO|Alternatives#xiao]]-based).
 
 ## TL;DR
-Buy two [[Superminis NRF52840|Alternatives#supermini-nrf52840]] - they are cheaper than nRFMicro. Get two [[301230 batteries|Batteries#301230]] - they fit under the controller and last for weeks. Order two [Jorne](https://github.com/joric/jorne/wiki) PCBs, study wiki, get your order from mail. Use [[ZMK]] as firmware. It supports both wired and true wireless modes. Left half is central (connects to computer), right half is peripheral (connects to central).
+Buy two [[Superminis NRF52840|Alternatives#supermini-nrf52840]] - they are cheaper than nRFMicro. Get two [[301230 batteries|Batteries#301230]] - they fit under the controller and last for weeks. Order two [Jorne](https://github.com/joric/jorne/wiki) PCBs, study wiki for two weeks, get your order from mail. Use [[ZMK]] as firmware. It supports both wired and true wireless modes. Left half is central (connects to computer), right half is peripheral (connects to central).
 
 ## Pictures
 
