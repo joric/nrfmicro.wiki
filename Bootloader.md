@@ -4,8 +4,6 @@ Pro Micro-compatible boards have a bootloader, so you may skip this page and go 
 
 ## Downloads
 
-* **New!** An official Adafruit bootloader, VID/PID 1209/5284 https://github.com/adafruit/Adafruit_nRF52_Bootloader/pull/342
-
 ### nRF52840
 
 For 2G4M08S1C modules you can use either a standard pca10056 bootloader from the [Adafruit nRF52 Bootloader releases section](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases) or a customized pca10056 with [nRFMicro patch](https://gist.github.com/joric/7226eda8d5fdba44bc64d4520825a11d) that blinks and supports OTA (maps LED to 1.10 and DFU to 1.02):
@@ -19,6 +17,8 @@ These bootloaders support both UF2 Mass Storage updates and DFU serial, press RE
 There's reset firmware for [[ZMK]] that erases bonds (updated 31 oct 2023): [zmk_clear.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/zmk_clear.uf2), old one is here: [erase_flash.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/erase_flash.uf2).
 
 The nice!nano bootloader flashes the same way, documentation and files are here https://nicekeyboards.com/docs/nice-nano.
+
+* **New!** An official Adafruit bootloader, VID/PID 1209/5284 https://github.com/adafruit/Adafruit_nRF52_Bootloader/pull/342
 
 ### nRF52833
 
