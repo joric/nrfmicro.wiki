@@ -18,7 +18,7 @@ There's reset firmware for [[ZMK]] that erases bonds (updated 31 oct 2023): [zmk
 
 The nice!nano bootloader flashes the same way, documentation and files are here https://nicekeyboards.com/docs/nice-nano.
 
-* **New!** An official nRFMicro bootloader, PID 1209/5284 https://github.com/adafruit/Adafruit_nRF52_Bootloader/pull/342
+* **New!** An official nRFMicro bootloader, V/P 1209/5284 https://github.com/adafruit/Adafruit_nRF52_Bootloader/pull/342
 
 ### nRF52833
 
