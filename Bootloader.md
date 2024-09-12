@@ -2,9 +2,9 @@ Generic Bluetooth modules such as E73 usually sell blank so you have to write yo
 
 Pro Micro-compatible boards have a bootloader, so you may skip this page and go [[ZMK]] (double reset to open USB drive).
 
-* **New!** An official Adafruit bootloader, VID/PID 1209/5284 https://github.com/adafruit/Adafruit_nRF52_Bootloader/pull/342
-
 ## Downloads
+
+* **New!** An official Adafruit bootloader, VID/PID 1209/5284 https://github.com/adafruit/Adafruit_nRF52_Bootloader/pull/342
 
 ### nRF52840
 
