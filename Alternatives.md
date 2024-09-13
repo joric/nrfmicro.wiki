@@ -67,6 +67,9 @@ More photos of the board:
 * https://imgur.com/a/WVsA1NP
 * https://imgur.com/a/s3ZNuny
 
+![supermini_nicenano](https://github.com/user-attachments/assets/4567656d-e718-477b-ab04-8e05fe615093)
+_SuperMini pinout by [@pdcook](https://github.com/pdcook)._
+
 ### 52840nano
 
 This board is substantially worse than [[SuperMini NRF52840|Alternatives#supermini-nrf52840]] by a number of reasons (no VCC-off, unregulated voltage, etc.), so it's NOT RECOMMENDED. **Upd.** (2024-07-10) there's a new revision with voltage regulator, see [[52840nano V2|Alternatives#52840nano-v2]].
