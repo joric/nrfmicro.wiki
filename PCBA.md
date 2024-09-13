@@ -546,3 +546,4 @@ X2|[C99009](https://lcsc.com/product-detail/SMD-Crystal-Resonators_Seiko-Epson-F
 * https://devzone.nordicsemi.com/f/nordic-q-a/38418/nrf52840-dongle-antenna-characteristics
 * https://devzone.nordicsemi.com/nordic/nordic-blog/b/blog/posts/measuring-lithium-battery-voltage-with-nrf52
 * https://devzone.nordicsemi.com/f/nordic-q-a/16589/nrf52-output-impedance-clarification
+* https://habr.com/ru/articles/841512
