@@ -68,6 +68,7 @@ More photos of the board:
 * https://imgur.com/a/s3ZNuny
 
 ![supermini_nicenano](https://github.com/user-attachments/assets/4567656d-e718-477b-ab04-8e05fe615093)
+
 _SuperMini pinout by [@pdcook](https://github.com/pdcook)._
 
 ### 52840nano
