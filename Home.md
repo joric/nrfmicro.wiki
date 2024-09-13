@@ -19,7 +19,7 @@ Buy two [[Superminis NRF52840|Alternatives#supermini-nrf52840]] - they are preas
 _[nRFMicro-1.2](https://github.com/joric/nrfmicro/wiki/Archive#nrfmicro-12) (internal LDO version) with shield removed. The latest release is [[nRFMicro-1.4|Releases]]._
 
 ![nrfmicro](https://github.com/user-attachments/assets/03997862-bda6-40a5-ae38-b15f8217ce13)
-_[nRFMicro-1.4](https://github.com/joric/nrfmicro/wiki/Releases#nrfmicro-14) pinout. Also see the [[Pinout]] article._
+_[nRFMicro-1.4](https://github.com/joric/nrfmicro/wiki/Releases#nrfmicro-14) pinout by [@pdcook](https://github.com/pdcook). Also see the [[Pinout]] article._
 
 ## Preassembled boards
 
