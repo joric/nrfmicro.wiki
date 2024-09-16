@@ -6,7 +6,7 @@ This is a DIY drop-in Pro Micro controller replacement for converting wired Pro 
 * Wiki articles in reading order: [[Releases]], [[Alternatives]], [[Soldering]], [[Bootloader]], [[ZMK]], [[Pinout]], [[Batteries]], [[Sockets]], [[PCBA]].
 * You can also use this controller to make a wireless HHKB Pro 2, see [[ZMK]] article.
 * [[SuperMini NRF54840|Alternatives#supermini-nrf52840]] Similar to Nice!nano V2, supports nice_nano_v2 ZMK shield, costs $5 ([Aliexpress](https://aliexpress.ru/wholesale?SearchText=supermini+nrf52840&spellChecked=true&SortType=total_tranpro_desc)).
-* **New!** nRFMicro got an official VID/PID 1209/5284, see the [[Bootloader]] article.
+* **New!** nRFMicro got dedicated VID/PID 1209/5284, see the [[Bootloader]] article.
 
 Also check out my [Jorne Keyboard Wiki](https://github.com/joric/jorne/wiki). Also see [Dao Choc BLE](https://github.com/yumagulovrn/dao-choc-ble), [Jorian 840](https://github.com/krikun98/jorian840), [Skean](https://github.com/krikun98/Skean), [Corne-WL](https://github.com/petejohanson/crkbd/tree/board/corne-ultralight/corne-ultralight), [Ergonaut One](https://github.com/ergonautkb/one) ([[XIAO|Alternatives#xiao]]-based).
 
