@@ -33,7 +33,7 @@ Features:
 * LED colors are swapped, RED is Bluetooth (user LED), BLUE is charger, should be vice-versa. Still not fixed in Jun 2024.
 
 <details>
-<summary>Miscellaneous (click to expand)</summary>
+<summary>Issue fixes (click to expand)</summary>
 
 * August 2024 revision has a new LDO. It's either RT9013-33GB or TP2028-3.3YN5G.
 
