@@ -824,6 +824,15 @@ AKA Raspberry pi PICO RP2040. Pro Micro-compatible pinout. Works with QMK.
 
 ![pi_pico](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/291559371-c5fc7f75-1697-468c-84a6-b928f7cb51d3.jpg)
 
+There are two versions, this one is bad, and fails a lot:
+
+![photo_2024-09-27_01-27-38](https://github.com/user-attachments/assets/cfb56e4a-1491-45e2-ad51-e0db908c4ee0)
+
+The "correct" version has smaller components and they are spaced more evenly:
+
+![photo_2024-09-27_01-28-53](https://github.com/user-attachments/assets/2fbfaf3b-29ee-4b68-8faf-fe3e65b3f0a2)
+
+
 ### RP2040-Zero
 
 Non Pro Micro-compatible. Very cheap (about $1). Works with QMK.
