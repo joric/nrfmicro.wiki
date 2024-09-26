@@ -334,6 +334,188 @@ I have to note though, that contrary to a popular belief, putting FCC certified 
 
 ![atlas](https://user-images.githubusercontent.com/852547/137966080-15f1eff1-2da1-4ed2-a89c-bd3430cc2829.jpg)
 
+## Wired commercial boards
+
+This section is for reference
+
+### Pro Micro
+
+Non-wireless, single-sided, Atmega32u4 based. Uses Micro USB connector. Usually cheap replicas of the original Sparkfun Pro Micro.
+MicroUSB connector is surface mounted and prone to breaking off.
+
+* https://www.sparkfun.com/products/12640
+
+![](https://wiki.keyestudio.com/images/thumb/c/ce/Ks0249_size.jpg/500px-Ks0249_size.jpg)
+
+Black ones have tougher connector, you can buy them here: https://www.aliexpress.com/item/32849563958.html 
+
+![](https://i.imgur.com/OKET3Tf.png)
+
+There are also USB-C boards, fully compatible with black Pro Micros but with top-mount USB-C (makes it ~ 1 mm taller than MicroUSB versions, about 1.6+3.2=4.8 mm overall, connector takes 3.2 mm so you can't use it with the Japanese 2.5mm con-through headers). Only comes in blue color up to date. The board is also ~ 2 mm longer to account for the USB-C connector.
+
+* https://www.aliexpress.com/item/1005003227933812.html
+
+![Pro Micro with USB-C](https://ae01.alicdn.com/kf/Hd75c5c1f93e94ae290af2e35cca3fcb6J/MICRO-MINI-TYPE-C-USB-ATMEGA32U4-Module-5V-16MHz-Board-For-Arduino-ATMEGA32U4-AU-MU-Controller.jpg)
+
+Note that Purple Pro Micros with USB-C (Blue probably too) are incompatible with Japanese Con-Through (spring) pins, see
+[[Sockets#spring-pin-headers]].
+
+Larger USB-C boards don't have 5.1K pull-downs so they don't support C-C cables, see https://github.com/joric/jorne/issues/19
+
+* https://www.aliexpress.com/item/32840365436.html
+
+![](https://user-images.githubusercontent.com/852547/273964723-6b5bf727-3921-4935-80b6-061aff83c186.png)
+
+There is also a double sided version (it's about 1 mm thicker). Doesn't have CC pull-downs so no C-C cables support.
+
+* https://aliexpress.com/item/1005004242820623.html
+
+![pro-micro-double-sided](https://github.com/joric/nrfmicro/assets/852547/120d07b7-e518-418f-93ad-95829e142524)
+
+### Elite-C
+
+Non-wireless, Atmega32u4 based. V4 version introduces midmount connector to make board thinner.
+
+* https://www.hidtech.ca/?product=elite-c
+* https://deskthority.net/wiki/Elite-C
+* https://keeb.io/products/elite-c-usb-c-pro-micro-replacement-arduino-compatible-atmega32u4
+
+![elite-c](https://i.imgur.com/owyUKDQ.png)
+
+### Proton-C
+
+Non-wireless, STM32-based. Official QMK hardware (split keyboard support has been recently pushed to upstream)
+
+* https://qmk.fm/proton-c/
+
+![](https://i.imgur.com/Gv56HCC.jpg)
+
+### Puchi-C
+
+Custom, closed source (apparently) Pro Micro with USB-C board branded by https://keycapsss.com. Sells for 16.40 EUR a piece. Very few mentions. Puchi means "small" in Japanese (プチ). It also supports the spring header.
+
+* https://keycapsss.com/media/pdf/78/e9/b9/puchi-c-pinout.pdf (Pinout)
+* https://keycapsss.com/keyboard-parts/parts/141/puchi-c-pro-micro-replacement-with-usb-c-and-atmega32u4
+* https://twitter.com/keycapsss/status/1356603549430472705
+
+![](https://keycapsss.com/media/image/67/a7/2d/puchi-c-pro-micro-atmega32u4-1.jpg)
+
+![](https://keycapsss.com/media/image/0f/7e/0f/puchi-c-pinout-front.png)
+
+### RP2040 Pro Micro
+
+AKA Raspberry pi PICO RP2040. Pro Micro-compatible pinout. Works with QMK.
+
+* https://aliexpress.com/item/1005006097129434.html
+* https://aliexpress.com/item/1005005881019149.html
+
+![pi_pico](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/291559371-c5fc7f75-1697-468c-84a6-b928f7cb51d3.jpg)
+
+There are two versions, this one is bad, and fails a lot:
+
+![photo_2024-09-27_01-27-38](https://github.com/user-attachments/assets/cfb56e4a-1491-45e2-ad51-e0db908c4ee0)
+
+The "correct" version has smaller components and they are spaced more evenly:
+
+![photo_2024-09-27_01-28-53](https://github.com/user-attachments/assets/2fbfaf3b-29ee-4b68-8faf-fe3e65b3f0a2)
+
+
+### RP2040-Zero
+
+Non Pro Micro-compatible. Very cheap (about $1). Works with QMK.
+
+* https://www.waveshare.com/rp2040-zero.htm
+* https://aliexpress.com/item/1005004967926448.html
+
+![RP2040-Zero-details-7](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/291580647-bb3d6f4e-ad19-442f-a99c-7d3dd26da96b.jpg)
+
+## Wired DIY boards
+
+### Goldfish
+
+Non-wireless, Atmega32u4-based, uses midmount USB-C connector.
+
+* https://geekhack.org/index.php?topic=93571.0
+* https://github.com/Dr-Derivative/Goldfish
+
+Front | Back
+--|--
+![](https://i.imgur.com/NThQN4L.png) | ![](https://i.imgur.com/WIE2VP1.png)
+
+### ShiroMicro
+
+Non-wireless, Atmega32u4 based. Also known as AoMicro but in blue (Ao in Japanese).
+
+* https://github.com/elfmimi/MMCProMicro
+* https://www.reddit.com/r/crkbd/comments/gsomak/ao_blue_crkbd_with_aomicros/
+
+![](https://i.redd.it/j62m322cun151.jpg)
+
+### ShiroMicroFish
+
+Non-wireless, Atmega32u4 based. Forked from ShirtMicro by Ariamelon. Features USB-C and extra pins.
+
+* https://github.com/Ariamelon/MMCProMicro
+
+![ariamelon-shiromicrofish](https://user-images.githubusercontent.com/852547/146676669-d931c685-6f6f-4b10-b371-1ebfe30d9f97.jpg)
+
+### Alvaro
+
+Non-wireless, Atmega32u4 based. Heavily-modified Goldfish Rev. C. by Ariamelon.
+
+* https://github.com/Ariamelon/Alvaro
+
+![alvaro](https://github.com/Ariamelon/Alvaro/raw/master/Images/Photo.jpg)
+
+![alvaro-krikun](https://user-images.githubusercontent.com/852547/146676797-bf358fa1-1d56-4214-be13-3206efb6ca78.jpg)
+
+![](https://preview.redd.it/4blu42yq28w61.jpg?width=4000&format=pjpg&auto=webp&s=b2afd2cae5443d1e2c3cec0aaeae2d72f6273030)
+
+### Splinky
+
+* https://github.com/plut0nium/0xB2
+
+Pro-Micro/Elite-C replacement with USB-C and RP2040. 
+
+* Pro-micro / Sparkfun RP2040 compatible footprint, with 5 extra pins at bottom (Elite-C style)
+* Raspberry Pi RP2040 MCU
+* Up to 16MB flash memory (depending on component selection and availability)
+* User LED & USB VBUS detect
+* Low profile USB-C mid-mount connector
+* Designed to be manufactured and assembled by all common PCBA services (including JLCPCB)
+
+![splinky_v1_photo](https://user-images.githubusercontent.com/852547/180704365-58ff6f5b-2bcb-4fb7-8ac7-713272c6ba97.jpg)
+
+### Nuvoton-based
+
+[Nicell](https://github.com/Nicell) announced Nuvoton m4521-based board (@a_p_u_r_o from Japanese discord was the one who discovered those Nuvoton MCU's) that has a few SMD components and it's cheap to produce. It is NOT wireless. The board is intended to be opensource.
+
+* https://www.nuvoton.com/products/microcontrollers/arm-cortex-m4-mcus/m4521-usb-series
+* ARM® Cortex®-M4 with DSP and FPU
+* Max frequency of 72 MHz
+* 128 KB of Flash Memory
+* 32 KB of SRAM
+* 2-bit ADC ( up to 16 channels )
+* 16-bit PWM ( up to 12 channels )
+* 4 sets of 32-bit timers
+* RTC
+* USB 2.0 FS Host/Device
+* USB 2.0 FS Crystal-less at Device mode
+* Up to 4 UART s
+* Up to 2 SPI s ( 1x SPI + 1xQ SPI )
+* Up to 2 I²C s ( up to 1 MHz )
+* Smart card interfaces
+* 22.1184 MHz internal RC oscillator
+* 10 kHz internal RC oscillator
+
+_[2020-11-12](https://discord.com/channels/719497620560543766/763848253996793856/776196609369047071) Disclaimer: I have no clue if this works. It's called an m4521 from Nuvoton. Not a lot of software support, but I'm hoping to at least get Zephyr support for it.
+They're extremely cheap to produce. Let me see how much it's cost me to produce 5... One sec.
+$6 a piece including shipping/fees from 3 different vendors. Not bad._
+
+![](https://i.imgur.com/733E2yO.jpg)
+
+You could also try [STM32F030F4P6](https://www.aliexpress.com/item/1005001394707028.html), [CKS32F030F4P6](https://www.aliexpress.com/item/4001111127571.html), [CS32F103RBT6](https://www.aliexpress.com/item/32995168104.html) and related MCUs, they cost about $0.4 a pcs.
+
 ## Partially Pro-Micro Compatible
 
 ### BlueDuino Rev2
@@ -576,187 +758,6 @@ A module that reuses M2-connectors. Not compatible with an actual M2 as it doesn
 
 ![image](https://github.com/joric/nrfmicro/assets/852547/f516d37b-f1a9-46e1-b18b-4b27d360fd81)
 
-## Wired commercial boards
-
-This section is for reference
-
-### Pro Micro
-
-Non-wireless, single-sided, Atmega32u4 based. Uses Micro USB connector. Usually cheap replicas of the original Sparkfun Pro Micro.
-MicroUSB connector is surface mounted and prone to breaking off.
-
-* https://www.sparkfun.com/products/12640
-
-![](https://wiki.keyestudio.com/images/thumb/c/ce/Ks0249_size.jpg/500px-Ks0249_size.jpg)
-
-Black ones have tougher connector, you can buy them here: https://www.aliexpress.com/item/32849563958.html 
-
-![](https://i.imgur.com/OKET3Tf.png)
-
-There are also USB-C boards, fully compatible with black Pro Micros but with top-mount USB-C (makes it ~ 1 mm taller than MicroUSB versions, about 1.6+3.2=4.8 mm overall, connector takes 3.2 mm so you can't use it with the Japanese 2.5mm con-through headers). Only comes in blue color up to date. The board is also ~ 2 mm longer to account for the USB-C connector.
-
-* https://www.aliexpress.com/item/1005003227933812.html
-
-![Pro Micro with USB-C](https://ae01.alicdn.com/kf/Hd75c5c1f93e94ae290af2e35cca3fcb6J/MICRO-MINI-TYPE-C-USB-ATMEGA32U4-Module-5V-16MHz-Board-For-Arduino-ATMEGA32U4-AU-MU-Controller.jpg)
-
-Note that Purple Pro Micros with USB-C (Blue probably too) are incompatible with Japanese Con-Through (spring) pins, see
-[[Sockets#spring-pin-headers]].
-
-Larger USB-C boards don't have 5.1K pull-downs so they don't support C-C cables, see https://github.com/joric/jorne/issues/19
-
-* https://www.aliexpress.com/item/32840365436.html
-
-![](https://user-images.githubusercontent.com/852547/273964723-6b5bf727-3921-4935-80b6-061aff83c186.png)
-
-There is also a double sided version (it's about 1 mm thicker). Doesn't have CC pull-downs so no C-C cables support.
-
-* https://aliexpress.com/item/1005004242820623.html
-
-![pro-micro-double-sided](https://github.com/joric/nrfmicro/assets/852547/120d07b7-e518-418f-93ad-95829e142524)
-
-### Elite-C
-
-Non-wireless, Atmega32u4 based. V4 version introduces midmount connector to make board thinner.
-
-* https://www.hidtech.ca/?product=elite-c
-* https://deskthority.net/wiki/Elite-C
-* https://keeb.io/products/elite-c-usb-c-pro-micro-replacement-arduino-compatible-atmega32u4
-
-![elite-c](https://i.imgur.com/owyUKDQ.png)
-
-### Proton-C
-
-Non-wireless, STM32-based. Official QMK hardware (split keyboard support has been recently pushed to upstream)
-
-* https://qmk.fm/proton-c/
-
-![](https://i.imgur.com/Gv56HCC.jpg)
-
-### Puchi-C
-
-Custom, closed source (apparently) Pro Micro with USB-C board branded by https://keycapsss.com. Sells for 16.40 EUR a piece. Very few mentions. Puchi means "small" in Japanese (プチ). It also supports the spring header.
-
-* https://keycapsss.com/media/pdf/78/e9/b9/puchi-c-pinout.pdf (Pinout)
-* https://keycapsss.com/keyboard-parts/parts/141/puchi-c-pro-micro-replacement-with-usb-c-and-atmega32u4
-* https://twitter.com/keycapsss/status/1356603549430472705
-
-![](https://keycapsss.com/media/image/67/a7/2d/puchi-c-pro-micro-atmega32u4-1.jpg)
-
-![](https://keycapsss.com/media/image/0f/7e/0f/puchi-c-pinout-front.png)
-
-### RP2040 Pro Micro
-
-AKA Raspberry pi PICO RP2040. Pro Micro-compatible pinout. Works with QMK.
-
-* https://aliexpress.com/item/1005006097129434.html
-* https://aliexpress.com/item/1005005881019149.html
-
-![pi_pico](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/291559371-c5fc7f75-1697-468c-84a6-b928f7cb51d3.jpg)
-
-There are two versions, this one is bad, and fails a lot:
-
-![photo_2024-09-27_01-27-38](https://github.com/user-attachments/assets/cfb56e4a-1491-45e2-ad51-e0db908c4ee0)
-
-The "correct" version has smaller components and they are spaced more evenly:
-
-![photo_2024-09-27_01-28-53](https://github.com/user-attachments/assets/2fbfaf3b-29ee-4b68-8faf-fe3e65b3f0a2)
-
-
-### RP2040-Zero
-
-Non Pro Micro-compatible. Very cheap (about $1). Works with QMK.
-
-* https://www.waveshare.com/rp2040-zero.htm
-* https://aliexpress.com/item/1005004967926448.html
-
-![RP2040-Zero-details-7](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/291580647-bb3d6f4e-ad19-442f-a99c-7d3dd26da96b.jpg)
-
-## Wired DIY boards
-
-### Goldfish
-
-Non-wireless, Atmega32u4-based, uses midmount USB-C connector.
-
-* https://geekhack.org/index.php?topic=93571.0
-* https://github.com/Dr-Derivative/Goldfish
-
-Front | Back
---|--
-![](https://i.imgur.com/NThQN4L.png) | ![](https://i.imgur.com/WIE2VP1.png)
-
-### ShiroMicro
-
-Non-wireless, Atmega32u4 based. Also known as AoMicro but in blue (Ao in Japanese).
-
-* https://github.com/elfmimi/MMCProMicro
-* https://www.reddit.com/r/crkbd/comments/gsomak/ao_blue_crkbd_with_aomicros/
-
-![](https://i.redd.it/j62m322cun151.jpg)
-
-### ShiroMicroFish
-
-Non-wireless, Atmega32u4 based. Forked from ShirtMicro by Ariamelon. Features USB-C and extra pins.
-
-* https://github.com/Ariamelon/MMCProMicro
-
-![ariamelon-shiromicrofish](https://user-images.githubusercontent.com/852547/146676669-d931c685-6f6f-4b10-b371-1ebfe30d9f97.jpg)
-
-### Alvaro
-
-Non-wireless, Atmega32u4 based. Heavily-modified Goldfish Rev. C. by Ariamelon.
-
-* https://github.com/Ariamelon/Alvaro
-
-![alvaro](https://github.com/Ariamelon/Alvaro/raw/master/Images/Photo.jpg)
-
-![alvaro-krikun](https://user-images.githubusercontent.com/852547/146676797-bf358fa1-1d56-4214-be13-3206efb6ca78.jpg)
-
-![](https://preview.redd.it/4blu42yq28w61.jpg?width=4000&format=pjpg&auto=webp&s=b2afd2cae5443d1e2c3cec0aaeae2d72f6273030)
-
-### Splinky
-
-* https://github.com/plut0nium/0xB2
-
-Pro-Micro/Elite-C replacement with USB-C and RP2040. 
-
-* Pro-micro / Sparkfun RP2040 compatible footprint, with 5 extra pins at bottom (Elite-C style)
-* Raspberry Pi RP2040 MCU
-* Up to 16MB flash memory (depending on component selection and availability)
-* User LED & USB VBUS detect
-* Low profile USB-C mid-mount connector
-* Designed to be manufactured and assembled by all common PCBA services (including JLCPCB)
-
-![splinky_v1_photo](https://user-images.githubusercontent.com/852547/180704365-58ff6f5b-2bcb-4fb7-8ac7-713272c6ba97.jpg)
-
-### Nuvoton-based
-
-[Nicell](https://github.com/Nicell) announced Nuvoton m4521-based board (@a_p_u_r_o from Japanese discord was the one who discovered those Nuvoton MCU's) that has a few SMD components and it's cheap to produce. It is NOT wireless. The board is intended to be opensource.
-
-* https://www.nuvoton.com/products/microcontrollers/arm-cortex-m4-mcus/m4521-usb-series
-* ARM® Cortex®-M4 with DSP and FPU
-* Max frequency of 72 MHz
-* 128 KB of Flash Memory
-* 32 KB of SRAM
-* 2-bit ADC ( up to 16 channels )
-* 16-bit PWM ( up to 12 channels )
-* 4 sets of 32-bit timers
-* RTC
-* USB 2.0 FS Host/Device
-* USB 2.0 FS Crystal-less at Device mode
-* Up to 4 UART s
-* Up to 2 SPI s ( 1x SPI + 1xQ SPI )
-* Up to 2 I²C s ( up to 1 MHz )
-* Smart card interfaces
-* 22.1184 MHz internal RC oscillator
-* 10 kHz internal RC oscillator
-
-_[2020-11-12](https://discord.com/channels/719497620560543766/763848253996793856/776196609369047071) Disclaimer: I have no clue if this works. It's called an m4521 from Nuvoton. Not a lot of software support, but I'm hoping to at least get Zephyr support for it.
-They're extremely cheap to produce. Let me see how much it's cost me to produce 5... One sec.
-$6 a piece including shipping/fees from 3 different vendors. Not bad._
-
-![](https://i.imgur.com/733E2yO.jpg)
-
-You could also try [STM32F030F4P6](https://www.aliexpress.com/item/1005001394707028.html), [CKS32F030F4P6](https://www.aliexpress.com/item/4001111127571.html), [CS32F103RBT6](https://www.aliexpress.com/item/32995168104.html) and related MCUs, they cost about $0.4 a pcs.
 
 ## Modules
 
