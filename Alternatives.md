@@ -771,7 +771,7 @@ Something obscure from the seller of Supermini ICBuy. Costs the same as Supermin
 
 ### E73-2G4M08S1C
 
-Used in nRFMicro, nRF52840-based, 13x18mm (13mm is a borderline for Pro Micro), sells for $5-$7 (sometimes can be found for $3.50 and $3.20 even). 30 free GPIOs including XL1/XL2.
+Used in nRFMicro, nRF52840-based, 13x18mm (13mm is a maximal possible width for Pro Micro), sells for $5-$7 (sometimes can be found for $3.50 and $3.20 even). 30 free GPIOs including XL1/XL2.
 
 * https://www.aliexpress.com/item/32906661666.html
 * https://www.aliexpress.com/item/32944356249.html
