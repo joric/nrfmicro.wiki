@@ -71,7 +71,7 @@ More photos of the board:
 
 ![supermini_nicenano](https://github.com/user-attachments/assets/4567656d-e718-477b-ab04-8e05fe615093)
 
-_SuperMini pinout by [@pdcook](https://github.com/pdcook)._
+_SuperMini pinout by [@pdcook](https://github.com/pdcook), see https://github.com/pdcook/nRFMicro-Arduino-Core_
 
 ### 52840nano
 
