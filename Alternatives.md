@@ -1043,6 +1043,8 @@ Relatively cheap ($15), maybe cheaper than MAX3421E host shield and all the part
 
 ##### Conversion Kit
 
+"2.4G And Bluetooth 5.3 Wireless Converter USB Wired Keyboard To Bluetooth Wireless Adaptor Adapter DIY"
+
 A good conversion kit, from the look of it. Costs about $15 as well.
 
 * https://aliexpress.ru/item/1005003718997070.html
