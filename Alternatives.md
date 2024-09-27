@@ -1031,6 +1031,8 @@ Also see the infamous GH60 thread: https://geekhack.org/index.php?topic=40514
 
 ##### Dongle Kit
 
+"USB Keyboard Bluetooth 5.3 Converter Wired Keyboard To Wireless Adaptor Converter Bluetooth Module for DIY Keyboard Adapter"
+
 Relatively cheap ($15), maybe cheaper than MAX3421E host shield and all the parts.
 
 * Keyboard only: https://aliexpress.com/item/1005003539180801.html
