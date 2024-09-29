@@ -32,16 +32,6 @@ Features:
 * ~~Higher leak than nin/nrfmicro, 700uA with VCC off vs 20uA. (wrong pull-up resistor, see [reddit](https://www.reddit.com/r/crkbd/comments/16teax1/supermini_nrf52840_development_board_compatible/))~~ ([factory-fixed in Apr 2024](https://discord.com/channels/719497620560543766/1157825408130101349/1228533671972311060)).
 * LED colors are swapped, RED is Bluetooth (user LED), BLUE is charger, should be vice-versa. Still not fixed in Jun 2024.
 
-Update 2024-09-24: new Red Superminis spotted in the wild ([Discord](https://discord.com/channels/719497620560543766/1157825408130101349/1289856727759716363)):
-
-_Last two Superminis I bought from Tenstar had the 10M resistors (battery performance while in deep sleep was ok, I didn’t measure resistance though), so I think the chances are pretty high._
-
-* https://aliexpress.ru/item/1005007738886550.html
-
-Features the same schematics and the same SMD antenna as on the old model it's just red on red so it looks a bit weird.
-
-![IMG_4988](https://github.com/user-attachments/assets/7d8bface-6e23-4683-b79e-dbee0c45aacf)
-
 <details>
 <summary>Issue fixes and updates (click to expand)</summary>
 
@@ -86,6 +76,18 @@ More photos of the board:
 ![supermini_nicenano](https://github.com/user-attachments/assets/4567656d-e718-477b-ab04-8e05fe615093)
 
 _SuperMini pinout by [@pdcook](https://github.com/pdcook), see https://github.com/pdcook/nRFMicro-Arduino-Core_
+
+### SuperMini NRF52840 Red
+
+Update 2024-09-24: new Red Superminis spotted in the wild ([Discord](https://discord.com/channels/719497620560543766/1157825408130101349/1289856727759716363)):
+
+_Last two Superminis I bought from Tenstar had the 10M resistors (battery performance while in deep sleep was ok, I didn’t measure resistance though), so I think the chances are pretty high._
+
+* https://aliexpress.ru/item/1005007738886550.html
+
+Features the same schematics and the same SMD antenna as on the old model it's just red on red so it looks a bit weird.
+
+![IMG_4988](https://github.com/user-attachments/assets/7d8bface-6e23-4683-b79e-dbee0c45aacf)
 
 ### 52840nano
 
