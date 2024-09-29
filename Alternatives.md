@@ -68,7 +68,7 @@ Also colors are messed up. Rapid blinking is charger LED (supposed to be red), s
 
 </details>
 
-More photos of the board:
+High resolution photos of the board:
 
 * https://imgur.com/a/WVsA1NP
 * https://imgur.com/a/s3ZNuny
