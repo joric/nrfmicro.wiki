@@ -14,6 +14,10 @@ Nice!nano V2 compatible. Uses ceramic antenna. Features ESD protection chip, bat
 
 ![Untitled-2](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/295010223-f64d5df7-c4ed-48b8-a9a8-abf54e014791.jpg)
 
+![supermini_nicenano](https://github.com/user-attachments/assets/4567656d-e718-477b-ab04-8e05fe615093)
+
+_SuperMini pinout by [@pdcook](https://github.com/pdcook), see https://github.com/pdcook/nRFMicro-Arduino-Core_
+
 <details>
 <summary>Seller's description (click to expand)</summary>
 
@@ -74,10 +78,6 @@ High resolution photos of the board:
 
 * https://imgur.com/a/WVsA1NP
 * https://imgur.com/a/s3ZNuny
-
-![supermini_nicenano](https://github.com/user-attachments/assets/4567656d-e718-477b-ab04-8e05fe615093)
-
-_SuperMini pinout by [@pdcook](https://github.com/pdcook), see https://github.com/pdcook/nRFMicro-Arduino-Core_
 
 #### SuperMini NRF52840 Red
 
