@@ -32,6 +32,12 @@ Features:
 * ~~Higher leak than nin/nrfmicro, 700uA with VCC off vs 20uA. (wrong pull-up resistor, see [reddit](https://www.reddit.com/r/crkbd/comments/16teax1/supermini_nrf52840_development_board_compatible/))~~ ([factory-fixed in Apr 2024](https://discord.com/channels/719497620560543766/1157825408130101349/1228533671972311060)).
 * LED colors are swapped, RED is Bluetooth (user LED), BLUE is charger, should be vice-versa. Still not fixed in Jun 2024.
 
+Update 2024-09-24: new Red Superminis spotted in the wild ([Discord](https://discord.com/channels/719497620560543766/1157825408130101349/1289856727759716363)):
+
+* https://aliexpress.ru/item/1005007738886550.html
+
+![photo_2024-09-29_21-18-19](https://github.com/user-attachments/assets/80196aca-7174-4f68-b5a6-a6691bbfa78f)
+
 <details>
 <summary>Issue fixes and updates (click to expand)</summary>
 
@@ -55,6 +61,10 @@ It is about 3.6V/5.6K ~ 0.650 mA just from this resistor alone. It's confirmed t
 The only piece of the original schematics I got so far is this ([discord](https://discord.com/channels/719497620560543766/1157825408130101349/1175776962644557864), [forum](https://chat.nologo.tech/d/80/5)), it's the original resolution:
 
 ![image](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/284975845-05560237-1097-4598-8443-7dacbcd23dd2.png)
+
+Update 2024-09-29, new schematics ([Discord](https://discord.com/channels/719497620560543766/1157825408130101349/1289856727759716363)):
+
+![O1CN01dX5XEt1lwSylaBst7_!!3009214883](https://github.com/user-attachments/assets/d7677766-b7f8-4553-a797-351a2c46f49b)
 
 The rest of the schematics must be the same as Nice!nano V2, but with a different (LTH7R) Li-Po charger. Nice!nano uses BQ24072 and when it charges, VDDH is battery voltage +0.2V so it raises as battery charges, Supermini voltage may differ.
 
