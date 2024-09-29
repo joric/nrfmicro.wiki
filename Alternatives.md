@@ -77,7 +77,7 @@ More photos of the board:
 
 _SuperMini pinout by [@pdcook](https://github.com/pdcook), see https://github.com/pdcook/nRFMicro-Arduino-Core_
 
-### SuperMini NRF52840 Red
+#### SuperMini NRF52840 Red
 
 Update 2024-09-24: new Red Superminis spotted in the wild ([Discord](https://discord.com/channels/719497620560543766/1157825408130101349/1289856727759716363)):
 
