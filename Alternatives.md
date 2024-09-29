@@ -36,7 +36,9 @@ Update 2024-09-24: new Red Superminis spotted in the wild ([Discord](https://dis
 
 * https://aliexpress.ru/item/1005007738886550.html
 
-![photo_2024-09-29_21-18-19](https://github.com/user-attachments/assets/80196aca-7174-4f68-b5a6-a6691bbfa78f)
+![IMG_4988](https://github.com/user-attachments/assets/7d8bface-6e23-4683-b79e-dbee0c45aacf)
+
+_Last two Superminis I bought from Tenstar had the 10M resistors (battery performance while in deep sleep was ok, I didn’t measure resistance though), so I think the chances are pretty high._
 
 <details>
 <summary>Issue fixes and updates (click to expand)</summary>
