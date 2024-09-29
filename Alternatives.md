@@ -85,7 +85,7 @@ _Last two Superminis I bought from Tenstar had the 10M resistors (battery perfor
 
 * https://aliexpress.ru/item/1005007738886550.html
 
-Features the same schematics and the same SMD antenna as on the old model it's just red on red so it looks a bit weird.
+Features the same schematics and the same SMD antenna as on the old model it's just red on red.
 
 ![IMG_4988](https://github.com/user-attachments/assets/7d8bface-6e23-4683-b79e-dbee0c45aacf)
 
