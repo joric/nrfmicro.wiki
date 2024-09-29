@@ -58,6 +58,8 @@ The only piece of the original schematics I got so far is this ([discord](https:
 
 Update 2024-09-29, new schematics ([Discord](https://discord.com/channels/719497620560543766/1157825408130101349/1289856727759716363)):
 
+* https://chat.nologo.tech/d/80/14
+
 ![O1CN01dX5XEt1lwSylaBst7_!!3009214883](https://github.com/user-attachments/assets/d7677766-b7f8-4553-a797-351a2c46f49b)
 
 The rest of the schematics must be the same as Nice!nano V2, but with a different (LTH7R) Li-Po charger. Nice!nano uses BQ24072 and when it charges, VDDH is battery voltage +0.2V so it raises as battery charges, Supermini voltage may differ.
