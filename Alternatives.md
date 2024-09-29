@@ -38,7 +38,7 @@ Update 2024-09-24: new Red Superminis spotted in the wild ([Discord](https://dis
 
 ![IMG_4988](https://github.com/user-attachments/assets/7d8bface-6e23-4683-b79e-dbee0c45aacf)
 
-(It's the same SMD antenna as on the old model there's just no silk and it's red on red so it looks weird.)
+(It's the same SMD antenna as on the old model it's just red on red so it looks weird.)
 
 _Last two Superminis I bought from Tenstar had the 10M resistors (battery performance while in deep sleep was ok, I didn’t measure resistance though), so I think the chances are pretty high._
 
