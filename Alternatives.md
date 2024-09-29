@@ -87,6 +87,8 @@ _Last two Superminis I bought from Tenstar had the 10M resistors (battery perfor
 
 * https://aliexpress.ru/item/1005007738886550.html
 
+Ships in bulks, 2 pcs for $5.34, 4 pcs for $10.68 (~$2.67 a piece). Shipping may vary.
+
 Features the same schematics and the same SMD antenna as on the old model it's just red on red.
 
 ![IMG_4988](https://github.com/user-attachments/assets/7d8bface-6e23-4683-b79e-dbee0c45aacf)
