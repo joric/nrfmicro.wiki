@@ -6,7 +6,7 @@ It supports wired USB connection, but the link between the halves is still wirel
 
 ## TL;DR
 
-Download Jorne firmware from [here](https://github.com/joric/jorne-zmk-config/releases), unzip the archive, press reset twice, upload uf2 file to USB drive.
+Download Jorne firmware from [here](https://github.com/joric/jorne-zmk-config/releases), unzip the archive, press reset twice, upload uf2 file to the last USB drive.
 
 ## Repositories
 
