@@ -125,6 +125,10 @@ _I got the prototype board from @4pplet and I got it working. I figured out how 
 
 ![hhkb-board](https://github.com/user-attachments/assets/cc18a6ee-d646-4340-bb1e-b9af0fa66e8e)
 
+### Displays
+
+See my article about displays: https://github.com/joric/jorne/wiki/Displays
+
 ### Trackpoint
 
 See my article about trackpoints: https://github.com/joric/jorne/wiki/Trackpoint There are currently 2 problems:
