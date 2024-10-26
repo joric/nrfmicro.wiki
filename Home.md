@@ -15,8 +15,8 @@ Buy two [[Superminis NRF52840|Alternatives#supermini-nrf52840]] - they are cheap
 
 ## Pictures
 
-![nRFMicro-1.2 with shield removed](https://user-images.githubusercontent.com/852547/136052828-7e8c5e5a-bf60-4805-b5f9-ffaaf6725221.jpg)
-_[nRFMicro-1.2](https://github.com/joric/nrfmicro/wiki/Archive#nrfmicro-12) (internal LDO version) with shield removed. The latest release is [[nRFMicro-1.4|Releases]]._
+![nrfmicro-1 4](https://github.com/user-attachments/assets/0409dde3-d85d-4740-bbe2-19f098ed938e)
+_The latest release is [[nRFMicro-1.4|Releases]]._
 
 ![nrfmicro](https://github.com/user-attachments/assets/03997862-bda6-40a5-ae38-b15f8217ce13)
 _[nRFMicro-1.4](https://github.com/joric/nrfmicro/wiki/Releases#nrfmicro-14) pinout by [@pdcook](https://github.com/pdcook). Also see the [[Pinout]] article._
