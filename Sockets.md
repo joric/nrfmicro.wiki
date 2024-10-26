@@ -57,6 +57,23 @@ There are also 0.6x15mm pins on TaoBao (untested):
 
 ![](https://gd3.alicdn.com/imgextra/i3/2811251322/O1CN01Stds8D1LdW6gRwx8J_!!2811251322.jpg)
 
+### Millmax Low Profile
+
+Those are really expensive and may be too low profile (301230 battery needs more clearance).
+
+* https://keycapsss.com/keyboard-parts/parts/100/single-row-socket-headers-pins-mill-max-series-315
+
+Mill max pins are pretty expensive (about $5 for 50 pins, shipping is not included). Pins are 0.51 x 6.35 mm:
+
+* https://www.digikey.com/product-detail/en/3320-0-00-15-00-00-03-0/ED1134-ND/4147392
+
+![](https://keycapsss.com/media/image/53/3e/23/through-hole-connector-single-row-socket-headers-series-315-0.jpg)
+
+![](https://i.imgur.com/O1C84cu.png)
+
+Specifications: [Mill-Max Printed Circuit Board (PCB) Pins](https://www.mill-max.com/products/results?q=pcbp:13526,13556;26841:311&r=pcbp:13526,13556;26841:13566,286,361,181,14693,176,166,221,311,226,331,216,251,161,211,191;26711:3651,3691,3721,3811,3956,14298)
+
+
 ## Dupont (PBS) headers
 
 Those sockets work with regular square PLS pins. Also ompatible with PBD/PLD (double row) and BLS/BLD crimp connectors.
@@ -74,22 +91,6 @@ They are all compatible with the PLS pins you usually get with Pro Micros (you w
 Video (you usually mount nRFMicro upside down, so there may be a gap where battery meets the controller, try 5mm sockets):
 
 [![](https://i.imgur.com/ZJabnat.jpg)](https://youtu.be/CsANtp6a3YU?t=184)
-
-## Millmax Low Profile
-
-Those are really expensive and may be too low profile (301230 battery needs more clearance).
-
-* https://keycapsss.com/keyboard-parts/parts/100/single-row-socket-headers-pins-mill-max-series-315
-
-Mill max pins are pretty expensive (about $5 for 50 pins, shipping is not included). Pins are 0.51 x 6.35 mm:
-
-* https://www.digikey.com/product-detail/en/3320-0-00-15-00-00-03-0/ED1134-ND/4147392
-
-![](https://keycapsss.com/media/image/53/3e/23/through-hole-connector-single-row-socket-headers-series-315-0.jpg)
-
-![](https://i.imgur.com/O1C84cu.png)
-
-Specifications: [Mill-Max Printed Circuit Board (PCB) Pins](https://www.mill-max.com/products/results?q=pcbp:13526,13556;26841:311&r=pcbp:13526,13556;26841:13566,286,361,181,14693,176,166,221,311,226,331,216,251,161,211,191;26711:3651,3691,3721,3811,3956,14298)
 
 ## Peel-A-Way
 
