@@ -19,8 +19,6 @@ This is the only board that uses internal nRF5x voltage regulator (VDDH mode). T
 
 ![](https://i.imgur.com/sA6qckh.jpg)
 
-![](https://i.imgur.com/3ejd8QC.jpg)
-
 ### Schematic
 
 ![](https://i.imgur.com/ANtTj1o.jpg)
