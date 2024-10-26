@@ -16,7 +16,7 @@ Buy two [[Superminis NRF52840|Alternatives#supermini-nrf52840]] - they are cheap
 ## Pictures
 
 ![nrfmicro-1 4](https://github.com/user-attachments/assets/a412da57-61f9-4ea0-ab34-c8666d49783b)
-_The latest release is [[nRFMicro-1.4|Releases]]._
+_The latest release is [[nRFMicro-1.4|Releases]], more images [here](https://imgur.com/a/6Q52AY5) (from [Reddit](https://www.reddit.com/r/ru_mechmarket/comments/1112s56/%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0_%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D0%BB%D0%B5%D1%80%D1%8B_nrfmicro_14/))._
 
 ![nrfmicro](https://github.com/user-attachments/assets/03997862-bda6-40a5-ae38-b15f8217ce13)
 _[nRFMicro-1.4](https://github.com/joric/nrfmicro/wiki/Releases#nrfmicro-14) pinout by [@pdcook](https://github.com/pdcook). Also see the [[Pinout]] article._
