@@ -89,6 +89,8 @@ Mill max pins are pretty expensive (about $5 for 50 pins, shipping is not includ
 
 ![](https://i.imgur.com/O1C84cu.png)
 
+Specifications: [Mill-Max Printed Circuit Board (PCB) Pins](https://www.mill-max.com/products/results?q=pcbp:13526,13556;26841:311&r=pcbp:13526,13556;26841:13566,286,361,181,14693,176,166,221,311,226,331,216,251,161,211,191;26711:3651,3691,3721,3811,3956,14298)
+
 ## Peel-A-Way
 
 Super-low-profile sockets for 0.45 - 0.51mm pins max, min outer diameter is 1mm.
