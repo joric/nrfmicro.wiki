@@ -15,7 +15,7 @@ Buy two [[Superminis NRF52840|Alternatives#supermini-nrf52840]] - they are cheap
 
 ## Pictures
 
-![nrfmicro-1 4](https://github.com/user-attachments/assets/0409dde3-d85d-4740-bbe2-19f098ed938e)
+![nrfmicro-1 4](https://github.com/user-attachments/assets/71859abd-6e90-40f5-932e-884a4e5b8bdb)
 _The latest release is [[nRFMicro-1.4|Releases]]._
 
 ![nrfmicro](https://github.com/user-attachments/assets/03997862-bda6-40a5-ae38-b15f8217ce13)
