@@ -36,6 +36,11 @@ Features:
 * ~~Higher leak than nin/nrfmicro, 700uA with VCC off vs 20uA. (wrong pull-up resistor, see [reddit](https://www.reddit.com/r/crkbd/comments/16teax1/supermini_nrf52840_development_board_compatible/))~~ ([factory-fixed in Apr 2024](https://discord.com/channels/719497620560543766/1157825408130101349/1228533671972311060)).
 * LED colors are swapped, RED is Bluetooth (user LED), BLUE is charger, should be vice-versa. Still not fixed in Jun 2024.
 
+High resolution photos of the board:
+
+* https://imgur.com/a/WVsA1NP
+* https://imgur.com/a/s3ZNuny
+
 <details>
 <summary>Issue fixes, updates, and documents (click to expand)</summary>
 
@@ -72,13 +77,6 @@ Got my 2 boards November 30, 2023 ([image](https://github-production-user-asset-
 
 Also colors are messed up. Rapid blinking is charger LED (supposed to be red), slow blinking is user LED (supposed to be blue [video](https://github.com/joric/nrfmicro/assets/852547/4e38f0fe-e59a-4019-854e-fe07597272c2)). You could swap the LEDs using a hotplate or a soldering iron, preserving the polarity.
 
-</details>
-
-High resolution photos of the board:
-
-* https://imgur.com/a/WVsA1NP
-* https://imgur.com/a/s3ZNuny
-
 #### SuperMini NRF52840 Red
 
 Update 2024-09-24: new Red Superminis spotted in the wild ([Discord](https://discord.com/channels/719497620560543766/1157825408130101349/1289856727759716363)):
@@ -92,6 +90,8 @@ Ships in bulks, 2 pcs for $5.34, 4 pcs for $10.68 (~$2.67 a piece). Shipping may
 Features the same schematics and the same SMD antenna as on the old model it's just red on red.
 
 ![IMG_4988](https://github.com/user-attachments/assets/7d8bface-6e23-4683-b79e-dbee0c45aacf)
+
+</details>
 
 ### 52840nano
 
