@@ -36,6 +36,8 @@ Most 40-pin headers have thick barrel-like profile machined pins (the thinnest p
 * https://www.aliexpress.com/item/32740192299.html (don't buy these)
 * https://www.aliexpress.com/item/32803164240.html (don't buy these also)
 
+#### Do Not Buy
+
 **DO NOT BUY THOSE MACHINED PINS! THEY ARE WAY TOO TALL TO USE AS IS AND THEY CANNOT BE CUT IN HALF.**
 
 ![](https://i.imgur.com/LBjWf2R.jpg)
