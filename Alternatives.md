@@ -1,6 +1,9 @@
 Most DIY keyboards are Pro Micro-based, so I emphasize on that, but the smaller the board - the more space for the battery.
 
 ## Pro Micro Compatible
+
+_Думал - это найснана. Оказалось - насрано._ -- Klavaorgwork
+
 ### SuperMini NRF52840
 
 **This is absolutely the best nRFMicro replacement by far, full featured, and costs only $3. I strongly recommend buying it.**
