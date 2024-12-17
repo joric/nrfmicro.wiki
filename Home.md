@@ -1,5 +1,7 @@
 Welcome to the nRFMicro wiki!
 
+_Думал - это найснана. Оказалось - насрано._ -- Klavaorgwork
+
 This is a DIY drop-in Pro Micro controller replacement for converting wired Pro Micro-based keyboards to true wireless.
 
 * The latest official release is [[nRFMicro-1.4|Releases]] (BOM, gerbers, and soldering instructions) with 28 routed out GPIO pins.
