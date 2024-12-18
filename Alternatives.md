@@ -2,8 +2,6 @@ Most DIY keyboards are Pro Micro-based, so I emphasize on that, but the smaller 
 
 ## Pro Micro Compatible
 
-_Думал - это найснана. Оказалось - насрано._ -- Klavaorgwork
-
 ### SuperMini NRF52840
 
 **This is absolutely the best nRFMicro replacement by far, full featured, and costs only $3. I strongly recommend buying it.**
@@ -154,6 +152,8 @@ SMA (IPEX) connector version, no ceramic antenna on board:
 
 
 ### nice!nano
+
+_Думал - это найснана. Оказалось - насрано._ - Klavaorgwork
 
 Pro-Micro compatible. Uses midmount USB-C connector. Has nRF52840 soldered on board. Built in Li-Po charger (MCP73831-based in V1). Has 3+ extra GPIO pins. Has external XTAL. Runs QMK firmware. Closed source hardware (based on the reference nRF52840 QIAA layout with the PCB antenna). The board height is about 3.2 mm (0.55mm thinner than Pro Micro).
 
