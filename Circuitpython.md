@@ -1,6 +1,6 @@
 With Circuitpython it's possible to write software without compiling, simply by editing text files on the USB drive. nRF52840 has 256K RAM and 1M flash so you get about 300K free for your source code, even more with [[frozen modules|Circuitpython#frozen-modules]]. So you do not really need an external flash chip, 300K should be enough.
 
-The main issue is that Python is super slow, booting takes about 5-10 seconds, depending on your code, considering wake up after sleep is basically rebooting - that may be very annoying. Even the status LED blinking on startup affects the startup time, see [video](https://youtu.be/RkmZ7mdLf14).
+The main issue is that Python is super slow, booting takes about 5-10 seconds, considering wake up after sleep is basically rebooting - that may be very annoying. Even the status LED blinking on startup affects the startup time, see [video](https://youtu.be/RkmZ7mdLf14).
 
 ## Downloads
 
