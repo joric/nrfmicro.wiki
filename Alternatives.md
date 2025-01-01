@@ -1,4 +1,4 @@
-_Думал, это насрано. Оказалось - найснано._ - Klavaorgwork
+_Думал, это насрано. Оказалось - nice!nano._ - Klavaorgwork
 
 ## Pro Micro Compatible
 
