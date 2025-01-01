@@ -1,7 +1,5 @@
 _Думал - это насрано. Оказалось - найснано._ - Klavaorgwork
 
-Most DIY keyboards are Pro Micro-based, so I emphasize on that, but the smaller the board - the more space for the battery.
-
 ## Pro Micro Compatible
 
 ### SuperMini NRF52840
