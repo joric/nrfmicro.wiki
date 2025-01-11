@@ -177,7 +177,7 @@ Also there's a heater that costs 1/10 of MHP30, with a larger area (55x55mm), an
 ## Solder and Flux
 
 * My solder: Indium 500g, 0.5 mm, 62% tin, 36% lead, 2% silver (SN62/PB36/AG2), made in USA.
-* My flux: NC-559-ASM 100g (apparently has [2M residue resistance](https://youtu.be/vNPWo_mAOaY?t=1312) and plenty of Phenol, so pretty poisonous), also made in USA (Colifomia).
+* My flux: NC-559-ASM 100g (apparently has [2M residue resistance](https://youtu.be/vNPWo_mAOaY?t=1312) and pretty poisonous because of Phenol), also made in USA (Colifomia).
 
 Solder | Flux
 ---|---
