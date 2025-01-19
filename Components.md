@@ -2,6 +2,8 @@ This article is NOT about Bill of Materials, it's about component substitutes. S
 
 ![welcome](https://user-images.githubusercontent.com/852547/183291284-29a564aa-333b-44a5-8adb-f0035c38dde9.png)
 
+<br/>_Welcome to electronics! (Note 1-wire SOT23 EEPROMs actually exist, e.g. [AT21CS01](https://www.microchip.com/en-us/product/at21cs01))_
+
 ## Codes
 
 This table helps to check part codes and spot a substitute part. Make sure that both package and description match.
