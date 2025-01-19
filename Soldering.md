@@ -1,6 +1,6 @@
 Warning! Don't miss the [[Testing|Soldering#testing]] section about testing with a multimeter, it's super-important!
 
-The interactive bill of materials (iBOM) is here (latest revision):
+The interactive Bill Of Materials (iBOM) is here (latest revision):
 
 * https://htmlpreview.github.io/?https://github.com/joric/nrfmicro/blob/main/hardware/ibom/ibom.html
 
