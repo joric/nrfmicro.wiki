@@ -6,7 +6,7 @@ To use them, desolder the PROG resistor (10K) to set PROG pin to float (disconne
 
 ## Chargeable batteries
 
-You can also use chargeable AA Ni-Mh batteries (i.e. Panasonic Eneloop) and a separate wall charger, but they self-discharge in about 1-2 months. See https://en.wikipedia.org/wiki/Self-discharge (conventional Ni-Mh lose at least 30% a month).
+You can also use chargeable AA Ni-Mh batteries (i.e. Panasonic Eneloop) and a separate wall charger, but they self-discharge in about 1-2 months. See https://en.wikipedia.org/wiki/Self-discharge (conventional Ni-Mh leak at least 30% a month).
 
 Note that nRFMicro charger only supports Li-Po/Li-Ion batteries. Other batteries such as Ni-Mh, Ni-Cd, Li-Fe-Po, etc. use totally different charging strategy, current and voltage, I don't use them and nRFMicro charger doesn't support them.
 
