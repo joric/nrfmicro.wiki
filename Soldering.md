@@ -1,8 +1,8 @@
 Warning! Don't miss the [[Testing|Soldering#testing]] section about testing with a multimeter, it's super-important!
 
-The interactive scheme (latest revision) is here:
+The interactive soldering scheme (iBOM) is here:
 
-* iBOM https://htmlpreview.github.io/?https://github.com/joric/nrfmicro/blob/main/hardware/ibom/ibom.html
+* https://htmlpreview.github.io/?https://github.com/joric/nrfmicro/blob/main/hardware/ibom/ibom.html
 
 ## USB connector
 
