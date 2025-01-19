@@ -1,6 +1,6 @@
 Warning! Don't miss the [[Testing|Soldering#testing]] section about testing with a multimeter, it's super-important!
 
-The best visual guide for soldering is iBOM (Interactive Bill Of Materials), here is one for the latest revision:
+The interactive scheme (latest revision) is here:
 
 * iBOM https://htmlpreview.github.io/?https://github.com/joric/nrfmicro/blob/main/hardware/ibom/ibom.html
 
