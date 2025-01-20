@@ -9,7 +9,7 @@ I mostly use these for all my keyboard builds. They are 4.5mm tall sockets, perf
 
 ![68747470733a2f2f616530312e616c6963646e2e636f6d2f6b662f4854423153744f554a7748714b31526a535a4a6e71367a4e4c7058614f2e6a7067](https://user-images.githubusercontent.com/852547/183314329-c62200b5-9e37-4fb6-916b-d72637d136d5.jpeg)
 
-### Pins
+### Machine Pins
 
 With these sockets I use RGBW 4-pin or 5-pin headers that you can loot for pins and they're very cheap (cheaper than wire):
 
