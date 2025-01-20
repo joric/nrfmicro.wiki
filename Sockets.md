@@ -65,6 +65,8 @@ Those are really expensive and may be too low profile (301230 battery needs more
 
 * https://keycapsss.com/keyboard-parts/parts/100/single-row-socket-headers-pins-mill-max-series-315
 
+![through-hole-connector-single-row-socket-headers-series-315-1](https://github.com/user-attachments/assets/3a2651ff-6db3-432e-ad9a-13425542fa62)
+
 Mill max pins are pretty expensive (about $5 for 50 pins, shipping is not included). Pins are 0.51 x 6.35 mm:
 
 * https://www.digikey.com/product-detail/en/3320-0-00-15-00-00-03-0/ED1134-ND/4147392
