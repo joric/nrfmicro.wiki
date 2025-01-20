@@ -93,12 +93,6 @@ They are rather expensive though ($9 a set).
 
 ![ez-solder-new_1_990x](https://github.com/user-attachments/assets/d25fa5e5-2f75-4c8c-8505-0e2b35121a79)
 
-Want the benefits of hotswap sockets without having to deal with loose pins? These machine sockets and headers are just a hair taller than our [Mill-Max Sockets and Pins](https://typeractive.xyz/products/machine-sockets-and-pins) when stacked. Solder the headers to your nice!nano, the sockets to your PCB, and slot them together!
-
-This is made to socket one nice!nano. Purchase one for each.
-
-They're tall enough for our 301230 batteries to fit underneath while being short enough for the nice!view to sit atop.
-
 ## Dupont (PBS) headers
 
 Those sockets work with regular square PLS pins. Also ompatible with PBD/PLD (double row) and BLS/BLD crimp connectors.
