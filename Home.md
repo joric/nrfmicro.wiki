@@ -4,6 +4,9 @@ This is a DIY drop-in Pro Micro controller replacement for converting wired Pro 
 
 * The latest official release is [[nRFMicro-1.4|Releases]] (BOM, gerbers, and soldering instructions) with 28 routed out GPIO pins.
 * Wiki articles in reading order: [[Releases]], [[Alternatives]], [[Soldering]], [[Bootloader]], [[ZMK]], [[Pinout]], [[Batteries]], [[Sockets]], [[PCBA]].
+
+Other links:
+
 * You can also use this controller to make a wireless HHKB Pro 2, see [[ZMK]] article.
 * [[SuperMini NRF54840|Alternatives#supermini-nrf52840]] Similar to Nice!nano V2, supports nice_nano_v2 ZMK shield, and it's VERY cheap ([Aliexpress](https://aliexpress.ru/wholesale?SearchText=supermini+nrf52840&spellChecked=true&SortType=total_tranpro_desc)).
 * **New!** nRFMicro got dedicated VID/PID 1209/5284, see the [[Bootloader]] article.
