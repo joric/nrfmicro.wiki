@@ -75,6 +75,29 @@ Mill max pins are pretty expensive (about $5 for 50 pins, shipping is not includ
 
 Specifications: [Mill-Max Printed Circuit Board (PCB) Pins](https://www.mill-max.com/products/results?q=pcbp:13526,13556;26841:311&r=pcbp:13526,13556;26841:13566,286,361,181,14693,176,166,221,311,226,331,216,251,161,211,191;26711:3651,3691,3721,3811,3956,14298)
 
+## EZ-Solder
+
+EZ-Solder Machine Sockets and Headers
+
+_New and improved! Our EZ-Solders now have gold-plated headers and a socket designed for easier removal._
+
+_These machine sockets and headers are just a hair taller than our [Mill-Max Sockets and Pins](https://typeractive.xyz/products/machine-sockets-and-pins) when stacked. Solder the headers to your nice!nano, the sockets to your PCB, and slot them together!_
+
+_This is made to socket one nice!nano. Purchase one for each._
+
+_They're tall enough for our 301230 batteries to fit underneath while being short enough for the nice!view to sit atop._
+
+They are rather expensive though ($9 a set).
+
+* https://typeractive.xyz/products/ez-machine-sockets-and-headers
+
+![ez-solder-new_1_990x](https://github.com/user-attachments/assets/d25fa5e5-2f75-4c8c-8505-0e2b35121a79)
+
+Want the benefits of hotswap sockets without having to deal with loose pins? These machine sockets and headers are just a hair taller than our [Mill-Max Sockets and Pins](https://typeractive.xyz/products/machine-sockets-and-pins) when stacked. Solder the headers to your nice!nano, the sockets to your PCB, and slot them together!
+
+This is made to socket one nice!nano. Purchase one for each.
+
+They're tall enough for our 301230 batteries to fit underneath while being short enough for the nice!view to sit atop.
 
 ## Dupont (PBS) headers
 
