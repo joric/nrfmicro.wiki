@@ -81,6 +81,7 @@ Specifications: [Mill-Max Printed Circuit Board (PCB) Pins](https://www.mill-max
 Those sockets work with regular square PLS pins. Also ompatible with PBD/PLD (double row) and BLS/BLD crimp connectors.
 
 * https://aliexpress.ru/item/1005005122370707.html (3.5mm sockets for regular PLS square pins, used them for ProMicros)
+* https://aliexpress.ru/wholesale?SearchText=Female+Header+Connector+3.5mm
 
 I always buy 3.5 mm. You could try 5mm to account for 3mm battery with USB socket on top but 3.5mm hold fine too.
 
