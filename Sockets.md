@@ -130,6 +130,8 @@ They are NOT RGBW pins compatible as well. They need 0.51 mm pins max, RGBW pins
 
 Solderless "Con-through" also known as "Spring pin header", made by Mac8, a Japan company, they sell mostly in Japan.
 
+![spring-loaded-pin-headers-12-pin-conthrough-1](https://github.com/user-attachments/assets/81f82d2c-c411-478a-a34d-f9249b987f54)
+
 Keycapsss.com sells 2 pieces for 6.90 EUR, so it's probably the cheapest option up to date, considering European shipping.
 
 * https://keycapsss.com/keyboard-parts/parts/91/spring-loaded-pin-headers-12-pin-2pcs-conthrough (2 pcs for 6.90 EUR)
@@ -145,9 +147,14 @@ Specifications: https://www.mac8sdk.co.jp/uploads/entry_meta/file_value/1117/mac
 
 They DO NOT NEED SOLDERING, do not solder them, they're too expensive for that, use them as press-fit headers only.
 
-![](https://keycapsss.com/media/image/59/6e/46/spring-loaded-pin-headers-12-pin-conthrough-1.jpg)
-
 They fit nice!nano, nRFMicro and black MicroUSB Pro Micros.
+
+There are also some taller ones that go well with the battery under the controller:
+
+* https://typeractive.xyz/products/no-solder-spring-headers
+
+![no-solder_1_990x](https://github.com/user-attachments/assets/ceca5118-40b1-4297-b798-fc35d6eb59b9)
+
 
 Note that Purple Pro Micros with USB-C (also Blue Pro Micros, MicroUSB versions) are incompatible with Japanese Con-Through (spring) pins, 
 you need black MicroUSB Pro Micros for that. Video:
