@@ -228,6 +228,10 @@ Arrived in 2023 on Aliexpress. Slightly cheaper than real Millmax.
 * https://aliexpress.com/item/1005004950077521.html 1.50 x 4.00 mm, rim 2.00 mm, closed
 * https://aliexpress.com/item/1005005653876547.html 1.45 x 3.00 mm, rim 2.00 mm, open (tested, MX compatible)
 
+Also these https://aliexpress.ru/item/1005007656106891.html
+
+![Secce4927e5754b24bbce6e40685787250](https://github.com/user-attachments/assets/5421c402-f7c0-465e-a4f6-05dd5734d6af)
+
 ## Holtites
 
 Generally all Chinese sockets are called holtities (sometimes Millmax are called holtites too). Part number 8134-HC-8P3.
