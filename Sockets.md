@@ -42,7 +42,7 @@ Most 40-pin headers have thick barrel-like profile machined pins (the thinnest p
 
 ![](https://i.imgur.com/LBjWf2R.jpg)
 
-You may also use diode legs as in this video (make sure they are thick enough, most of them are flimsy). See https://youtu.be/l7OQ1A3-x5I
+You may also use diode legs as in this video: https://youtu.be/l7OQ1A3-x5I (make sure they are thick enough, most of them are flimsy).
 
 You can cut your own needle pins from 0.5-0.6 mm brass wire (0.6mm pins hold a little bit better).
 Careful about buying the "Gold Color" decorative wire ([this one](https://www.aliexpress.com/item/32757090678.html)), it's lacquered and non-conductive until you scrape the gold paint off it. Search for H62 brass wire or phosphor bronze wire. But it's still more expensive than RGBW pins.
