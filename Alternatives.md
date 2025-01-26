@@ -2,7 +2,7 @@
 
 ### SuperMini NRF52840
 
-**This is absolutely the best nRFMicro replacement, has more features, and costs only $3. I strongly recommend buying it.**
+**This is absolutely the best nRFMicro replacement, has ESD decoupling, and costs only $3. I strongly recommend buying it.**
 
 * Shops: [Taobao](https://item.taobao.com/item.htm?spm=a21dvs.23580594.0.0.1d293d0dUkJbBi&ft=t&id=729260528560) |  [Aliexpress (official)](https://www.aliexpress.us/item/1005006035267231.html?gatewayAdapt=glo2usa) | [Aliexpress 1](https://aliexpress.ru/item/1005007383444214.html) | [Aliexpress 2](https://aliexpress.ru/item/1005006343285322.html) | [Aliexpress (search)](https://aliexpress.ru/wholesale?SearchText=supermini+nrf52840&spellChecked=true&SortType=total_tranpro_desc)
 * Wiki: http://wiki.icbbuy.com/doku.php?id=developmentboard:nrf52840
