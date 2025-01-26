@@ -114,7 +114,7 @@ Video (you usually mount nRFMicro upside down, so there may be a gap where batte
 
 ## Peel-A-Way
 
-Super-low-profile sockets for 0.45 - 0.51mm pins max, min outer diameter is 1mm. The DON'T FIT Corne boards.
+Super-low-profile sockets for 0.45 - 0.51mm pins max, min outer diameter is 1mm. They DON'T fit Corne boards.
 
 * https://keeb.io/products/peel-a-way-sockets-for-pro-micros ($2.49 a strip of 82 pins)
 
