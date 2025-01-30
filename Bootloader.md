@@ -57,7 +57,7 @@ Avoid STM32F103C6T6A-based bluepills (32K), buy STM32F103C8T6 (64K). See https:/
 * [Zadig](https://zadig.akeo.ie) (USB drivers)
 
 <details>
-<summary>Locally hosted blackmagic binaries, just in case</summary>
+<summary>Locally hosted blackmagic binaries, just in case (click to show)</summary>
 
 * [blackmagic_dfu.bin](https://github.com/joric/nrfmicro/releases/download/1.4/blackmagic_dfu.bin) (7k, same as blackmagic_dfu.bin above).
 * [blackmagic_v1.6.1.bin](https://github.com/joric/nrfmicro/releases/download/1.4/blackmagic_v1.6.1.bin) (51k, same as blackmagic.bin above).
