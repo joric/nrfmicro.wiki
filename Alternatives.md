@@ -15,7 +15,7 @@ Nice!nano V2 compatible. Uses ceramic antenna. Features ESD protection chip, bat
 
 ![supermini_nicenano](https://github.com/user-attachments/assets/4567656d-e718-477b-ab04-8e05fe615093)
 
-_SuperMini pinout by [@pdcook](https://github.com/pdcook), see https://github.com/pdcook/nRFMicro-Arduino-Core_ (P0.13 is a VCC cutoff pin, not 3.3V pin)
+_SuperMini pinout by [@pdcook](https://github.com/pdcook), see https://github.com/pdcook/nRFMicro-Arduino-Core_ (P0.13 is a VCC cutoff control pin)
 
 <details>
 <summary>Seller's description (click to expand)</summary>
