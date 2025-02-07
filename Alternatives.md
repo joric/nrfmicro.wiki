@@ -17,6 +17,8 @@ Nice!nano V2 compatible. Uses ceramic antenna. Features ESD protection chip, bat
 
 _SuperMini pinout by [@pdcook](https://github.com/pdcook), see https://github.com/pdcook/nRFMicro-Arduino-Core_
 
+Note that P0.13 is an internal relay pin, not a 3.3V pin.
+
 <details>
 <summary>Seller's description (click to expand)</summary>
 
