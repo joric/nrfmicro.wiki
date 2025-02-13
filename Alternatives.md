@@ -2,7 +2,7 @@
 
 ### SuperMini NRF52840
 
-**This is absolutely the best nRFMicro replacement, has ESD decoupling, and costs only $3. I strongly recommend buying it.**
+**This is the best nRFMicro replacement, has ESD decoupling, and costs only $3. I strongly recommend buying it.**
 
 <details>
 <summary>This is the best value, but may have reliability issues (click to expand)</summary>
