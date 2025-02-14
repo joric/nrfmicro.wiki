@@ -280,7 +280,9 @@ Item | Pcs | Total | Paid | Shipped | Received | Days
 [2G4M08S1C Modules](https://www.aliexpress.com/item//32944356249.html) | 2 | $14.78 | 2019-02-18 | 2019-02-19 | 2019-03-06 | 16
 [OSHPark PCBs 0.01](https://oshpark.com) | 3 | $4.70 | 2019-02-23 | 2019-03-06 | 2019-03-23 | 28
 
-![68747470733a2f2f692e696d6775722e636f6d2f6a6f4e534c424b2e6a7067](https://github.com/user-attachments/assets/c441a0ab-21d2-487f-8771-9be6eedbd3c1)
+![nRFMicro-0.01](https://github.com/user-attachments/assets/c441a0ab-21d2-487f-8771-9be6eedbd3c1)
+
+![nRFMicro-0.01-battery-holder](https://github.com/user-attachments/assets/4a772fba-4ea5-4d3c-a523-2517dc66fb2c)
 
 ## TODO
 
