@@ -11,7 +11,7 @@ Other links:
 * [[SuperMini NRF54840|Alternatives#supermini-nrf52840]] Similar to Nice!nano V2, supports nice_nano_v2 ZMK shield, and it's VERY cheap ([Aliexpress](https://aliexpress.ru/wholesale?SearchText=supermini+nrf52840&spellChecked=true&SortType=total_tranpro_desc)).
 * **New!** nRFMicro got dedicated VID/PID 1209/5284, see the [[Bootloader]] article.
 
-Also check out my [Jorne Keyboard Wiki](https://github.com/joric/jorne/wiki). Also see [Dao Choc BLE](https://github.com/yumagulovrn/dao-choc-ble) (MS88SF2), [Jorian 840](https://github.com/krikun98/jorian840) and [Skean](https://github.com/krikun98/Skean) (E73), [Ergonaut One](https://github.com/ergonautkb/one) ([[XIAO|Alternatives#xiao]]-based).
+Also check out my [Jorne Keyboard Wiki](https://github.com/joric/jorne/wiki). Also see keyboards with integrated controllers: [Dao Choc BLE](https://github.com/yumagulovrn/dao-choc-ble) (MS88SF2-based), [Jorian 840](https://github.com/krikun98/jorian840) and [Skean](https://github.com/krikun98/Skean) (E73-based).
 
 ## TL;DR
 Buy two [[Superminis NRF52840|Alternatives#supermini-nrf52840]] - they are cheaper and better than nRFMicro. Get two [[301230 batteries|Batteries#301230]] - they fit under the controller and last for weeks. Order two [Jorne](https://github.com/joric/jorne/wiki) PCBs, study wiki, get your order from mail. Use [[ZMK]] as firmware. It supports both wired and true wireless modes. Left half is central (connects to computer), right half is peripheral (connects to central).
