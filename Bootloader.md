@@ -2,7 +2,7 @@ Generic Bluetooth modules such as E73 usually sell blank so you have to write yo
 
 * **New!** An official nRFMicro VID/PID is 1209/5284 https://github.com/adafruit/Adafruit_nRF52_Bootloader/pull/342
 
-Pro Micro-compatible boards have a bootloader, so you may skip this page and go [[ZMK]] (double reset to open USB drive).
+Pro Micro-compatible boards already have a bootloader, so you may skip this and go [[ZMK]] (double reset to open USB drive).
 
 ## Downloads
 
