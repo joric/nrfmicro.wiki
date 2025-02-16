@@ -252,7 +252,7 @@ Max height is about 8mm, max length is about 80 mm perhaps, max width is 45-50 m
 
 ![my-hhkb](https://user-images.githubusercontent.com/852547/200575780-62a085df-0c75-4758-ab7a-495cc00d1672.jpg)
 
-To protect the board you can use a single N-FET after the battery (ala Mitosis hardware):
+To protect the board you can use a single N-FET after the battery (a-la [Mitosis hardware](https://github.com/reversebias/mitosis-hardware)):
 
 ![image](https://user-images.githubusercontent.com/852547/179790825-701b8c39-39ea-4877-ab1c-0155aa24d784.png)
 
