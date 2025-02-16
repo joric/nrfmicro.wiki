@@ -79,7 +79,7 @@ Then you have to pay for multiple FCC tests, each test can run north of $2000. I
 * Q. **What are the B+ and B-? Are they the same pins as RAW and GND?**
 * A. Yes. It's 4.2V power input for the battery. Make sure RAW and VCC are not shorted together on your keyboard.
 * Q. **What are the EXT_VCC and EXT_GND? Are they the same pins as VCC and GND?**
-* A. Yes. It's 3.3V output, sofware-controlled to save battery (RGB LEDs draw up to 1 mA each when off).
+* A. Yes. It's 3.3V output, software-controlled to save battery (RGB LEDs draw up to 1 mA each when off).
 * Q. **What are you using to render pictures for GitHub?**
 * A. I used [kicadScripts](https://github.com/gregdavill/kicadScripts) both for pictures and gerbers, now I use [Kikit](https://github.com/yaqwsx/KiKit).
 * Q. **Does it support Japanese solderless con-through (spring) pins?**
