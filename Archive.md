@@ -263,7 +263,7 @@ Item | Pcs | Total | Paid | Shipped | Received | Days
 
 ## nRFMicro 0.02
 
-* Fixed 0.01 issues (the board is still double sided)
+* Fixed 0.01 USB-C issues (the board is still double sided though)
 * Full Type-C support including both PD and QC cables (also supports optional MicroUSB)
 * 0.85mm drill holes to provide [spring-loaded pin headers](https://yushakobo.jp/shop/a01mc-00/) support
 
