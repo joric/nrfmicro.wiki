@@ -263,11 +263,15 @@ Item | Pcs | Total | Paid | Shipped | Received | Days
 
 ## nRFMicro 0.02
 
+https://github.com/joric/nrfmicro/releases/tag/0.02
+
 * Fixed 0.01 USB-C issues (the board is still double sided though)
 * Full Type-C support including both PD and QC cables (also supports optional MicroUSB)
 * 0.85mm drill holes to provide [spring-loaded pin headers](https://yushakobo.jp/shop/a01mc-00/) support
 
 ## nRFMicro 0.01
+
+https://github.com/joric/nrfmicro/releases/tag/0.01
 
 * https://oshpark.com/shared_projects/Oe5Xs77v
 * Hardware USB support with E73-2G4M08S1C (nRF52840), both Micro-USB and USB-C
