@@ -53,7 +53,7 @@ Then you have to pay for multiple FCC tests, each test can run north of $2000. I
 
 ## FAQ
 
-* Q. **Do keyboard LEDs always draw battery?**
+* Q. **Do RGB LEDs always draw battery even turned off?**
 * A. Yes, unless you use nRFMicro's built-in software VCC switch (supported by ZMK). Use it!
 * Q. **How many free GPIO pins does nRFMicro have?**
 * A. 28 free GPIO pins total (18 side pins, 2 XTAL/data pins at the top, 8 through-hole pads at the bottom).
