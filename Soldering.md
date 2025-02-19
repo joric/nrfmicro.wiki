@@ -49,7 +49,7 @@ You can also make your own stencil:
 
 You can remove paint from the outer layer of the aluminum can using a hard sponge ([video](https://youtu.be/z2z9qSiVNJQ)), then use magazine paper for toner transfer. Do not afraid to scratch the aluminum, toner will stick to anything. You can leave the inner layer coated and save on scotch tape.
 
-For etching I'm using peroxide solution ([Picture](https://github.com/user-attachments/assets/1b14844e-9ac1-42c1-9710-e2b18bfc6664)). It etches aluminum just fine (also etches copper PCBs).
+For etching I'm using peroxide solution ([Picture](https://github.com/user-attachments/assets/1b14844e-9ac1-42c1-9710-e2b18bfc6664)). It etches aluminum just fine (also works with copper PCBs).
 
 1. Hydrogen peroxide (3% 50ml, or two 1.5g tablets)
 2. Citric acid (2 teaspoons)
