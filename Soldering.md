@@ -62,7 +62,7 @@ You can download .svg files in the [releases](https://github.com/joric/nrfmicro/
 ![IMWqEPV](https://github.com/joric/nrfmicro/assets/852547/2ecbbc51-295f-4573-bd77-ae4e0b08aace)
 
 
-There are also .stl ones (made with [KiKit](https://github.com/yaqwsx/KiKit/blob/master/doc/stencil.md)), you can try printing them in 3d but it's not recommended, even on [DLP printers with layer 0.15](https://i.imgur.com/J16EGSi.jpg). FDM printers need some tuning, e.g. [0.4/0.2 nozzle and layer 0.12](https://user-images.githubusercontent.com/852547/144860988-7fa648eb-2170-4c66-8335-ad601b6a3fb7.jpg). Doesn't really work too well.
+People also try 3D printed ones. See .stl (made with [KiKit](https://github.com/yaqwsx/KiKit/blob/master/doc/stencil.md)), you can try printing them but it's not recommended, even on [DLP printers with layer 0.15](https://i.imgur.com/J16EGSi.jpg). FDM printers need some tuning, e.g. [0.4/0.2 nozzle and layer 0.12](https://user-images.githubusercontent.com/852547/144860988-7fa648eb-2170-4c66-8335-ad601b6a3fb7.jpg). Doesn't really work too well.
 
 ### LEDs
 
