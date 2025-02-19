@@ -49,15 +49,13 @@ You can also make your own stencil:
 
 You can remove paint from the outer layer of the aluminum can using a hard sponge ([video](https://youtu.be/z2z9qSiVNJQ)), then use magazine paper for toner transfer. Do not afraid to scratch the aluminum, toner will stick to anything. You can leave the inner layer coated and save on scotch tape.
 
-For etching I'm using solution made from:
+For etching I'm using peroxide solution ([Picture](https://github.com/user-attachments/assets/1b14844e-9ac1-42c1-9710-e2b18bfc6664)). It etches aluminum just fine (also etches copper PCBs).
 
 1. Hydrogen peroxide (3% 50ml, or two 1.5g tablets)
 2. Citric acid (2 teaspoons)
 3. Salt (2 teaspoons)
 
-Those componets That's it ([Picture](https://github.com/user-attachments/assets/1b14844e-9ac1-42c1-9710-e2b18bfc6664)). It etches PCB and also works with aluminum.
-
-For the handmade stencil you can download .svg files in the [releases](https://github.com/joric/nrfmicro/releases) section. **Try printing from inkscape to match the scale.**
+You can download .svg files in the [releases](https://github.com/joric/nrfmicro/releases) section. **Try printing from inkscape to match the scale.**
 
 ![stencil2](https://user-images.githubusercontent.com/852547/178273099-02a2d43e-ef76-4c93-bb01-24007e3f08d6.jpg)
 
