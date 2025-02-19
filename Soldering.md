@@ -44,10 +44,18 @@ You can order a production-grade stencil on JLCPCB (additional $7). JLCPCB and o
 
 You can also make your own stencil:
 
-* https://lowpowerlab.com/2013/02/11/diy-smd-metal-stencils-the-definitive-tutorial DIY SMD metal stencils (text)
+* https://lowpowerlab.com/2013/02/11/diy-smd-metal-stencils-the-definitive-tutorial DIY SMD metal stencils (text, also [rus](https://electronics.fandom.com/ru/wiki/%D0%A2%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%D0%BF%D0%BB%D0%B0%D1%82%D1%8B))
 * https://youtu.be/JWUJtmgh55M DIY stencil tutorial (video)
 
-You can remove paint from the outer layer of the aluminum can using a hard sponge ([video](https://youtu.be/z2z9qSiVNJQ)), then use magazine paper for toner transfer. Do not afraid to scratch the aluminum, toner will stick to anything. You can leave the inner layer coated and save on scotch tape. For etching I'm using solution made from hydrogen peroxide, citric acid and salt, it works fine with aluminum.
+You can remove paint from the outer layer of the aluminum can using a hard sponge ([video](https://youtu.be/z2z9qSiVNJQ)), then use magazine paper for toner transfer. Do not afraid to scratch the aluminum, toner will stick to anything. You can leave the inner layer coated and save on scotch tape.
+
+For etching I'm using solution made from:
+
+1. Hydrogen peroxide (3% 50ml, or two 1.5g tablets)
+2. Citric acid (2 teaspoons)
+3. Salt (2 teaspoons)
+
+Those componets That's it ([Picture](https://github.com/user-attachments/assets/1b14844e-9ac1-42c1-9710-e2b18bfc6664)). It etches PCB and also works with aluminum.
 
 For the handmade stencil you can download .svg files in the [releases](https://github.com/joric/nrfmicro/releases) section. **Try printing from inkscape to match the scale.**
 
