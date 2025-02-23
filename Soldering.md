@@ -55,7 +55,7 @@ I'm using Hydrogen Peroxide solution ([Picture](https://github.com/user-attachme
 2. Baking citric acid (2 teaspoons)
 3. Cooking salt (2 teaspoons)
 
-You can download .svg files in the [releases](https://github.com/joric/nrfmicro/releases) section. **Try printing from inkscape to match the scale.**
+You can download .svg files in the [releases](https://github.com/joric/nrfmicro/releases) section. Print from inkscape to match the scale (on a magazine paper), then thermotransfer to aluminum with the iron, then peel the paper off, leaving the ink.
 
 ![stencil2](https://user-images.githubusercontent.com/852547/178273099-02a2d43e-ef76-4c93-bb01-24007e3f08d6.jpg)
 
