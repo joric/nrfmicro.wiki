@@ -51,7 +51,7 @@ You can remove paint from the outer layer of the aluminum can using a hard spong
 
 I'm using Hydrogen Peroxide solution ([Picture](https://github.com/user-attachments/assets/1b14844e-9ac1-42c1-9710-e2b18bfc6664), [Instructions](https://electronics.fandom.com/ru/wiki/%D0%A2%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%D0%BF%D0%BB%D0%B0%D1%82%D1%8B)). It etches aluminum just fine (also works with copper PCBs).
 
-1. Hydrogen Peroxide (3% 50ml, or two 1.5g tablets from any drugstore)
+1. Hydrogen Peroxide (3% 50ml, or two 1.5g tablets, sells in any drugstore)
 2. Baking Citric Acid (2 teaspoons)
 3. Cooking Salt (2 teaspoons)
 
