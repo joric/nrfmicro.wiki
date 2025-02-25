@@ -72,6 +72,12 @@ The only piece of the original schematics I got so far is this ([discord](https:
 
 ![image](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/284975845-05560237-1097-4598-8443-7dacbcd23dd2.png)
 
+Got my 2 boards November 30, 2023 ([image](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/286828912-f2f975de-7e36-4639-a282-04576a979515.jpg)). Shipping took 19 days. Link is dead by now, use Aliexpress search. _"ProMicro" and "NRF52840" silk on the back. Bootloader shows NICENANO label on double reset, looks like stock nicenano bootloader. LEDs are swapped (Red is bluetooth, Blue is charging). 5.6K pull-up resistor between power pin and VDDH._
+
+Also colors are messed up. Rapid blinking is charger LED (supposed to be red), slow blinking is user LED (supposed to be blue [video](https://github.com/joric/nrfmicro/assets/852547/4e38f0fe-e59a-4019-854e-fe07597272c2)). You could swap the LEDs using a hotplate or a soldering iron, preserving the polarity.
+
+</details>
+
 Update 2024-09-29, new schematics ([Discord](https://discord.com/channels/719497620560543766/1157825408130101349/1289856727759716363)):
 
 * https://chat.nologo.tech/d/80/14
@@ -79,12 +85,6 @@ Update 2024-09-29, new schematics ([Discord](https://discord.com/channels/719497
 ![O1CN01dX5XEt1lwSylaBst7_!!3009214883](https://github.com/user-attachments/assets/d7677766-b7f8-4553-a797-351a2c46f49b)
 
 The rest of the schematics must be the same as Nice!nano V2, but with a different (LTH7R) Li-Po charger. Nice!nano uses BQ24072 and when it charges, VDDH is battery voltage +0.2V so it raises as battery charges, Supermini voltage may differ.
-
-Got my 2 boards November 30, 2023 ([image](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/286828912-f2f975de-7e36-4639-a282-04576a979515.jpg)). Shipping took 19 days. Link is dead by now, use Aliexpress search. _"ProMicro" and "NRF52840" silk on the back. Bootloader shows NICENANO label on double reset, looks like stock nicenano bootloader. LEDs are swapped (Red is bluetooth, Blue is charging). 5.6K pull-up resistor between power pin and VDDH._
-
-Also colors are messed up. Rapid blinking is charger LED (supposed to be red), slow blinking is user LED (supposed to be blue [video](https://github.com/joric/nrfmicro/assets/852547/4e38f0fe-e59a-4019-854e-fe07597272c2)). You could swap the LEDs using a hotplate or a soldering iron, preserving the polarity.
-
-</details>
 
 High resolution photos of the board:
 
