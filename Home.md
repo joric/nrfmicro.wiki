@@ -10,9 +10,8 @@ Also check out [Jorne](https://github.com/joric/jorne/wiki) (wiki), [Jorian 840]
 ## TL;DR
 Buy two [[Superminis NRF52840|Alternatives#supermini-nrf52840]] - they are cheaper and better than Pro Micro and nRFMicro. Get two [[301230 batteries|Batteries#301230]] - they fit under the controller and last for weeks. Order two [Jorne](https://github.com/joric/jorne/wiki) PCBs, get your order from mail. Use [[ZMK]] firmware, it supports both wired and true wireless modes, left half is central (connects to computer), right half is peripheral (connects to central).
 
-Drop-in means you're not supposed to modify the keyboard, the battery belongs to the controller, not to the keyboard.
-
-TRRS cable doesn't support charging, you charge halves independently using their own USB-C connectors.
+* Drop-in means you're not supposed to modify the keyboard, the battery belongs to the controller, not to the keyboard.
+* TRRS cable doesn't support charging, you charge halves independently using their own USB-C connectors.
 
 ## Pictures
 
