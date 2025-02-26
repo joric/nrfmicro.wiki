@@ -84,7 +84,7 @@ Update 2024-09-29, new schematics ([Discord](https://discord.com/channels/719497
 
 ![O1CN01dX5XEt1lwSylaBst7_!!3009214883](https://github.com/user-attachments/assets/d7677766-b7f8-4553-a797-351a2c46f49b)
 
-The rest of the schematics must be the same as Nice!nano V2, but with a different (LTH7R) Li-Po charger. Nice!nano uses BQ24072 and when it charges, VDDH is battery voltage +0.2V so it raises as battery charges, Supermini voltage may differ.
+The pinout is the same as Nice!nano V2, but with a different (LTH7R) Li-Po charger. Nice!nano uses BQ24072 and when it charges, VDDH is battery voltage +0.2V so it raises as battery charges, Supermini voltage may differ.
 
 High resolution photos of the board:
 
