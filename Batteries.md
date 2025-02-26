@@ -39,9 +39,7 @@ There are 18650s with discharge protection but they are a little bit larger and 
 
 [![](http://img.youtube.com/vi/_G9t4btUbak/hqdefault.jpg)](https://youtu.be/_G9t4btUbak)
 
-You can control discharge in firmware though, and discharge rate in BLE is pretty low. You can also try using 3-rd party charger boards with discharge protection like 03962A and solder the to the USB power lines but that wouldn't be easy to solder and route.
-
-* https://www.aliexpress.com/wholesale?SearchText=03962A (search for 03962A chargers on Aliexpress)
+You can control discharge in firmware though, and discharge rate in BLE is pretty low. You can also try using 3-rd party charger boards with discharge protection like 03962A and solder the to the USB power lines but that wouldn't be easy to solder and route. See https://www.aliexpress.com/wholesale?SearchText=03962A (search for 03962A chargers on Aliexpress)
 
 ### LIR2032
 
