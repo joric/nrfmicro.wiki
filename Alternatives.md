@@ -1074,9 +1074,9 @@ Relatively cheap ($15), maybe cheaper than MAX3421E host shield and all the part
 * Keyboard+mouse: https://aliexpress.com/item/1005002351838917.html
 * Video: https://www.youtube.com/watch?v=NLS1afRVkV8
 
-![aliexpress adapter](https://user-images.githubusercontent.com/852547/190231188-4f8270e5-55d7-4500-8da2-7776be0a2ef9.jpg)
+(The second USB is for the power brick, see video above.)
 
-![Sf9488a20fd1e497cb3de532aebcfd7c2X jpg_640x640](https://github.com/user-attachments/assets/bf807f1c-6301-4cb6-b3aa-e058d04d4677)
+![aliexpress adapter](https://user-images.githubusercontent.com/852547/190231188-4f8270e5-55d7-4500-8da2-7776be0a2ef9.jpg)
 
 ##### Conversion Kit
 
