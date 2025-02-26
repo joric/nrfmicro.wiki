@@ -10,6 +10,8 @@ Also check out [Jorne](https://github.com/joric/jorne/wiki) (wiki), [Jorian 840]
 ## TL;DR
 Buy two [[Superminis NRF52840|Alternatives#supermini-nrf52840]] - they are cheaper and better than Pro Micro and nRFMicro. Get two [[301230 batteries|Batteries#301230]] - they fit under the controller and last for weeks. Order two [Jorne](https://github.com/joric/jorne/wiki) PCBs, get your order from mail. Use [[ZMK]] firmware, it supports both wired and true wireless modes, left half is central (connects to computer), right half is peripheral (connects to central).
 
+Drop-in replacement means you don't have to solder or modify something on the keyboard when replacing controllers.
+
 ## Pictures
 
 ![nrfmicro-1 4](https://github.com/user-attachments/assets/a412da57-61f9-4ea0-ab34-c8666d49783b)
