@@ -986,8 +986,6 @@ It's probably also possible to use Adafruit Bluefruit LE UART Friend HID firmare
 
 ### USB-to-BT Adapters
 
-These are NOT WIRELESS. Only listed for reference.
-
 The USB host-based adapters are the last resort if you don't have access to the controller or do not want to open the keyboard. You could do much better with UART Bluetooth HID modules, as they don't use USB, they don't need 3.3V to 5V boost converter and much more battery friendly.
 USB Bluetooth adapters are easier to use but the battery life is not good. You need either MAX3421e or PIC32 or STM32F105 for the USB host. Note some keyboards can work from 3V some won't even start (e.g. CM Novatouch needs 5V) so those adapters use 3.7V-5V DC-DC voltage booster for all the keyboards.
 
@@ -1091,6 +1089,8 @@ A good conversion kit, from the look of it. Costs about $15 as well.
 ![Seced5e7b4b7c4baa89a35e74ed099942O](https://github.com/user-attachments/assets/c27c9a25-67cf-4cc9-bafe-6f6230a52f0c)
 
 ### USB-to-USB Adapters
+
+These are NOT WIRELESS. Only listed for reference.
 
 Those pass-through adapters allow to use QMK firmware on any USB keyboard. They usually use a dedicated chip for the USB host, MAX3421e (Atmega 32U4 doesn't have USB host, only USB client). 
 
