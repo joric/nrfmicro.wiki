@@ -80,9 +80,7 @@ Also colors are messed up. Rapid blinking is charger LED (supposed to be red), s
 
 </details>
 
-Update 2024-09-29, new schematics ([Discord](https://discord.com/channels/719497620560543766/1157825408130101349/1289856727759716363)):
-
-* https://chat.nologo.tech/d/80/14
+Update 2024-09-29, official schematics (from https://chat.nologo.tech/d/80/14):
 
 ![O1CN01dX5XEt1lwSylaBst7_!!3009214883](https://github.com/user-attachments/assets/d7677766-b7f8-4553-a797-351a2c46f49b)
 
