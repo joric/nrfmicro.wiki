@@ -26,9 +26,10 @@ Nice!nano V2 compatible. Uses ceramic antenna. Features ESD protection chip, bat
 
 ![Untitled-2](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/295010223-f64d5df7-c4ed-48b8-a9a8-abf54e014791.jpg)
 
-![supermini_nicenano](https://github.com/user-attachments/assets/4567656d-e718-477b-ab04-8e05fe615093)
+![image](https://github.com/user-attachments/assets/485859d0-1cf2-4ab4-af54-8079c73fa31f)
 
-_SuperMini pinout by [@pdcook](https://github.com/pdcook), see https://github.com/pdcook/nRFMicro-Arduino-Core_ (see [alternative pin naming issue](https://github.com/joric/nrfmicro/issues/77))
+_There's also [SuperMini pinout]((https://github.com/user-attachments/assets/4567656d-e718-477b-ab04-8e05fe615093)
+) by [@pdcook](https://github.com/pdcook), see https://github.com/pdcook/nRFMicro-Arduino-Core_ (see [alternative pin naming issue](https://github.com/joric/nrfmicro/issues/77))
 
 <details>
 <summary>Seller's description (click to expand)</summary>
