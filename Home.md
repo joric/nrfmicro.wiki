@@ -12,6 +12,8 @@ Buy two [[Superminis NRF52840|Alternatives#supermini-nrf52840]] - they are cheap
 
 Drop-in means you're not supposed to modify the keyboard, the battery belongs to the controller, not to the keyboard.
 
+TRRS cable doesn't support charging, you charge halves independently using their own USB-C connectors.
+
 ## Pictures
 
 ![nrfmicro-1 4](https://github.com/user-attachments/assets/a412da57-61f9-4ea0-ab34-c8666d49783b)
