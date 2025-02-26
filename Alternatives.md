@@ -26,7 +26,7 @@ Nice!nano V2 compatible. Uses ceramic antenna. Features ESD protection chip, bat
 
 ![Untitled-2](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/295010223-f64d5df7-c4ed-48b8-a9a8-abf54e014791.jpg)
 
-Official pinout:
+Official pin diagram:
 
 ![image](https://github.com/user-attachments/assets/485859d0-1cf2-4ab4-af54-8079c73fa31f)
 
