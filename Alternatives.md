@@ -39,18 +39,6 @@ _There's also [pinout](https://github.com/user-attachments/assets/4567656d-e718-
 
 </details>
 
-Features:
-
-* Supports charger boost jumper (100mA to 300mA) on the back side (0R resistor, 0402 footprint).
-* Supports VCC cutoff control (set P0.13 to low to turn VCC off).
-* Supports [Japanese con-through spring pins](https://github.com/joric/nrfmicro/wiki/Sockets#spring-pin-headers) and they hold pretty well. ([photo](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/275974277-5cc21074-9c02-4236-a2ba-24789eba6d81.jpg)) ([video](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/276197738-43bc9e0d-7ce6-426c-8fa6-b85e37c6c367.mp4))
-
-#### SuperMini Issues
-
-* ~~Higher leak than nin/nrfmicro, 700uA with VCC off vs 20uA. (wrong pull-up resistor, see [reddit](https://www.reddit.com/r/crkbd/comments/16teax1/supermini_nrf52840_development_board_compatible/))~~ ([factory-fixed in Apr 2024](https://discord.com/channels/719497620560543766/1157825408130101349/1228533671972311060)).
-* 2024-06-01: LED colors are swapped, RED is Bluetooth (user LED), BLUE is charger, should be vice-versa. Not fixed in 2024.
-* 2025-02-27: [WCMCU](https://aliexpress.ru/item/1005006343285322.html) and [A+A+A](https://aliexpress.ru/item/1005007383270623.html) stores apparently solder wrong (1.2mm) connectors - see [[1](https://t.me/klavaorgwork/716705)] (30 pcs batch), [[2](https://t.me/klavaorgwork/712443)], [[3](https://discord.com/channels/719497620560543766/1157825408130101349/1344675564857983090)].
-
 <details>
 <summary>Issue fixes, updates, and documents (click to expand)</summary>
 
@@ -86,6 +74,18 @@ Update 2024-09-29, official schematics (from https://chat.nologo.tech/d/80/14):
 ![O1CN01dX5XEt1lwSylaBst7_!!3009214883](https://github.com/user-attachments/assets/d7677766-b7f8-4553-a797-351a2c46f49b)
 
 The pinout is the same as Nice!nano V2, but with a different (LTH7R) Li-Po charger. Nice!nano uses BQ24072 and when it charges, VDDH is battery voltage +0.2V so it raises as battery charges, Supermini voltage may differ.
+
+Features:
+
+* Supports charger boost jumper (100mA to 300mA) on the back side (0R resistor, 0402 footprint).
+* Supports VCC cutoff control (set P0.13 to low to turn VCC off).
+* Supports [Japanese con-through spring pins](https://github.com/joric/nrfmicro/wiki/Sockets#spring-pin-headers) and they hold pretty well. ([photo](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/275974277-5cc21074-9c02-4236-a2ba-24789eba6d81.jpg)) ([video](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/276197738-43bc9e0d-7ce6-426c-8fa6-b85e37c6c367.mp4))
+
+#### SuperMini Issues
+
+* ~~Higher leak than nin/nrfmicro, 700uA with VCC off vs 20uA. (wrong pull-up resistor, see [reddit](https://www.reddit.com/r/crkbd/comments/16teax1/supermini_nrf52840_development_board_compatible/))~~ ([factory-fixed in Apr 2024](https://discord.com/channels/719497620560543766/1157825408130101349/1228533671972311060)).
+* 2024-06-01: LED colors are swapped, RED is Bluetooth (user LED), BLUE is charger, should be vice-versa. Not fixed in 2024.
+* 2025-02-27: [WCMCU](https://aliexpress.ru/item/1005006343285322.html) and [A+A+A](https://aliexpress.ru/item/1005007383270623.html) stores apparently solder wrong (1.2mm) connectors - see [[1](https://t.me/klavaorgwork/716705)] (30 pcs batch), [[2](https://t.me/klavaorgwork/712443)], [[3](https://discord.com/channels/719497620560543766/1157825408130101349/1344675564857983090)].
 
 High resolution photos of the board:
 
