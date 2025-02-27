@@ -56,7 +56,7 @@ Features:
 **Issues**
 
 * ~~Higher leak than nin/nrfmicro, 700uA with VCC off vs 20uA. (wrong pull-up resistor, see [reddit](https://www.reddit.com/r/crkbd/comments/16teax1/supermini_nrf52840_development_board_compatible/))~~ ([factory-fixed in Apr 2024](https://discord.com/channels/719497620560543766/1157825408130101349/1228533671972311060)).
-* 2024-06-01: LED colors are swapped, RED is Bluetooth (user LED), BLUE is charger, should be vice-versa. Not fixed in 2024.
+* LED colors are swapped, RED is Bluetooth (user LED), BLUE is charger, should be vice-versa. Still NOT fixed in June 2024.
 
 <details>
 <summary>Issue fixes, updates, and documents (click to expand)</summary>
