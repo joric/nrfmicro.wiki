@@ -17,7 +17,7 @@ _Many people have also observed issues with the 32.768kHz crystal. If you recogn
 
 </details>
 
-* Shops: [Taobao](https://item.taobao.com/item.htm?spm=a21dvs.23580594.0.0.1d293d0dUkJbBi&ft=t&id=729260528560) |  [Aliexpress (official)](https://www.aliexpress.us/item/1005006035267231.html?gatewayAdapt=glo2usa) | [Aliexpress (TENSTAR)](https://aliexpress.ru/item/1005008099333183.html) | [Aliexpress (search)](https://aliexpress.ru/wholesale?SearchText=supermini+nrf52840&spellChecked=true&SortType=total_tranpro_desc) ([WCMCU](https://t.me/klavaorgwork/716705), [A+A+A](https://t.me/klavaorgwork/712443) sell wrong connectors)
+* Shops: [Taobao](https://item.taobao.com/item.htm?spm=a21dvs.23580594.0.0.1d293d0dUkJbBi&ft=t&id=729260528560) |  [Aliexpress (official)](https://www.aliexpress.us/item/1005006035267231.html?gatewayAdapt=glo2usa) | [Aliexpress (TENSTAR)](https://aliexpress.ru/item/1005008099333183.html) | [Aliexpress (search)](https://aliexpress.ru/wholesale?SearchText=supermini+nrf52840&spellChecked=true&SortType=total_tranpro_desc) ([WCMCU](https://aliexpress.ru/item/1005006343285322.html), [A+A+A](https://aliexpress.ru/item/1005007383270623.html) sell wrong connectors)
 * Wiki: http://wiki.icbbuy.com/doku.php?id=developmentboard:nrf52840
 * Also from this manufacturer: [[SuperMini NRF52840 Zero|Alternatives#supermini-nrf52840-zero]], [[nRF52840 Core Board|Alternatives#nrf52840-core-board]]
 
@@ -49,7 +49,7 @@ Features:
 
 * ~~Higher leak than nin/nrfmicro, 700uA with VCC off vs 20uA. (wrong pull-up resistor, see [reddit](https://www.reddit.com/r/crkbd/comments/16teax1/supermini_nrf52840_development_board_compatible/))~~ ([factory-fixed in Apr 2024](https://discord.com/channels/719497620560543766/1157825408130101349/1228533671972311060)).
 * 2024-06-01: LED colors are swapped, RED is Bluetooth (user LED), BLUE is charger, should be vice-versa. Not fixed in 2024.
-* 2025-02-27: [WCMCU](https://aliexpress.ru/item/1005006343285322.html) and [A+A+A](https://aliexpress.ru/item/1005007383270623.html) stores apparently solder wrong (1.2mm) connectors ([Telegram](https://t.me/klavaorgwork/716696)).
+* 2025-02-27: [WCMCU](https://aliexpress.ru/item/1005006343285322.html) and [A+A+A](https://aliexpress.ru/item/1005007383270623.html) stores apparently solder wrong (1.2mm) connectors - see [[1](https://t.me/klavaorgwork/716705)], [[2](https://t.me/klavaorgwork/712443])
 
 <details>
 <summary>Issue fixes, updates, and documents (click to expand)</summary>
