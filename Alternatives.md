@@ -99,6 +99,7 @@ Update 2024-09-24: new Red Superminis spotted in the wild ([Discord](https://dis
 _Last two Superminis I bought from Tenstar had the 10M resistors (battery performance while in deep sleep was ok, I didn’t measure resistance though), so I think the chances are pretty high._
 
 * https://aliexpress.ru/item/1005007738886550.html
+* https://aliexpress.ru/item/1005008099333183.html
 
 Ships in bulks, 2 pcs for $5.34, 4 pcs for $10.68 (~$2.67 a piece). Shipping may vary.
 
