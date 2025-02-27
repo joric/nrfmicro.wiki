@@ -95,7 +95,7 @@ High resolution photos of the board:
 #### SuperMini NRF52840 Red
 
 <details>
-<description>Red Superminis spotted in the wild (click to expand)</description>
+<summary>Red Superminis spotted in the wild (click to expand)</summary>
 
 Update 2024-09-24: new Red Superminis ([Discord](https://discord.com/channels/719497620560543766/1157825408130101349/1289856727759716363)):
 
