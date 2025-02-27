@@ -17,7 +17,7 @@ _Many people have also observed issues with the 32.768kHz crystal. If you recogn
 
 </details>
 
-* Shops: [Taobao](https://item.taobao.com/item.htm?spm=a21dvs.23580594.0.0.1d293d0dUkJbBi&ft=t&id=729260528560) |  [Aliexpress (official)](https://www.aliexpress.us/item/1005006035267231.html?gatewayAdapt=glo2usa) | [Aliexpress (TENSTAR)](https://aliexpress.ru/item/1005008099333183.html) | [Aliexpress (search)](https://aliexpress.ru/wholesale?SearchText=supermini+nrf52840&spellChecked=true&SortType=total_tranpro_desc) (do not buy at blacklisted stores)
+* Shops: [Taobao](https://item.taobao.com/item.htm?spm=a21dvs.23580594.0.0.1d293d0dUkJbBi&ft=t&id=729260528560) |  [Aliexpress (official)](https://www.aliexpress.us/item/1005006035267231.html?gatewayAdapt=glo2usa) | [Aliexpress (TENSTAR)](https://aliexpress.ru/item/1005008099333183.html) | [Aliexpress (search)](https://aliexpress.ru/wholesale?SearchText=supermini+nrf52840&spellChecked=true&SortType=total_tranpro_desc) (do not buy at blacklisted stores below)
 * Wiki: http://wiki.icbbuy.com/doku.php?id=developmentboard:nrf52840
 * Also from this manufacturer: [[SuperMini NRF52840 Zero|Alternatives#supermini-nrf52840-zero]], [[nRF52840 Core Board|Alternatives#nrf52840-core-board]]
 
