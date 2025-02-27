@@ -49,7 +49,7 @@ Features:
 
 * ~~Higher leak than nin/nrfmicro, 700uA with VCC off vs 20uA. (wrong pull-up resistor, see [reddit](https://www.reddit.com/r/crkbd/comments/16teax1/supermini_nrf52840_development_board_compatible/))~~ ([factory-fixed in Apr 2024](https://discord.com/channels/719497620560543766/1157825408130101349/1228533671972311060)).
 * 2024-06-01: LED colors are swapped, RED is Bluetooth (user LED), BLUE is charger, should be vice-versa. Not fixed in 2024.
-* 2025-02-27: WCMCU Store apparently solders 1.2 mm connectors on 1.6 mm PCBS ([Telegram](https://t.me/klavaorgwork/716696)).
+* 2025-02-27: [WCMCU](https://aliexpress.ru/item/1005006343285322.html) and [A+A+A](https://aliexpress.ru/item/1005007383270623.html) stores apparently solder wrong (1.2mm) connectors ([Telegram](https://t.me/klavaorgwork/716696)).
 
 <details>
 <summary>Issue fixes, updates, and documents (click to expand)</summary>
