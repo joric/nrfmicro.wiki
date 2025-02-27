@@ -17,7 +17,7 @@ _Many people have also observed issues with the 32.768kHz crystal. If you recogn
 
 </details>
 
-* Shops: [Taobao](https://item.taobao.com/item.htm?spm=a21dvs.23580594.0.0.1d293d0dUkJbBi&ft=t&id=729260528560) |  [Aliexpress (official)](https://www.aliexpress.us/item/1005006035267231.html?gatewayAdapt=glo2usa) | [Aliexpress](https://aliexpress.ru/item/1005007383444214.html) | [Aliexpress (search)](https://aliexpress.ru/wholesale?SearchText=supermini+nrf52840&spellChecked=true&SortType=total_tranpro_desc) ([WCMCU Store](https://aliexpress.ru/item/1005006343285322.html) solders [1.2mm USB-C on 1.6mm PCBs](https://github.com/user-attachments/assets/e8561079-8a5f-4c70-9e7f-d73ecd84b1f1))
+* Shops: [Taobao](https://item.taobao.com/item.htm?spm=a21dvs.23580594.0.0.1d293d0dUkJbBi&ft=t&id=729260528560) |  [Aliexpress (official)](https://www.aliexpress.us/item/1005006035267231.html?gatewayAdapt=glo2usa) | [Aliexpress](https://aliexpress.ru/item/1005007383444214.html) | [Aliexpress (search)](https://aliexpress.ru/wholesale?SearchText=supermini+nrf52840&spellChecked=true&SortType=total_tranpro_desc) ([WCMCU Store](https://aliexpress.ru/item/1005006343285322.html) solders [1.2mm USB-C on 1.6mm PCB](https://github.com/user-attachments/assets/e8561079-8a5f-4c70-9e7f-d73ecd84b1f1))
 * Wiki: http://wiki.icbbuy.com/doku.php?id=developmentboard:nrf52840
 * Also from this manufacturer: [[SuperMini NRF52840 Zero|Alternatives#supermini-nrf52840-zero]], [[nRF52840 Core Board|Alternatives#nrf52840-core-board]]
 
@@ -49,6 +49,7 @@ Features:
 
 * ~~Higher leak than nin/nrfmicro, 700uA with VCC off vs 20uA. (wrong pull-up resistor, see [reddit](https://www.reddit.com/r/crkbd/comments/16teax1/supermini_nrf52840_development_board_compatible/))~~ ([factory-fixed in Apr 2024](https://discord.com/channels/719497620560543766/1157825408130101349/1228533671972311060)).
 * LED colors are swapped, RED is Bluetooth (user LED), BLUE is charger, should be vice-versa. Still not fixed in Jun 2024.
+* 2025-02-27: WCMCU Store apparently solders 1.2 mm connectors on 1.6 mm PCBS ([Telegram](https://t.me/klavaorgwork/716696)).
 
 <details>
 <summary>Issue fixes, updates, and documents (click to expand)</summary>
