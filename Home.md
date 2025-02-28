@@ -12,7 +12,7 @@ Buy two [[Superminis NRF52840|Alternatives#supermini-nrf52840]] - they are cheap
 
 * Drop-in means you're not supposed to modify the keyboard, B+/B- are THE SAME pins as RAW/GND (on all controllers).
 * TRRS cable can provide 3.3V (if batteries are dead) but not 4.2V for charging, you charge halves via USB-C connectors.
-* [[ZMK]] firmware supports wired mode, but halves are always connected wirelessly, because ZMK maintainters are lazy.
+* ZMK firmware supports wired mode, but halves are always connected wirelessly, because ZMK maintainters are lazy.
 
 ## Pictures
 
