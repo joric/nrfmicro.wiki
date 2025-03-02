@@ -115,6 +115,8 @@ Features the same schematics and the same SMD antenna as on the old model it's j
 ![IMG_4988](https://github.com/user-attachments/assets/7d8bface-6e23-4683-b79e-dbee0c45aacf)
 </details>
 
+They were manufactured way after the resistor factory fix (6 months later) so they shouldn't have the leak issue.
+
 ### 52840nano
 
 This board is substantially worse than [[SuperMini NRF52840|Alternatives#supermini-nrf52840]] by a number of reasons (no VCC-off, unregulated voltage, etc.), so it's NOT RECOMMENDED. **Upd.** (2024-07-10) there's a new revision with voltage regulator, see [[52840nano V2|Alternatives#52840nano-v2]].
