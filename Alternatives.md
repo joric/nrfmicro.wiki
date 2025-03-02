@@ -23,7 +23,7 @@ _Many people have also observed issues with the 32.768kHz crystal. If you recogn
 
 **Blacklisted stores**
 
-Some stores sell junk. Red and black TENSTAR boards should be good as they arrived 6 months after the resistor fix.
+Some stores sell junk. Red and black TENSTAR boards are good as they arrived 6 months after the resistor factory fix.
 
 * 2025-02-27: [WCMCU](https://aliexpress.ru/item/1005006343285322.html) and [A+A+A](https://aliexpress.ru/item/1005007383270623.html) stores sell 1.6mm PCBs with wrong (1.2mm) connectors - [[1](https://t.me/klavaorgwork/716705)] (30 pcs batch), [[2](https://t.me/klavaorgwork/712443)], [[3](https://discord.com/channels/719497620560543766/1157825408130101349/1344675564857983090)].
 
