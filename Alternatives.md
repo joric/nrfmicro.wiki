@@ -117,7 +117,7 @@ Features the same schematics and the same SMD antenna as on the old model it's j
 ![IMG_4988](https://github.com/user-attachments/assets/7d8bface-6e23-4683-b79e-dbee0c45aacf)
 </details>
 
-They were manufactured way after the resistor factory fix (6 months later) so they shouldn't have the leak issue.
+They were manufactured way after the resistor factory-fix (6 months later) so they shouldn't have the leak issue.
 
 ### 52840nano
 
