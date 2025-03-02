@@ -85,7 +85,7 @@ Also colors are messed up. Rapid blinking is charger LED (supposed to be red), s
 </details>
 
 <details>
-<summary>More pictures (click to expand)</summary>
+<summary>Seller's description and pictures (click to expand)</summary>
 
 ![Sbd991c4c0fa24292818ae72e4d1f8cb6g](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/295010700-fceee5d3-37af-42c8-9759-53afc24bb667.jpg)
 
