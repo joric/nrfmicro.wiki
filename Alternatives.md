@@ -56,7 +56,7 @@ The problematic resistor (5.6K in earlier batches):
 Desolder resistor on the picture or replace it with 10M (see n!n 2 schematics for reference). It works fine without the resistor (it's to enable VCC out when the power control pin is uninitialized, i.e. only during the boot time). Desoldering or replacing the resistor brings quiescent current from over 700uA to under 20uA. Later batches already have it fixed and replaced with 10M. 
 
 <details>
-<summary>Issue fixes and updates (click to expand)</summary>
+<summary>More issue fixes and updates (click to expand)</summary>
 
 * August 2024 revision has a new LDO. It's either RT9013-33GB or TP2028-3.3YN5G.
 
