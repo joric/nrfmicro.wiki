@@ -53,7 +53,7 @@ The problematic resistor:
 
 ![image](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/275300159-61df41cd-d453-45be-ab43-694896cd5dce.png)
 
-Desoldering the resistor brings quiescent current from over 700uA to under 20uA. Desolder resistor on the picture and/or replace it with 10M (see n!n 2 schematics for reference). Later batches already have it fixed and replaced with 10M.
+Desoldering the resistor brings quiescent current from over 700uA to under 20uA. Desolder resistor on the picture and/or replace it with 10M (see n!n 2 schematics for reference). Later batches already have it fixed and replaced with 10M. It's confirmed to work fine without the resistor (it's there to enable LDO by default when the power control pin is uninitialized, i.e. only during the boot time).
 
 <details>
 <summary>Issue fixes and updates (click to expand)</summary>
@@ -64,14 +64,13 @@ Desoldering the resistor brings quiescent current from over 700uA to under 20uA.
 ---|---|---
 ![photo_2024-08-30_02-22-27](https://github.com/user-attachments/assets/565312c2-2e82-47ea-9d84-0697b55f38a4)|![-2147483648_-213062](https://github.com/user-attachments/assets/41629ddb-07e7-40d5-962f-004e80d23a8b)|![photo_2024-08-30_02-25-08](https://github.com/user-attachments/assets/405f3af7-8ce2-4953-b4ee-e36011abca44)
 
-
 * April 2024 revision has 10M pull-up resistor, no leak issues anymore (see [ZMK discord](https://discord.com/channels/719497620560543766/1157825408130101349/1228533671972311060))
 
 Why the resistor leaks? Because when VCC cut-off is enabled and power control pin is set to GND (zero) it pulls down VDDH to GND.
 
 It's possible to reduce leak by replacing the pull-up resistor. Old revision reused 5.6K CC resistors to save on parts, see https://t.me/devAlphaSierra/460 (also see ZMK discord [here](https://discord.com/channels/719497620560543766/1157825408130101349/1168742350680494101)). 
 
-It is about 3.6V/5.6K ~ 0.650 mA just from this resistor alone. It's confirmed to work fine without the resistor (it's there to prevent floating and enable LDO by default when the power control pin is uninitialized). 10M resistor works too (lower current, same voltage) it only affects gate saturation time (t=R*C), which is negligent (picoseconds), leak will be 3.6V/10M ~ 0.36 uA.
+It is about 3.6V/5.6K ~ 0.650 mA just from this resistor alone. 10M resistor works too (lower current, same voltage) it only affects gate saturation time (t=R*C), which is negligent (picoseconds), leak will be 3.6V/10M ~ 0.36 uA.
 
 Piece of the original schematics ([discord](https://discord.com/channels/719497620560543766/1157825408130101349/1175776962644557864), [forum](https://chat.nologo.tech/d/80/5)), it's the original resolution:
 
