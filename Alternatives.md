@@ -100,11 +100,9 @@ High resolution photos of the board:
 ### SuperMini NRF52840 Red
 
 <details>
-<summary>Red Superminis spotted in the wild (click to expand)</summary>
+<summary>2024-09-24 Red Superminis spotted in the wild (click to expand)</summary>
 
-Update 2024-09-24: new Red Superminis ([Discord](https://discord.com/channels/719497620560543766/1157825408130101349/1289856727759716363)):
-
-_Last two Superminis I bought from Tenstar had the 10M resistors (battery performance while in deep sleep was ok, I didn’t measure resistance though), so I think the chances are pretty high._
+_Last two Superminis I bought from Tenstar had the 10M resistors (battery performance while in deep sleep was ok, I didn’t measure resistance though), so I think the chances are pretty high._ ([Discord](https://discord.com/channels/719497620560543766/1157825408130101349/1289856727759716363))
 
 * https://aliexpress.ru/item/1005007738886550.html
 * https://aliexpress.ru/item/1005008099333183.html
