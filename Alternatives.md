@@ -53,7 +53,7 @@ The problematic resistor (5.6K in earlier batches):
 
 ![image](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/275300159-61df41cd-d453-45be-ab43-694896cd5dce.png)
 
-Desolder resistor on the picture or replace it with 10M (see n!n 2 schematics for reference). It works fine without the resistor (it's to enable VCC out when the power control pin is uninitialized, i.e. mostly during the boot time). Desoldering or replacing the resistor brings quiescent current from over 700uA to under 20uA. Later batches already have it fixed and replaced with 10M. 
+Desolder resistor on the picture or replace it with 10M (see n!n 2 schematics for reference). It works fine without the resistor (it's to enable VCC out when the power control pin is uninitialized, mostly during the boot time). Desoldering or replacing the resistor brings quiescent current from over 700uA to under 20uA. Later batches already have it fixed and replaced with 10M. 
 
 <details>
 <summary>More issue fixes and updates (click to expand)</summary>
