@@ -115,7 +115,7 @@ Features the same schematics and the same SMD antenna as on the old model it's j
 ![IMG_4988](https://github.com/user-attachments/assets/7d8bface-6e23-4683-b79e-dbee0c45aacf)
 </details>
 
-2024-03-02: Red boards reportedly have 500k resistors the leak is practically zero (3.3V/500Ohm = ~6uA) ([discord](https://discord.com/channels/719497620560543766/1157825408130101349/1345797649361535067)).
+2024-03-02: Red boards reportedly have 500k resistors so there is no leak (3.3V/500Ohm = ~6uA) ([discord](https://discord.com/channels/719497620560543766/1157825408130101349/1345797649361535067)).
 
 ### 52840nano
 
