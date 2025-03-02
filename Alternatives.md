@@ -61,7 +61,7 @@ The problematic resistor:
 </details>
 
 <details>
-<summary>Issue fixes, updates, and documents (click to expand)</summary>
+<summary>Issue fixes and updates (click to expand)</summary>
 
 * August 2024 revision has a new LDO. It's either RT9013-33GB or TP2028-3.3YN5G.
 
