@@ -54,13 +54,6 @@ The problematic resistor:
 ![image](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/275300159-61df41cd-d453-45be-ab43-694896cd5dce.png)
 
 <details>
-<summary>Seller's description in a single picture (click to expand)</summary>
-
-![Sbd991c4c0fa24292818ae72e4d1f8cb6g](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/295010700-fceee5d3-37af-42c8-9759-53afc24bb667.jpg)
-
-</details>
-
-<details>
 <summary>Issue fixes and updates (click to expand)</summary>
 
 * August 2024 revision has a new LDO. It's either RT9013-33GB or TP2028-3.3YN5G.
@@ -89,12 +82,20 @@ Got my 2 boards November 30, 2023 ([image](https://github-production-user-asset-
 
 Also colors are messed up. Rapid blinking is charger LED (supposed to be red), slow blinking is user LED (supposed to be blue [video](https://github.com/joric/nrfmicro/assets/852547/4e38f0fe-e59a-4019-854e-fe07597272c2)). You could swap the LEDs using a hotplate or a soldering iron, preserving the polarity.
 
+</details>
+
+<details>
+<summary>Seller's description and other pictures (click to expand)</summary>
+
+![Sbd991c4c0fa24292818ae72e4d1f8cb6g](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/295010700-fceee5d3-37af-42c8-9759-53afc24bb667.jpg)
+
 High resolution photos of the board:
 
 * https://imgur.com/a/WVsA1NP
 * https://imgur.com/a/s3ZNuny
 
 </details>
+
 
 ### SuperMini NRF52840 Red
 
