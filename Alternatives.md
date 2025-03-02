@@ -53,7 +53,7 @@ The problematic resistor:
 
 ![image](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/275300159-61df41cd-d453-45be-ab43-694896cd5dce.png)
 
-Desoldering the resistor brings quiescent current from over 700uA to under 20uA. Desolder resistor on the picture and/or replace it with 10M (n!n 2 schematics for reference). Later batches already have it fixed and replaced with 10M.
+Desoldering the resistor brings quiescent current from over 700uA to under 20uA. Desolder resistor on the picture and/or replace it with 10M (see n!n 2 schematics for reference). Later batches already have it fixed and replaced with 10M.
 
 <details>
 <summary>Issue fixes and updates (click to expand)</summary>
