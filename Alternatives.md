@@ -23,8 +23,6 @@ _Many people have also observed issues with the 32.768kHz crystal. If you recogn
 
 **Blacklisted stores**
 
-Some stores sell junk. Red and black TENSTAR boards should be good as they arrived 6 months after the resistor factory-fix.
-
 * 2025-02-27: [WCMCU](https://aliexpress.ru/item/1005006343285322.html) and [A+A+A](https://aliexpress.ru/item/1005007383270623.html) stores sell 1.6mm PCBs with wrong (1.2mm) connectors - [[1](https://t.me/klavaorgwork/716705)] (30 pcs batch), [[2](https://t.me/klavaorgwork/712443)], [[3](https://discord.com/channels/719497620560543766/1157825408130101349/1344675564857983090)].
 
 AKA "ProMicro NRF52840" since 28 Sep 2023, see https://www.nologo.tech/product/otherboard/NRF52840.html
@@ -117,7 +115,7 @@ Features the same schematics and the same SMD antenna as on the old model it's j
 ![IMG_4988](https://github.com/user-attachments/assets/7d8bface-6e23-4683-b79e-dbee0c45aacf)
 </details>
 
-They were manufactured way after the resistor factory-fix (6 months later) so they shouldn't have the leak issue.
+Some red board batches reportedly still have the resistor issue despite they arrived 6 months after the resistor fix ([discord](https://discord.com/channels/719497620560543766/1157825408130101349/1345797649361535067)).
 
 ### 52840nano
 
