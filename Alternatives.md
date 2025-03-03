@@ -712,6 +712,16 @@ I don't quite know how to call it (name pending) it's also called SuperMini NRF5
 ![S45d49603df694fcdbb6da829e60e1c13j](https://github.com/joric/nrfmicro/assets/852547/aff60d45-6c29-40dc-9d7a-35b80324fccb)
 ![S82aa3c8d07784c10b9c2ef50d044606dv](https://github.com/joric/nrfmicro/assets/852547/0292a34c-c31a-450a-9a93-490e727d07d4)
 
+### MINI nRF52840
+
+Spotted in the wild 2025-03-04
+
+* https://aliexpress.ru/item/1005008563470913.html
+
+Looks like SuperMini NRF52840 Zero but the pinout is more XIAO-like. Features QSPI flash.
+
+![mini-nrf52840](https://github.com/user-attachments/assets/aafc4d0e-abed-41e9-9851-dc4857aadd26)
+
 ### Adafruit ItsyBitsy nRF52840 Express
 
 * https://www.adafruit.com/product/4481
