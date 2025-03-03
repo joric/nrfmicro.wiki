@@ -716,9 +716,10 @@ I don't quite know how to call it (name pending) it's also called SuperMini NRF5
 
 Spotted in the wild 2025-03-04
 
-* https://aliexpress.ru/item/1005008563470913.html
+* https://aliexpress.com/item/1005008563470913.html
+* https://aliexpress.com/store/1102351032 (UICPAL store)
 
-Looks like SuperMini NRF52840 Zero but the pinout is more XIAO-like. Features QSPI flash.
+A cheap XIAO clone by UICPAL. Looks like SuperMini NRF52840 Zero but the pinout is from XIAO. Features QSPI flash.
 
 ![mini-nrf52840](https://github.com/user-attachments/assets/aafc4d0e-abed-41e9-9851-dc4857aadd26)
 
