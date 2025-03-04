@@ -7,6 +7,8 @@
 <details>
 <summary>This is the best value, but may have reliability issues (click to expand)</summary>
 
+<hr/>
+
 (By xudongz, from [ZMK Discord](https://discord.com/channels/719497620560543766/763848253996793856/1288510756249407564))
 
 _I've purchased plenty of [Supermini boards](https://github.com/joric/nrfmicro/wiki/Alternatives#supermini-nrf52840) that I use for development but I would never trust them for use on a real keyboard. The working theory is that they're so cheap because they're using salvaged parts. You're essentially playing Russian roulette with whether they'll be functional on arrival, and whether they'll fail unexpectedly in the future. I ordered a couple last week and they came with chips that were manufactured in 2018 (evident by the 18XXXX on the third line of the chip)._
@@ -14,6 +16,8 @@ _I've purchased plenty of [Supermini boards](https://github.com/joric/nrfmicro/w
 _On this particular unit, the current leak has been fixed. Another unit from a few weeks ago still had the same leak problem. Generally you don't know which batch your order is coming from._
 
 _Many people have also observed issues with the 32.768kHz crystal. If you recognize that the crystal is problematic, it's easy to fix with a [small firmware change](https://zmk.dev/docs/troubleshooting/connection-issues#mitigating-a-faulty-oscillator). However the issue there is that when it's not working, there aren't obvious signs that it's the crystal aside from being told by someone here on Discord._
+
+<hr/>
 
 </details>
 
