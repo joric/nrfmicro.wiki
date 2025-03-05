@@ -15,7 +15,7 @@ _On this particular unit, the current leak has been fixed. Another unit from a f
 
 _Many people have also observed issues with the 32.768kHz crystal. If you recognize that the crystal is problematic, it's easy to fix with a [small firmware change](https://zmk.dev/docs/troubleshooting/connection-issues#mitigating-a-faulty-oscillator). However the issue there is that when it's not working, there aren't obvious signs that it's the crystal aside from being told by someone here on Discord._
 
--- @xudongz, [ZMK Discord](https://discord.com/channels/719497620560543766/763848253996793856/1288510756249407564)
+-- @xudongz ([discord](https://discord.com/channels/719497620560543766/763848253996793856/1288510756249407564))
 
 <hr/>
 
