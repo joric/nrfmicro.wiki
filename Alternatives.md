@@ -99,7 +99,7 @@ Got my 2 boards November 30, 2023 ([image](https://github-production-user-asset-
 
 Also colors are messed up. Rapid blinking is charger LED (supposed to be red), slow blinking is user LED (supposed to be blue [video](https://github.com/joric/nrfmicro/assets/852547/4e38f0fe-e59a-4019-854e-fe07597272c2)). You could swap the LEDs using a hotplate or a soldering iron, preserving the polarity.
 
-* 2025-03-06 got controllers from TENSTAR. Good silk. 600K Resistors. Swapped LEDs. ([Telegram](https://t.me/klavaorgwork/719376)).
+* 2025-03-06 got black controllers from TENSTAR. Good silk. 600K Resistors. Swapped LEDs. ([Telegram](https://t.me/klavaorgwork/719376)).
 
 Front | Back
 ------|-----
