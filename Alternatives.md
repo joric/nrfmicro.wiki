@@ -60,6 +60,18 @@ The problematic resistor (5.6K in earlier batches). Setting the power pin to 0 e
 Desolder resistor on the picture or replace it with 10M. It works fine without the resistor (it's there to pull VCC control pin up when it is uninitialized, so it mostly matters during boot time). Desoldering or replacing the resistor brings quiescent current from over 700uA to under 20uA. Later batches already have it replaced with 10M. 
 
 <details>
+<summary>Seller's description and pictures (click to expand)</summary>
+
+![Sbd991c4c0fa24292818ae72e4d1f8cb6g](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/295010700-fceee5d3-37af-42c8-9759-53afc24bb667.jpg)
+
+High resolution photos of the board:
+
+* https://imgur.com/a/WVsA1NP
+* https://imgur.com/a/s3ZNuny
+
+</details>
+
+<details>
 <summary>More issue fixes and updates (click to expand)</summary>
 
 * August 2024 revision has a new LDO. It's either RT9013-33GB or TP2028-3.3YN5G.
@@ -87,20 +99,13 @@ Got my 2 boards November 30, 2023 ([image](https://github-production-user-asset-
 
 Also colors are messed up. Rapid blinking is charger LED (supposed to be red), slow blinking is user LED (supposed to be blue [video](https://github.com/joric/nrfmicro/assets/852547/4e38f0fe-e59a-4019-854e-fe07597272c2)). You could swap the LEDs using a hotplate or a soldering iron, preserving the polarity.
 
-</details>
+* 2025-03-06 got controllers from TENSTAR. Good silk. 600K Resistors. Swapped LEDs. ([Telegram](https://t.me/klavaorgwork/719376)).
 
-<details>
-<summary>Seller's description and pictures (click to expand)</summary>
-
-![Sbd991c4c0fa24292818ae72e4d1f8cb6g](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/295010700-fceee5d3-37af-42c8-9759-53afc24bb667.jpg)
-
-High resolution photos of the board:
-
-* https://imgur.com/a/WVsA1NP
-* https://imgur.com/a/s3ZNuny
+Front | Back
+------|-----
+![front](https://github.com/user-attachments/assets/4bc130af-d80e-4d19-9b74-c8f837900877)|![back](https://github.com/user-attachments/assets/464b85df-043e-4e6a-a533-05788d415119)
 
 </details>
-
 
 ### SuperMini NRF52840 Red
 
