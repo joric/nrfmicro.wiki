@@ -124,7 +124,7 @@ Features the same schematics and the same SMD antenna as on the old model it's j
 ![IMG_4988](https://github.com/user-attachments/assets/7d8bface-6e23-4683-b79e-dbee0c45aacf)
 </details>
 
-2025-03-02: Red boards reportedly have 500k resistors so there is almost no leak (3.3V/500k = ~6uA) ([discord](https://discord.com/channels/719497620560543766/1157825408130101349/1345797649361535067)).
+2025-03-02: Black/Red TENSTAR boards reportedly have 500k+ resistors so there is almost no leak (3.3V/500k = ~6uA) ([discord](https://discord.com/channels/719497620560543766/1157825408130101349/1345797649361535067)).
 
 ### 52840nano
 
