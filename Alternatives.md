@@ -55,7 +55,7 @@ Official schematics (2024-09-29, from https://chat.nologo.tech/d/80/14):
 * LED colors are swapped, RED is Bluetooth (user LED), BLUE is charger, should be vice-versa. Still an issue at June 2024.
 * ~~Higher leak than nin/nrfmicro, 700uA with VCC off vs 20uA. (wrong pull-up resistor, see [reddit](https://www.reddit.com/r/crkbd/comments/16teax1/supermini_nrf52840_development_board_compatible/))~~ ([factory-fixed in Apr 2024](https://discord.com/channels/719497620560543766/1157825408130101349/1228533671972311060)).
 
-Earlier batches had 5.6K resistor. Setting the power pin to GND resulted in 700 uA leak (n!n schematics for reference):
+Earlier batches had 5.6K resistor instead of 10M. Setting the power pin to GND resulted in 700 uA leak (n!n schematics for reference):
 
 ![image](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/275300159-61df41cd-d453-45be-ab43-694896cd5dce.png)
 
