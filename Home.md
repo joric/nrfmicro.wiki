@@ -11,7 +11,7 @@ Also check out [Jorne](https://github.com/joric/jorne/wiki) (wiki), [Jorian 840]
 Buy two [[Superminis NRF52840|Alternatives#supermini-nrf52840]] - they are cheaper and better than nRFMicro. Get two [[301230 batteries|Batteries#301230]] - they fit under the controller and last for weeks. Order two [Jorne](https://github.com/joric/jorne/wiki) PCBs, get your order from mail. Left half is central (connects to computer), right half is peripheral (connects to central). [[ZMK]] firmware supports both wireless (BT/RF) and wired (USB) modes.
 
 * Drop-in replacement means don't modify the keyboard, and B+/B- are the same pins as RAW/GND (on all controllers).
-* TRRS cable routes out 3.3V, but it doesn't support charging (needs 4.2V), use USB-C connectors for charging.
+* TRRS cable can provide 3.3V, but it doesn't support charging (needs 4.2V), use USB-C connectors for charging.
 
 ## Pictures
 
