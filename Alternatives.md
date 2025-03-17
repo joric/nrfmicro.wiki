@@ -1289,7 +1289,7 @@ TL;DR: it didn't go well, there were complaints about reception and signal inter
 
 </details>
 
-#### Aliexpess Corne
+#### WCorne 2.4G
 
 Looks like nRF51822 but with a small receiver, i'm almost sure that receiver is nRF24LU1+ based.
 
