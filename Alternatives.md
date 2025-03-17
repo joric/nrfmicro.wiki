@@ -1297,7 +1297,7 @@ _CORNE V4 2.4G Wireless MX Mechanical Keyboard Hot-swappable Split Ergonomic 46 
 
 * https://aliexpress.ru/item/1005008130501852.html
 
-Tey usually don't open source that. but it looks interesting. especially for the price. I could put [bluetosis](https://github.com/oric/bluetosis) there but I'm just wondering how to fit VIAL +  Gazell/whatever + QMK (?) onto nRF24LU1+ receiver I don't have code for that that's for sure.
+They usually don't open source that. but it looks interesting. especially for the price. I could put [bluetosis](https://github.com/oric/bluetosis) there but I'm just wondering how to fit VIAL +  Gazell/whatever + QMK (?) onto nRF24LU1+ receiver I don't have code for that that's for sure.
 
 Front | Back
 ---|---
