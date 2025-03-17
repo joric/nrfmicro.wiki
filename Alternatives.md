@@ -1301,7 +1301,7 @@ Tey usually don't open source that. but it looks interesting. especially for the
 
 Front | Back
 ---|---
-![cv4-front](https://github.com/user-attachments/assets/9cae8872-7266-42ff-ac52-09650fccdec6) | ![cv4-back](https://github.com/user-attachments/assets/e9179c11-659f-4e7c-ad81-7717f6ca595c)
+![front](https://github.com/user-attachments/assets/1b55756a-db3b-4e47-868a-83c702ff9a32) | ![back](https://github.com/user-attachments/assets/26dac7b5-7a69-428a-bcbe-46bff2e1f099)
 
 ## References
 
