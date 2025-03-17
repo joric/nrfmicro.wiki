@@ -1291,9 +1291,9 @@ TL;DR: it didn't go well, there were complaints about reception and signal inter
 
 #### W-Corne
 
-Looks like nRF51822 but with a small receiver, i'm almost sure that receiver is nRF24LU1+ based.
-
 _CORNE V4 2.4G Wireless MX Mechanical Keyboard Hot-swappable Split Ergonomic 46 key Layout Support VIAL Software Key Mapping_
+
+Uses nRF51822 for the halves but comes with a small receiver dongle, probably nRF24LU1+ based.
 
 * https://aliexpress.ru/item/1005008130501852.html
 * https://www.reddit.com/r/ErgoMechKeyboards/comments/1h6lxl8/corne_v4_24g_wireless_with_vial/mayb4mf/
