@@ -1289,7 +1289,7 @@ TL;DR: it didn't go well, there were complaints about reception and signal inter
 
 </details>
 
-#### WCorne 2.4G
+#### W-Corne
 
 Looks like nRF51822 but with a small receiver, i'm almost sure that receiver is nRF24LU1+ based.
 
