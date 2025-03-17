@@ -1289,7 +1289,7 @@ TL;DR: it didn't go well, there were complaints about reception and signal inter
 
 </details>
 
-#### W-Corne
+#### WCorne
 
 _CORNE V4 2.4G Wireless MX Mechanical Keyboard Hot-swappable Split Ergonomic 46 key Layout Support VIAL Software Key Mapping_
 
