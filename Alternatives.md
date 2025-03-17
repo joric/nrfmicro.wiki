@@ -1289,6 +1289,20 @@ TL;DR: it didn't go well, there were complaints about reception and signal inter
 
 </details>
 
+### Corne V4 2.4G
+
+Looks like nRF51822 but with a small receiver, i'm almost sure that receiver is nRF24LU1+ based.
+
+_CORNE V4 2.4G Wireless MX Mechanical Keyboard Hot-swappable Split Ergonomic 46 key Layout Support VIAL Software Key Mapping_
+
+* https://aliexpress.ru/item/1005008130501852.html
+
+Tey usually don't open source that. but it looks interesting. especially for the price. I could put [bluetosis](https://github.com/oric/bluetosis) there but I'm just wondering how to fit VIAL +  Gazell/whatever + QMK (?) onto nRF24LU1+ receiver I don't have code for that that's for sure.
+
+Front | Back
+---|---
+![cv4-front](https://github.com/user-attachments/assets/9cae8872-7266-42ff-ac52-09650fccdec6) | ![cv4-back](https://github.com/user-attachments/assets/e9179c11-659f-4e7c-ad81-7717f6ca595c)
+
 ## References
 
 * https://www.nordicsemi.com/Software-and-tools/3rd-Party/3rd-party-modules
