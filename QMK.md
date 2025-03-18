@@ -315,6 +315,8 @@ nRFMicro 1.1 vs QMK nrf52 - RGB Sync
 
 ## BMPAPI
 
+**Do not use that. That isn't even a proof of concept, it simply doesn't work at the moment.**
+
 This API is specific to the closed source bootloader for the Japanese board, "BLE-Micro-Pro" by sekigon. If you're not interested in reverse-engineering this board and its bootloader just skip this chapter, use [[ZMK]] or [[QMK]] instead.
 
 BMPAPI stands for BLE-Micro-Pro API. My open source version **doesn't work** for now, see [[ZMK]] or [[QMK]] for the working stuff.
@@ -669,7 +671,7 @@ Clean and build the project again to use the updated linker script, open the .ma
 
 ### QMK as a library
 
-All that could be much easier if instead of trying to be an OS, QMK could be a standalone library that reads layouts, parses keyboard matrix and outputs keycodes. There's a setup that tries to use QMK as a library (QMK hardware platform is still the same), but I don't really know its current state, from the look of it it's kind of stalled and wasn't updated for 2 years.
+All that could be much easier if instead of trying to be an OS, QMK could be a standalone library that reads layouts, parses keyboard matrix and outputs keycodes. There's a setup that tries to use QMK as a library (QMK hardware platform is still the same), but I don't really know its current state, from the look of it it's kind of stalled and wasn't updated for many years.
 
 * https://github.com/jackhumbert/qmk_firmware_embeded
 
