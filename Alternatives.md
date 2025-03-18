@@ -1303,7 +1303,7 @@ Uses nRF51822 for the halves but comes with a small receiver dongle, probably nR
 
 * https://aliexpress.ru/item/1005008130501852.html
 
-Looks like it uses classic Mitosis scheme but with a small receiver. A reddit user found a matching name, there's even a github but it is for the nRF51822-based receiver coupled with STM32, so the actual firmware is still kind of questionnable. It doesn't seem like hardware is matching (see [#3](https://github.com/KeyClicks/Split-Keyboard/issues/3)). 
+Looks like it uses classic Mitosis scheme but with a small receiver. A reddit user found a matching name, there's even a github but it is for the nRF51822-based receiver coupled with STM32, not nRF24LU1+ so the actual firmware is still kind of questionnable. It doesn't seem like hardware is matching (see [#3](https://github.com/KeyClicks/Split-Keyboard/issues/3)). 
 
 * https://www.reddit.com/r/ErgoMechKeyboards/comments/1h6lxl8/corne_v4_24g_wireless_with_vial/mayb4mf/
 * https://docs.keyclicks.ca/w-keyboards/w-corne
