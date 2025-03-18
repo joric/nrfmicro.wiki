@@ -121,7 +121,7 @@ Features the same schematics and the same SMD antenna as on the old model it's j
 </details>
 
 <details>
-<summary>2025-03-06 got black controllers from TENSTAR. 600K Resistors. (click to expand)</summary>
+<summary>2025-03-06 Black TENSTAR boards. 600K Resistors. (click to expand)</summary>
 
 Black TENSTAR boards feature 600K resistors. LED's are still swapped though ([Telegram](https://t.me/klavaorgwork/719376)).
 
@@ -129,9 +129,10 @@ Front | Back
 ------|-----
 ![front](https://github.com/user-attachments/assets/4bc130af-d80e-4d19-9b74-c8f837900877)|![back](https://github.com/user-attachments/assets/464b85df-043e-4e6a-a533-05788d415119)
 
+2025-03-02: Black/Red TENSTAR boards have 500k+ resistors so there is almost no leak (3.3V/500k = ~6uA) ([discord](https://discord.com/channels/719497620560543766/1157825408130101349/1345797649361535067)).
+
 </details>
 
-2025-03-02: Black/Red TENSTAR boards have 500k+ resistors so there is almost no leak (3.3V/500k = ~6uA) ([discord](https://discord.com/channels/719497620560543766/1157825408130101349/1345797649361535067)).
 
 ### 52840nano
 
