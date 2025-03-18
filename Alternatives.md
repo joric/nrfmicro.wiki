@@ -101,12 +101,6 @@ Got my 2 boards November 30, 2023 ([image](https://github-production-user-asset-
 
 Also colors are messed up. Rapid blinking is charger LED (supposed to be red), slow blinking is user LED (supposed to be blue [video](https://github.com/joric/nrfmicro/assets/852547/4e38f0fe-e59a-4019-854e-fe07597272c2)). You could swap the LEDs using a hotplate or a soldering iron, preserving the polarity.
 
-* 2025-03-06 got black controllers from TENSTAR. Good silk. 600K Resistors. Swapped LEDs. ([Telegram](https://t.me/klavaorgwork/719376)).
-
-Front | Back
-------|-----
-![front](https://github.com/user-attachments/assets/4bc130af-d80e-4d19-9b74-c8f837900877)|![back](https://github.com/user-attachments/assets/464b85df-043e-4e6a-a533-05788d415119)
-
 </details>
 
 ### SuperMini NRF52840 Red
@@ -124,6 +118,17 @@ Ships in bulks, 2 pcs for $5.34, 4 pcs for $10.68 (~$2.67 a piece). Shipping may
 Features the same schematics and the same SMD antenna as on the old model it's just red on red.
 
 ![IMG_4988](https://github.com/user-attachments/assets/7d8bface-6e23-4683-b79e-dbee0c45aacf)
+</details>
+
+<details>
+<summary>2025-03-06 got black controllers from TENSTAR. 600K Resistors. (click to expand)</summary>
+
+Black TENSTAR boards feature 600K resistors. LED's are still swapped though ([Telegram](https://t.me/klavaorgwork/719376)).
+
+Front | Back
+------|-----
+![front](https://github.com/user-attachments/assets/4bc130af-d80e-4d19-9b74-c8f837900877)|![back](https://github.com/user-attachments/assets/464b85df-043e-4e6a-a533-05788d415119)
+
 </details>
 
 2025-03-02: Black/Red TENSTAR boards have 500k+ resistors so there is almost no leak (3.3V/500k = ~6uA) ([discord](https://discord.com/channels/719497620560543766/1157825408130101349/1345797649361535067)).
