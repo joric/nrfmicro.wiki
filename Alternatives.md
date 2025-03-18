@@ -1248,7 +1248,7 @@ Not a hardware but rather nRF51822 firmware that supports both Bluetooth host an
 
 ![bluetosis](https://repository-images.githubusercontent.com/144367289/d28ddb00-1761-11ea-96f8-3e8996c8989d)
 
-### Logitech Unifying Receiver
+### RF Receiver
 
 DISCLAIMER: I do not recommend any of that, there's [[ZMK]] dongle setup (nRF52-based) if you want a receiver for some reason.
 
