@@ -1315,7 +1315,7 @@ Front | Back
 
 #### Keychron
 
-Keychron somehow managed to introduce 24G protocol in ZMK but it was not merged into master at the time. It links `lib_nrf_esb_24G.a` ([ESB](https://docs.nordicsemi.com/bundle/ncs-latest/page/nrf/protocols/esb/index.html) is Enhanced ShockBurst, Nordic protocol used by Logitech).
+Keychron somehow managed to introduce 24G protocol in ZMK but it was not merged into master at the time. It links `lib_nrf_esb_24G.a` apparently as a binary blob ([ESB](https://docs.nordicsemi.com/bundle/ncs-latest/page/nrf/protocols/esb/index.html) is Enhanced ShockBurst, Nordic protocol used by Logitech).
 
 * https://github.com/Keychron/zmk/tree/keychron_bpro/app/src/24G
 * https://github.com/Keychron/zmk/blob/keychron_bpro/app/boards/shields/keychron/keychron.zmk.yml
