@@ -8,7 +8,7 @@ This is a DIY drop-in Pro Micro controller replacement for converting wired Pro 
 Also check out [Jorne](https://github.com/joric/jorne/wiki) (wiki), [Jorian 840](https://github.com/krikun98/jorian840) and [Skean](https://github.com/krikun98/Skean) ([E73](https://github.com/joric/nrfmicro/wiki/Alternatives#e73)-based), [Dao Choc BLE](https://github.com/yumagulovrn/dao-choc-ble) ([MS88SF2](https://github.com/joric/nrfmicro/wiki/Alternatives#ms88sf2)-based), and [wEnki44](https://github.com/aroum/wEnki44) ([Holyiot](https://github.com/joric/nrfmicro/wiki/Alternatives#holyiot-yj-18010)-based).
 
 ## TL;DR
-Buy two [[Superminis NRF52840|Alternatives#supermini-nrf52840]] - they are cheaper and better than nRFMicro. Buy two [[301230 batteries|Batteries#301230]] - they fit under the controller and last for weeks. Order two [Jorne](https://github.com/joric/jorne/wiki) PCBs, get your order from mail. Left half is central (connects to computer), right half is peripheral (connects to central). [[ZMK]] firmware supports both wireless (BT/RF) and wired (USB) modes.
+Buy two [[Superminis NRF52840|Alternatives#supermini-nrf52840]] - they are cheaper and better than nRFMicro. Buy two [[301230 batteries|Batteries#301230]] - they fit under the controller and last for weeks. Order two [Jorne](https://github.com/joric/jorne/wiki) PCBs, get your order from mail. [[ZMK]] firmware supports both wireless (BT/RF) and wired (USB) modes. Left half is central (connects to computer), right half is peripheral (connects to central). 
 
 * Drop-in replacement means you don't modify the keyboard (B+/B- are doubled as RAW/GND on all wireless controllers).
 * TRRS cable can provide 3.3V, but doesn't support 4.2V for charging (you have to charge halves individually).
