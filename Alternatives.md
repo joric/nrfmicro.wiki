@@ -133,6 +133,7 @@ Front | Back
 
 </details>
 
+Red Superminis also feature updated LDO regulators marked S2LC (possibly ME6211) [[1](https://discord.com/channels/719497620560543766/763848253996793856/1357218949229449236)], [[2](https://www.reddit.com/r/esp32/comments/1j8cbjv/esp32_super_mini_board_series_what_low_dropout/)].
 
 ### 52840nano
 
