@@ -148,3 +148,4 @@ nRFMicro 1.2 with 1.6 mm PCB and midmount USB connector, shielding (on the last 
 * https://github.com/ebastler/zmk-designguide awesome wireless hardware documentation
 * https://kbd.news/Ripping-the-wires-out-of-relics-1800.html
 * https://mechdb.net/keyboards?controller=Pro%20Micro (Pro Micro-based keyboards, may be dead)
+* https://nick.winans.io/blog/nice-nano/ I Made a Million Dollar Product from My Dorm Room - Nick Winans
