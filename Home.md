@@ -11,7 +11,7 @@ Also see split keyboards with integrated BLE modules: [Jorian 840](https://githu
 Buy two [[Superminis NRF52840|Alternatives#supermini-nrf52840]] - they are cheaper and better than nRFMicro. Buy two [[301230 batteries|Batteries#301230]] - they fit under the controller and last for weeks. Order two [Jorne](https://github.com/joric/jorne/wiki) PCBs, get your order from mail. Use [[ZMK]] firmware, it supports both true wireless (BT/RF) and wired (USB) modes - left half is central (connects to computer), right half is peripheral (connects to central). 
 
 * Drop-in replacement means you don't modify the keyboard (RAW/GND pins are doubled as B+/B- pins on all controllers).
-* TRRS cable can provide 3.3V, but doesn't support 4.2V for charging (you have to charge halves individually).
+* TRRS cable can provide 3.3V to power the core, but doesn't support 4.2V for charging (you have to charge halves individually).
 
 ## Pictures
 
