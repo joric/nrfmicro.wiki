@@ -1245,7 +1245,7 @@ Written by me. Not a hardware but rather nRF51822 firmware that supports both Bl
 * https://github.com/joric/bluetosis
 * https://github.com/joric/bluetosis/wiki
 
-You can also try to finish my nrf51 QMK fork for nRF51822 MCUs:
+You can also try to finish my nrf51 QMK fork for nRF51822 MCUs but it never gets into upstream because QMK is shit scared of Nordic licensing terms.
 
 * https://github.com/joric/qmk/wiki/nrf5x
 
