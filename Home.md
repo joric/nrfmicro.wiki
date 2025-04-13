@@ -12,7 +12,7 @@ Buy two [[Superminis NRF52840|Alternatives#supermini-nrf52840]] - they are cheap
 
 * Drop-in replacement means you don't alter the keyboard (RAW/GND are doubled as B+/B- pads on top of the controller).
 * nRFMicro supports both true wireless (BT/RF) and wired (USB) modes, with TRRS cable to get 3.3V if there are no batteries.
-* TRRS cable can route 3.3V between the halves, but not the 4.2V charging voltage (you have to charge halves individually).
+* TRRS cable can route 3.3V between the halves, but not the 4.2V battery voltage (you have to charge halves individually).
 
 ## Pictures
 
