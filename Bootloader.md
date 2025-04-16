@@ -43,6 +43,8 @@ You will also need UART adapter but just once (to upgrade Bluepill to the Blackm
 
 Avoid STM32F103C6T6A-based bluepills (32K), buy STM32F103C8T6 (64K). See https://github.com/joric/nrfmicro/issues/61.
 
+Hook up A9 to RX pin, A10 to TX pin, as on the picture:
+
 ![](https://i.imgur.com/ds9N8w1.jpg)
 
 **If you build Blackmagic from scratch it needs to be stripped down to 64kb as [here](https://primalcortex.wordpress.com/2017/06/13/building-a-black-magic-debug-probe/) (only stm32f1 and nrf5x supported)**
