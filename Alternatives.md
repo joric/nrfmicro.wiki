@@ -59,6 +59,8 @@ Earlier batches had 5.6K pull-up resistor. Setting the power pin to GND resulted
 
 ![image](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/275300159-61df41cd-d453-45be-ab43-694896cd5dce.png)
 
+Why the resistor leaks? Because when VCC-cutoff is enabled and power control pin is set to GND (zero) it shorts VDDH to GND.
+
 Desolder resistor on the picture or replace it with 10M. It works fine without the resistor (it's there to pull VCC control pin up when it is uninitialized, so it mostly matters during boot time). Desoldering or replacing the resistor brings quiescent current from over 700uA to under 20uA. Later (post-April-2024) batches already have it replaced with 10M. 
 
 <details>
@@ -83,8 +85,6 @@ High resolution photos of the board:
 ![photo_2024-08-30_02-22-27](https://github.com/user-attachments/assets/565312c2-2e82-47ea-9d84-0697b55f38a4)|![-2147483648_-213062](https://github.com/user-attachments/assets/41629ddb-07e7-40d5-962f-004e80d23a8b)|![photo_2024-08-30_02-25-08](https://github.com/user-attachments/assets/405f3af7-8ce2-4953-b4ee-e36011abca44)
 
 * April 2024 revision has 10M pull-up resistor, no leak issues anymore (see [ZMK discord](https://discord.com/channels/719497620560543766/1157825408130101349/1228533671972311060))
-
-Why the resistor leaks? Because when VCC cut-off is enabled and power control pin is set to GND (zero) it pulls down VDDH to GND.
 
 It's possible to reduce leak by replacing the pull-up resistor. Old revision reused 5.6K CC resistors to save on parts, see https://t.me/devAlphaSierra/460 (also see ZMK discord [here](https://discord.com/channels/719497620560543766/1157825408130101349/1168742350680494101)). 
 
