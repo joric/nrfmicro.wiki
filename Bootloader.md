@@ -1,4 +1,4 @@
-Generic Bluetooth modules such as E73 usually sell blank so you have to write your own bootloader. They also come write-protection-locked so you have to remove protection (latest E73 batches are sometimes factory-unlocked).
+Generic Bluetooth modules such as E73 usually sell blank so you have to flash a bootloader. They also come write-protection-locked so you have to remove protection (latest E73 batches are sometimes factory-unlocked).
 Preassembled boards already have a bootloader (use double reset to open USB drive), so you may skip this and go to [[ZMK]].
 
 * **New!** An official nRFMicro VID/PID is 1209/5284 https://github.com/adafruit/Adafruit_nRF52_Bootloader/pull/342
