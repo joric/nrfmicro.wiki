@@ -129,7 +129,7 @@ Power up nRFMicro from USB-C, plug in your selected programmer into the same com
 
 ![](https://i.imgur.com/jxY1ke2.jpg)
 
-_Hook up A5 to SWC, B14 to SWD, to flash a bootloader using Blackmagic (both USBs must be powered from the same computer)_
+_Hook up A5 to SWC, B14 to SWD, to flash a bootloader using Blackmagic (both USBs must use the same computer)_
 
 ### Blackmagic
 
