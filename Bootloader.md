@@ -128,7 +128,7 @@ Power up nRFMicro from USB-C, plug in your selected programmer into the same com
 
 ![](https://i.imgur.com/jxY1ke2.jpg)
 
-_Hook up A5 to SWC, B14 to SWD as on the picture, to flash a bootloader onto nRFMicro via Bluepill_
+_Hook up A5 to SWC, B14 to SWD as on the picture, to flash a bootloader onto nRFMicro via Bluepill with Blackmagic_
 
 ### Blackmagic
 
