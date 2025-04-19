@@ -43,10 +43,6 @@ You will also need UART adapter but just once (to upgrade Bluepill to the Blackm
 
 Avoid STM32F103C6T6A-based bluepills (32K), buy STM32F103C8T6 (64K). See https://github.com/joric/nrfmicro/issues/61.
 
-![](https://i.imgur.com/ds9N8w1.jpg)
-
-_Set jumpers and hook up A9 to RX, A10 to TX, to flash Blackmagic firmware onto Bluepill (USB goes into the UART Module)_
-
 **If you build Blackmagic from scratch it needs to be stripped down to 64kb as [here](https://primalcortex.wordpress.com/2017/06/13/building-a-black-magic-debug-probe/) (only stm32f1 and nrf5x supported)**
 
 #### Downloads
@@ -92,6 +88,11 @@ Black Magic Probe (Firmware v1.6.1-267-g302ff20) (Hardware Version 0)
 Copyright (C) 2015  Black Sphere Technologies Ltd.                           
 License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
 ```
+
+![](https://i.imgur.com/ds9N8w1.jpg)
+
+_Set jumpers and hook up A9 to RX, A10 to TX, to flash Blackmagic firmware onto Bluepill (USB goes into the UART Module)_
+
 
 #### Possible issues
 
