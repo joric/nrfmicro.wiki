@@ -45,7 +45,7 @@ Avoid STM32F103C6T6A-based bluepills (32K), buy STM32F103C8T6 (64K). See https:/
 
 ![](https://i.imgur.com/ds9N8w1.jpg)
 
-_Hook up A9 to RX, A10 to TX as on the picture, to flash Blackmagic firmware onto Bluepill_
+_Hook up A9 to RX, A10 to TX as on the picture, to flash Blackmagic firmware onto Bluepill via UART Module_
 
 **If you build Blackmagic from scratch it needs to be stripped down to 64kb as [here](https://primalcortex.wordpress.com/2017/06/13/building-a-black-magic-debug-probe/) (only stm32f1 and nrf5x supported)**
 
@@ -128,7 +128,7 @@ Power up nRFMicro from USB-C, plug in your selected programmer into the same com
 
 ![](https://i.imgur.com/jxY1ke2.jpg)
 
-_Hook up A5 to SWC, B14 to SWD as on the picture, to flash a bootloader onto nRFMicro_
+_Hook up A5 to SWC, B14 to SWD as on the picture, to flash a bootloader onto nRFMicro via Bluepill_
 
 ### Blackmagic
 
