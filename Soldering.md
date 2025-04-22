@@ -180,6 +180,8 @@ Also there's a heater that costs 1/10 of MHP30, with a larger area (55x55mm), an
 
 ![Ae5a64807a25e4d898ad655c64a0e0b25c](https://github.com/joric/nrfmicro/assets/852547/c52bcb0c-5553-4d75-98dd-8e7dbb4fba73)
 
+Review: https://t.me/devAlphaSierra/497
+
 ## Solder and Flux
 
 * My solder: Indium 500g, 0.5 mm, 62% tin, 36% lead, 2% silver (SN62/PB36/AG2), FC-1087, NC-HF, made in USA.
