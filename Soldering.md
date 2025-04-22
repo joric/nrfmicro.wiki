@@ -174,13 +174,13 @@ Also there's a new Mini Hot Plate Preheater MHP50 from Miniware (50x50mm bed, fa
 
 Also there's a heater that costs 1/10 of MHP30, with a larger area (55x55mm), and it's pretty good (USB-C PD, costs $10):
 
+GDCPH review: https://t.me/devAlphaSierra/497
+
 * https://aliexpress.com/item/1005005982970654.html
 * https://youtu.be/ExcY5Aqhq5w
 * https://youtu.be/oJUh5mUzVkE
 
 ![Ae5a64807a25e4d898ad655c64a0e0b25c](https://github.com/joric/nrfmicro/assets/852547/c52bcb0c-5553-4d75-98dd-8e7dbb4fba73)
-
-Review: https://t.me/devAlphaSierra/497
 
 ## Solder and Flux
 
