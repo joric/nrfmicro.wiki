@@ -1,6 +1,6 @@
 Welcome to the nRFMicro wiki! Also check out my [Jorne Keyboard](https://github.com/joric/jorne/wiki) wiki.
 
-* **New!** https://nick.winans.io/blog/nice-nano/ I Made a Million Dollar Product from My Dorm Room
+* **New!** Blog post: https://nick.winans.io/blog/nice-nano/ (I Made a Million Dollar Product from My Dorm Room)
 
 nRFMicro is a DIY drop-in Pro Micro controller replacement for converting wired Pro Micro-based keyboards to true wireless.
 
