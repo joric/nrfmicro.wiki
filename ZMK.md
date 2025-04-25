@@ -2,7 +2,7 @@ ZMK is modern, open source [Zephyr](https://www.zephyrproject.org)-based wireles
 
 * https://zmkfirmware.dev (official site). Note that ZMK does not need Nordic softdevice.
 
-Halves link can be wired (since [#2766](https://github.com/zmkfirmware/zmk/pull/2766)), no dynamic switching though: https://zmk.dev/docs/config/split#wired-splits.
+Halves link can be wired (since [#2766](https://github.com/zmkfirmware/zmk/pull/2766)), no dynamic switching yet: https://zmk.dev/docs/config/split#wired-splits.
 
 ## TL;DR
 
