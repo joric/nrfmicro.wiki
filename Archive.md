@@ -456,12 +456,14 @@ A few ideas (in no particular order, no ETA):
 * 2019-04-03 - Assembled two pieces, see the [pictures](https://imgur.com/a/zUSlpPi).Charger via Type-C works (4.2V on the battery), voltage regulator works (3.3V on VCC), module autodetection works.
 * 2019-03-23 - Got PCB version 0.01 from the manufacturer (OSHPark)
 
+## Components
+
 This article is NOT about Bill of Materials, it's about component substitutes. See [[Releases]] article for BOM. Also see [[Soldering]].
 
 ![welcome](https://user-images.githubusercontent.com/852547/183291284-29a564aa-333b-44a5-8adb-f0035c38dde9.png)
 <br/>_Welcome to electronics! (1-wire SOT23 EEPROM actually exists, e.g. [AT21CS01](https://eu.mouser.com/datasheet/2/268/AT21CS01_AT21CS11_Serial_EEPROM_Unique_ID_Data_DS2-3048656.pdf))_
 
-## Codes
+### Codes
 
 This table helps to check part codes and spot a substitute part. Make sure that both package and description match.
 
@@ -497,7 +499,7 @@ Datasheet | Code | Package | Description | Comment | Aliexpress | nRFMicro
 
 * Aliexpress is mostly Vanxy store because of combined shipping (beware, he often ships LTC4054 as TP4054).
 
-## Substitutes
+### Substitutes
 
 Choose components with the largest forward current and smallest QC (leak), e.g. XC6220 is better than AP2112.
 
@@ -505,11 +507,11 @@ Choose components with the largest forward current and smallest QC (leak), e.g. 
 * 1N5819 Schottky diode (350 mA) is replaceable with 3A BAT60B (still heats up pretty substantially with 10+ RGB LEDs).
 * LTC4054 charger (600 mA) is replaceable with more reliable 500 mA MCP73831 (noname China vs USA Microchip).
 
-### Chargers
+#### Chargers
 
 Note that on charge complete the STAT pin on MCP73831 goes HIGH where as on MCP73832 it becomes High-Z (high impedance, i.e. it becomes disconnected). Hasu uses MCP73832 in his [HHKB controller](https://github.com/tmk/HHKB_controller) to avoid leaking back to VUSB but it doesn't really seem to matter here, I used both MCP73831 and MCP73832 (should be better) without any issues. There's no essential difference if there's HIGH on both ends or one end is floating, both turn LEDs off when charging is done.
 
-### Looting
+#### Looting
 
 You can salvage a few parts from the old computer motherboards (they are mostly unrelated to nRFMicro):
 
@@ -519,7 +521,7 @@ You can salvage a few parts from the old computer motherboards (they are mostly 
 * Shottky diodes marked SL or S4 (mostly useless Schottky diode pairs in SOT-23 - KJE or 65s).
 * 32.768 kHz crystal in a cylindrical package, 25 MHz chip crystal in SMD package.
 
-### Alternative modules
+#### Alternative modules
 
 There's currently shortage of E73 2G4M08S1C so there are alternative modules arrived lately:
 
@@ -528,7 +530,7 @@ There's currently shortage of E73 2G4M08S1C so there are alternative modules arr
 
 See pinout here https://github.com/joric/nrfmicro/wiki/Pinout#e73-2g4m08s1cx
 
-#### Antennas
+##### Antennas
 
 You can buy E73-compatible IPEX-I antennas here:
 
@@ -541,12 +543,12 @@ Looks like it's also possible to solder ceramic antenna in place of connector ([
 
 ![IMG_20211016_224230__01](https://user-images.githubusercontent.com/852547/137601389-7f112970-4f43-40f9-984e-b9fe560ef50e.jpg)
 
-### Resistors
+#### Resistors
 
 * 100K in the power selector may be replaced with 820K or 2M, it only affects opening time (t = 3nC/5V*2M = ~1200uS)
 * 10K in the charger (100 mA current) may be replaced to 2K (max) if you have > 500 mAh batteries (1C rate is 1000/R)
 
-### LED Polarity
+#### LED Polarity
 
 LED polarity: **align square bracket on the PCB and the side of the LED painted green**.
 
@@ -554,9 +556,9 @@ LED polarity: **align square bracket on the PCB and the side of the LED painted 
 
 The negative electrode of the LED is marked by the green color on the front. The negative electrode of the PCB pad is marked by a silk screen 匚 frame. You do not really need to look at the diode back, ever. It's the standard SMD LED footprint, nobody changes that (see [#17](https://github.com/joric/nrfmicro/issues/17), [#39](https://github.com/joric/nrfmicro/issues/39)).
 
-### LDO
+#### LDO
 
-#### AP2112K
+##### AP2112K
 
 AP2112K 3.3V LDO leaks around 55uA in work load (0.055mA, 100 mAh in 2.5 months):
 
@@ -570,7 +572,7 @@ If you're strapped on space/money you can use the xc6220, which pulls around 8uA
 
 If you have the space and money, there's a big line of TI Buck and Buck/Boost switching regulators that have very low quiescient power 4-30uA, which means you keep low power use when sleeping, but when running, you get efficiency in the 90%s, which is quite good compared to the ap2112k/xc6220. Check TIs website or look for TPS62/TPS63 lines of products.
 
-#### XC6220
+##### XC6220
 
 XC6220 is better than AP2112K. It's SOT-23-5 with the same pinout. It supports HS (High Speed) and PS (Power Saving, ~1-10mA range) modes.
 Bluetooth transmission is about 1.2-1.6 mA peak so we're mostly going to be in the PS mode.
@@ -583,7 +585,7 @@ Bluetooth transmission is about 1.2-1.6 mA peak so we're mostly going to be in t
 
 * https://www.aliexpress.com/item/4000271612572.html XC6220B331MR-G, AP2112K-3.3 substitute (8uA vs 55uA leak).
 
-#### TPS7A2633
+##### TPS7A2633
 
 Alternative to the XC6220, seems cheaper with 1/4th the quiescent. TPS7A2633 is the specific chip with 3.3 output
 
@@ -599,11 +601,11 @@ Another interesting alternative: https://www.st.com/resource/en/datasheet/ld3913
 
 Probably the winner: https://www.richtek.com/assets/product_file/RT9080/DS9080-07.pdf
 
-#### Misc
+##### Misc
 
 Looking at the graphs makes the xc6504 even more interesting though, seems like for 1-2 mA Bluetooth transmissions it could actually be as low as 1 uA working current, and the xc6504 is quite cheap on lcsc.
 
-### Crystal
+#### Crystal
 
 There are two types of crystals on the board. The 32M crystal is mandatory (it runs MCU), the 32K external crystal is optional.
 
@@ -618,7 +620,7 @@ An external 32 kHz crystal will give lower average current consumption than usin
 In total, this gives 8-10 µA extra average current consumption. Depending on application, this may be enough to justify the cost and board space for a crystal.
 
 
-#### 1610 Package
+##### 1610 Package
 
 You can use small crystals in 1610 package, similar to 0603 (1610 is 1.6 x 1.0mm, 0603 is 1.55 x 0.85 mm). They can be soldered directly to the top of the Bluetooth module (polarity doesn't matter). Later revisions have dedicated footprint.
 
@@ -627,7 +629,7 @@ You can use small crystals in 1610 package, similar to 0603 (1610 is 1.6 x 1.0mm
 ![crystal-inline](https://user-images.githubusercontent.com/852547/134743508-0c06049e-c1bd-49f3-bf06-f3230dc19d48.jpg)
 
 
-#### 3215 package
+##### 3215 package
 
 It's possible to replace 1610 package with 3215 package on nRFMicro 1.4. It barely fits but it works.
 
@@ -637,7 +639,7 @@ Got this crystal on JLCPCB, see [[PCBA]] article, part number https://jlcpcb.com
 
 ![crystal-14-2](https://user-images.githubusercontent.com/852547/134743504-059d1844-075b-406f-a0e0-b41b6c2aa933.jpg)
 
-#### Cylindrical package
+##### Cylindrical package
 
 There are larger 2*6mm crystals, you can also solder them directly to the module (just two pins - XL1/XL2, also no polarity, no capacitors, and no grounding needed). 
 
@@ -647,11 +649,11 @@ There are larger 2*6mm crystals, you can also solder them directly to the module
 ![crystal-barrel](https://user-images.githubusercontent.com/852547/134743507-b926fc2f-4d73-4602-95e9-75cca30a6fb6.jpg)
 
 
-#### Links
+##### Links
 
 * https://devzone.nordicsemi.com/f/nordic-q-a/19/what-s-the-benefit-of-having-an-external-32-khz-crystal
 
-## RGB
+### RGB
 
 RGB is fully supported by [[ZMK]] now. Video:
 
@@ -674,7 +676,7 @@ switch to the power bus. The only source of power on the keyboard is the keyboar
 
 It's either EXT_VCC or EXT_GND, not both. Note keyswitch matrix works no matter what, because it's wired directly to gpio pins.
 
-### P-MOSFET-based switch for EXT_VCC
+#### P-MOSFET-based switch for EXT_VCC
 
 Some nRFMicros disable external VCC bus with a P-MOSFET. The 2M pull-down resistor keeps the switch open by default. There's a tradeoff in battery leak (I = 3.3V/2M = ~1.65 uA) vs mosfet opening time (t = 3nC/3.3V*2M = ~1800uS) for the 2M resistor.
 
@@ -684,7 +686,7 @@ TL;DR: this switch works in reverse, high level on the POWER_PIN sets low level 
 
 ![](https://i.imgur.com/x4iiw9G.jpg)
 
-### N-MOSFET-based switch for EXT_GND
+#### N-MOSFET-based switch for EXT_GND
 
 nRFMicro boards prior to 1.2 were cutting off external GND (not VCC). The schematic (taken from Hasu Alt controller) is somewhat flawed, it leaks current if the pin is not in the Hi-Z state (set the pin to input to save power). You can significantly reduce battery leak with 100K, 1M or even 2M resistor.
 
@@ -702,7 +704,7 @@ You can replace R = 10K with R = 2M (gate charge q = 3nС max, at Vgs = 4.5V). A
 ![](https://i.imgur.com/iUnn78r.jpg)
 
 
-### LDO-based switch (EN pin)
+#### LDO-based switch (EN pin)
 
 Another possible solution is to use a single 3.3V or 5V LDO (Low Dropout Regulator) to control VCC output. There's EN pin on the regulator that enables output voltage at a logical High, so you get both regulated output and a trigger without pull-up resistors. The problem is to use it you would need a second LDO (or use an internal LDO if any) to power MCU separately.
 
@@ -710,7 +712,7 @@ You can use AP2112K-3.3-TRG1 in SOT-23-5 package, they cost just $6 for 100 pcs,
 
 * https://www.aliexpress.com/item/32527338845.html (AP2112K-3.3, $6 for 100 pcs, marked 4A2D, probably XC6204)
 
-### Other methods
+#### Other methods
 
 You can also try adding power switching circuit to the keyboard. It could be problematic but possible to cut through the VCC line for the LEDs on the keyboard and to add a digital switch. You can cut off the OLED screen as well.
 
@@ -809,7 +811,7 @@ Also read the story about the old Elite-C thing, bad diode choice (good read):
 
 * https://medium.com/@keebio/the-case-of-the-wayward-elite-c-73f0fd691f88
 
-## References
+### References
 
 * http://www.smdmark.com (probably the best SMD codes lookup site, in Chinese, understands ABx notation)
 * http://caxapa.ru/codebook another SMD codes search
