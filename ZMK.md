@@ -2,7 +2,7 @@ ZMK is modern, open source [Zephyr](https://www.zephyrproject.org)-based wireles
 
 * https://zmkfirmware.dev (official site). Note that ZMK does not need Nordic softdevice.
 
-It supports wired USB connection, but the link between the halves is still wireless (up to 2025) because developers are lazy (see [#1117](https://github.com/zmkfirmware/zmk/pull/1117).
+It supports wired USB connection, but the link between the halves remained wireless because developers are lazy (see [#1117](https://github.com/zmkfirmware/zmk/pull/1117).
 
 ## TL;DR
 
