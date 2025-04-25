@@ -2,7 +2,7 @@ ZMK is modern, open source [Zephyr](https://www.zephyrproject.org)-based wireles
 
 * https://zmkfirmware.dev (official site). Note that ZMK does not need Nordic softdevice.
 
-Duplex serial is supported since [#2766](https://github.com/zmkfirmware/zmk/pull/2766), still no dynamic switching though: https://zmk.dev/docs/config/split#wired-splits
+Duplex serial is supported since [#2766](https://github.com/zmkfirmware/zmk/pull/2766), still no dynamic switching at the time: https://zmk.dev/docs/config/split#wired-splits
 
 ## TL;DR
 
