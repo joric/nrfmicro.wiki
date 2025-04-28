@@ -128,6 +128,8 @@ You can measure either battery voltage with voltage divider or both battery curr
 
 Note that nRFMicro 1.1 uses 10K/13K divider (external pull up/internal pull-down). That'd give us about 4.2 V / 26 K = 0.16 mA leak (that's quite a lot), however it can be controlled from firmware (internal pull down can be turned off). Also the battery can be disconnected through the physical on/off switch. nRFMicro 1.2 introduces 800K/2M battery divider so the leak is almost non-existent (1.5 uA, or 0.0015 mA).
 
+On Nice!nano and its clones you just read internal voltage, there is no battery divider and AIN2 (P0.04) is not connected to anything. See https://zmk.dev/docs/config/battery
+
 #### Voltage divider
 
 There are two versions of the battery voltage measuring circuit pointed out here:
