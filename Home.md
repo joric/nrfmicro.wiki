@@ -134,6 +134,10 @@ nRFMicro 1.2 with 1.6 mm PCB and midmount USB connector, shielding (on the last 
 
 </details>
 
+## Components
+
+Moved to [[Archive#components]].
+
 ## References
 * https://imgur.com/a/zUSlpPi (my album of nRFMicro pictures)
 * [Adafruit Feather nRF52840 Express module reference hardware and schematics](https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/downloads)
