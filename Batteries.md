@@ -62,7 +62,7 @@ You can use Li-Po/Li-Ion batteries from the old phones, they have about the same
 
 ### nRFMicro Charger
 
-nRFMicro uses TP4054 (or MCP73831/2) and shows battery voltage on AIN2 pin (P0.04) via voltage divider (typically 800k/2M).
+nRFMicro uses TP4054 (or MCP73831/2) charger IC and shows battery voltage on AIN2 pin (P0.04) via voltage divider (typically 800k/2M).
 
 Charging current is set by the PROG pull-down resistor, `Icharge = 1000V/Rprog`. Safe charging current in mA roughly equals battery capacity in mAh ([1C rate](https://www.large.net/news/8du43qb.html)) and default batteries are 100 mAh so charging current is 100 mA and PROG resistor is 10K.
 
@@ -84,11 +84,13 @@ nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_PULLDOWN); // onboard resistor and 13K
 
 ### Nicenano Charger
 
-Note that Nice!nano uses BQ24072, internal LDO for the core, and no battery divider (it measures voltage internally on the VDDH pin). BQ24072 is not 5V the whole time, it's battery voltage +0.2V so it raises as battery charges.
+Nice!nano V1 uses LN2054Y42AMR charger IC, battery voltage divider and AIN2 pin.
+
+Nice!nano V2 uses BQ24072 charger IC, internal LDO for the core, and no battery divider (it measures voltage internally on the VDDH pin). BQ24072 is not 5V the whole time, it's battery voltage +0.2V so it raises as battery charges.
 
 ### Supermini Charger
 
-Supermini boards use TP4054 charger but the source selector switches VDDH to 5V when USB is on so there's no way to measure battery voltage while it's charging.
+Supermini boards use TP4054 charger IC but the source selector switches VDDH to 5V when USB is on so there's no way to measure battery voltage while it's charging.
 
 ![image](https://github.com/user-attachments/assets/223eab21-bfa7-42b5-bd35-55caeda1c6cf)
 
