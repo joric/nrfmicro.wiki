@@ -80,6 +80,8 @@ nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_PULLDOWN); // onboard resistor and 13K
 
 ![](https://i.imgur.com/BFLW5bb.jpg)
 
+### Nicenano Charger
+
 Note that Nice!nano uses BQ24072, internal LDO for the core, and no battery divider (it measures voltage internally on the VDDH pin). BQ24072 is not 5V the whole time, it's battery voltage +0.2V so it raises as battery charges.
 
 ### 03962A Charger
