@@ -119,6 +119,44 @@ Aside from super-tight tolerances in 1.2 that need a fine soldering tip and sold
 
 * https://devzone.nordicsemi.com/f/nordic-q-a/8520/nrf51822-showing-short-in-power-after-it-is-first-powered-on-a-custom-board
 
+### Diode overheating issue
+
+**Upd.** Apparently diode is not responsible that much, see [even I connect 1N5819W(SOD123) directly to these two pad, the board still hot while I turn on the RGB](https://discord.com/channels/675924128108118016/718844332760760422/896350518853664788).
+
+Schottky diode in the power selector circuit (1N5819 in SOD-323 package) is rated 350 mA, full LED matrix that can draw up to 900 mA (60 LEDs at 15 mA each) so it can lead to overheating of the diode (only when powered from USB). Most SOD-323 diodes seem to have 350 mA continiuous forward current. There are rare power diodes such as 0.5 mA B0540WS-7 or 3A BAT60B. Note that SOD-323F package is slighly better for SMD soldering (flatter) but it's hard to find.
+
+* https://www.aliexpress.com/item/1005001498312983.html BAT60B diode, 1N5819 substitute (3A vs 350mA for RGB).
+
+Note that in reality current may exceed 1A (USB 2.0 should be capped to 500 mA but really you can draw much more than that).
+
+Even with 3A BAT60B you won't get rid of the overheating issue (checked with nRFMicro 1.4 and 28 LEDs, it's heating up pretty substantially). 
+It's caused by the Schottky's voltage drop multiplied by the overall current consumed the by LEDs (with 8-10 LEDs it's barely noticeable). You may check for "ideal" (zero drop) diodes or try larger diodes with a better heat dissipation.
+
+* https://www.analog.com/en/technical-articles/ideal-diode-controller-eliminates-energy-wasting-diodes-in-power-or-ing-applications.html
+* https://www.ti.com/product/TPS2116#product-details
+
+Increasing the copper area also could help significantly (SOD-323 pads are super-tiny so heat just cannot dissipate properly).
+
+Here's how diode pads look in nRFMicro 1.4 (middle of the picture, pads 1 and 2). The size of those tiny pads actually made the layout possible becase I needed data vias around there.
+Resistors are so tightly packed you can't even put a trace between them.
+
+![image](https://user-images.githubusercontent.com/852547/120915543-a8520c00-c6bd-11eb-9ba1-e583ee036a64.png)
+
+All the traces in nRFMicro are 0.2 mm. If you go sub 0.2 this calculator might help:
+
+* https://www.omnicalculator.com/other/pcb-trace-current
+
+![image](https://user-images.githubusercontent.com/852547/120915589-e3ecd600-c6bd-11eb-8f5a-a46c8e4a597b.png)
+
+Also see related issue here:
+
+* https://github.com/joric/nrfmicro/issues/38
+
+Also read the story about the old Elite-C thing, bad diode choice (good read):
+
+* https://medium.com/@keebio/the-case-of-the-wayward-elite-c-73f0fd691f88
+
+
 ## nRFMicro 1.1
 
 Schematic and gerbers are in the [releases](https://github.com/joric/nrfmicro/releases) section. 
@@ -773,43 +811,6 @@ R5523N
 SC1301A/B.
 
 Possible LDO solution in SOT-23-5: AP2112K-3.3-TRG1, XC6220B331MR-G, generally all the LDO regulators with the EN pin.
-
-### Diode overheating issue
-
-**Upd.** Apparently diode is not responsible that much, see [even I connect 1N5819W(SOD123) directly to these two pad, the board still hot while I turn on the RGB](https://discord.com/channels/675924128108118016/718844332760760422/896350518853664788).
-
-Schottky diode in the power selector circuit (1N5819 in SOD-323 package) is rated 350 mA, full LED matrix that can draw up to 900 mA (60 LEDs at 15 mA each) so it can lead to overheating of the diode (only when powered from USB). Most SOD-323 diodes seem to have 350 mA continiuous forward current. There are rare power diodes such as 0.5 mA B0540WS-7 or 3A BAT60B. Note that SOD-323F package is slighly better for SMD soldering (flatter) but it's hard to find.
-
-* https://www.aliexpress.com/item/1005001498312983.html BAT60B diode, 1N5819 substitute (3A vs 350mA for RGB).
-
-Note that in reality current may exceed 1A (USB 2.0 should be capped to 500 mA but really you can draw much more than that).
-
-Even with 3A BAT60B you won't get rid of the overheating issue (checked with nRFMicro 1.4 and 28 LEDs, it's heating up pretty substantially). 
-It's caused by the Schottky's voltage drop multiplied by the overall current consumed the by LEDs (with 8-10 LEDs it's barely noticeable). You may check for "ideal" (zero drop) diodes or try larger diodes with a better heat dissipation.
-
-* https://www.analog.com/en/technical-articles/ideal-diode-controller-eliminates-energy-wasting-diodes-in-power-or-ing-applications.html
-* https://www.ti.com/product/TPS2116#product-details
-
-Increasing the copper area also could help significantly (SOD-323 pads are super-tiny so heat just cannot dissipate properly).
-
-Here's how diode pads look in nRFMicro 1.4 (middle of the picture, pads 1 and 2). The size of those tiny pads actually made the layout possible becase I needed data vias around there.
-Resistors are so tightly packed you can't even put a trace between them.
-
-![image](https://user-images.githubusercontent.com/852547/120915543-a8520c00-c6bd-11eb-9ba1-e583ee036a64.png)
-
-All the traces in nRFMicro are 0.2 mm. If you go sub 0.2 this calculator might help:
-
-* https://www.omnicalculator.com/other/pcb-trace-current
-
-![image](https://user-images.githubusercontent.com/852547/120915589-e3ecd600-c6bd-11eb-8f5a-a46c8e4a597b.png)
-
-Also see related issue here:
-
-* https://github.com/joric/nrfmicro/issues/38
-
-Also read the story about the old Elite-C thing, bad diode choice (good read):
-
-* https://medium.com/@keebio/the-case-of-the-wayward-elite-c-73f0fd691f88
 
 ### References
 
