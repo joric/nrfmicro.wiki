@@ -40,19 +40,19 @@ Nice!nano V2 compatible. Uses ceramic antenna. Features ESD protection chip, bat
 
 _There's also [pinout](https://github.com/user-attachments/assets/4567656d-e718-477b-ab04-8e05fe615093) by [@pdcook](https://github.com/pdcook), see https://github.com/pdcook/nRFMicro-Arduino-Core, also see [#77](https://github.com/joric/nrfmicro/issues/77) - pin naming issue_
 
-#### Supermini Schematics
+#### Schematics
 
 Official schematics (2024-09-29, from https://chat.nologo.tech/d/80/14):
 
 ![O1CN01dX5XEt1lwSylaBst7_!!3009214883](https://github.com/user-attachments/assets/d7677766-b7f8-4553-a797-351a2c46f49b)
 
-#### Supermini Features
+#### Features
 
 * Supports charger boost jumper (100mA to 300mA) on the back side (0R resistor, 0402 footprint).
 * Supports [Japanese con-through spring pins](https://github.com/joric/nrfmicro/wiki/Sockets#spring-pin-headers) and they hold pretty well. ([photo](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/275974277-5cc21074-9c02-4236-a2ba-24789eba6d81.jpg)) ([video](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/276197738-43bc9e0d-7ce6-426c-8fa6-b85e37c6c367.mp4))
 * Supports VCC cutoff control (set P0.13 to low to turn VCC off).
 
-#### Supermini Issues
+#### Issues
 
 * Source selector switches VDDH to 5V when USB is on so there's no way to measure battery voltage while charging.
 * LED colors are swapped, RED is Bluetooth (user LED), BLUE is charger, should be vice-versa. Still an issue in March 2025.
