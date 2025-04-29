@@ -84,9 +84,8 @@ nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_PULLDOWN); // onboard resistor and 13K
 
 ### Nicenano Charger
 
-Nice!nano V1 uses LN2054Y42AMR charger IC, battery voltage divider and AIN2 pin.
-
-Nice!nano V2 uses BQ24072 charger IC, internal LDO for the core, and no battery divider (it measures voltage internally on the VDDH pin). BQ24072 is not 5V the whole time, it's battery voltage +0.2V so it raises as battery charges.
+* Nice!nano V1 uses LN2054Y42AMR charger IC, battery voltage divider and AIN2 pin.
+* Nice!nano V2 uses BQ24072 charger IC, internal LDO for the core, and no battery divider (it measures voltage internally on the VDDH pin). BQ24072 is not 5V the whole time, it's battery voltage +0.2V so it raises as battery charges.
 
 ### Supermini Charger
 
