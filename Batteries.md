@@ -62,7 +62,7 @@ You can use Li-Po/Li-Ion batteries from the old phones, they have about the same
 
 ### nRFMicro Charger
 
-nRFMicro uses TP4054 and shows battery voltage on AIN2 pin (P0.04) using a voltage divider (typically 800k/2M).
+nRFMicro uses TP4054 (or MCP73831/2) and shows battery voltage on AIN2 pin (P0.04) using a voltage divider (typically 800k/2M).
 
 Charging current is set by the PROG pull-down resistor, `Icharge = 1000V/Rprog`. Safe charging current in mA roughly equals battery capacity in mAh ([1C rate](https://www.large.net/news/8du43qb.html)) and default batteries are 100 mAh so charging current is 100 mA and PROG resistor is 10K.
 
