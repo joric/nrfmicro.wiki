@@ -86,7 +86,10 @@ Note that Nice!nano uses BQ24072, internal LDO for the core, and no battery divi
 
 ### Supermini Charger
 
-Supermini boards use TP4054 charger but the source selector switches VDDH to 5V when USB is on so there's no way to measure battery voltage while it's charging. 
+Supermini boards use TP4054 charger but the source selector switches VDDH to 5V when USB is on so there's no way to measure battery voltage while it's charging.
+
+![image](https://github.com/user-attachments/assets/223eab21-bfa7-42b5-bd35-55caeda1c6cf)
+
 
 ### 03962A Charger
 
