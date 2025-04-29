@@ -90,7 +90,7 @@ Nice!nano V2 uses BQ24072 charger IC, internal LDO for the core, and no battery 
 
 ### Supermini Charger
 
-Supermini boards use TP4054 charger IC but the source selector switches VDDH to 5V when USB is on so there's no way to measure battery voltage while it's charging. It also reportedly can trigger >5V on [QC power sources](https://github.com/Ralim/IronOS/issues/24#issuecomment-315252926) so beware.
+Supermini boards use TP4054 charger IC but the source selector switches VDDH to 5V when USB is on so there's no way to measure battery voltage while it's charging. It also reportedly can trigger [more than 5V](https://github.com/Ralim/IronOS/issues/24#issuecomment-315252926) on QC/PD chargers so beware (proof needed).
 
 ![image](https://github.com/user-attachments/assets/018c2d5e-6156-45f7-845e-4eb772e7bf93)
 _<br>Supermini voltage selector_
