@@ -8,7 +8,7 @@ nRFMicro is a DIY drop-in Pro Micro controller replacement for converting wired 
 
 Also see split keyboards with integrated BLE modules: [Skean](https://github.com/krikun98/Skean) ([E73](https://github.com/joric/nrfmicro/wiki/Alternatives#e73)), [Dao Choc BLE](https://github.com/yumagulovrn/dao-choc-ble) ([MS88SF2](https://github.com/joric/nrfmicro/wiki/Alternatives#ms88sf2)), [Jorian 840](https://github.com/krikun98/jorian840) or [wEnki44](https://github.com/aroum/wEnki44) ([Holyiot](https://github.com/joric/nrfmicro/wiki/Alternatives#holyiot-yj-18010)).
 
-* **New!** https://nick.winans.io/blog/nice-nano/ I Made a Million Dollar Product from My Dorm Room
+* **New!** https://nick.winans.io/blog/nice-nano/ I Made a Million Dollar Product from My Dorm Room.
 
 
 ## TL;DR
