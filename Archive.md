@@ -119,7 +119,7 @@ Aside from super-tight tolerances in 1.2 that need a fine soldering tip and sold
 
 * https://devzone.nordicsemi.com/f/nordic-q-a/8520/nrf51822-showing-short-in-power-after-it-is-first-powered-on-a-custom-board
 
-### Diode overheating issue
+#### Diode overheating issue
 
 **Upd.** Apparently diode is not responsible that much, see [even I connect 1N5819W(SOD123) directly to these two pad, the board still hot while I turn on the RGB](https://discord.com/channels/675924128108118016/718844332760760422/896350518853664788).
 
