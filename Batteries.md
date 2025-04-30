@@ -68,6 +68,8 @@ Both Li-Ion and Li-Po batteries use the same basic charging method, CC-CV Chargi
 
 Charging ends when current between a battery and a charger drops below a certain threshold (typically about 0.05C).
 
+The charger chip handles all the charging steps. Many don't include over-discharge protection because Li-Po batteries already have it built in.
+
 ### nRFMicro Charger
 
 nRFMicro uses TP4054 (or MCP73831/2) charger IC and shows battery voltage on AIN2 pin (P0.04) via voltage divider (typically 800k/2M).
