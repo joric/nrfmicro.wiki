@@ -66,7 +66,7 @@ Both Li-Ion and Li-Po batteries use the same basic charging method, CC-CV Chargi
 * Constant Current (CC) phase: apply a constant current (e.g. 0.5C–1C) until the battery voltage reaches its max limit (typically 4.2V per cell).
 * Constant Voltage (CV) phase: hold voltage at 4.2V while the current gradually drops.
 
-Charging ends when current drops below a threshold (typically between 0.05 and 0.1 C).
+Charging ends when current between a battery and a charger drops below a certain threshold (typically between 0.05C and 0.1C).
 
 ### nRFMicro Charger
 
