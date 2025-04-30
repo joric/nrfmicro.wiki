@@ -66,7 +66,7 @@ Both Li-Ion and Li-Po batteries use the same basic charging method, CC-CV Chargi
 
 Charging ends when current drops below a threshold (e.g. 0.05C).
 
-Safe charging current in mA roughly equals battery capacity in mAh ([1C rate](https://www.large.net/news/8du43qb.html)). E.g. a 1000 mAh battery is supposed to be charged at 1A current. Typical safe charge rate is 0.5C to 1C. Charging too fast (above recommended C rate) heats up the battery, shortening its life or causing damage.
+Safe charging current in mA roughly equals battery capacity in mAh (1C rate rule). E.g. a 1000 mAh battery is supposed to be charged at 1A current. Typical safe charge rate is 0.5C to 1C. Charging too fast (above recommended C rate) heats up the battery, shortening its life or causing damage.
 
 ### nRFMicro Charger
 
