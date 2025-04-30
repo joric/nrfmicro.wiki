@@ -68,7 +68,7 @@ Both Li-Ion and Li-Po batteries use the same basic charging method, CC-CV Chargi
 
 Charging ends when current between a battery and a charger drops below a certain threshold (typically about 0.05C).
 
-The charger chip handles all the charging steps. Many don't include over-discharge protection because Li-Po batteries already have it built in.
+The charger integrated circuit (IC) manages all the charging process. Over-discharge protection is typically not included, as it is commonly built into the Li-Po battery.
 
 ### nRFMicro Charger
 
