@@ -59,12 +59,20 @@ You can use Li-Po/Li-Ion batteries from the old phones, they have about the same
 
 ## Charging
 
+Both Li-Ion and Li-Po batteries use the same basic charging method, CC-CV Charging Profile (Constant Current - Constant Voltage).
+
+* Constant Current (CC) phase: Apply a constant current (e.g. 0.5C–1C) until the battery voltage reaches its max limit (typically 4.2V per cell).
+* Constant Voltage (CV) phase: Hold voltage at 4.2V while the current gradually drops.
+
+Charging ends when current drops below a threshold (e.g. 0.05C).
+
+Safe charging current in mA roughly equals battery capacity in mAh ([1C rate](https://www.large.net/news/8du43qb.html)). E.g. a 1000 mAh battery is supposed to be charged at 1A current. Typical safe charge rate is 0.5C to 1C. Charging too fast (above recommended C rate) heats up the battery, shortening its life or causing damage.
 
 ### nRFMicro Charger
 
 nRFMicro uses TP4054 (or MCP73831/2) charger IC and shows battery voltage on AIN2 pin (P0.04) via voltage divider (typically 800k/2M).
 
-Charging current is set by the PROG pull-down resistor, `Icharge = 1000V/Rprog`. Safe charging current in mA roughly equals battery capacity in mAh ([1C rate](https://www.large.net/news/8du43qb.html)) and default batteries are 100 mAh so charging current is 100 mA and PROG resistor is 10K.
+Charging current is set by the PROG pull-down resistor, `Icharge = 1000V/Rprog`. Considering 1C charging rate and 100 mAh default batteries, charging current is 100 mA and PROG resistor is 10K.
 
 If you want 2500 mAh battery, mind that charging it at 100 mA would take 25 hours. Charging current is also limited by the USB port (USB 2.0 is 500 mA) and the charger (TP4054/MCP73831 both rated for about 500 mA), so the best you can do is replace 10K resistor with a 2K resistor for 500 mAh. Charging still takes at least 5 hours (2500 mA / 500 mA).
 
