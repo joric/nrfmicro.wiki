@@ -1243,7 +1243,8 @@ Looks like they never managed to solder BT module to the [existing spot](https:/
 
 Another one: https://aliexpress.ru/item/1005008646459511.html ("HHKB Pro BT Capacitor Keyboard Tri Mode Wireless 2.4G One-to-Many Switching Modification Kit Accessory For HHKB Pro BT Classic")
 
-![Sac27b7d1ef304f59a3ad9e6d282bbb16o jpg_640x640](https://github.com/user-attachments/assets/75e9a939-4698-4b7a-b573-d901f7353ee7)
+![Screenshot 2025-04-30 154854](https://github.com/user-attachments/assets/66479d6d-00a0-4f3d-b430-6b63dbc0f773)
+
 
 ### Bluetosis
 
