@@ -1241,6 +1241,10 @@ board|receiver front|receiver back
 
 Looks like they never managed to solder BT module to the [existing spot](https://imgur.com/a/1LP15OS) and make it work. Too much reverse engineering.
 
+Another one: https://aliexpress.ru/item/1005008646459511.html ("HHKB Pro BT Capacitor Keyboard Tri Mode Wireless 2.4G One-to-Many Switching Modification Kit Accessory For HHKB Pro BT Classic")
+
+![Sac27b7d1ef304f59a3ad9e6d282bbb16o jpg_640x640](https://github.com/user-attachments/assets/75e9a939-4698-4b7a-b573-d901f7353ee7)
+
 ### Bluetosis
 
 Written by me. Not a hardware but rather nRF51822 firmware that supports both Bluetooth host and RF (Gazell) protocol. True wireless, supports custom RF receiver as well. **You can switch between Bluetooth and RF protocol in real time.** Originally written for Mitosis, hence the name. Left half is RF, right half is BT+RF. Does NOT support 24l01+ (Gazell only supported in nRF5x). Very early, experimental stage. Does not support keyboard matrix, direct pin only.
