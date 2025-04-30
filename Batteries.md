@@ -97,6 +97,8 @@ nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_PULLDOWN); // onboard resistor and 13K
 * Nice!nano V1 uses LN2054Y42AMR charger IC, battery voltage divider and AIN2 pin.
 * Nice!nano V2 uses BQ24072 charger IC, internal LDO for the core, and no battery divider (ZMK measures voltage internally on the VDDH pin). BQ24072 is not 5V the whole time, it's battery voltage +0.2V so it raises as battery charges.
 
+**Upd.** [V2 schematic](https://nicekeyboards.com/docs/nice-nano/pinout-schematic) shows BQ24075 that outputs 5V. But most nicenanos use BQ4072 ([https://discord.com/channels/719497620560543766/763848253996793856/1049770989258539098](the majority of nice!nano v2s use the bq24072, which means that the voltage while charging is 0.2V higher than the battery).
+
 ### Supermini Charger
 
 Supermini boards use TP4054 charger IC but the source selector switches VDDH to 5V when USB is on so there's no way to measure battery voltage while it's charging. It also [reportedly](https://t.me/klavaorgwork/756296) can trigger more than 5V on QC/PD so beware (proof needed).
