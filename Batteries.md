@@ -59,14 +59,14 @@ You can use Li-Po/Li-Ion batteries from the old phones, they have about the same
 
 ## Charging
 
+Safe charging current in mA roughly equals battery capacity in mAh (1C rate rule). E.g. a 1000 mAh battery is supposed to be charged at 1A current. Typical safe charge rate is 0.5C to 1C. Charging too fast (above recommended C rate) heats up the battery, shortening its life or causing damage.
+
 Both Li-Ion and Li-Po batteries use the same basic charging method, CC-CV Charging Profile (Constant Current - Constant Voltage).
 
-* Constant Current (CC) phase: Apply a constant current (e.g. 0.5C–1C) until the battery voltage reaches its max limit (typically 4.2V per cell).
-* Constant Voltage (CV) phase: Hold voltage at 4.2V while the current gradually drops.
+* Constant Current (CC) phase: apply a constant current (e.g. 0.5C–1C) until the battery voltage reaches its max limit (typically 4.2V per cell).
+* Constant Voltage (CV) phase: hold voltage at 4.2V while the current gradually drops.
 
 Charging ends when current drops below a threshold (e.g. 0.05C).
-
-Safe charging current in mA roughly equals battery capacity in mAh (1C rate rule). E.g. a 1000 mAh battery is supposed to be charged at 1A current. Typical safe charge rate is 0.5C to 1C. Charging too fast (above recommended C rate) heats up the battery, shortening its life or causing damage.
 
 ### nRFMicro Charger
 
