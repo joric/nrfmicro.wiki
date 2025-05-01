@@ -68,7 +68,7 @@ Both Li-Ion and Li-Po batteries use the same basic charging method, CC-CV Chargi
 
 Charging ends when current between a battery and a charger drops below a certain threshold (typically about 0.05C).
 
-The charger integrated circuit (IC) manages all the charging process. Over-discharge protection is typically not included, as it is commonly built into the Li-Po battery.
+The charger integrated circuit (IC) manages all the charging process. Over-discharge protection is typically not included, as it is commonly built into the Li-Po battery. Unprotected 18650s (or coin cells) can't go lower than is 2.5V or they die. If they go lower it causes permanent damage to the cell. Even worse, if you don't realize you severely overdischarged a Li-Ion cell and try to recharge it, there's a significant chance of thermal runaway (explosion).
 
 ### nRFMicro Charger
 
@@ -108,9 +108,7 @@ _<br>Supermini voltage selector_
 
 ### 03962A Charger
 
-Neither TP4054 nor BQ24072 (introduced in nicenano V2) provide overdischarge protection. BQ24072 [provides short-circuit protection](https://e2e.ti.com/support/power-management-group/power-management/f/power-management-forum/742371/bq24072-battery-over-discharge-shutdown) but not the overdischarge protection. Unprotected 18650s (or coin cells) can't go lower than is 2.5V or they die. If they go lower it causes permanent damage to the cell. Even worse, if you don't realize you severely overdischarged a Li-Ion cell and try to recharge it, there's a significant chance of thermal runaway (explosion).
-
-The 03962A schematic provides both overcharge and overdischarge protection with DW01A, R3 is RProg (charging current):
+Neither TP4054 nor BQ24072 (introduced in nicenano V2) provide overdischarge protection. BQ24072 [provides short-circuit protection](https://e2e.ti.com/support/power-management-group/power-management/f/power-management-forum/742371/bq24072-battery-over-discharge-shutdown) but not the overdischarge protection. The 03962A schematic provides both overcharge and overdischarge protection with DW01A, R3 is RProg (charging current):
 
 ![tp4056-breakout-boad-schematic-enh](https://user-images.githubusercontent.com/852547/189865480-0ff53129-cd67-48dd-98f5-ea3e2d454dc9.jpg)
 
