@@ -70,7 +70,7 @@ Charging ends when current between a battery and a charger drops below a certain
 
 The charger integrated circuit manages all the charging process. Over-discharge protection is typically not included, as it is commonly built into the Li-Po battery.
 
-Unprotected Li-Ion cells (18650s or coin cells) need a charger with over-discharge protection, e.g. 03962A. If they go lower than 2.5V that causes permanent damage to the cell. Even worse, if you don't realize you severely overdischarged a Li-Ion cell and try to recharge it, there's a significant chance of thermal runaway (explosion). 
+Unprotected Li-Ion cells (18650s or coin cells) need a charger with over-discharge protection, e.g. 03962A. If they go lower than 2.5V, it causes permanent damage to the cell. Even worse, if you don't realize you severely overdischarged a Li-Ion cell and try to recharge it, there's a significant chance of thermal runaway (explosion). 
 
 ### nRFMicro Charger
 
