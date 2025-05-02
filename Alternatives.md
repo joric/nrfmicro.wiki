@@ -234,11 +234,9 @@ Build log:
 * Earlier batches featured BQ24072 that provides battery voltage + 0.2V on VDDH pin to monitor the charging process.
 * Later batches (2021-07-19) went BQ24075 (always 5V when USB on). No battery voltage divider on P0.04 (AIN2).
 
-Nice!nano v2 pinout:
+Nice!nano v2 schematics and pinout: https://nicekeyboards.com/docs/nice-nano/pinout-schematic
 
 ![pinout-v2](https://github.com/joric/nrfmicro/assets/852547/90c4191b-288d-408e-807a-1830091e33ce)
-
-Nice!nano v2 schematics: https://nicekeyboards.com/docs/nice-nano/pinout-schematic
 
 ![image](https://user-images.githubusercontent.com/852547/126173110-567e52e8-c17b-4cf4-972f-d72eefa814dd.png)
 
