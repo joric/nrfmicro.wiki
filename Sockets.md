@@ -106,12 +106,12 @@ I always buy 3.5 mm. You could try 5mm to account for 3mm battery with USB socke
 
 They are all compatible with the PLS pins you usually get with Pro Micros (you won't need the plastic headers though).
 
-Video (you usually mount nRFMicro upside down, so there may be a gap where battery meets the controller, try 5mm sockets):
+Video (you usually mount nRFMicro upside down, so there may be 1.5 mm gap where components meet the battery, try 5mm sockets):
 
 [![](https://i.imgur.com/ZJabnat.jpg)](https://youtu.be/CsANtp6a3YU?t=184)
 
 ![mriya](https://github.com/user-attachments/assets/8606b233-283f-4d03-9495-da0c5c841250)
-<br>_5.0mm PBS sockets on Mriya, https://github.com/themaxbang/MRIYA_
+<br>_5.0mm PBS sockets on Mriya, they fit perfectly https://github.com/themaxbang/MRIYA_
 
 ## Peel-A-Way
 
