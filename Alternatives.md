@@ -54,7 +54,7 @@ Official schematics (2024-09-29, from https://chat.nologo.tech/d/80/14):
 
 #### Issues
 
-* Source selector switches VDDH to 5V when USB is on so there's no way to measure battery. Voltage divider is unpopulated.
+* Source selector switches VDDH to 5V USB so there's no way to measure battery. Voltage divider is unpopulated.
 * LED colors are swapped, RED is Bluetooth (user LED), BLUE is charger, should be vice-versa. Still an issue in March 2025.
 * ~~Higher leak than nin/nrfmicro, 700uA with VCC off vs 20uA. (wrong pull-up resistor, see [reddit](https://www.reddit.com/r/crkbd/comments/16teax1/supermini_nrf52840_development_board_compatible/))~~ ([factory-fixed in Apr 2024](https://discord.com/channels/719497620560543766/1157825408130101349/1228533671972311060)).
 
