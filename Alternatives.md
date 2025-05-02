@@ -79,7 +79,7 @@ High resolution photos of the board:
 </details>
 
 <details>
-<summary>More issue fixes and updates (click to expand)</summary>
+<summary>Non-essential issues and updates (click to expand)</summary>
 
 * August 2024 revision has a new LDO. It's either RT9013-33GB or TP2028-3.3YN5G.
 
