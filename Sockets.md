@@ -110,9 +110,8 @@ Video (you usually mount nRFMicro upside down, so there may be 1.5 mm gap where 
 
 [![](https://i.imgur.com/ZJabnat.jpg)](https://youtu.be/CsANtp6a3YU?t=184)
 
-
 ![mriya2](https://github.com/user-attachments/assets/d89908cf-e446-44ea-8750-5fed46ee1938)
-<br>_5.0mm PBS sockets on Mriya, a perfect fit for the SuperMini controllers with the 301230 battery underneath https://github.com/themaxbang/MRIYA_
+<br>_5.0mm PBS sockets on [MRIYA](https://github.com/themaxbang/MRIYA), a perfect fit for the SuperMini controllers with the 301230 battery below_
 
 ## Peel-A-Way
 
