@@ -106,8 +106,6 @@ Also colors are messed up. Rapid blinking is charger LED (supposed to be red), s
 
 </details>
 
-### SuperMini NRF52840 Red
-
 2024-09-24 Red Superminis spotted in the wild.
 
 _Last two Superminis I bought from Tenstar had the 10M resistors (battery performance while in deep sleep was ok, I didn’t measure resistance though), so I think the chances are pretty high._ ([Discord](https://discord.com/channels/719497620560543766/1157825408130101349/1289856727759716363))
