@@ -231,10 +231,9 @@ Build log:
 #### Nice!nano V2
 
 * https://discord.com/channels/675924128108118016/698923975002292245/862840289835614268
+* Features [BQ24072](https://www.ti.com/product/BQ24072) that integrates the charger and battery/USB supply selection into one chip.
 
-![nicenano20](https://i.imgur.com/j2BZ2wx.jpg)
-
-* features something like https://www.ti.com/product/BQ24072 that integrates the charger and battery/USB supply selection into one chip
+BQ24072 provides battery voltage + 0.2V on VDDH pin so you can monitor the charging process.
 
 2021-07-19: BQ24072 replaced with BQ24075 (always 5V). Schematic: https://nicekeyboards.com/docs/nice-nano/pinout-schematic
 
