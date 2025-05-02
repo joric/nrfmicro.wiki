@@ -93,9 +93,9 @@ They are rather expensive though ($9 a set).
 
 ![ez-solder-new_1_990x](https://github.com/user-attachments/assets/d25fa5e5-2f75-4c8c-8505-0e2b35121a79)
 
-## Dupont (PBS) headers
+## PBS headers
 
-Those sockets work with regular square PLS pins. Also ompatible with PBD/PLD (double row) and BLS/BLD crimp connectors.
+AKA Dupont. Those sockets work with regular square PLS pins. Also ompatible with PBD/PLD (double row) and BLS/BLD crimp connectors.
 
 * https://aliexpress.ru/item/1005005122370707.html (3.5mm sockets for regular PLS square pins, used them for ProMicros)
 * https://aliexpress.ru/wholesale?SearchText=Female+Header+Connector+3.5mm
