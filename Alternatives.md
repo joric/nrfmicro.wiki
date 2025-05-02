@@ -197,8 +197,6 @@ SMA (IPEX) connector version, no ceramic antenna on board:
 
 ### Nice!nano
 
-#### Nice!nano V1
-
 Pro-Micro compatible. Uses midmount USB-C connector. Has nRF52840 soldered on board. Built in Li-Po charger (MCP73831-based in V1). Has 3+ extra GPIO pins. Has external XTAL. Runs ZMK firmware. Closed source hardware (based on the reference nRF52840 QIAA layout with the PCB antenna). The board height is about 3.2 mm (0.55mm thinner than Pro Micro).
 
 * https://www.reddit.com/r/MechanicalKeyboards/comments/fzlfy8/fully_wireless_lily58_pro/
@@ -208,6 +206,8 @@ Pro-Micro compatible. Uses midmount USB-C connector. Has nRF52840 soldered on bo
 * https://redd.it/gst1n6 (IC posted on r/mm)
 * https://nicekeyboards.com (shop)
 * https://docs.nicekeyboards.com (documentation)
+
+#### Nice!nano V1
 
 Build log:
 
