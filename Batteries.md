@@ -109,7 +109,7 @@ nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_PULLDOWN); // onboard resistor and 13K
 
 Voltage Selector | Divider | Location
 ---|---|---
-![image](https://github.com/user-attachments/assets/018c2d5e-6156-45f7-845e-4eb772e7bf93)|![image](https://github.com/user-attachments/assets/80b1d87f-3a76-4701-a801-2e292677f6ea)|![image](https://github.com/user-attachments/assets/dedf0a78-0465-434c-bd94-93c29df677ad)
+![image](https://github.com/user-attachments/assets/018c2d5e-6156-45f7-845e-4eb772e7bf93)|![image](https://github.com/user-attachments/assets/80b1d87f-3a76-4701-a801-2e292677f6ea)|![image](https://github.com/user-attachments/assets/590f432e-58f7-4e4e-976c-810a44d3d4c1)
 
 ### 03962A Charger
 
