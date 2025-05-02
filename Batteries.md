@@ -105,14 +105,11 @@ nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_PULLDOWN); // onboard resistor and 13K
 
 [Supermini](https://github.com/joric/nrfmicro/wiki/Alternatives#supermini-nrf52840) boards use TP4054 charger IC but the source selector switches VDDH to 5V when USB is on so there's no way to measure battery voltage while it's charging. It also [reportedly](https://t.me/klavaorgwork/756296) can trigger more than 5V on QC/PD so beware (proof needed).
 
-![image](https://github.com/user-attachments/assets/018c2d5e-6156-45f7-845e-4eb772e7bf93)
-_<br>Supermini voltage selector_
+*Upd.* There is a voltage divider on the board that connects to P0.04 but it seems unpopulated on the later boards. Resistors are NC on the schematics. ([Discord](https://discord.com/channels/719497620560543766/1157825408130101349/1311735893484114022)).
 
-*Upd.* There is a voltage divider on the board that connects to P0.04 but it seems unpopulated on the later boards. Resistors are NC on the schematics.
-
-![image](https://github.com/user-attachments/assets/80b1d87f-3a76-4701-a801-2e292677f6ea)
-
-![image](https://github.com/user-attachments/assets/dedf0a78-0465-434c-bd94-93c29df677ad)
+Voltage Selector | Divider | Location
+---|---|---
+![image](https://github.com/user-attachments/assets/018c2d5e-6156-45f7-845e-4eb772e7bf93)|![image](https://github.com/user-attachments/assets/80b1d87f-3a76-4701-a801-2e292677f6ea)|![image](https://github.com/user-attachments/assets/dedf0a78-0465-434c-bd94-93c29df677ad)
 
 ### 03962A Charger
 
