@@ -104,6 +104,12 @@ I always buy 3.5 mm. You could try 5mm to account for 3mm battery with USB socke
 
 ![](https://ae01.alicdn.com/kf/HTB1_JLevbZnBKNjSZFhq6A.oXXa4/10PCS-2-54mm-1X40P-Female-Header-Single-Row-Straight-0-1-Pitch-40-Pin-3-5mm.jpg)
 
+![](https://user-images.githubusercontent.com/852547/201523777-36937d42-88ae-4757-9ef9-662cd2d26308.jpg)
+<br>_3.5 mm PBS sockets on nRFMicro, https://youtu.be/CsANtp6a3YU?t=166_
+
+![mriya](https://github.com/user-attachments/assets/8606b233-283f-4d03-9495-da0c5c841250)
+<br>_5.0mm PBS sockets on Mriya, https://github.com/themaxbang/MRIYA_
+
 They are all compatible with the PLS pins you usually get with Pro Micros (you won't need the plastic headers though):
 
 ![MICRO-MINI-TYPE-C-USB-Pro-Micro-for-arduino-ATmega32U4-5V-16MHz-Module-with-2-row](https://user-images.githubusercontent.com/852547/174649350-98c0a551-6ea1-421a-b4d6-9a8155b3de09.jpg)
