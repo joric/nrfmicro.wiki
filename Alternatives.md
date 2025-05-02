@@ -231,7 +231,7 @@ Build log:
 #### Nice!nano V2
 
 * https://discord.com/channels/675924128108118016/698923975002292245/862840289835614268
-* No battery voltage divider, but BQ24072 that provides battery voltage on VDDH pin (adds 0.2V while charging).
+* No battery voltage divider, but BQ24072 provides battery voltage on VDDH pin (adds 0.2V while charging).
 
 New schematics features BQ24075 (always shows 5V while charging) but most batches still use BQ24072 ([@Nicell](https://discord.com/channels/719497620560543766/763848253996793856/1049770989258539098)).
 
