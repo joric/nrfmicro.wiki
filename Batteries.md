@@ -95,7 +95,7 @@ nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_PULLDOWN); // onboard resistor and 13K
 ![](https://i.imgur.com/BFLW5bb.jpg)
 <br>_nRFMicro 1.3 charger schematics (PROG pin is P0.05)_
 
-### Nicenano Charger
+### Nice!nano Charger
 
 * Nice!nano V1 uses LN2054Y42AMR charger IC, battery voltage divider and AIN2 pin.
 * Nice!nano V2 uses BQ24072 charger IC, internal LDO for the core, and no battery divider (ZMK measures voltage internally on the VDDH pin). BQ24072 is not 5V the whole time, it's battery voltage +0.2V so it raises as battery charges.
