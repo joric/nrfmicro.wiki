@@ -106,7 +106,7 @@ I always buy 3.5 mm. You could try 5mm to account for 3mm battery with USB socke
 
 They are all compatible with the PLS pins you usually get with Pro Micros (you won't need the plastic headers though).
 
-Video (you usually mount nRFMicro upside down, so there may be 1.5 mm gap where components meet the battery, try 5mm sockets):
+Video (you usually mount nRFMicro upside down, so there may be 1.5 mm gap where it meets the battery, try 5mm):
 
 [![](https://i.imgur.com/ZJabnat.jpg)](https://youtu.be/CsANtp6a3YU?t=184)
 
