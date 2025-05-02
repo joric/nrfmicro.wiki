@@ -195,7 +195,7 @@ SMA (IPEX) connector version, no ceramic antenna on board:
 ![vebo_sma](https://github.com/joric/nrfmicro/assets/852547/e47b3899-5721-4b98-b987-112f94124abb)
 
 
-### nice!nano
+### Nice!nano
 
 #### Nice!nano V1
 
