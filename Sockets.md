@@ -100,7 +100,7 @@ AKA Dupont. Those sockets work with regular square PLS pins. Also ompatible with
 * https://aliexpress.ru/item/1005005122370707.html (3.5mm sockets for regular PLS square pins, used them for ProMicros)
 * https://aliexpress.ru/wholesale?SearchText=Female+Header+Connector+3.5mm
 
-I always buy 3.5 mm. You could try 5mm to account for 3mm battery with USB socket on top but 3.5mm hold fine too.
+I usually buy 3.5 mm. You could try 5mm to account for 3mm battery with USB socket on top but 3.5mm hold fine too.
 
 ![](https://ae01.alicdn.com/kf/HTB1_JLevbZnBKNjSZFhq6A.oXXa4/10PCS-2-54mm-1X40P-Female-Header-Single-Row-Straight-0-1-Pitch-40-Pin-3-5mm.jpg)
 
