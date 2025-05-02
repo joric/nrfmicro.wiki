@@ -93,7 +93,7 @@ nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_PULLDOWN); // onboard resistor and 13K
 ```
 
 ![](https://i.imgur.com/BFLW5bb.jpg)
-<br>_nRFMicro 1.3 charger_
+<br>_nRFMicro 1.3 charger schematics (PROG pin is P0.05)_
 
 ### Nicenano Charger
 
