@@ -108,9 +108,9 @@ nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_PULLDOWN); // onboard resistor and 13K
 **Upd.** There IS voltage divider on the Supermini that connects to P0.04 but it seems unpopulated on the later boards. Resistors are NC on the schematics. ([Discord](https://discord.com/channels/719497620560543766/1157825408130101349/1311735893484114022)). Also see [#80](https://github.com/joric/nrfmicro/issues/80).
 
 
-Voltage Selector | Divider | Location | Picture
+Voltage Selector | Divider | Picture
 ---|---|---|---
-![image](https://github.com/user-attachments/assets/018c2d5e-6156-45f7-845e-4eb772e7bf93)|![image](https://github.com/user-attachments/assets/80b1d87f-3a76-4701-a801-2e292677f6ea)|![image](https://github.com/user-attachments/assets/590f432e-58f7-4e4e-976c-810a44d3d4c1)|![image](https://github.com/user-attachments/assets/f890679c-40cc-4f92-aa42-ec800d8b5bb8)
+![image](https://github.com/user-attachments/assets/018c2d5e-6156-45f7-845e-4eb772e7bf93)|![image](https://github.com/user-attachments/assets/80b1d87f-3a76-4701-a801-2e292677f6ea)|![image](https://github.com/user-attachments/assets/f890679c-40cc-4f92-aa42-ec800d8b5bb8)
 
 ### 03962A Charger
 
