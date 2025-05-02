@@ -138,6 +138,8 @@ Red Superminis also feature updated LDO regulators marked S2LC (possibly ME6211)
 
 ### 52840nano
 
+#### 52840nano V1
+
 This board is worse than [[SuperMini NRF52840|Alternatives#supermini-nrf52840]] by a number of reasons (no VCC-off, unregulated voltage, etc.), so it's NOT RECOMMENDED. **Upd.** (2024-07-10) there's a new revision with voltage regulator, see [[52840nano V2|Alternatives#52840nano-v2]].
 
 Sometimes erroneously referred as SuperMini V2, but it's a totally different board from a different manufacturer. Has LPS BMCU3 (LP4057 Battery Management Chip in SOT23-6), a 6-pin ESD protection chip and no external LDO (routes VDDH voltage directly to EXT_VCC). Works with nice_nano_v2 board definition.
