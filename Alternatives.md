@@ -108,8 +108,7 @@ Also colors are messed up. Rapid blinking is charger LED (supposed to be red), s
 
 ### SuperMini NRF52840 Red
 
-<details>
-<summary>2024-09-24 Red Superminis spotted in the wild (click to expand)</summary>
+2024-09-24 Red Superminis spotted in the wild.
 
 _Last two Superminis I bought from Tenstar had the 10M resistors (battery performance while in deep sleep was ok, I didn’t measure resistance though), so I think the chances are pretty high._ ([Discord](https://discord.com/channels/719497620560543766/1157825408130101349/1289856727759716363))
 
@@ -121,7 +120,6 @@ Ships in bulks, 2 pcs for $5.34, 4 pcs for $10.68 (~$2.67 a piece). Shipping may
 Features the same schematics and the same SMD antenna as on the old model it's just red on red.
 
 ![IMG_4988](https://github.com/user-attachments/assets/7d8bface-6e23-4683-b79e-dbee0c45aacf)
-</details>
 
 <details>
 <summary>2025-03-06 Black/Red TENSTAR boards. 600K Resistors, so no leak. (click to expand)</summary>
