@@ -236,7 +236,7 @@ Build log:
 
 * features something like https://www.ti.com/product/BQ24072 that integrates the charger and battery/USB supply selection into one chip
 
-2021-07-19: Actually, it's bq24075. See new schematic https://nicekeyboards.com/docs/nice-nano/pinout-schematic
+2021-07-19: BQ24072 replaced with BQ24075 (always 5V). Schematic: https://nicekeyboards.com/docs/nice-nano/pinout-schematic
 
 ![pinout-v2](https://github.com/joric/nrfmicro/assets/852547/90c4191b-288d-408e-807a-1830091e33ce)
 
