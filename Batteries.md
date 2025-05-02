@@ -102,6 +102,8 @@ nrf_gpio_cfg_input(PROG_PIN, NRF_GPIO_PIN_PULLDOWN); // onboard resistor and 13K
 
 **Upd.** It's been noted that [V2 schematic](https://nicekeyboards.com/docs/nice-nano/pinout-schematic) shows BQ24075 that always outputs 5V. But most nicenanos use BQ4072: "the majority of nice!nano v2s use the bq24072, which means that the voltage while charging is 0.2V higher than the battery" ([@Nicell](https://discord.com/channels/719497620560543766/763848253996793856/1049770989258539098)).
 
+![image](https://github.com/user-attachments/assets/48560b0e-93d0-4455-90a7-4079504a9c31)
+
 ### Supermini Charger
 
 [Supermini](https://github.com/joric/nrfmicro/wiki/Alternatives#supermini-nrf52840) boards use TP4054 charger IC but the source selector switches VDDH to 5V when USB is on so there's no way to measure battery voltage while it's charging. It also reportedly can trigger more than 5V on QC/PD so beware ([proof needed](https://t.me/klavaorgwork/756296)).
