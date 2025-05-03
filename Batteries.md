@@ -59,7 +59,7 @@ You can use Li-Po/Li-Ion batteries from the old phones, they have about the same
 
 ## Charging
 
-Safe charging current in mA roughly equals battery capacity in mAh (1C rate rule). Typical safe charge rate is 0.5C to 1C. E.g. a 100 mAh battery is supposed to be charged at 100 mA current for 1 hour, at 1C rate (or at 50 mA current for 2 hours, at 0.5C rate). Using higher current heats up the battery, shortening its life or causing damage.
+Safe charging current in mA roughly equals battery capacity in mAh (1C rate rule). Typical safe charge rate is 0.5C to 1C. E.g. a 100 mAh battery is supposed to be charged at 100 mA current for 1 hour (1C rate), or at 50 mA current for 2 hours (0.5C rate). Using higher current heats up the battery, shortening its life or causing damage.
 
 Both Li-Ion and Li-Po batteries use the same basic charging method, CC-CV Charging Profile (Constant Current - Constant Voltage).
 
