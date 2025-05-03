@@ -233,7 +233,7 @@ Build log:
 * https://discord.com/channels/675924128108118016/698923975002292245/862840289835614268
 * No battery voltage divider, but BQ24072 provides battery voltage on VDDH pin (adds 0.2V while charging).
 
-New schematics features BQ24075 (always shows 5V while charging) but most batches still use BQ24072 ([@Nicell](https://discord.com/channels/719497620560543766/763848253996793856/1049770989258539098)).
+New schematics features BQ24075 (always shows 5V while charging) but it always been BQ24072 since the second batch ([@Nicell](https://discord.com/channels/719497620560543766/1157825408130101349/1368310352852422786)).
 
 Nice!nano v2 schematics and pinout: https://nicekeyboards.com/docs/nice-nano/pinout-schematic
 
