@@ -43,7 +43,7 @@ You can control discharge in firmware though, and discharge rate in BLE is prett
 
 ### LIR2032
 
-Those coin cells don't have over-discharge protection either, this is the main concern with the coin cell batteries. Mind that nominal capacity is just 40 mAh, while regular non-chargeable CR2032 cells offer 250 mAh. Max charging current is 35 mA, so you need to replace the PROG resistor to 33K (1000/33 ~ 30 mA) for safety.
+Those coin cells don't have overdischarge protection either, this is the main concern with the coin cell batteries. Mind that nominal capacity is just 40 mAh, while regular non-chargeable CR2032 cells offer 250 mAh. Max charging current is 35 mA, so you need to replace the PROG resistor to 33K (1000/33 ~ 30 mA) for safety.
 
 * LIR2032 battery backpack: https://store.jpconstantineau.com/#/item/LIR2032 (holders are Keystone 1058)
 
@@ -68,9 +68,9 @@ Both Li-Ion and Li-Po batteries use the same basic charging method, CC-CV Chargi
 
 Charging ends when current between a battery and a charger drops below a certain threshold (typically about 0.1C).
 
-The charger integrated circuit manages all the charging process. Over-discharge protection is typically not included, as it is commonly built into the Li-Po battery.
+The charger integrated circuit manages all the charging process. Overdischarge protection is typically not included, as it is commonly built into the Li-Po battery.
 
-Unprotected Li-Ion cells (18650s or coin cells) don't have over-discharge protection. If they go lower than 2.5V, it causes permanent damage to the cell. Even worse, if you don't realize you severely overdischarged a Li-Ion cell and try to recharge it, there's a significant chance of thermal runaway (explosion). They need a special charger with overdischarge protection, e.g. 03962A.
+Unprotected Li-Ion cells (18650s, coin cells) don't have overdischarge protection. If they go lower than 2.5V, it causes permanent damage to the cell. Even worse, if you don't realize you severely overdischarged a cell and try to recharge it, there's a significant chance of thermal runaway (explosion). They need a special charger with overdischarge protection, e.g. 03962A.
 
 ### nRFMicro Charger
 
