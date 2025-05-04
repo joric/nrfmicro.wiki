@@ -7,7 +7,7 @@ AKA Dupont. Probably the best looking ones. Those sockets work with regular squa
 * https://aliexpress.ru/item/1005005122370707.html (short sockets for regular PLS square pins, used them for ProMicros)
 * https://aliexpress.ru/wholesale?SearchText=Female+Header+Connector+3.5mm
 
-I usually bought 3.5 mm but I recommend 5 mm to account for the 3 mm 301230 battery with the controller's USB on top.
+I usually bought 3.5 mm but I recommend 5 mm to account for the 3 mm 301230 battery with the controller on top.
 
 ![](https://ae01.alicdn.com/kf/HTB1_JLevbZnBKNjSZFhq6A.oXXa4/10PCS-2-54mm-1X40P-Female-Header-Single-Row-Straight-0-1-Pitch-40-Pin-3-5mm.jpg)
 
