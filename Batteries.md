@@ -61,7 +61,7 @@ You can use Li-Po/Li-Ion batteries from the old phones, they have about the same
 
 Safe charging current in mA should not exceed battery capacity in mAh (1C rate). E.g. a 100 mAh battery is supposed to be charged at 100 mA current for 1 hour. Using higher current heats up the battery, shortening its life or causing damage.
 
-Both Li-Ion and Li-Po batteries use the same basic charging method, CC-CV Charging Profile (Constant Current - Constant Voltage).
+Both Li-Ion and Li-Po batteries use the same basic charging method, CC-CV (Constant Current - Constant Voltage).
 
 * Constant Current (CC) phase: apply a constant current (e.g. 0.5C–1C) until the battery voltage reaches its max limit (typically 4.2V per cell).
 * Constant Voltage (CV) phase: hold voltage at 4.2V while the current gradually drops.
