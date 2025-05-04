@@ -13,9 +13,7 @@ I usually buy 3.5 mm. You could try 5mm to account for 3mm battery with USB sock
 
 They are all compatible with the PLS pins you usually get with Pro Micros (you won't need the plastic headers though).
 
-Video (you usually mount nRFMicro upside down, so there may be 1.5 mm gap where it meets the battery, try 5mm):
-
-[![](https://i.imgur.com/ZJabnat.jpg)](https://youtu.be/CsANtp6a3YU?t=184)
+See [video](https://youtu.be/CsANtp6a3YU?t=184) (you usually mount nRFMicro upside down, so there may be 1.5 mm gap where it meets the battery, try 5mm).
 
 ![mriya3](https://github.com/user-attachments/assets/30446252-e5e9-493d-bbcf-d31a9c2f4516)
 <br>_SuperMini in 5.0 mm PBS sockets on [MRIYA](https://github.com/themaxbang/MRIYA), a perfect fit for the 301230 battery underneath_
