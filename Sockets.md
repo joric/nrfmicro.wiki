@@ -1,5 +1,28 @@
 This article is about nRFMicro socketing. Read the [[Batteries]] article about specific batteries.
 
+## PBS headers
+
+AKA Dupont. Those sockets work with regular square PLS pins. Also ompatible with PBD/PLD (double row) and BLS/BLD crimp connectors.
+
+* https://aliexpress.ru/item/1005005122370707.html (3.5mm sockets for regular PLS square pins, used them for ProMicros)
+* https://aliexpress.ru/wholesale?SearchText=Female+Header+Connector+3.5mm
+
+I usually buy 3.5 mm. You could try 5mm to account for 3mm battery with USB socket on top but 3.5mm hold fine too.
+
+![](https://ae01.alicdn.com/kf/HTB1_JLevbZnBKNjSZFhq6A.oXXa4/10PCS-2-54mm-1X40P-Female-Header-Single-Row-Straight-0-1-Pitch-40-Pin-3-5mm.jpg)
+
+They are all compatible with the PLS pins you usually get with Pro Micros (you won't need the plastic headers though).
+
+Video (you usually mount nRFMicro upside down, so there may be 1.5 mm gap where it meets the battery, try 5mm):
+
+[![](https://i.imgur.com/ZJabnat.jpg)](https://youtu.be/CsANtp6a3YU?t=184)
+
+![mriya3](https://github.com/user-attachments/assets/30446252-e5e9-493d-bbcf-d31a9c2f4516)
+<br>_SuperMini in 5.0 mm PBS sockets on [MRIYA](https://github.com/themaxbang/MRIYA), a perfect fit for the 301230 battery underneath_
+
+![supermini-pls](https://github.com/user-attachments/assets/bc944931-0465-4924-b878-934db47f8def)
+<br>_SuperMini with PLS pins soldered (doesn't need the plastic part), ready for 5.0 mm PBS sockets_
+
 ## Machine Pin Socket
 
 I mostly use these for all my keyboard builds. They are 4.5mm tall sockets, perfect for [[301230 Batteries|Batteries#301230]].
@@ -92,29 +115,6 @@ They are rather expensive though ($9 a set).
 * https://typeractive.xyz/products/ez-machine-sockets-and-headers
 
 ![ez-solder-new_1_990x](https://github.com/user-attachments/assets/d25fa5e5-2f75-4c8c-8505-0e2b35121a79)
-
-## PBS headers
-
-AKA Dupont. Those sockets work with regular square PLS pins. Also ompatible with PBD/PLD (double row) and BLS/BLD crimp connectors.
-
-* https://aliexpress.ru/item/1005005122370707.html (3.5mm sockets for regular PLS square pins, used them for ProMicros)
-* https://aliexpress.ru/wholesale?SearchText=Female+Header+Connector+3.5mm
-
-I usually buy 3.5 mm. You could try 5mm to account for 3mm battery with USB socket on top but 3.5mm hold fine too.
-
-![](https://ae01.alicdn.com/kf/HTB1_JLevbZnBKNjSZFhq6A.oXXa4/10PCS-2-54mm-1X40P-Female-Header-Single-Row-Straight-0-1-Pitch-40-Pin-3-5mm.jpg)
-
-They are all compatible with the PLS pins you usually get with Pro Micros (you won't need the plastic headers though).
-
-Video (you usually mount nRFMicro upside down, so there may be 1.5 mm gap where it meets the battery, try 5mm):
-
-[![](https://i.imgur.com/ZJabnat.jpg)](https://youtu.be/CsANtp6a3YU?t=184)
-
-![mriya3](https://github.com/user-attachments/assets/30446252-e5e9-493d-bbcf-d31a9c2f4516)
-<br>_SuperMini in 5.0 mm PBS sockets on [MRIYA](https://github.com/themaxbang/MRIYA), a perfect fit for the 301230 battery underneath_
-
-![supermini-pls](https://github.com/user-attachments/assets/bc944931-0465-4924-b878-934db47f8def)
-<br>_SuperMini with PLS pins soldered (doesn't need the plastic part), ready for 5.0 mm PBS sockets_
 
 ## Peel-A-Way
 
