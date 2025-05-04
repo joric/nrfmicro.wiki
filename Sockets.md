@@ -2,7 +2,7 @@ This article is about nRFMicro socketing. Read the [[Batteries]] article about s
 
 ## PBS headers
 
-AKA Dupont. Those sockets work with regular square PLS pins. Also сompatible with PBD/PLD (double row) and BLS/BLD crimp connectors. They are probably the best looking ones.
+AKA Dupont. Probably the best looking ones. Those sockets work with regular square PLS pins. Also сompatible with PBD/PLD (double row) and BLS/BLD crimp connectors.
 
 * https://aliexpress.ru/item/1005005122370707.html (short sockets for regular PLS square pins, used them for ProMicros)
 * https://aliexpress.ru/wholesale?SearchText=Female+Header+Connector+3.5mm
