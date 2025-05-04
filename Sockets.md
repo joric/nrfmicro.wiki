@@ -19,7 +19,7 @@ They are all compatible with the PLS pins you usually get with Pro Micros (you w
 ![supermini-pls](https://github.com/user-attachments/assets/bc944931-0465-4924-b878-934db47f8def)
 <br>_SuperMini with PLS pins soldered (doesn't need the plastic part), ready for 5.0 mm PBS sockets_
 
-Also see this [Video](https://youtu.be/CsANtp6a3YU?t=184).
+Also see this video: https://youtu.be/CsANtp6a3YU?t=184
 
 ## Machine Pin Socket
 
