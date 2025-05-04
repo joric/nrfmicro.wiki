@@ -113,6 +113,9 @@ Video (you usually mount nRFMicro upside down, so there may be 1.5 mm gap where 
 ![mriya3](https://github.com/user-attachments/assets/30446252-e5e9-493d-bbcf-d31a9c2f4516)
 <br>_5.0mm PBS sockets on [MRIYA](https://github.com/themaxbang/MRIYA), a perfect fit for the SuperMini controllers with the 301230 battery below_
 
+![supermini-pls](https://github.com/user-attachments/assets/bc944931-0465-4924-b878-934db47f8def)
+<br>_SuperMini with PLS pins (without the plastic parts), ready for 5.0 mm PBS sockets_
+
 ## Peel-A-Way
 
 Super-low-profile sockets for 0.45 - 0.51mm pins max, min outer diameter is 1mm. They DON'T fit Corne boards.
