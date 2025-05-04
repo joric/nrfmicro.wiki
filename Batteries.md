@@ -68,7 +68,7 @@ Both Li-Ion and Li-Po batteries use the same basic charging method, CC-CV (Const
 
 Charging ends when current between a battery and a charger drops below a certain threshold (typically about 0.1C).
 
-The charger integrated circuit manages all the charging process. Overdischarge protection is typically not included, as it is commonly built into the Li-Po battery.
+The charger integrated circuit manages all the charging process. Overcharge protection always present, but overdischarge protection is typically not included, as it is commonly built into the Li-Po battery.
 
 Unprotected Li-Ion cells (18650s, coin cells) don't have overdischarge protection. If they go lower than 2.5V, it causes permanent damage to the cell. Even worse, if you don't realize you severely overdischarged a cell and try to recharge it, there's a significant chance of thermal runaway (explosion). They need a special charger with overdischarge protection, e.g. 03962A.
 
