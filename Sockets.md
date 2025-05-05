@@ -21,6 +21,12 @@ They are all compatible with the PLS pins you usually get with Pro Micros (you w
 
 Also see this video: https://youtu.be/CsANtp6a3YU?t=184 (features 3.5 mm sockets, there may be a little gap).
 
+The pins I use are just the regular square PLS pins, they usually come with the board.
+
+![31ei37GO6iL _AC_UF1000,1000_QL80_](https://github.com/user-attachments/assets/30991804-0e8d-44d5-9425-b3a5a3e4c9bd)
+
+The plastic headers may be removed after soldering the pins. The headers are 2.5 mm tall. You may use them with 3.5 mm low height PBS sockets, if you shave the excessive 1-1.5 mm off.
+
 ## Machine Pin Socket
 
 I mostly use these for all my keyboard builds. They are 4.5mm tall sockets, perfect for [[301230 Batteries|Batteries#301230]].
