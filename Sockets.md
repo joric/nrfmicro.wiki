@@ -7,14 +7,14 @@ AKA Dupont. Probably the best looking ones. Those sockets work with regular squa
 * https://aliexpress.ru/item/1005005122370707.html (low height sockets for the regular PLS pins, used for ProMicros)
 * https://aliexpress.ru/wholesale?SearchText=Female+Header+Connector+3.5mm
 
-I usually bought 3.5 mm but you can buy 5 mm ones to account for the 3 mm 301230 battery with the controller on top.
+Regular sockets are way too tall (8.5mm), but you can find 3.5-5.0 mm ones to account for the 3mm 301230 battery under the controller.
 
 ![](https://ae01.alicdn.com/kf/HTB1_JLevbZnBKNjSZFhq6A.oXXa4/10PCS-2-54mm-1X40P-Female-Header-Single-Row-Straight-0-1-Pitch-40-Pin-3-5mm.jpg)
 
 They are all compatible with the PLS pins you usually get with Pro Micros (without the plastic headers).
 
 ![mriya3](https://github.com/user-attachments/assets/30446252-e5e9-493d-bbcf-d31a9c2f4516)
-<br>_SuperMini installed into 5.0 mm PBS sockets on [MRIYA](https://github.com/themaxbang/MRIYA), with the 301230 battery under the controller_
+<br>_SuperMini installed into 5.0mm PBS sockets on [MRIYA](https://github.com/themaxbang/MRIYA), with the 301230 battery under the controller_
 
 ![supermini-pls](https://github.com/user-attachments/assets/bc944931-0465-4924-b878-934db47f8def)
 <br>_SuperMini with PLS pins soldered (doesn't need the plastic part) for the low height PBS sockets_
@@ -23,9 +23,9 @@ The pins I use are just the regular square PLS pins, they usually come with the 
 
 ![31ei37GO6iL _AC_UF1000,1000_QL80_](https://github.com/user-attachments/assets/30991804-0e8d-44d5-9425-b3a5a3e4c9bd)
 
-The plastic headers (2.5 mm tall) can be removed after soldering the pins. If you buy 3.5 mm low-profile PBS sockets, the headers can still be used, but you may need to shave off a 1–1.5 mm strip of plastic to fit them to the keyboard height.
+The plastic headers (2.5mm tall) can be removed after soldering the pins. If you buy 3.5mm low-profile PBS sockets, the headers can still be used, but you may need to shave off a 1–1.5mm strip of plastic to fit them to the keyboard height.
 
-Also see this video: https://youtu.be/CsANtp6a3YU?t=184 (features 3.5 mm sockets, there may be a little gap).
+Also see this video: https://youtu.be/CsANtp6a3YU?t=184 (features 3.5mm sockets, there may be a little gap).
 
 ## Machine Pin Socket
 
