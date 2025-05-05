@@ -11,7 +11,7 @@ I usually bought 3.5 mm but you can buy 5 mm ones to account for the 3 mm 301230
 
 ![](https://ae01.alicdn.com/kf/HTB1_JLevbZnBKNjSZFhq6A.oXXa4/10PCS-2-54mm-1X40P-Female-Header-Single-Row-Straight-0-1-Pitch-40-Pin-3-5mm.jpg)
 
-They are all compatible with the PLS pins you usually get with Pro Micros (you won't need the plastic headers though).
+They are all compatible with the PLS pins you usually get with Pro Micros (without the plastic headers).
 
 ![mriya3](https://github.com/user-attachments/assets/30446252-e5e9-493d-bbcf-d31a9c2f4516)
 <br>_SuperMini installed into 5.0 mm PBS sockets on [MRIYA](https://github.com/themaxbang/MRIYA), with the 301230 battery under the controller_
