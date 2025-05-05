@@ -17,7 +17,7 @@ They are all compatible with the PLS pins you usually get with Pro Micros (you w
 <br>_SuperMini installed into 5.0 mm PBS sockets on [MRIYA](https://github.com/themaxbang/MRIYA), with the 301230 battery inside_
 
 ![supermini-pls](https://github.com/user-attachments/assets/bc944931-0465-4924-b878-934db47f8def)
-<br>_SuperMini with PLS pins soldered (doesn't need the plastic part), ready for the short PBS sockets_
+<br>_SuperMini with PLS pins soldered (doesn't need the plastic part) for the short PBS sockets_
 
 Also see this video: https://youtu.be/CsANtp6a3YU?t=184 (features 3.5 mm sockets, they may be a little short).
 
