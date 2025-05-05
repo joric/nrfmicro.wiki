@@ -4,12 +4,12 @@ This article is about nRFMicro socketing. Read the [[Batteries]] article about s
 
 AKA Dupont. Probably the best looking ones. Those sockets work with regular square PLS pins. Also сompatible with PBD/PLD (double row) and BLS/BLD crimp connectors.
 
-* https://aliexpress.ru/item/1005005122370707.html (low-height sockets for the regular PLS pins, used for ProMicros)
-* https://aliexpress.ru/wholesale?SearchText=Female+Header+Connector+3.5mm
-
 Regular sockets are way too tall (8.5mm), look for the low-height ones, just enough for the 3mm battery under the controller.
 
 ![](https://ae01.alicdn.com/kf/HTB1_JLevbZnBKNjSZFhq6A.oXXa4/10PCS-2-54mm-1X40P-Female-Header-Single-Row-Straight-0-1-Pitch-40-Pin-3-5mm.jpg)
+
+* https://aliexpress.ru/item/1005005122370707.html (low-height sockets for the regular PLS pins, used for ProMicros)
+* https://aliexpress.ru/wholesale?SearchText=Female+Header+Connector+3.5mm
 
 They are all compatible with the PLS pins you usually get with Pro Micros (without the plastic headers).
 
