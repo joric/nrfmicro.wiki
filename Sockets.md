@@ -25,7 +25,7 @@ The pins I use are just the regular square PLS pins, they usually come with the 
 
 The plastic headers (2.5mm tall) can be removed after soldering the pins. If you buy 3.5mm low-profile PBS sockets, the headers can still be used, but you may need to shave off a 1–1.5mm strip of plastic to fit them to the keyboard height.
 
-Also see this video: https://youtu.be/CsANtp6a3YU?t=184 (features 3.5mm sockets, there may be a little gap).
+Also see this video: https://youtu.be/CsANtp6a3YU?t=184 (features 3.5mm sockets).
 
 ## Machine Pin Socket
 
