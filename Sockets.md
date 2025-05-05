@@ -248,7 +248,8 @@ Generally all Chinese sockets are called holtities (sometimes Millmax are called
 
 They are press-fit mounted to the 1.5mm holes on the keyboard PCB. Outer diameter 1.50 mm. Height 3.45 mm. Look like this:
 
-![](https://i.imgur.com/GFQCd8Q.jpg)
+![GFQCd8Q](https://github.com/user-attachments/assets/2045e2c5-8e62-4c73-8f0f-27e1ef4db865)
+
 
 ## Rivets
 
