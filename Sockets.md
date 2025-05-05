@@ -19,13 +19,13 @@ They are all compatible with the PLS pins you usually get with Pro Micros (witho
 ![supermini-pls](https://github.com/user-attachments/assets/bc944931-0465-4924-b878-934db47f8def)
 <br>_SuperMini with PLS pins soldered (doesn't need the plastic part) for the low height PBS sockets_
 
-Also see this video: https://youtu.be/CsANtp6a3YU?t=184 (features 3.5 mm sockets, there may be a little gap).
-
 The pins I use are just the regular square PLS pins, they usually come with the board.
 
 ![31ei37GO6iL _AC_UF1000,1000_QL80_](https://github.com/user-attachments/assets/30991804-0e8d-44d5-9425-b3a5a3e4c9bd)
 
 The plastic headers (2.5 mm tall) can be removed after soldering the pins. If you buy 3.5 mm low-profile PBS sockets, the headers can still be used, but you may need to shave off a 1–1.5 mm strip of plastic to fit the keyboard.
+
+Also see this video: https://youtu.be/CsANtp6a3YU?t=184 (features 3.5 mm sockets, there may be a little gap).
 
 ## Machine Pin Socket
 
