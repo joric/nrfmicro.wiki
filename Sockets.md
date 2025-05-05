@@ -14,7 +14,7 @@ I usually bought 3.5 mm but I recommend 5 mm to account for the 3 mm 301230 batt
 They are all compatible with the PLS pins you usually get with Pro Micros (you won't need the plastic headers though).
 
 ![mriya3](https://github.com/user-attachments/assets/30446252-e5e9-493d-bbcf-d31a9c2f4516)
-<br>_SuperMini installed into 5.0 mm PBS sockets on [MRIYA](https://github.com/themaxbang/MRIYA), with the 301230 battery underneath_
+<br>_SuperMini installed into 5.0 mm PBS sockets on [MRIYA](https://github.com/themaxbang/MRIYA), with the 301230 battery inside_
 
 ![supermini-pls](https://github.com/user-attachments/assets/bc944931-0465-4924-b878-934db47f8def)
 <br>_SuperMini with PLS pins soldered (doesn't need the plastic part), ready for the short PBS sockets_
