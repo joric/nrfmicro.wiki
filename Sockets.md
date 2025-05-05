@@ -25,7 +25,7 @@ The pins I use are just the regular square PLS pins, they usually come with the 
 
 ![31ei37GO6iL _AC_UF1000,1000_QL80_](https://github.com/user-attachments/assets/30991804-0e8d-44d5-9425-b3a5a3e4c9bd)
 
-The plastic headers (they are 2.5 mm tall) may be removed after soldering the pins. You may use them with 3.5 mm low height PBS sockets, if you want, but it probably would need shaving off a strip of plastic 1-1.5 mm tall to fit the keyboard.
+The plastic headers (they are 2.5 mm tall) may be removed after soldering the pins. You may use them with 3.5 mm low height PBS sockets, if you want, but it probably would need shaving off a strip of plastic 1-1.5 mm tall to fit into the keyboard.
 
 ## Machine Pin Socket
 
