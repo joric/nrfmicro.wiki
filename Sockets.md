@@ -7,11 +7,11 @@ AKA Dupont. Probably the best looking ones. Those sockets work with regular squa
 * https://aliexpress.ru/item/1005005122370707.html (low-height sockets for the regular PLS pins, used for ProMicros)
 * https://aliexpress.ru/wholesale?SearchText=Female+Header+Connector+3.5mm
 
-Regular sockets are way too tall (8.5mm), and Pro Micro is supposed to be soldered flush. Luckily there are low-height ones.
+Regular sockets are way too tall (8.5mm). Pro Micro is supposed to be soldered flush to fit the keyboard case, so you need low-height ones.
 
 ![](https://ae01.alicdn.com/kf/HTB1_JLevbZnBKNjSZFhq6A.oXXa4/10PCS-2-54mm-1X40P-Female-Header-Single-Row-Straight-0-1-Pitch-40-Pin-3-5mm.jpg)
 
-They are compatible with the PLS pins you get with Pro Micros. You need about 4 mm for the battery under the controller.
+They are compatible with the PLS pins you get with Pro Micros. You need 3-5 mm for the battery under the controller.
 
 ![mriya3](https://github.com/user-attachments/assets/30446252-e5e9-493d-bbcf-d31a9c2f4516)
 <br>_SuperMini installed into 5.0mm PBS sockets on [MRIYA](https://github.com/themaxbang/MRIYA), with the 3mm battery under the controller_
