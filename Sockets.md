@@ -17,7 +17,7 @@ They are compatible with the PLS pins you get by default. You need about 4mm cle
 <br>_SuperMini installed into 5.0mm PBS sockets on [MRIYA](https://github.com/themaxbang/MRIYA), with the 3mm battery_
 
 ![supermini-pls](https://github.com/user-attachments/assets/bc944931-0465-4924-b878-934db47f8def)
-<br>_SuperMini with PLS pins soldered (doesn't need the plastic part) for the low height PBS sockets_
+<br>_SuperMini with PLS pins soldered (doesn't need the plastic part) for the low-height PBS sockets_
 
 The pins I use are just the regular square PLS pins, they usually come with the board. I cut them to height before soldering.
 
