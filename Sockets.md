@@ -14,7 +14,7 @@ Regular sockets are way too tall (8.5mm). Pro Micro is supposed to fit the keybo
 They are compatible with the PLS pins you get by default. You need about 4mm clearance for the battery under the controller.
 
 ![mriya3](https://github.com/user-attachments/assets/30446252-e5e9-493d-bbcf-d31a9c2f4516)
-<br>_SuperMini installed into 5.0mm PBS sockets on [MRIYA](https://github.com/themaxbang/MRIYA), with the 3mm battery_
+<br>_SuperMini installed into 5.0mm PBS sockets on [MRIYA](https://github.com/themaxbang/MRIYA), with the 3mm battery underneath_
 
 ![supermini-pls](https://github.com/user-attachments/assets/bc944931-0465-4924-b878-934db47f8def)
 <br>_SuperMini with PLS pins soldered (doesn't need the plastic part) for the low-height PBS sockets_
