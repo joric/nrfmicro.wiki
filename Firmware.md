@@ -147,7 +147,7 @@ Update: Keyboard Minimalists ran ZMK touchpad and trackball, links to discord (j
 * Media: [photos](https://discord.com/channels/977736372054003712/979881424612126820/1031022110384062466) | [firmware](https://discord.com/channels/977736372054003712/1001676854995984385/1033681617895571507) | [touchpad video](https://discord.com/channels/977736372054003712/1001676854995984385/1036821343406141480) | [trackball video](https://discord.com/channels/977736372054003712/1001676854995984385/1035377810874843160)
 * Firmware: https://github.com/ufan/zmk/tree/ptdevice-refactor
 
-### References
+### ZMK Links
 
 * https://deploy-preview-312--zmk.netlify.app/power-profiler/ ZMK power profiler
 * https://nickcoutsos.github.io/keymap-editor ZMK keymap editor
@@ -182,7 +182,7 @@ Project link: https://github.com/haobogu/rmk
 * Documentation and project-template got improved a lot
 * According to testing on nRF52840 GH60 board(open-sourced as [rmk-ble-keyboard](https://github.com/HaoboGu/rmk-ble-keyboard)), the key latency of RMK is about 2 ms in wired mode and 10 ms in wireless(BLE) mode. The power consumption is about 200ua when advertising, 450ua when idling and 2ma when typing, which means RMK could provide about 2-3 months battery life with a 2000mah battery.
 
-### References
+### RMK Links
 
 * https://www.reddit.com/r/rust/comments/1dfnoev/rmk_hits_020/
 * https://www.reddit.com/r/ErgoMechKeyboards/comments/1gfam47/rmk_a_keyboard_firmware_written_in_rust_just/
