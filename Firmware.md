@@ -14,7 +14,7 @@ Download Jorne firmware from [here](https://github.com/joric/jorne-zmk-config/re
 
 * https://github.com/zmkfirmware/zmk (official ZMK repository)
 
-3## Building
+### Building
 
 Note that nRFMicro and Jorne are officially supported now. Read official documentation here:
 
