@@ -318,8 +318,6 @@ Possible LDO solution in SOT-23-5: AP2112K-3.3-TRG1, XC6220B331MR-G, generally a
 
 For nRFMicro, replacing 1N5819 with BAT60A seems like a good choice, but let's talk the keyboard matrix. 
 
-You're probably reusing S4 (1N5819) for the keyboards. The cheaper substitutes for the keyboard matrix would be T4 (1N4148) or M4 (1N4004) diodes.
-
 There are a few types of diodes (rectifying, switching, schottky, etc). Keyboard matrix is pretty slow and works with any type, except LEDs (if you'd find a LED with a forward voltage of less than 0.9V it would work as well).
 
 _According to the AtMega32U4 [datasheet](http://www.atmel.com/Images/Atmel-7766-8-bit-AVR-ATmega16U4-32U4_Datasheet.pdf), at a Vcc of 5volts, for a pin to read as low it must be below 0.9volts. To read as high it must be over 1.9volts. When a switch is pressed that column (data pin) is pulled to ground through the diode and should read as low. When no switch is pressed that column remains in a high state, pulled to Vcc through a built in resistor. The 4 rectifying diodes all pull the voltage down to below 0.9volts. The two LEDs do not._ ([40% Keyboards: Diodes](https://www.40percent.club/2016/07/diodes.html))
@@ -328,6 +326,7 @@ BYV10-40 | 1N34A | 1N4148 | 1N4001 | Red LED | White LED
 ---|---|---|---|---|---
 ![image](https://github.com/user-attachments/assets/07d84997-7a26-4457-878a-7705b7ddb0cd)|![image](https://github.com/user-attachments/assets/571ad913-5904-41bc-a106-d6c6a25a5497)|![image](https://github.com/user-attachments/assets/f26e5fbc-44e6-4714-baea-da08400bb604)|![image](https://github.com/user-attachments/assets/d97ce4b2-d927-4f1b-b857-9a545737333f)|![image](https://github.com/user-attachments/assets/a13907a0-1519-4c50-be56-ae2190096ff7)|![image](https://github.com/user-attachments/assets/08c89a21-4f05-47b2-9a19-dd46a89a90cc)
 
+You're probably reusing S4 (1N5819) for the keyboards. The cheaper substitutes for the keyboard matrix would be T4 (1N4148) or M4 (1N4004) diodes.
 
 _Did some very rough numbers,  I think with 10k keypresses a day, you’d expect a loss of about 0.263 mAh with the 1N4148 and 0.131 mAh with the 1N5819, just from the forward voltage drop (not considering reverse leakage). Depending on how scanning is handled, I’d estimate reverse leakage in the 0.2–0.5 mAh/day range in a worst-case scenario for the 1N5819._ ([Discord](https://discord.com/channels/719497620560543766/1157825408130101349/1370020440923312178))
 
