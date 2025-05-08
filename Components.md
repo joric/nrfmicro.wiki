@@ -345,7 +345,10 @@ _Did some very rough numbers,  I think with 10k keypresses a day, you’d expect
 * If the diode is mostly in forward conduction (e.g., active keyboard use), the 1N5819 is more efficient.
 * If the diode is reverse-biased most of the time (e.g., standby/low-activity), the 1N4148 might save more energy.
 
-TL;DR: 1N5819 in the keyboard matrix leaks more due to 1000x larger reverse leakage ([1 mA for 1N5819](https://discord.com/channels/719497620560543766/1157825408130101349/1370044302784335873) vs [1uA for 1N4148](https://www.vishay.com/docs/81857/1n4148.pdf)).
+TL;DR: 1N5819 in the keyboard matrix leaks more due to 1000x larger reverse leakage (1 mA for 1N5819 vs 1uA for 1N4148).
+
+* 1N5819 specs: https://www.st.com/resource/en/datasheet/1n5817.pdf
+* 1N4184 specs: https://www.vishay.com/docs/81857/1n4148.pdf
 
 Also see reddit: https://www.reddit.com/r/ErgoMechKeyboards/comments/1i9hmt5/choosing_diodes_1n4148_vs_1n5819/
 
