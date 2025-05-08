@@ -318,7 +318,7 @@ Possible LDO solution in SOT-23-5: AP2112K-3.3-TRG1, XC6220B331MR-G, generally a
 
 For nRFMicro, replacing 1N5819 with BAT60A seems like a good choice, but let's talk the keyboard matrix. 
 
-There are a few types of diodes (rectifying, switching, schottky, etc). Keyboard matrix is pretty slow and works with any type, except LEDs (if you'd find a LED with a forward voltage of less than 0.9V it would work as well).
+There are a few types of diodes (rectifying, switching, schottky, etc). Keyboard matrix is pretty slow and works with any type, except LEDs (if you'd find a LED with a forward voltage of less than 0.9V it would work as well, but there are none).
 
 **LEDs do NOT work as diodes in a keyboard matrix**
 
