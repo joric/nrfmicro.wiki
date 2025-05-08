@@ -316,7 +316,9 @@ Possible LDO solution in SOT-23-5: AP2112K-3.3-TRG1, XC6220B331MR-G, generally a
 
 ### Diodes
 
-I use S4 (1N5819) both for nRFMicro and the keyboards (because I have a LOT of them). The cheaper substitutes for the keyboard matrix would be T4 (1N4148) or M4 (1N4004) diodes.
+This is mostly about keyboard matrix.
+
+I use S4 (1N5819) both for nRFMicro and the keyboards. The cheaper substitutes for the keyboard matrix would be T4 (1N4148) or M4 (1N4004) diodes.
 
 There are a few types of diodes (rectifying, switching, schottky, etc). Keyboard matrix is pretty slow and works with any type, except LEDs (if you'd find a LED with a forward voltage of less than 0.9V it would work as well).
 
