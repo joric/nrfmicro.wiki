@@ -153,7 +153,7 @@ Project link: https://github.com/haobogu/rmk
 
 0.4.0
 
-* RMK now has split keyboard support, both wired(over serial) and full wireless(over BLE)!
+* RMK now has split keyboard support, both wired (over serial) and full wireless(over BLE)!
 * The configuration system evolves, makes it easier to customize a keyboard, using only a toml file
 * uf2 firmware generation support, via cargo-make
 * Wireless real-time keymap editing support, now you can use vial to edit the keymap in both USB/BLE mode
