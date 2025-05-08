@@ -219,7 +219,7 @@ nRFMicro 1.4 historically uses VDD (external LDO), but it's a subject to change 
 
 ## nRF52833
 
-There is QFN-40 version of nRF52833 you can use it for handsoldering.
+Besides QFN-73 there is QFN-40 version of nRF52833 you can use it for handsoldering.
 
 * https://docs.nordicsemi.com/bundle/ps_nrf52833/page/pin.html
 
