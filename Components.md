@@ -338,7 +338,7 @@ Red LED | White LED
 
 #### Matrix power consumption
 
-You're probably reusing S4 (1N5819) for the keyboards. The cheaper substitutes for the keyboard matrix would be T4 (1N4148) or M4 (1N4004) diodes.
+You're probably reusing S4 (1N5819) for the keyboards. The cheaper substitutes for the keyboard matrix would be T4 (1N4148) or M4 (1N4004) diodes. But they also ought to be better.
 
 At first glance, 1N4148 has higher forward voltage drop than the 1N5819, which means more current is turned into heat, thus it has a higher energy consumption overall (resistors always limit current, but diodes don't).
 
