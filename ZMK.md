@@ -182,5 +182,4 @@ Project link: https://github.com/haobogu/rmk
 * https://deploy-preview-312--zmk.netlify.app/power-profiler/ ZMK power profiler
 * https://nickcoutsos.github.io/keymap-editor ZMK keymap editor
 * https://github.com/ebastler/zmk-designguide ZMK hardware design guide (recommended!)
-* ZMK config for a **dongle-based** setup (better battery life) https://github.com/aroum/zmk-enki42-dongle
-* ZMK config for HHKB Pro 2, see [[HHKB Pro 2|ZMK#hhkb-pro-2]].
+* https://github.com/aroum/zmk-enki42-dongle ZMK config for a **dongle-based** setup (better battery life) 
