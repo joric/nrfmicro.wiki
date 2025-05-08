@@ -354,7 +354,7 @@ Note that 1N5819 have about 1000x larger reverse leakage (1 mA for 1N5819 and BA
 * 1N4184 specs: https://www.vishay.com/docs/81857/1n4148.pdf
 * BAT54 specs: https://www.vishay.com/docs/86410/bat54_bat54a_bat54c_bat54s.pdf
 
-So if you inclined to use Shottky for low-power designs, better go for BAT54, not 1N5819.
+So if you inclined to use Shottky for low-power designs, better go for lower-power BAT54, not 1N5819.
 
 Also see reddit: https://www.reddit.com/r/ErgoMechKeyboards/comments/1i9hmt5/choosing_diodes_1n4148_vs_1n5819/
 
