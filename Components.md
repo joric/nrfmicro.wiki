@@ -347,7 +347,7 @@ _Did some very rough numbers,  I think with 10k keypresses a day, you’d expect
 * If the diode is mostly in forward conduction (e.g., active keyboard use), the 1N5819 is more efficient.
 * If the diode is reverse-biased most of the time (e.g., standby/low-activity), the 1N4148 might save more energy.
 
-Note that 1N5819 have about 1000x larger reverse leakage than 1N4148, 1N4004 or BAT54 (1 mA vs 1uA).
+Note that 1N5819 have about 1000x larger reverse leakage than 1N4148, 1N4004 or BAT54 (1mA vs 1uA).
 
 * BAT54 specs: https://www.vishay.com/docs/86410/bat54_bat54a_bat54c_bat54s.pdf
 * 1N5819 specs: https://www.st.com/resource/en/datasheet/1n5817.pdf
