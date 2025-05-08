@@ -316,7 +316,7 @@ Possible LDO solution in SOT-23-5: AP2112K-3.3-TRG1, XC6220B331MR-G, generally a
 
 ### Diodes
 
-For the source selector, replacing 1N5819 with BAT60A seems like a good choice, but the keyboard matrix is different.
+For the source selector, replacing 1N5819 with BAT60A seems like a good choice, but keyboard matrix needs something else.
 
 #### Keyboard matrix
 
