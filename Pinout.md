@@ -223,7 +223,7 @@ The is QFN-40 version of nRF52833 you can use it for handsoldering.
 
 * https://docs.nordicsemi.com/bundle/ps_nrf52833/page/pin.html
 
-![image](https://github.com/user-attachments/assets/3f166602-aaa8-4ba6-bdda-1c50285a3dd7)
+![image](https://github.com/user-attachments/assets/6c91f99d-4f6e-48cf-a680-8a17a2125957)
 
 <details>
 <summary>nRF52833 QFN40 pin assignments (click to expand)</summary>
