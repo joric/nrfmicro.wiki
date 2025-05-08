@@ -230,7 +230,6 @@ The is QFN-40 version of nRF52833 you can use it for handsoldering.
 
 | **Pin** | **Name** | **Function** | **Description** | **Recommended usage** |
 | --- | --- | --- | --- | --- |
-| **Left&nbsp;side&nbsp;of&nbsp;the&nbsp;chip**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |     |     |     |     |
 | 1   | DEC1 | Power | 1.1 V Digital supply decoupling |     |
 | 2   | P0.00<br>XL1 | Digital I/O<br>Analog input | General purpose I/O pin.<br>Connection for 32.768 kHz crystal |     |
 | 3   | P0.01<br>XL2 | Digital I/O<br>Analog input | General purpose I/O pin<br>Connection for 32.768 kHz crystal |     |
@@ -241,7 +240,6 @@ The is QFN-40 version of nRF52833 you can use it for handsoldering.
 | 8   | VDD | Power | Power supply |     |
 | 9   | VDDH | Power | High voltage power supply |     |
 | 10  | VBUS | Power | 5 V input for USB 3.3 V regulator |     |
-| **Bottom side of the chip** |     |     |     |     |
 | 11  | DECUSB | Power | USB 3.3 V regulator supply decoupling |     |
 | 12  | D-  | USB | USB D- |     |
 | 13  | D+  | USB | USB D+ |     |
@@ -252,7 +250,6 @@ The is QFN-40 version of nRF52833 you can use it for handsoldering.
 | 18  | VDD | Power | Power supply |     |
 | 19  | SWDIO | Debug | Serial wire debug I/O for debug and programming |     |
 | 20  | SWDCLK | Debug | Serial wire debug clock input for debug and programming |     |
-| **Right side of the chip** |     |     |     |     |
 | 21  | DEC5<br>Not connected | Power | 1.3 V regulator supply decoupling for build codes Axx and earlier.<br>Not connected for build codes Bxx and later. |     |
 | 22  | P0.09<br>NFC1 | Digital I/O<br>NFC input | General purpose I/O<br>NFC antenna connection | Standard drive, low frequency I/O only |
 | 23  | P0.10<br>NFC2 | Digital I/O<br>NFC input | General purpose I/O<br>NFC antenna connection | Standard drive, low frequency I/O only |
@@ -263,7 +260,6 @@ The is QFN-40 version of nRF52833 you can use it for handsoldering.
 | 28  | XC1 | Analog input | Connection for 32 MHz crystal |     |
 | 29  | XC2 | Analog input | Connection for 32 MHz crystal |     |
 | 30  | VDD | Power | Power supply |     |
-| **Top side of the chip** |     |     |     |     |
 | 31  | P0.03<br>AIN1 | Digital I/O<br>Analog input | General purpose I/O pin<br>Analog input | Standard drive, low frequency I/O only |
 | 32  | P0.02<br>AIN0 | Digital I/O<br>Analog input | General purpose I/O pin<br>Analog input | Standard drive, low frequency I/O only |
 | 33  | P0.28<br>AIN4 | Digital I/O<br>Analog input | General purpose I/O pin<br>Analog input | Standard drive, low frequency I/O only |
@@ -274,7 +270,6 @@ The is QFN-40 version of nRF52833 you can use it for handsoldering.
 | 38  | DEC4 | Power | 1.3 V regulator supply decoupling | Must be connected to DEC6 (pin 26) |
 | 39  | DCC | Power | DC/DC converter output |     |
 | 40  | VDD | Power | Power supply |     |
-| **Backside of the the chip** |     |     |     |     |
 | Die pad | VSS | Power | Ground pad | Exposed die pad must be connected to ground (VSS) for proper device operation |                                                                                                                                                                                                                                 
 
 </details>
