@@ -220,6 +220,9 @@ The is QFN-40 version of nRF52833 you can use it for handsoldering.
 
 * https://docs.nordicsemi.com/bundle/ps_nrf52833/page/pin.html
 
+<details>
+<summary>QFN40 pin assignments, top view (click to expand)</summary>
+
 ![image](https://github.com/user-attachments/assets/3f166602-aaa8-4ba6-bdda-1c50285a3dd7)
 
 | Pin                      | Name                                         | Function                          | Description                                                        | Recommended usage                                                                                                                                                                                                                                                                                                 |
@@ -284,6 +287,8 @@ The is QFN-40 version of nRF52833 you can use it for handsoldering.
 | 40                       | VDD                                          | Power                             | Power supply                                                       |                                                                                                                                                                                                                                                                                                                   |
 | Backside of the the chip |
 | Die pad                  | VSS                                          | Power                             | Ground pad                                                         | Exposed die pad must be connected to ground (VSS) for proper device operation                                                                                                                                                                                                                                     
+
+</details>
 
 ## References
 
