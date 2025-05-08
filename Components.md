@@ -316,7 +316,7 @@ Possible LDO solution in SOT-23-5: AP2112K-3.3-TRG1, XC6220B331MR-G, generally a
 
 ### Diodes
 
-This is mostly about keyboard matrix.
+This is mostly about keyboard matrix, not the source selector.
 
 I use S4 (1N5819) both for nRFMicro and the keyboards. The cheaper substitutes for the keyboard matrix would be T4 (1N4148) or M4 (1N4004) diodes.
 
