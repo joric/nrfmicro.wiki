@@ -316,9 +316,9 @@ Possible LDO solution in SOT-23-5: AP2112K-3.3-TRG1, XC6220B331MR-G, generally a
 
 ### Diodes
 
+I use S4 (1N5819) both for nRFMicro and the keyboards (because I have a LOT of them). The cheaper substitutes for the keyboard matrix would be T4 (1N4148) or M4 (1N4004) diodes.
 
 There are a few types of diodes (rectifying, switching, schottky, etc). Keyboard matrix is pretty slow and works with any type, except LEDs (if you'd find a LED with a forward voltage of less than 0.9V it would work as well).
-
 
 _According to the AtMega32U4 [datasheet](http://www.atmel.com/Images/Atmel-7766-8-bit-AVR-ATmega16U4-32U4_Datasheet.pdf), at a Vcc of 5volts, for a pin to read as low it must be below 0.9volts. To read as high it must be over 1.9volts. When a switch is pressed that column (data pin) is pulled to ground through the diode and should read as low. When no switch is pressed that column remains in a high state, pulled to Vcc through a built in resistor. The 4 rectifying diodes all pull the voltage down to below 0.9volts. The two LEDs do not._ ([40% Keyboards: Diodes](https://www.40percent.club/2016/07/diodes.html))
 
@@ -335,8 +335,6 @@ TL;DR: apparently 1N5819 leaks more due to its 1000x larger reverse leakage (1 m
 * If the diode is reverse-biased most of the time (e.g., standby/low-activity), the 1N4148 might save more energy.
 
 Also see reddit: https://www.reddit.com/r/ErgoMechKeyboards/comments/1i9hmt5/choosing_diodes_1n4148_vs_1n5819/
-
-
 
 ### References
 
