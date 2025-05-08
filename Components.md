@@ -356,6 +356,8 @@ So if you're still inclined to use Schottky, better go for low-power low-leakage
 
 Note that 1N5819 have about 1000x larger reverse leakage than 1N4148 or BAT54 (1mA vs 1uA).
 
+Reverse leakage can be mitigated by matrix design (e.g. internal pull-ups on columns) but it needs testing.
+
 Also see reddit: https://www.reddit.com/r/ErgoMechKeyboards/comments/1i9hmt5/choosing_diodes_1n4148_vs_1n5819/
 
 ### References
