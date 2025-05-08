@@ -347,7 +347,7 @@ _Did some very rough numbers,  I think with 10k keypresses a day, you’d expect
 * If the diode is mostly in forward conduction (e.g., active keyboard use), the 1N5819 is more efficient.
 * If the diode is reverse-biased most of the time (e.g., standby/low-activity), the 1N4148 might save more energy.
 
-Note that 1N5819 have about 1000x larger reverse leakage than 1N4148 (1mA vs 1uA). It probably can be mitigated in firmware (e.g. internal pull-ups on columns) but needs testing.
+Note that 1N5819 have about 1000x larger reverse leakage than 1N4148 (1mA vs sub 1uA). It probably can be mitigated in firmware (e.g. internal pull-ups on columns) but needs testing.
 
 Lower reverse leakage provides better ghosting protection, but Schottky is better for low-power designs.
 If you're inclined to use Schottky for low-power keyboards, better use low-power/low-leakage BAT54, not 1N5819. Or rather stick with 1N4148.
