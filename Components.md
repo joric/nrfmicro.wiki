@@ -338,7 +338,7 @@ Red LED | White LED
 
 #### Matrix power consumption
 
-Schottky diodes such as 1N5819 (S4) can be reused for keyboards. The cheaper substitutes for the keyboard matrix would be 1N4148 (T4) or 1N4004 (M4) diodes. But they also ought to be better due to much lower reverse leakage.
+Schottky diodes such as 1N5819 (S4) can be reused for keyboards. The cheaper substitutes for the keyboard matrix would be 1N4148 (T4) or 1N4004 (M4) diodes, they also ought to be better due to much lower reverse leakage.
 
 At first glance, 1N4148 has higher forward voltage drop than the 1N5819, which means more current is turned into heat, thus it has a higher energy consumption overall (resistors always limit current, but diodes just drop voltage).
 
