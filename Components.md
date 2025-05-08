@@ -348,15 +348,13 @@ _Did some very rough numbers,  I think with 10k keypresses a day, you’d expect
 * If the diode is reverse-biased most of the time (e.g., standby/low-activity), the 1N4148 might save more energy.
 
 Lower reverse leakage provides better ghosting protection, but Schottky is better for low-power designs.
-So if you're still inclined to use Schottky, better go for low-power low-leakage BAT54, not 1N5819.
+So if you're still inclined to use Schottky, better go for low-power low-leakage BAT54, not 1N5819. It can be mitigated by matrix design (e.g. internal pull-ups on columns) but needs testing.
 
 * BAT54 specs: https://www.vishay.com/docs/86410/bat54_bat54a_bat54c_bat54s.pdf
 * 1N5819 specs: https://www.st.com/resource/en/datasheet/1n5817.pdf
 * 1N4184 specs: https://www.vishay.com/docs/81857/1n4148.pdf
 
 Note that 1N5819 have about 1000x larger reverse leakage than 1N4148 or BAT54 (1mA vs 1uA).
-
-Reverse leakage can be mitigated by matrix design (e.g. internal pull-ups on columns) but it needs testing.
 
 Also see reddit: https://www.reddit.com/r/ErgoMechKeyboards/comments/1i9hmt5/choosing_diodes_1n4148_vs_1n5819/
 
