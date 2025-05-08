@@ -159,7 +159,7 @@ AD23|VDD|Power||Power supply|
 
 ![E73-2G4M08S1C Pinout](https://i.imgur.com/E21XkfW.jpg)
 
-![E73-2G4M08S1C Size](https://camo.githubusercontent.com/6debec873725a8dafb4ef04175977062d888e819/68747470733a2f2f692e696d6775722e636f6d2f7350336f5149362e706e67)
+![E73-2G4M08S1C Size](https://github.com/user-attachments/assets/e413ba28-33e4-4f03-8932-c95aee324d96)
 
 ![E73-2G4M08S1C Photo](https://i.imgur.com/GCmDOfN.png)
 
