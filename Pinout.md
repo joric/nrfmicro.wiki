@@ -74,10 +74,12 @@ Low drive (low frequency) pins are:
 
 * P0.31, P0.29, P0.02, P1.15, P1.13, P1.10, P0.30, P0.28, P0.03, P1.14, P1.12, P1.11, P0.10, P0.09, P1.07, P1.06, P1.05, P1.04, P1.03, P1.02, P1.01
 
+Pins AIN0-AIN7 may be used as analog input.
+
+* https://github.com/adafruit/Adafruit_nRF52_Bootloader#how-to-use
+
 <details>
 <summary>nRF52840 pin assignments (click to expand)</summary>
-
-(Pins AIN0-AIN7 may be used as analog input.)
 
 Pin|Name|Function|Description|Recommended usage
 --|--|--|--|--
@@ -155,8 +157,6 @@ AD22|P1.00|Digital I/O|General purpose I/O|QSPI|
 AD23|VDD|Power||Power supply|
 
 </details>
-
-* https://github.com/adafruit/Adafruit_nRF52_Bootloader#how-to-use
 
 ### E73-2G4M08S1C Pinout
 
