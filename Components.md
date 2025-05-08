@@ -330,13 +330,13 @@ BYV10-40 | 1N34A
 ---|---
 ![image](https://github.com/user-attachments/assets/f26e5fbc-44e6-4714-baea-da08400bb604)|![image](https://github.com/user-attachments/assets/d97ce4b2-d927-4f1b-b857-9a545737333f)
 
-_The 4 rectifying diodes all pull the voltage down to below 0.9volts. The two LEDs do not._ ([40% Keyboards: Diodes](https://www.40percent.club/2016/07/diodes.html))
+_The 4 rectifying diodes all pull the voltage down to below 0.9volts. The two LEDs do not._ 
 
 Red LED | White LED
 ---|---
 ![image](https://github.com/user-attachments/assets/a13907a0-1519-4c50-be56-ae2190096ff7)|![image](https://github.com/user-attachments/assets/08c89a21-4f05-47b2-9a19-dd46a89a90cc)
 
-So, LEDs do not work as diodes in a keyboard matrix.
+_LEDs do not work as diodes in a keyboard matrix_ ([40% Keyboards: Diodes](https://www.40percent.club/2016/07/diodes.html)).
 
 You're probably reusing S4 (1N5819) for the keyboards. The cheaper substitutes for the keyboard matrix would be T4 (1N4148) or M4 (1N4004) diodes.
 
