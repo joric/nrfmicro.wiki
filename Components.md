@@ -338,7 +338,7 @@ Red LED | White LED
 
 #### Matrix power consumption
 
-You're probably reusing S4 (1N5819) for the keyboards. The cheaper substitutes for the keyboard matrix would be T4 (1N4148) or M4 (1N4004) diodes.
+You're probably reusing S4 (1N5819) for the keyboards. The cheaper substitutes for the keyboard matrix would be T4 (1N4148) or M4 (1N4004) diodes. But they also ought to be better.
 
 _Did some very rough numbers,  I think with 10k keypresses a day, you’d expect a loss of about 0.263 mAh with the 1N4148 and 0.131 mAh with the 1N5819, just from the forward voltage drop (not considering reverse leakage). Depending on how scanning is handled, I’d estimate reverse leakage in the 0.2–0.5 mAh/day range in a worst-case scenario for the 1N5819._ ([Discord](https://discord.com/channels/719497620560543766/1157825408130101349/1370020440923312178))
 
