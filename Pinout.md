@@ -225,7 +225,7 @@ There is QFN-40 version of nRF52833 you can use it for handsoldering.
 
 There are 18 routed out GPIO pins: P0.00, P0.01, P0.04, P0.05, P1.09, P0.11, P0.15, P0.17, P0.18, P0.20, P0.09, P0.10, P0.03, P0.02, P0.28, P0.29, P0.30, P0.31.
 
-It also has 22 service pins: DEC1, VDD, VDDH, VBUS, DECUSB, D-, D+, VDD, SWDIO, SWDCLK, DEC5, ANT, VSS/_PA, DEC6, DEC3, XC1, XC2, VDD, VSS, DEC4, DCC, VDD.
+It also has 22 service pins: DEC1, VDD, VDDH, VBUS, DECUSB, D-, D+, VDD, SWDIO, SWDCLK, DEC5, ANT, VSS_PA, DEC6, DEC3, XC1, XC2, VDD, VSS, DEC4, DCC, VDD.
 
 ![image](https://github.com/user-attachments/assets/6c91f99d-4f6e-48cf-a680-8a17a2125957)
 
@@ -258,7 +258,7 @@ It also has 22 service pins: DEC1, VDD, VDDH, VBUS, DECUSB, D-, D+, VDD, SWDIO, 
 | 22  | P0.09<br>NFC1 | Digital I/O<br>NFC input | General purpose I/O<br>NFC antenna connection | Standard drive, low frequency I/O only |
 | 23  | P0.10<br>NFC2 | Digital I/O<br>NFC input | General purpose I/O<br>NFC antenna connection | Standard drive, low frequency I/O only |
 | 24  | ANT | RF  | Single-ended radio antenna connection | See [Reference circuitry](/bundle/ps_nrf52833/page/ref_circuitry.html "To ensure good RF performance when designing PCBs, it is highly recommended to use the PCB layouts and component values provided by Nordic Semiconductor.") for guidelines on how to ensure good RF performance |
-| 25  | VSS\_PA | Power | Ground (radio supply) |     |
+| 25  | VSS_PA | Power | Ground (radio supply) |     |
 | 26  | DEC6 | Power | 1.3 V regulator supply decoupling | Must be connected to DEC4 (pin 38) |
 | 27  | DEC3 | Power | Power supply, decoupling |     |
 | 28  | XC1 | Analog input | Connection for 32 MHz crystal |     |
