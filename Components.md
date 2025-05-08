@@ -318,7 +318,7 @@ Possible LDO solution in SOT-23-5: AP2112K-3.3-TRG1, XC6220B331MR-G, generally a
 
 For the source selector, replacing 1N5819 with BAT60A seems like a good choice, but let's talk about the keyboard matrix. 
 
-#### LEDs do NOT work as diodes
+#### LEDs do NOT work as diodes in a matrix
 
 There are a few types of diodes (rectifying, switching, schottky, etc). Keyboard matrix is pretty slow and works with any type, except LEDs. If you'd find a LED with a forward voltage of less than LOW (0.9V) it would work, but they are rare.
 
