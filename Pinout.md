@@ -219,13 +219,13 @@ nRFMicro 1.4 historically uses VDD (external LDO), but it's a subject to change 
 
 ## nRF52833
 
-The is QFN-40 version of nRF52833 you can use it for handsoldering.
+There is QFN-40 version of nRF52833 you can use it for handsoldering.
+
+* https://docs.nordicsemi.com/bundle/ps_nrf52833/page/pin.html
 
 There are 18 routed out GPIO pins: P0.00, P0.01, P0.04, P0.05, P1.09, P0.11, P0.15, P0.17, P0.18, P0.20, P0.09, P0.10, P0.03, P0.02, P0.28, P0.29, P0.30, P0.31.
 
 ![image](https://github.com/user-attachments/assets/6c91f99d-4f6e-48cf-a680-8a17a2125957)
-
-* https://docs.nordicsemi.com/bundle/ps_nrf52833/page/pin.html
 
 <details>
 <summary>nRF52833 QFN40 pin assignments (click to expand)</summary>
