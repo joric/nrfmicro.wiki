@@ -354,7 +354,7 @@ So if you're still inclined to use Schottky, better go for low-power low-leakage
 * 1N5819 specs: https://www.st.com/resource/en/datasheet/1n5817.pdf
 * 1N4184 specs: https://www.vishay.com/docs/81857/1n4148.pdf
 
-Note that 1N5819 have about 1000x larger reverse leakage than 1N4148, 1N4004 or BAT54 (1mA vs 1uA).
+Note that 1N5819 have about 1000x larger reverse leakage than 1N4148 or BAT54 (1mA vs 1uA).
 
 Also see reddit: https://www.reddit.com/r/ErgoMechKeyboards/comments/1i9hmt5/choosing_diodes_1n4148_vs_1n5819/
 
