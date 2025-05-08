@@ -320,7 +320,7 @@ For the source selector, replacing 1N5819 with BAT60A seems like a good choice, 
 
 #### LEDs do NOT work as diodes in a matrix
 
-There are a few types of diodes (rectifying, switching, schottky, etc). Keyboard matrix is pretty slow and works with any type, except LEDs. If you'd find a LED with a forward voltage of less than LOW (0.9V) it would work, but they are rare.
+There are a few types of diodes (rectifying, switching, schottky, etc). Keyboard matrix is pretty slow and works with any type, except LEDs. If you'd find a LED with a forward voltage of less than LOW (0.9V) it would work, but there are none due to bandgap.
 
 _According to the AtMega32U4 [datasheet](http://www.atmel.com/Images/Atmel-7766-8-bit-AVR-ATmega16U4-32U4_Datasheet.pdf), at a Vcc of 5volts, for a pin to read as low it must be below 0.9volts. To read as high it must be over 1.9volts. When a switch is pressed that column (data pin) is pulled to ground through the diode and should read as low. When no switch is pressed that column remains in a high state, pulled to Vcc through a built in resistor. The 4 rectifying diodes all pull the voltage down to below 0.9volts. The two LEDs do not._ ([40% Keyboards: Diodes](https://www.40percent.club/2016/07/diodes.html))
 
