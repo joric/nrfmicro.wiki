@@ -318,7 +318,9 @@ Possible LDO solution in SOT-23-5: AP2112K-3.3-TRG1, XC6220B331MR-G, generally a
 
 For the source selector, replacing 1N5819 with BAT60A seems like a good choice, but let's talk about the keyboard matrix. 
 
-#### LEDs do NOT work in a matrix
+#### LEDs
+
+**LEDs do not work as diodes in a keyboard matrix**
 
 There are a few types of diodes (rectifying, switching, schottky, etc). Keyboard matrix is pretty slow and works with any type, except LEDs (voltage drop is higher than 0.9V, and also massive reverse leakage).
 
@@ -336,7 +338,7 @@ Red LED | White LED
 ---|---
 ![image](https://github.com/user-attachments/assets/a13907a0-1519-4c50-be56-ae2190096ff7)|![image](https://github.com/user-attachments/assets/08c89a21-4f05-47b2-9a19-dd46a89a90cc)
 
-#### Matrix power consumption
+#### Schottky
 
 Schottky diodes such as 1N5819 (S4) can be reused for keyboards. The cheaper substitutes for the keyboard matrix would be 1N4148 (T4) or 1N4004 (M4) diodes, they also ought to be better due to much lower reverse leakage.
 
