@@ -157,11 +157,11 @@ AD23|VDD|Power||Power supply|
 
 ### E73-2G4M08S1C Pinout
 
-![E73-2G4M08S1C Pinout](https://i.imgur.com/E21XkfW.jpg)
+![E73-2G4M08S1C Pinout](https://github.com/user-attachments/assets/63ba7fc0-58ca-4cda-82c0-15e902f76ba8)
 
 ![E73-2G4M08S1C Size](https://github.com/user-attachments/assets/e413ba28-33e4-4f03-8932-c95aee324d96)
 
-![E73-2G4M08S1C Photo](https://i.imgur.com/GCmDOfN.png)
+![E73-2G4M08S1C Photo](https://github.com/user-attachments/assets/7404b578-9d73-4098-b606-f17493dc4125)
 
 ## E73-2G4M08S1C Schematic
 
