@@ -346,7 +346,7 @@ At first glance, the 1N4148 has a higher forward voltage drop than the 1N5819, s
 
 _Did some very rough numbers,  I think with 10k keypresses a day, you’d expect a loss of about 0.263 mAh with the 1N4148 and 0.131 mAh with the 1N5819, just from the forward voltage drop (not considering reverse leakage). Depending on how scanning is handled, I’d estimate reverse leakage in the 0.2–0.5 mAh/day range in a worst-case scenario for the 1N5819._ ([Discord](https://discord.com/channels/719497620560543766/1157825408130101349/1370020440923312178))
 
-Worth noting: the 1N5819 leaks ~1000x more reverse current than the 1N4148 (~1 mA vs. <1 uA). Firmware could handle this with internal pull-ups, but you'd need to test it.
+However, the 1N5819 leaks ~1000x more reverse current than the 1N4148 (~1 mA vs. <1 uA). Firmware could handle this with internal pull-ups on columns, but you'd need to test it.
 
 So, if the diode is mostly conducting (i.e., the keyboard is active), the 1N5819 is more efficient. But if it spends most of the time reverse-biased (during standby), the 1N4148 could end up saving more energy.
 
