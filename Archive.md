@@ -401,7 +401,7 @@ That didn't help. I got absolutely no results whatsoever. Not yet tried (in no p
 
 **Upd. reportedly changing diode direction in software to col2row fixes the issue. Then swap col and row pins.**
 
-**Upd.** could be because of 1N5819 I used? See https://github.com/joric/nrfmicro/wiki/Components#diodes if changing diode direction helps it could be because of ghosting caused by stupidly high reverse leakage on 1N5819 diodes.
+**Upd.** could be because of 1N5819 I used? See https://github.com/joric/nrfmicro/wiki/Components#diodes if changing diode direction helps it could be because of ghosting caused by stupidly high (10000x of normal) reverse leakage on 1N5819 diodes.
 
 ### Capacitors issue
 
