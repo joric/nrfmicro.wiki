@@ -177,7 +177,9 @@ More pictures: [52840nano](https://github-production-user-asset-6210df.s3.amazon
 
 #### 52840nano V2
 
-52840nano edition with voltage regulator on board. (there's a nice!nano v2 compatible VCC on/off function with active pin high on P0.13), and 3.3V on VCC pin. Check pictures before buying (note an extra SOT23-5 package). It also provides more GPIO pins than SuperMini. First noticed 2024-07-10 ([discord](https://discord.com/channels/719497620560543766/1260555272414298293/1260555273970389094)).
+This board is pretty good, it's on par with SuperMini with even more GPIO pins.
+
+52840nano edition with voltage regulator on board (there's a nice!nano v2 compatible VCC on/off function with active pin high on P0.13), and 3.3V on VCC pin. Check pictures before buying (note an extra SOT23-5 package). It also provides more GPIO pins than SuperMini. First noticed 2024-07-10 ([discord](https://discord.com/channels/719497620560543766/1260555272414298293/1260555273970389094)).
 
 Aliexpress US sells basic version for $3.90, IPEX antenna version for $5.63. Though prices start from ~$11 after logging in.
 
