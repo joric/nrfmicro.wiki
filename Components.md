@@ -348,7 +348,12 @@ So, if the diode is mostly conducting (the keyboard is active), the 1N5819 is mo
 * 1N5819 specs: https://www.st.com/resource/en/datasheet/1n5817.pdf
 * 1N4148 specs: https://www.vishay.com/docs/81857/1n4148.pdf
 
-Also see reddit: https://www.reddit.com/r/ErgoMechKeyboards/comments/1i9hmt5/choosing_diodes_1n4148_vs_1n5819/
+
+Related links:
+
+* https://www.reddit.com/r/ErgoMechKeyboards/comments/1i9hmt5/choosing_diodes_1n4148_vs_1n5819/
+* https://www.reddit.com/r/MechanicalKeyboards/comments/6oyxqt/which_diodes_can_i_use_help/
+* https://github.com/joric/nrfmicro/wiki/Archive#false-triggering-issue
 
 ### References
 
