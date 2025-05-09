@@ -10,17 +10,13 @@ AKA Dupont. Probably the best looking ones. Those sockets work with regular squa
 Regular sockets are way too tall (8.5mm). Pro Micro is supposed to fit the keyboard case, so you need some low-height ones.
 
 ![](https://ae01.alicdn.com/kf/HTB1_JLevbZnBKNjSZFhq6A.oXXa4/10PCS-2-54mm-1X40P-Female-Header-Single-Row-Straight-0-1-Pitch-40-Pin-3-5mm.jpg)
-
-They are compatible with the default PLS pins. You'll need some clearance for the battery and SMD parts under the controller.
+<br>_They are compatible with the default PLS pins. You'll need some clearance for the battery and SMD parts under the controller._
 
 ![mriya3](https://github.com/user-attachments/assets/30446252-e5e9-493d-bbcf-d31a9c2f4516)
 <br>_SuperMini installed into 5.0mm PBS sockets on [MRIYA](https://github.com/themaxbang/MRIYA), with the 3mm battery underneath_
 
-The pins I use are just the regular square PLS pins, they usually come with the board.
-
 ![31ei37GO6iL _AC_UF1000,1000_QL80_](https://github.com/user-attachments/assets/30991804-0e8d-44d5-9425-b3a5a3e4c9bd)
-
-The plastic headers (2.5mm tall) can be removed after soldering. The headers can still be used with the 3.5mm PBS sockets.
+<br>_The pins I use are just the regular square PLS pins, they usually come with the board._
 
 ![supermini-pls](https://github.com/user-attachments/assets/bc944931-0465-4924-b878-934db47f8def)
 <br>_SuperMini with PLS pins soldered (doesn't need the plastic spacer) for the low-height PBS sockets_
