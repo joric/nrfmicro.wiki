@@ -212,6 +212,9 @@ Pro-Micro compatible. Uses midmount USB-C connector. Has nRF52840 soldered on bo
 
 #### Nice!nano V1
 
+<details>
+<summary>Archived (click to expand)</summary>
+
 Build log:
 
 * [2020-04-12](https://discord.gg/CHd6hUy), _I just ordered v0.2 with a fixed power system from my PCB maker. I expect to get them in a month... Maybe. I'm currently using two of these to type on a split Lily58 Pro wirelessly-sort of. The firmware I'm using is a modified version of QMK that has a lot of shortfalls. If v0.2 turns out good, and I have a base level firmware working, I will start a group buy._
@@ -230,6 +233,8 @@ Build log:
 * Charger: LN2054Y42AMR (code 2YL6, up to 500 mA charging current)
 * Regulator: AP2112K (code G3P, up to 600 mA, leaks 55uA), you can replace it with XC6220 (up to 1A, leaks 8uA)
 * P-MOSFET: DMP2088LCP3-7 in X2-DSN1006-3 package
+
+</details>
 
 #### Nice!nano V2
 
