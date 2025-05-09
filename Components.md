@@ -340,19 +340,18 @@ Red LED | White LED
 ---|---
 ![image](https://github.com/user-attachments/assets/a13907a0-1519-4c50-be56-ae2190096ff7)|![image](https://github.com/user-attachments/assets/08c89a21-4f05-47b2-9a19-dd46a89a90cc)
 
-Schottky diodes like the 1N5819 (S4) can be reused for the keyboard matrix, but a cheaper alternative is the 1N4148 (T4). These may also be generally safer for this application.
-
-At first glance, the 1N4148 exhibits a higher forward voltage drop than the 1N5819, meaning more electrical energy is dissipated as heat. As a result, it generally leads to higher energy losses overall. While resistors limit current, diodes primarily drop voltage, converting part of the electrical power into heat.
-
 _Did some very rough numbers,  I think with 10k keypresses a day, you’d expect a loss of about 0.263 mAh with the 1N4148 and 0.131 mAh with the 1N5819, just from the forward voltage drop (not considering reverse leakage). Depending on how scanning is handled, I’d estimate reverse leakage in the 0.2–0.5 mAh/day range in a worst-case scenario for the 1N5819._ ([Discord](https://discord.com/channels/719497620560543766/1157825408130101349/1370020440923312178))
 
-Note that the 1N5819 has roughly 1000x higher reverse leakage than the 1N4148 (~1mA vs. <1µA). While this can likely be mitigated in firmware (e.g., using internal pull-ups on columns), testing is required.
+Schottky diodes like the 1N5819 (S4) can be reused for the keyboard matrix, but the cheaper 1N4148 (T4) might actually be safer for this use.
 
-* If the diode is mostly in forward conduction (e.g., active keyboard use), the 1N5819 is more efficient.
-* If the diode is reverse-biased most of the time (e.g., standby/low-activity), the 1N4148 might save more energy.
+The 1N4148 has a higher forward voltage drop than the 1N5819, so more energy turns into heat during conduction. That means a bit more power loss overall. Resistors limit current, but diodes mostly drop voltage — and that drop turns into heat.
 
-Lower reverse leakage improves ghosting protection, but Schottky diodes are better for low-power designs.
-If you prefer Schottky diodes for low-power keyboards, opt for low-power, low-leakage BAT54 diodes instead of the 1N5819.
+I did some rough math — with 10k keypresses a day, you'd lose about 0.263 mAh/day using the 1N4148, vs. 0.131 mAh with the 1N5819, just from the forward drop. Not counting reverse leakage. Depending on how scanning works, reverse leakage might cost 0.2–0.5 mAh/day in the worst case for the 1N5819.
+
+Worth noting: the 1N5819 leaks ~1000× more reverse current than the 1N4148 (~1 mA vs. <1 µA). Firmware could handle this (e.g., internal pull-ups), but you'd need to test it.
+
+So: if the diode is usually conducting (keyboard is busy), the 1N5819 is more efficient. But if it's mostly idle and reverse-biased, the 1N4148 might save more energy. Lower leakage also helps with ghosting protection. If you’re going for a low-power Schottky, something like a BAT54 is a better bet than the 1N5819.
+
 
 * BAT54 specs: https://www.vishay.com/docs/86410/bat54_bat54a_bat54c_bat54s.pdf
 * 1N5819 specs: https://www.st.com/resource/en/datasheet/1n5817.pdf
