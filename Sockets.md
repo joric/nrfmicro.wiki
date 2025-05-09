@@ -10,7 +10,7 @@ AKA Dupont. Probably the best looking ones. Those sockets work with regular squa
 Regular sockets are way too tall (8.5mm). Pro Micro is supposed to fit the keyboard case, so you need some low-height ones.
 
 ![](https://ae01.alicdn.com/kf/HTB1_JLevbZnBKNjSZFhq6A.oXXa4/10PCS-2-54mm-1X40P-Female-Header-Single-Row-Straight-0-1-Pitch-40-Pin-3-5mm.jpg)
-<br>_PBS headers are compatible with the default PLS pins. You'll need some clearance for the battery and SMD parts under the controller._
+<br>_Low-profile headers compatible with the PLS pins. You'll need some clearance for the battery and SMD parts under the controller._
 
 ![mriya3](https://github.com/user-attachments/assets/30446252-e5e9-493d-bbcf-d31a9c2f4516)
 <br>_SuperMini installed into 5.0mm PBS sockets on [MRIYA](https://github.com/themaxbang/MRIYA), with the 3mm battery underneath_
