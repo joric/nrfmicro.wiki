@@ -342,7 +342,7 @@ Red LED | White LED
 
 Schottky diodes like the 1N5819 (S4) can be reused for the keyboard matrix, but a cheaper alternative is the 1N4148 (T4). These may also be generally safer for this application.
 
-At first glance, 1N4148 has higher forward voltage drop than the 1N5819, which means more current is turned into heat, thus it has a higher energy consumption overall (resistors always limit current, but diodes just drop voltage).
+At first glance, the 1N4148 exhibits a higher forward voltage drop than the 1N5819, meaning more electrical energy is dissipated as heat. As a result, it generally leads to higher energy losses overall. While resistors limit current, diodes primarily drop voltage, converting part of the electrical power into heat.
 
 _Did some very rough numbers,  I think with 10k keypresses a day, you’d expect a loss of about 0.263 mAh with the 1N4148 and 0.131 mAh with the 1N5819, just from the forward voltage drop (not considering reverse leakage). Depending on how scanning is handled, I’d estimate reverse leakage in the 0.2–0.5 mAh/day range in a worst-case scenario for the 1N5819._ ([Discord](https://discord.com/channels/719497620560543766/1157825408130101349/1370020440923312178))
 
