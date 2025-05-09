@@ -346,10 +346,9 @@ The 1N4148 has a higher forward voltage drop than the 1N5819, so more energy tur
 
 _Did some very rough numbers,  I think with 10k keypresses a day, you’d expect a loss of about 0.263 mAh with the 1N4148 and 0.131 mAh with the 1N5819, just from the forward voltage drop (not considering reverse leakage). Depending on how scanning is handled, I’d estimate reverse leakage in the 0.2–0.5 mAh/day range in a worst-case scenario for the 1N5819._ ([Discord](https://discord.com/channels/719497620560543766/1157825408130101349/1370020440923312178))
 
-Worth noting: the 1N5819 leaks ~1000x more reverse current than the 1N4148 (~1 mA vs. <1 µA). Firmware could handle this (e.g., internal pull-ups), but you'd need to test it.
+Worth noting: the 1N5819 leaks ~1000x more reverse current than the 1N4148 (~1 mA vs. <1 uA). Firmware could handle this (e.g., internal pull-ups), but you'd need to test it.
 
-So: if the diode is usually conducting (keyboard is busy), the 1N5819 is more efficient. But if it's mostly idle and reverse-biased, the 1N4148 might save more energy. Lower leakage also helps with ghosting protection. If you’re going for a low-power Schottky, something like a BAT54 is a better bet than the 1N5819.
-
+So, if the diode is mostly conducting (i.e., the keyboard is active), the 1N5819 is more efficient. But if it spends most of the time reverse-biased (e.g., during standby), the 1N4148 could end up saving more energy. Lower reverse leakage also improves ghosting protection. If you want to stick with a Schottky for a low-power design, consider the BAT54 - it has much lower leakage than the 1N5819.
 
 * BAT54 specs: https://www.vishay.com/docs/86410/bat54_bat54a_bat54c_bat54s.pdf
 * 1N5819 specs: https://www.st.com/resource/en/datasheet/1n5817.pdf
