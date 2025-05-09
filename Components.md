@@ -350,7 +350,7 @@ However, the 1N5819 leaks ~1000x more reverse current than the 1N4148 (~1 mA v
 
 So, if the diode is mostly conducting (i.e., the keyboard is active), the 1N5819 is more efficient. But if it spends most of the time reverse-biased (during standby), the 1N4148 could end up saving more energy.
 
-Lower reverse leakage also improves ghosting protection. If you want to stick with a Schottky for a low-power design, consider the BAT54, as it has much lower leakage than the 1N5819.
+Lower reverse leakage also improves ghosting protection. If you still want to stick with a Schottky for a low-power design, consider the BAT54, as it has much lower leakage than the 1N5819.
 
 * BAT54 specs: https://www.vishay.com/docs/86410/bat54_bat54a_bat54c_bat54s.pdf
 * 1N5819 specs: https://www.st.com/resource/en/datasheet/1n5817.pdf
