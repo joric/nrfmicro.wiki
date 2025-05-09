@@ -180,14 +180,6 @@ There are also some taller ones that go well with the battery under the controll
 
 ![no-solder_1_990x](https://github.com/user-attachments/assets/ceca5118-40b1-4297-b798-fc35d6eb59b9)
 
-Also keep out of the "New" USB-C Pro Micro revisions, they are even longer than the first USB-C version.
-
-* https://aliexpress.com/item/32840365436.html
-
-![new-usb-c-revision](https://user-images.githubusercontent.com/852547/183240450-cbab3d70-d168-42bd-9371-874b457dc2c6.jpg)
-
-Note that some USB-C Pro-Micros (longer ones) don't have 5.1K pull-downs so they don't support CC-cables, see https://github.com/joric/jorne/issues/19
-
 ## Millmax 7305/0305
 
 Millmax are mostly used FOR SWITCHES (not Pro Micros). Sometimes cost more than switches (you need two per switch).
