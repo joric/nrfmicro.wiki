@@ -176,7 +176,7 @@ Headers are just 2.5mm tall, topmount USB-C is 3.2 mm tall so headers are not ta
 
 There are also some taller ones that go well with the battery under the controller. They are absolutely the best but expensive.
 
-* https://typeractive.xyz/products/no-solder-spring-headers
+* https://typeractive.xyz/products/no-solder-spring-headers (5mm tall, $15 a pair plus shipping)
 
 ![no-solder_1_990x](https://github.com/user-attachments/assets/ceca5118-40b1-4297-b798-fc35d6eb59b9)
 
