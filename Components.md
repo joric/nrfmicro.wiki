@@ -316,7 +316,7 @@ Possible LDO solution in SOT-23-5: AP2112K-3.3-TRG1, XC6220B331MR-G, generally a
 
 ### Diodes
 
-For the voltage source selector, using 1N5819 or BAT60A is a solid choice, but not so much for the keyboard matrix.
+For the voltage source selector, using 1N5819 Schottky diode is a solid choice, but not so much for the keyboard matrix.
 
 There are a few types of diodes (rectifying, switching, schottky, etc). Keyboard matrix is pretty slow and works with any type, except LEDs (their voltage drop is higher than 0.9V, and also they have a massive reverse leakage).
 
