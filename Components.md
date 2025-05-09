@@ -320,7 +320,7 @@ For the source selector, replacing 1N5819 with BAT60A is a good choice, but the 
 
 #### Keyboard matrix
 
-There are a few types of diodes (rectifying, switching, schottky, etc). Keyboard matrix is pretty slow and works with any type, except LEDs (their voltage drop is higher than 0.9V, and they have massive reverse leakage).
+There are a few types of diodes (rectifying, switching, schottky, etc). Keyboard matrix is pretty slow and works with any type, except LEDs (their voltage drop is higher than 0.9V, and also they have a massive reverse leakage).
 
 _LEDs do not work as diodes in a keyboard matrix._
 
