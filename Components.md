@@ -338,8 +338,7 @@ Red LED | White LED
 ---|---
 ![image](https://github.com/user-attachments/assets/a13907a0-1519-4c50-be56-ae2190096ff7)|![image](https://github.com/user-attachments/assets/08c89a21-4f05-47b2-9a19-dd46a89a90cc)
 
-Schottky diodes like the 1N5819 (S4) can be reused for the keyboard matrix, but the cheaper 1N4148 (T4) might actually be better for this.
-At first glance, the 1N4148 has a higher forward voltage drop than the 1N5819, so more energy turns into heat during conduction. That means a bit more power loss overall (unlike resistors, diodes do not limit current).
+You may want to reuse the 1N5819 (S4) Schottky diodes for the keyboard matrix. At first glance, the 1N4148 (T4) has a higher forward voltage drop than the 1N5819, so more energy turns into heat during conduction. That means a bit more power loss overall (unlike resistors, diodes do not limit current).
 
 However (and this is critical) the 1N5819 leaks ~1000x more reverse current (in the blocking direction) than the 1N4148 (~1 mA vs. <1 uA). Firmware probably could deal with this using columnar pull-ups, but it's yet to be tested.
 
