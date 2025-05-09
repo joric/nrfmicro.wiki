@@ -344,13 +344,11 @@ _Did some very rough numbers,  I think with 10k keypresses a day, you’d expect
 
 So, if the diode is mostly conducting (the keyboard is active), the 1N5819 is more efficient. But if it spends most of its time reverse-biased (during standby), the 1N4148 may save battery. Significant leakage can also cause ghosting. If you want to use Schottky diodes in a low-power design, consider ones with lower reverse leakage than the 1N5819, e.g. the BAT54 (< 1uA).
 
+Related links:
+
 * BAT54 specs: https://www.vishay.com/docs/86410/bat54_bat54a_bat54c_bat54s.pdf
 * 1N5819 specs: https://www.st.com/resource/en/datasheet/1n5817.pdf
 * 1N4148 specs: https://www.vishay.com/docs/81857/1n4148.pdf
-
-
-Related links:
-
 * https://www.reddit.com/r/ErgoMechKeyboards/comments/1i9hmt5/choosing_diodes_1n4148_vs_1n5819/
 * https://www.reddit.com/r/MechanicalKeyboards/comments/6oyxqt/which_diodes_can_i_use_help/
 * https://github.com/joric/nrfmicro/wiki/Archive#false-triggering-issue
