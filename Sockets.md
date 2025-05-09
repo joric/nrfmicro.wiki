@@ -23,7 +23,7 @@ The pins I use are just the regular square PLS pins, they usually come with the 
 
 ![31ei37GO6iL _AC_UF1000,1000_QL80_](https://github.com/user-attachments/assets/30991804-0e8d-44d5-9425-b3a5a3e4c9bd)
 
-The plastic headers (2.5mm tall) can be removed after soldering the pins. If you buy 3.5mm low-profile PBS sockets, the headers can still be used, but you may need to cut them.
+The plastic headers (2.5mm tall) can be removed after soldering the pins. If you buy 3.5mm low-profile PBS sockets, the headers can still be used, but you may need to cut them to height.
 
 Also see this video: https://youtu.be/CsANtp6a3YU?t=184 (features 3.5mm sockets).
 
