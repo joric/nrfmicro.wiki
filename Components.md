@@ -322,7 +322,7 @@ There are a few types of diodes (rectifying, switching, schottky, etc). Keyboard
 
 * LEDs do not work as diodes in a keyboard matrix: https://www.40percent.club/2016/07/diodes.html 
 
-_According to the AtMega32U4 [datasheet](http://www.atmel.com/Images/Atmel-7766-8-bit-AVR-ATmega16U4-32U4_Datasheet.pdf), at a Vcc of 5volts, for a pin to read as low it must be below 0.9volts. To read as high it must be over 1.9volts. When a switch is pressed that column (data pin) is pulled to ground through the diode and should read as low. When no switch is pressed that column remains in a high state, pulled to Vcc through a built in resistor. The 4 rectifying diodes all pull the voltage down to below 0.9volts. The two LEDs do not._
+_According to the AtMega32U4 [datasheet](http://www.atmel.com/Images/Atmel-7766-8-bit-AVR-ATmega16U4-32U4_Datasheet.pdf), at a Vcc of 5volts, for a pin to read as low it must be below 0.9volts. The 4 rectifying diodes all pull the voltage down to below 0.9volts. The two LEDs do not._
 
 BYV10-40 | 1N34A
 ---|---
