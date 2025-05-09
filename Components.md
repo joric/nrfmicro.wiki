@@ -349,8 +349,8 @@ Related links:
 * BAT54 specs: https://www.vishay.com/docs/86410/bat54_bat54a_bat54c_bat54s.pdf
 * 1N5819 specs: https://www.st.com/resource/en/datasheet/1n5817.pdf
 * 1N4148 specs: https://www.vishay.com/docs/81857/1n4148.pdf
-* 1N4148 vs 1N5819: https://www.reddit.com/r/ErgoMechKeyboards/comments/1i9hmt5/choosing_diodes_1n4148_vs_1n5819/
-* Which diodes to use: https://www.reddit.com/r/MechanicalKeyboards/comments/6oyxqt/which_diodes_can_i_use_help/
+* Reddit: https://www.reddit.com/r/ErgoMechKeyboards/comments/1i9hmt5/choosing_diodes_1n4148_vs_1n5819/
+* Reddit: https://www.reddit.com/r/MechanicalKeyboards/comments/6oyxqt/which_diodes_can_i_use_help/
 * False triggering issue: https://github.com/joric/nrfmicro/wiki/Archive#false-triggering-issue
 
 ### References
