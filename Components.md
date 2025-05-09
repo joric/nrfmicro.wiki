@@ -340,7 +340,7 @@ Red LED | White LED
 ---|---
 ![image](https://github.com/user-attachments/assets/a13907a0-1519-4c50-be56-ae2190096ff7)|![image](https://github.com/user-attachments/assets/08c89a21-4f05-47b2-9a19-dd46a89a90cc)
 
-Schottky diodes like the 1N5819 (S4) can be reused for the keyboard matrix, but the cheaper 1N4148 (T4) might actually be safer for this use.
+Schottky diodes like the 1N5819 (S4) can be reused for the keyboard matrix, but the cheaper 1N4148 (T4) might actually be better for this.
 
 The 1N4148 has a higher forward voltage drop than the 1N5819, so more energy turns into heat during conduction. That means a bit more power loss overall. Unlike resistors, which limit current, diodes drop voltage, dissipating power.
 
