@@ -375,7 +375,7 @@ With nRFMicro 1.3 make sure PROG_PIN is set to LOW by default. Never set PROG_PI
 
 If you hold a key with tweezers and touch diode pads with bare fingers it presses random keys. Some neighbor keys are pressed simultaneously (e.g. RGB_MOD presses DELBNDS key). I have no idea why it happens. Maybe it's the lack of capacitors on the 1.3 comes into play. All soldered 1.3 modules are affected (PCBWay batch). Figures that 1.4 and generally all the boards are affected too so it's a common issue.
 
-**Upd.** maybe it's because of 1N5819 I used on this build? See https://github.com/joric/nrfmicro/wiki/Components#diodes
+**Upd.** could be because of 1N5819 I used? See https://github.com/joric/nrfmicro/wiki/Components#diodes if changing diode direction helps it could be because of ghosting caused by stupidly high reverse leakage on 1N5819 diodes.
 
 * **ONLY bare thingers and tweezers are affected (discovered 2020-08-11)**
 * Note the very same keyboard works perfectly fine with regular Pro Micro (Jorne 2.1)
