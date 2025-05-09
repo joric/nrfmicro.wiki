@@ -155,7 +155,7 @@ They DO NOT NEED SOLDERING, do not solder them, they're too expensive for that, 
 
 They fit nice!nano, nRFMicro and black MicroUSB Pro Micros.
 
-There are also some taller ones that go well with the battery under the controller:
+There are also some taller ones that go well with the battery under the controller. They are absolutely the best here but expensive.
 
 * https://typeractive.xyz/products/no-solder-spring-headers
 
