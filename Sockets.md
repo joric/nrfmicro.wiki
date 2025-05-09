@@ -155,13 +155,6 @@ They DO NOT NEED SOLDERING, do not solder them, they're too expensive for that, 
 
 They fit nice!nano, nRFMicro and black MicroUSB Pro Micros.
 
-There are also some taller ones that go well with the battery under the controller. They are absolutely the best but expensive.
-
-* https://typeractive.xyz/products/no-solder-spring-headers
-
-![no-solder_1_990x](https://github.com/user-attachments/assets/ceca5118-40b1-4297-b798-fc35d6eb59b9)
-
-
 Note that Purple Pro Micros with USB-C (also Blue Pro Micros, MicroUSB versions) are incompatible with Japanese Con-Through (spring) pins, 
 you need black MicroUSB Pro Micros for that. Video:
 
@@ -180,6 +173,12 @@ Con-through will fit, but the USB port is too thick to use them face down.
 Headers are just 2.5mm tall, topmount USB-C is 3.2 mm tall so headers are not tall enough for reverse mount. Also Chinese USB-C Pro Micros are longer than MicroUSB Pro Micros for about 3mm so they may not fit some cases.
 
 ![too-long-too-tall](https://user-images.githubusercontent.com/852547/147670009-314b38bb-9cba-451c-851f-efcb4b782c8d.jpg)
+
+There are also some taller ones that go well with the battery under the controller. They are absolutely the best but expensive.
+
+* https://typeractive.xyz/products/no-solder-spring-headers
+
+![no-solder_1_990x](https://github.com/user-attachments/assets/ceca5118-40b1-4297-b798-fc35d6eb59b9)
 
 Also keep out of the "New" USB-C Pro Micro revisions, they are even longer than the first USB-C version.
 
