@@ -19,7 +19,7 @@ Regular sockets are way too tall (8.5mm). Pro Micro is supposed to fit the keybo
 <br>_The pins are the regular square PLS pins, they usually come with the board. Plastic can be removed after soldering._
 
 ![supermini-pls](https://github.com/user-attachments/assets/bc944931-0465-4924-b878-934db47f8def)
-<br>_SuperMini with PLS pins soldered (doesn't need the plastic spacer) for the low-height PBS sockets_
+<br>_SuperMini with PLS pins soldered (doesn't need the 2.5mm plastic spacer) for the low-height PBS sockets_
 
 Also see this video: https://youtu.be/CsANtp6a3YU?t=184 (features 3.5mm sockets).
 
