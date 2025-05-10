@@ -320,7 +320,7 @@ For the voltage source selector, using 1N5819 Schottky diode is a solid choice, 
 
 There are a few types of diodes (rectifying, switching, schottky, etc). Keyboard matrix is pretty robust and works with any type, except LEDs (their voltage drop is higher than 0.9V, and also they have a massive reverse leakage).
 
-* LEDs do not work as diodes in a keyboard matrix: https://www.40percent.club/2016/07/diodes.html 
+* **LEDs do not work as diodes in a keyboard matrix:** https://www.40percent.club/2016/07/diodes.html 
 
 _According to the AtMega32U4 [datasheet](http://www.atmel.com/Images/Atmel-7766-8-bit-AVR-ATmega16U4-32U4_Datasheet.pdf), at a Vcc of 5volts, for a pin to read as low it must be below 0.9volts. The 4 rectifying diodes all pull the voltage down to below 0.9volts. The two LEDs do not._
 
