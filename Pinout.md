@@ -223,7 +223,7 @@ Besides QFN-73 there is QFN-40 version of nRF52833 you can use it for handsolder
 
 * https://docs.nordicsemi.com/bundle/ps_nrf52833/page/pin.html
 
-There are 18 routed out GPIO pins (including P0.18 as RESET): P0.00, P0.01, P0.04, P0.05, P1.09, P0.11, P0.15, P0.17, P0.18, P0.20, P0.09, P0.10, P0.03, P0.02, P0.28, P0.29, P0.30, P0.31. 
+There are 18 routed out GPIO pins (including P0.18/RESET): P0.00, P0.01, P0.04, P0.05, P1.09, P0.11, P0.15, P0.17, P0.18, P0.20, P0.09, P0.10, P0.03, P0.02, P0.28, P0.29, P0.30, P0.31. 
 
 It also has 22 service pins: DEC1, VDD, VDDH, VBUS, DECUSB, D-, D+, VDD, SWDIO, SWDCLK, DEC5, ANT, VSS_PA, DEC6, DEC3, XC1, XC2, VDD, VSS, DEC4, DCC, VDD.
 
