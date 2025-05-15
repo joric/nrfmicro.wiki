@@ -16,7 +16,7 @@ Regular sockets are way too tall (8.5mm). Pro Micro is supposed to fit the keybo
 <br>_SuperMini installed on [MRIYA](https://github.com/themaxbang/MRIYA) into 5.0mm PBS sockets, allowing for the SMD parts and the 3mm battery underneath._
 
 ![31ei37GO6iL _AC_UF1000,1000_QL80_](https://github.com/user-attachments/assets/30991804-0e8d-44d5-9425-b3a5a3e4c9bd)
-<br>_The pins are the regular square PLS pins, they usually come with the board. The 2.5mm plastic spacer can be removed after soldering._
+<br>_The pins are the regular PLS pins, they come with the board. The 2.5mm plastic spacer can be removed after soldering._
 
 ![supermini-pls](https://github.com/user-attachments/assets/bc944931-0465-4924-b878-934db47f8def)
 <br>_SuperMini with PLS pins soldered (doesn't need the plastic spacer) for the low-height PBS sockets._
