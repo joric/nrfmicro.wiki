@@ -5,7 +5,7 @@ This article is about nRFMicro socketing. Read the [[Batteries]] article about s
 AKA Dupont. Probably the best looking ones.
 
 * https://aliexpress.ru/item/1005005122370707.html (low-height sockets for the regular PLS pins, used for ProMicros)
-* https://aliexpress.ru/wholesale?SearchText=Female+Header+Connector+3.5mm
+* https://aliexpress.ru/wholesale?SearchText=Female+Header+Connector+3.5mm (3.5 mm one)
 
 Pro Micro is supposed to fit the case, so you need some low-height sockets. They are compatible with the regular square pins.
 
