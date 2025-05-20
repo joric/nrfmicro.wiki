@@ -2,7 +2,7 @@ This article is about nRFMicro socketing. Read the [[Batteries]] article about s
 
 ## PBS headers
 
-AKA Dupont. Probably the best looking ones. Regular ones are 8.5 mm tall but there are some low-profile ones.
+AKA Dupont. Probably the best looking ones. Regular PBS are 8.5 mm tall but you can find some low-profile ones.
 
 * https://aliexpress.ru/item/1005005122370707.html (low-height sockets for the regular PLS pins, used for ProMicros)
 * https://aliexpress.ru/wholesale?SearchText=Female+Header+Connector+3.5mm (3.5 mm one)
