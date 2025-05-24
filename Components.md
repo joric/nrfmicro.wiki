@@ -195,7 +195,7 @@ There are larger 2*6mm crystals, you can also solder them directly to the module
 
 ### RGB
 
-RGB is fully supported by [[ZMK]] now. Video:
+RGB is fully supported by [[ZMK]] now. 3.3V appears to be enough for all the 5V RGB LEDs. Video:
 
 [![](http://img.youtube.com/vi/5Eni0qIMtD0/hqdefault.jpg)](https://youtu.be/5Eni0qIMtD0)
 
