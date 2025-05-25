@@ -503,6 +503,22 @@ Non Pro Micro-compatible. Very cheap (about $1). Works with QMK.
 
 ![RP2040-Zero-details-7](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/291580647-bb3d6f4e-ad19-442f-a99c-7d3dd26da96b.jpg)
 
+### Sea-Picro
+
+Open-source version of RP2040 Pro Micro. Untested. Number of pins may vary, also there's a version with a reset button.
+
+* https://github.com/joshajohnson/sea-picro/
+
+Sea-Picro EXT | Sea-Picro RST
+---|---
+![ext-top](https://github.com/user-attachments/assets/731653b6-7c99-4c8e-a816-e4bb70f82804)| ![rst-top](https://github.com/user-attachments/assets/e0131899-0e23-43bd-8839-ce3de4a20750)
+
+There is also a commercial pre-built version:
+
+* https://shop.beekeeb.com/product/sea-picro/
+
+![Screenshot 2025-05-25 055003](https://github.com/user-attachments/assets/b4d10db4-ad08-4933-a51f-b557057cbed1)
+
 ## Wired DIY boards
 
 ### Goldfish
