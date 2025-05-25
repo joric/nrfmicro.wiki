@@ -2,12 +2,10 @@ This article is about nRFMicro socketing. Read the [[Batteries]] article about s
 
 ## PBS headers
 
-AKA Dupont. Probably the best looking ones. Regular PBS are 8.5 mm tall but you can find some low-profile ones.
+Pro Micro is supposed to sit low, so you need some low-height sockets. These are compatible with the regular square pins.
 
 * https://aliexpress.ru/item/1005005122370707.html (low-height sockets for the regular PLS pins, used for ProMicros)
 * https://aliexpress.ru/wholesale?SearchText=Female+Header+Connector+3.5mm (3.5 mm one)
-
-Pro Micro is supposed to sit low, so you need some low-height sockets. These are compatible with the regular square pins.
 
 ![](https://ae01.alicdn.com/kf/HTB1_JLevbZnBKNjSZFhq6A.oXXa4/10PCS-2-54mm-1X40P-Female-Header-Single-Row-Straight-0-1-Pitch-40-Pin-3-5mm.jpg)
 <br>_Low-profile headers compatible with the PLS pins. You'll need some clearance for the battery and SMD parts under the controller._
