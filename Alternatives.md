@@ -64,7 +64,7 @@ Earlier batches had 5.6K pull-up resistor. Setting the power pin to GND resulted
 
 Why the resistor leaks? Because (and only) when VCC-cutoff is enabled (POWER_PIN is set to GND), it shorts VDDH and GND.
 
-You can desolder resistor on the picture or replace it with 10M. It works fine without the resistor (it's there to pull VCC control pin up when it is uninitialized, so it mostly matters during boot time). Desoldering or replacing the resistor brings quiescent current from over 700uA to under 20uA. Later (post-April-2024) batches already have it replaced with 10M. 
+You can desolder resistor on the picture AND/OR replace it with 10M. It works fine without the resistor (it's there to pull VCC control pin up when it is uninitialized, so it mostly matters during boot time). Desoldering or replacing the resistor brings quiescent current from over 700uA to under 20uA. Later (post-April-2024) batches already have it replaced with 10M. 
 
 <details>
 <summary>Seller's description and pictures (click to expand)</summary>
