@@ -505,15 +505,16 @@ Non Pro Micro-compatible. Very cheap (about $1). Works with QMK.
 
 ### Sea-Picro
 
-Open-source version of RP2040 Pro Micro. Untested. Number of pins may vary, also there's a version with a reset button.
+Open-source version of RP2040 Pro Micro. Untested. The extra pin is a reset pin, also there's a version with a reset button.
 
 * https://github.com/joshajohnson/sea-picro/
+* https://customkbd.com
 
 Sea-Picro EXT | Sea-Picro RST
 ---|---
 ![ext-top](https://github.com/user-attachments/assets/731653b6-7c99-4c8e-a816-e4bb70f82804)| ![rst-top](https://github.com/user-attachments/assets/e0131899-0e23-43bd-8839-ce3de4a20750)
 
-There is also a commercial pre-built version:
+There is also a commercial pre-built version here:
 
 * https://shop.beekeeb.com/product/sea-picro/
 
