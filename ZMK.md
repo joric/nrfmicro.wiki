@@ -147,7 +147,7 @@ Update: Keyboard Minimalists ran ZMK touchpad and trackball, links to discord (j
 
 ## Dongle
 
-ZMK Supports Dongle scheme for 3 controllers (host + 2 halves). It's a little bit more battery friendly (up to a month) than a battery-powered BT host.
+ZMK Supports Dongle scheme for 3 controllers (host + 2 halves). It's a little bit more battery friendly (up to a month on a 100 mAh) than a battery-powered BT host.
 
 For the dongle you can just use SuperMini with an USB-C pigtail and/or 3D-print a case.
 
