@@ -167,6 +167,8 @@ There is also a Pro Micro-sized prospector case in case you don't want to buy a 
 
 * https://github.com/tokyo2006/prospector-zmk-module/blob/support_nicenano/stl/Back.stl
 
+![image](https://github.com/user-attachments/assets/248d60fa-54df-459c-a068-42ab04de535a)
+
 ## RMK
 
 [RMK](https://github.com/haobogu/rmk) is a feature-rich keyboard firmware library written in Rust.
