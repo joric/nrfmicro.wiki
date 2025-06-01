@@ -151,7 +151,8 @@ ZMK Supports Dongle scheme for 3 controllers (host + 2 halves). It's a little bi
 
 For the dongle you can just use SuperMini with an USB-C pigtail and/or 3D-print a case.
 
-* https://github.com/carrefinho/prospector
+* Firmware: https://github.com/carrefinho/prospector-zmk-module
+* Hardware: https://github.com/carrefinho/prospector
 
 _Prospector is a desktop ZMK dongle with full color LCD screen._
 
