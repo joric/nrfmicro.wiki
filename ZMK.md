@@ -156,8 +156,9 @@ For the dongle you can just use SuperMini with an USB-C pigtail and/or 3D-print 
 
 _Prospector is a desktop ZMK dongle with full color LCD screen._
 
-* 1.69-inch IPS LCD screen with curved cover glass
-* Auto brightness with ambient light sensor
+* Seeed Studio XIAO nRF52840 (or Nice!nano/SuperMini with [this](https://github.com/tokyo2006/prospector-zmk-module/blob/support_nicenano/stl/Back.stl) case)
+* 1.69-inch IPS LCD screen with curved cover glass (Waveshare LCD Display Module with Touch)
+* Auto brightness with ambient light sensor (APDS9960)
 * 3D-printed case with externally accessible reset button
 
 ![prospector_hero2](https://github.com/user-attachments/assets/418e76aa-c979-429c-bbc3-7d4119ebfc66)
