@@ -149,6 +149,8 @@ Update: Keyboard Minimalists ran ZMK touchpad and trackball, links to discord (j
 
 ZMK Supports Dongle scheme for 3 controllers (host + 2 halves). It's a little bit more battery friendly (up to a month on a 100 mAh) than a battery-powered BT host.
 
+### Prospector
+
 For the dongle you can just use SuperMini with an USB-C pigtail and/or 3D-print a case.
 
 * Firmware: https://github.com/carrefinho/prospector-zmk-module
@@ -168,6 +170,22 @@ There is also a Pro Micro-sized prospector case in case you don't want to buy a 
 * https://github.com/tokyo2006/prospector-zmk-module/blob/support_nicenano/stl/Back.stl
 
 ![image](https://github.com/user-attachments/assets/248d60fa-54df-459c-a068-42ab04de535a)
+
+### Cygnus
+
+A case that mimics vingage Apple Macintosh.
+
+* https://github.com/rain2813/zmk-cygnus-oled
+
+Hardware:
+
+* 4x2mm magnets
+* 1.3-inch I2C OLED display
+* 1mm thick light gray acrylic
+* Any small reset button
+* Meihua Ge nrf52840 nice!nano
+
+![3](https://github.com/user-attachments/assets/164b9fe7-74cb-4681-a387-b7354c0eaaeb)
 
 ## RMK
 
