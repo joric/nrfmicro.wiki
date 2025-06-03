@@ -1406,6 +1406,18 @@ Hardware:
 
 ![cygnus_dongle](https://github.com/user-attachments/assets/b2b4f4ed-c5ca-485e-9648-35becb88ed25)
 
+### Misc
+
+* https://github.com/spe2/zmk_dongle_hardware Another pro-micro dongle adapter PCB with OLED screen
+* https://aliexpress.ru/item/1005008309319599.html Small size NRF52840 Bluetooth 5.3 adapter
+
+You can also try looking for other small size nrf52840 adapters on Aliexpress:
+
+* https://www.aliexpress.com/item/1005004744954818.html
+* https://www.aliexpress.com/item/32950640108.html
+* https://www.aliexpress.com/item/1005006390144104.html
+
+
 ## References
 
 * https://www.nordicsemi.com/Software-and-tools/3rd-Party/3rd-party-modules
