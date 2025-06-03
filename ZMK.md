@@ -145,6 +145,10 @@ Update: Keyboard Minimalists ran ZMK touchpad and trackball, links to discord (j
 * Media: [photos](https://discord.com/channels/977736372054003712/979881424612126820/1031022110384062466) | [firmware](https://discord.com/channels/977736372054003712/1001676854995984385/1033681617895571507) | [touchpad video](https://discord.com/channels/977736372054003712/1001676854995984385/1036821343406141480) | [trackball video](https://discord.com/channels/977736372054003712/1001676854995984385/1035377810874843160)
 * Firmware: https://github.com/ufan/zmk/tree/ptdevice-refactor
 
+## Dongles
+
+Moved to [[Alternatives#dongles]].
+
 ## RMK
 
 [RMK](https://github.com/haobogu/rmk) is a feature-rich keyboard firmware library written in Rust.
