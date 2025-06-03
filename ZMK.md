@@ -145,48 +145,6 @@ Update: Keyboard Minimalists ran ZMK touchpad and trackball, links to discord (j
 * Media: [photos](https://discord.com/channels/977736372054003712/979881424612126820/1031022110384062466) | [firmware](https://discord.com/channels/977736372054003712/1001676854995984385/1033681617895571507) | [touchpad video](https://discord.com/channels/977736372054003712/1001676854995984385/1036821343406141480) | [trackball video](https://discord.com/channels/977736372054003712/1001676854995984385/1035377810874843160)
 * Firmware: https://github.com/ufan/zmk/tree/ptdevice-refactor
 
-## Dongle
-
-ZMK Supports Dongle scheme for 3 controllers (host + 2 halves). It's a little bit more battery friendly (up to a month on a 100 mAh) than a battery-powered BT host.
-
-### Prospector
-
-For the dongle you can just use SuperMini with an USB-C pigtail and/or 3D-print a case.
-
-* Firmware: https://github.com/carrefinho/prospector-zmk-module
-* Hardware: https://github.com/carrefinho/prospector
-
-_Prospector is a desktop ZMK dongle with full color LCD screen._
-
-* Seeed Studio XIAO nRF52840 (or Nice!nano/SuperMini with a modded case)
-* 1.69-inch IPS LCD screen with curved cover glass (Waveshare LCD Display Module with Touch)
-* Auto brightness with ambient light sensor (APDS9960)
-* 3D-printed case with externally accessible reset button
-
-![prospector_hero2](https://github.com/user-attachments/assets/418e76aa-c979-429c-bbc3-7d4119ebfc66)
-
-There is also a Pro Micro-sized prospector case in case you don't want to buy a XIAO:
-
-* https://github.com/tokyo2006/prospector-zmk-module/blob/support_nicenano/stl/Back.stl
-
-![image](https://github.com/user-attachments/assets/248d60fa-54df-459c-a068-42ab04de535a)
-
-### Cygnus
-
-A case that mimics vingage Apple Macintosh.
-
-* https://github.com/rain2813/zmk-cygnus-oled
-
-Hardware:
-
-* 4x2mm magnets
-* 1.3-inch I2C OLED display
-* 1mm thick light gray acrylic
-* Any small reset button
-* Meihua Ge nrf52840 nice!nano
-
-![3](https://github.com/user-attachments/assets/164b9fe7-74cb-4681-a387-b7354c0eaaeb)
-
 ## RMK
 
 [RMK](https://github.com/haobogu/rmk) is a feature-rich keyboard firmware library written in Rust.
