@@ -1417,6 +1417,11 @@ You can also try looking for other small size nrf52840 adapters on Aliexpress:
 * https://www.aliexpress.com/item/32950640108.html
 * https://www.aliexpress.com/item/1005006390144104.html
 
+Front | Back
+---|---
+![image](https://github.com/user-attachments/assets/a135bb52-501e-4c1f-82c9-b10e02cc4def) | ![image](https://github.com/user-attachments/assets/0ac4cc47-8ac0-4f62-a997-0b913f00feb1)
+
+
 
 ## References
 
