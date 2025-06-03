@@ -1404,8 +1404,7 @@ Hardware:
 * Any small reset button
 * Meihua Ge nrf52840 nice!nano
 
-![3](https://github.com/user-attachments/assets/164b9fe7-74cb-4681-a387-b7354c0eaaeb)
-
+![cygnus_dongle](https://github.com/user-attachments/assets/b2b4f4ed-c5ca-485e-9648-35becb88ed25)
 
 ## References
 
