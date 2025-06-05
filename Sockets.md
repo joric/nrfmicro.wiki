@@ -78,6 +78,8 @@ There are also 0.6x15mm pins on TaoBao (untested):
 
 ![](https://gd3.alicdn.com/imgextra/i3/2811251322/O1CN01Stds8D1LdW6gRwx8J_!!2811251322.jpg)
 
+### Midmount
+
 Machine pin sockets also can be used disassembled. You will need larger pin holes. See https://t.me/inpudiy/142
 
 PCB|Socket|Board
