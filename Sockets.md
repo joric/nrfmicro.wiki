@@ -78,6 +78,14 @@ There are also 0.6x15mm pins on TaoBao (untested):
 
 ![](https://gd3.alicdn.com/imgextra/i3/2811251322/O1CN01Stds8D1LdW6gRwx8J_!!2811251322.jpg)
 
+Machine pin sockets also can be used disassembled. You will need larger pin holes. See https://t.me/inpudiy/142
+
+PCB|Socket|Board
+---|---|---
+![photo_2025-05-07_00-50-11](https://github.com/user-attachments/assets/a5163281-1935-4dce-8a23-33b2d5b13b9e)
+![photo_2025-05-07_00-50-12](https://github.com/user-attachments/assets/1aa0cddd-5d87-4171-a81f-0378f2a4a44c)
+![photo_2025-05-07_00-50-12 (2)](https://github.com/user-attachments/assets/912ff6d4-8c37-4d43-ad5c-65d071989992)
+
 ### Millmax Low Profile
 
 Those are really expensive and may be too low profile (301230 battery needs more clearance).
