@@ -80,7 +80,7 @@ There are also 0.6x15mm pins on TaoBao (untested):
 
 #### Midmount
 
-Machine pin sockets also can be used disassembled. You will need PCB with larger pin holes. See https://t.me/inpudiy/142
+Machine pin sockets also can be disassembled, stripped out of plastic casing and used as a super-low profile midmount sockets. You will need PCB with larger pin holes. See https://t.me/inpudiy/142
 
 ![photo_2025-05-07_00-50-12 (2)](https://github.com/user-attachments/assets/912ff6d4-8c37-4d43-ad5c-65d071989992)
 <br>_Side view, https://t.me/inpudiy/143_
