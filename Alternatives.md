@@ -1398,11 +1398,9 @@ A case in a shape of a vintage Apple Macintosh.
 
 Hardware:
 
-* 4x2mm magnets
 * 1.3-inch I2C OLED display
-* 1mm thick light gray acrylic
 * Any small reset button
-* Meihua Ge nrf52840 nice!nano
+* nrf52840 nice!nano
 
 ![cygnus_dongle](https://github.com/user-attachments/assets/b2b4f4ed-c5ca-485e-9648-35becb88ed25)
 
