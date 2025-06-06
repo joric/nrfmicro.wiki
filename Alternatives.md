@@ -1392,7 +1392,7 @@ There is also a Pro Micro-sized prospector case in case you don't want to buy a 
 
 ### Cygnus
 
-A case that mimics vintage Apple Macintosh.
+A case in a shape of a vintage Apple Macintosh.
 
 * https://github.com/rain2813/zmk-cygnus-oled
 
