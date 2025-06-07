@@ -86,7 +86,7 @@ Machine pin sockets also can be disassembled, stripped out of plastic casing and
 <br>_Side view, https://t.me/inpudiy/143_
 
 ![photo_2025-05-07_00-50-11](https://github.com/user-attachments/assets/a5163281-1935-4dce-8a23-33b2d5b13b9e)
-<br>_KOMETA PCB, https://t.me/inpudiy/144_
+<br>_KOMETA PCB, featuring slightly larger pin holes (for the hotswap sockets) https://t.me/inpudiy/144_
 
 ### Millmax Low Profile
 
