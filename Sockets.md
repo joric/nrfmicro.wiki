@@ -61,7 +61,7 @@ Most 40-pin headers have thick barrel-like profile machined pins (the thinnest p
 
 **DO NOT BUY THOSE MACHINED PINS! THEY ARE WAY TOO TALL TO USE AS IS AND THEY CANNOT BE CUT IN HALF.**
 
-![](https://i.imgur.com/LBjWf2R.jpg)
+![do_not_buy](https://github.com/user-attachments/assets/2687f5f6-f448-4e3d-b781-39f70d0934dc)
 
 You may also use diode legs as in this video: https://youtu.be/l7OQ1A3-x5I (make sure they are thick enough, most of them are flimsy).
 
