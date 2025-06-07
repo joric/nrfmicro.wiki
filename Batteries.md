@@ -75,7 +75,7 @@ Unprotected Li-Ion cells (18650s, coin cells) don't have overdischarge protectio
 
 ### nRFMicro Charger
 
-nRFMicro uses TP4054 (or MCP73831/2) charger IC and shows battery voltage on AIN2 pin (P0.04) via voltage divider (typically 800k/2M). Note that on charge complete the STAT pin on TP4054 or MCP73831 goes HIGH where as on MCP73832 it becomes High-Z (high impedance, i.e. it becomes disconnected). The TP4054 behaves like the MCP73831, not the MCP73832, with respect to the STAT pin behavior.
+nRFMicro uses TP4054 (or MCP73831/2) charger IC and shows battery voltage on AIN2 pin (P0.04) via voltage divider (typically 800k/2M). Note that on charge complete the STAT pin on MCP73831 goes HIGH where as on MCP73832 it becomes High-Z (high impedance, i.e. it becomes disconnected). The TP4054 behaves like the MCP73831, not the MCP73832, with respect to the STAT pin behavior.
 
 Charging current is set by the PROG pull-down resistor, `Icharge = 1000V/Rprog`. Considering 1C charging rate and 100 mAh default batteries, charging current is 100 mA and PROG resistor is 10K.
 
