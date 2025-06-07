@@ -75,7 +75,7 @@ Unprotected Li-Ion cells (18650s, coin cells) don't have overdischarge protectio
 
 ### nRFMicro Charger
 
-nRFMicro uses TP4054 (or MCP73831/2) charger IC and shows battery voltage on AIN2 pin (P0.04) via voltage divider (typically 800k/2M).
+nRFMicro uses TP4054 (or MCP73831/2) charger IC and shows battery voltage on AIN2 pin (P0.04) via voltage divider (typically 800k/2M). Note that on charge complete the STAT pin on MCP73831 goes HIGH where as on MCP73832 it becomes High-Z (high impedance, i.e. it becomes disconnected).
 
 Charging current is set by the PROG pull-down resistor, `Icharge = 1000V/Rprog`. Considering 1C charging rate and 100 mAh default batteries, charging current is 100 mA and PROG resistor is 10K.
 
@@ -151,7 +151,6 @@ There is fast charger on aliexpress, IP2312-based, supports up to 3A from USB-C.
 
 * There's also MCP73812, it has CE pin but doesn't have digital power selector (charging current is Rprog-controlled). 
 * There's a whole bunch of SOT-23-5 chargers it seems ([TP4054, TP4055, TP4065](https://www.aliexpress.com/item/4001017358928.html)), all SOT-23-5 all MCP73831 clones. Using expensive MCP73831 at the time probably was a bad decision, it's just that Adafruit feather uses it. It's worth to go with TP4054 next time. The cheapest substitute with the english datasheet is LN2054Y42AMR.
-* Note that on charge complete the STAT pin on MCP73831 goes HIGH where as on MCP73832 it becomes High-Z (high impedance, i.e. it becomes disconnected).
 * You could try to get rid of the battery measuring voltage divider altogether (minus 2 resistors) and use internal input [VDDHDIV5](https://devzone.nordicsemi.com/f/nordic-q-a/46513/how-to-measure-battery-voltage-4-2v-3-0v-without-external-resistors-on-nrf52840) of SAADC (still needs 10 uH inductor for the high voltage mode). Sadly, without the divider you can't measure the battery when the USB is on because power selector switches to USB.
 * Nicenano V2 and Mikoto use BQ24075 in VQFN-16 package.
 
