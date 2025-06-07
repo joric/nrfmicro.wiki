@@ -18,7 +18,7 @@ I'm using 301230 (301230 means 3.0 x 12 x 30 mm) Li-Po batteries, they sit flush
 * https://www.aliexpress.com/item/4000336487717.html (got these ones, took about 2 months, good seller)
 * https://aliexpress.com/wholesale?SearchText=301230 (Aliexpress search, in case if links don't work)
 
-Use RAW / GND or B+ / B- pins for the battery (those pairs of pins are internally connected so they are essentially the same). Avoid reverse polarity (charger ICs usually fry first)!
+Use RAW / GND or B+ / B- pairs of pins for the battery (those pairs of pins are internally connected so they are essentially the same). Avoid reverse polarity (charger ICs usually fry first)!
 
 Note that a few keyboards have RAW and VCC pins connected together (namely [Helix](https://github.com/MakotoKurauchi/helix) and [Gherkin](http://www.40percent.club/2016/11/gherkin.html)), and will kill the controller (RAW pin is for the charger only). You may just not solder RAW pin to the keyboard as a workaround.
 
