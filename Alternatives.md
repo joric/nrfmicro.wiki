@@ -1419,7 +1419,11 @@ Front | Back
 ---|---
 ![image](https://github.com/user-attachments/assets/a135bb52-501e-4c1f-82c9-b10e02cc4def) | ![image](https://github.com/user-attachments/assets/0ac4cc47-8ac0-4f62-a997-0b913f00feb1)
 
+You could even buy a 3d-printed one on Aliexpress (Fallbreeze Store), ready to go:
 
+* https://aliexpress.ru/wholesale?SearchText=nrf52840+dongle+oled
+
+![Sbed8deba571647b199ec6205997e4890S](https://github.com/user-attachments/assets/fe9ed1e2-de7c-4b39-b505-fb161a86ddbb)
 
 ## References
 
