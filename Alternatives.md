@@ -1412,13 +1412,15 @@ You buy a 3d-printed one on Aliexpress (Fallbreeze Store), ready to go:
 
 ![Sbed8deba571647b199ec6205997e4890S](https://github.com/user-attachments/assets/fe9ed1e2-de7c-4b39-b505-fb161a86ddbb)
 
-### USB-A
+### Spe2
 
 * https://github.com/spe2/zmk_dongle_hardware Another pro-micro dongle adapter PCB with OLED screen
-* https://aliexpress.ru/item/1005008309319599.html Small size NRF52840 Bluetooth 5.3 adapter
+
+### USB-A
 
 You can also try looking for other small size nrf52840 adapters on Aliexpress:
 
+* https://aliexpress.ru/item/1005008309319599.html Dongle-shaped NRF52840 Bluetooth 5.3 adapter
 * https://www.aliexpress.com/item/1005004744954818.html
 * https://www.aliexpress.com/item/32950640108.html
 * https://www.aliexpress.com/item/1005006390144104.html
