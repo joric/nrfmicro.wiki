@@ -1421,7 +1421,7 @@ Front | Back
 
 You could even buy a 3d-printed one on Aliexpress (Fallbreeze Store), ready to go:
 
-* https://aliexpress.ru/wholesale?SearchText=nrf52840+dongle+oled
+* https://aliexpress.com/wholesale?SearchText=nrf52840+dongle+oled
 
 ![Sbed8deba571647b199ec6205997e4890S](https://github.com/user-attachments/assets/fe9ed1e2-de7c-4b39-b505-fb161a86ddbb)
 
