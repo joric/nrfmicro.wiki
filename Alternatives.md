@@ -1406,21 +1406,16 @@ Hardware:
 
 ### Other Dongles
 
-A bunch of dongles features mounting holes and wiring for a reset button, OLED screen and and a 3D printed case.
+A bunch of similar-looking dongles with mounting holes and wiring for a reset button, OLED screen and and a 3D printed case.
 
-* https://github.com/dohn-joh/dongle-zmk by dohn-joh
-* https://github.com/spe2/zmk_dongle_hardware by spe2 
-* https://github.com/englmaxi/zmk-dongle-display by englmaxi
-
-Other dongle designs:
-
-- [Cyberdeck](https://github.com/rafaelromao/keyboards/tree/main/stls/Dongle) by @rafaelromao
-- [Dongle PCB](https://github.com/spe2/zmk_dongle_hardware) by @spe2
-- [Macintosh](https://makerworld.com/en/models/403660) by @rain2813
-- [Redox](https://makerworld.com/en/models/242951) by @rurounikexin
-- [sai44 Dongle](https://github.com/leafflat/sai44/tree/main/STL/Dongle) by @leafflat
-- [ZMK Display Dongle](https://makerworld.com/en/models/496738) by @yingeling
-- [ZMK Nice Nano 128x64 OLED Dongle](https://www.printables.com/model/1207682-zmk-nice-nano-128x64-oled-dongle) by @James_909973
+* [ZMK Dongle Display](https://github.com/englmaxi/zmk-dongle-display) by @englmaxi
+* [Dongle ZMK](https://github.com/dohn-joh/dongle-zmk) by @dohn-joh
+* [Cyberdeck](https://github.com/rafaelromao/keyboards/tree/main/stls/Dongle) by @rafaelromao
+* [Dongle PCB](https://github.com/spe2/zmk_dongle_hardware) by @spe2
+* [Redox](https://makerworld.com/en/models/242951) by @rurounikexin
+* [sai44 Dongle](https://github.com/leafflat/sai44/tree/main/STL/Dongle) by @leafflat
+* [ZMK Display Dongle](https://makerworld.com/en/models/496738) by @yingeling
+* [ZMK Nice Nano 128x64 OLED Dongle](https://www.printables.com/model/1207682-zmk-nice-nano-128x64-oled-dongle) by @James_909973
 
 You can also buy a 3d-printed one on Aliexpress (Fallbreeze Store), ready to go:
 
