@@ -835,7 +835,7 @@ side|pins
 
 ### nRF52840 Dongle
 
-Original nRF52840-based USB donlge from Nordic. Does NOT have a Li-Po charger on board. USB-A PCB connector. Schematic is open. 2-layer PCB with a PCB antenna. Sells for about $18. You can use it as nRF52840 module replacement or as an USB dongle, you decide. Should work with QMK/ZMK though I didn't really check that.
+Original nRF52840-based USB donlge from Nordic. Does NOT have a Li-Po charger on board. USB-A PCB connector. Schematic is open. 2-layer PCB with a PCB antenna. Sells for about $18. You can use it as nRF52840 module replacement or as an USB dongle, you decide. Should work with QMK/ZMK though I didn't really check that. Also see [USB-A](#usb-a).
 
 * https://www.nordicsemi.com/Products/Development-hardware/nRF52840-Dongle
 * https://www.aliexpress.com/item/32913393879.html
@@ -1418,7 +1418,7 @@ You buy a 3d-printed one on Aliexpress (Fallbreeze Store), ready to go:
 
 ### USB-A
 
-You can also try looking for other small size nrf52840 adapters on Aliexpress:
+You can also try looking for other small size nrf52840 adapters on Aliexpress, akin to [nRF52840 Dongle](#nrf52840-dongle):
 
 * https://aliexpress.ru/item/1005008309319599.html Dongle-shaped NRF52840 Bluetooth 5.3 adapter
 * https://www.aliexpress.com/item/1005004744954818.html
