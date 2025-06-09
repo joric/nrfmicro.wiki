@@ -1404,7 +1404,7 @@ Hardware:
 
 ![cygnus_dongle](https://github.com/user-attachments/assets/b2b4f4ed-c5ca-485e-9648-35becb88ed25)
 
-### Dongle-ZMK
+### ZMK Dongle
 
 A bunch of dongles features mounting holes and wiring for a reset button, OLED screen and and a 3D printed case.
 
