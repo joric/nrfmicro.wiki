@@ -1404,7 +1404,7 @@ Hardware:
 
 ![cygnus_dongle](https://github.com/user-attachments/assets/b2b4f4ed-c5ca-485e-9648-35becb88ed25)
 
-### ZMK Dongle
+### Other Dongles
 
 A bunch of dongles features mounting holes and wiring for a reset button, OLED screen and and a 3D printed case.
 
@@ -1414,8 +1414,6 @@ A bunch of dongles features mounting holes and wiring for a reset button, OLED s
 
 Other dongle designs:
 
-- [case1](/cases)
-- [case2](/cases)
 - [Cyberdeck](https://github.com/rafaelromao/keyboards/tree/main/stls/Dongle) by @rafaelromao
 - [Dongle PCB](https://github.com/spe2/zmk_dongle_hardware) by @spe2
 - [Macintosh](https://makerworld.com/en/models/403660) by @rain2813
@@ -1424,15 +1422,11 @@ Other dongle designs:
 - [ZMK Display Dongle](https://makerworld.com/en/models/496738) by @yingeling
 - [ZMK Nice Nano 128x64 OLED Dongle](https://www.printables.com/model/1207682-zmk-nice-nano-128x64-oled-dongle) by @James_909973
 
-
 You can also buy a 3d-printed one on Aliexpress (Fallbreeze Store), ready to go:
 
 * https://aliexpress.com/wholesale?SearchText=nrf52840+dongle+oled
 
 ![Sbed8deba571647b199ec6205997e4890S](https://github.com/user-attachments/assets/fe9ed1e2-de7c-4b39-b505-fb161a86ddbb)
-
-
-### USB-A
 
 You can also try looking for other small size nrf52840 adapters on Aliexpress, akin to the official [nRF52840 Dongle](#nrf52840-dongle):
 
