@@ -13,7 +13,7 @@ Also see keyboards with the onboard BLE modules: [Skean](https://github.com/krik
 ## TL;DR
 Buy two [[Superminis NRF52840|Alternatives#supermini-nrf52840]] - they are cheaper and better than nRFMicro. Buy two [[301230 batteries|Batteries#301230]] - they fit under the controller and last for weeks. Order two [Jorne](https://github.com/joric/jorne/wiki) PCBs, get your order from mail. Use [[ZMK]] firmware, it supports both true wireless (BT/RF) and wired (USB) modes. Left half is central (connects to computer), right half is peripheral (connects to central). 
 
-* Drop-in replacement means battery belongs to the controller, that's why RAW/GND are doubled as B+/B- pads on top.
+* Drop-in replacement means battery belongs to the controller, so the RAW/GND are doubled as B+/B- on top of the board.
 * RAW (4.2V battery) and VCC (3.3V output) are separate circuits. TRRS cable routes VCC, so it doesn't support charging.
 
 ## Pictures
