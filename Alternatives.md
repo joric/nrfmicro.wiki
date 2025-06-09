@@ -1404,17 +1404,19 @@ Hardware:
 
 ![cygnus_dongle](https://github.com/user-attachments/assets/b2b4f4ed-c5ca-485e-9648-35becb88ed25)
 
-### Fallbreeze
+### Dongle-ZMK
 
-You buy a 3d-printed one on Aliexpress (Fallbreeze Store), ready to go:
+A reversible pcb that features mounting holes and wiring for a reset button, and a 3D printed case.
+
+* https://github.com/dohn-joh/dongle-zmk by dohn-joh
+* https://github.com/englmaxi/zmk-dongle-display by englmaxi
+* https://github.com/spe2/zmk_dongle_hardware by spe2 
+
+You can also buy a 3d-printed one on Aliexpress (Fallbreeze Store), ready to go:
 
 * https://aliexpress.com/wholesale?SearchText=nrf52840+dongle+oled
 
 ![Sbed8deba571647b199ec6205997e4890S](https://github.com/user-attachments/assets/fe9ed1e2-de7c-4b39-b505-fb161a86ddbb)
-
-### Spe2
-
-* https://github.com/spe2/zmk_dongle_hardware Another pro-micro dongle adapter PCB with OLED screen
 
 ### USB-A
 
