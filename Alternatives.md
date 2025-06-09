@@ -1413,7 +1413,7 @@ You buy a 3d-printed one on Aliexpress (Fallbreeze Store), ready to go:
 ![Sbed8deba571647b199ec6205997e4890S](https://github.com/user-attachments/assets/fe9ed1e2-de7c-4b39-b505-fb161a86ddbb)
 
 
-### Other Dongles
+### USB-A Boards
 
 * https://github.com/spe2/zmk_dongle_hardware Another pro-micro dongle adapter PCB with OLED screen
 * https://aliexpress.ru/item/1005008309319599.html Small size NRF52840 Bluetooth 5.3 adapter
