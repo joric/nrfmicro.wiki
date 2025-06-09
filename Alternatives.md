@@ -1406,7 +1406,7 @@ Hardware:
 
 ### Dongle-ZMK
 
-A reversible pcb that features mounting holes and wiring for a reset button, and a 3D printed case.
+A bunch of silimar-looking dongles features mounting holes and wiring for a reset button, OLED screen and and a 3D printed case.
 
 * https://github.com/dohn-joh/dongle-zmk by dohn-joh
 * https://github.com/englmaxi/zmk-dongle-display by englmaxi
