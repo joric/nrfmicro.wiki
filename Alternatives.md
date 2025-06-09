@@ -1406,13 +1406,13 @@ Hardware:
 
 ### Dongle-ZMK
 
-A bunch of silimar-looking dongles features mounting holes and wiring for a reset button, OLED screen and and a 3D printed case.
+A bunch of dongles features mounting holes and wiring for a reset button, OLED screen and and a 3D printed case.
 
 * https://github.com/dohn-joh/dongle-zmk by dohn-joh
 * https://github.com/spe2/zmk_dongle_hardware by spe2 
 * https://github.com/englmaxi/zmk-dongle-display by englmaxi
 
-A bunch of 3d-printed dongle designs for the latter:
+Other dongle designs:
 
 - [case1](/cases)
 - [case2](/cases)
