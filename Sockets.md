@@ -23,7 +23,7 @@ Also see this video: https://youtu.be/CsANtp6a3YU?t=184 (features 3.5mm sockets)
 
 ## Machine Pin Socket
 
-I used these for most of my keyboard builds. They are 4.5mm tall sockets, perfect for [[301230 Batteries|Batteries#301230]].
+I used these for most of my keyboard builds. They are 4.5mm tall sockets, perfect for [[301230 Batteries|Batteries#301230]]. They use 0.5-0.6mm ROUND pins.
 
 * https://www.aliexpress.com/item/32980406694.html (black ones, $1.75 for 10 pcs + shipping)
 * https://www.aliexpress.com/item/32758270537.html (white ones, if you got white PCBs)
