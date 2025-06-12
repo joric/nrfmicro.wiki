@@ -80,7 +80,7 @@ There are also 0.6x15mm pins on TaoBao (untested):
 
 #### Midmount
 
-Machine pin sockets can also be stripped of plastic casing and used as a super-low profile midmount sockets. You will need PCB with larger pin holes. See https://t.me/inpudiy/142
+Machine pin sockets can also be stripped of plastic casing and used as a super-low profile midmount sockets. You will need PCB with larger (1.5-1.6 mm) pin holes. See https://t.me/inpudiy/142
 
 ![photo_2025-05-07_00-50-11](https://github.com/user-attachments/assets/a5163281-1935-4dce-8a23-33b2d5b13b9e)
 <br>_KOMETA PCB, featuring slightly larger (1.6mm) holes for the hotswap sockets https://t.me/inpudiy/144_
