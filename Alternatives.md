@@ -5,7 +5,7 @@
 **This is the best nRFMicro replacement, has ESD decoupling, and costs only $3. I strongly recommend buying it.**
 
 <details>
-<summary>This is the best value, but may have reliability issues by [@xudongz](https://discord.com/channels/719497620560543766/763848253996793856/1288510756249407564)(click to expand)</summary>
+<summary>This is the best value, but may have reliability issues (click to expand)</summary>
 
 <hr/>
 
@@ -14,6 +14,8 @@ _I've purchased plenty of [Supermini boards](https://github.com/joric/nrfmicro/w
 _On this particular unit, the current leak has been fixed. Another unit from a few weeks ago still had the same leak problem. Generally you don't know which batch your order is coming from._
 
 _Many people have also observed issues with the 32.768kHz crystal. If you recognize that the crystal is problematic, it's easy to fix with a [small firmware change](https://zmk.dev/docs/troubleshooting/connection-issues#mitigating-a-faulty-oscillator). However the issue there is that when it's not working, there aren't obvious signs that it's the crystal aside from being told by someone here on Discord._
+
+-- [@xudongz](https://discord.com/channels/719497620560543766/763848253996793856/1288510756249407564)
 
 <hr/>
 
