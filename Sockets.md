@@ -88,7 +88,7 @@ Machine pin sockets also can be disassembled, stripped out of plastic casing and
 ![side-view](https://github.com/user-attachments/assets/bbccb86a-7994-43e1-b19f-127f3c11452a)
 <br>_Side view. Uses standard machine pin sockets later cut to length (also supports holtities) https://t.me/inpudiy/143_
 
-![photo_2025-06-12_08-51-33](https://github.com/user-attachments/assets/74d4a148-5a7c-4487-b476-6640012e0bd8)
+![photo_2025-06-12_20-02-36](https://github.com/user-attachments/assets/cc12e58b-531f-4964-945f-695d36bb6e47)
 <br>_Machine pin socket specs. Officially support 0.40-0.56 mm mating pins (0.6 may be a bit too snugly)._
 
 * https://www.harwin.com/products/D01-9973242 (sockets)
