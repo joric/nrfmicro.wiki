@@ -1,4 +1,4 @@
-Preassembled boards already have a bootloader (use double reset to open USB drive), so you may skip this and go to [[ZMK]].
+Preassembled boards already have a bootloader (double reset to open USB drive), so you may skip this and go to [[ZMK]].
 
 * **New!** An official nRFMicro VID/PID is 1209/5284 https://github.com/adafruit/Adafruit_nRF52_Bootloader/pull/342
 
