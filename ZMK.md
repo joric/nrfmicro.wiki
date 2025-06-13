@@ -151,7 +151,7 @@ Moved to [[Alternatives#dongles]].
 
 ## RMK
 
-[RMK](https://github.com/haobogu/rmk) is a feature-rich keyboard firmware library written in Rust.
+[RMK](https://github.com/haobogu/rmk) is a feature-rich keyboard firmware library written in Rust. It mostly copies ZMK functionality.
 
 Project link: https://github.com/haobogu/rmk
 
