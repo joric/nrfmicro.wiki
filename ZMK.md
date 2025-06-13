@@ -6,7 +6,7 @@ Duplex serial is supported since [#2766](https://github.com/zmkfirmware/zmk/pull
 
 ## TL;DR
 
-Download Jorne firmware from [here](https://github.com/joric/jorne-zmk-config/releases), unzip the archive, press reset twice, upload uf2 file to the new USB drive.
+Download Jorne firmware from [here](https://github.com/joric/jorne-zmk-config/releases), unzip the archive, press reset twice, upload uf2 file to the USB drive.
 
 ## Repositories
 
