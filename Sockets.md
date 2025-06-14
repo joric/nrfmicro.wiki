@@ -89,7 +89,7 @@ Machine pin sockets can also be stripped of plastic casing and used as a super-l
 <br>_Side view. Uses standard machine pin sockets later cut to length (also supports holtities) https://t.me/inpudiy/143_
 
 ![photo_2025-06-12_20-02-36](https://github.com/user-attachments/assets/cc12e58b-531f-4964-945f-695d36bb6e47)
-<br>_Machine pin socket specs. Officially support 0.40-0.56 mm mating pins (0.6 may be a bit too snugly)._
+<br>_Machine pin socket specs. Officially support 0.40-0.56 mm mating pins (0.6 also fit but really snug)._
 
 * https://www.harwin.com/products/D01-9973242 (sockets)
 * https://www.mill-max.com/products/printed-circuit-board-pcb-pin/straight-pin/3320 (0.51 mm diameter, 6.35/12.70 length for 3320-0/3320-1)
