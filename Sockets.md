@@ -1,6 +1,6 @@
 This article is about nRFMicro socketing. Read the [[Batteries]] article about specific batteries.
 
-## PBS headers
+## PBS sockets
 
 Pro Micro is supposed to sit low, so you need low-height sockets. PBS sockets use regular pins that come with the boards.
 
