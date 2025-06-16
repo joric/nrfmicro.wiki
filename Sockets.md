@@ -2,7 +2,7 @@ This article is about nRFMicro socketing. Read the [[Batteries]] article about s
 
 ## PBS headers
 
-Pro Micro is supposed to sit low, so you need some low-height sockets. They use regular SQUARE pins that come with the boards.
+Pro Micro is supposed to sit low, so you need low-height sockets. They use regular SQUARE pins that come with the boards.
 
 * https://aliexpress.com/item/1005005122370707.html (Direct link, the regular ones are 8.5 mm, you need 3.5-5 mm ones)
 * https://aliexpress.com/wholesale?SearchText=2.54mm+Female+Header+3.5mm (Search)
