@@ -19,7 +19,7 @@ Pro Micro is supposed to sit low, so you need low-height PBS sockets. They use r
 ![supermini-pls](https://github.com/user-attachments/assets/bc944931-0465-4924-b878-934db47f8def)
 <br>_SuperMini with PLS pins soldered (doesn't need the plastic spacer) for the low-height PBS sockets._
 
-Also see this video: https://youtu.be/CsANtp6a3YU?t=184 (features 3.5mm sockets).
+Also see this video: https://youtu.be/CsANtp6a3YU?t=166 (features 3.5mm sockets).
 
 [![](https://user-images.githubusercontent.com/852547/201523777-36937d42-88ae-4757-9ef9-662cd2d26308.jpg)](https://youtu.be/CsANtp6a3YU?t=166)
 <br>_3.5mm PBS sockets, 301230 batteries and nRFMicro 1.1_
