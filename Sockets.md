@@ -21,6 +21,9 @@ Pro Micro is supposed to sit low, so you need low-height PBS sockets. They use r
 
 Also see this video: https://youtu.be/CsANtp6a3YU?t=184 (features 3.5mm sockets).
 
+![](https://user-images.githubusercontent.com/852547/201523777-36937d42-88ae-4757-9ef9-662cd2d26308.jpg)
+<br>_3.5mm PBS sockets, 301230 batteries and nRFMicro 1.1_
+
 ## Machine Pin Socket
 
 I used these for most of my keyboard builds. They are 4.5mm tall sockets, perfect for [[301230 Batteries|Batteries#301230]]. They use 0.5-0.6mm ROUND pins.
