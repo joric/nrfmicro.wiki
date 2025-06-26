@@ -25,6 +25,7 @@ Note that a few keyboards have RAW and VCC pins connected together (namely [Heli
 Latest batches come blank without printing but with 80 mAh sticker on the bag. I'm not sure if they are 110 mAh or 80 mAh (probably the latter, they are pretty small, but all the 301230 batteries, even declared as 110 mAh look precisely the same). New batch vs old batch, [same seller](https://www.aliexpress.com/item/32831998939.html):
 
 ![301230](https://user-images.githubusercontent.com/852547/136074757-dc7befac-e79b-49ec-b36c-2e28cc2efb6d.jpg)
+<br>_301230 batteries (3.0 x 12 x 30 mm), fit under the socketed Pro Micro (see the [[Sockets]] article about the sockets)._
 
 ### 18650
 
