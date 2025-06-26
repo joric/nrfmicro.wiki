@@ -22,10 +22,6 @@ Use RAW / GND or B+ / B- pairs of pins for the battery (those pairs of pins are 
 
 Note that a few keyboards have RAW and VCC pins connected together (namely [Helix](https://github.com/MakotoKurauchi/helix) and [Gherkin](http://www.40percent.club/2016/11/gherkin.html)), and will kill the controller (RAW pin is for the charger only). You may just not solder RAW pin to the keyboard as a workaround.
 
-* https://youtu.be/CsANtp6a3YU?t=166 (sockets are 3.5mm PBS, see [[Sockets]])
-
-[![](https://user-images.githubusercontent.com/852547/201523777-36937d42-88ae-4757-9ef9-662cd2d26308.jpg)](https://youtu.be/CsANtp6a3YU?t=166)
-
 Latest batches come blank without printing but with 80 mAh sticker on the bag. I'm not sure if they are 110 mAh or 80 mAh (probably the latter, they are pretty small, but all the 301230 batteries, even declared as 110 mAh look precisely the same). New batch vs old batch, [same seller](https://www.aliexpress.com/item/32831998939.html):
 
 ![301230](https://user-images.githubusercontent.com/852547/136074757-dc7befac-e79b-49ec-b36c-2e28cc2efb6d.jpg)
