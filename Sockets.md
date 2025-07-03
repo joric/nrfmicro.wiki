@@ -1,6 +1,6 @@
 This article is about nRFMicro socketing. Read the [[Batteries]] article about specific batteries.
 
-* The most popular connectors are DuPont. They use PBS (Pin Blade Socket) sockets and PLS (Pin Lug Socket) square pins.
+* Most popular connectors are DuPont-style. They use PBS (Pin Blade Socket) sockets and PLS (Pin Lug Socket) square pins.
 
 ## PBS sockets
 
