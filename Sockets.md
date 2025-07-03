@@ -1,5 +1,7 @@
 This article is about nRFMicro socketing. Read the [[Batteries]] article about specific batteries.
 
+The most popular sockets are PBS (Pin-Blade Socket), DuPont-style sockets. They pair with PLS (Pin-Lug Socket) pins.
+
 ## PBS sockets
 
 Pro Micro is supposed to sit low, so you need low-height PBS sockets. They use regular square pins that come with the boards.
