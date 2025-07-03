@@ -1,6 +1,6 @@
 This article is about nRFMicro socketing. Read the [[Batteries]] article about specific batteries.
 
-* It's mostly "DuPont" connectors used in prototyping, namely PBS (Pin Blade Socket) sockets and PLS (Pin Lug Socket) pins.
+* The most popular are "DuPont" connectors are used in prototyping, namely PBS (Pin Blade Socket) and PLS (Pin Lug Socket).
 
 ## PBS Sockets
 
