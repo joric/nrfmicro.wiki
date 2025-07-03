@@ -1,6 +1,6 @@
 This article is about nRFMicro socketing. Read the [[Batteries]] article about specific batteries.
 
-* The most popular sockets are PBS (Pin Blade Socket). They work with square PLS (Pin Lug Socket), or DuPont (crimped) pins.
+* Most popular sockets are PBS (Pin Blade Socket). They work with square PLS (Pin Lug Socket), or DuPont (crimped) pins.
 
 ## PBS sockets
 
