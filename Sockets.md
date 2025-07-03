@@ -1,6 +1,6 @@
 This article is about nRFMicro socketing. Read the [[Batteries]] article about specific batteries.
 
-* They are mostly "DuPont" connectors, used in prototyping. Namely PBS (Pin Blade Socket) and PLS (Pin Lug Socket).
+* Keyboards mostly utilize "DuPont" connectors, used in prototyping, namely PBS (Pin Blade Socket) and PLS (Pin Lug Socket) pins.
 
 ## PBS Sockets
 
