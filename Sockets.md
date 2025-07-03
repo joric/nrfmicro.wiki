@@ -1,6 +1,6 @@
 This article is about nRFMicro socketing. Read the [[Batteries]] article about specific batteries.
 
-The most popular sockets are PBS (Pin-Blade Socket), DuPont-style sockets. They pair with PLS (Pin-Lug Socket) pins.
+The most popular sockets are PBS (Pin-Blade Socket), DuPont-style sockets. They are designed for the PLS (Pin-Lug Socket) pins.
 
 ## PBS sockets
 
