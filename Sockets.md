@@ -1,6 +1,6 @@
 This article is about nRFMicro socketing. Read the [[Batteries]] article about specific batteries.
 
-* I recommend "DuPont-style" 2.54mm connectors, namely PBS sockets (Pin Blade Socket) with PLS pins (Pin Lug Socket).
+* I recommend "DuPont-style" 2.54mm connectors, namely PBS sockets (Pin Blade Socket) and PLS pins (Pin Lug Socket).
 
 ## PBS Sockets
 
