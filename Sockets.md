@@ -2,7 +2,9 @@ This article is about nRFMicro socketing. Read the [[Batteries]] article about s
 
 * I recommend DuPont-style 2.54mm connectors, namely PBS (Pin-Blade Socket) sockets and PLS (Pin-Lug Socket) pins.
 
-## PBS Sockets
+## Dupont
+
+### PBS Sockets
 
 Pro Micro is supposed to sit low, so you need low-height PBS sockets. They use regular square pins that come with the boards.
 
@@ -15,7 +17,7 @@ Pro Micro is supposed to sit low, so you need low-height PBS sockets. They use r
 ![mriya3](https://github.com/user-attachments/assets/30446252-e5e9-493d-bbcf-d31a9c2f4516)
 <br>_SuperMini installed on [MRIYA](https://github.com/themaxbang/MRIYA) into 5.0mm PBS (Dupont) sockets, allowing for the SMD parts and the 3mm battery underneath._
 
-## PLS Pins
+### PLS Pins
 
 ![31ei37GO6iL _AC_UF1000,1000_QL80_](https://github.com/user-attachments/assets/30991804-0e8d-44d5-9425-b3a5a3e4c9bd)
 <br>_The pins are the regular PLS pins, they come with the board. The 2.5mm plastic spacer can be removed after soldering._
