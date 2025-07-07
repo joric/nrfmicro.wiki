@@ -6,7 +6,7 @@ Latest 1.4.x is the main branch (adds nRF52833 jumper for pin 1.04), iBOM is 1.4
 
 * Latest gerbers (recommended): https://github.com/joric/nrfmicro/releases/latest/download/nrfmicro-main-gerbers.zip
 * Latest Schematic: https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro-1.4-schematic.pdf
-* Latest iBOM: https://htmlpreview.github.io/?https://github.com/joric/nrfmicro/blob/main/hardware/ibom/ibom.html
+* Latest iBOM: https://joric.github.io/nrfmicro/
 
 ## nRFMicro 1.4
 
