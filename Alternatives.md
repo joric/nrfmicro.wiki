@@ -123,7 +123,7 @@ Features the same schematics and the same SMD antenna as on the old model it's j
 
 * 2025-03-06: Black/Red TENSTAR boards. 600K Resistors, so no leak.
 
-Black TENSTAR boards feature 600K resistors. LED's are still swapped though ([Telegram](https://t.me/klavaorgwork/719376)).
+Black TENSTAR boards feature 600K resistors. LED's are still swapped though ([Telegram](https://t.me/klavaorgwork/719376)). No TENSTAR branding.
 
 Front | Back
 ------|-----
