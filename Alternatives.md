@@ -7,7 +7,7 @@
 <details>
 <summary>This is the best value, but may have reliability issues (click to expand)</summary>
 
-<hr/>
+<hr/>f
 
 _I've purchased plenty of [Supermini boards](https://github.com/joric/nrfmicro/wiki/Alternatives#supermini-nrf52840) that I use for development but I would never trust them for use on a real keyboard. The working theory is that they're so cheap because they're using salvaged parts. You're essentially playing Russian roulette with whether they'll be functional on arrival, and whether they'll fail unexpectedly in the future. I ordered a couple last week and they came with chips that were manufactured in 2018 (evident by the 18XXXX on the third line of the chip)._
 
@@ -130,6 +130,8 @@ Front | Back
 ![front](https://github.com/user-attachments/assets/4bc130af-d80e-4d19-9b74-c8f837900877)|![back](https://github.com/user-attachments/assets/464b85df-043e-4e6a-a533-05788d415119)
 
 * 2025-03-02: Black/Red TENSTAR boards have 500k+ resistors so there is almost no leak (3.3V/500k = ~6uA) ([discord](https://discord.com/channels/719497620560543766/1157825408130101349/1345797649361535067)).
+
+* 2025-07-14: 6 out of 18 black TENSTAR boards ought to be faulty, so beware ([Telegram](https://t.me/klavaorgwork/795351)).
 
 Red Superminis also feature updated LDO regulators marked S2LC (possibly ME6211) [[1](https://discord.com/channels/719497620560543766/763848253996793856/1357218949229449236)], [[2](https://www.reddit.com/r/esp32/comments/1j8cbjv/esp32_super_mini_board_series_what_low_dropout/)].
 
