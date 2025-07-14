@@ -119,6 +119,8 @@ Ships in bulks, 2 pcs for $5.34, 4 pcs for $10.68 (~$2.67 a piece). Shipping may
 
 Features the same schematics and the same SMD antenna as on the old model it's just red on red.
 
+Red Superminis also feature updated LDO regulators marked S2LC (possibly ME6211) [[1](https://discord.com/channels/719497620560543766/763848253996793856/1357218949229449236)], [[2](https://www.reddit.com/r/esp32/comments/1j8cbjv/esp32_super_mini_board_series_what_low_dropout/)].
+
 ![IMG_4988](https://github.com/user-attachments/assets/7d8bface-6e23-4683-b79e-dbee0c45aacf)
 
 * 2025-03-06: Black/Red TENSTAR boards. 600K Resistors, so no leak.
@@ -130,10 +132,7 @@ Front | Back
 ![front](https://github.com/user-attachments/assets/4bc130af-d80e-4d19-9b74-c8f837900877)|![back](https://github.com/user-attachments/assets/464b85df-043e-4e6a-a533-05788d415119)
 
 * 2025-03-02: Black/Red TENSTAR boards have 500k+ resistors so there is almost no leak (3.3V/500k = ~6uA) ([discord](https://discord.com/channels/719497620560543766/1157825408130101349/1345797649361535067)).
-
 * 2025-07-14: 6 out of 18 black TENSTAR boards ought to be faulty, so beware ([Telegram](https://t.me/klavaorgwork/795351)).
-
-Red Superminis also feature updated LDO regulators marked S2LC (possibly ME6211) [[1](https://discord.com/channels/719497620560543766/763848253996793856/1357218949229449236)], [[2](https://www.reddit.com/r/esp32/comments/1j8cbjv/esp32_super_mini_board_series_what_low_dropout/)].
 
 ### 52840nano
 
