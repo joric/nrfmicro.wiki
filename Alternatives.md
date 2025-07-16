@@ -22,15 +22,15 @@ _Many people have also observed issues with the 32.768kHz crystal. If you recogn
 
 ![photo_2025-07-16_23-23-17 (2)](https://github.com/user-attachments/assets/f0018bfa-7cf3-4b0a-86de-aa67d7dd9d87)
 
-_If you happen to get defective Chainnano chips and you have enough free time or just want the challenge, you can revive them by replacing the controller.
+_If you happen to get defective Chainnano chips and you have enough free time or just want the challenge, you can revive them by replacing the controller._
 
-These didn’t die from detachment or a dead bootloader — the chips themselves failed.
+_These didn’t die from detachment or a dead bootloader — the chips themselves failed._
 
-The controller itself costs around 70 rubles, not including shipping. It’s soldered with 0.2 mm balls. You flash the NiceNano bootloader onto it, and off you go.
+_The controller itself costs around 70 rubles, not including shipping. It’s soldered with 0.2 mm balls. You flash the NiceNano bootloader onto it, and off you go._
 
-It takes about 30 minutes per chip if you’re casually working on it while listening to a podcast or something. I used leftover balls from a Lancet for the center.
+_It takes about 30 minutes per chip if you’re casually working on it while listening to a podcast or something. I used leftover balls from a Lancet for the center._
 
-Ideally, if you’re doing this more than once, it makes sense to order a stencil from JLCPCB or similar — the package is unique, and you won’t find such a stencil readily available._
+_Ideally, if you’re doing this more than once, it makes sense to order a stencil from JLCPCB or similar — the package is unique, and you won’t find such a stencil readily available._
 
 -- [Telegram](https://t.me/klavaorgwork/796569)
 
