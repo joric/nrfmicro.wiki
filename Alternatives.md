@@ -7,8 +7,6 @@
 <details>
 <summary>This is the best value, but may have reliability issues (click to expand)</summary>
 
-<hr/>
-
 _I've purchased plenty of [Supermini boards](https://github.com/joric/nrfmicro/wiki/Alternatives#supermini-nrf52840) that I use for development but I would never trust them for use on a real keyboard. The working theory is that they're so cheap because they're using salvaged parts. You're essentially playing Russian roulette with whether they'll be functional on arrival, and whether they'll fail unexpectedly in the future. I ordered a couple last week and they came with chips that were manufactured in 2018 (evident by the 18XXXX on the third line of the chip)._
 
 _On this particular unit, the current leak has been fixed. Another unit from a few weeks ago still had the same leak problem. Generally you don't know which batch your order is coming from._
@@ -17,9 +15,27 @@ _Many people have also observed issues with the 32.768kHz crystal. If you recogn
 
 -- [@xudongz](https://discord.com/channels/719497620560543766/763848253996793856/1288510756249407564)
 
-<hr/>
+</details>
+
+<details>
+<summary>You can try reballing and re-soldering dead MCUs using 0.2 balls and a fan (click to expand)</summary>
+
+![photo_2025-07-16_23-23-17 (2)](https://github.com/user-attachments/assets/f0018bfa-7cf3-4b0a-86de-aa67d7dd9d87)
+
+_If you happen to get defective Chainnano chips and you have enough free time or just want the challenge, you can revive them by replacing the controller.
+
+These didn’t die from detachment or a dead bootloader — the chips themselves failed.
+
+The controller itself costs around 70 rubles, not including shipping. It’s soldered with 0.2 mm balls. You flash the NiceNano bootloader onto it, and off you go.
+
+It takes about 30 minutes per chip if you’re casually working on it while listening to a podcast or something. I used leftover balls from a Lancet for the center.
+
+Ideally, if you’re doing this more than once, it makes sense to order a stencil from JLCPCB or similar — the package is unique, and you won’t find such a stencil readily available._
+
+-- [Telegram](https://t.me/klavaorgwork/796569)
 
 </details>
+
 
 AKA "ProMicro NRF52840" since 28 Sep 2023, see https://www.nologo.tech/product/otherboard/NRF52840.html
 Nice!nano V2 compatible. Uses ceramic antenna. Features ESD protection chip, battery charger IC (LTH7R or TP4054 in SOT-23-6) and an external 3.3V LDO with EN pin ([ME6217C33M5G](https://www.reddit.com/r/ErgoMechKeyboards/comments/16q5b2c/supermini_nrf52840_a_6_nicenano_20_compatible_mcu/k3pj764), marked J2WD). Works in ZMK as nice_nano_v2.
@@ -131,25 +147,6 @@ Front | Back
 
 * 2025-03-02: Black/Red TENSTAR boards have 500k+ resistors so there is almost no leak (3.3V/500k = ~6uA) ([discord](https://discord.com/channels/719497620560543766/1157825408130101349/1345797649361535067)).
 * 2025-07-14: 6 out of 18 black TENSTAR boards ought to be faulty, so beware ([Telegram](https://t.me/klavaorgwork/795351)). Red all good.
-
-<details>
-<summary>You can try reballing and re-soldering dead MCUs using 0.2 balls and a fan (click to expand)</summary>
-
-![photo_2025-07-16_23-23-17 (2)](https://github.com/user-attachments/assets/f0018bfa-7cf3-4b0a-86de-aa67d7dd9d87)
-
-_If you happen to get defective Chainnano chips and you have enough free time or just want the challenge, you can revive them by replacing the controller.
-
-These didn’t die from detachment or a dead bootloader — the chips themselves failed.
-
-The controller itself costs around 70 rubles, not including shipping. It’s soldered with 0.2 mm balls. You flash the NiceNano bootloader onto it, and off you go.
-
-It takes about 30 minutes per chip if you’re casually working on it while listening to a podcast or something. I used leftover balls from a Lancet for the center.
-
-Ideally, if you’re doing this more than once, it makes sense to order a stencil from JLCPCB or similar — the package is unique, and you won’t find such a stencil readily available._
-
--- [Telegram](https://t.me/klavaorgwork/796569)
-
-</details>
 
 ### 52840nano
 
