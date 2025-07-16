@@ -24,9 +24,11 @@ _Many people have also observed issues with the 32.768kHz crystal. If you recogn
 <details>
 <summary>Fixing dead Supeminis (click to expand)</summary>
 
+You can try reballing dead MCUs using 0.2 balls and a fan.
+
 ![photo_2025-07-16_23-23-17 (2)](https://github.com/user-attachments/assets/f0018bfa-7cf3-4b0a-86de-aa67d7dd9d87)
 
-If you happen to get defective Chainnano chips and you have enough free time or just want the challenge, you can revive them by replacing the controller.
+_If you happen to get defective Chainnano chips and you have enough free time or just want the challenge, you can revive them by replacing the controller.
 
 These didn’t die from detachment or a dead bootloader — the chips themselves failed.
 
@@ -34,7 +36,7 @@ The controller itself costs around 70 rubles, not including shipping. It’s sol
 
 It takes about 30 minutes per chip if you’re casually working on it while listening to a podcast or something. I used leftover balls from a Lancet for the center.
 
-Ideally, if you’re doing this more than once, it makes sense to order a stencil from JLCPCB or similar — the package is unique, and you won’t find such a stencil readily available.
+Ideally, if you’re doing this more than once, it makes sense to order a stencil from JLCPCB or similar — the package is unique, and you won’t find such a stencil readily available._
 
 -- [Telegram](https://t.me/klavaorgwork/796569)
 
