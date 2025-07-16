@@ -22,9 +22,7 @@ _Many people have also observed issues with the 32.768kHz crystal. If you recogn
 </details>
 
 <details>
-<summary>Fixing dead Supeminis (click to expand)</summary>
-
-You can try reballing and re-soldering dead MCUs using 0.2 balls and a fan.
+<summary>You can try reballing and re-soldering dead MCUs using 0.2 balls and a fan (click to expand)</summary>
 
 ![photo_2025-07-16_23-23-17 (2)](https://github.com/user-attachments/assets/f0018bfa-7cf3-4b0a-86de-aa67d7dd9d87)
 
