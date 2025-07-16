@@ -21,7 +21,7 @@ _Many people have also observed issues with the 32.768kHz crystal. If you recogn
 </details>
 
 <details>
-<summary>You can try reballing and re-soldering dead MCUs using 0.2 balls and a fan (click to expand)</summary>
+<summary>You can try reballing and re-soldering dead MCUs with 0.2 mm balls and a fan (click to expand)</summary>
 
 <hr>
 
