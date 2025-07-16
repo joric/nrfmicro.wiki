@@ -7,6 +7,8 @@
 <details>
 <summary>This is the best value, but may have reliability issues (click to expand)</summary>
 
+<hr>
+
 _I've purchased plenty of [Supermini boards](https://github.com/joric/nrfmicro/wiki/Alternatives#supermini-nrf52840) that I use for development but I would never trust them for use on a real keyboard. The working theory is that they're so cheap because they're using salvaged parts. You're essentially playing Russian roulette with whether they'll be functional on arrival, and whether they'll fail unexpectedly in the future. I ordered a couple last week and they came with chips that were manufactured in 2018 (evident by the 18XXXX on the third line of the chip)._
 
 _On this particular unit, the current leak has been fixed. Another unit from a few weeks ago still had the same leak problem. Generally you don't know which batch your order is coming from._
@@ -15,10 +17,13 @@ _Many people have also observed issues with the 32.768kHz crystal. If you recogn
 
 -- [@xudongz](https://discord.com/channels/719497620560543766/763848253996793856/1288510756249407564)
 
+<hr>
 </details>
 
 <details>
 <summary>You can try reballing and re-soldering dead MCUs using 0.2 balls and a fan (click to expand)</summary>
+
+<hr>
 
 ![photo_2025-07-16_23-23-17 (2)](https://github.com/user-attachments/assets/f0018bfa-7cf3-4b0a-86de-aa67d7dd9d87)
 
@@ -33,6 +38,8 @@ _It takes about 30 minutes per chip if you’re casually working on it while lis
 _Ideally, if you’re doing this more than once, it makes sense to order a stencil from JLCPCB or similar — the package is unique, and you won’t find such a stencil readily available._
 
 -- [Telegram](https://t.me/klavaorgwork/796569)
+
+<hr>
 
 </details>
 
