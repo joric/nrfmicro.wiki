@@ -316,8 +316,6 @@ Possible LDO solution in SOT-23-5: AP2112K-3.3-TRG1, XC6220B331MR-G, generally a
 
 ### Diodes
 
-For the voltage source selector, using 1N5819 Schottky diode is a solid choice, but not so much for the keyboard matrix.
-
 There are a few types of diodes (rectifying, switching, schottky, etc). Keyboard matrix is pretty robust and works with any type, except LEDs - their voltage drop is higher than a logical 1 (0.9V), also they have ~0.1mA reverse leakage that causes ghosting.
 
 * **LEDs do not work as diodes in a keyboard matrix:** https://www.40percent.club/2016/07/diodes.html 
@@ -336,7 +334,9 @@ Red LED | White LED
 ---|---
 ![image](https://github.com/user-attachments/assets/a13907a0-1519-4c50-be56-ae2190096ff7)|![image](https://github.com/user-attachments/assets/08c89a21-4f05-47b2-9a19-dd46a89a90cc)
 
-You may want to reuse the 1N5819 (S4) Schottky diodes for the keyboard matrix. At first glance, the 1N4148 (T4) has a higher forward voltage drop than the 1N5819, so more energy turns into heat during conduction. That means a bit more power loss overall (unlike resistors, diodes do not limit current).
+For the voltage source selector, using 1N5819 (S4) Schottky diode is a solid choice, but not so much for the keyboard matrix.
+
+At first glance, the 1N4148 (T4) has a higher forward voltage drop than the 1N5819, so more energy turns into heat during conduction. That means a bit more power loss overall (unlike resistors, diodes do not limit current).
 
 However (and this is critical) the **1N5819 leaks ~1000x more reverse current (in the blocking direction) than the 1N4148** (1 mA vs. 1 uA). It's possible that it can be handled in firmware using columnar pull-ups, but it hasn't been tested yet.
 
