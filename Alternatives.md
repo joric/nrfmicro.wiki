@@ -39,7 +39,7 @@ _Ideally, if you’re doing this more than once, it makes sense to order a stenc
 
 -- [Telegram](https://t.me/klavaorgwork/796569)
 
-* Cheap nRF52840 MCUs for the replacement: https://aliexpress.com/item/1005008659267040.html
+* Cheap nRF52840 MCUs to replace: https://aliexpress.com/item/1005008659267040.html
 
 <hr>
 
