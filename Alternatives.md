@@ -20,32 +20,6 @@ _Many people have also observed issues with the 32.768kHz crystal. If you recogn
 <hr>
 </details>
 
-<details>
-<summary>You can try reballing and re-soldering dead MCUs with 0.2 mm balls and a soldering fan (click to expand)</summary>
-
-<hr>
-
-![photo_2025-07-16_23-23-17 (2)](https://github.com/user-attachments/assets/f0018bfa-7cf3-4b0a-86de-aa67d7dd9d87)
-
-_If you happen to get defective Chainnano chips and you have enough free time or just want the challenge, you can revive them by replacing the controller._
-
-_These didn’t die from detachment or a dead bootloader — the chips themselves failed._
-
-_The controller itself costs around 70 rubles, not including shipping. It’s soldered with 0.2 mm balls. You flash the NiceNano bootloader onto it, and off you go._
-
-_It takes about 30 minutes per chip if you’re casually working on it while listening to a podcast or something. I used leftover balls from a Lancet for the center._
-
-_Ideally, if you’re doing this more than once, it makes sense to order a stencil from JLCPCB or similar — the package is unique, and you won’t find such a stencil readily available._
-
--- [Telegram](https://t.me/klavaorgwork/796569)
-
-* Cheap nRF52840 MCUs to replace: https://aliexpress.com/item/1005008659267040.html
-
-<hr>
-
-</details>
-
-
 AKA "ProMicro NRF52840" since 28 Sep 2023, see https://www.nologo.tech/product/otherboard/NRF52840.html
 Nice!nano V2 compatible. Uses ceramic antenna. Features ESD protection chip, battery charger IC (LTH7R or TP4054 in SOT-23-6) and an external 3.3V LDO with EN pin ([ME6217C33M5G](https://www.reddit.com/r/ErgoMechKeyboards/comments/16q5b2c/supermini_nrf52840_a_6_nicenano_20_compatible_mcu/k3pj764), marked J2WD). Works in ZMK as nice_nano_v2.
 
@@ -128,6 +102,31 @@ The pinout is the same as Nice!nano V2, but with a different (LTH7R) Li-Po charg
 Got my 2 boards November 30, 2023 ([image](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/286828912-f2f975de-7e36-4639-a282-04576a979515.jpg)). Shipping took 19 days. Link is dead by now, use Aliexpress search. _"ProMicro" and "NRF52840" silk on the back. Bootloader shows NICENANO label on double reset, looks like stock nicenano bootloader. LEDs are swapped (Red is bluetooth, Blue is charging). 5.6K pull-up resistor between power pin and VDDH._
 
 Also colors are messed up. Rapid blinking is charger LED (supposed to be red), slow blinking is user LED (supposed to be blue [video](https://github.com/joric/nrfmicro/assets/852547/4e38f0fe-e59a-4019-854e-fe07597272c2)). You could swap the LEDs using a hotplate or a soldering iron, preserving the polarity.
+
+</details>
+
+<details>
+<summary>You can try reballing and re-soldering dead MCUs with 0.2 mm balls and a soldering fan (click to expand)</summary>
+
+<hr>
+
+![photo_2025-07-16_23-23-17 (2)](https://github.com/user-attachments/assets/f0018bfa-7cf3-4b0a-86de-aa67d7dd9d87)
+
+_If you happen to get defective Chainnano chips and you have enough free time or just want the challenge, you can revive them by replacing the controller._
+
+_These didn’t die from detachment or a dead bootloader — the chips themselves failed._
+
+_The controller itself costs around 70 rubles, not including shipping. It’s soldered with 0.2 mm balls. You flash the NiceNano bootloader onto it, and off you go._
+
+_It takes about 30 minutes per chip if you’re casually working on it while listening to a podcast or something. I used leftover balls from a Lancet for the center._
+
+_Ideally, if you’re doing this more than once, it makes sense to order a stencil from JLCPCB or similar — the package is unique, and you won’t find such a stencil readily available._
+
+-- [Telegram](https://t.me/klavaorgwork/796569)
+
+* Cheap nRF52840 MCUs to replace: https://aliexpress.com/item/1005008659267040.html
+
+<hr>
 
 </details>
 
