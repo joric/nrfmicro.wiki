@@ -31,7 +31,7 @@ Also see this video: https://youtu.be/CsANtp6a3YU?t=166 (features 3.5mm sockets)
 
 ## Machine Pin Socket
 
-I used these for most of my keyboard builds. They are 4.5mm tall sockets, perfect for [[301230 Batteries|Batteries#301230]]. They use 0.5-0.6mm ROUND pins.
+I used these for most of my keyboard builds. They are 4.5mm tall sockets, perfect for [[301230 Batteries|Batteries#301230]] with SMD parts. They use 0.5-0.6mm ROUND pins.
 
 * https://aliexpress.com/wholesale?SearchText=round+female+pin+header (search) they cost about $1.75 for 10 pcs
 
