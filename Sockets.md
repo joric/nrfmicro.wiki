@@ -8,7 +8,7 @@ This article is about nRFMicro socketing. Read the [[Batteries]] article about s
 
 Pro Micro is supposed to sit low, so you need low-height PBS sockets. They use regular square pins that come with the boards.
 
-* https://aliexpress.com/wholesale?SearchText=2.54mm+Female+Header+3.5mm (Search) you need 3.5-5 mm tall ones
+* https://aliexpress.com/wholesale?SearchText=2.54mm+Female+Header+3.5mm (Search) you need 3.5 mm tall ones
 
 ![](https://ae01.alicdn.com/kf/HTB1_JLevbZnBKNjSZFhq6A.oXXa4/10PCS-2-54mm-1X40P-Female-Header-Single-Row-Straight-0-1-Pitch-40-Pin-3-5mm.jpg)
 <br>_Low-profile headers compatible with the PLS pins. You'll need some clearance for the battery and SMD parts under the controller._
