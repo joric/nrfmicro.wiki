@@ -6,7 +6,7 @@ This article is about nRFMicro socketing. Read the [[Batteries]] article about s
 
 ### PBS Sockets
 
-Regular PBS Sockets are 8.5 mm tall, so you'll need low-height ones. They use regular square pins that come with the boards.
+Regular PBS Sockets are 8.5 mm tall, so you need the low-height ones. They use regular square pins that come with the boards.
 
 * https://aliexpress.com/wholesale?SearchText=2.54mm+Female+Header+3.5mm (Search) you need 3.5 or 5 mm ones
 
