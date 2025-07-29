@@ -22,7 +22,7 @@ Regular PBS Sockets are 8.5 mm tall, so you need the low-height ones. They use r
 <br>_The pins are the regular PLS pins, they come with the board. The 2.5mm plastic spacer can be removed after soldering._
 
 ![supermini-pls](https://github.com/user-attachments/assets/bc944931-0465-4924-b878-934db47f8def)
-<br>_SuperMini with PLS pins soldered (doesn't need the plastic spacer) for the low-height PBS sockets._
+<br>_SuperMini with PLS pins soldered and plastic spacer removed, ready for the low-height PBS sockets._
 
 Also see this video: https://youtu.be/CsANtp6a3YU?t=166 (features 3.5mm sockets).
 
