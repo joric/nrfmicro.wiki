@@ -47,9 +47,7 @@ With these sockets I use RGBW 4-pin or 5-pin headers that you can loot for pins 
 
 The pins are 10.0 x 0.6mm, gold plated, very sturdy and fit snugly. Cut them in half to get 5mm long pins for machined sockets.
 
-* https://aliexpress.com/wholesale?SearchText=RGBW+pins (search)
-* https://www.aliexpress.com/item/32858430771.html (100 pcs lot, $3.79 for 100 pcs)
-* https://www.aliexpress.com/item/32836910511.html ($0.65 for 20 pcs, $2.60 for 100 pcs)
+* https://aliexpress.com/wholesale?SearchText=RGBW+pins (search) They cost about $3 for 100 pcs or $0.6 for 20 pcs.
 
 ![](https://i.imgur.com/kOk95gV.jpg)
 
@@ -61,10 +59,7 @@ Solder like this to use 10mm standoffs for the OLED cover (picture is [not mine]
 
 ![corne-solder](https://user-images.githubusercontent.com/852547/174740492-32fb7888-8eab-4471-bb17-55e966312ed4.jpg)
 
-Most 40-pin headers have thick barrel-like profile machined pins (the thinnest part of the barrel is 1.5mm) so they don't fit:
-
-* https://www.aliexpress.com/item/32740192299.html (don't buy these)
-* https://www.aliexpress.com/item/32803164240.html (don't buy these also)
+Most 40-pin headers have thick barrel-like profile machined pins (the thinnest part of the barrel is 1.5mm) so they don't fit.
 
 #### Do Not Buy
 
