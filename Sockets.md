@@ -8,7 +8,7 @@ This article is about nRFMicro socketing. Read the [[Batteries]] article about s
 
 Regular PBS Sockets are 8.5 mm tall, so you need the low-height ones. They use regular square pins that come with the boards.
 
-* https://aliexpress.com/wholesale?SearchText=2.54mm+Female+Header+3.5mm (Search) I used 3.5 mm sockets
+* https://aliexpress.com/wholesale?SearchText=2.54mm+Female+Header+3.5mm (Search) I used 3.5 mm
 
 ![](https://ae01.alicdn.com/kf/HTB1_JLevbZnBKNjSZFhq6A.oXXa4/10PCS-2-54mm-1X40P-Female-Header-Single-Row-Straight-0-1-Pitch-40-Pin-3-5mm.jpg)
 <br>_3.5 mm clearance is needed to fit the 3 mm battery under the controller. Low-profile headers are compatible with the PLS pins._
