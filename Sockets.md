@@ -34,8 +34,7 @@ Also see this video: https://youtu.be/CsANtp6a3YU?t=166 (features 3.5mm sockets)
 
 I used these for most of my keyboard builds. They are 4.5mm tall sockets, perfect for [[301230 Batteries|Batteries#301230]]. They use 0.5-0.6mm ROUND pins.
 
-* https://www.aliexpress.com/item/32980406694.html (black ones, $1.75 for 10 pcs + shipping)
-* https://www.aliexpress.com/item/32758270537.html (white ones, if you got white PCBs)
+* https://aliexpress.com/wholesale?SearchText=round+female+pin+header (search) they cost about $1.75 for 10 pcs
 
 ![68747470733a2f2f616530312e616c6963646e2e636f6d2f6b662f4854423153744f554a7748714b31526a535a4a6e71367a4e4c7058614f2e6a7067](https://user-images.githubusercontent.com/852547/183314329-c62200b5-9e37-4fb6-916b-d72637d136d5.jpeg)
 
