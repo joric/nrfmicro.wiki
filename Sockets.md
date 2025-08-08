@@ -71,7 +71,7 @@ You can cut your own needle pins from 0.5-0.6 mm brass wire (0.6mm pins hold a l
 
 #### Gold Color
 
-Careful about buying the "Gold Color" decorative wire ([this one](https://www.aliexpress.com/item/32757090678.html)), it's lacquered and non-conductive until you scrape the gold paint off it. Search for H62 brass wire or phosphor bronze wire. But it's still more expensive than RGBW pins.
+Careful about buying the "Gold Color" decorative wire ([this one](https://www.aliexpress.com/item/32757090678.html)), it's lacquered aluminum and it's non-conductive until you scrape the gold paint off it. Search for H62 brass wire or phosphor bronze wire. But it's still more expensive than RGBW pins.
 
 #### Brass Wire
 
