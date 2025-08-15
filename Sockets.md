@@ -14,7 +14,7 @@ Regular PBS Sockets are 8.5 mm tall, so you need the low-height ones. They use s
 <br>_3.5 mm clearance is needed to fit the 3 mm battery under the controller. Low-profile headers are compatible with the PLS pins._
 
 ![mriya3](https://github.com/user-attachments/assets/30446252-e5e9-493d-bbcf-d31a9c2f4516)
-<br>_5.0 mm PBS (Dupont) sockets installed on [MRIYA](https://github.com/themaxbang/MRIYA), allowing for the SuperMini SMD parts and the 4 mm battery underneath._
+<br>_5.0 mm PBS (Dupont) sockets installed on [MRIYA](https://github.com/themaxbang/MRIYA), allowing for the SuperMini SMD parts and the 4+ mm battery underneath._
 
 ### PLS Pins
 
