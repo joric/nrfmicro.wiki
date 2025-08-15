@@ -1,6 +1,6 @@
 This article is about nRFMicro socketing. Read the [[Batteries]] article about specific batteries.
 
-* I recommend Dupont 3.5 mm tall headers, namely PBS (Pin-Blade Socket) sockets and PLS (Pin-Lug Socket) pins.
+* I recommend Dupont-style 3.5 mm tall headers, namely PBS (Pin-Blade Socket) sockets and PLS (Pin-Lug Socket) pins.
 
 ## Dupont
 
