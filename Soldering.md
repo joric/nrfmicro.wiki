@@ -65,7 +65,7 @@ You can download .svg files in the [releases](https://github.com/joric/nrfmicro/
 
 People also try 3D printed ones. See [nrfmicro-1.4-stencil-0.8mm.stl](https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro-1.4-stencil-0.8mm.stl) (made with [KiKit](https://github.com/yaqwsx/KiKit/blob/master/doc/stencil.md)), you can try printing them but it's not recommended, even on [DLP printers with layer 0.15](https://i.imgur.com/J16EGSi.jpg). FDM printers need some tuning, e.g. [0.4/0.2 nozzle and layer 0.12](https://user-images.githubusercontent.com/852547/144860988-7fa648eb-2170-4c66-8335-ad601b6a3fb7.jpg). Doesn't really work too well.
 
-FDM Stencil (layer 0.12, nozzles 0.4 and 0.2 accordingly) | DLP Stencil (layer 0.15)
+FDM Stencil (layer 0.12, nozzles 0.4 and 0.2) | DLP Stencil (layer 0.15)
 ---|---
 ![](https://user-images.githubusercontent.com/852547/144860988-7fa648eb-2170-4c66-8335-ad601b6a3fb7.jpg)|![](https://i.imgur.com/J16EGSi.jpg)
 
