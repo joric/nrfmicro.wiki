@@ -139,7 +139,7 @@ Adding includes to `firmware.ino` probably could be better (could also select ha
 
 More videos: https://www.youtube.com/channel/UCFpGp4hHe03nvF9c8_gF_jA
 
-## MSC
+## Mass Storage
 
 It would be cool to read JSON-formatted layouts from MSC (Mass Storage Class, aka USB drive). My take on that (in progress):
 
