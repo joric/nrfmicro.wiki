@@ -1178,6 +1178,14 @@ A good conversion kit, from the look of it. Costs about $15 as well.
 
 ![Seced5e7b4b7c4baa89a35e74ed099942O](https://github.com/user-attachments/assets/c27c9a25-67cf-4cc9-bafe-6f6230a52f0c)
 
+#### WBT2-V4
+
+WBT2-V4 convert wired keyboard to wireless, Mouse and keyboard sharer
+
+* https://www.wscome.com/product/wbt2-v4-convert-wired-keyboard-to-wireless-mouse-and-keyboard-sharer/
+
+![Screenshot 2025-08-28 041756](https://github.com/user-attachments/assets/f92711f4-7ccc-4f68-9c19-91ff21fbfe2a)
+
 ### USB-to-USB Adapters
 
 These are NOT WIRELESS. Only listed for reference.
