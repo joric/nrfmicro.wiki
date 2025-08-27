@@ -1180,7 +1180,7 @@ A good conversion kit, from the look of it. Costs about $15 as well.
 
 #### WBT2-V4
 
-WBT2-V4 convert wired keyboard to wireless, Mouse and keyboard sharer
+WBT2-V4 convert wired keyboard to wireless, Mouse and keyboard sharer ([Reddit](https://www.reddit.com/r/MechanicalKeyboards/comments/7t6dix/convert_mechanical_keyboard_to_wireless/nb18eg6/))
 
 * https://www.wscome.com/product/wbt2-v4-convert-wired-keyboard-to-wireless-mouse-and-keyboard-sharer/
 
