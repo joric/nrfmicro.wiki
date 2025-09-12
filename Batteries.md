@@ -261,6 +261,16 @@ Sadly MCP73811 are kind of rare and expensive, the cheapest I could find cost $0
 
 * https://www.aliexpress.com/item/32977687533.html (MCP73811T-420IOT, $10 for 20 pcs)
 
+## Connectors
+
+Batteries usually come with 2.0 mm JST connectors. You can also buy 2.5 dupont set they work with the same crimper.
+
+The crimper I use is SN-01BM. I don't recommend Engineer PA-09 clones such as IWS-2820M, they are not precise enough.
+
+JST 2.0 mm | Dupont 2.5 mm | SN-01BM
+---|---|---
+![photo_2025-09-12_22-43-45](https://github.com/user-attachments/assets/e28a14ca-26a3-4f88-86d2-85b603607420)|![photo_2025-09-12_22-44-05](https://github.com/user-attachments/assets/c5fc4a68-0f7e-4c31-b0ba-fa170acdd5f6)| ![photo_2025-09-12_22-44-27](https://github.com/user-attachments/assets/7c5fbe98-b48b-4718-9efb-6f9cc88ca1b5)
+
 ## Reverse polarity protection
 
 You may accidentally connect the battery in reverse. Neither nRFMicro nor Nice!nano 1.0/2.0 have reverse polarity protection (BQ24073 doesn't have it either). Connecting a battery in reverse leads to an instant death of a charger IC (typically MCP73831). 
