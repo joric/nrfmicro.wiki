@@ -263,7 +263,7 @@ Sadly MCP73811 are kind of rare and expensive, the cheapest I could find cost $0
 
 ## Connectors
 
-Batteries usually come with 2.0 mm JST connectors. You can also buy 2.5 dupont set they work with the same crimper.
+Batteries usually come with 2.0 mm JST connectors. You can also buy 2.5 duponts, they both work with SN-01BM crimper.
 
 JST 2.0 mm | Dupont 2.5 mm
 ---|---
