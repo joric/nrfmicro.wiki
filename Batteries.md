@@ -55,6 +55,20 @@ You can use Li-Po/Li-Ion batteries from the old phones, they have about the same
 
 ![batt_360](https://user-images.githubusercontent.com/852547/152047244-4202fd5a-62ec-4ff0-a800-4b436b6cea6a.jpg)
 
+## Connectors
+
+Batteries usually come with 2.0 mm JST connectors. You can also buy 2.5 duponts, they both work with SN-01BM crimper.
+
+JST 2.0 mm | Dupont 2.5 mm
+---|---
+![photo_2025-09-12_22-43-45](https://github.com/user-attachments/assets/6e114cd4-09da-444b-a805-8d466faa969f)|![photo_2025-09-12_22-44-05](https://github.com/user-attachments/assets/6de954d8-376b-4d1d-bd34-9d1d8ab895ee)
+
+I use SN-01BM, I don't recommend Engineer PA-09 clones (IWS-2820M), they are not precise enough. Also buy a stripper.
+
+SN-01BM (Crimper) | 8PK-3162 (Stripper)
+---|---
+![photo_2025-09-12_22-44-27](https://github.com/user-attachments/assets/e730f6d4-f579-4f10-baf8-e17c2baa1e9a)|![GlJrBFN](https://github.com/user-attachments/assets/0e2b6e27-7042-4d1f-9aeb-e598e2c0dece)
+
 ## Charging
 
 Safe charging current in mA should not exceed battery capacity in mAh (1C rate). E.g. a 100 mAh battery is supposed to be charged at 100 mA current for 1 hour. Using higher current heats up the battery, shortening its life or causing damage.
@@ -260,20 +274,6 @@ selects a 450 mA charge current.
 Sadly MCP73811 are kind of rare and expensive, the cheapest I could find cost $0.50 a piece:
 
 * https://www.aliexpress.com/item/32977687533.html (MCP73811T-420IOT, $10 for 20 pcs)
-
-## Connectors
-
-Batteries usually come with 2.0 mm JST connectors. You can also buy 2.5 duponts, they both work with SN-01BM crimper.
-
-JST 2.0 mm | Dupont 2.5 mm
----|---
-![photo_2025-09-12_22-43-45](https://github.com/user-attachments/assets/6e114cd4-09da-444b-a805-8d466faa969f)|![photo_2025-09-12_22-44-05](https://github.com/user-attachments/assets/6de954d8-376b-4d1d-bd34-9d1d8ab895ee)
-
-I use SN-01BM, I don't recommend Engineer PA-09 clones (IWS-2820M), they are not precise enough. Also buy a stripper.
-
-SN-01BM (Crimper) | 8PK-3162 (Stripper)
----|---
-![photo_2025-09-12_22-44-27](https://github.com/user-attachments/assets/e730f6d4-f579-4f10-baf8-e17c2baa1e9a)|![GlJrBFN](https://github.com/user-attachments/assets/0e2b6e27-7042-4d1f-9aeb-e598e2c0dece)
 
 ## Reverse polarity protection
 
