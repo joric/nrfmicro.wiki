@@ -57,7 +57,7 @@ You can use Li-Po/Li-Ion batteries from the old phones, they have about the same
 
 ## Connectors
 
-Keyboards typically use 2.0 mm JST connectors. You can also buy 2.5 duponts, they both work with SN-01BM crimper.
+Keyboards typically use 2.0 mm JST connectors. You can also buy 2.5 mm duponts, they both work with SN-01BM crimper.
 
 JST 2.0 mm | Dupont 2.5 mm
 ---|---
