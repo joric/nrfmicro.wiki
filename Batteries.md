@@ -63,7 +63,7 @@ JST 2.0 mm | Dupont 2.5 mm
 ---|---
 ![photo_2025-09-12_22-43-45](https://github.com/user-attachments/assets/6e114cd4-09da-444b-a805-8d466faa969f)|![photo_2025-09-12_22-44-05](https://github.com/user-attachments/assets/6de954d8-376b-4d1d-bd34-9d1d8ab895ee)
 
-I do NOT recommend cheap and flimsy Engineer PA-09 clones such as IWS-2820M. I use SN-01BM crimper and 8PK-3162 stripper.
+I do NOT recommend flimsy Engineer PA-09 clones such as IWS-2820M. I use SN-01BM crimper and 8PK-3162 stripper.
 
 SN-01BM (Crimper) | 8PK-3162 (Stripper)
 ---|---
