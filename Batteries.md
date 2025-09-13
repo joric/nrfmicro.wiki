@@ -57,7 +57,7 @@ You can use Li-Po/Li-Ion batteries from the old phones, they have about the same
 
 ## Connectors
 
-I use SN-01BM crimper, I do NOT recommend Engineer PA-09 clones such as IWS-2820M, it's badly made. Also get a stripper.
+I use SN-01BM crimper, I do NOT recommend Engineer PA-09 clones such as IWS-2820M, it's not good. Also get a stripper.
 
 SN-01BM (Crimper) | 8PK-3162 (Stripper)
 ---|---
