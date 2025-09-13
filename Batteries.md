@@ -63,7 +63,7 @@ SN-01BM (Crimper) | 8PK-3162 (Stripper)
 ---|---
 ![photo_2025-09-12_22-44-27](https://github.com/user-attachments/assets/e730f6d4-f579-4f10-baf8-e17c2baa1e9a)|![GlJrBFN](https://github.com/user-attachments/assets/0e2b6e27-7042-4d1f-9aeb-e598e2c0dece)
 
-Batteries typically use 2.0 mm (JST PH) connectors. You can also buy 2.5 mm duponts, the SN-01BM crimper supports both.
+Batteries typically use 2.0 mm (JST-PH) connectors. You can also buy 2.5 mm duponts, the SN-01BM crimper supports both.
 
 JST 2.0 mm | Dupont 2.5 mm
 ---|---
