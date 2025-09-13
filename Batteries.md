@@ -57,17 +57,17 @@ You can use Li-Po/Li-Ion batteries from the old phones, they have about the same
 
 ## Connectors
 
-Batteries typically use 2.0 mm JST connectors. You can also buy 2.5 mm duponts, the SN-01BM crimper supports both.
-
-JST 2.0 mm | Dupont 2.5 mm
----|---
-![photo_2025-09-12_22-43-45](https://github.com/user-attachments/assets/6e114cd4-09da-444b-a805-8d466faa969f)|![photo_2025-09-12_22-44-05](https://github.com/user-attachments/assets/6de954d8-376b-4d1d-bd34-9d1d8ab895ee)
-
 I use SN-01BM crimper, I do NOT recommend Engineer PA-09 clones such as IWS-2820M, it's badly made. Also get a stripper.
 
 SN-01BM (Crimper) | 8PK-3162 (Stripper)
 ---|---
 ![photo_2025-09-12_22-44-27](https://github.com/user-attachments/assets/e730f6d4-f579-4f10-baf8-e17c2baa1e9a)|![GlJrBFN](https://github.com/user-attachments/assets/0e2b6e27-7042-4d1f-9aeb-e598e2c0dece)
+
+Batteries typically use 2.0 mm JST connectors. You can also buy 2.5 mm duponts, the SN-01BM crimper supports both.
+
+JST 2.0 mm | Dupont 2.5 mm
+---|---
+![photo_2025-09-12_22-43-45](https://github.com/user-attachments/assets/6e114cd4-09da-444b-a805-8d466faa969f)|![photo_2025-09-12_22-44-05](https://github.com/user-attachments/assets/6de954d8-376b-4d1d-bd34-9d1d8ab895ee)
 
 ## Charging
 
