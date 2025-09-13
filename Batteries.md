@@ -59,7 +59,7 @@ You can use Li-Po/Li-Ion batteries from the old phones, they have about the same
 
 Batteries typically use 2.0 mm (JST-PH) connectors. You can also buy 2.5 mm duponts, the SN-01BM crimper supports both.
 
-JST 2.0 mm | Dupont 2.5 mm
+JST 2.0 mm (PH) | Dupont 2.5 mm
 ---|---
 ![photo_2025-09-12_22-43-45](https://github.com/user-attachments/assets/6e114cd4-09da-444b-a805-8d466faa969f)|![photo_2025-09-12_22-44-05](https://github.com/user-attachments/assets/6de954d8-376b-4d1d-bd34-9d1d8ab895ee)
 
