@@ -281,21 +281,6 @@ Upd. checked out 1.3x3.5mm rivets, they are pretty loose. I don't know what the 
 
 ![](https://i.imgur.com/IQd2p52.jpg)
 
-## Connectors
-
-Batteries typically use 2.0 mm (JST-PH) connectors. You can also buy 2.5 mm duponts, the SN-01BM crimper supports both.
-
-JST 2.0 mm (PH) | Dupont 2.5 mm
----|---
-![photo_2025-09-12_22-43-45](https://github.com/user-attachments/assets/6e114cd4-09da-444b-a805-8d466faa969f)|![photo_2025-09-12_22-44-05](https://github.com/user-attachments/assets/6de954d8-376b-4d1d-bd34-9d1d8ab895ee)
-
-I do NOT recommend finicky Engineer PA-09 clones such as Iwiss IWS-2820M. I use SN-01BM crimper and 8PK-3162 stripper.
-
-SN-01BM (Crimper) | 8PK-3162 (Stripper)
----|---
-![photo_2025-09-12_22-44-27](https://github.com/user-attachments/assets/e730f6d4-f579-4f10-baf8-e17c2baa1e9a)|![GlJrBFN](https://github.com/user-attachments/assets/0e2b6e27-7042-4d1f-9aeb-e598e2c0dece)
-
-
 ## Misc
 
 40 percent club has a few good articles about various sockets:
