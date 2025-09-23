@@ -765,6 +765,37 @@ Front | Back
 ---|---
 ![front](https://github.com/joric/nrfmicro/assets/852547/1de46570-3c62-4506-bc7e-a00d951ec7da)|![back](https://github.com/joric/nrfmicro/assets/852547/7e0f5a64-0973-46bc-9b75-f84230e69775)
 
+#### Super-nRF52840
+
+A new DIY board made in XIAO form factor.
+
+* https://github.com/NologoTech/Super-nRF52840
+* https://github.com/WMnologo/Super-nRF52840/blob/main/README_CN.md
+
+Super nRF52840 is a replacement for the Xiao nRF52840, and they share the same pinout. Super52840 uses the Xiao bootloader, and compared to the Xiao nRF52840, it provides 7 additional I/O pins located on the back of the board (P0.31, P0.15, P0.19, P1.01, P1.03, P1.07, P1.05).
+
+The Super nRF52840 features the powerful Nordic nRF52840 MCU, integrated with Bluetooth 5.0 connectivity, and comes in a compact and sleek form factor, making it ideal for wearable devices and IoT projects. The single-sided PCB design and onboard Bluetooth antenna greatly facilitate the rapid deployment of IoT projects.
+
+Super52840 integrates a charging indicator LED and a tri-color LED. It offers 11 digital I/O pins that can be used as PWM pins, and 6 analog I/O pins that can serve as ADC inputs. It supports three common serial interfaces: UART, I2C, and SPI. The board also includes 2MB onboard memory, and can be programmed using Arduino, MicroPython, CircuitPython, or other programming languages.
+
+* Processor: Nordic nRF52840, ARM® Cortex®-M4 32-bit processor with FPU, 64 MHz
+* Wireless: Bluetooth 5.0/BLE/NFC
+* Memory: 256KB RAM, 1MB Flash, 2MB onboard memory
+* Interfaces: 1x I2C, 1x UART, 1x SPI
+* PWM/Analog pins: 11/6
+* Onboard Buttons: Reset button
+* Onboard LEDs: Charging indicator LED, tri-color LED
+* Programming Languages: Arduino, MicroPython, CircuitPython
+
+Pictures:
+
+
+![1](https://github.com/user-attachments/assets/3367a4a0-399c-4f59-8c38-89a9aac5314d)
+![2](https://github.com/user-attachments/assets/69704d49-9b23-4087-8a54-c1efb0bf150f)
+![3](https://github.com/user-attachments/assets/ebed533e-36fc-41a8-8e6e-7593c07a45d9)
+![4](https://github.com/user-attachments/assets/782c6d8e-281e-4fd5-af0c-9c76d85d3757)
+
+
 ### SuperMini NRF52840 Zero
 
 I don't quite know how to call it (name pending) it's also called SuperMini NRF52840 but in [[RP2040-Zero|Alternatives#rp2040-zero]] form factor. Costs about the same as a Pro Micro-sized SuperMini. It's NOT compatible with XIAO BLE layout. Untested.
