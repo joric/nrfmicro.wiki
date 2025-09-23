@@ -765,9 +765,36 @@ Front | Back
 ---|---
 ![front](https://github.com/joric/nrfmicro/assets/852547/1de46570-3c62-4506-bc7e-a00d951ec7da)|![back](https://github.com/joric/nrfmicro/assets/852547/7e0f5a64-0973-46bc-9b75-f84230e69775)
 
+### SuperMini NRF52840 Zero
+
+I don't quite know how to call it (name pending) it's also called SuperMini NRF52840 but in [[RP2040-Zero|Alternatives#rp2040-zero]] form factor. Costs about the same as a Pro Micro-sized SuperMini. It's NOT compatible with XIAO BLE layout. Untested.
+
+
+* https://aliexpress.com/item/1005006064293401.html
+
+![Screenshot 2023-11-13 213508](https://github.com/joric/nrfmicro/assets/852547/ce8e1e0a-0850-4f26-85ee-3f1c4244b3f6)
+
+![S45d49603df694fcdbb6da829e60e1c13j](https://github.com/joric/nrfmicro/assets/852547/aff60d45-6c29-40dc-9d7a-35b80324fccb)
+![S82aa3c8d07784c10b9c2ef50d044606dv](https://github.com/joric/nrfmicro/assets/852547/0292a34c-c31a-450a-9a93-490e727d07d4)
+
+### MINI nRF52840
+
+A cheap XIAO clone by UICPAL. Costs $7.5. Spotted in the wild 2025-03-04.
+
+* https://aliexpress.com/item/1005008563470913.html
+* https://aliexpress.com/store/1102351032 (UICPAL store)
+
+Looks like SuperMini NRF52840 Zero but the pinout is from XIAO. Features QSPI flash.
+
+**WARNING!** Battery polarity on the pictures doesn't match XIAO. Either it's a misprint or a real issue. Untested.
+
+![mini-nrf52840](https://github.com/user-attachments/assets/aafc4d0e-abed-41e9-9851-dc4857aadd26)
+
 #### Super-nRF52840
 
-A new DIY board made in XIAO form factor ([ZMK Discord](https://discord.com/channels/719497620560543766/1157825408130101349/1393555559520800768)).
+Same as MINI nRF52840 above but with its own github (added 2025-01-12).
+
+A DIY board made in XIAO form factor ([ZMK Discord](https://discord.com/channels/719497620560543766/1157825408130101349/1393555559520800768)).
 
 * https://github.com/NologoTech/Super-nRF52840
 * https://github.com/WMnologo/Super-nRF52840/blob/main/README_CN.md
@@ -796,32 +823,6 @@ Pictures:
 ![2](https://github.com/user-attachments/assets/69704d49-9b23-4087-8a54-c1efb0bf150f)
 ![3](https://github.com/user-attachments/assets/ebed533e-36fc-41a8-8e6e-7593c07a45d9)
 ![4](https://github.com/user-attachments/assets/782c6d8e-281e-4fd5-af0c-9c76d85d3757)
-
-
-### SuperMini NRF52840 Zero
-
-I don't quite know how to call it (name pending) it's also called SuperMini NRF52840 but in [[RP2040-Zero|Alternatives#rp2040-zero]] form factor. Costs about the same as a Pro Micro-sized SuperMini. It's NOT compatible with XIAO BLE layout. Untested.
-
-
-* https://aliexpress.com/item/1005006064293401.html
-
-![Screenshot 2023-11-13 213508](https://github.com/joric/nrfmicro/assets/852547/ce8e1e0a-0850-4f26-85ee-3f1c4244b3f6)
-
-![S45d49603df694fcdbb6da829e60e1c13j](https://github.com/joric/nrfmicro/assets/852547/aff60d45-6c29-40dc-9d7a-35b80324fccb)
-![S82aa3c8d07784c10b9c2ef50d044606dv](https://github.com/joric/nrfmicro/assets/852547/0292a34c-c31a-450a-9a93-490e727d07d4)
-
-### MINI nRF52840
-
-A cheap XIAO clone by UICPAL. Costs $7.5. Spotted in the wild 2025-03-04.
-
-* https://aliexpress.com/item/1005008563470913.html
-* https://aliexpress.com/store/1102351032 (UICPAL store)
-
-Looks like SuperMini NRF52840 Zero but the pinout is from XIAO. Features QSPI flash.
-
-**WARNING!** Battery polarity on the pictures doesn't match XIAO. Either it's a misprint or a real issue. Untested.
-
-![mini-nrf52840](https://github.com/user-attachments/assets/aafc4d0e-abed-41e9-9851-dc4857aadd26)
 
 ### Adafruit ItsyBitsy nRF52840 Express
 
