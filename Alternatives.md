@@ -767,10 +767,11 @@ Front | Back
 
 #### Super-nRF52840
 
-A new DIY board made in XIAO form factor.
+A new DIY board made in XIAO form factor ([ZMK Discord](https://discord.com/channels/719497620560543766/1157825408130101349/1393555559520800768)).
 
 * https://github.com/NologoTech/Super-nRF52840
 * https://github.com/WMnologo/Super-nRF52840/blob/main/README_CN.md
+* https://github.com/NologoTech/Super-nRF52840/issues/4
 * https://www.aliexpress.com/item/1005008563470913.html
 
 Super nRF52840 is a replacement for the Xiao nRF52840, and they share the same pinout. Super52840 uses the Xiao bootloader, and compared to the Xiao nRF52840, it provides 7 additional I/O pins located on the back of the board (P0.31, P0.15, P0.19, P1.01, P1.03, P1.07, P1.05).
