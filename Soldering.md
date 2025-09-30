@@ -67,7 +67,8 @@ People also try 3D printed ones. See [nrfmicro-1.4-stencil-0.8mm.stl](https://gi
 
 FDM Stencil (layer 0.12, nozzles 0.4 and 0.2) | DLP Stencil (layer 0.15) | SLA Stencil (layer 0.2)
 ---|---|---
-![](https://user-images.githubusercontent.com/852547/144860988-7fa648eb-2170-4c66-8335-ad601b6a3fb7.jpg)|![](https://i.imgur.com/J16EGSi.jpg)|![](https://media.discordapp.net/attachments/718844332760760422/816898612420280320/IMG-20210304-WA0000.jpg?ex=68ad401e&is=68abee9e&hm=00de65f2b96e2ad75605935f3a63e9c3929663ae08615bfcd2e344a30153d3fe&=&format=webp&width=491&height=873)
+![](https://user-images.githubusercontent.com/852547/144860988-7fa648eb-2170-4c66-8335-ad601b6a3fb7.jpg)|![](https://i.imgur.com/J16EGSi.jpg)|![photo_2025-08-25_20-13-19](https://github.com/user-attachments/assets/6323f55f-c2a9-48c7-9dd3-fc2bd8fad222)
+
 
 _Ordering 3d printed stencil. The result is quite good. My previous attempt using SLA was from my friend. Maybee he is not to familiar with the printer setting. I also try using fdm printer with the smallest nozzle and the slowest setting possible but the result is terrible. Only can be done with sla printer (0.2 mm height) ([Discord](https://discord.com/channels/675924128108118016/718844332760760422/816898614755983380))_
 
