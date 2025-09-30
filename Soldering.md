@@ -71,7 +71,7 @@ FDM Stencil (layer 0.12, nozzles 0.4 and 0.2) | DLP Stencil (layer 0.15) | SLA S
 
 
 
-_Ordering 3d printed stencil. The result is quite good. My previous attempt using SLA was from my friend. Maybee he is not to familiar with the printer setting. I also try using fdm printer with the smallest nozzle and the slowest setting possible but the result is terrible. Only can be done with sla printer (0.2 mm height) ([Discord](https://discord.com/channels/675924128108118016/718844332760760422/816898614755983380))_
+_Ordering 3d printed stencil. The result is quite good. My previous attempt using SLA was from my friend. Maybe he is not to familiar with the printer setting. I also try using fdm printer with the smallest nozzle and the slowest setting possible but the result is terrible. Only can be done with sla printer (0.2 mm height) ([Discord](https://discord.com/channels/675924128108118016/718844332760760422/816898614755983380))_
 
 ### LEDs
 
