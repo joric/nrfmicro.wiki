@@ -55,7 +55,7 @@ This board is not certified. Contrary to popular belief, putting an FCC-certifie
 
 You have to pay $8000 per product to the Bluetooth SIG upfront to legally use the word Bluetooth (“BLE” isn’t free either, it falls under the same rules). Then you have to pay for multiple FCC tests, each test can run north of $2000. In the US, you can face substantial fines (up to $75,000/day) for failing to comply with FCC regulations.
 
-You have to mark the board as "Evaluation kit - not for resale". Related post on KeebTalk: [your custom keyboard is probably illegal](https://www.keebtalk.com/t/your-custom-keyboard-is-probably-illegal-a-long-post-on-radio-interference-testing-regulations-and-keyboards/16104).
+You have to mark it as "Evaluation kit - not for resale". Related post on KeebTalk: [your custom keyboard is probably illegal](https://www.keebtalk.com/t/your-custom-keyboard-is-probably-illegal-a-long-post-on-radio-interference-testing-regulations-and-keyboards/16104).
 
 ## FAQ
 
