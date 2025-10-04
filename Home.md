@@ -51,7 +51,7 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 
 Certification is a complicated topic, but the laws around complete products are unambiguous, things you take out the box, turn on and use, supposed to have FCC/CE certification. It's not limited to wireless products, wired keyboards also have to be FCC certified.
 
-This board is not certified. Contrary to popular belief, putting FCC certified module on the board doesn't make the whole product FCC certified. This is why most DIY boards (especially those that don't use modules) sell as "evaluation kits". However, if you use FCC-certified module, board certification may be simpler (Part 15B, $2k–$5k instead of $8k–$15k per module).
+This board is not certified. Contrary to popular belief, putting FCC certified module on the board doesn't make the whole product FCC certified. This is why most DIY boards (especially those that don't use modules) sell as "evaluation kits". However, if you use FCC-certified module, board certification may be simpler (Part 15B, $2k–$5k instead of $8k–$15k for the module).
 
 You have to pay $8000 per product to Bluetooth Consortium upfront to even use the word "Bluetooth" ("BLE" is free though).
 Then you have to pay for multiple FCC tests, each test can run north of $2000. In the US you get substantial fines (up to $75000/day) for failing to comply with FCC regulations. Related post on KeebTalk: [your custom keyboard is probably illegal](https://www.keebtalk.com/t/your-custom-keyboard-is-probably-illegal-a-long-post-on-radio-interference-testing-regulations-and-keyboards/16104).
