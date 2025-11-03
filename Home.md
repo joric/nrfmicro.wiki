@@ -49,7 +49,7 @@ The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-
 
 ## Certification
 
-Certification is a complicated topic, but the laws around complete products are unambiguous: anything you take out of the box, turn on, and use is supposed to have FCC/CE certification. This is not limited to wireless products — even wired keyboards have to be FCC certified. The final product still needs testing (FCC Part 15B). Using a modified antenna voids the certification for the whole product.
+Certification is a complicated topic, but the laws around complete products are unambiguous: anything you take out of the box, turn on, and use is supposed to have FCC/CE certification. This is not limited to wireless products — even wired keyboards have to be FCC certified and tested (FCC Part 15B). Using a modified antenna voids the certification for the whole product.
 
 This board is not certified. Contrary to popular belief, putting an FCC-certified module on a board doesn’t make the whole product FCC certified. This is why most DIY boards (especially those that don’t use modules) are sold as “evaluation kits.” However, if you use an FCC-certified module, board certification may be simpler (Part 15B, $2k–$5k instead of $8k–$15k for the module).
 
