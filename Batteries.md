@@ -29,7 +29,7 @@ Latest batches come blank without printing but with 80 mAh sticker on the bag. I
 
 ### 18650
 
-If you're planning to use 18650 batteries, mind that nRFMicro/nicenano/bluemicro/whatever don't have discharge protection (Li-Po packs have it, but most 18650s don't).
+If you're planning to use 18650 batteries (18x65mm), mind that nRFMicro/nicenano/bluemicro/whatever don't have discharge protection (Li-Po packs have it, but most 18650s don't).
 
 There are 18650s with discharge protection but they are a little bit larger and more expensive. You may also want to replace PROG resistor on the nRFMicro from 10K to 2K to boost charging current to 500 mA (100 mA just takes 5 times longer to charge, e.g. 100 mA charger takes 35 hours to charge the 3500 mAh battery, 500 mA charger takes 7 hours). Those batteries are about 5 mm longer and have a side wire (may be hidden).
 
@@ -41,7 +41,7 @@ You can control discharge in firmware though, and discharge rate in BLE is prett
 
 ### 14500
 
-Li-Po cells with the same size as AA-batteries (14mm x 50mm). may be useful for replacing controllers on keyboards that have AA compartment. Search for 14500 3.7V Li-Po cells.
+Li-Po cells with the same size as AA-batteries (14x50mm). may be useful for replacing controllers on keyboards that have AA compartment. Search for 14500 3.7V Li-Po cells in the online stores.
 
 ### LIR2032
 
