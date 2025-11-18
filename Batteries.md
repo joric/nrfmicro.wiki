@@ -41,7 +41,7 @@ You can control discharge in firmware though, and discharge rate in BLE is prett
 
 ### 14500
 
-Li-Po cells with the same size as AA-batteries (14x50mm). may be useful for replacing controllers on keyboards that have AA compartment. Search for 14500 3.7V Li-Po cells in the online stores. May also lack overdischarge protection, check before buying. Typical capacity is 800 mAh.
+Li-Po cells with the same size as AA-batteries (14x50mm). may be useful for replacing controllers on keyboards that have AA compartment. Search for 14500 3.7V Li-Po cells in the online stores. May also lack overdischarge protection, check for the "PROTECTED" keyword before buying. Typical capacity is 800 mAh.
 
 ### LIR2032
 
