@@ -39,9 +39,9 @@ There are 18650s with discharge protection but they are a little bit larger and 
 
 You can control discharge in firmware though, and discharge rate in BLE is pretty low. You can also try using 3-rd party charger boards with discharge protection like 03962A and solder the to the USB power lines but that wouldn't be easy to solder and route. See https://www.aliexpress.com/wholesale?SearchText=03962A (search for 03962A chargers on Aliexpress)
 
-### 145000
+### 14500
 
-Li-Po cells with the same size as AA-batteries. may be useful for replacing controllers on keyboards that have AA compartment. Search for 14500 3.7V Li-Po cells.
+Li-Po cells with the same size as AA-batteries (14mm x 50mm). may be useful for replacing controllers on keyboards that have AA compartment. Search for 14500 3.7V Li-Po cells.
 
 ### LIR2032
 
