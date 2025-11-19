@@ -1351,7 +1351,7 @@ wireless controller | rear view
 ---|---
 ![photo_2024-01-28_16-51-26](https://github.com/joric/nrfmicro/assets/852547/7fac5bd2-8ea0-42ca-8a7f-969cf3dcff05)|![photo_2024-01-28_16-51-26 (2)](https://github.com/joric/nrfmicro/assets/852547/072cd26a-013e-443e-ac54-25983e8af3b2)
 
-#### HHKB Pro 2 Baidu Module
+#### HHKB Pro 2 Ziyoulang Mod
 
 * Brand Name ziyoulang
 * Interface Type USB, Bluetooth, Bluetooth / USB (tri-mode: wired, BLE and RF Dongle)
@@ -1368,7 +1368,7 @@ _HHKB wireless Bluetooth static capacitor keyboard three-mode wireless kit wired
 
 ### HHKB BT
 
-#### HHKB BT Wireless Mod
+#### HHKB BT Ziyoulang Mod
 
 (They also sell HHKB Professional Classic Mod in the same lot.)
 
@@ -1390,9 +1390,9 @@ _HHKB Pro BT Capacitor Keyboard Kit 2.4G Wireless Tri Mode One-to-Many Switching
 
 ![Scb8609153244448692b6a63d9b52057dp jpg_640x640](https://github.com/user-attachments/assets/4a1f2ebf-7ecb-4a9c-925b-a559e2b674cb)
 
-### HHKB Classic
+### HHKB Classic 
 
-#### HHKB Classic Wireless Mod
+#### HHKB Classic Ziyoulang Mod
 
 Another one: https://aliexpress.ru/item/1005008646459511.html ("HHKB Pro BT Capacitor Keyboard Tri Mode Wireless 2.4G One-to-Many Switching Modification Kit Accessory For HHKB Pro BT Classic")
 
