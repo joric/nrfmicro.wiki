@@ -1322,7 +1322,7 @@ Battery life is decent, on par with YDKB, even more with a motion sensor.
 
 Really obsolete, has 5V DC-DC so it lasts for ~18h on 2500 mAh (YDKB lasts 2 weeks, RF dongles even more).
 
-#### HHKB Pro 2 YDKB Mod
+#### HHKB Pro 2 YDKB Controller
 
 HHKB Pro 2 YDKB controler from Yang/YDKB (I use that with an USB-C adapter). Very nicely done. Features USB-A hub. Doesn't need external leds, there are onboard status leds that shine through USB-A ports.
 
