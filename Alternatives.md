@@ -1306,7 +1306,7 @@ Video:
 
 Really obsolete for now, features 5V DC-DC and bad battery life, ~18h on 2500 mAh (YDKB gives 2 weeks, RF dongles even more).
 
-### HHKB Pro 2 Nice!Nano Mod
+### HHKB Pro 2 Pro Micro Mod
 
 You can use this pinout to work with any Pro Micro-compatible module (nRFMicro, SuperMini, etc.)
 
