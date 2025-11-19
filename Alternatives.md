@@ -1339,6 +1339,11 @@ Another one: https://aliexpress.ru/item/1005008646459511.html ("HHKB Pro BT Capa
 
 ![Screenshot 2025-04-30 154854](https://github.com/user-attachments/assets/66479d6d-00a0-4f3d-b430-6b63dbc0f773)
 
+It's a little bit funny because HHKB Classic PCB has an unpopulated BT-module footprint, but it's apparently borderline impossible to reverse-engineer or replace Classic firmware with the firmare from HHKB Hybrid.
+
+* https://imgur.com/a/hhkb-classic-hack-p9dWvM0 HHKB Classic hack by Hasu
+
+![Screenshot 2025-11-19 133515](https://github.com/user-attachments/assets/3f984f90-21d4-43ff-b726-ef4a330254f8)
 
 ### Bluetosis
 
