@@ -1315,7 +1315,7 @@ There's also ZMK version for Nicenano, wiring is a bit different, uses only one 
 
 Battery life is decent, on par with YDKB, even more with a motion sensor.
 
-#### HHKB Pro 2 Hasu Mod
+#### HHKB Pro 2 Hasu Controller
 
 * https://geekhack.org/index.php?topic=71517.0 
 * https://www.reddit.com/r/HHKB/comments/ufikfr/hasu_hhkb_pro2_bt_where_can_i_find_one/
