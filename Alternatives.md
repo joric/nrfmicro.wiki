@@ -1299,24 +1299,26 @@ Video:
 
 [![World's smallest keyboard](http://img.youtube.com/vi/zbrPOiaEOTg/0.jpg)](https://www.youtube.com/watch?v=zbrPOiaEOTg)
 
-### HHKB Pro 2 Hasu Mod
-
-* https://geekhack.org/index.php?topic=71517.0 
-* https://www.reddit.com/r/HHKB/comments/ufikfr/hasu_hhkb_pro2_bt_where_can_i_find_one/
-
-Really obsolete for now, features 5V DC-DC and bad battery life, ~18h on 2500 mAh (YDKB gives 2 weeks, RF dongles even more).
-
 ### HHKB Pro 2 Pro Micro Mod
 
 You can use this pinout to work with any Pro Micro-compatible module (nRFMicro, SuperMini, etc.)
 
 * https://github.com/joric/qmk/wiki/hhkb_ble HHKB Pro 2 wireless mod (Pro-Micro based, so also could be wired)
 
-There's also ZMK version for Nicenano, wiring is a bit different, uses only one side (top 2 pairs are crossed because of GND pins).
+There's also ZMK version for Nicenano, wiring is a bit different, uses only one side (top 2 pairs are crossed because GND).
 
 * https://github.com/kanru/hhkb-nicenano-zmk
 
 ![zmk-nicenano-hhkb](https://user-images.githubusercontent.com/852547/179525907-a264173c-3d8a-4136-b62d-0f9a502b0f8a.jpg)
+
+Battery life is decent, on par with YDKB, even more with a motion sensor.
+
+### HHKB Pro 2 Hasu Mod
+
+* https://geekhack.org/index.php?topic=71517.0 
+* https://www.reddit.com/r/HHKB/comments/ufikfr/hasu_hhkb_pro2_bt_where_can_i_find_one/
+
+Really obsolete for now, features 5V DC-DC and bad battery life, ~18h on 2500 mAh (YDKB gives 2 weeks, RF dongles even more).
 
 ### HHKB Pro 2 YDKB Controller
 
