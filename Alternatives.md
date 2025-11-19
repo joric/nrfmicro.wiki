@@ -1320,7 +1320,7 @@ The battery life is decent, on par with YDKB, even more with a motion sensor.
 * https://geekhack.org/index.php?topic=71517.0 
 * https://www.reddit.com/r/HHKB/comments/ufikfr/hasu_hhkb_pro2_bt_where_can_i_find_one/
 
-Really obsolete, has 5V DC-DC so it lasts for ~18h on 2500 mAh (YDKB lasts 2 weeks, RF dongles even more).
+Really obsolete, has 5V DC-DC so it lasts for ~18h on 2500 mAh (YDKB lasts 2 weeks, RF dongle lasts even more).
 
 #### HHKB Pro 2 YDKB Controller
 
