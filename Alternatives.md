@@ -1321,7 +1321,7 @@ wireless controller | rear view
 ---|---
 ![photo_2024-01-28_16-51-26](https://github.com/joric/nrfmicro/assets/852547/7fac5bd2-8ea0-42ca-8a7f-969cf3dcff05)|![photo_2024-01-28_16-51-26 (2)](https://github.com/joric/nrfmicro/assets/852547/072cd26a-013e-443e-ac54-25983e8af3b2)
 
-### HHKB Pro 2 YDKB Mod
+### HHKB Pro 2 YDKB Adapter
 
 Another module from Yang/YDKB (I use that with an USB-C adapter):
 
