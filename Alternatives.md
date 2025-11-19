@@ -6,7 +6,7 @@
 
 <details>
 <summary>This is the best value, but may have reliability issues (click to expand)</summary>
-
+hh
 <hr>
 
 _I've purchased plenty of [Supermini boards](https://github.com/joric/nrfmicro/wiki/Alternatives#supermini-nrf52840) that I use for development but I would never trust them for use on a real keyboard. The working theory is that they're so cheap because they're using salvaged parts. You're essentially playing Russian roulette with whether they'll be functional on arrival, and whether they'll fail unexpectedly in the future. I ordered a couple last week and they came with chips that were manufactured in 2018 (evident by the 18XXXX on the third line of the chip)._
@@ -1345,11 +1345,11 @@ It's a little bit funny because HHKB Classic PCB has an unpopulated BT-module fo
 
 ![Screenshot 2025-11-19 133515](https://github.com/user-attachments/assets/3f984f90-21d4-43ff-b726-ef4a330254f8)
 
-### HHKB BT and HHKB Classic Wireless Mods
+### HHKB BT Wireless Mod
+
+(They also sell HHKB Professional Classic Mod in the same lot.)
 
 This may sound redundant but there is actually a replacement controller for HHKB BT (2016). It features better battery life, better connection and keymapping support. The firmware is proprietary Chinese, NOT ZMK. Possibly YMDK (Atmega32u4 + nrf51822 + Mass Storage bootloader). **Upd.** it's not YMDK, it's something else, completely different.
-
-They also sell HHKB Professional Classic adapter in the same lot.
 
 * https://aliexpress.com/item/1005009603640078.html
 * https://hhkb.xorlink.com/how_to_ota (documentation)
