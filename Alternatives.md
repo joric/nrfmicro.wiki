@@ -1301,7 +1301,8 @@ Video:
 
 ### HHKB Pro 2 Hasu Mod
 
-* https://www.reddit.com/r/MechanicalKeyboards/comments/bcpka5/hasu_bluetooth_controller_for_hhkb_pro2/
+* https://geekhack.org/index.php?topic=71517.0 
+* https://www.reddit.com/r/HHKB/comments/ufikfr/hasu_hhkb_pro2_bt_where_can_i_find_one/
 
 Really obsolete for now, features 5V DC-DC and bad battery life, ~18h on 2500 mAh (YDKB gives 2 weeks, RF dongles even more).
 
