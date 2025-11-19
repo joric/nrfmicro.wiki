@@ -1387,6 +1387,8 @@ _HHKB Classic Static Capacitor Keyboard Custom Tri-mode Examination Retrofit Kit
 Sadly it doesn't reuse the battery compartment at all, it uses a small Li-Po battery.
 You can either try to add 2 [[14500 Batteries|Batteries#14500]] or remove the battery compartment altogether and cover the hole.
 
+* https://imgur.com/a/YYAOv HHKB BT (2016) Teardown (Warning! Gore!)
+
 They also sell HHKB Professional Classic Mod in the same lot.
 
 ### HHKB Classic 
