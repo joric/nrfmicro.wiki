@@ -1306,7 +1306,9 @@ Video:
 
 Really obsolete for now, features 5V DC-DC and bad battery life, ~18h on 2500 mAh (YDKB gives 2 weeks, RF dongles even more).
 
-### HHKB Pro 2 Wireless Mod
+### HHKB Pro 2 Nice!Nano Mod
+
+You can use this pinout to work with any Pro Micro-compatible module (nRFMicro, SuperMini, etc.)
 
 * https://github.com/joric/qmk/wiki/hhkb_ble HHKB Pro 2 wireless mod (Pro-Micro based, so also could be wired)
 
