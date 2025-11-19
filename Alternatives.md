@@ -1326,7 +1326,7 @@ wireless controller | rear view
 Another module from Yang/YDKB (I use that with an USB-C adapter):
 
 * https://aliexpress.com/wholesale?SearchText=ydkb+hhkb (search)
-* https://github.com/joric/usb-c/wiki/YDKB (repair)
+* https://github.com/joric/usb-c/wiki/YDKB (DIY USB-C adapter)
 * https://imgur.com/a/fY6lVmt (album)
 * https://ydkb.io/ (configurator)
 
