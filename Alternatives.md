@@ -1299,7 +1299,9 @@ Video:
 
 [![World's smallest keyboard](http://img.youtube.com/vi/zbrPOiaEOTg/0.jpg)](https://www.youtube.com/watch?v=zbrPOiaEOTg)
 
-### HHKB Pro 2 Pro Micro Mod
+### HHKB Pro 2
+
+#### HHKB Pro 2 Pro Micro Mod
 
 You can use this pinout to work with any Pro Micro-compatible module (nRFMicro, SuperMini, etc.)
 
@@ -1313,7 +1315,7 @@ There's also ZMK version for Nicenano, wiring is a bit different, uses only one 
 
 Battery life is decent, on par with YDKB, even more with a motion sensor.
 
-### HHKB Pro 2 Hasu Mod
+#### HHKB Pro 2 Hasu Mod
 
 * https://geekhack.org/index.php?topic=71517.0 
 * https://www.reddit.com/r/HHKB/comments/ufikfr/hasu_hhkb_pro2_bt_where_can_i_find_one/
@@ -1335,7 +1337,7 @@ Another module from Yang/YDKB (I use that with an USB-C adapter). Very nicely do
 ![218138291-cf4d6b15-530b-4802-bd1a-2d507ca7336d](https://github.com/user-attachments/assets/98b01eff-befa-4e0c-96b5-c8cb5896a5f8)
 ![68747470733a2f2f692e696d6775722e636f6d2f685762503465662e6a7067](https://github.com/user-attachments/assets/f5e2c367-0f44-4bbb-84f1-8df9b1aba886)
 
-### HHKB Pro 2 Taobao Module
+#### HHKB Pro 2 Taobao Module
 
 Another module from Taobao:
 
@@ -1349,7 +1351,7 @@ wireless controller | rear view
 ---|---
 ![photo_2024-01-28_16-51-26](https://github.com/joric/nrfmicro/assets/852547/7fac5bd2-8ea0-42ca-8a7f-969cf3dcff05)|![photo_2024-01-28_16-51-26 (2)](https://github.com/joric/nrfmicro/assets/852547/072cd26a-013e-443e-ac54-25983e8af3b2)
 
-### HHKB Pro 2 Baidu Module
+#### HHKB Pro 2 Baidu Module
 
 * Brand Name ziyoulang
 * Interface Type USB, Bluetooth, Bluetooth / USB (tri-mode: wired, BLE and RF Dongle)
@@ -1364,7 +1366,9 @@ _HHKB wireless Bluetooth static capacitor keyboard three-mode wireless kit wired
 
 ![photo_2025-11-19_14-29-05](https://github.com/user-attachments/assets/8d0a4a4c-7eaa-4167-a00c-26a4932f49f6)
 
-### HHKB Classic Wireless Mod
+### HHKB Classic
+
+#### HHKB Classic Wireless Mod
 
 Something obscure from Taobao for HHKB Classic (two batteries, probably because there's no space for a single large battery).
 
@@ -1388,7 +1392,9 @@ It's a little bit funny because HHKB Classic PCB has an unpopulated BT-module fo
 
 ![Screenshot 2025-11-19 133515](https://github.com/user-attachments/assets/3f984f90-21d4-43ff-b726-ef4a330254f8)
 
-### HHKB BT Wireless Mod
+### HHKB BT
+
+#### HHKB BT Wireless Mod
 
 (They also sell HHKB Professional Classic Mod in the same lot.)
 
