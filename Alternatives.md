@@ -1321,13 +1321,13 @@ wireless controller | rear view
 ---|---
 ![photo_2024-01-28_16-51-26](https://github.com/joric/nrfmicro/assets/852547/7fac5bd2-8ea0-42ca-8a7f-969cf3dcff05)|![photo_2024-01-28_16-51-26 (2)](https://github.com/joric/nrfmicro/assets/852547/072cd26a-013e-443e-ac54-25983e8af3b2)
 
-
 ### HHKB Classic Wireless Mod
 
 Something obscure from Taobao for HHKB Classic (two batteries, probably because there's no space for a single large battery).
 
 * https://www.zfrontier.com/app/flow/ZlxXqkabX9JA
 * https://item.taobao.com/item.htm?spm=a21n57.1.0.0.578f523csL2FmJ&id=715088039960&ns=1&abbucket=9#detail
+* https://admin.jlc-code.com/pages/review/index?context=bo&traceCode=2zsi9pk8krgw documentation
 
 board|receiver front|receiver back
 ---|---|---
