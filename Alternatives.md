@@ -1325,6 +1325,9 @@ wireless controller | rear view
 
 ### HHKB Pro 2 Baidu Module
 
+_HHKB wireless Bluetooth static capacitor keyboard three-mode wireless kit wired to Bluetooth 2.4G wireless customization_
+
+* https://aliexpress.com/item/1005009606346026.html
 * https://admin.jlc-code.com/pages/review/index?context=bo&traceCode=3mdzyaatx8wy
 
 ![0001](https://github.com/user-attachments/assets/f6cc1c07-6326-4dbf-87ff-79a1e8b6801f)
@@ -1380,6 +1383,10 @@ This may sound redundant but there is actually a replacement controller for HHKB
 * https://hhkb.xorlink.com/how_to_ota (documentation)
 * https://t.me/klavaorgwork/856203 (review)
 * https://imgur.com/a/YYAOv My HHKB BT teardown
+
+_HHKB Classic Static Capacitor Keyboard Custom Tri-mode Examination Retrofit Kit Bluetooth 2.4G Wireless One To Many Switching_
+
+* https://aliexpress.com/item/1005009398511946.html?sku_id=12000048979950496
 
 ![S0f3622c610f54dd4b3ec82f92bfaedd8r jpg_640x640](https://github.com/user-attachments/assets/509b56b5-d31f-4565-856b-a62c185eb8fa)
 
