@@ -1333,7 +1333,7 @@ wireless controller | rear view
 
 ### HHKB Pro 2 YDKB Controller
 
-Another module from Yang/YDKB (I use that with an USB-C adapter):
+Another module from Yang/YDKB (I use that with an USB-C adapter). Very nicely done. Features USB-A hub. Doesn't need external leds, there are onboard status leds that shine through USB-A ports.
 
 * https://aliexpress.com/wholesale?SearchText=ydkb+hhkb (search)
 * https://github.com/joric/usb-c/wiki/YDKB (DIY USB-C adapter)
@@ -1341,7 +1341,7 @@ Another module from Yang/YDKB (I use that with an USB-C adapter):
 * https://ydkb.io/ (official configurator)
 * https://hhkb.io/modding/controllers/ (documentation)
 
-![yangble-controller1](https://github.com/user-attachments/assets/35a091ca-467c-4249-aa87-dff1b4d06d44)
+![ydkb-controller](https://github.com/user-attachments/assets/c97fd7da-71bd-44d7-a137-9f15c96e00e0)
 
 ![218138291-cf4d6b15-530b-4802-bd1a-2d507ca7336d](https://github.com/user-attachments/assets/98b01eff-befa-4e0c-96b5-c8cb5896a5f8)
 ![68747470733a2f2f692e696d6775722e636f6d2f685762503465662e6a7067](https://github.com/user-attachments/assets/f5e2c367-0f44-4bbb-84f1-8df9b1aba886)
