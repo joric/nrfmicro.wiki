@@ -1354,6 +1354,7 @@ They also sell HHKB Classic adapter in the same lot.
 * https://aliexpress.com/item/1005009603640078.html
 * https://hhkb.xorlink.com/how_to_ota (documentation)
 * https://t.me/klavaorgwork/856203 (review)
+* https://imgur.com/a/YYAOv My HHKB BT teardown
 
 ![S0f3622c610f54dd4b3ec82f92bfaedd8r jpg_640x640](https://github.com/user-attachments/assets/509b56b5-d31f-4565-856b-a62c185eb8fa)
 
