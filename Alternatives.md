@@ -1347,7 +1347,7 @@ It's a little bit funny because HHKB Classic PCB has an unpopulated BT-module fo
 
 ### HHKB BT Wireless Mod
 
-This may sound redundant but there is actually a replacement controller for HHKB BT (2016). It features better battery life, better connection and keymapping support. The firmware is proprietary Chinese, NOT ZMK. Possibly YMDK (Atmega32u4 + nrf51822 + Mass Storage bootloader).
+This may sound redundant but there is actually a replacement controller for HHKB BT (2016). It features better battery life, better connection and keymapping support. The firmware is proprietary Chinese, NOT ZMK. Possibly YMDK (Atmega32u4 + nrf51822 + Mass Storage bootloader). **Upd.** it's not YMDK, it's something else, completely different.
 
 They also sell HHKB Classic adapter in the same lot.
 
