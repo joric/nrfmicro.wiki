@@ -1299,6 +1299,12 @@ Video:
 
 [![World's smallest keyboard](http://img.youtube.com/vi/zbrPOiaEOTg/0.jpg)](https://www.youtube.com/watch?v=zbrPOiaEOTg)
 
+### HHKB Pro 2 Hasu Mod
+
+* https://www.reddit.com/r/MechanicalKeyboards/comments/bcpka5/hasu_bluetooth_controller_for_hhkb_pro2/
+
+Really obsolete for now, features 5V DC-DC and bad battery life, ~18h on 2500 mAh (YDKB gives 2 weeks, RF dongles even more).
+
 ### HHKB Pro 2 Wireless Mod
 
 * https://github.com/joric/qmk/wiki/hhkb_ble HHKB Pro 2 wireless mod (Pro-Micro based, so also could be wired)
@@ -1308,6 +1314,21 @@ There's also ZMK version for Nicenano, wiring is a bit different, uses only one 
 * https://github.com/kanru/hhkb-nicenano-zmk
 
 ![zmk-nicenano-hhkb](https://user-images.githubusercontent.com/852547/179525907-a264173c-3d8a-4136-b62d-0f9a502b0f8a.jpg)
+
+### HHKB Pro 2 YDKB Controller
+
+Another module from Yang/YDKB (I use that with an USB-C adapter). Very nicely done. Features USB-A hub. Doesn't need external leds, there are onboard status leds that shine through USB-A ports.
+
+* https://aliexpress.com/wholesale?SearchText=ydkb+hhkb (search)
+* https://github.com/joric/usb-c/wiki/YDKB (DIY USB-C adapter)
+* https://imgur.com/a/fY6lVmt (album)
+* https://ydkb.io/ (official configurator)
+* https://hhkb.io/modding/controllers/ (documentation)
+
+![ydkb-controller](https://github.com/user-attachments/assets/c97fd7da-71bd-44d7-a137-9f15c96e00e0)
+
+![218138291-cf4d6b15-530b-4802-bd1a-2d507ca7336d](https://github.com/user-attachments/assets/98b01eff-befa-4e0c-96b5-c8cb5896a5f8)
+![68747470733a2f2f692e696d6775722e636f6d2f685762503465662e6a7067](https://github.com/user-attachments/assets/f5e2c367-0f44-4bbb-84f1-8df9b1aba886)
 
 ### HHKB Pro 2 Taobao Module
 
@@ -1334,26 +1355,9 @@ _HHKB wireless Bluetooth static capacitor keyboard three-mode wireless kit wired
 * https://aliexpress.com/item/1005009606346026.html
 * https://admin.jlc-code.com/pages/review/index?context=bo&traceCode=3mdzyaatx8wy
 
-
-
 ![0001](https://github.com/user-attachments/assets/f6cc1c07-6326-4dbf-87ff-79a1e8b6801f)
 
 ![photo_2025-11-19_14-29-05](https://github.com/user-attachments/assets/8d0a4a4c-7eaa-4167-a00c-26a4932f49f6)
-
-### HHKB Pro 2 YDKB Controller
-
-Another module from Yang/YDKB (I use that with an USB-C adapter). Very nicely done. Features USB-A hub. Doesn't need external leds, there are onboard status leds that shine through USB-A ports.
-
-* https://aliexpress.com/wholesale?SearchText=ydkb+hhkb (search)
-* https://github.com/joric/usb-c/wiki/YDKB (DIY USB-C adapter)
-* https://imgur.com/a/fY6lVmt (album)
-* https://ydkb.io/ (official configurator)
-* https://hhkb.io/modding/controllers/ (documentation)
-
-![ydkb-controller](https://github.com/user-attachments/assets/c97fd7da-71bd-44d7-a137-9f15c96e00e0)
-
-![218138291-cf4d6b15-530b-4802-bd1a-2d507ca7336d](https://github.com/user-attachments/assets/98b01eff-befa-4e0c-96b5-c8cb5896a5f8)
-![68747470733a2f2f692e696d6775722e636f6d2f685762503465662e6a7067](https://github.com/user-attachments/assets/f5e2c367-0f44-4bbb-84f1-8df9b1aba886)
 
 ### HHKB Classic Wireless Mod
 
