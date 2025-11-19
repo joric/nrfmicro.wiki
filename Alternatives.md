@@ -6,7 +6,7 @@
 
 <details>
 <summary>This is the best value, but may have reliability issues (click to expand)</summary>
-hh
+
 <hr>
 
 _I've purchased plenty of [Supermini boards](https://github.com/joric/nrfmicro/wiki/Alternatives#supermini-nrf52840) that I use for development but I would never trust them for use on a real keyboard. The working theory is that they're so cheap because they're using salvaged parts. You're essentially playing Russian roulette with whether they'll be functional on arrival, and whether they'll fail unexpectedly in the future. I ordered a couple last week and they came with chips that were manufactured in 2018 (evident by the 18XXXX on the third line of the chip)._
@@ -1323,7 +1323,9 @@ wireless controller | rear view
 
 Another module from Yang/YDKB (I use that with an USB-C adapter):
 
-* https://github.com/joric/usb-c/wiki/YDKB
+* https://aliexpress.com/wholesale?SearchText=ydkb+hhkb (search)
+* https://github.com/joric/usb-c/wiki/YDKB (repair)
+* https://ydkb.io/ (configurator)
 
 ![218138291-cf4d6b15-530b-4802-bd1a-2d507ca7336d](https://github.com/user-attachments/assets/98b01eff-befa-4e0c-96b5-c8cb5896a5f8)
 ![68747470733a2f2f692e696d6775722e636f6d2f685762503465662e6a7067](https://github.com/user-attachments/assets/f5e2c367-0f44-4bbb-84f1-8df9b1aba886)
