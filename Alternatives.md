@@ -1309,6 +1309,8 @@ There's also ZMK version for Nicenano, wiring is a bit different, uses only one 
 
 ![zmk-nicenano-hhkb](https://user-images.githubusercontent.com/852547/179525907-a264173c-3d8a-4136-b62d-0f9a502b0f8a.jpg)
 
+### HHKB Pro 2 Taobao Module
+
 Another module from Taobao:
 
 * https://m.tb.cn/h.5Jzz3QhOqZgitwN?tk=KsUmW86gFm9
@@ -1320,6 +1322,14 @@ Uses nRF52840 and USB-C on board. Unfortunately, there's no USB-hub so you have 
 wireless controller | rear view 
 ---|---
 ![photo_2024-01-28_16-51-26](https://github.com/joric/nrfmicro/assets/852547/7fac5bd2-8ea0-42ca-8a7f-969cf3dcff05)|![photo_2024-01-28_16-51-26 (2)](https://github.com/joric/nrfmicro/assets/852547/072cd26a-013e-443e-ac54-25983e8af3b2)
+
+### HHKB Pro 2 Baidu Module
+
+* https://admin.jlc-code.com/pages/review/index?context=bo&traceCode=3mdzyaatx8wy
+
+![0001](https://github.com/user-attachments/assets/f6cc1c07-6326-4dbf-87ff-79a1e8b6801f)
+
+![photo_2025-11-19_14-29-05](https://github.com/user-attachments/assets/8d0a4a4c-7eaa-4167-a00c-26a4932f49f6)
 
 ### HHKB Pro 2 YDKB Controller
 
