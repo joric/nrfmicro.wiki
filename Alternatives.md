@@ -1327,6 +1327,7 @@ Another module from Yang/YDKB (I use that with an USB-C adapter):
 
 * https://aliexpress.com/wholesale?SearchText=ydkb+hhkb (search)
 * https://github.com/joric/usb-c/wiki/YDKB (repair)
+* https://imgur.com/a/fY6lVmt (album)
 * https://ydkb.io/ (configurator)
 
 ![218138291-cf4d6b15-530b-4802-bd1a-2d507ca7336d](https://github.com/user-attachments/assets/98b01eff-befa-4e0c-96b5-c8cb5896a5f8)
