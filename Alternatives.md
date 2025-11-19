@@ -1366,32 +1366,6 @@ _HHKB wireless Bluetooth static capacitor keyboard three-mode wireless kit wired
 
 ![photo_2025-11-19_14-29-05](https://github.com/user-attachments/assets/8d0a4a4c-7eaa-4167-a00c-26a4932f49f6)
 
-### HHKB Classic
-
-#### HHKB Classic Wireless Mod
-
-Something obscure from Taobao for HHKB Classic (two batteries, probably because there's no space for a single large battery).
-
-* https://www.zfrontier.com/app/flow/ZlxXqkabX9JA
-* https://item.taobao.com/item.htm?spm=a21n57.1.0.0.578f523csL2FmJ&id=715088039960&ns=1&abbucket=9#detail
-* https://admin.jlc-code.com/pages/review/index?context=bo&traceCode=2zsi9pk8krgw documentation
-
-board|receiver front|receiver back
----|---|---
-![294517086-92d8f751-ff6c-4950-b322-1c81fbd5d079](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/294517262-a01c04d5-c88f-452b-9b73-6a6b80127aff.jpg)|![image](https://github.com/joric/nrfmicro/assets/852547/750c3d75-38b5-4c92-997b-5a8e07f19e69)|![image](https://github.com/joric/nrfmicro/assets/852547/090a1c55-9169-4f4a-a12a-149c3f16b846)
-
-Looks like they never managed to solder BT module to the [existing spot](https://imgur.com/a/1LP15OS) and make it work. Too much reverse engineering.
-
-Another one: https://aliexpress.ru/item/1005008646459511.html ("HHKB Pro BT Capacitor Keyboard Tri Mode Wireless 2.4G One-to-Many Switching Modification Kit Accessory For HHKB Pro BT Classic")
-
-![Screenshot 2025-04-30 154854](https://github.com/user-attachments/assets/66479d6d-00a0-4f3d-b430-6b63dbc0f773)
-
-It's a little bit funny because HHKB Classic PCB has an unpopulated BT-module footprint, but it's apparently borderline impossible to reverse-engineer or replace Classic firmware with the firmare from HHKB Hybrid.
-
-* https://imgur.com/a/hhkb-classic-hack-p9dWvM0 HHKB Classic hack by Hasu
-
-![Screenshot 2025-11-19 133515](https://github.com/user-attachments/assets/3f984f90-21d4-43ff-b726-ef4a330254f8)
-
 ### HHKB BT
 
 #### HHKB BT Wireless Mod
@@ -1415,6 +1389,34 @@ _HHKB Classic Static Capacitor Keyboard Custom Tri-mode Examination Retrofit Kit
 _HHKB Pro BT Capacitor Keyboard Kit 2.4G Wireless Tri Mode One-to-Many Switching Modification Accessory For HHKB Pro BT Classic_
 
 ![Scb8609153244448692b6a63d9b52057dp jpg_640x640](https://github.com/user-attachments/assets/4a1f2ebf-7ecb-4a9c-925b-a559e2b674cb)
+
+### HHKB Classic
+
+#### HHKB Classic Wireless Mod
+
+Another one: https://aliexpress.ru/item/1005008646459511.html ("HHKB Pro BT Capacitor Keyboard Tri Mode Wireless 2.4G One-to-Many Switching Modification Kit Accessory For HHKB Pro BT Classic")
+
+![Screenshot 2025-04-30 154854](https://github.com/user-attachments/assets/66479d6d-00a0-4f3d-b430-6b63dbc0f773)
+
+It's a little bit funny because HHKB Classic PCB has an unpopulated BT-module footprint, but it's apparently borderline impossible to reverse-engineer or replace Classic firmware with the firmare from HHKB Hybrid.
+
+* https://imgur.com/a/hhkb-classic-hack-p9dWvM0 HHKB Classic hack by Hasu
+
+![Screenshot 2025-11-19 133515](https://github.com/user-attachments/assets/3f984f90-21d4-43ff-b726-ef4a330254f8)
+
+#### HHKB Classic Taobao Mod
+
+Something obscure from Taobao for HHKB Classic (two batteries, probably because there's no space for a single large battery).
+
+* https://www.zfrontier.com/app/flow/ZlxXqkabX9JA
+* https://item.taobao.com/item.htm?spm=a21n57.1.0.0.578f523csL2FmJ&id=715088039960&ns=1&abbucket=9#detail
+* https://admin.jlc-code.com/pages/review/index?context=bo&traceCode=2zsi9pk8krgw documentation
+
+board|receiver front|receiver back
+---|---|---
+![294517086-92d8f751-ff6c-4950-b322-1c81fbd5d079](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/294517262-a01c04d5-c88f-452b-9b73-6a6b80127aff.jpg)|![image](https://github.com/joric/nrfmicro/assets/852547/750c3d75-38b5-4c92-997b-5a8e07f19e69)|![image](https://github.com/joric/nrfmicro/assets/852547/090a1c55-9169-4f4a-a12a-149c3f16b846)
+
+Looks like they never managed to solder BT module to the [existing spot](https://imgur.com/a/1LP15OS) and make it work. Too much reverse engineering.
 
 ### Bluetosis
 
