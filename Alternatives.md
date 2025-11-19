@@ -1391,9 +1391,10 @@ They also sell HHKB Professional Classic Mod in the same lot.
 #### HHKB Classic Ziyoulang Mod
 
 * https://aliexpress.com/item/1005009603640078.html _HHKB Pro BT Capacitor Keyboard Kit 2.4G Wireless Tri Mode One-to-Many Switching Modification Accessory For HHKB Pro BT Classic_
-* https://aliexpress.ru/item/1005008646459511.html _HHKB Pro BT Capacitor Keyboard Tri Mode Wireless 2.4G One-to-Many Switching Modification Kit Accessory For HHKB Pro BT Classic_
 
 ![Scb8609153244448692b6a63d9b52057dp jpg_640x640](https://github.com/user-attachments/assets/4a1f2ebf-7ecb-4a9c-925b-a559e2b674cb)
+
+* https://aliexpress.ru/item/1005008646459511.html _HHKB Pro BT Capacitor Keyboard Tri Mode Wireless 2.4G One-to-Many Switching Modification Kit Accessory For HHKB Pro BT Classic_
 
 ![Screenshot 2025-04-30 154854](https://github.com/user-attachments/assets/66479d6d-00a0-4f3d-b430-6b63dbc0f773)
 
