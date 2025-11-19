@@ -1350,7 +1350,8 @@ It's a little bit funny because HHKB Classic PCB has an unpopulated BT-module fo
 This may sound redundant but there is actually a replacement controller for HHKB BT (2016). It features better battery life, better connection and keymapping support. The firmware is proprietary Chinese, NOT ZMK. Possibly YMDK (Atmega32u4 + nrf51822 + Mass Storage bootloader).
 
 * https://aliexpress.com/item/1005009603640078.html
-* https://t.me/klavaorgwork/856203
+* https://hhkb.xorlink.com/how_to_ota (documentation)
+* https://t.me/klavaorgwork/856203 (review)
 
 ![S0f3622c610f54dd4b3ec82f92bfaedd8r jpg_640x640](https://github.com/user-attachments/assets/509b56b5-d31f-4565-856b-a62c185eb8fa)
 
