@@ -1311,9 +1311,9 @@ There's also ZMK version for Nicenano, wiring is a bit different, uses only one 
 
 * https://github.com/kanru/hhkb-nicenano-zmk
 
-![zmk-nicenano-hhkb](https://user-images.githubusercontent.com/852547/179525907-a264173c-3d8a-4136-b62d-0f9a502b0f8a.jpg)
+The battery life is decent, on par with YDKB, even more with a motion sensor.
 
-Battery life is decent, on par with YDKB, even more with a motion sensor.
+![zmk-nicenano-hhkb](https://user-images.githubusercontent.com/852547/179525907-a264173c-3d8a-4136-b62d-0f9a502b0f8a.jpg)
 
 #### HHKB Pro 2 Hasu Controller
 
