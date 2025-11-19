@@ -1321,14 +1321,17 @@ wireless controller | rear view
 ---|---
 ![photo_2024-01-28_16-51-26](https://github.com/joric/nrfmicro/assets/852547/7fac5bd2-8ea0-42ca-8a7f-969cf3dcff05)|![photo_2024-01-28_16-51-26 (2)](https://github.com/joric/nrfmicro/assets/852547/072cd26a-013e-443e-ac54-25983e8af3b2)
 
-### HHKB Pro 2 YDKB Adapter
+### HHKB Pro 2 YDKB Controller
 
 Another module from Yang/YDKB (I use that with an USB-C adapter):
 
 * https://aliexpress.com/wholesale?SearchText=ydkb+hhkb (search)
 * https://github.com/joric/usb-c/wiki/YDKB (DIY USB-C adapter)
 * https://imgur.com/a/fY6lVmt (album)
-* https://ydkb.io/ (configurator)
+* https://ydkb.io/ (official configurator)
+* https://hhkb.io/modding/controllers/ (documentation)
+
+![yangble-controller1](https://github.com/user-attachments/assets/35a091ca-467c-4249-aa87-dff1b4d06d44)
 
 ![218138291-cf4d6b15-530b-4802-bd1a-2d507ca7336d](https://github.com/user-attachments/assets/98b01eff-befa-4e0c-96b5-c8cb5896a5f8)
 ![68747470733a2f2f692e696d6775722e636f6d2f685762503465662e6a7067](https://github.com/user-attachments/assets/f5e2c367-0f44-4bbb-84f1-8df9b1aba886)
