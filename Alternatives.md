@@ -1325,10 +1325,16 @@ wireless controller | rear view
 
 ### HHKB Pro 2 Baidu Module
 
+* Brand Name ziyoulang
+* Interface Type USB, Bluetooth, Bluetooth / USB (tri-mode: wired, BLE and RF Dongle)
+* Battery Included (2500 mAh)
+
 _HHKB wireless Bluetooth static capacitor keyboard three-mode wireless kit wired to Bluetooth 2.4G wireless customization_
 
 * https://aliexpress.com/item/1005009606346026.html
 * https://admin.jlc-code.com/pages/review/index?context=bo&traceCode=3mdzyaatx8wy
+
+
 
 ![0001](https://github.com/user-attachments/assets/f6cc1c07-6326-4dbf-87ff-79a1e8b6801f)
 
