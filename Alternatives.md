@@ -1406,6 +1406,8 @@ It's a little bit funny because HHKB Classic PCB has an unpopulated BT-module fo
 
 ![Screenshot 2025-11-19 133515](https://github.com/user-attachments/assets/3f984f90-21d4-43ff-b726-ef4a330254f8)
 
+* https://shop125030347.world.taobao.com/ (seller)
+
 #### HHKB Classic Taobao Mod
 
 Something obscure from Taobao for HHKB Classic (two batteries, probably because there's no space for a single large battery).
