@@ -1337,6 +1337,12 @@ HHKB Pro 2 YDKB controler from Yang/YDKB (I use that with an USB-C adapter). Ver
 ![218138291-cf4d6b15-530b-4802-bd1a-2d507ca7336d](https://github.com/user-attachments/assets/98b01eff-befa-4e0c-96b5-c8cb5896a5f8)
 ![68747470733a2f2f692e696d6775722e636f6d2f685762503465662e6a7067](https://github.com/user-attachments/assets/f5e2c367-0f44-4bbb-84f1-8df9b1aba886)
 
+Also sells as Eevee here:
+
+* https://aliexpress.com/item/1005009579474243.html?sku_id=12000049520858619 _HHKB Pro2/JP Can Use Happy Flying Wireless Bluetooth Dual-mode Static Capacitance Keyboard PCB Costom Suitable for Giving Gifts_
+
+![Screenshot 2025-11-21 185402](https://github.com/user-attachments/assets/9fba4b01-da24-4392-9f43-c5d7473d9296)
+
 #### HHKB Pro 2 Taobao Module
 
 Another module from Taobao:
