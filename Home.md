@@ -11,7 +11,7 @@ Also see keyboards with the onboard modules: [Skean](https://github.com/krikun98
 ## TL;DR
 Buy two [[SuperMini NRF52840|Alternatives#supermini-nrf52840]] - they are cheaper and better than nRFMicro. Buy two [[301230 batteries|Batteries#301230]] - they fit under the controller and last for weeks. Order two [Jorne](https://github.com/joric/jorne/wiki) PCBs, get your order from mail. Use [[ZMK]] firmware, it supports both true wireless (BT/RF) and wired (USB) modes. Left half is central (connects to computer), right half is peripheral (connects to central). 
 
-* Drop-in replacement means battery belongs to the controller, RAW/GND are doubled on top as B+/B- to solder the battery.
+* Drop-in replacement means battery belongs to the controller, so RAW/GND are doubled as B+/B- to solder the battery.
 * RAW (4.2V charger) and VCC (3.3V output) are the separate circuits. TRRS uses 3.3V, so there is NO charging via TRRS.
 
 ## Pictures
