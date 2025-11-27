@@ -1313,7 +1313,7 @@ There's also ZMK version for Nicenano, wiring is a bit different, uses only one 
 
 * https://github.com/kanru/hhkb-nicenano-zmk
 
-The battery life is decent, maybe 2 weeks on 2500 mAh, more with a motion sensor.
+The battery life is decent, maybe 2 weeks on 2500 mAh, more with an optional motion sensor.
 
 ![zmk-nicenano-hhkb](https://user-images.githubusercontent.com/852547/179525907-a264173c-3d8a-4136-b62d-0f9a502b0f8a.jpg)
 
