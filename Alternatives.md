@@ -775,7 +775,7 @@ A cheap XIAO clone by [UICPAL](https://aliexpress.com/store/1102351032). Costs $
 
 Looks like SuperMini NRF52840 Zero but the pinout is from XIAO. Features QSPI flash.
 
-**WARNING!** Battery polarity silk doesn't match XIAO. Either a misprint or an issue. **Upd.** later batches (Sep. 2025) are [fixed](https://t.me/klavaorgwork/860678), top pad is GND, earlier batches (spring 2025) are [wrong](https://t.me/klavaorgwork/860687).
+**WARNING!** Battery polarity silk doesn't match XIAO. Either a misprint or an issue. **Upd.** later batches (Sep. 2025) are [fixed](https://t.me/klavaorgwork/860678) (top pad is B-), earlier batches (spring 2025) are [wrong](https://t.me/klavaorgwork/860687) (top pad is B+).
 
 ![mini-nrf52840](https://github.com/user-attachments/assets/aafc4d0e-abed-41e9-9851-dc4857aadd26)
 
