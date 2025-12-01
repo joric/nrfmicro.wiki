@@ -771,7 +771,7 @@ Front | Back
 
 A cheap XIAO clone by UICPAL. Costs $7.5. Spotted in the wild 2025-03-04.
 
-* https://aliexpress.com/item/1005008563470913.html
+* https://aliexpress.com/item/1005008563470913.html _MINI NRF52840 Development Board BT5.0 Bluetooth Module MCU Main Control Board 18*21MM QSPIFlash TYPE-C_
 * https://aliexpress.com/store/1102351032 (UICPAL store)
 
 Looks like SuperMini NRF52840 Zero but the pinout is from XIAO. Features QSPI flash.
