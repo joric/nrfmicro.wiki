@@ -778,6 +778,11 @@ Looks like SuperMini NRF52840 Zero but the pinout is from XIAO. Features QSPI fl
 **WARNING!** Battery polarity silk doesn't match XIAO. Either a misprint or an issue. **Upd.** later batches (Sep. 2025) are [fixed](https://t.me/klavaorgwork/860678) (top pad is B-), earlier batches (spring 2025) are [wrong](https://t.me/klavaorgwork/860687) (top pad is B+).
 
 ![mini-nrf52840](https://github.com/user-attachments/assets/aafc4d0e-abed-41e9-9851-dc4857aadd26)
+<br>_earlier batches (spring 2025)_
+
+![photo_2025-12-01_23-03-02](https://github.com/user-attachments/assets/2e6a481b-4ddf-42e7-b85a-64ff3c2d6e75)
+<br>_later batches (September 2025)_
+
 
 ### SuperMini NRF52840 Zero
 
