@@ -776,7 +776,7 @@ A cheap XIAO clone by UICPAL. Costs $7.5. Spotted in the wild 2025-03-04.
 
 Looks like SuperMini NRF52840 Zero but the pinout is from XIAO. Features QSPI flash.
 
-**WARNING!** Battery polarity on the pictures doesn't match XIAO. Either it's a misprint or a real issue. **Upd.** [confirmed](https://t.me/klavaorgwork/831116).
+**WARNING!** Battery polarity on the pictures doesn't match XIAO. Either it's a misprint or a real issue. **Upd.** issue [confirmed](https://t.me/klavaorgwork/831116).
 
 ![mini-nrf52840](https://github.com/user-attachments/assets/aafc4d0e-abed-41e9-9851-dc4857aadd26)
 
