@@ -767,19 +767,7 @@ Front | Back
 ---|---
 ![front](https://github.com/joric/nrfmicro/assets/852547/1de46570-3c62-4506-bc7e-a00d951ec7da)|![back](https://github.com/joric/nrfmicro/assets/852547/7e0f5a64-0973-46bc-9b75-f84230e69775)
 
-### SuperMini NRF52840 Zero
-
-I don't quite know how to call it (name pending) it's also called SuperMini NRF52840 but in [[RP2040-Zero|Alternatives#rp2040-zero]] form factor. Costs about the same as a Pro Micro-sized SuperMini. It's NOT compatible with XIAO BLE layout. Untested.
-
-
-* https://aliexpress.com/item/1005006064293401.html
-
-![Screenshot 2023-11-13 213508](https://github.com/joric/nrfmicro/assets/852547/ce8e1e0a-0850-4f26-85ee-3f1c4244b3f6)
-
-![S45d49603df694fcdbb6da829e60e1c13j](https://github.com/joric/nrfmicro/assets/852547/aff60d45-6c29-40dc-9d7a-35b80324fccb)
-![S82aa3c8d07784c10b9c2ef50d044606dv](https://github.com/joric/nrfmicro/assets/852547/0292a34c-c31a-450a-9a93-490e727d07d4)
-
-### MINI nRF52840
+#### MINI nRF52840
 
 A cheap XIAO clone by UICPAL. Costs $7.5. Spotted in the wild 2025-03-04.
 
@@ -791,6 +779,18 @@ Looks like SuperMini NRF52840 Zero but the pinout is from XIAO. Features QSPI fl
 **WARNING!** Battery polarity on the pictures doesn't match XIAO. Either it's a misprint or a real issue. **Upd.** [confirmed](https://t.me/klavaorgwork/831116).
 
 ![mini-nrf52840](https://github.com/user-attachments/assets/aafc4d0e-abed-41e9-9851-dc4857aadd26)
+
+### SuperMini NRF52840 Zero
+
+I don't quite know how to call it (name pending) it's also called SuperMini NRF52840 but in [[RP2040-Zero|Alternatives#rp2040-zero]] form factor. Costs about the same as a Pro Micro-sized SuperMini. It's NOT compatible with XIAO BLE layout. Untested.
+
+
+* https://aliexpress.com/item/1005006064293401.html
+
+![Screenshot 2023-11-13 213508](https://github.com/joric/nrfmicro/assets/852547/ce8e1e0a-0850-4f26-85ee-3f1c4244b3f6)
+
+![S45d49603df694fcdbb6da829e60e1c13j](https://github.com/joric/nrfmicro/assets/852547/aff60d45-6c29-40dc-9d7a-35b80324fccb)
+![S82aa3c8d07784c10b9c2ef50d044606dv](https://github.com/joric/nrfmicro/assets/852547/0292a34c-c31a-450a-9a93-490e727d07d4)
 
 #### Super-nRF52840
 
