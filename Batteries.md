@@ -314,7 +314,7 @@ before|after
 ![image](https://user-images.githubusercontent.com/852547/179869522-8f9bfd8e-1f45-4768-afd5-1ca4735e0399.png)|![image](https://user-images.githubusercontent.com/852547/179869526-d7cf5ffd-99be-4649-8384-e96a30734e30.png)
 
 
-Given some space you could even have autodetected/arbitrary polarity:
+Given enough space, you could even have autodetected or arbitrary polarity:
 
 ![image](https://user-images.githubusercontent.com/852547/179790955-e7baad5f-1f1b-483d-a080-874428efa543.png)
 
