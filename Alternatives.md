@@ -2,9 +2,8 @@
 
 ### SuperMini NRF52840
 
-**New!** There's a reverse-engineered open-source version here: https://github.com/sasodoma/nrf52840-promicro (see [#80](https://github.com/joric/nrfmicro/issues/80))
-
-**This is the best nRFMicro replacement, has ESD decoupling, and costs only $3. I strongly recommend buying it.**
+* **New!** There's a reverse-engineered open-source version here: https://github.com/sasodoma/nrf52840-promicro (see [#80](https://github.com/joric/nrfmicro/issues/80))
+* **This is the best nRFMicro replacement, has ESD decoupling, and costs only $3. I strongly recommend buying it.**
 
 <details>
 <summary>This is the best value, but may have reliability issues (click to expand)</summary>
