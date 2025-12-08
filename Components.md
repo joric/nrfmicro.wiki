@@ -320,7 +320,7 @@ Possible LDO solution in SOT-23-5: AP2112K-3.3-TRG1, XC6220B331MR-G, generally a
 There are a few types of diodes (rectifying, switching, schottky, etc). Keyboard matrix is pretty robust and works with any type, except LEDs - their voltage drop is higher than a logical 1 (0.9V), also they have ~0.1mA reverse leakage that causes ghosting.
 
 * **LEDs do not work as diodes in a keyboard matrix:** https://www.40percent.club/2016/07/diodes.html 
-* **Schottky diodes leak 1000x more reverse current causing ghosting:** https://github.com/joric/nrfmicro/wiki/Archive#ghosting-issue
+* **Schottky diodes leak 1000x more reverse current and cause ghosting:** https://github.com/joric/nrfmicro/wiki/Archive#ghosting
 
 _According to the AtMega32U4 [datasheet](http://www.atmel.com/Images/Atmel-7766-8-bit-AVR-ATmega16U4-32U4_Datasheet.pdf), at a Vcc of 5volts, for a pin to read as low it must be below 0.9volts. The 4 rectifying diodes all pull the voltage down to below 0.9volts. The two LEDs do not._
 
@@ -351,7 +351,7 @@ Related links:
 * BAT54 specs: https://www.vishay.com/docs/86410/bat54_bat54a_bat54c_bat54s.pdf
 * 1N5819 specs: https://www.st.com/resource/en/datasheet/1n5817.pdf
 * 1N4148 specs: https://www.vishay.com/docs/81857/1n4148.pdf
-* Ghosting issue: https://github.com/joric/nrfmicro/wiki/Archive#ghosting-issue
+* Ghosting issue: https://github.com/joric/nrfmicro/wiki/Archive#ghosting
 * Reddit: https://www.reddit.com/r/ErgoMechKeyboards/comments/1i9hmt5/choosing_diodes_1n4148_vs_1n5819/
 * Reddit: https://www.reddit.com/r/MechanicalKeyboards/comments/6oyxqt/which_diodes_can_i_use_help/
 
