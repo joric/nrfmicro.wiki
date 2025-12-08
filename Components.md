@@ -320,7 +320,7 @@ Possible LDO solution in SOT-23-5: AP2112K-3.3-TRG1, XC6220B331MR-G, generally a
 There are a few types of diodes (rectifying, switching, schottky, etc). Keyboard matrix is pretty robust and works with any type, except LEDs - their voltage drop is higher than a logical 1 (0.9V), also they have ~0.1mA reverse leakage that causes ghosting.
 
 * **LEDs do not work as diodes in a keyboard matrix:** https://www.40percent.club/2016/07/diodes.html 
-* **Schottky diodes leak more reverse current and cause ghosting:** https://github.com/joric/nrfmicro/wiki/Archive#ghosting
+* **Schottky leak more reverse current and cause ghosting:** https://github.com/joric/nrfmicro/wiki/Archive#ghosting
 
 _According to the AtMega32U4 [datasheet](http://www.atmel.com/Images/Atmel-7766-8-bit-AVR-ATmega16U4-32U4_Datasheet.pdf), at a Vcc of 5volts, for a pin to read as low it must be below 0.9volts. The 4 rectifying diodes all pull the voltage down to below 0.9volts. The two LEDs do not._
 
