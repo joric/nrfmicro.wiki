@@ -21,7 +21,7 @@ _Many people have also observed issues with the 32.768kHz crystal. If you recogn
 <hr>
 </details>
 
-AKA "ProMicro NRF52840" ([since 28 Sep 2023](https://www.nologo.tech/product/otherboard/NRF52840.html)). Uses ceramic antenna. Features ESD protection chip, battery charger IC (LTH7R or TP4054 in SOT-23-6) and an external 3.3V LDO with EN pin ([ME6217C33M5G](https://www.reddit.com/r/ErgoMechKeyboards/comments/16q5b2c/supermini_nrf52840_a_6_nicenano_20_compatible_mcu/k3pj764), marked J2WD). Works in ZMK as nice_nano_v2.
+AKA "ProMicro NRF52840" ([since 28 Sep 2023](https://www.nologo.tech/product/otherboard/NRF52840.html)). Uses ceramic antenna. Features ESD protection chip, battery charger (LTH7R or TP4054 in SOT-23-6), external 3.3V LDO with EN pin ([ME6217C33M5G](https://www.reddit.com/r/ErgoMechKeyboards/comments/16q5b2c/supermini_nrf52840_a_6_nicenano_20_compatible_mcu/k3pj764), marked J2WD). Works in ZMK as nice_nano_v2.
 
 * Wiki: http://wiki.icbbuy.com/doku.php?id=developmentboard:nrf52840
 * Also from this manufacturer: [[SuperMini NRF52840 Zero|Alternatives#supermini-nrf52840-zero]], [[nRF52840 Core Board|Alternatives#nrf52840-core-board]]
