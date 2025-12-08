@@ -9,7 +9,6 @@
 <summary>This is the best value, but may have reliability issues (click to expand)</summary>
 
 <hr>
-
 _I've purchased plenty of [Supermini boards](https://github.com/joric/nrfmicro/wiki/Alternatives#supermini-nrf52840) that I use for development but I would never trust them for use on a real keyboard. The working theory is that they're so cheap because they're using salvaged parts. You're essentially playing Russian roulette with whether they'll be functional on arrival, and whether they'll fail unexpectedly in the future. I ordered a couple last week and they came with chips that were manufactured in 2018 (evident by the 18XXXX on the third line of the chip)._
 
 _On this particular unit, the current leak has been fixed. Another unit from a few weeks ago still had the same leak problem. Generally you don't know which batch your order is coming from._
@@ -20,6 +19,8 @@ _Many people have also observed issues with the 32.768kHz crystal. If you recogn
 
 <hr>
 </details>
+
+You may prefer nice!nano instead, as it's more reliable: https://nicekeyboards.com/nice-nano
 
 AKA "ProMicro NRF52840" since 28 Sep 2023, see https://www.nologo.tech/product/otherboard/NRF52840.html
 Nice!nano V2 compatible. Uses ceramic antenna. Features ESD protection chip, battery charger IC (LTH7R or TP4054 in SOT-23-6) and an external 3.3V LDO with EN pin ([ME6217C33M5G](https://www.reddit.com/r/ErgoMechKeyboards/comments/16q5b2c/supermini_nrf52840_a_6_nicenano_20_compatible_mcu/k3pj764), marked J2WD). Works in ZMK as nice_nano_v2.
