@@ -29,6 +29,13 @@ Nice!nano V2 compatible. Uses ceramic antenna. Features ESD protection chip, bat
 * Stores: [Taobao](https://item.taobao.com/item.htm?spm=a21dvs.23580594.0.0.1d293d0dUkJbBi&ft=t&id=729260528560) |  [Aliexpress (official)](https://www.aliexpress.us/item/1005006035267231.html?gatewayAdapt=glo2usa) | [Aliexpress (TENSTAR) (red boards recommended)](https://aliexpress.ru/item/1005008099333183.html) | [Aliexpress (search)](https://aliexpress.ru/wholesale?SearchText=supermini+nrf52840&spellChecked=true&SortType=total_tranpro_desc)
 * Blacklisted stores: [WCMCU](https://aliexpress.ru/item/1005006343285322.html) and [A+A+A](https://aliexpress.ru/item/1005007383270623.html) - sell wrong (1.2mm) connectors - [[1](https://t.me/klavaorgwork/716705)] (30 pcs batch), [[2](https://t.me/klavaorgwork/712443)], [[3](https://discord.com/channels/719497620560543766/1157825408130101349/1344675564857983090)].
 
+** Issues **
+
+* LED colors are swapped, RED is Bluetooth (user LED), BLUE is charger, should be vice-versa. Still an issue in March 2025.
+* Voltage divider ([P0.24](https://github.com/joric/nrfmicro/issues/80#issuecomment-3123396908)) is unpopulated. VDDH switches to 5V so there's no way to measure battery on charging (see [#80](https://github.com/joric/nrfmicro/issues/80)).
+* ~~Higher leak than nin/nrfmicro, 700uA with VCC off vs 20uA. (wrong pull-up resistor, see [reddit](https://www.reddit.com/r/crkbd/comments/16teax1/supermini_nrf52840_development_board_compatible/))~~ ([factory-fixed in Apr 2024](https://discord.com/channels/719497620560543766/1157825408130101349/1228533671972311060)).
+* Some late batches use regular diodes instead of schottky diodes, see [#85](https://github.com/joric/nrfmicro/issues/85).
+
 **Pictures**
 
 ![SuperMini-top-view](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/295010223-f64d5df7-c4ed-48b8-a9a8-abf54e014791.jpg)
@@ -49,12 +56,7 @@ Official schematics (2024-09-29, from https://chat.nologo.tech/d/80/14):
 
 ![O1CN01dX5XEt1lwSylaBst7_!!3009214883](https://github.com/user-attachments/assets/d7677766-b7f8-4553-a797-351a2c46f49b)
 
-#### SuperMini Issues
-
-* LED colors are swapped, RED is Bluetooth (user LED), BLUE is charger, should be vice-versa. Still an issue in March 2025.
-* Voltage divider ([P0.24](https://github.com/joric/nrfmicro/issues/80#issuecomment-3123396908)) is unpopulated. VDDH switches to 5V so there's no way to measure battery on charging (see [#80](https://github.com/joric/nrfmicro/issues/80)).
-* ~~Higher leak than nin/nrfmicro, 700uA with VCC off vs 20uA. (wrong pull-up resistor, see [reddit](https://www.reddit.com/r/crkbd/comments/16teax1/supermini_nrf52840_development_board_compatible/))~~ ([factory-fixed in Apr 2024](https://discord.com/channels/719497620560543766/1157825408130101349/1228533671972311060)).
-* Some late batches use regular diodes instead of schottky diodes, see [#85](https://github.com/joric/nrfmicro/issues/85).
+#### SuperMini Issue Fixes
 
 Earlier batches had 5.6K pull-up resistor. Setting the power pin to GND resulted in 700 uA leak (n!n schematics for reference):
 
