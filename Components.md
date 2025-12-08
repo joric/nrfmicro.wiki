@@ -340,7 +340,7 @@ For the voltage source selector, using 1N5819 (S4) Schottky diode is a solid cho
 
 At first glance, the 1N4148 (T4) has a higher forward voltage drop than the 1N5819, so more energy turns into heat during conduction. That means a bit more power loss overall (unlike resistors, diodes do not limit current).
 
-However (and this is critical) the **1N5819 leaks ~1000x more reverse current (in the blocking direction) than the 1N4148** (1 mA vs. 1 uA). It's possible that it can be handled in firmware using columnar pull-ups, but it hasn't been tested yet.
+However (and this is critical) the 1N5819 leaks ~1000x more reverse current (in the blocking direction) than the 1N4148 (1 mA vs. 1 uA). It's possible that it can be handled in firmware using columnar pull-ups, but it hasn't been tested yet.
 
 _Did some very rough numbers,  I think with 10k keypresses a day, you’d expect a loss of about 0.263 mAh with the 1N4148 and 0.131 mAh with the 1N5819, just from the forward voltage drop (not considering reverse leakage). Depending on how scanning is handled, I’d estimate reverse leakage in the 0.2–0.5 mAh/day range in a worst-case scenario for the 1N5819._ ([ZMK Discord](https://discord.com/channels/719497620560543766/1157825408130101349/1370020440923312178))
 
