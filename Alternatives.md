@@ -4,7 +4,7 @@
 
 * **This is the best nRFMicro replacement, has ESD decoupling, and costs only $3. I strongly recommend buying it.**
 * **New!** There's a reverse-engineered open-source version here: https://github.com/sasodoma/nrf52840-promicro (via [#80](https://github.com/joric/nrfmicro/issues/80))
-* You may prefer [[nice!nano|Alternatives#nicenano]] v2 (similar schematics), but it's not cheap ($25): https://nicekeyboards.com/nice-nano
+* You may prefer [[nice!nano v2|Alternatives#nicenano-v2]] (similar schematics), but it's not cheap ($25): https://nicekeyboards.com/nice-nano
 
 <details>
 <summary>This is the best value, but may have reliability issues (click to expand)</summary>
