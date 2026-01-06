@@ -83,7 +83,7 @@ SN-01BM (Crimper) | 8PK-3162 (Stripper)
 ---|---
 ![photo_2025-09-12_22-44-27](https://github.com/user-attachments/assets/e730f6d4-f579-4f10-baf8-e17c2baa1e9a)|![GlJrBFN](https://github.com/user-attachments/assets/0e2b6e27-7042-4d1f-9aeb-e598e2c0dece)
 
-Engineer PA-09 is the default tool, I do NOT recommend its clone IWS-2820M, all tolerances are off, they chew connectors.
+The default tool is Engineer PA-09, I do NOT recommend its clone IWS-2820M, they bend connectors. I prefer SN-01BM.
 
 Engineer PA-09 | IWS-2820M 
 ---|---
