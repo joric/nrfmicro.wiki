@@ -77,7 +77,7 @@ JST 2.0 mm (PH) | Dupont 2.5 mm
 ---|---
 ![photo_2025-09-12_22-43-45](https://github.com/user-attachments/assets/6e114cd4-09da-444b-a805-8d466faa969f)|![photo_2025-09-12_22-44-05](https://github.com/user-attachments/assets/6de954d8-376b-4d1d-bd34-9d1d8ab895ee)
 
-The official JST tool is Engineer PA-09 ($50), also works with Duponts. I do NOT recommend IWS-2820M ($12), tolerances are off.
+The official JST tool is Engineer PA-09 ($50). I do NOT recommend cheap clones such as IWS-2820M ($12), tolerances are off.
 
 Engineer PA-09 | IWS-2820M 
 ---|---
