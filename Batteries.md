@@ -77,7 +77,7 @@ JST 2.0 mm (PH) | Dupont 2.5 mm
 ---|---
 ![photo_2025-09-12_22-43-45](https://github.com/user-attachments/assets/6e114cd4-09da-444b-a805-8d466faa969f)|![photo_2025-09-12_22-44-05](https://github.com/user-attachments/assets/6de954d8-376b-4d1d-bd34-9d1d8ab895ee)
 
-I personally use and recommend SN-01BM crimper both for JST and Dupont (also 8PK-3162 stripper).
+I personally use and recommend SN-01BM crimper and 8PK-3162 stripper, they are really precise and easy to use.
 
 SN-01BM (Crimper) | 8PK-3162 (Stripper)
 ---|---
