@@ -61,6 +61,8 @@ You can use Li-Po/Li-Ion batteries from the old phones, they have about the same
 
 ## Connectors
 
+Batteries typically use 2.0 mm (JST-PH) connectors. JST means Japan Solderless Terminal.
+
 JST   | Pitch (mm)
 ------|--------
 SH    | 1.0
@@ -69,7 +71,7 @@ ZH    | 1.5
 PH    | 2.0
 XH    | 2.50
 
-Batteries typically use 2.0 mm (JST-PH) connectors. You can also buy 2.5 mm duponts (SN-01BM supports both).
+You can also buy 2.5 mm duponts (SN-01BM supports both).
 
 JST 2.0 mm (PH) | Dupont 2.5 mm
 ---|---
