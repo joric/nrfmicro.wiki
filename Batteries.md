@@ -71,7 +71,7 @@ ZH    | 1.5
 PH    | 2.0
 XH    | 2.50
 
-The official JST tool is Engineer PA-09 ($50), I do NOT recommend IWS-2820M ($12), all tolerances are off.
+The official JST tool is Engineer PA-09 ($50), I do NOT recommend cheap clones such as IWS-2820M ($12), tolerances are off.
 
 Engineer PA-09 | IWS-2820M 
 ---|---
