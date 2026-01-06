@@ -71,7 +71,7 @@ ZH    | 1.5
 PH    | 2.0
 XH    | 2.50
 
-You can also buy 2.5 mm duponts (SN-01BM supports both).
+You can also use breadboard-compatible 2.5 mm Dupont connectors (SN-01BM crimper supports both).
 
 JST 2.0 mm (PH) | Dupont 2.5 mm
 ---|---
