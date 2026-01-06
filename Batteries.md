@@ -87,7 +87,8 @@ Engineer PA-09 is the default tool, I do NOT recommend its clone IWS-2820M, all 
 
 Engineer PA-09 | IWS-2820M | SN-01BM vs IWS-2820M
 ---|---|---
-![G7MJ3dB](https://github.com/user-attachments/assets/41a258ac-c565-4127-8772-3b9ea09480fb) | ![IWS-2412M-IWS-2820M-Crimping-Tools-for-JAM-Molex-Tyco-JST-Terminal-and-Connector-Multi-function](https://github.com/user-attachments/assets/5637732c-51dd-4a89-b863-c1ebf31bacb9) | ![side2side pXwXybA](https://github.com/user-attachments/assets/93c4e1ee-a644-44df-9795-c836db9e090e)
+![G7MJ3dB](https://github.com/user-attachments/assets/41a258ac-c565-4127-8772-3b9ea09480fb) | ![IWS-2412M-IWS-2820M-Crimping-Tools-for-JAM-Molex-Tyco-JST-Terminal-and-Connector-Multi-function](https://github.com/user-attachments/assets/5637732c-51dd-4a89-b863-c1ebf31bacb9) | ![sbs](https://github.com/user-attachments/assets/89d008b3-220a-4afa-8ddc-f14fe8c29962)
+
 
 * Also see http://forum.easyelectronics.ru/viewtopic.php?f=12&t=27407&p=475042
 
