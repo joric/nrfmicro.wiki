@@ -61,9 +61,7 @@ You can use Li-Po/Li-Ion batteries from the old phones, they have about the same
 
 ## Connectors
 
-### JST
-
-Model | Pitch (mm)
+JST   | Pitch (mm)
 ------|--------
 SH    | 1.0
 GH    | 1.25
