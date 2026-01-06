@@ -71,11 +71,11 @@ ZH    | 1.5
 PH    | 2.0
 XH    | 2.50
 
-Batteries typically use 2.0 mm (JST-PH) connectors. You can also buy 2.5 mm duponts, the SN-01BM crimper supports both.
+The official JST tool is Engineer PA-09 ($50), I do NOT recommend IWS-2820M ($12), all tolerances are off.
 
-JST 2.0 mm (PH) | Dupont 2.5 mm
+Engineer PA-09 | IWS-2820M 
 ---|---
-![photo_2025-09-12_22-43-45](https://github.com/user-attachments/assets/6e114cd4-09da-444b-a805-8d466faa969f)|![photo_2025-09-12_22-44-05](https://github.com/user-attachments/assets/6de954d8-376b-4d1d-bd34-9d1d8ab895ee)
+![G7MJ3dB](https://github.com/user-attachments/assets/41a258ac-c565-4127-8772-3b9ea09480fb) | ![IWS-2412M-IWS-2820M-Crimping-Tools-for-JAM-Molex-Tyco-JST-Terminal-and-Connector-Multi-function](https://github.com/user-attachments/assets/5637732c-51dd-4a89-b863-c1ebf31bacb9)
 
 I use SN-01BM crimper and 8PK-3162 stripper.
 
@@ -83,11 +83,11 @@ SN-01BM (Crimper) | 8PK-3162 (Stripper)
 ---|---
 ![photo_2025-09-12_22-44-27](https://github.com/user-attachments/assets/e730f6d4-f579-4f10-baf8-e17c2baa1e9a)|![GlJrBFN](https://github.com/user-attachments/assets/0e2b6e27-7042-4d1f-9aeb-e598e2c0dece)
 
-The official JST tool is Engineer PA-09 ($50), I do NOT recommend IWS-2820M ($12), all tolerances are off.
+Batteries typically use 2.0 mm (JST-PH) connectors. You can also buy 2.5 mm duponts, the SN-01BM crimper supports both.
 
-Engineer PA-09 | IWS-2820M 
+JST 2.0 mm (PH) | Dupont 2.5 mm
 ---|---
-![G7MJ3dB](https://github.com/user-attachments/assets/41a258ac-c565-4127-8772-3b9ea09480fb) | ![IWS-2412M-IWS-2820M-Crimping-Tools-for-JAM-Molex-Tyco-JST-Terminal-and-Connector-Multi-function](https://github.com/user-attachments/assets/5637732c-51dd-4a89-b863-c1ebf31bacb9)
+![photo_2025-09-12_22-43-45](https://github.com/user-attachments/assets/6e114cd4-09da-444b-a805-8d466faa969f)|![photo_2025-09-12_22-44-05](https://github.com/user-attachments/assets/6de954d8-376b-4d1d-bd34-9d1d8ab895ee)
 
 * See http://forum.easyelectronics.ru/viewtopic.php?f=12&t=27407 (TL;DR: use SN-01BM)
 
