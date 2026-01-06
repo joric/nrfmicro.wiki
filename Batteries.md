@@ -65,10 +65,10 @@ Batteries typically use 2.0 mm (JST-PH) connectors (JST means "Japan Solderless 
 
 JST   | Pitch (mm)
 ------|--------
-SH    | 1.0
+SH    | 1.00
 GH    | 1.25
-ZH    | 1.5
-PH    | 2.0
+ZH    | 1.50
+PH    | 2.00
 XH    | 2.50
 
 You can also use breadboard-compatible 2.5 mm Dupont connectors (SN-01BM crimper supports both).
