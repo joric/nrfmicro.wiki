@@ -83,7 +83,7 @@ SN-01BM (Crimper) | 8PK-3162 (Stripper)
 ---|---
 ![photo_2025-09-12_22-44-27](https://github.com/user-attachments/assets/e730f6d4-f579-4f10-baf8-e17c2baa1e9a)|![GlJrBFN](https://github.com/user-attachments/assets/0e2b6e27-7042-4d1f-9aeb-e598e2c0dece)
 
-The official JST tool is Engineer PA-09 ($50). I do NOT recommend cheap clones such as IWS-2820M ($12), it's all crooked.
+The official JST tool is Engineer PA-09 ($50). I do NOT recommend cheap clones such as IWS-2820M ($12), they're all crooked.
 
 Engineer PA-09 | IWS-2820M 
 ---|---
