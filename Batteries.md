@@ -71,7 +71,7 @@ ZH    | 1.5
 PH    | 2.0
 XH    | 2.50
 
-Batteries typically use 2.0 mm (JST-PH) connectors. You can also buy 2.5 mm duponts.
+Batteries typically use 2.0 mm (JST-PH) connectors. You can also buy 2.5 mm duponts (SN-01BM supports both).
 
 JST 2.0 mm (PH) | Dupont 2.5 mm
 ---|---
