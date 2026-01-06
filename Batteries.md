@@ -83,13 +83,13 @@ SN-01BM (Crimper) | 8PK-3162 (Stripper)
 ---|---
 ![photo_2025-09-12_22-44-27](https://github.com/user-attachments/assets/e730f6d4-f579-4f10-baf8-e17c2baa1e9a)|![GlJrBFN](https://github.com/user-attachments/assets/0e2b6e27-7042-4d1f-9aeb-e598e2c0dece)
 
-The official JST tool is Engineer PA-09 ($50), I do NOT recommend IWS-2820M ($12), all tolerances are off. I prefer SN-01BM.
+The official JST tool is Engineer PA-09 ($50), I do NOT recommend IWS-2820M ($12), all tolerances are off.
 
 Engineer PA-09 | IWS-2820M 
 ---|---
 ![G7MJ3dB](https://github.com/user-attachments/assets/41a258ac-c565-4127-8772-3b9ea09480fb) | ![IWS-2412M-IWS-2820M-Crimping-Tools-for-JAM-Molex-Tyco-JST-Terminal-and-Connector-Multi-function](https://github.com/user-attachments/assets/5637732c-51dd-4a89-b863-c1ebf31bacb9)
 
-* Also see http://forum.easyelectronics.ru/viewtopic.php?f=12&t=27407&p=475042
+* Also see http://forum.easyelectronics.ru/viewtopic.php?f=12&t=27407&p=475042 (TL;DR: use SN-01BM)
 
 ## Charging
 
