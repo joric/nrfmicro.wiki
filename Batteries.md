@@ -77,7 +77,7 @@ JST 2.0 mm (PH) | Dupont 2.5 mm
 ---|---
 ![photo_2025-09-12_22-43-45](https://github.com/user-attachments/assets/6e114cd4-09da-444b-a805-8d466faa969f)|![photo_2025-09-12_22-44-05](https://github.com/user-attachments/assets/6de954d8-376b-4d1d-bd34-9d1d8ab895ee)
 
-I personally recommend SN-01BM crimper (PH2.0/XH2.54), it's really easy and precise. I use 8PK-3162 to strip the wire.
+I personally recommend SN-01BM crimper (PH2.0/XH2.54), it's really easy and precise. I also use 8PK-3162 to strip the wire.
 
 SN-01BM (Crimper) | 8PK-3162 (Stripper)
 ---|---
