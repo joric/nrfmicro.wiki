@@ -63,7 +63,7 @@ You can use Li-Po/Li-Ion batteries from the old phones, they have about the same
 
 ### JST
 
-Model | Size
+Model | Pitch
 ------|--------
 SH    | 1.0 mm
 GH    | 1.25 mm
