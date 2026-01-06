@@ -83,11 +83,11 @@ SN-01BM (Crimper) | 8PK-3162 (Stripper)
 ---|---
 ![photo_2025-09-12_22-44-27](https://github.com/user-attachments/assets/e730f6d4-f579-4f10-baf8-e17c2baa1e9a)|![GlJrBFN](https://github.com/user-attachments/assets/0e2b6e27-7042-4d1f-9aeb-e598e2c0dece)
 
-I do NOT recommend Engineer PA-09 clones, such as IWS-2820M - they are substantilly less precise than SN-01BM.
+I do NOT recommend cheap Engineer PA-09 clones, such as IWS-2820M - they are substantially worse than SN-01BM.
 
 Engineer PA-09 | IWS-2820M | SN-01BM vs IWS-2820M
 ---|---|---
-![G7MJ3dB](https://github.com/user-attachments/assets/41a258ac-c565-4127-8772-3b9ea09480fb) | ![IWS-2412M-IWS-2820M-Crimping-Tools-for-JAM-Molex-Tyco-JST-Terminal-and-Connector-Multi-function](https://github.com/user-attachments/assets/5637732c-51dd-4a89-b863-c1ebf31bacb9) | ![pXwXybAl](https://github.com/user-attachments/assets/f0d52649-8ad2-4daf-b836-103b72defeb6)
+![G7MJ3dB](https://github.com/user-attachments/assets/41a258ac-c565-4127-8772-3b9ea09480fb) | ![IWS-2412M-IWS-2820M-Crimping-Tools-for-JAM-Molex-Tyco-JST-Terminal-and-Connector-Multi-function](https://github.com/user-attachments/assets/5637732c-51dd-4a89-b863-c1ebf31bacb9) | ![side2side pXwXybA](https://github.com/user-attachments/assets/93c4e1ee-a644-44df-9795-c836db9e090e)
 
 * Also see http://forum.easyelectronics.ru/viewtopic.php?f=12&t=27407&p=475042
 
