@@ -89,7 +89,7 @@ Engineer PA-09 | IWS-2820M
 ---|---
 ![G7MJ3dB](https://github.com/user-attachments/assets/41a258ac-c565-4127-8772-3b9ea09480fb) | ![IWS-2412M-IWS-2820M-Crimping-Tools-for-JAM-Molex-Tyco-JST-Terminal-and-Connector-Multi-function](https://github.com/user-attachments/assets/5637732c-51dd-4a89-b863-c1ebf31bacb9)
 
-* See http://forum.easyelectronics.ru/viewtopic.php?f=12&t=27407&p=475042 (TL;DR: use SN-01BM)
+* See http://forum.easyelectronics.ru/viewtopic.php?f=12&t=27407 (TL;DR: use SN-01BM)
 
 ## Charging
 
