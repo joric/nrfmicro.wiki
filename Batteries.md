@@ -83,7 +83,7 @@ Engineer PA-09 | IWS-2820M
 ---|---
 ![G7MJ3dB](https://github.com/user-attachments/assets/41a258ac-c565-4127-8772-3b9ea09480fb) | ![IWS-2412M-IWS-2820M-Crimping-Tools-for-JAM-Molex-Tyco-JST-Terminal-and-Connector-Multi-function](https://github.com/user-attachments/assets/5637732c-51dd-4a89-b863-c1ebf31bacb9)
 
-I personally recommend SN-01BM crimper and 8PK-3162 stripper, they are really precise and easy to use.
+I personally recommend SN-01BM crimper, they are really precise and easy to use. Also 8PK-3162 to strip the wire.
 
 SN-01BM (Crimper) | 8PK-3162 (Stripper)
 ---|---
