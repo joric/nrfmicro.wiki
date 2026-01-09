@@ -69,7 +69,7 @@ Uncertified products sell, labeled as "Evaluation kit - not for resale". Keebtal
 * Q. **What's the battery life?**
 * A. 2 weeks on a 100 mAh battery, a year on a 2500 mAh battery (or 2xAA). Charger is built in.
 * Q. **Is there a lag while typing?**
-* A. BLE devices can reach a latency of 1.3 ms, so no, there's virtually no lag ([ZMK measures 7.5 ms](https://youtu.be/jWL4nU-vtWs)).
+* A. BLE devices can reach a latency of 1.3 ms, so no, there's virtually no lag ([ZMK 7.5 ms, QMK 8 ms](https://youtu.be/jWL4nU-vtWs)).
 * Q. **Can it switch between bluetooth devices?**
 * A. Both QMK and ZMK support at least up to 5 bluetooth profiles.
 
