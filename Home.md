@@ -1,4 +1,4 @@
-Welcome to the nRFMicro wiki! Also check out my [Jorne Keyboard](https://github.com/joric/jorne/wiki) wiki. See [[Alternatives]] article about other boards.
+Welcome to the nRFMicro wiki! Also check out my [Jorne Keyboard](https://github.com/joric/jorne/wiki) wiki. See [[Alternatives]] article about alternative projects.
 
 nRFMicro is a DIY drop-in Pro Micro controller replacement for converting wired Pro Micro-based keyboards to true wireless.
 
