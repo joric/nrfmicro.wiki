@@ -1370,7 +1370,7 @@ wireless controller | rear view
 
 * Brand Name ziyoulang
 * Interface Type USB, Bluetooth, Bluetooth / USB (tri-mode: wired, BLE and RF Dongle)
-* Battery Included (584080, 2800 mAh)
+* Battery Included (684080, 2800 mAh)
 
 _HHKB wireless Bluetooth static capacitor keyboard three-mode wireless kit wired to Bluetooth 2.4G wireless customization_
 
