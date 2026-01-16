@@ -317,7 +317,7 @@ Max height is about 8mm, max length is about 80 mm perhaps, max width is 45-50 m
 
 ![my-hhkb](https://user-images.githubusercontent.com/852547/200575780-62a085df-0c75-4758-ab7a-495cc00d1672.jpg)
 
-Chinese kits use 584080 2800 mAh batteries, but they are pretty rare. https://admin.jlc-code.com/pages/review/index?context=bo&traceCode=3mdzyaatx8wy
+Chinese kits use 684080 2800 mAh batteries, but they are pretty rare. https://admin.jlc-code.com/pages/review/index?context=bo&traceCode=3mdzyaatx8wy
 
 ![008](https://github.com/user-attachments/assets/19d6f43a-c229-497d-8f93-93953c86b63d)
 
