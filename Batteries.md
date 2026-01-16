@@ -313,10 +313,13 @@ These boards use 2-pin JST-PH (2.0 mm pitch) battery connectors and 13-pin JST-Z
 
 My battery, 785251 2600 mAh http://www.ebay.com/itm/261625368941 (7.8x52x51mm).
 Max height is about 8mm, max length is about 80 mm perhaps, max width is 45-50 mm (there's a piece of controller PCB).
-10 mm batteries don't fit, let alone 18650s. Chinese kits use 584080 2800 mAh batteries, but they are pretty rare.
-
+10 mm batteries don't fit, let alone 18650s. 
 
 ![my-hhkb](https://user-images.githubusercontent.com/852547/200575780-62a085df-0c75-4758-ab7a-495cc00d1672.jpg)
+
+Chinese kits use 584080 2800 mAh batteries, but they are pretty rare. https://admin.jlc-code.com/pages/review/index?context=bo&traceCode=3mdzyaatx8wy
+
+![008](https://github.com/user-attachments/assets/19d6f43a-c229-497d-8f93-93953c86b63d)
 
 To protect the board you can use a single N-FET after the battery (a-la [Mitosis hardware](https://github.com/reversebias/mitosis-hardware)):
 
