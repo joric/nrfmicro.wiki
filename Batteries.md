@@ -71,7 +71,7 @@ Batteries typically use 2.0 mm (JST-PH) connectors. JST means "Japan Solderless 
 * JST PH: 2.00 mm
 * JST XH: 2.50 mm
 
-You can also use breadboard-compatible Dupont connectors, SN-01BM supports both 2.5 and 2.0 mm (1.5 and 1.0 mm as well).
+You can also use breadboard-compatible Dupont connectors, SN-01BM supports both 2.5 and 2.0 mm (1.5 and 1.0 mm too).
 
 JST 2.0 mm (PH) | Dupont 2.5 mm
 ---|---
