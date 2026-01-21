@@ -52,7 +52,7 @@ Certification is a complicated topic, but the laws around complete products are 
 
 This board is not certified. Contrary to popular belief, putting an FCC-certified module on a board doesn’t make the whole product FCC certified. This is why most DIY boards (especially those that don’t use modules) are sold as “evaluation kits.” However, if you use an FCC-certified module, board certification may be cheaper ($2k–$5k instead of $8k–$15k).
 
-Also you have to pay $8k per product to the Bluetooth SIG upfront to legally use the word Bluetooth (“BLE” isn’t free either, it falls under the same rules). Then you have to pay for multiple FCC tests, each test can run north of $2000. In the US, you can face substantial fines (up to $75,000/day) for failing to comply with FCC regulations.
+Also you have to pay $8k (per product) to the Bluetooth SIG (upfront) to legally use the word Bluetooth (“BLE” isn’t free either, it falls under the same rules). Then you have to pay for multiple FCC tests, each test can run north of $2000. In the US, you can face substantial fines (up to $75,000/day) for failing to comply with FCC regulations.
 
 Uncertified products sell, labeled as "Evaluation kit - not for resale". Keebtalk post: [your custom keyboard is probably illegal](https://www.keebtalk.com/t/your-custom-keyboard-is-probably-illegal-a-long-post-on-radio-interference-testing-regulations-and-keyboards/16104).
 
