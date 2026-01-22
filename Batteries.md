@@ -57,7 +57,7 @@ The battery pack is open-source, see https://github.com/jpconstantineau/NRF52-Bo
 
 ### Cellphone Batteries
 
-You can use Li-Po/Li-Ion batteries from the old phones, they have about the same chemistry as Li-Po packs and the same protection circuit. Just solder to + and - terminals, ignore the third one (it's usually a thermistor 1-wire interface for the battery info). You can't use NiMh/NiCd batteries because they are not compatible with the Li-Po charger. All newer batteries (e.g. starting from Nokia BL 5C/6C) should work. 3-rd wire (usually thermistor) can be emulated via 10k resistor to ground (~25C).
+You can use Li-Po/Li-Ion batteries from the old phones, they have about the same chemistry as Li-Po packs and the same protection circuit. Just solder to + and - terminals, ignore the third one (either a thermistor or a 1-wire interface for the battery info). You can't use NiMh/NiCd batteries because they are not compatible with the Li-Po charger. All newer batteries (e.g. starting from Nokia BL 5C/6C) should work. 3-rd wire (usually thermistor) can be emulated via 10k resistor to ground (~25C).
 
 ![batt_360](https://user-images.githubusercontent.com/852547/152047244-4202fd5a-62ec-4ff0-a800-4b436b6cea6a.jpg)
 
