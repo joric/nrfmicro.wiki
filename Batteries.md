@@ -61,7 +61,7 @@ You can use Li-Po/Li-Ion batteries from the old phones, they have about the same
 
 ![batt_360](https://user-images.githubusercontent.com/852547/152047244-4202fd5a-62ec-4ff0-a800-4b436b6cea6a.jpg)
 
-If you need a 3-rd wire (usually a thermistor) from a 2-pin battery, try connecting it to ground via 10k resistor (25C degrees).
+If you need a 3-rd wire (usually a thermistor) from a 2-pin battery, try connecting it to ground via 10k resistor (~25 degrees C).
 
 ## Connectors
 
