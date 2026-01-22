@@ -141,7 +141,7 @@ New notable soldering irons worth checking will be added here.
 * 2024-03-30 - S99, T65, T80/T80P, SH73, PTS200, S210 and TS1C (wireless with bluetooth, CH579-based): [YouTube](https://youtu.be/BaF2fTm9Yzw)
 * 2024-04-22 - FNIRSI HS-02A/B (JBC 245/210 tips, color HD display, beeper, no BT, closed source): [Aliexpress](https://aliexpress.com/item/1005006655028971.html), [GitHub](https://github.com/Ralim/IronOS/discussions/1935)
 * 2024-04-26 - AIXUN T380 (JBC stand, 18650 pack), AIFEN A11 (JBC stand, OLED display): [YouTube](https://youtu.be/WKF5xf9vHiU), [Aliexpress](https://aliexpress.com/item/1005006845459714.html)
-* 2026-01-23 - Alientek T90A/B/C (210/245/T65 tips, CH571F, color HD display, 140W): [YouTube](https://youtu.be/fKYVZ8fmlXY?t=805), [Ozon](https://www.ozon.ru/product/alientek-payalnik-140-vt-3225430031/), [GitHub](https://github.com/Ralim/IronOS/issues/2195), [T80 Github](https://github.com/Ralim/IronOS/issues/1945).
+* 2026-01-23 - Alientek T90A/B/C (210/245/T65 tips, CH571F, color HD display, 140W): [YouTube](https://youtu.be/fKYVZ8fmlXY?t=805), [Ozon](https://www.ozon.ru/product/alientek-payalnik-140-vt-3225430031/), [T90 GitHub](https://github.com/Ralim/IronOS/issues/2195), [T80 GitHub](https://github.com/Ralim/IronOS/issues/1945).
 
 ### Hotplate
 
