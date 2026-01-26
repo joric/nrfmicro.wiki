@@ -2,7 +2,7 @@ Welcome to the nRFMicro wiki! Also check out my [Jorne Keyboard](https://github.
 
 nRFMicro is a DIY drop-in Pro Micro controller replacement for converting wired Pro Micro-based keyboards to true wireless.
 
-* Read the [[Hardware]] article for BOM, gerbers, and soldering instructions (latest release is nRFMicro-1.4, with 28 routed-out GPIO pins).
+* Read the [[Hardware]] article for BOM, gerbers, and soldering instructions (latest release is nRFMicro-1.4, with 28 GPIO pins).
 * Other articles in reading order: [[Alternatives]], [[Soldering]], [[Bootloader]], [[ZMK]], [[Pinout]], [[Batteries]], [[Sockets]], and [[PCBA]].
 * **New!** An official nRFMicro VID/PID is 1209/5284 https://github.com/adafruit/Adafruit_nRF52_Bootloader/pull/342
 
