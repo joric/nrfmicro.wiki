@@ -4,7 +4,6 @@ nRFMicro is a DIY drop-in Pro Micro controller replacement for converting wired 
 
 * Read the [[Hardware]] article about nRFMicro versions, BOM, gerbers, and soldering instructions.
 * Other articles in reading order: [[Alternatives]], [[Soldering]], [[Bootloader]], [[ZMK]], [[Pinout]], [[Batteries]], [[Sockets]], and [[PCBA]].
-* **New!** An official nRFMicro VID/PID is 1209/5284 https://github.com/adafruit/Adafruit_nRF52_Bootloader/pull/342
 
 Also see keyboards with the onboard modules: [Skean](https://github.com/krikun98/Skean) (uses [[E73|Alternatives#e73]]), [Dao Choc BLE](https://github.com/yumagulovrn/dao-choc-ble) ([MS88SF2](https://github.com/joric/nrfmicro/wiki/Alternatives#ms88sf2)), [Jorian 840](https://github.com/krikun98/jorian840) and [wEnki44](https://github.com/aroum/wEnki44) ([Holyiot](https://github.com/joric/nrfmicro/wiki/Alternatives#holyiot-yj-18010)).
 
