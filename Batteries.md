@@ -313,7 +313,7 @@ These boards use 2-pin JST-PH (2.0 mm pitch) battery connectors and 13-pin JST-Z
 
 My battery, 785251 2600 mAh http://www.ebay.com/itm/261625368941 (7.8x52x51mm).
 Max height is about 8mm, max length is about 80 mm perhaps, max width is 45-50 mm (there's a piece of controller PCB).
-10 mm batteries don't fit, let alone 18650s. 
+10 mm batteries (103450) fit with YDKB controller, but 18650s are too large. 
 
 ![my-hhkb](https://user-images.githubusercontent.com/852547/200575780-62a085df-0c75-4758-ab7a-495cc00d1672.jpg)
 
