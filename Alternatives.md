@@ -317,6 +317,9 @@ _I tested it with Adafruit's Arduino library and bootloader and it works.  Flash
 * Battery management IC: TP4054ST (SOT-23-5)
 * Battery voltage divider: 800K/2M (0402)
 
+<details>
+<summary>Media (click to expand)</summary>
+
 ![](https://i.imgur.com/Z1mztTU.jpg)
 
 ![](https://i.imgur.com/iKchMsk.jpg)
@@ -330,6 +333,8 @@ Video about assembling those boards:
 Recent video about wireless Corne using those boards:
 
 [![](http://img.youtube.com/vi/CpmQc1aTDpA/maxresdefault.jpg)](https://youtu.be/CpmQc1aTDpA)
+
+</details>
 
 Also check out recent videos: 
 
