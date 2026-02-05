@@ -1,4 +1,4 @@
-Also see [[QMK]] and [[Circuitpython]] articles.
+Also see [[Bluemicro]] and [[Circuitpython]] articles.
 
 ## ZMK
 
