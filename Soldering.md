@@ -2,7 +2,7 @@ Warning! Don't miss the [[Testing|Soldering#testing]] section about testing with
 
 The interactive Bill Of Materials (iBOM) is here (latest revision):
 
-* https://htmlpreview.github.io/?https://github.com/joric/nrfmicro/blob/main/hardware/ibom/ibom.html
+* https://joric.github.io/nrfmicro
 
 ## USB connector
 
