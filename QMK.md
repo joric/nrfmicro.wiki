@@ -1,8 +1,8 @@
-* **Caution: nobody really uses QMK for nrf5x anymore (critical bugs, licensing issues, etc.), go [[ZMK]].**
+* **Caution: nobody really uses QMK for nrf5x anymore (critical bugs, licensing issues, etc.), go [[Fimrware#ZMK]].**
 
-This article is about an experimental nrf52 QMK branch. It wasn't updated for a while. Not recommended in favor of [[ZMK]].
+This article is about an experimental nrf52 QMK branch. It wasn't updated for a while. Not recommended in favor of ZMK.
 
-* There's an article about the new Zephyr-based ZMK firmware, it's work in progress but it's a standard de-facto: [[ZMK]]
+* There's an article about the new Zephyr-based ZMK firmware, it's work in progress but it's a standard de-facto.
 * There's an article about alternative firmware by [jpconstantineau](https://github.com/jpconstantineau), it's much simpler than QMK (recommended!): [[Bluemicro]]
 * Articles about certain QMK-based keyboards are here: http://github.com/joric/qmk/wiki ([Jorne BLE](https://github.com/joric/qmk/wiki/jorne_ble) gets most updates)
 * Also read about my take on open-sourcing the BLE-Micro-Pro "Default Firmware" bootloader [[BMPAPI|QMK#bmpapi]] (doesn't work yet)
