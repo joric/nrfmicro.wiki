@@ -2,7 +2,7 @@ Also see [[Bootloader]], [[Bluemicro]] and [[Circuitpython]] articles. Also see 
 
 ## ZMK
 
-ZMK is modern, open source [Zephyr](https://www.zephyrproject.org)-based wireless keyboard firmware. Probaby the best choice for now. Also see [RMK](#rmk).
+ZMK is modern, open source [Zephyr](https://www.zephyrproject.org)-based wireless keyboard firmware. Probaby the best choice since 2020. Also see [RMK](#rmk).
 
 * https://zmkfirmware.dev (official site). Note that ZMK does not need Nordic softdevice.
 
