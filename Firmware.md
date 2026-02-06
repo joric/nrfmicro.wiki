@@ -34,6 +34,16 @@ See https://github.com/joric/nrfmicro/wiki/Batteries#zmk
 
 I built ZMK firmware for my [Jorne keyboard](https://github.com/joric/jorne/wiki). You may download binares and code.
 
+**Upd.** Jorne firmware is a part of ZMK now, newest firmware is here: https://zmk.dev/docs/hardware
+
+This is the latest ZMK for Jorne (clone the repo to rebuild and download artifacts, or get firmware.zip from releases):
+
+* https://github.com/joric/jorne-zmk-config
+
+Keymap editor (fork the repository above and use it on your fork):
+
+* https://nickcoutsos.github.io/keymap-editor
+
 ### Shortcuts
 
 RGBTOG currently toggles VCC as well (`CONFIG_ZMK_RGB_UNDERGLOW_EXT_POWER=y`). There's no sleep mode or lock shortcuts in ZMK just yet, sleep mode as automatic (15 minutes). 
