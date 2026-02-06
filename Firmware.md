@@ -180,6 +180,18 @@ Project link: https://github.com/haobogu/rmk
 * https://www.reddit.com/r/ErgoMechKeyboards/comments/1gfam47/rmk_a_keyboard_firmware_written_in_rust_just/
 * https://github.com/haobogu/rmk
 
+## QMK
+
+Moved to https://github.com/joric/qmk/wiki
+
+## Circuitpython
+
+Moved to [[Circuitpython]].
+
+## Bluemicro
+
+Moved to [[Bluemicro]].
+
 ## References
 
 * https://deploy-preview-312--zmk.netlify.app/power-profiler/ ZMK power profiler
