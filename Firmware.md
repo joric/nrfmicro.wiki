@@ -182,15 +182,15 @@ Project link: https://github.com/haobogu/rmk
 
 ## QMK
 
-Moved to https://github.com/joric/qmk/wiki
+See https://github.com/joric/qmk/wiki
 
 ## Circuitpython
 
-Moved to [[Circuitpython]].
+See [[Circuitpython]].
 
 ## Bluemicro
 
-Moved to [[Bluemicro]].
+See [[Bluemicro]].
 
 ## References
 
