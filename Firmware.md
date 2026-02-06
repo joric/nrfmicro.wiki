@@ -40,7 +40,7 @@ I built ZMK firmware for my [Jorne keyboard](https://github.com/joric/jorne/wiki
 
 **Upd.** Jorne firmware is a part of ZMK now, newest firmware is here: https://zmk.dev/docs/hardware
 
-### ZMK-Config
+#### ZMK-Config
 
 This is the latest ZMK for Jorne (clone the repo to rebuild and download artifacts, or get firmware.zip from releases):
 
@@ -50,7 +50,7 @@ Keymap editor (fork the repository above and use it on your fork):
 
 * https://nickcoutsos.github.io/keymap-editor
 
-### Jorne branch
+#### Jorne branch
 
 This is really outdated and includes patches that are already in the mainstream ZMK but you can peek RGB configuration here.
 
@@ -71,7 +71,7 @@ This firmware supports OLED screens, per-key RGB leds and VCC power saving.
 
 * https://github.com/joric/zmk/tree/jorne (my base repository)
 
-#### ZMK Patches
+##### ZMK Patches
 
 I had to merge a few patches into my base repository, some are already merged to upstream (follow zmk github)
 
