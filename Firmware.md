@@ -2,7 +2,7 @@ Also see [[Bootloader]], [[Bluemicro]] and [[Circuitpython]] articles. Also see 
 
 ## ZMK
 
-ZMK is modern, open source [Zephyr](https://www.zephyrproject.org)-based wireless keyboard firmware. Also see [RMK](#rmk).
+ZMK is modern, open source [Zephyr](https://www.zephyrproject.org)-based wireless keyboard firmware.
 
 * https://zmkfirmware.dev (official site). Note that ZMK does not need Nordic softdevice.
 * https://github.com/zmkfirmware/zmk (official ZMK repository)
