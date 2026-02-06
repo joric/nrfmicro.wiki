@@ -160,9 +160,9 @@ RMK is a feature-rich keyboard firmware library written in Rust.
 
 See https://github.com/joric/qmk/wiki
 
-## Circuitpython
+## KMK
 
-See [[Circuitpython]] (used by KMK).
+See [[Circuitpython]].
 
 ## Bluemicro
 
