@@ -5,16 +5,13 @@ Also see [[Bootloader]], [[Bluemicro]] and [[Circuitpython]] articles. Also see 
 ZMK is modern, open source [Zephyr](https://www.zephyrproject.org)-based wireless keyboard firmware. Probaby the best choice since 2020. Also see [RMK](#rmk).
 
 * https://zmkfirmware.dev (official site). Note that ZMK does not need Nordic softdevice.
+* https://github.com/zmkfirmware/zmk (official ZMK repository)
 
 Duplex serial is supported since [#2766](https://github.com/zmkfirmware/zmk/pull/2766), still no dynamic switching at the time: https://zmk.dev/docs/config/split#wired-splits
 
 ### TL;DR
 
 Download Jorne firmware from [here](https://github.com/joric/jorne-zmk-config/releases), unzip the archive, press reset twice, upload uf2 file to the USB drive.
-
-### ZMK Repositories
-
-* https://github.com/zmkfirmware/zmk (official ZMK repository)
 
 ### Building ZMK
 
