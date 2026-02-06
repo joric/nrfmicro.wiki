@@ -30,10 +30,6 @@ west build -p -b nrfmicro_13 -- -DSHIELD=jorne_right
 
 See https://github.com/joric/nrfmicro/wiki/Batteries#zmk
 
-### Jorne keyboard
-
-I built ZMK firmware for my [Jorne keyboard](https://github.com/joric/jorne/wiki). You may download binares and code.
-
 ### Shortcuts
 
 RGBTOG currently toggles VCC as well (`CONFIG_ZMK_RGB_UNDERGLOW_EXT_POWER=y`). There's no sleep mode or lock shortcuts in ZMK just yet, sleep mode as automatic (15 minutes). 
