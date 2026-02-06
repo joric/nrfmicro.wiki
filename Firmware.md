@@ -150,21 +150,11 @@ Moved to [[Alternatives#dongles]].
 
 ## RMK
 
-[RMK](https://github.com/haobogu/rmk) is a feature-rich keyboard firmware library written in Rust. Not widely adopted just yet.
+RMK is a feature-rich keyboard firmware library written in Rust. Not widely adopted just yet.
 
 * https://github.com/haobogu/rmk
 * https://www.reddit.com/r/ErgoMechKeyboards/comments/1gfam47/rmk_a_keyboard_firmware_written_in_rust_just/
 * https://www.reddit.com/r/rust/comments/1dfnoev/rmk_hits_020/
-
-0.4.0: 
-
-* RMK now has split keyboard support, both wired (over serial) and full wireless(over BLE)!
-* The configuration system evolves, makes it easier to customize a keyboard, using only a toml file
-* uf2 firmware generation support, via cargo-make
-* Wireless real-time keymap editing support, now you can use vial to edit the keymap in both USB/BLE mode
-* Optimized power consumption for nRF. The advertise/idle current is reduced to 40/15uA for nRF52840
-* esp32c6/hpm5300 support. Now RMK supports Arm(stm32/rp2040/nRF52), RISCV(esp32cX/hpm5300) and Xtensa(esp32s3) chips
-* Many other improvements/fixes
 
 ## QMK
 
