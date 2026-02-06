@@ -26,17 +26,6 @@ west build -p -b nrfmicro_13 -- -DSHIELD=jorne_left
 west build -p -b nrfmicro_13 -- -DSHIELD=jorne_right
 ```
 
-### Shortcuts
-
-RGBTOG currently toggles VCC as well (`CONFIG_ZMK_RGB_UNDERGLOW_EXT_POWER=y`). There's no sleep mode or lock shortcuts in ZMK just yet, sleep mode as automatic (15 minutes). 
-
-* <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>~</kbd> Turn RGB and OLED off (essentially turns off VCC, key matrix still works)
-* <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> Reset Bluetooth bonds
-
-See full keymap here:
-
-* https://github.com/joric/zmk/blob/jorne/app/boards/shields/jorne/jorne.keymap
-
 ### Issues
 
 * VCC management seems fine with the latest ZMK, no leak, checked with 26 LEDs per each half, but it needs manual turning off with a shortcut (currently it's tied to RGBTOG). Key matrix still works even with VCC off, it only turns off OLED and RGB.
