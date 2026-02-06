@@ -1,4 +1,4 @@
-Also see [[Bootloader]], [[Bluemicro]] and [[Circuitpython]] articles. Also see my [QMK](https://github.com/joric/qmk/wiki) wiki. It's recommended to use ZMK.
+Also see [[Bootloader]], [[Bluemicro]] and [[Circuitpython]] articles. Also see my [QMK](https://github.com/joric/qmk/wiki) wiki. I recommend to use ZMK.
 
 ## ZMK
 
