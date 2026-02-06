@@ -150,7 +150,7 @@ Moved to [[Alternatives#dongles]].
 
 ## RMK
 
-RMK is a feature-rich keyboard firmware library written in Rust.
+RMK is a feature-rich keyboard firmware library written in Rust in 2024.
 
 * https://github.com/haobogu/rmk
 * https://www.reddit.com/r/ErgoMechKeyboards/comments/1gfam47/rmk_a_keyboard_firmware_written_in_rust_just/
