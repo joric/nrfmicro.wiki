@@ -20,7 +20,7 @@ Note that nRFMicro and Jorne are officially supported now. Read official documen
 Building jorne (looks like nrfmicro is still not in the build.yml so you'd have to use command line):
 
 ```bash
-git clone https://github.com/joric/zmk
+git clone https://github.com/joric/zmk # or https://github.com/zmkfirmware/zmk
 cd zmk && git checkout jorne
 west build -p -b nrfmicro_13 -- -DSHIELD=jorne_left
 west build -p -b nrfmicro_13 -- -DSHIELD=jorne_right
