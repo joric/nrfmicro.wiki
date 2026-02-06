@@ -1,4 +1,4 @@
-Also see [[Bootloader]], [[Bluemicro]] and [[Circuitpython]] articles. Also see my [QMK](https://github.com/joric/qmk/wiki) wiki (it's completely replaced by ZMK).
+Also see [[Bootloader]], [[Bluemicro]] and [[Circuitpython]] articles. Also see my [QMK](https://github.com/joric/qmk/wiki) wiki (I still recommend ZMK).
 
 ## ZMK
 
