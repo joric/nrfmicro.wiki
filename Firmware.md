@@ -1,4 +1,4 @@
-Also see [[Bootloader]], [[Bluemicro]] and [[Circuitpython]] articles. Also see my [QMK](https://github.com/joric/qmk/wiki) wiki. ZMK is the most recommended firmware for now.
+Also see [[Bootloader]], [[Bluemicro]] and [[Circuitpython]] articles. Also see my [QMK](https://github.com/joric/qmk/wiki) wiki. Using ZMK is recommended.
 
 ## ZMK
 
