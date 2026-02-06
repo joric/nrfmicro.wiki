@@ -40,7 +40,7 @@ I built ZMK firmware for my [Jorne keyboard](https://github.com/joric/jorne/wiki
 
 **Upd.** Jorne firmware is a part of ZMK now, newest firmware is here: https://zmk.dev/docs/hardware
 
-#### ZMK-Config
+#### Jorne Config
 
 This is the latest ZMK for Jorne (clone the repo to rebuild and download artifacts, or get firmware.zip from releases):
 
