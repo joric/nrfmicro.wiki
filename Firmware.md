@@ -162,7 +162,7 @@ See https://github.com/joric/qmk/wiki
 
 ## Circuitpython
 
-See [[Circuitpython]] (also features KMK).
+See [[Circuitpython]] (used by KMK).
 
 ## Bluemicro
 
