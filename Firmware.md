@@ -9,10 +9,6 @@ ZMK is modern, open source [Zephyr](https://www.zephyrproject.org)-based wireles
 
 Duplex serial is supported since [#2766](https://github.com/zmkfirmware/zmk/pull/2766), still no dynamic switching at the time: https://zmk.dev/docs/config/split#wired-splits
 
-### TL;DR
-
-Download Jorne firmware for nRFMicro 1.3 [here](https://github.com/joric/jorne-zmk-config/releases), unzip the archive, press reset twice, upload uf2 file to the USB drive.
-
 ### Building ZMK
 
 Note that nRFMicro and Jorne are officially supported now. Read official documentation here:
@@ -37,6 +33,8 @@ See https://github.com/joric/nrfmicro/wiki/Batteries#zmk
 ### Jorne keyboard
 
 I built ZMK firmware for my [Jorne keyboard](https://github.com/joric/jorne/wiki). You may download binares and code.
+
+Download Jorne firmware for nRFMicro 1.3 [here](https://github.com/joric/jorne-zmk-config/releases), unzip the archive, press reset twice, upload uf2 file to the USB drive.
 
 **Upd.** Jorne firmware is a part of ZMK now, newest firmware is here: https://zmk.dev/docs/hardware
 
