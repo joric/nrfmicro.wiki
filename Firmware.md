@@ -13,7 +13,7 @@ Duplex serial is supported since [#2766](https://github.com/zmkfirmware/zmk/pull
 
 Note that nRFMicro and Jorne are officially supported now. Read official documentation here:
 
-* https://zmkfirmware.dev/docs
+* https://zmk.dev/docs
 
 (Before calling west, set up Zephyr environment, as here https://zmkfirmware.dev/docs/development/setup)
 
