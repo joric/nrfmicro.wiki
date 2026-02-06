@@ -101,16 +101,16 @@ See full keymap here:
 
 [![](http://img.youtube.com/vi/5Eni0qIMtD0/hqdefault.jpg)](https://youtu.be/5Eni0qIMtD0)
 
-## Misc
+### Misc
 
-### nRF52833
+#### nRF52833
 
 See Instructions on how to configure ZMK to work with nrf52833.
 
 * https://github.com/ci-bus/zmk-nrf52833
 * https://github.com/zmkfirmware/zmk/pull/912.
 
-### HHKB Pro 2
+#### HHKB Pro 2
 
 * You can make HHKB Pro 2 wireless with nRFMicro, Supermini or nice!nano https://github.com/kanru/hhkb-zmk
 * There's a [[Holyot|Alternatives#holyiot-yj-18010]] based WIP by @4pplet available here https://github.com/4pplet/SHKB/releases/tag/A1_lite_mini_bt
@@ -124,11 +124,11 @@ _I got the prototype board from @4pplet and I got it working. I figured out how 
 
 ![hhkb-board](https://github.com/user-attachments/assets/cc18a6ee-d646-4340-bb1e-b9af0fa66e8e)
 
-### Displays
+#### Displays
 
 See my article about displays: https://github.com/joric/jorne/wiki/Displays
 
-### Trackpoint
+#### Trackpoint
 
 See my article about trackpoints: https://github.com/joric/jorne/wiki/Trackpoint There are currently 2 problems:
 
@@ -144,7 +144,7 @@ Update: Keyboard Minimalists ran ZMK touchpad and trackball, links to discord (j
 * Media: [photos](https://discord.com/channels/977736372054003712/979881424612126820/1031022110384062466) | [firmware](https://discord.com/channels/977736372054003712/1001676854995984385/1033681617895571507) | [touchpad video](https://discord.com/channels/977736372054003712/1001676854995984385/1036821343406141480) | [trackball video](https://discord.com/channels/977736372054003712/1001676854995984385/1035377810874843160)
 * Firmware: https://github.com/ufan/zmk/tree/ptdevice-refactor
 
-## Dongles
+### Dongles
 
 Moved to [[Alternatives#dongles]].
 
