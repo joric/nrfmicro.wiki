@@ -17,7 +17,7 @@ Note that nRFMicro and Jorne are officially supported now. Read official documen
 
 (Before calling west, set up Zephyr environment, as here https://zmk.dev/docs/development/setup)
 
-Building [jorne](https://github.com/joric/jorne/wiki) for nRFMicro 1.3 (looks like nrfmicro is still not in the build.yml so you'd have to use command line):
+Building [jorne](https://github.com/joric/jorne/wiki) for nRFMicro 1.3 locally:
 
 ```bash
 git clone https://github.com/joric/zmk # or https://github.com/zmkfirmware/zmk
