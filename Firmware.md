@@ -15,8 +15,6 @@ Note that nRFMicro and Jorne are officially supported now. Read official documen
 
 * https://zmk.dev/docs
 
-(Before calling west, set up Zephyr environment, as here https://zmk.dev/docs/development/setup)
-
 Building [jorne](https://github.com/joric/jorne/wiki) for nRFMicro 1.3 locally:
 
 ```bash
@@ -25,6 +23,8 @@ cd zmk && git checkout jorne
 west build -p -b nrfmicro_13 -- -DSHIELD=jorne_left
 west build -p -b nrfmicro_13 -- -DSHIELD=jorne_right
 ```
+
+(Before calling west, set up Zephyr environment, as here https://zmk.dev/docs/development/setup)
 
 ### Issues
 
