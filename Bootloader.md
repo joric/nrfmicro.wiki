@@ -16,13 +16,13 @@ For 2G4M08S1C modules you can use either a standard pca10056 bootloader from the
 
 These bootloaders support both UF2 Mass Storage updates and DFU serial, press RESET (short RST with GND) twice within 500 ms for the update mode. ZMK doesn't need softdevice (sd, Nordic Bluetooth stack) but you can flash it separately, if needed.
 
-There's [reset firmware](https://zmk.dev/docs/troubleshooting/connection-issues#building-a-reset-firmware) for [[ZMK]] that erases bonds (updated 31 oct 2023): [zmk_clear.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/zmk_clear.uf2), old one is here: [erase_flash.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/erase_flash.uf2).
+There's [reset firmware](https://zmk.dev/docs/troubleshooting/connection-issues#building-a-reset-firmware) for [[Firmware]] that erases bonds (updated 31 oct 2023): [zmk_clear.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/zmk_clear.uf2), old one is here: [erase_flash.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/erase_flash.uf2).
 
 The nice!nano bootloader flashes the same way, documentation and files are here https://nicekeyboards.com/docs/nice-nano.
 
 ### nRF52833
 
-For 2G4M08S1E modules (nRF52833-based) you will need a pca10100-based bootloader. See [[ZMK#nrf52833]] if something goes wrong. See [releases](https://github.com/joric/nrfmicro/releases) section for updates. Also see https://github.com/krikun98/zmk/tree/nrf52833. 
+For 2G4M08S1E modules (nRF52833-based) you will need a pca10100-based bootloader. See [[Firmware#nrf52833]] if something goes wrong. See [releases](https://github.com/joric/nrfmicro/releases) section for updates. Also see https://github.com/krikun98/zmk/tree/nrf52833. 
 
 * [nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_s140_6.1.1.hex](https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_s140_6.1.1.hex) (customized nRFMicro bootloader, recommended)
 * [pca10100_bootloader-0.6.3_s140_6.1.1.hex](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.6.3/pca10100_bootloader-0.6.3_s140_6.1.1.hex) (standard pca10100 Adafruit bootloader for nRF52833)
