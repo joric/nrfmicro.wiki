@@ -92,7 +92,7 @@ See [[Circuitpython]].
 
 This article is about (nRFMicro-compatible) Bluemicro **firmware**. Read about Bluemicro **hardware** in the [[Alternatives]] article.
 
-### Bluemicro Repository
+**Bluemicro Repository**
 
 This is Adafruit nRF52 Arduino package-based firmware. You can build it either with build script or with Arduino IDE.
 
@@ -101,7 +101,7 @@ This is Adafruit nRF52 Arduino package-based firmware. You can build it either w
 
 For split keyboards just use "left" as master and "right" as slave.  There are usually three configurations: "master", "left" and "right". For standard keyboards, like a 60%, "master" is just a regular layout, in split configurations it is in fact "standalone", it's a single test layout with no layers or any special keys that's used to test that your hardware works fine (every key does register).
 
-### Building Bluemicro
+**Building Bluemicro**
 
 * Install and run Arduino IDE from https://www.arduino.cc/
 * Open Preferences->Additional Boards Manager URLs, paste url: https://adafruit.github.io/arduino-board-index/package_adafruit_index.json
@@ -201,7 +201,7 @@ void setup() {
     digitalWrite(POWER_PIN, 0); // enable power (0-enable, 1-disable)
 ```
 
-### Bluemicro Issues
+**Bluemicro Issues**
 
 If the board doesn't connect you probably need to disable external crystal (XTAL, see nRFMicro configuration above).
 
@@ -214,7 +214,7 @@ Building in Arduino IDE is a killer feature no doubt (also built in DFU uploadin
 
 Adding includes to `firmware.ino` probably could be better (could also select hardware configuration there), maybe even use a local config.h so one could contribute keymaps and build things in IDE without altering the repository (not implemented).
 
-### Bluemicro Videos
+**Bluemicro Videos**
 
 **Installing and Testing Arduino IDE for BlueMicro Firmware**
 
@@ -222,7 +222,7 @@ Adding includes to `firmware.ino` probably could be better (could also select ha
 
 More videos: https://www.youtube.com/channel/UCFpGp4hHe03nvF9c8_gF_jA
 
-### Bluemicro Mass Storage
+**Bluemicro Mass Storage**
 
 It would be cool to read JSON-formatted layouts from MSC (Mass Storage Class, aka USB drive). My take on that (in progress):
 
