@@ -1,11 +1,3 @@
-### nRF52840 Core Board
-
-Something obscure from the seller of Supermini ICBuy. Costs the same as Supermini nRF52840. Claims to support ZMK (NRF52840 Core, Bluetooth module with ZMK support Tool IO Full Lead Out). Untested.
-
-* https://aliexpress.com/item/1005006208113251.html 
-
-![nRF52840 Core Board](https://github.com/joric/nrfmicro/assets/852547/07433f05-5788-4d1a-8ed6-2a2e57a55c14)
-
 ### E73
 #### E73-2G4M08S1C
 
