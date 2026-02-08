@@ -1,5 +1,3 @@
-## Adapters
-
 ### UART Bluetooth HID Adapters
 
 UART means you can control them from QMK as daughter modules to the wired controller. They understand a set of modem-like commands sent via the standard terminal (you just need a couple of free GPIO pins), handle Bluetooth pairing and send key codes via the Bluetooth HID protocol.
