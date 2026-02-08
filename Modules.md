@@ -159,6 +159,23 @@ Video:
 
 [![World's smallest keyboard](http://img.youtube.com/vi/zbrPOiaEOTg/0.jpg)](https://www.youtube.com/watch?v=zbrPOiaEOTg)
 
+## UART Modules
+
+UART means you can control them from QMK as daughter modules to the wired controller. They understand a set of modem-like commands sent via the standard terminal (you just need a couple of free GPIO pins), handle Bluetooth pairing and send key codes via the Bluetooth HID protocol.
+
+* QMK-compatible modules: https://beta.docs.qmk.fm/using-qmk/hardware-features/feature_bluetooth
+* Turning HC-06 into RN-42 Bluetooth 2.0 HID module: https://imgur.com/a/1LHSR
+* Turning HM-10, HM-11 into Bluetooth 4.0 HID modules: https://imgur.com/a/KWmz6
+* Turning NRF51822 into Bluetooth 4.0 HID module: https://imgur.com/a/ej9hD 
+
+### Adafruit Bluefruit LE UART
+
+It's probably also possible to use Adafruit Bluefruit LE UART Friend HID firmare for nRF51822:
+
+* https://github.com/adafruit/Adafruit_BluefruitLE_Firmware
+* https://learn.adafruit.com/introducing-the-adafruit-bluefruit-le-uart-friend/software
+* https://learn.adafruit.com/introducing-the-adafruit-bluefruit-le-uart-friend/hidkeyboard
+
 ### Comparison table
 
 A brief comparison of nRF52840 modules from Alibaba sorted by the width of their smallest module with antenna and certs (smw), ssmw is the same but with side pins (taken from [here](https://discord.com/channels/719497620560543766/763848253996793856/778238401324908574)).
