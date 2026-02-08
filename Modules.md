@@ -1,7 +1,6 @@
 ## NRF52
 
-### E73
-#### E73-2G4M08S1C
+### E73-2G4M08S1C
 
 Used in nRFMicro, nRF52840-based, 13x18mm (13mm is a maximal possible width for Pro Micro), sells for $5-$7 (sometimes can be found for $3.50 and $3.20 even). 30 free GPIOs including XL1/XL2.
 
@@ -13,7 +12,7 @@ Used in nRFMicro, nRF52840-based, 13x18mm (13mm is a maximal possible width for 
 
 ![E73-2G4M08S1C Pinout](https://i.imgur.com/E21XkfW.jpg)
 
-#### E73-2G4M08S1CX
+### E73-2G4M08S1CX
 
 E73-2G4M08S1CX schematic (with the IPEX antenna) is IDENTICAL. Does not need an extra XTAL or anything.
 
@@ -22,7 +21,7 @@ E73-2G4M08S1CX schematic (with the IPEX antenna) is IDENTICAL. Does not need an 
 
 ![image](https://ae01.alicdn.com/kf/H73ff409da4ef4fea98f6712694ec5557B/nRF52840-Bluetooth-Module-2-4GHz-8-dBm-E73-2G4M08S1CX-Ebyte-SMD-RF-Modules.jpg)
 
-#### E73-2G4M08S1E
+### E73-2G4M08S1E
 
 nRF52833-based (half the Flash, so no Python). Lacks pin 1.11 so it's not 100% compatible. Also no DCCH so no HV mode. Other changes for nRF52833 module is that 1.10 is now 0.25 (blue led) and 1.13 is now 1.05 (standard gpio).
 
