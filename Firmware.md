@@ -178,8 +178,6 @@ You can't just replace `pca10056` with `feather52840sense`, `cplaynrf52840` or `
     ...
 ```
 
-#### Misc
-
 * To blink with nRFMicro's onboard LED on start put this into `firmware_main.cpp`:
 
 ```cpp
