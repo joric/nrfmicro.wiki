@@ -149,6 +149,16 @@ Something obscure from the seller of Supermini ICBuy. Costs the same as Supermin
 
 ![nRF52840 Core Board](https://github.com/joric/nrfmicro/assets/852547/07433f05-5788-4d1a-8ed6-2a2e57a55c14)
 
+### CC254x
+
+You can unofficially (licensing is expensive) code/program a keyboard using CC245x modules (same as used in HM-10/HM-11).
+
+* World's smallest keyboard: https://github.com/joric/cc2540-keyboard
+
+Video:
+
+[![World's smallest keyboard](http://img.youtube.com/vi/zbrPOiaEOTg/0.jpg)](https://www.youtube.com/watch?v=zbrPOiaEOTg)
+
 ### Comparison table
 
 A brief comparison of nRF52840 modules from Alibaba sorted by the width of their smallest module with antenna and certs (smw), ssmw is the same but with side pins (taken from [here](https://discord.com/channels/719497620560543766/763848253996793856/778238401324908574)).
