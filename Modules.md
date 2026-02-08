@@ -171,7 +171,7 @@ UART means you can control them from QMK as daughter modules to the wired contro
 * Turning HM-10, HM-11 into Bluetooth 4.0 HID modules: https://imgur.com/a/KWmz6
 * Turning NRF51822 into Bluetooth 4.0 HID module: https://imgur.com/a/ej9hD 
 
-### Adafruit Bluefruit LE UART
+### Adafruit Bluefruit LE
 
 It's probably also possible to use Adafruit Bluefruit LE UART Friend HID firmare for nRF51822:
 
