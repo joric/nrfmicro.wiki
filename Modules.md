@@ -168,3 +168,6 @@ Dingcheng|50000	|96	|39	|4.9	|96.5	|13	|13
 Raytac	|-	|-	|-	|-	|-	|10.5	|-
 ShenzhenWireless-Tag|3000|9|2|5|96.2	        |18.4   |18.4
 
+## References
+
+* https://www.nordicsemi.com/Software-and-tools/3rd-Party/3rd-party-modules
