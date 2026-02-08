@@ -930,6 +930,14 @@ A module that reuses M2-connectors. Not compatible with an actual M2 as it doesn
 
 ![image](https://github.com/joric/nrfmicro/assets/852547/f516d37b-f1a9-46e1-b18b-4b27d360fd81)
 
+### nRF52840 Core Board
+
+Something obscure from the seller of Supermini ICBuy. Costs the same as Supermini nRF52840. Claims to support ZMK (NRF52840 Core, Bluetooth module with ZMK support Tool IO Full Lead Out). Untested.
+
+* https://aliexpress.com/item/1005006208113251.html 
+
+![nRF52840 Core Board](https://github.com/joric/nrfmicro/assets/852547/07433f05-5788-4d1a-8ed6-2a2e57a55c14)
+
 ## Modules
 
 Moved to [[Modules]].
