@@ -137,16 +137,6 @@ Something obscure from the seller of Supermini ICBuy. Costs the same as Supermin
 
 ![nRF52840 Core Board](https://github.com/joric/nrfmicro/assets/852547/07433f05-5788-4d1a-8ed6-2a2e57a55c14)
 
-### CC254x
-
-You can unofficially (licensing is expensive) code/program a keyboard using CC245x modules (same as used in HM-10/HM-11).
-
-* World's smallest keyboard: https://github.com/joric/cc2540-keyboard
-
-Video:
-
-[![World's smallest keyboard](http://img.youtube.com/vi/zbrPOiaEOTg/0.jpg)](https://www.youtube.com/watch?v=zbrPOiaEOTg)
-
 ### SparkFun Artemis Module
 
 An interesting module by SparkFun (NOT nRF52840-based, just Cortex-M4F with BLE 5.0). No hardware USB so it kind of sucks a little bit. All breakout boards are UART/CH340-only.
@@ -159,6 +149,16 @@ _We did it, everyone! SparkFun’s Artemis Module has earned approval from the F
 * https://learn.sparkfun.com/tutorials/designing-with-the-sparkfun-artemis/all
 
 ![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/9/0/9/Artemis-Footprint.jpg)
+
+### CC254x
+
+You can unofficially (licensing is expensive) code/program a keyboard using CC245x modules (same as used in HM-10/HM-11).
+
+* World's smallest keyboard: https://github.com/joric/cc2540-keyboard
+
+Video:
+
+[![World's smallest keyboard](http://img.youtube.com/vi/zbrPOiaEOTg/0.jpg)](https://www.youtube.com/watch?v=zbrPOiaEOTg)
 
 ## Misc
 
