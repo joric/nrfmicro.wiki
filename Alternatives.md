@@ -930,53 +930,6 @@ A module that reuses M2-connectors. Not compatible with an actual M2 as it doesn
 
 ![image](https://github.com/joric/nrfmicro/assets/852547/f516d37b-f1a9-46e1-b18b-4b27d360fd81)
 
-## Misc
-
-### STM32WB55
-
-Not a board, but rather an STM32 microcontroller with BLE/ZigBee/Thread/802.15.4 support.
-
-Two cores: Cortex-M4 (64 Mhz) and Cortex-M0+ (radio, 32 Mhz), USB, 1M Flash, 256Kb RAM.
-
-* https://www.st.com/en/microcontrollers-microprocessors/stm32wb-series.html
-* https://www.aliexpress.com/item/32989918160.html ($62 for P-NUCLEO-WB55 SDK).
-
-Not widely available but have a higher chance to be merged into QMK (better licence than Nordic). Not QMK firmware tested. (Upd. Nope, not gonna happen, firmware blob license appears to be even funkier than Nordic's).
-
-### CH582
-
-* https://www.reddit.com/r/ErgoMechKeyboards/comments/16ufrsv/what_is_the_cheapest_wirelessbt_build_assuming/
-* https://github.com/O-H-M2/qmk_port_ch582
-
-_QMK has a CH582 port! It has BLE and there's a dev board for it on Aliexpress for about 2 bucks. That is, if you're willing to experiment since, as far as I'm aware, no keyboard has been designed with it and there's not a lot of users yet._
-
-Also check out the dev board for this thing, it's Pro Micro sized, has USB-C but costs less than $2.
-
-* https://aliexpress.com/item/1005004784988010.html
-
-ZMK does not support them yet but there's some early Zephyr work for a similar SoC (CH56x):
-
-* https://github.com/zephyrproject-rtos/zephyr/pull/64472
-
-Last I looked, datasheets were basically "sorry, not documented" on the registers for BLE hardware. And 32KB of RAM on the CH582F would definitely be a challenge.
-
-Seems like the WCH Bluetooth stack is supplied as a binary blob
-
-* https://github.com/openwch/ch583/tree/main/EVT/EXAM/BLE/LIB
-
-and various [functions](https://github.com/openwch/ch583/blob/main/EVT/EXAM/BLE/LIB/CH58xBLE_ROM.h#L4213) are just calls to the blob at some [address](https://github.com/openwch/ch583/blob/main/EVT/EXAM/BLE/LIB/CH58xBLE_ROM.h#L2539).
-
-Also check out FAK firmware (reddit):
-
-* https://www.reddit.com/r/ErgoMechKeyboards/comments/18p99d9/fak_firmware_adds_macros_sticky_mods_mouse_keys/
-
-Also there is another firmware for WCH's low cost CH582 (see [#82](https://github.com/joric/nrfmicro/issues/82)):
-
-* https://github.com/rgoulter/smart-keymap/tree/master/firmware/ch58x-ble-hid-keyboard-c
-* keyboard using the CH582 (WeAct's core board): https://github.com/rgoulter/keyboard-labs/releases/tag/wabble-60-rev2024.2
-* Example keymap (including layering, tap-holds, chords): https://github.com/rgoulter/smart-keymap/blob/master/tests/ncl/keymap-60key-rgoulter/keymap.ncl
-
-
 ## Modules
 
 Moved to [[Modules]].
