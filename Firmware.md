@@ -107,7 +107,7 @@ For split keyboards just use "left" as master and "right" as slave.  There are u
 * Open Preferences->Additional Boards Manager URLs, paste url: https://adafruit.github.io/arduino-board-index/package_adafruit_index.json
 * Open Tools->Board->Boards Manager, Search for "nrf", find "Adafruit nRF52 by Adafruit", hit "Install". Select Tools->Board->Nordic nRF52840DK (PC10056). If there's no board, make sure json is not blocked by the provider, rehost if needed.
 
-#### Building from Arduino IDE
+**Building from Arduino IDE**
 
 Open the `BlueMicro_BLE\firmware\firmware.ino` file in Arduino IDE, then:
 
@@ -131,7 +131,7 @@ To make firmwares for left and right halves just edit `keyboard_config.h` and re
 // CHANGE THIS FOR THE KEYBOARD TO MATCH WHAT IS BEING FLASHED. OPTIONS: LEFT  RIGHT  MASTER
 ```
 
-#### Building from command line
+**Building from command line**
 
 This script is supposed to run from the Bluemicro root. You have to specify keyboard name and role (left/right).
 
@@ -154,8 +154,6 @@ if not exist e:\ goto :loop
 timeout 1
 copy flash.uf2 e:\
 ```
-
-### nRFMicro configuration
 
 Required:
 
@@ -205,11 +203,7 @@ void setup() {
 
 ### Bluemicro Issues
 
-#### Bluetooth
-
 If the board doesn't connect you probably need to disable external crystal (XTAL, see nRFMicro configuration above).
-
-#### Build system
 
 Building in Arduino IDE is a killer feature no doubt (also built in DFU uploading), but if you're using Arduino IDE, you have to copy  keyboard files to the main folder (this the official way for now, so don't blame me on that). Copying doesn't seem too convenient, you also have to compile twice, for left and right halves, use this define in `keyboard_config.h`:
 
@@ -220,7 +214,7 @@ Building in Arduino IDE is a killer feature no doubt (also built in DFU uploadin
 
 Adding includes to `firmware.ino` probably could be better (could also select hardware configuration there), maybe even use a local config.h so one could contribute keymaps and build things in IDE without altering the repository (not implemented).
 
-### Videos
+### Bluemicro Videos
 
 **Installing and Testing Arduino IDE for BlueMicro Firmware**
 
@@ -228,7 +222,7 @@ Adding includes to `firmware.ino` probably could be better (could also select ha
 
 More videos: https://www.youtube.com/channel/UCFpGp4hHe03nvF9c8_gF_jA
 
-### Mass Storage
+### Bluemicro Mass Storage
 
 It would be cool to read JSON-formatted layouts from MSC (Mass Storage Class, aka USB drive). My take on that (in progress):
 
