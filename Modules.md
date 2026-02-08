@@ -160,7 +160,9 @@ _We did it, everyone! SparkFun’s Artemis Module has earned approval from the F
 
 ![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/9/0/9/Artemis-Footprint.jpg)
 
-### UART Modules
+### Misc
+
+#### UART Modules
 
 UART means you can control them from QMK as daughter modules to the wired controller. They understand a set of modem-like commands sent via the standard terminal (you just need a couple of free GPIO pins), handle Bluetooth pairing and send key codes via the Bluetooth HID protocol.
 
@@ -168,6 +170,8 @@ UART means you can control them from QMK as daughter modules to the wired contro
 * Turning HC-06 into RN-42 Bluetooth 2.0 HID module: https://imgur.com/a/1LHSR
 * Turning HM-10, HM-11 into Bluetooth 4.0 HID modules: https://imgur.com/a/KWmz6
 * Turning NRF51822 into Bluetooth 4.0 HID module: https://imgur.com/a/ej9hD 
+
+##### Adafruit Bluefruit LE UART
 
 It's probably also possible to use Adafruit Bluefruit LE UART Friend HID firmare for nRF51822:
 
