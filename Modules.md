@@ -1,4 +1,4 @@
-## Standalone
+## NRF52-based
 
 ### E73
 #### E73-2G4M08S1C
