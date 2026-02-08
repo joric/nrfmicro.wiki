@@ -162,6 +162,8 @@ _We did it, everyone! SparkFun’s Artemis Module has earned approval from the F
 
 ## Misc
 
+### UART Modules
+
 UART means you can control them from QMK as daughter modules to the wired controller. They understand a set of modem-like commands sent via the standard terminal (you just need a couple of free GPIO pins), handle Bluetooth pairing and send key codes via the Bluetooth HID protocol.
 
 * QMK-compatible modules: https://beta.docs.qmk.fm/using-qmk/hardware-features/feature_bluetooth
