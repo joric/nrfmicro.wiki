@@ -376,11 +376,11 @@ outputs:
   - 24G
 ```
 
-## Dongles
+### Dongles
 
 ZMK Supports Dongle scheme for 3 controllers (host + 2 halves). It's a little bit more battery friendly (up to a month on a 100 mAh) than a battery-powered BT host (up to 7 days).
 
-### Prospector
+#### Prospector
 
 For the dongle you can just use SuperMini with an USB-C pigtail and/or 3D-print a case.
 
@@ -402,7 +402,7 @@ There is also a Pro Micro-sized prospector case in case you don't want to buy a 
 
 ![image](https://github.com/user-attachments/assets/248d60fa-54df-459c-a068-42ab04de535a)
 
-### Cygnus
+#### Cygnus
 
 A case in a shape of a vintage Apple Macintosh.
 
@@ -416,7 +416,7 @@ Hardware:
 
 ![cygnus_dongle](https://github.com/user-attachments/assets/b2b4f4ed-c5ca-485e-9648-35becb88ed25)
 
-### Other Dongles
+#### Other Dongles
 
 A bunch of similar-looking dongles with mounting holes and wiring for a reset button, OLED screen and and a 3D printed case.
 
@@ -446,7 +446,7 @@ Front | Back
 ---|---
 ![image](https://github.com/user-attachments/assets/a135bb52-501e-4c1f-82c9-b10e02cc4def) | ![image](https://github.com/user-attachments/assets/0ac4cc47-8ac0-4f62-a997-0b913f00feb1)
 
-## UART Adapters
+### UART Adapters
 
 UART means you can control them from QMK as daughter modules to the wired controller. They understand a set of modem-like commands sent via the standard terminal (you just need a couple of free GPIO pins), handle Bluetooth pairing and send key codes via the Bluetooth HID protocol.
 
@@ -455,7 +455,7 @@ UART means you can control them from QMK as daughter modules to the wired contro
 * Turning HM-10, HM-11 into Bluetooth 4.0 HID modules: https://imgur.com/a/KWmz6
 * Turning NRF51822 into Bluetooth 4.0 HID module: https://imgur.com/a/ej9hD 
 
-### Adafruit Bluefruit LE UART
+#### Adafruit Bluefruit LE UART
 
 It's probably also possible to use Adafruit Bluefruit LE UART Friend HID firmare for nRF51822:
 
