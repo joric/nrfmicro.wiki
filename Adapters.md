@@ -132,16 +132,6 @@ Arrived on Aliepress in Oct 2023. Pretty small size. Costs about $20.
 
 ![photo_2023-10-22_07-25-53](https://github.com/joric/nrfmicro/assets/852547/ae72fe05-1a27-4c7d-b844-87fe6418a212)
 
-### CC254x
-
-You can unofficially (licensing is expensive) code/program a keyboard using CC245x modules (same as used in HM-10/HM-11).
-
-* World's smallest keyboard: https://github.com/joric/cc2540-keyboard
-
-Video:
-
-[![World's smallest keyboard](http://img.youtube.com/vi/zbrPOiaEOTg/0.jpg)](https://www.youtube.com/watch?v=zbrPOiaEOTg)
-
 ### HHKB Pro 2
 
 #### HHKB Pro 2 Pro Micro Mod
