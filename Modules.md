@@ -1,4 +1,4 @@
-## NRF52-based
+## NRF52
 
 ### E73
 #### E73-2G4M08S1C
@@ -161,8 +161,6 @@ UART means you can control them from QMK as daughter modules to the wired contro
 * Turning HC-06 into RN-42 Bluetooth 2.0 HID module: https://imgur.com/a/1LHSR
 * Turning HM-10, HM-11 into Bluetooth 4.0 HID modules: https://imgur.com/a/KWmz6
 * Turning NRF51822 into Bluetooth 4.0 HID module: https://imgur.com/a/ej9hD 
-
-#### CC254x
 
 You can unofficially (licensing is expensive) code/program a keyboard using CC245x modules (same as used in HM-10/HM-11).
 
