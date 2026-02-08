@@ -436,20 +436,3 @@ Front | Back
 ---|---
 ![image](https://github.com/user-attachments/assets/a135bb52-501e-4c1f-82c9-b10e02cc4def) | ![image](https://github.com/user-attachments/assets/0ac4cc47-8ac0-4f62-a997-0b913f00feb1)
 
-### UART Adapters
-
-UART means you can control them from QMK as daughter modules to the wired controller. They understand a set of modem-like commands sent via the standard terminal (you just need a couple of free GPIO pins), handle Bluetooth pairing and send key codes via the Bluetooth HID protocol.
-
-* QMK-compatible modules: https://beta.docs.qmk.fm/using-qmk/hardware-features/feature_bluetooth
-* Turning HC-06 into RN-42 Bluetooth 2.0 HID module: https://imgur.com/a/1LHSR
-* Turning HM-10, HM-11 into Bluetooth 4.0 HID modules: https://imgur.com/a/KWmz6
-* Turning NRF51822 into Bluetooth 4.0 HID module: https://imgur.com/a/ej9hD 
-
-#### Adafruit Bluefruit LE UART
-
-It's probably also possible to use Adafruit Bluefruit LE UART Friend HID firmare for nRF51822:
-
-* https://github.com/adafruit/Adafruit_BluefruitLE_Firmware
-* https://learn.adafruit.com/introducing-the-adafruit-bluefruit-le-uart-friend/software
-* https://learn.adafruit.com/introducing-the-adafruit-bluefruit-le-uart-friend/hidkeyboard
-
