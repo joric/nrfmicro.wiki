@@ -46,7 +46,7 @@ See Instructions on how to configure ZMK to work with nrf52833.
 
 #### HHKB Pro 2
 
-See https://github.com/joric/nrfmicro/wiki/Alternatives#hhkb-pro-2
+See https://github.com/joric/nrfmicro/wiki/Adapters#hhkb-pro-2
 
 #### Displays
 
