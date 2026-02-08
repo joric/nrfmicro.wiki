@@ -149,6 +149,15 @@ Something obscure from the seller of Supermini ICBuy. Costs the same as Supermin
 
 ![nRF52840 Core Board](https://github.com/joric/nrfmicro/assets/852547/07433f05-5788-4d1a-8ed6-2a2e57a55c14)
 
+## UART Modules
+
+UART means you can control them from QMK as daughter modules to the wired controller. They understand a set of modem-like commands sent via the standard terminal (you just need a couple of free GPIO pins), handle Bluetooth pairing and send key codes via the Bluetooth HID protocol.
+
+* QMK-compatible modules: https://beta.docs.qmk.fm/using-qmk/hardware-features/feature_bluetooth
+* Turning HC-06 into RN-42 Bluetooth 2.0 HID module: https://imgur.com/a/1LHSR
+* Turning HM-10, HM-11 into Bluetooth 4.0 HID modules: https://imgur.com/a/KWmz6
+* Turning NRF51822 into Bluetooth 4.0 HID module: https://imgur.com/a/ej9hD 
+
 ### CC254x
 
 You can unofficially (licensing is expensive) code/program a keyboard using CC245x modules (same as used in HM-10/HM-11).
@@ -158,15 +167,6 @@ You can unofficially (licensing is expensive) code/program a keyboard using CC24
 Video:
 
 [![World's smallest keyboard](http://img.youtube.com/vi/zbrPOiaEOTg/0.jpg)](https://www.youtube.com/watch?v=zbrPOiaEOTg)
-
-## UART Modules
-
-UART means you can control them from QMK as daughter modules to the wired controller. They understand a set of modem-like commands sent via the standard terminal (you just need a couple of free GPIO pins), handle Bluetooth pairing and send key codes via the Bluetooth HID protocol.
-
-* QMK-compatible modules: https://beta.docs.qmk.fm/using-qmk/hardware-features/feature_bluetooth
-* Turning HC-06 into RN-42 Bluetooth 2.0 HID module: https://imgur.com/a/1LHSR
-* Turning HM-10, HM-11 into Bluetooth 4.0 HID modules: https://imgur.com/a/KWmz6
-* Turning NRF51822 into Bluetooth 4.0 HID module: https://imgur.com/a/ej9hD 
 
 ### Adafruit Bluefruit LE UART
 
