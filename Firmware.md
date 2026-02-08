@@ -70,23 +70,7 @@ Update: Keyboard Minimalists ran ZMK touchpad and trackball, links to discord (j
 
 #### Dongles
 
-Moved to [[Alternatives#dongles]].
-
-## RMK
-
-RMK is a feature-rich keyboard firmware library written in Rust.
-
-* https://github.com/haobogu/rmk
-* https://www.reddit.com/r/ErgoMechKeyboards/comments/1gfam47/rmk_a_keyboard_firmware_written_in_rust_just/
-* https://www.reddit.com/r/rust/comments/1dfnoev/rmk_hits_020/
-
-## QMK
-
-See https://github.com/joric/qmk/wiki
-
-## KMK
-
-See [[Circuitpython]].
+Moved to [[Adapters#dongles]].
 
 ## Bluemicro
 
@@ -229,6 +213,22 @@ It would be cool to read JSON-formatted layouts from MSC (Mass Storage Class, ak
 * https://gist.github.com/joric/d04f43a42ad788fde368b36181be3977
 
 I was under impression I could just implement write/read memory location in msc handlers but apparently there's much more than that. It kind of works though (saves and loads data from the internal filesystem) but it doesn't modify FAT entries properly. Still could work with a couple of predefined filenames.
+
+## RMK
+
+RMK is a feature-rich keyboard firmware library written in Rust.
+
+* https://github.com/haobogu/rmk
+* https://www.reddit.com/r/ErgoMechKeyboards/comments/1gfam47/rmk_a_keyboard_firmware_written_in_rust_just/
+* https://www.reddit.com/r/rust/comments/1dfnoev/rmk_hits_020/
+
+## QMK
+
+See https://github.com/joric/qmk/wiki
+
+## KMK
+
+See [[Circuitpython]].
 
 ## References
 
