@@ -289,7 +289,7 @@ You can also try to finish my nrf51 QMK fork for nRF51822 MCUs but it never gets
 
 ### RF Receiver
 
-DISCLAIMER: I do not recommend any of that, there's [[ZMK]] dongle setup (nRF52-based) if you want a receiver for some reason.
+DISCLAIMER: I do not recommend any of that, there's ZMK dongle setup (nRF52-based) if you want a receiver for some reason.
 
 * The Unifying Receiver uses nRF24LU1+ (single chip solution for compact USB dongles, 8051-based CPU with 16/32 kB FLASH, 512b RAM). It is possible to flash custom firmware on it, rendering it incompatible with Logitech devices.
 * It is possible to communicate with nRF24LU1+ via Enhanced ShockBurst (ESB) protocol using nRF52832 chip (e.g. MX Master Mouse): https://devzone.nordicsemi.com/f/nordic-q-a/13878/any-advice-for-nrf52832-to-nrf24l01-communication
