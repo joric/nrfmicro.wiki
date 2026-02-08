@@ -141,6 +141,14 @@ _We did it, everyone! SparkFun’s Artemis Module has earned approval from the F
 
 ![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/9/0/9/Artemis-Footprint.jpg)
 
+### nRF52840 Core Board
+
+Something obscure from the seller of Supermini ICBuy. Costs the same as Supermini nRF52840. Claims to support ZMK (NRF52840 Core, Bluetooth module with ZMK support Tool IO Full Lead Out). Untested.
+
+* https://aliexpress.com/item/1005006208113251.html 
+
+![nRF52840 Core Board](https://github.com/joric/nrfmicro/assets/852547/07433f05-5788-4d1a-8ed6-2a2e57a55c14)
+
 ### Comparison table
 
 A brief comparison of nRF52840 modules from Alibaba sorted by the width of their smallest module with antenna and certs (smw), ssmw is the same but with side pins (taken from [here](https://discord.com/channels/719497620560543766/763848253996793856/778238401324908574)).
