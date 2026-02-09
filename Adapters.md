@@ -411,14 +411,6 @@ You can also buy a 3d-printed one on Aliexpress (Fallbreeze Store), ready to go:
 
 ![Sbed8deba571647b199ec6205997e4890S](https://github.com/user-attachments/assets/fe9ed1e2-de7c-4b39-b505-fb161a86ddbb)
 
-You can also try looking for other small size nrf52840 adapters on Aliexpress, akin to the official [nRF52840 Dongle](#nrf52840-dongle):
+You can also try looking for other small size nrf52840 adapters on Aliexpress, akin to the official nRF52840 Dongle.
 
-* https://aliexpress.ru/item/1005008309319599.html Dongle-shaped NRF52840 Bluetooth 5.3 adapter
-* https://www.aliexpress.com/item/1005004744954818.html
-* https://www.aliexpress.com/item/32950640108.html
-* https://www.aliexpress.com/item/1005006390144104.html
-
-Front | Back
----|---
-![image](https://github.com/user-attachments/assets/a135bb52-501e-4c1f-82c9-b10e02cc4def) | ![image](https://github.com/user-attachments/assets/0ac4cc47-8ac0-4f62-a997-0b913f00feb1)
-
+* https://aliexpress.com/wholesale?SearchText=nrf52840+dongle
