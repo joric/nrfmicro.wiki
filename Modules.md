@@ -6,7 +6,7 @@ Many older modules have UART-controlled HID firmware. UART means you can use the
 * Turning NRF51822 into Bluetooth 4.0 HID module: https://imgur.com/a/ej9hD 
 * You can also try Adafruit Bluefruit LE UART Friend firmware for nRF51-based boards.
 
-NRF52-based modules are usually standalone and use ZMK firmware.
+NRF52-based modules are usually standalone (they don't need STM32 or Atmega32u4 for MCU) and use ZMK firmware.
 
 ## NRF52
 
