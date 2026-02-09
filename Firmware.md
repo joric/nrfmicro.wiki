@@ -72,8 +72,6 @@ Update: Keyboard Minimalists ran ZMK touchpad and trackball, links to discord (j
 
 ## Bluemicro
 
-This article is about (nRFMicro-compatible) Bluemicro **firmware**. Read about Bluemicro **hardware** in the [[Alternatives]] article.
-
 **Bluemicro Repository**
 
 This is Adafruit nRF52 Arduino package-based firmware. You can build it either with build script or with Arduino IDE.
