@@ -166,6 +166,10 @@ You can unofficially (licensing is expensive) code/program a keyboard using CC24
 
 * World's smallest keyboard: https://github.com/joric/cc2540-keyboard
 
+It uses a tiny RF-BM-S02 module.
+
+![](https://github.com/user-attachments/assets/676b5849-e6f0-4fb3-bd2e-fcf493ba70b3)
+
 Video:
 
 [![World's smallest keyboard](http://img.youtube.com/vi/zbrPOiaEOTg/0.jpg)](https://www.youtube.com/watch?v=zbrPOiaEOTg)
