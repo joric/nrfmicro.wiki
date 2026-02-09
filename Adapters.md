@@ -274,19 +274,6 @@ board|receiver front|receiver back
 
 Looks like they never managed to solder BT module to the [existing spot](https://imgur.com/a/1LP15OS) and make it work. Too much reverse engineering.
 
-### Bluetosis
-
-Written by me. Not a hardware but rather nRF51822 firmware that supports both Bluetooth host and RF (Gazell) protocol. True wireless, supports custom RF receiver as well. **You can switch between Bluetooth and RF protocol in real time.** Originally written for Mitosis, hence the name. Left half is RF, right half is BT+RF. Does NOT support 24l01+ (Gazell only supported in nRF5x). Very early, experimental stage. Does not support keyboard matrix, direct pin only.
-
-* https://github.com/joric/bluetosis
-* https://github.com/joric/bluetosis/wiki
-
-You can also try to finish my nrf51 QMK fork for nRF51822 MCUs but it never gets into upstream because QMK is shit scared of Nordic licensing terms.
-
-* https://github.com/joric/qmk/wiki/nrf5x
-
-![bluetosis](https://repository-images.githubusercontent.com/144367289/d28ddb00-1761-11ea-96f8-3e8996c8989d)
-
 ### RF Receiver
 
 DISCLAIMER: I do not recommend any of that, there's ZMK dongle setup (nRF52-based) if you want a receiver for some reason.
