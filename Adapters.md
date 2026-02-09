@@ -274,9 +274,7 @@ board|receiver front|receiver back
 
 Looks like they never managed to solder BT module to the [existing spot](https://imgur.com/a/1LP15OS) and make it work. Too much reverse engineering.
 
-## Experimental
-
-### RF Receiver
+### RF Receivers
 
 DISCLAIMER: I do not recommend any of that, there's ZMK dongle setup (nRF52-based) if you want a receiver for some reason.
 
