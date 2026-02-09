@@ -11,7 +11,7 @@ Duplex serial is supported since [#2766](https://github.com/zmkfirmware/zmk/pull
 
 <details>
 
-<summary>Supports custom dongles, (USB-powered central), so you can save on battery (click to expand)</summary>
+<summary>Supports custom dongles (USB-powered central), so you can save on battery (click to expand)</summary>
 
 ### Dongles
 
