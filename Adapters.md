@@ -274,7 +274,9 @@ board|receiver front|receiver back
 
 Looks like they never managed to solder BT module to the [existing spot](https://imgur.com/a/1LP15OS) and make it work. Too much reverse engineering.
 
-### RF Receivers
+## Dongles
+
+### RF Dongles
 
 DISCLAIMER: I do not recommend any of that, there's ZMK dongle setup (nRF52-based) if you want a receiver for some reason.
 
@@ -352,7 +354,7 @@ outputs:
   - ble
   - 24G
 ```
-### Dongles
+### ZMK Dongles
 
 ZMK Supports Dongle scheme for 3 controllers (host + 2 halves). It's a little bit more battery friendly (up to a month on a 100 mAh) than a battery-powered BT host (up to 7 days).
 
