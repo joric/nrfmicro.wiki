@@ -944,6 +944,87 @@ A module that reuses M2-connectors. Not compatible with an actual M2 as it doesn
 
 ![image](https://github.com/joric/nrfmicro/assets/852547/f516d37b-f1a9-46e1-b18b-4b27d360fd81)
 
+### RF Receiver
+
+DISCLAIMER: I do not recommend any of that, there's ZMK dongle setup (nRF52-based) if you want a receiver for some reason.
+
+* The Unifying Receiver uses nRF24LU1+ (single chip solution for compact USB dongles, 8051-based CPU with 16/32 kB FLASH, 512b RAM). It is possible to flash custom firmware on it, rendering it incompatible with Logitech devices.
+* It is possible to communicate with nRF24LU1+ via Enhanced ShockBurst (ESB) protocol using nRF52832 chip (e.g. MX Master Mouse): https://devzone.nordicsemi.com/f/nordic-q-a/13878/any-advice-for-nrf52832-to-nrf24l01-communication
+* **New!** There's a reverse-engineered Logitech-compatible firmware that works with the unmodified Logitech Unifying receiver: https://github.com/bilogic/logitech-unifying-device (uses ESP8266, NRF24L01+ and a 5v power board)
+
+#### Spindle
+
+A guy named [Spindle](https://www.reddit.com/user/_spindle) managed to flash unifying reciever (nRF24LU1+) with his own [TMK fork](https://github.com/ahtn/tmk_keyboard/tree/wireless/keyboard/split_keyboard). For the keyboard halves he used two 24l01+ and two 328p's as GPIO extenders for the keyboard matrix.
+
+* https://www.reddit.com/r/MechanicalKeyboards/comments/57vf0w/photos_i_got_my_split_wireless_build_to_run_off_a/
+* https://www.reddit.com/r/MechanicalKeyboards/comments/4r13ab/modification_my_3way_split_keyboard_setup/
+* https://imgur.com/a/obCG2 (more pictures)
+* https://github.com/ahtn/tmk_keyboard/tree/wireless/keyboard/split_keyboard
+
+![image](https://external-preview.redd.it/e8GlBaCFuiRSTHX2nTZzSc8Gj6CJJBHda-gshYcPR0A.jpg?width=995&auto=webp&s=99dc55541627699d87bea8561e82d6f19d6c48cd)
+
+#### Unigo66
+
+There also were DIY attempts such as Unigo66. They used two Unifying receivers plugged in something like Hasu usb2usb adapter (Atmega32U4 + MAX3421e + USB hub) for the receiver part and two Logitech k230 (cheapest Unifying keyboards on the market, about $25 each) broken and looted for the transmitter part.
+
+* https://geekhack.org/index.php?topic=97565 [GB] UniGo66 - The Ultimate Wireless Ergo
+
+Unigo66 front view | Unigo66 PCB
+---|---
+![unigo-66](https://user-images.githubusercontent.com/852547/145695083-8cf41c85-c9a7-4ae6-b4cb-57af4d5703b8.jpg)|![unigo66](https://user-images.githubusercontent.com/852547/175961348-04cb65c0-36d3-40ee-93a8-5b0ec202fa20.jpg)
+
+Since Unigo66 was made/sold in 2018/2019 before the articles about nRF24LE1 firmware dump came out, I tend to believe they resoldered the original chips from the donor Logitech keyboards.
+
+* https://hackaday.com/2021/06/04/an-exercise-in-firmware-dumping-with-the-greatfet (dumping nRF24LE1)
+* https://jamchamb.net/2021/05/29/dumping-k360-firmware.html
+
+Video (This wireless split is wireless junk): https://youtu.be/pcNMLgUGfqg
+
+[![](http://img.youtube.com/vi/pcNMLgUGfqg/hqdefault.jpg)](https://youtu.be/pcNMLgUGfqg)
+
+TL;DR: it didn't go well, there were complaints about reception and signal interference. Ergonomics also was questionnable.
+
+<details>
+<summary>Unigo66 vs Ergodox (picture)</summary>
+
+![Unigo66-thumbs](https://user-images.githubusercontent.com/852547/175958716-6ab9d136-9dd3-4a20-9eb2-131c705102ab.jpg)
+
+</details>
+
+#### WCorne
+
+WCorne 2.4G spotted on Aliexpress. Uses nRF51822 for the halves but comes with a small receiver dongle, probably nRF24LU1+ based. 
+
+* https://aliexpress.ru/item/1005008130501852.html
+
+_CORNE V4 2.4G Wireless MX Mechanical Keyboard Hot-swappable Split Ergonomic 46 key Layout Support VIAL Software Key Mapping_
+
+Looks like it uses classic Mitosis scheme but with a small receiver. A reddit user found a matching name, there's even a github but it is for the nRF51822-based receiver coupled with STM32, not nRF24LU1+ so the actual firmware is still kind of questionnable. It doesn't seem like hardware is matching (see [#3](https://github.com/KeyClicks/Split-Keyboard/issues/3)). 
+
+* https://www.reddit.com/r/ErgoMechKeyboards/comments/1h6lxl8/corne_v4_24g_wireless_with_vial/mayb4mf/
+* https://docs.keyclicks.ca/w-keyboards/w-corne
+* https://github.com/KeyClicks/Split-Keyboard
+
+Front | Back
+---|---
+![front](https://github.com/user-attachments/assets/1b55756a-db3b-4e47-868a-83c702ff9a32) | ![back](https://github.com/user-attachments/assets/26dac7b5-7a69-428a-bcbe-46bff2e1f099)
+
+#### Keychron
+
+Keychron somehow managed to introduce 24G protocol in ZMK but it was not merged into master at the time. It links `lib_nrf_esb_24G.a` apparently as a binary blob ([ESB](https://docs.nordicsemi.com/bundle/ncs-latest/page/nrf/protocols/esb/index.html) is Enhanced ShockBurst, Nordic protocol used by Logitech).
+
+* https://github.com/Keychron/zmk/tree/keychron_bpro/app/src/24G
+* https://github.com/Keychron/zmk/blob/keychron_bpro/app/boards/shields/keychron/keychron.zmk.yml
+
+```yml
+outputs:
+  - usb
+  - ble
+  - 24G
+```
+
+
+
 ## Modules
 
 Moved to [[Modules]].
@@ -951,3 +1032,4 @@ Moved to [[Modules]].
 ## Adapters
 
 Moved to [[Adapters]].
+
