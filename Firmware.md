@@ -2,7 +2,7 @@ Also see [[Bootloader]], [[Circuitpython]] articles. Also see my [QMK](https://g
 
 ## ZMK
 
-ZMK is modern, open source [Zephyr](https://www.zephyrproject.org)-based wireless keyboard firmware.
+ZMK is modern, open source [Zephyr](https://www.zephyrproject.org)-based wireless keyboard firmware. Supports dongles, so you can save battery.
 
 * https://zmk.dev (official site). Note that ZMK does not use or need Nordic softdevice.
 * https://github.com/zmkfirmware/zmk (official ZMK repository)
