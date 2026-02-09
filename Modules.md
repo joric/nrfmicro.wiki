@@ -4,6 +4,7 @@ Some modules can be standalone, some are UART-controlled. UART means you can use
 * Turning HC-06 into RN-42 Bluetooth 2.0 HID module: https://imgur.com/a/1LHSR
 * Turning HM-10, HM-11 into Bluetooth 4.0 HID modules: https://imgur.com/a/KWmz6
 * Turning NRF51822 into Bluetooth 4.0 HID module: https://imgur.com/a/ej9hD 
+* You can also try Adafruit Bluefruit LE UART Friend firmware for nRF51-based boards.
 
 NRF52-based modules are usually standalone and use ZMK firmware.
 
