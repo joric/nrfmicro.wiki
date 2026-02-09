@@ -160,13 +160,13 @@ _We did it, everyone! SparkFun’s Artemis Module has earned approval from the F
 
 ![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/9/0/9/Artemis-Footprint.jpg)
 
-### CC254x
+### RF-BM-S02
 
 You can unofficially (licensing is expensive) code/program a keyboard using CC245x modules (same as used in HM-10/HM-11).
 
 * World's smallest keyboard: https://github.com/joric/cc2540-keyboard
 
-It uses a tiny RF-BM-S02 module.
+It uses CC2540 RF-BM-S02 module (11.2 x 15.1 x 1.74 mm, onboard USB support).
 
 ![](https://github.com/user-attachments/assets/676b5849-e6f0-4fb3-bd2e-fcf493ba70b3)
 
