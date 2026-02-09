@@ -2,12 +2,14 @@ Also see [[Bootloader]], [[Circuitpython]] articles. Also see my [QMK](https://g
 
 ## ZMK
 
-ZMK is modern, open source [Zephyr](https://www.zephyrproject.org)-based wireless keyboard firmware. Supports [custom dongles](https://github.com/joric/nrfmicro/wiki/Adapters#dongles), so you can save on battery.
+ZMK is modern, open source [Zephyr](https://www.zephyrproject.org)-based wireless keyboard firmware. 
 
 * https://zmk.dev (official site). Note that ZMK does not use or need Nordic softdevice.
 * https://github.com/zmkfirmware/zmk (official ZMK repository)
 
 Duplex serial is supported since [#2766](https://github.com/zmkfirmware/zmk/pull/2766), still no dynamic switching at the time: https://zmk.dev/docs/config/split#wired-splits
+
+Supports [custom dongles](https://github.com/joric/nrfmicro/wiki/Adapters#dongles), so you can save on battery.
 
 ### Building ZMK
 
