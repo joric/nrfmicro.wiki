@@ -879,7 +879,6 @@ It's probably possible to use Adafruit Bluefruit LE UART Friend HID firmare for 
 * https://learn.adafruit.com/introducing-the-adafruit-bluefruit-le-uart-friend/software
 * https://learn.adafruit.com/introducing-the-adafruit-bluefruit-le-uart-friend/hidkeyboard
 
-
 ### Particle.io Xenon
 
 NOT Pro-Micro compatible. Open source, nRF52840-based, assembled board sells for about $15. No module is used, nRF52840 soldered on board. Meets the Adafruit Feather [specification](https://learn.adafruit.com/adafruit-feather/feather-specification) in dimensions and pinout. Not QMK firmware tested.
