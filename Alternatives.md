@@ -944,6 +944,8 @@ A module that reuses M2-connectors. Not compatible with an actual M2 as it doesn
 
 ![image](https://github.com/joric/nrfmicro/assets/852547/f516d37b-f1a9-46e1-b18b-4b27d360fd81)
 
+## Experimental
+
 ### RF Receiver
 
 DISCLAIMER: I do not recommend any of that, there's ZMK dongle setup (nRF52-based) if you want a receiver for some reason.
