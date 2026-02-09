@@ -2,7 +2,7 @@ Also see [[Bootloader]], [[Circuitpython]] articles. Also see my [QMK](https://g
 
 ## ZMK
 
-ZMK is modern, open source [Zephyr](https://www.zephyrproject.org)-based wireless keyboard firmware. Supports RF dongles, so you can save on battery.
+ZMK is modern, open source [Zephyr](https://www.zephyrproject.org)-based wireless keyboard firmware. Supports custom [dongles](https://github.com/joric/nrfmicro/wiki/Adapters#dongles), so you can save on battery.
 
 * https://zmk.dev (official site). Note that ZMK does not use or need Nordic softdevice.
 * https://github.com/zmkfirmware/zmk (official ZMK repository)
@@ -67,10 +67,6 @@ Update: Keyboard Minimalists ran ZMK touchpad and trackball, links to discord (j
 
 * Media: [photos](https://discord.com/channels/977736372054003712/979881424612126820/1031022110384062466) | [firmware](https://discord.com/channels/977736372054003712/1001676854995984385/1033681617895571507) | [touchpad video](https://discord.com/channels/977736372054003712/1001676854995984385/1036821343406141480) | [trackball video](https://discord.com/channels/977736372054003712/1001676854995984385/1035377810874843160)
 * Firmware: https://github.com/ufan/zmk/tree/ptdevice-refactor
-
-#### Dongles
-
-Moved to [[Adapters#dongles]].
 
 ## Bluemicro
 
