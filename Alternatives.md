@@ -865,6 +865,30 @@ NOT Pro-Micro compatible. Uses [MDBT50Q module](https://github.com/joric/nrfmicr
 
 ![](https://cdn-learn.adafruit.com/guides/cropped_images/000/002/343/medium640/thumb.jpg?1546469094)
 
+### UART Modules
+
+UART means you can control them from QMK as daughter modules to the wired controller. They understand a set of modem-like commands sent via the standard terminal (you just need a couple of free GPIO pins), handle Bluetooth pairing and send key codes via the Bluetooth HID protocol.
+
+* QMK-compatible modules: https://beta.docs.qmk.fm/using-qmk/hardware-features/feature_bluetooth
+* Turning HC-06 into RN-42 Bluetooth 2.0 HID module: https://imgur.com/a/1LHSR
+* Turning HM-10, HM-11 into Bluetooth 4.0 HID modules: https://imgur.com/a/KWmz6
+* Turning NRF51822 into Bluetooth 4.0 HID module: https://imgur.com/a/ej9hD 
+
+### Adafruit Bluefruit LE UART Friend
+
+nRF51822-based, UART-controlled.
+
+* https://www.adafruit.com/product/2479
+
+![61WSGquIshL _AC_UF1000,1000_QL80_](https://github.com/user-attachments/assets/7bf60e95-0663-4956-9c20-12ef44eb447a)
+
+It's probably possible to use Adafruit Bluefruit LE UART Friend HID firmare for nRF51822:
+
+* https://github.com/adafruit/Adafruit_BluefruitLE_Firmware
+* https://learn.adafruit.com/introducing-the-adafruit-bluefruit-le-uart-friend/software
+* https://learn.adafruit.com/introducing-the-adafruit-bluefruit-le-uart-friend/hidkeyboard
+
+
 ### Particle.io Xenon
 
 NOT Pro-Micro compatible. Open source, nRF52840-based, assembled board sells for about $15. No module is used, nRF52840 soldered on board. Meets the Adafruit Feather [specification](https://learn.adafruit.com/adafruit-feather/feather-specification) in dimensions and pinout. Not QMK firmware tested.
