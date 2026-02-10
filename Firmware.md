@@ -9,7 +9,7 @@ ZMK is modern, open source [Zephyr](https://www.zephyrproject.org)-based wireles
 
 Duplex serial is supported since [#2766](https://github.com/zmkfirmware/zmk/pull/2766), still no dynamic switching at the time: https://zmk.dev/docs/config/split#wired-splits
 
-Also supports [[ZMK Dongles|Adapters#zmk-dongles]] (USB-powered central), so you can save on battery for the host.
+Also supports [[ZMK Dongles|Adapters#zmk-dongles]] (USB-powered central), so you can save on battery for the host. There's also [ESB support](https://github.com/badjeff/zmk-feature-split-esb).
 
 ### Building ZMK
 
