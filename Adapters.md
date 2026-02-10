@@ -134,6 +134,8 @@ Arrived on Aliepress in Oct 2023. Pretty small size. Costs about $20.
 
 ### HHKB Pro 2
 
+### Kanru ZMK Controller
+
 See [[Firmware]] for ZMK-based controllers.
 
 #### HHKB Pro 2 Hasu Controller
