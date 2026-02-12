@@ -96,7 +96,7 @@ Uncertified products sell, labeled as "Evaluation kit - not for resale". Keebtal
 ## nRFMicro Features
 * Built in KiCad and fully autorouted with [Freerouting](https://freerouting.org) (shouldn't be a problem to modify)
 * Same size as Pro Micro (18x33mm), has both MicroUSB (up to [v1.1](https://github.com/joric/nrfmicro/wiki/Archive#nrfmicro-11)) and Type-C, Li-Po charger and Bluetooth 5
-* Runs full-featured [[QMK]] software (nrf52 fork) and [[ZMK]], uses USB Mass Storage for firmware updates
+* Runs full-featured QMK software (nrf52 fork) and ZMK, uses USB Mass Storage for firmware updates
 * Runs true wireless split keyboards over Bluetooth, does NOT need TRRS cables or receivers
 * Supports wired split keyboards via USB-C, MicroUSB and I2C/Serial extension cables
 
