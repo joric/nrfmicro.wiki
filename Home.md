@@ -5,6 +5,8 @@ Welcome to the nRFMicro wiki! Also check out my [Jorne Keyboard](https://github.
 
 Also see keyboards with the onboard modules: [Skean](https://github.com/krikun98/Skean) (uses [[E73|Modules#E73-2G4M08S1C]]), [Dao Choc BLE](https://github.com/yumagulovrn/dao-choc-ble) ([MS88SF2](https://github.com/joric/nrfmicro/wiki/Modules#ms88sf2)), [Jorian 840](https://github.com/krikun98/jorian840) and [wEnki44](https://github.com/aroum/wEnki44) ([Holyiot](https://github.com/joric/nrfmicro/wiki/Modules#holyiot-yj-18010)).
 
+nRFMicro is a DIY drop-in Pro Micro controller replacement for converting wired Pro Micro-based keyboards to true wireless.
+
 ## TL;DR
 Buy two [[SuperMini NRF52840|Alternatives#supermini-nrf52840]] - they are cheaper and better than nRFMicro. Buy two [[301230 batteries|Batteries#301230]] - they fit under the controller and last for weeks. Order two [Jorne](https://github.com/joric/jorne/wiki) PCBs, get your order from mail. Use ZMK firmware, it supports both true wireless (BT/RF) and wired (USB) modes. Left half is central (connects to computer), right half is peripheral (connects to central). 
 
