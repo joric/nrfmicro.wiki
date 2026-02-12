@@ -251,6 +251,15 @@ board|receiver front|receiver back
 
 Looks like they never managed to solder BT module to the [existing spot](https://imgur.com/a/1LP15OS) and make it work. Too much reverse engineering.
 
+#### HHKB Pro 2 Cupilot EC Pro2
+
+* https://github.com/Cipulot/EC-Pro-2
+* https://cannonkeys.com/products/cipulot-ec-pcbs-and-daughterboards
+
+Does not have wireless version. Features low speed USB 2.0 hub based on FE1.1 IC. You'd have to replace the switchboard as well (no JST-13).
+
+![ec2](https://github.com/user-attachments/assets/ea44f092-3bb6-4871-953c-5b269087e176)
+
 ## Dongles
 
 ### RF Dongles
