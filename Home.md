@@ -71,6 +71,9 @@ Uncertified products sell, labeled as "Evaluation kit - not for resale". Keebtal
 * A. BLE devices can reach a latency of 1.3 ms, so no, there's virtually no lag ([ZMK BLE - 7.5 ms, QMK - 8 ms](https://youtu.be/jWL4nU-vtWs)).
 * Q. **Can it switch between bluetooth devices?**
 * A. Both QMK and ZMK support at least up to 5 bluetooth profiles.
+
+## Advanced FAQ
+
 * Q. **Why there are no capacitors on the board (in the latest revisions)?**
 * A. No room. It reuses capacitors from the bluetooth module (there are two large 4.7uF ones).
 * Q. **Why the board is single sided, is it for the automated assembly?**
