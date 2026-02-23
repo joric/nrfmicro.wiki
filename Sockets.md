@@ -6,7 +6,7 @@ This article is about nRFMicro socketing. Read the [[Batteries]] article about s
 
 ### PBS Sockets
 
-Regular PBS Sockets are 8.5 mm tall, so you need the low-height ones. They use square PLS pins that come with the boards.
+Regular PBS Sockets are 8.5 mm tall, so you need the low-height ones. They use default Arduino square PLS pins.
 
 * https://aliexpress.com/wholesale?SearchText=2.54mm+Female+Header+3.5mm Standard are 8.5, you need 3.5 or 5.0
 
