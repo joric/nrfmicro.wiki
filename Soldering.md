@@ -61,7 +61,7 @@ You can download .svg files in the [releases](https://github.com/joric/nrfmicro/
 
 ![IMWqEPV](https://github.com/joric/nrfmicro/assets/852547/2ecbbc51-295f-4573-bd77-ae4e0b08aace)
 
-Results are not pefect, because it's much thicker than PCB copper foil (0.018-0.035 mm copper vs 0.1-0.2 mm aluminum).
+The results are not pefect, because it's much thicker than PCB copper foil (0.018-0.035 mm copper vs 0.1-0.2 mm aluminum).
 
 ### Printed Stencil
 
