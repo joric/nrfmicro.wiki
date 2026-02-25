@@ -57,7 +57,7 @@ I'm using Hydrogen Peroxide solution ([Picture](https://github.com/user-attachme
 
 You can download .svg files in the [releases](https://github.com/joric/nrfmicro/releases) section. Print from inkscape to match the scale (on a magazine paper), then thermotransfer to aluminum with the iron, then peel the wet paper off, leaving the ink.
 
-Results are not perfect, it's much thicker than the PCB foil (0.035 mm copper vs 0.1 mm aluminum), needs some cleaning.
+Results are not perfect, it's much thicker than the PCB foil (0.035 mm copper vs 0.1 mm aluminum), and needs some cleaning.
 
 ![stencil2](https://user-images.githubusercontent.com/852547/178273099-02a2d43e-ef76-4c93-bb01-24007e3f08d6.jpg)
 
