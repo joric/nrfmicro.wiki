@@ -158,6 +158,7 @@ Front | Back
 
 * 2025-03-02: Black/Red TENSTAR boards have 500k+ resistors so there is almost no leak (3.3V/500k = ~6uA) ([discord](https://discord.com/channels/719497620560543766/1157825408130101349/1345797649361535067)).
 * 2025-07-14: 6 out of 18 black TENSTAR boards ought to be faulty, so beware ([Telegram](https://t.me/klavaorgwork/795351)). Red all good.
+* 2026-03-03: Apparently, you should power-cycle the board after flashing, to re-enable deep sleep, see [#87](https://github.com/joric/nrfmicro/issues/87).
 
 ### 52840nano
 
