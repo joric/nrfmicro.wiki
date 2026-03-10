@@ -60,7 +60,7 @@ Uncertified products sell, labeled as "Evaluation kit - not for resale". Keebtal
 * Q. **Do RGB LEDs always draw battery even with the brightness turned off?**
 * A. Yes, up to 1mA per LED, unless you use nRFMicro's built-in software VCC-off switch (supported by ZMK). Use it!
 * Q. **How many free GPIO pins does nRFMicro have?**
-* A. 28 free GPIO pins total (18 side pins, 2 XTAL/data pins at the top, 8 through-hole pads at the bottom).
+* A. 28 free GPIO pins total (18 side pins, 2 XTAL/GPIO pins at the top, 8 through-hole pads at the bottom).
 * Q. **Do you sell them?**
 * A. No. It's a DIY project for kids. It's NOT suitable for mass production. See [[PCBA]] and [[Alternatives]].
 * Q. **Do I still need TRRS cable for the wireless split keyboard?**
