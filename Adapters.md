@@ -166,6 +166,13 @@ Also sells as Eevee here:
 
 ![Screenshot 2025-11-21 185402](https://github.com/user-attachments/assets/9fba4b01-da24-4392-9f43-c5d7473d9296)
 
+More photos (via [@ladniys](https://t.me/klavaorgwork/910084))
+
+![2026-03-12-23-40-56-025](https://github.com/user-attachments/assets/ad3cf20d-c47d-41f0-8a28-75e4dc1b5d8d)
+![2026-03-12-23-42-34-501](https://github.com/user-attachments/assets/ad7ab1fe-cc76-458f-b3e2-aedc823d5894)
+![2026-03-12-23-41-41-719](https://github.com/user-attachments/assets/8260c8a0-4d4b-46c3-b321-c390857b368f)
+![2026-03-12-23-47-23-510](https://github.com/user-attachments/assets/4b816d55-2d67-404d-9a42-4d48c48872e4)
+
 #### HHKB Pro 2 Taobao Module
 
 Another module from Taobao:
