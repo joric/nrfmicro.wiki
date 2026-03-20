@@ -285,3 +285,5 @@ AD22|P1.00|Digital I/O|General purpose I/O|QSPI|
 AD23|VDD|Power||Power supply|
 
 </details>
+
+Regarding MOSI and MISO: unlike some microcontrollers, the nRF52840 allows you to map SPI instances (SPI0, SPI1, SPI2, SPI3) to any available GPIO pin.
