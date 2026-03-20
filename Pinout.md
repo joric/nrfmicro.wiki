@@ -78,86 +78,6 @@ Pins AIN0-AIN7 may be used as analog input.
 
 * https://github.com/adafruit/Adafruit_nRF52_Bootloader#how-to-use
 
-<details>
-<summary>nRF52840 pin assignments (click to expand)</summary>
-
-Pin|Name|Function|Description|Recommended usage
---|--|--|--|--
-A8|P0.31 (AIN7)|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|AIN7|Analog input|Analog input||
-A10|P0.29 (AIN5)|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|AIN5|Analog input|Analog input||
-A12|P0.02 (AIN0)|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|AIN0|Analog input|Analog input||
-A14|P1.15|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|
-A16|P1.13|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|
-A18|Dec 02|Power|1.3 V regulator supply decoupling||
-A20|P1.10|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|
-A22|VDD|Power|Power supply||
-A23|XC2|Analog input|Connection for 32 MHz crystal||
-B1|VDD|Power|Power supply||
-B3|DCC|Power|DC/DC converter output||
-B5|Dec 04|Power|1.3 V regulator supply decoupling||
-B7|VSS|Power|Ground||
-B9|P0.30 (AIN6)|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|AIN6|Analog input|Analog input||
-B11|P0.28 (AIN4)|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|AIN4|Analog input|Analog input||
-B13|P0.03 (AIN1)|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|AIN1|Analog input|Analog input||
-B15|P1.14|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|
-B17|P1.12|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|
-B19|P1.11|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|
-B24|XC1|Analog input|Connection for 32 MHz crystal||
-C1|Dec 01|Power|1.1 V regulator supply decoupling||
-D2|P0.00 (XL1)|Digital I/O|General purpose I/O||XL1|Analog input|Connection for 32.768 kHz crystal||
-D23|Dec 03|Power|Power supply, decoupling||
-E24|Dec 06|Power|1.3 V regulator supply decoupling||
-F2|P0.01 (XL2)|Digital I/O|General purpose I/O||XL2|Analog input|Connection for 32.768 kHz crystal||
-F23|VSS_PA|Power|Ground (radio supply)||
-G1|P0.26|Digital I/O|General purpose I/O||
-H2|P0.27|Digital I/O|General purpose I/O||
-H23|ANT|RF|Antenna connection|See Reference circuitry on page 583|
-J1|P0.04 (AIN2)|Digital I/O|General purpose I/O||AIN2|Analog input|Analog input||
-J24|P0.10 (NFC2)|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|NFC2|NFC input|NFC antenna connection||
-K2|P0.05 (AIN3)|Digital I/O|General purpose I/O||AIN3|Analog input|Analog input||
-L1|P0.06|Digital I/O|General purpose I/O||
-L24|P0.09 (NFC1)|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|NFC1|NFC input|NFC antenna connection||
-M2|P0.07|Digital I/O|General purpose I/O||
-N1|P0.08|Digital I/O|General purpose I/O||
-N24|Dec 05|Power|1.3 V regulator supply decoupling||
-P2|P1.08|Digital I/O|General purpose I/O||
-P23|P1.07|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|
-R1|P1.09|Digital I/O|General purpose I/O||
-R24|P1.06|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|
-T2|P0.11|Digital I/O|General purpose I/O||
-T23|P1.05|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|
-U1|P0.12|Digital I/O|General purpose I/O||
-U24|P1.04|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|
-V23|P1.03|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|
-W1|VDD|Power|Power supply||
-W24|P1.02|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|
-Y2|VDDH|Power|High voltage power supply||
-Y23|P1.01|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|
-AA24|SWDCLK|Debug|Serial wire debug clock input||
-AB2|DCCH|Power|DC/DC converter output||
-AC5|DECUSB|Power|3.3 V regulator supply decoupling||
-AC9|P0.14|Digital I/O|General purpose I/O||
-AC11|P0.16|Digital I/O|General purpose I/O||
-AC13|P0.18 nRESET|Digital I/O|General purpose I/O|QSPI/CSN|
-AC15|P0.19|Digital I/O|General purpose I/O|QSPI/SCK|
-AC17|P0.21|Digital I/O|General purpose I/O|QSPI|
-AC19|P0.23|Digital I/O|General purpose I/O|QSPI|
-AC21|P0.25|Digital I/O|General purpose I/O||
-AC24|SWDIO|Debug|Serial wire debug I/O||
-AD2|VBUS|Power|5 V input for USB 3.3 V regulator||
-AD4|D-|Digital I/O|USB D-|USB|
-AD6|D+|Digital I/O|USB D+|USB|
-AD8|P0.13|Digital I/O|General purpose I/O||
-AD10|P0.15|Digital I/O|General purpose I/O||
-AD12|P0.17|Digital I/O|General purpose I/O||
-AD14|VDD|Power|Power supply||
-AD16|P0.20|Digital I/O|General purpose I/O||
-AD18|P0.22 (AD20)|Digital I/O|General purpose I/O|QSPI|AD20|P0.24|Digital I/O|General purpose I/O|
-AD22|P1.00|Digital I/O|General purpose I/O|QSPI|
-AD23|VDD|Power||Power supply|
-
-</details>
-
 ### E73-2G4M08S1C Pinout
 
 ![E73-2G4M08S1C Pinout](https://github.com/user-attachments/assets/63ba7fc0-58ca-4cda-82c0-15e902f76ba8)
@@ -283,3 +203,85 @@ It also has 22 service pins: DEC1, VDD, VDDH, VBUS, DECUSB, D-, D+, VDD, SWDIO, 
 ## References
 
 * https://infocenter.nordicsemi.com/pdf/nRF52840_PS_v1.1.pdf (nRF52840 Product Specification)
+
+## Pin Assignments
+
+<details>
+<summary>nRF52840 pin assignments (click to expand)</summary>
+
+Pin|Name|Function|Description|Recommended usage
+--|--|--|--|--
+A8|P0.31 (AIN7)|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|AIN7|Analog input|Analog input||
+A10|P0.29 (AIN5)|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|AIN5|Analog input|Analog input||
+A12|P0.02 (AIN0)|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|AIN0|Analog input|Analog input||
+A14|P1.15|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|
+A16|P1.13|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|
+A18|Dec 02|Power|1.3 V regulator supply decoupling||
+A20|P1.10|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|
+A22|VDD|Power|Power supply||
+A23|XC2|Analog input|Connection for 32 MHz crystal||
+B1|VDD|Power|Power supply||
+B3|DCC|Power|DC/DC converter output||
+B5|Dec 04|Power|1.3 V regulator supply decoupling||
+B7|VSS|Power|Ground||
+B9|P0.30 (AIN6)|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|AIN6|Analog input|Analog input||
+B11|P0.28 (AIN4)|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|AIN4|Analog input|Analog input||
+B13|P0.03 (AIN1)|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|AIN1|Analog input|Analog input||
+B15|P1.14|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|
+B17|P1.12|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|
+B19|P1.11|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|
+B24|XC1|Analog input|Connection for 32 MHz crystal||
+C1|Dec 01|Power|1.1 V regulator supply decoupling||
+D2|P0.00 (XL1)|Digital I/O|General purpose I/O||XL1|Analog input|Connection for 32.768 kHz crystal||
+D23|Dec 03|Power|Power supply, decoupling||
+E24|Dec 06|Power|1.3 V regulator supply decoupling||
+F2|P0.01 (XL2)|Digital I/O|General purpose I/O||XL2|Analog input|Connection for 32.768 kHz crystal||
+F23|VSS_PA|Power|Ground (radio supply)||
+G1|P0.26|Digital I/O|General purpose I/O||
+H2|P0.27|Digital I/O|General purpose I/O||
+H23|ANT|RF|Antenna connection|See Reference circuitry on page 583|
+J1|P0.04 (AIN2)|Digital I/O|General purpose I/O||AIN2|Analog input|Analog input||
+J24|P0.10 (NFC2)|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|NFC2|NFC input|NFC antenna connection||
+K2|P0.05 (AIN3)|Digital I/O|General purpose I/O||AIN3|Analog input|Analog input||
+L1|P0.06|Digital I/O|General purpose I/O||
+L24|P0.09 (NFC1)|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|NFC1|NFC input|NFC antenna connection||
+M2|P0.07|Digital I/O|General purpose I/O||
+N1|P0.08|Digital I/O|General purpose I/O||
+N24|Dec 05|Power|1.3 V regulator supply decoupling||
+P2|P1.08|Digital I/O|General purpose I/O||
+P23|P1.07|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|
+R1|P1.09|Digital I/O|General purpose I/O||
+R24|P1.06|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|
+T2|P0.11|Digital I/O|General purpose I/O||
+T23|P1.05|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|
+U1|P0.12|Digital I/O|General purpose I/O||
+U24|P1.04|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|
+V23|P1.03|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|
+W1|VDD|Power|Power supply||
+W24|P1.02|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|
+Y2|VDDH|Power|High voltage power supply||
+Y23|P1.01|Digital I/O|General purpose I/O|Standard drive, low frequency I/O only|
+AA24|SWDCLK|Debug|Serial wire debug clock input||
+AB2|DCCH|Power|DC/DC converter output||
+AC5|DECUSB|Power|3.3 V regulator supply decoupling||
+AC9|P0.14|Digital I/O|General purpose I/O||
+AC11|P0.16|Digital I/O|General purpose I/O||
+AC13|P0.18 nRESET|Digital I/O|General purpose I/O|QSPI/CSN|
+AC15|P0.19|Digital I/O|General purpose I/O|QSPI/SCK|
+AC17|P0.21|Digital I/O|General purpose I/O|QSPI|
+AC19|P0.23|Digital I/O|General purpose I/O|QSPI|
+AC21|P0.25|Digital I/O|General purpose I/O||
+AC24|SWDIO|Debug|Serial wire debug I/O||
+AD2|VBUS|Power|5 V input for USB 3.3 V regulator||
+AD4|D-|Digital I/O|USB D-|USB|
+AD6|D+|Digital I/O|USB D+|USB|
+AD8|P0.13|Digital I/O|General purpose I/O||
+AD10|P0.15|Digital I/O|General purpose I/O||
+AD12|P0.17|Digital I/O|General purpose I/O||
+AD14|VDD|Power|Power supply||
+AD16|P0.20|Digital I/O|General purpose I/O||
+AD18|P0.22 (AD20)|Digital I/O|General purpose I/O|QSPI|AD20|P0.24|Digital I/O|General purpose I/O|
+AD22|P1.00|Digital I/O|General purpose I/O|QSPI|
+AD23|VDD|Power||Power supply|
+
+</details>
