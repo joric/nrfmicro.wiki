@@ -1,6 +1,6 @@
 Also see [[Bootloader]], [[Circuitpython]] articles. Also see my [QMK](https://github.com/joric/qmk/wiki) wiki. I recommend to use ZMK.
 
-This article covers ZMK (recommended), Bluemicro, and Bluetosis firmwares.
+This article covers ZMK (recommended), Bluemicro, Bluetosis, RMK and QMK firmwares.
 
 ## ZMK
 
