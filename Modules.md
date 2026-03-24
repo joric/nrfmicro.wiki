@@ -1,3 +1,5 @@
+## UART
+
 Many older modules have UART-controlled HID firmware. UART means they understand a set of modem-like commands sent via the standard terminal (you just need a couple of free GPIO pins), those commands also handle Bluetooth pairing and can send key codes via the Bluetooth HID protocol. QMK officially supports some of those modules.
 
 * QMK-compatible modules: https://docs.qmk.fm/features/wireless
