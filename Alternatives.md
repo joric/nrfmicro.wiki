@@ -935,7 +935,7 @@ Reduced size, unoriginal nRF52840-based USB Dongle. Does NOT have a Li-Po charge
 
 ### SparkFun MicroMod nRF52840 Processor (M2)
 
-A module that reuses M2-connectors. Not compatible with an actual M2 as it doesn't have PCI or SATA bus, but it routes out up to 74 pins, may be useful. Used on some DIY Korean or Chinese keyboards.
+An extension board that reuses M2-connectors. Not compatible with an actual M2 as it doesn't have PCI or SATA bus, but it routes out up to 74 pins, may be useful. Used on some DIY Korean or Chinese keyboards.
 
 * https://learn.sparkfun.com/tutorials/micromod-nrf52840-processor-hookup-guide
 * https://www.reddit.com/r/MechanicalKeyboards/comments/la327q/hardware_idea_keyboard_pcb_accepting_sparkfun/
