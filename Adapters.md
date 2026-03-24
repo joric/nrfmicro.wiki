@@ -348,6 +348,65 @@ outputs:
   - 24G
 ```
 
-## ZMK Dongles
+### ZMK Dongles
 
-See [[Software]].
+Besides true wireless Bluetooth, ZMK also supports Dongle scheme for 3 controllers (host + 2 halves). It's a little bit more battery friendly (up to a month on a 100 mAh) than a battery-powered BT host (up to 7 days).
+
+#### Prospector
+
+For the dongle you can just use SuperMini with an USB-C pigtail and/or 3D-print a case.
+
+* Firmware: https://github.com/carrefinho/prospector-zmk-module
+* Hardware: https://github.com/carrefinho/prospector
+
+_Prospector is a desktop ZMK dongle with full color LCD screen._
+
+* Seeed Studio XIAO nRF52840 (or Nice!nano/SuperMini with a modded case)
+* 1.69-inch IPS LCD screen with curved cover glass (Waveshare LCD Display Module with Touch)
+* Auto brightness with ambient light sensor (APDS9960)
+* 3D-printed case with externally accessible reset button
+
+![prospector_hero2](https://github.com/user-attachments/assets/418e76aa-c979-429c-bbc3-7d4119ebfc66)
+
+There is also a Pro Micro-sized prospector case in case you don't want to buy a XIAO:
+
+* https://github.com/tokyo2006/prospector-zmk-module/blob/support_nicenano/stl/Back.stl
+
+![image](https://github.com/user-attachments/assets/248d60fa-54df-459c-a068-42ab04de535a)
+
+#### Cygnus
+
+A case in a shape of a vintage Apple Macintosh.
+
+* https://github.com/rain2813/zmk-cygnus-oled
+
+Hardware:
+
+* 1.3-inch I2C OLED display
+* Any small reset button
+* nrf52840 nice!nano
+
+![cygnus_dongle](https://github.com/user-attachments/assets/b2b4f4ed-c5ca-485e-9648-35becb88ed25)
+
+#### Other Dongles
+
+A bunch of similar-looking dongles with mounting holes and wiring for a reset button, OLED screen and and a 3D printed case.
+
+* [ZMK Dongle Display](https://github.com/englmaxi/zmk-dongle-display) by @englmaxi
+* [Dongle ZMK](https://github.com/dohn-joh/dongle-zmk) by @dohn-joh
+* [Cyberdeck](https://github.com/rafaelromao/keyboards/tree/main/stls/Dongle) by @rafaelromao
+* [Dongle PCB](https://github.com/spe2/zmk_dongle_hardware) by @spe2
+* [Redox](https://makerworld.com/en/models/242951) by @rurounikexin
+* [sai44 Dongle](https://github.com/leafflat/sai44/tree/main/STL/Dongle) by @leafflat
+* [ZMK Display Dongle](https://makerworld.com/en/models/496738) by @yingeling
+* [ZMK Nice Nano 128x64 OLED Dongle](https://www.printables.com/model/1207682-zmk-nice-nano-128x64-oled-dongle) by @James_909973
+
+You can also buy a 3d-printed one on Aliexpress (Fallbreeze Store), ready to go:
+
+* https://aliexpress.com/wholesale?SearchText=nrf52840+dongle+oled
+
+![Sbed8deba571647b199ec6205997e4890S](https://github.com/user-attachments/assets/fe9ed1e2-de7c-4b39-b505-fb161a86ddbb)
+
+You can also try looking for other small size nrf52840 adapters on Aliexpress, akin to the official nRF52840 Dongle.
+
+* https://aliexpress.com/wholesale?SearchText=nrf52840+dongle
