@@ -350,4 +350,4 @@ outputs:
 
 ## ZMK Dongles
 
-See [[Firmware]].
+See [[Software]].
