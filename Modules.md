@@ -1,4 +1,4 @@
-Many older modules have UART-controlled HID firmware. UART means they understand a set of modem-like commands sent via the standard terminal (you just need a couple of free GPIO pins), handle Bluetooth pairing and send key codes via the Bluetooth HID protocol. You can use them in official QMK as daughter modules to the wired controller.
+Many older modules have UART-controlled HID firmware. UART means they understand a set of modem-like commands sent via the standard terminal (you just need a couple of free GPIO pins), those commands also handle Bluetooth pairing and can send key codes via the Bluetooth HID protocol. You can use them in official QMK as daughter modules to the wired controller.
 
 * QMK-compatible modules: https://docs.qmk.fm/features/wireless
 * Turning HC-06 into RN-42 Bluetooth 2.0 HID module: https://imgur.com/a/1LHSR
