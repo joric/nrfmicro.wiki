@@ -24,6 +24,7 @@ _[nRFMicro-1.4](https://github.com/joric/nrfmicro/wiki/Releases#nrfmicro-14) pin
 ## Specifications
 
 * MCU: nRF52840 (32-bit Cortex M4) / 64 Mhz / 1 MB RAM / 256 kB Flash
+* Interfaces: Bluetooth 5.2, USB-C 2.0 (data transfer, wired connection support).
 * Size: 18 x 33 x 4.50 mm (3.45 mm with shielding removed, 3.20 mm with 0.8 mm PCB)
 * GPIO pins: 28 pins max (18 side pins, 2 XTAL/GPIO pads at the top, 8 pads at the bottom)
 * Built-in charger: 3.6V 100 mA (TP4054-compatible), uses RAW and GND pins (doubled as B+/B-)
