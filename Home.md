@@ -21,6 +21,14 @@ _[[nRFMicro-1.4|Hardware]]. More pictures here: https://imgur.com/a/6Q52AY5). Se
 ![nrfmicro](https://github.com/user-attachments/assets/03997862-bda6-40a5-ae38-b15f8217ce13)
 _[nRFMicro-1.4](https://github.com/joric/nrfmicro/wiki/Releases#nrfmicro-14) pinout by [@pdcook](https://github.com/pdcook). Also see the [[Pinout]] article._
 
+## Specifications
+
+* MCU: nRF52840 (32-bit Cortex M4) / 64 Mhz / 1 MB RAM / 256 kB Flash
+* Size: 18 x 33 x 4.50 mm (3.45 mm with shielding removed, 3.20 mm with 0.8 mm PCB)
+* GPIO Ports: 28 (18 side pins, 2 XTAL/GPIO pins at the top, 8 pads at the bottom).
+* Charging controller: Li-Po, TP4054-compatible, uses RAW and GND pins (doubled as B+/B-).
+* Through hole size: 0.85 mm
+
 ## Preassembled boards
 
 Preassembled nRFMicros and closest alternatives (with a Li-Po charger and [ZMK](https://github.com/joric/nrfmicro/wiki/ZMK) support):
@@ -54,14 +62,6 @@ This board is not certified. Contrary to popular belief, putting an FCC-certifie
 Also you have to pay $8k (per product) to the Bluetooth SIG (upfront) to legally use the word Bluetooth (“BLE” isn’t free either, it falls under the same rules). Then you have to pay for multiple FCC tests, each test can run north of $2000. In the US, you can face substantial fines (up to $75,000/day) for failing to comply with FCC regulations.
 
 Uncertified products sell, labeled as "Evaluation kit - not for resale". Keebtalk post: [your custom keyboard is probably illegal](https://www.keebtalk.com/t/your-custom-keyboard-is-probably-illegal-a-long-post-on-radio-interference-testing-regulations-and-keyboards/16104).
-
-## Specifications
-
-* MCU: nRF52840 (32-bit Cortex M4) / 64 Mhz / 1 MB RAM / 256 kB Flash
-* Size: 18 x 33 x 4.50 mm (3.45 mm with shielding removed, 3.20 mm with 0.8 mm PCB)
-* GPIO Ports: 28 (18 side pins, 2 XTAL/GPIO pins at the top, 8 pads at the bottom).
-* Charging controller: Li-Po, TP4054-compatible, uses RAW and GND pins (doubled as B+/B-).
-* Through hole size: 0.85 mm
 
 ## FAQ
 
