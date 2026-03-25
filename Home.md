@@ -27,7 +27,7 @@ _[nRFMicro-1.4](https://github.com/joric/nrfmicro/wiki/Releases#nrfmicro-14) pin
 * Size: 18 x 33 x 4.50 mm (3.45 mm with shielding removed, 3.20 mm with 0.8 mm PCB)
 * GPIO pins: 28 pins max (18 side pins, 2 XTAL/GPIO pads at the top, 8 pads at the bottom)
 * Li-Po batteries support: 3.6V 100 mA (TP4054), uses RAW and GND pins (doubled as B+/B-)
-* VCC cut-off control support (set P1.09 to high to enable 3.3V output via VCC and GND pins)
+* VCC cut-off control (set P1.09 to high to enable 3.3V output via VCC and GND pins)
 * Through hole size: 0.85 mm
 
 ## Preassembled boards
