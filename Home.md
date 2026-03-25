@@ -31,7 +31,7 @@ _[nRFMicro-1.4](https://github.com/joric/nrfmicro/wiki/Releases#nrfmicro-14) pin
 * Built-in charger: 100 mA 3.6V (TP4054), uses RAW and GND pins for the battery (doubled as B+/B-).
 * VCC cut-off support: set P1.09 to low to disable 3.3V output on the VCC pin (it is the output bus).
 * Interfaces: Bluetooth 5.2, USB-C 2.0 (Mass Storage, USB client, HID profile), SPI, I2C, SWD.
-* Through hole size: 0.85 mm
+* Through-hole size: 0.85 mm
 
 ## Disclaimer
 
