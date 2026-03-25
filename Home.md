@@ -2,7 +2,7 @@ Welcome to the nRFMicro wiki! Also check out my [Jorne Keyboard](https://github.
 
 nRFMicro is a DIY drop-in Pro Micro controller replacement for converting wired Pro Micro-based keyboards to true wireless.
 
-* Read the [[Hardware]] article about BOM, gerbers, and soldering, read [[Software]] article about nRFMicro software.
+* Read the [[Hardware]] article about BOM, gerbers, and soldering, read the [[Software]] article about nRFMicro software.
 * Other articles in a reading order: [[Alternatives]], [[Modules]], [[Adapters]], [[Soldering]], [[Bootloader]], [[Pinout]], [[Batteries]], [[Sockets]], [[PCBA]].
 
 Also see keyboards with the onboard modules: [Skean](https://github.com/krikun98/Skean) (uses [[E73|Modules#E73-2G4M08S1C]]), [Dao Choc BLE](https://github.com/yumagulovrn/dao-choc-ble) ([MS88SF2](https://github.com/joric/nrfmicro/wiki/Modules#ms88sf2)), [Jorian 840](https://github.com/krikun98/jorian840) and [wEnki44](https://github.com/aroum/wEnki44) ([Holyiot](https://github.com/joric/nrfmicro/wiki/Modules#holyiot-yj-18010)).
