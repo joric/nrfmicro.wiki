@@ -18,6 +18,8 @@ Buy two [[SuperMini NRF52840|Alternatives#supermini-nrf52840]] - they are cheape
 ![nrfmicro-1 4](https://github.com/user-attachments/assets/a412da57-61f9-4ea0-ab34-c8666d49783b)
 _[[nRFMicro-1.4|Hardware]]. More pictures here: https://imgur.com/a/6Q52AY5). See [[Archive]] for older builds._
 
+## Pinout
+
 ![nrfmicro](https://github.com/user-attachments/assets/03997862-bda6-40a5-ae38-b15f8217ce13)
 _[nRFMicro-1.4](https://github.com/joric/nrfmicro/wiki/Releases#nrfmicro-14) pinout by [@pdcook](https://github.com/pdcook). Also see the [[Pinout]] article._
 
