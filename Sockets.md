@@ -177,11 +177,12 @@ Specifications:
 * https://www.reddit.com/r/MechanicalKeyboards/comments/as3cdh/spring_pin_headers_from_japan_way_too_thin_do_not/
 * https://www.mac8sdk.co.jp/uploads/entry_meta/file_value/1117/mac8_2018a_jp-xb2.pdf
 * https://www.mac8sdk.co.jp/mac8/parts/XXX/xb.html
+* https://www.systemgear.net/products/detail/en?maker_id=27&products_id=46160
 * https://shop.yushakobo.jp/products/31
 
 All prope nRFMicro and Nice!nano boards have 0.85 holes for compatibility with those pins, allowing them to fit snugly.
 
-Some sources cite 0.85 +/- 0.05 mm, some say 0.80 to 0.84 mm, eg [systemgear](https://www.systemgear.net/products/detail/en?maker_id=27&products_id=46160)
+Some sources cite 0.85 +/- 0.05 mm, some say 0.80 to 0.84 mm, eg [systemgear](https://www.systemgear.net/img/item/mac8/eng/mac8_xb-2-d.jpg):
 
 ![photo_2026-03-25_12-52-14](https://github.com/user-attachments/assets/7521e991-c676-4242-a1a3-bae8eee01037)
 
