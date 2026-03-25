@@ -10,7 +10,7 @@ Many older modules (especially Bluetooth 2.0) have UART-controlled HID firmware.
 
 ## NRF52
 
-NRF52-based modules are usually the only MCU on the board (they don't need STM32 or Atmega32u4 for MCU) and use ZMK firmware.
+NRF52-based modules are usually the only CPU on the board (they don't need STM32/Atmega32u4) and use ZMK firmware.
 
 ### E73-2G4M08S1C
 
