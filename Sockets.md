@@ -182,9 +182,11 @@ Specifications:
 
 All prope nRFMicro and Nice!nano boards have 0.85 holes for compatibility with those pins, allowing them to fit snugly.
 
-Some sources cite 0.85 +/- 0.05 mm, some say 0.80 to 0.84 mm, eg [systemgear](https://www.systemgear.net/img/item/mac8/eng/mac8_xb-2-d.jpg):
+Systemgear recommends 0.85 mm for the PCB holes:
 
 ![photo_2026-03-25_12-52-14](https://github.com/user-attachments/assets/7521e991-c676-4242-a1a3-bae8eee01037)
+
+![photo_2026-03-25_13-00-26](https://github.com/user-attachments/assets/83663440-3ca8-40a6-87cc-1b427c55eb7f)
 
 Youshakobo specifically says: _Printed circuit board compatible through-hole hole: 0.8-0.9mm TH finished diameter (contact side). (Please make it with a center of 0.85mm.)_
 
