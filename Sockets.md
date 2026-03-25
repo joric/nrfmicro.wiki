@@ -179,13 +179,13 @@ Specifications:
 * https://www.mac8sdk.co.jp/mac8/parts/XXX/xb.html
 * https://shop.yushakobo.jp/products/31
 
+All prope nRFMicro and Nice!nano boards have 0.85 holes for compatibility with those pins, allowing them to fit snugly.
+
 Some sources cite 0.85 +/- 0.05 mm, some say 0.80 to 0.84 mm, eg [systemgear](https://www.systemgear.net/img/item/mac8/eng/mac8_xb-2-d.jpg)
 
 ![photo_2026-03-25_12-52-14](https://github.com/user-attachments/assets/7521e991-c676-4242-a1a3-bae8eee01037)
 
 Youshakobo specifically says: _Printed circuit board compatible through-hole hole: 0.8-0.9mm TH finished diameter (contact side). (Please make it with a center of 0.85mm.)_
-
-All nRFMicro/nice!nano boards have 0.85 holes for compatibility with those pins.
 
 They DO NOT NEED SOLDERING, do not solder them, they're too expensive for that, use them as press-fit headers only.
 
