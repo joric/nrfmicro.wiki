@@ -28,7 +28,7 @@ _[nRFMicro-1.4](https://github.com/joric/nrfmicro/wiki/Releases#nrfmicro-14) pin
 * GPIO pins: 28 pins max (18 side pins, 2 XTAL/GPIO pads at the top, 8 pads at the bottom)
 * Built-in charger: 3.6V 100 mA (TP4054-compatible), uses RAW and GND pins (doubled as B+/B-)
 * VCC cut-off control support (set P1.09 to high to enable 3.3V output via VCC and GND pins)
-* Interfaces: Bluetooth 5.2, USB-C 2.0 (data transfer, USB client support), I2C, SWD.
+* Interfaces: Bluetooth 5.2, USB-C 2.0 (data transfer, USB client support), I2C, UART, SWD.
 * Through hole size: 0.85 mm
 
 ## Preassembled boards
