@@ -33,6 +33,12 @@ _[nRFMicro-1.4](https://github.com/joric/nrfmicro/wiki/Releases#nrfmicro-14) pin
 * Interfaces: Bluetooth 5.2, USB-C 2.0 (Mass Storage, USB client, HID profile), SPI, I2C, SWD.
 * Through hole size: 0.85 mm
 
+## Disclaimer
+
+This is a Pro Micro drop-in replacement for the Pro Micro-based keyboards. If your keyboard is not that, use a bare bluetooth module (nRF52840 has an internal 1.8V LDO so just solder VBUS and/or BAT+ to VDDH), and a charger module (see [[Batteries]]).
+
+The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro) board and [nrf52 QMK firmware branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52) by [sekigon-gonnoc](https://github.com/sekigon-gonnoc). I've made my version using the cheapest nRF52840 bluetooth module available and the cheapest available components instead of rare japanese ones. I've also added Li-Po charger, USB Type-C and a physical ON/OFF switch on board. There's almost no room on a board this size so I had to remap GPIO pins to the closest physical positions (see [[Pinout]]). The rest is taken from the [Adafruit Feather schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png) almost verbatim (see [[Alternatives]]), considering that modules I use have different layout and different set of pins.
+
 ## Preassembled boards
 
 Preassembled nRFMicros and closest alternatives (with a Li-Po charger and [ZMK](https://github.com/joric/nrfmicro/wiki/ZMK) support):
@@ -50,12 +56,6 @@ Other boards:
 * [[BlueMicro840|Alternatives#bluemicro]] sells preassembled by the [BlueMicro Store](http://store.jpconstantineau.com/#/item/BMicro840) (open-source DIY, also Pro Micro-compatible).
 * [[Seeduino XIAO BLE|Alternatives#xiao]] (non ProMicro, see [Corne-Xiao](https://github.com/lehmanju/corne-xiao), [Hummingbird](https://github.com/PJE66/hummingbird), [Kretsträd](https://www.reddit.com/r/olkb/comments/whqcsr/kretstrad_a_seeeduino_xiao_ble_based_34_keys/), [Slice 36](https://github.com/MReavley/Slice36), [Contest](https://www.seeedstudio.com/seeed-fusion-diy-xiao-mechanical-keyboard-contest.html), [Ergonaut One](https://github.com/ergonautkb/one). ([Store](https://www.seeedstudio.com/Seeed-XIAO-BLE-nRF52840-p-5201.html))
 * [[If-Nano|Alternatives#if-nano]] (2-layer) by skxn ([GitHub](https://github.com/joric/if-nano)) and [[Mikoto|Alternatives#mikoto]] (4-layer) by zhiayang ([GitHub](https://github.com/zhiayang/mikoto)), not preassembled but PCBA-ready.
-
-## Disclaimer
-
-This is a Pro Micro drop-in replacement for the Pro Micro-based keyboards. If your keyboard is not that, use a bare bluetooth module (nRF52840 has an internal 1.8V LDO so just solder VBUS and/or BAT+ to VDDH), and a charger module (see [[Batteries]]).
-
-The board is based on the [BLE-Micro-Pro](https://github.com/sekigon-gonnoc/BLE-Micro-Pro) board and [nrf52 QMK firmware branch](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52) by [sekigon-gonnoc](https://github.com/sekigon-gonnoc). I've made my version using the cheapest nRF52840 bluetooth module available and the cheapest available components instead of rare japanese ones. I've also added Li-Po charger, USB Type-C and a physical ON/OFF switch on board. There's almost no room on a board this size so I had to remap GPIO pins to the closest physical positions (see [[Pinout]]). The rest is taken from the [Adafruit Feather schematic](https://cdn-learn.adafruit.com/assets/assets/000/068/545/original/circuitpython_nRF52840_Schematic_REV-D.png) almost verbatim (see [[Alternatives]]), considering that modules I use have different layout and different set of pins.
 
 ## Certification
 
