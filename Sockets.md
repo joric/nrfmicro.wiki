@@ -182,13 +182,13 @@ Specifications:
 
 All prope nRFMicro and Nice!nano boards have 0.85 holes for compatibility with those pins, allowing them to fit snugly.
 
-Systemgear recommends 0.85 mm for the PCB holes:
+Systemgear [recommends 0.85 mm](https://www.systemgear.net/products/detail/en?maker_id=27&products_id=46160) for the PCB holes:
 
 ![photo_2026-03-25_12-52-14](https://github.com/user-attachments/assets/7521e991-c676-4242-a1a3-bae8eee01037)
 
 ![photo_2026-03-25_13-00-26](https://github.com/user-attachments/assets/83663440-3ca8-40a6-87cc-1b427c55eb7f)
 
-Youshakobo specifically says: _Printed circuit board compatible through-hole hole: 0.8-0.9mm TH finished diameter (contact side). (Please make it with a center of 0.85mm.)_
+Youshakobo specifically says: [please make it 0.85 mm](https://shop.yushakobo.jp/products/31).
 
 They DO NOT NEED SOLDERING, do not solder them, they're too expensive for that, use them as press-fit headers only.
 
