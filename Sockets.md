@@ -185,6 +185,7 @@ Some sources cite 0.85 +/- 0.05 mm, some say 0.80 to 0.84 mm, eg [systemgear](ht
 
 Youshakobo specifically says: _Printed circuit board compatible through-hole hole: 0.8-0.9mm TH finished diameter (contact side). (Please make it with a center of 0.85mm.)_
 
+All nRFMicro/nice!nano boards have 0.85 holes for compatibility with those pins.
 
 They DO NOT NEED SOLDERING, do not solder them, they're too expensive for that, use them as press-fit headers only.
 
