@@ -172,7 +172,19 @@ Getting 4 pieces from yushakobo via [zenmarket.jp](https://zenmarket.jp) costed 
 
 They are 2.5mm tall and support 0.85 mm holes max, won't hold in blue Pro Micros, barely hold in black Pro Micros, but work well with nRFMicro, BLE Micro Pro and nice!nano (you will also need counterpart PCBs with 0.85mm holes, i.e. Corne).
 
-Specifications: https://www.mac8sdk.co.jp/uploads/entry_meta/file_value/1117/mac8_2018a_jp-xb2.pdf
+Specifications:
+
+* https://www.reddit.com/r/MechanicalKeyboards/comments/as3cdh/spring_pin_headers_from_japan_way_too_thin_do_not/
+* https://www.mac8sdk.co.jp/uploads/entry_meta/file_value/1117/mac8_2018a_jp-xb2.pdf
+* https://www.mac8sdk.co.jp/mac8/parts/XXX/xb.html
+* https://shop.yushakobo.jp/products/31
+
+Some sources cite 0.85 +/- 0.05 mm, some say 0.80 to 0.84 mm, eg [systemgear](https://www.systemgear.net/img/item/mac8/eng/mac8_xb-2-d.jpg)
+
+![photo_2026-03-25_12-52-14](https://github.com/user-attachments/assets/7521e991-c676-4242-a1a3-bae8eee01037)
+
+Youshakobo specifically says: _Printed circuit board compatible through-hole hole: 0.8-0.9mm TH finished diameter (contact side). (Please make it with a center of 0.85mm.)_
+
 
 They DO NOT NEED SOLDERING, do not solder them, they're too expensive for that, use them as press-fit headers only.
 
