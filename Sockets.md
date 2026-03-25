@@ -181,7 +181,7 @@ Specifications:
 
 All prope nRFMicro and Nice!nano boards have 0.85 holes for compatibility with those pins, allowing them to fit snugly.
 
-Some sources cite 0.85 +/- 0.05 mm, some say 0.80 to 0.84 mm, eg [systemgear](https://www.systemgear.net/img/item/mac8/eng/mac8_xb-2-d.jpg)
+Some sources cite 0.85 +/- 0.05 mm, some say 0.80 to 0.84 mm, eg [systemgear](https://www.systemgear.net/products/detail/en?maker_id=27&products_id=46160)
 
 ![photo_2026-03-25_12-52-14](https://github.com/user-attachments/assets/7521e991-c676-4242-a1a3-bae8eee01037)
 
