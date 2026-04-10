@@ -37,7 +37,7 @@ AKA "ProMicro NRF52840" ([since 28 Sep 2023](https://www.nologo.tech/product/oth
 * Voltage divider ([P0.24](https://github.com/joric/nrfmicro/issues/80#issuecomment-3123396908)) is unpopulated. VDDH switches to 5V so there's no way to measure battery on charging (see [#80](https://github.com/joric/nrfmicro/issues/80)).
 * ~~Higher leak than nin/nrfmicro, 700uA with VCC off vs 20uA. (wrong pull-up resistor, see [reddit](https://www.reddit.com/r/crkbd/comments/16teax1/supermini_nrf52840_development_board_compatible/))~~ ([factory-fixed in Apr 2024](https://discord.com/channels/719497620560543766/1157825408130101349/1228533671972311060)).
 * Some late batches use regular silicon diodes instead of schottky diodes (60 uA leak instead of 4 uA), see [#85](https://github.com/joric/nrfmicro/issues/85).
-* Through-hole diameter is 0.95 mm (not, 0.85 as on nRFMicro) so they are not spring pin compatible.
+* Through-hole diameter is 0.95 mm (not 0.85 as on nRFMicro) so they are not spring pin compatible.
 
 **Pictures**
 
