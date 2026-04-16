@@ -438,6 +438,23 @@ I have to note though, that contrary to a popular belief, putting FCC certified 
 
 ![atlas](https://user-images.githubusercontent.com/852547/137966080-15f1eff1-2da1-4ed2-a89c-bd3430cc2829.jpg)
 
+### Lemon
+
+* https://ryanis.cool/cosmos/lemon/
+
+Lemon • Wired | Lemon • Wireless
+-- | --
+31.9 x 36mm (1.3 x 1.4in) | 29.9 x 42mm (1.2 x 1.7in)
+Raspberry Pi RP2040 | Nordic nRF52840
+16 MB | 1 MB
+264 KB | 256 KB
+UF2 | UF2
+2 USB-C Ports | USB-C, Bluetooth 5.4 including BLE
+25 Pins | 23 Pins (7 are output only)
+4 Pins (USB-C, Pwr relay, LED) | 2 Pins (Pwr relay, LED)
+None | Single-Cell LiPo
+![lemon-pcb-pinout](https://github.com/user-attachments/assets/1c6899d1-00d6-43bc-b51e-2863192679fc)|![lemon-pcb-wireless-pinout](https://github.com/user-attachments/assets/7077dba5-0c6e-4eba-869b-60d8a5662a76)
+
 ## Wired commercial boards
 
 This section is for reference
