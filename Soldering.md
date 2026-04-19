@@ -143,6 +143,14 @@ New notable soldering irons worth checking will be added here.
 * 2024-04-26 - AIXUN T380 (JBC stand, 18650 pack), AIFEN A11 (JBC stand, OLED display): [YouTube](https://youtu.be/WKF5xf9vHiU), [Aliexpress](https://aliexpress.com/item/1005006845459714.html)
 * 2026-01-23 - Alientek T90A/B/C (210/245/T65 tips, CH571F, color HD display, 140W): [YouTube](https://youtu.be/fKYVZ8fmlXY?t=805), [Ozon](https://www.ozon.ru/product/alientek-payalnik-140-vt-3225430031/), GitHub: [T90](https://github.com/Ralim/IronOS/issues/2195), [T80](https://github.com/Ralim/IronOS/issues/1945).
 
+### Tip Cleaner
+
+I use this one (there are plenty). Brass wool may scratch the metal bit it's still better than wet sponges that give thermal shock.
+
+* https://www.aliexpress.com/item/1005006089045811.html
+
+<img width="512" height="512" alt="brass_wool" src="https://github.com/user-attachments/assets/8c725fc6-79bd-4508-be0c-8ba3cc1fc845" />
+
 ### Hotplate
 
 The board does not need a hot air station, and can be done entirely with a soldering iron, but you can also use stencil, soldering paste and a hot air gun or a hotplate.
