@@ -1,7 +1,7 @@
 This page covers both Pro Micro and non-Pro Micro-compatible controller boards. Some boards are wired only.
 
-* Read [[Modules]] for information about factory-made wireless modules.
-* Read [[Adapters]] for information about ready-to-use keyboard adapters.
+* Read [[Modules]] about factory-grade, certified wireless modules.
+* Read [[Adapters]] about consumer-grade wireless keyboard adapters.
 
 ## Pro Micro Compatible
 
