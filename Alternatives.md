@@ -1,5 +1,8 @@
 This page covers both Pro Micro and non-Pro Micro-compatible controller boards. Some boards are wired only.
 
+* Read [[Modules]] for information about factory-made wireless modules.
+* Read [[Adapters]] for information about ready-to-use keyboard adapters.
+
 ## Pro Micro Compatible
 
 ### SuperMini NRF52840
@@ -968,11 +971,5 @@ None | Single-Cell LiPo
 
 ![lemon-pcb-wireless-pinout](https://github.com/user-attachments/assets/7077dba5-0c6e-4eba-869b-60d8a5662a76)
 
-## Modules
 
-Moved to [[Modules]].
-
-## Adapters
-
-Moved to [[Adapters]].
 
