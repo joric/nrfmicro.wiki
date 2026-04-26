@@ -1,4 +1,4 @@
-This page describes both Pro Micro and non-Pro Micro compatible controller boards. Some boards are wired-only (no radio).
+This page describes both Pro Micro and non-Pro Micro compatible controller boards. Some boards are wired-only.
 
 ## Pro Micro Compatible
 
