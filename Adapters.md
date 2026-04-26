@@ -136,7 +136,31 @@ Arrived on Aliepress in Oct 2023. Pretty small size. Costs about $20.
 
 #### HHKB Pro 2 Kanru Controller
 
-See [[Software]] for ZMK-based controllers.
+You can use this pinout to work with any Pro Micro-compatible module (nRFMicro, SuperMini, etc.)
+
+* https://github.com/joric/qmk/wiki/hhkb_ble HHKB Pro 2 wireless mod (Pro-Micro based, so also could be wired)
+
+There's also ZMK version for Nicenano, wiring is a bit different, uses only one side (top 2 pairs are crossed because GND).
+
+* https://github.com/kanru/hhkb-nicenano-zmk
+
+The battery life is decent, maybe 2 weeks on 2500 mAh, more with an optional motion sensor.
+
+![zmk-nicenano-hhkb](https://user-images.githubusercontent.com/852547/179525907-a264173c-3d8a-4136-b62d-0f9a502b0f8a.jpg)
+
+
+* You can make HHKB Pro 2 wireless with nRFMicro, Supermini or nice!nano https://github.com/kanru/hhkb-zmk
+* There's a [[Holyot|Alternatives#holyiot-yj-18010]] based WIP by @4pplet available here https://github.com/4pplet/SHKB/releases/tag/A1_lite_mini_bt
+* If you don't like DIY, buy TMK-based YDKB controller but it has issues, see https://github.com/joric/usb-c/wiki#issues
+* Also see https://github.com/joric/qmk/wiki/hhkb_ble (My take on HHKB Pro 2 QMK firmware/nRFMicro)
+* Also see [[Adapters#hhkb-classic-wireless-mod]]
+
+@kahru powers the entire HHKB switchboard through a GPIO pin in the high power sourcing mode at 3.3V (due to the fact that VCC cutoff requires a Kconfig change so you cannot control everything in the overlay). HHKB consumes 0.8W (about 1/5 of a laptop), nRF52840 LDO is 25 mA and GPIO is just 15 mA max, so that power configuration probably needs revisiting.
+
+_I got the prototype board from @4pplet and I got it working. I figured out how to make Zephyr out-of-tree modules and define gpio nexus nodes in devicetree. Now the code is pushed to the renamed repo https://github.com/kanru/hhkb-zmk and most of the HHKB Pro2 kscan code is extracted to its own shield that can be reused by any boards easily._ ([discord](https://discord.com/channels/719497620560543766/781271311455748136/1173181698851225601))
+
+![hhkb-board](https://github.com/user-attachments/assets/cc18a6ee-d646-4340-bb1e-b9af0fa66e8e)
+
 
 #### HHKB Pro 2 Hasu Controller
 
