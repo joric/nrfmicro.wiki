@@ -37,7 +37,7 @@ AKA "ProMicro NRF52840" ([since 28 Sep 2023](https://www.nologo.tech/product/oth
 * LED colors are swapped, RED is Bluetooth (user LED), BLUE is charger, should be vice-versa. Still an issue in 2026.
 * Voltage divider (0.24) is unpopulated. VDDH switches to 5V so there's no way to measure battery on charging (see [#80](https://github.com/joric/nrfmicro/issues/80)).
 * Some late batches use regular silicon diodes instead of schottky diodes (60 uA leak instead of 4 uA), see [#85](https://github.com/joric/nrfmicro/issues/85).
-* Through-hole diameter is 0.95 mm, not 0.85 as on nRFMicro, so no solderless pins support ([source](https://t.me/klavaorgwork/920541)).
+* Through-hole diameter is 0.95 mm, not 0.85 as on nRFMicro, so no solderless pins support ([@klavaorgwork](https://t.me/klavaorgwork/920541)).
 
 **Pictures**
 
