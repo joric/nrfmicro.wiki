@@ -29,7 +29,7 @@ AKA "ProMicro NRF52840" ([since 28 Sep 2023](https://www.nologo.tech/product/oth
 * Wiki: http://wiki.icbbuy.com/doku.php?id=developmentboard:nrf52840
 * Also from this manufacturer: [[SuperMini NRF52840 Zero|Alternatives#supermini-nrf52840-zero]], [[nRF52840 Core Board|Alternatives#nrf52840-core-board]]
 * Stores: [Taobao](https://item.taobao.com/item.htm?spm=a21dvs.23580594.0.0.1d293d0dUkJbBi&ft=t&id=729260528560) |  [Aliexpress (official)](https://www.aliexpress.us/item/1005006035267231.html?gatewayAdapt=glo2usa) | [Aliexpress (TENSTAR) (red boards recommended)](https://aliexpress.com/wholesale?SearchText=tenstar+nrf52840) | [Aliexpress (search)](https://aliexpress.com/wholesale?SearchText=supermini+nrf52840)
-* Blacklisted stores: [WCMCU](https://aliexpress.ru/item/1005006343285322.html) and [A+A+A](https://aliexpress.ru/item/1005007383270623.html) - sell wrong (1.2mm PCB) connectors - [[1](https://t.me/klavaorgwork/716705)] (30 pcs batch), [[2](https://t.me/klavaorgwork/712443)], [[3](https://discord.com/channels/719497620560543766/1157825408130101349/1344675564857983090)].
+* Blacklisted stores: [WCMCU](https://aliexpress.com/item/1005006343285322.html) and [A+A+A](https://aliexpress.com/item/1005007383270623.html) - sell wrong (1.2mm PCB) connectors - [[1](https://t.me/klavaorgwork/716705)] (30 pcs batch), [[2](https://t.me/klavaorgwork/712443)], [[3](https://discord.com/channels/719497620560543766/1157825408130101349/1344675564857983090)].
 
 **Issues**
 
@@ -140,8 +140,8 @@ _Ideally, if you’re doing this more than once, it makes sense to order a stenc
 
 _Last two Superminis I bought from Tenstar had the 10M resistors (battery performance while in deep sleep was ok, I didn’t measure resistance though), so I think the chances are pretty high._ ([Discord](https://discord.com/channels/719497620560543766/1157825408130101349/1289856727759716363))
 
-* https://aliexpress.ru/item/1005007738886550.html
-* https://aliexpress.ru/item/1005008099333183.html
+* https://aliexpress.com/item/1005007738886550.html
+* https://aliexpress.com/item/1005008099333183.html
 
 Ships in bulks, 2 pcs for $5.34, 4 pcs for $10.68 (~$2.67 a piece). Shipping may vary.
 
@@ -210,8 +210,8 @@ Aliexpress US sells basic version for $3.90, IPEX antenna version for $5.63. Tho
 
 * https://www.aliexpress.us/item/3256805975015643.html (us)
 * https://www.aliexpress.us/item/3256806028890415.html (us sold out)
-* https://aliexpress.ru/item/1005006161330395.html (~$9 + $3 shipping)
-* https://aliexpress.ru/item/1005006652844693.html (~$6, IPEX antenna only)
+* https://aliexpress.com/item/1005006161330395.html (~$9 + $3 shipping)
+* https://aliexpress.com/item/1005006652844693.html (~$6, IPEX antenna only)
 
 The marking says Vebo (or Veto?). P-FET is NCE3407, charger is LPS BMEm1 (LP4057), 3.3V LDO is VAXC (AP2122).
 LEDs are blue and green, with the blue slowly "breathing" and the green flashing a couple of times a second. Must be user and charging LEDs accordingly.
