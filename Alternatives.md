@@ -1,7 +1,7 @@
 This article covers both Pro Micro and non-Pro Micro-compatible DIY-friendly controller boards. Some boards are wired only.
 
 * See the [[Modules]] article about factory-grade certified wireless modules.
-* See the [[Adapters]] article about wireless adapters for standard keyboards.
+* See the [[Adapters]] article about wireless adapters for consumer keyboards.
 
 ## Pro Micro Compatible
 
