@@ -971,5 +971,8 @@ None | Single-Cell LiPo
 
 ![lemon-pcb-wireless-pinout](https://github.com/user-attachments/assets/7077dba5-0c6e-4eba-869b-60d8a5662a76)
 
+## References
+
+* https://nicekeyboards.com/nice-nano/
 
 
