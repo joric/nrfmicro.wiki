@@ -1,4 +1,4 @@
-This page includes both Pro Micro and non-Pro micro compatible replacement boards. Some boards are wired-only.
+This page includes both Pro Micro and non-Pro Micro compatible replacement boards. Some boards are wired-only.
 
 ## Pro Micro Compatible
 
