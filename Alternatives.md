@@ -1,6 +1,6 @@
 This article covers both Pro Micro and non-Pro Micro-compatible DIY-friendly controller boards. Some boards are wired only.
 
-* See the [[Modules]] article about automated assembly-friendly wireless modules.
+* See the [[Modules]] article about certified wireless modules for automated assembly.
 * See the [[Adapters]] article about wireless adapters for standard keyboards.
 
 ## Pro Micro Compatible
