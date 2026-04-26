@@ -1,3 +1,5 @@
+This page includes both Pro Micro and non Pro micro compatible boards. Note that some replacement boards are wired-only.
+
 ## Pro Micro Compatible
 
 ### SuperMini NRF52840
