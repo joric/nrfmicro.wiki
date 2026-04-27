@@ -43,6 +43,13 @@ AKA "ProMicro NRF52840" ([since 28 Sep 2023](https://www.nologo.tech/product/oth
 * Voltage divider (0.24) is unpopulated. VDDH switches to 5V so there's no way to measure battery on charging (see [#80](https://github.com/joric/nrfmicro/issues/80)).
 * Some late batches use regular silicon diodes instead of schottky diodes (60 uA leak instead of 4 uA), see [#85](https://github.com/joric/nrfmicro/issues/85).
 
+**Features**
+
+* Supports charger boost jumper (100mA to 300mA) on the back side (0R resistor, 0402 footprint).
+* Supports [Japanese con-through spring pins](https://github.com/joric/nrfmicro/wiki/Sockets#spring-pin-headers) and they hold pretty well. ([photo](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/275974277-5cc21074-9c02-4236-a2ba-24789eba6d81.jpg)) ([video](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/276197738-43bc9e0d-7ce6-426c-8fa6-b85e37c6c367.mp4)). Measured holes are 0.85-0.9 мм.
+* Supports VCC cutoff control (set P0.13 to low to turn VCC off).
+
+
 **Pictures**
 
 ![SuperMini-top-view](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/295010223-f64d5df7-c4ed-48b8-a9a8-abf54e014791.jpg)
@@ -50,12 +57,6 @@ AKA "ProMicro NRF52840" ([since 28 Sep 2023](https://www.nologo.tech/product/oth
 ![supermini-pin-diagram](https://github.com/user-attachments/assets/8fc50cbb-536a-4185-a960-727f5324044a)
 
 _There's also [pinout](https://github.com/user-attachments/assets/4567656d-e718-477b-ab04-8e05fe615093) by [@pdcook](https://github.com/pdcook), see https://github.com/pdcook/nRFMicro-Arduino-Core, also see [#77](https://github.com/joric/nrfmicro/issues/77) - pin naming issue_
-
-#### SuperMini Features
-
-* Supports charger boost jumper (100mA to 300mA) on the back side (0R resistor, 0402 footprint).
-* Supports [Japanese con-through spring pins](https://github.com/joric/nrfmicro/wiki/Sockets#spring-pin-headers) and they hold pretty well. ([photo](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/275974277-5cc21074-9c02-4236-a2ba-24789eba6d81.jpg)) ([video](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/276197738-43bc9e0d-7ce6-426c-8fa6-b85e37c6c367.mp4)). Measured holes are 0.85-0.9 мм.
-* Supports VCC cutoff control (set P0.13 to low to turn VCC off).
 
 #### SuperMini Schematics
 
