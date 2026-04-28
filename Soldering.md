@@ -115,7 +115,7 @@ Note that in revision 1.3 charging voltage and output voltage should be explicit
 
 When something's wrong it's mostly charger (it fries first, usually after reverse polarity), try replacing the charger (TP4054).
 
-### Testers
+### Automated Testers
 
 Nicell made a tool for mass-testing the boards, it's closed source but basically is a pcb in a 3d printed enclosure with manually soldered pogo pins. You don't really need that unless your throughput is really high. There's also open source Aroum's c!n tester here: https://github.com/aroum/cn_tester
 
