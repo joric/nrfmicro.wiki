@@ -120,7 +120,7 @@ When something's wrong it's mostly charger (it fries first, usually after revers
 Nicell made a tool for mass-testing the boards, it's closed source but basically is a pcb in a 3d printed enclosure with manually soldered pogo pins.
 There's also open source Aroum's c!n tester here: https://github.com/aroum/cn_tester
 
-Nicell's tester | Aroum's tester
+Nicell's tester | Aroum's c!n tester
 ---|---
 ![nicell_tester](https://github.com/user-attachments/assets/c0b1946a-f8b2-4c3c-9d21-0091a995c9c0)|![aroum_tester](https://github.com/user-attachments/assets/9276e353-51a4-4925-9ac1-7f0015b6cdca)
 
