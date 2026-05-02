@@ -26,8 +26,9 @@ For 2G4M08S1E modules (nRF52833-based) you will need a pca10100-based bootloader
 
 * [nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_s140_6.1.1.hex](https://github.com/joric/nrfmicro/releases/download/1.4/nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_s140_6.1.1.hex) (customized nRFMicro bootloader from [@krikun98](https://github.com/krikun98))
 * [pca10100_bootloader-0.6.3_s140_6.1.1.hex](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.6.3/pca10100_bootloader-0.6.3_s140_6.1.1.hex) (standard pca10100 Adafruit bootloader for nRF52833)
+* Bootloader update in UF2: [update-nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_nosd.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/update-nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_nosd.uf2).
 
-ZMK reset: [833_reset.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/833_reset.uf2). Bootloader update in UF2: [update-nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_nosd.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/update-nrfmicro_833_bootloader-0.6.3-49-ge18dabd-dirty_nosd.uf2).
+ZMK reset: [833_reset.uf2](https://github.com/joric/nrfmicro/releases/download/1.4/833_reset.uf2). 
 
 ## SWD Programmers
 
