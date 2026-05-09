@@ -196,7 +196,7 @@ Also there's a new Mini Hot Plate Preheater MHP50 from Miniware (50x50mm bed, fa
 
 ![mhp50](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/291051579-268dbdd9-d1e0-4480-848c-21684535f9be.jpg)
 
-#### GDCPH
+#### GDCPH G3061
 
 Also there's a heater that costs 1/10 of MHP30, with a larger area (55x55mm), and it's pretty good (USB-C PD, costs $10):
 
