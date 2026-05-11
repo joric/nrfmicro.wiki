@@ -12,7 +12,7 @@ Built-in nRFMicro charger only supports Li-Po/Li-Ion batteries. Other batteries 
 
 Li-Po/Li-Ion batteries sell charged to about 60% (~ 3.75 V per cell) for safer shipping and slower aging. Storing at 70% (~ 3.85–3.90 V) is acceptable but wears the battery faster due to higher voltage stress. They leak about 2-5% a year.
 
-Despite popular belief, a controller can't fix a degraded cell. It physically cannot reach 4.2V on charging, it stalls at 4-4.15V and never reaches 100%. There's no step-up regulator or firmware boost. And after charging it rapidly discharges to cutoff voltage.
+Despite popular belief, a controller can't fix a degraded cell. It physically cannot reach 4.2V on charging, it stalls at 4-4.15V and never reaches 100%. There's no step-up regulator or firmware boost. And it rapidly discharges to cutoff voltage after charging.
 
 ### 301230
 
