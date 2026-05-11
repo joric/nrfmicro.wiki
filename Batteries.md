@@ -14,6 +14,21 @@ Li-Po/Li-Ion batteries sell charged to about 60% (~ 3.75 V per cell) for safer s
 
 Despite popular belief, a controller can't fix a degraded cell. It physically cannot reach 4.2V on charging. It stalls at 4-4.15V and never reaches 100%. There's no step-up regulator or firmware boost to fix the voltage. And it rapidly discharges to cutoff.
 
+## Charging
+
+Safe charging current in mA should not exceed battery capacity in mAh (1C rate). E.g. a 100 mAh battery is supposed to be charged at 100 mA current for 1 hour. Using higher current heats up the battery, shortening its life or causing damage.
+
+Both Li-Ion and Li-Po batteries use the same basic charging method, CC-CV (Constant Current - Constant Voltage).
+
+* Constant Current (CC) phase: apply a constant current (e.g. 0.5C–1C) until the battery voltage reaches its max limit (typically 4.2V per cell).
+* Constant Voltage (CV) phase: hold voltage at 4.2V while the current gradually drops.
+
+Charging ends when current between a battery and a charger drops below a certain threshold (typically about 0.1C).
+
+The charger integrated circuit manages all the charging process. Chargers have overcharge protection by nature, but overdischarge protection is typically not included, as it is commonly built into the Li-Po battery.
+
+Unprotected Li-Ion cells (18650s, coin cells) don't have overdischarge protection. If they go lower than 2.5V, it causes permanent damage to the cell. Even worse, if you don't realize you severely overdischarged a cell and try to recharge it, there's a significant chance of thermal runaway (explosion). They need a special charger with overdischarge protection, e.g. 03962A.
+
 ### 301230
 
 I'm using 301230 (301230 means 3.0 x 12 x 30 mm) Li-Po batteries, they sit flush and fit snugly between two 4.5mm tall machine pin sockets (read the [[Sockets]] article about the hotswap headers).
@@ -92,21 +107,6 @@ Engineer PA-09 | IWS-2820M
 ![G7MJ3dB](https://github.com/user-attachments/assets/41a258ac-c565-4127-8772-3b9ea09480fb) | ![IWS-2412M-IWS-2820M-Crimping-Tools-for-JAM-Molex-Tyco-JST-Terminal-and-Connector-Multi-function](https://github.com/user-attachments/assets/5637732c-51dd-4a89-b863-c1ebf31bacb9)
 
 * See http://forum.easyelectronics.ru/viewtopic.php?f=12&t=27407 (TL;DR: use SN-01BM)
-
-## Charging
-
-Safe charging current in mA should not exceed battery capacity in mAh (1C rate). E.g. a 100 mAh battery is supposed to be charged at 100 mA current for 1 hour. Using higher current heats up the battery, shortening its life or causing damage.
-
-Both Li-Ion and Li-Po batteries use the same basic charging method, CC-CV (Constant Current - Constant Voltage).
-
-* Constant Current (CC) phase: apply a constant current (e.g. 0.5C–1C) until the battery voltage reaches its max limit (typically 4.2V per cell).
-* Constant Voltage (CV) phase: hold voltage at 4.2V while the current gradually drops.
-
-Charging ends when current between a battery and a charger drops below a certain threshold (typically about 0.1C).
-
-The charger integrated circuit manages all the charging process. Chargers have overcharge protection by nature, but overdischarge protection is typically not included, as it is commonly built into the Li-Po battery.
-
-Unprotected Li-Ion cells (18650s, coin cells) don't have overdischarge protection. If they go lower than 2.5V, it causes permanent damage to the cell. Even worse, if you don't realize you severely overdischarged a cell and try to recharge it, there's a significant chance of thermal runaway (explosion). They need a special charger with overdischarge protection, e.g. 03962A.
 
 ### nRFMicro Charger
 
