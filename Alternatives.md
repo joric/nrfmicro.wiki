@@ -125,7 +125,7 @@ _Ideally, if you’re doing this more than once, it makes sense to order a stenc
 
 -- [Telegram](https://t.me/klavaorgwork/796569)
 
-* Cheap nRF52840 MCUs to replace: https://aliexpress.ru/wholesale?SearchText=nrf52840+qiaa
+* Cheap nRF52840 MCUs to replace: https://aliexpress.com/wholesale?SearchText=nrf52840+qiaa
 
 #### SuperMini nRF52840 Red
 
