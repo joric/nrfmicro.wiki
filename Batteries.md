@@ -10,7 +10,7 @@ You can use chargeable AA Ni-Mh batteries (i.e. [Panasonic Eneloop](https://geek
 
 Built-in nRFMicro charger only supports Li-Po/Li-Ion batteries. Other batteries such as Ni-Mh, Ni-Cd, Li-Fe-Po, etc. use totally different charging strategy, current and voltage, I don't use them and nRFMicro charger doesn't support them.
 
-Li-Po/Li-Ion batteries sell charged to about 60% (~ 3.75 V per cell) for safer shipping and slower aging. Storing at 70% (~ 3.85–3.90 V) is acceptable but wears the battery faster due to higher voltage stress. They leak about 2-5% a year.
+Li-Po/Li-Ion batteries sell charged to about 60% (~ 3.75 V per cell) for safer shipping and slower aging. Storing at 70% (~ 3.85–3.90 V) is acceptable but wears the battery faster due to higher voltage stress. They normally leak about 2-5% a year.
 
 Despite popular belief, a controller can't fix a degraded cell. It physically cannot reach 4.2V on charging. It stalls at 4-4.15V and never reaches 100%. There's no step-up regulator or firmware boost to fix the voltage. And it rapidly discharges to cutoff.
 
