@@ -14,7 +14,7 @@ Li-Po/Li-Ion batteries sell charged to about 60% (~ 3.75 V per cell) for safer s
 
 Despite popular belief, a controller can't fix a degraded cell. It physically cannot reach 4.2V on charging. It stalls at 4-4.15V and never reaches 100%. There's no step-up regulator or firmware boost to fix the voltage. And it rapidly discharges to cutoff.
 
-## Charging
+### Charging
 
 Safe charging current in mA should not exceed battery capacity in mAh (1C rate). E.g. a 100 mAh battery is supposed to be charged at 100 mA current for 1 hour. Using higher current heats up the battery, shortening its life or causing damage.
 
@@ -29,7 +29,7 @@ The charger integrated circuit manages all the charging process. Chargers have o
 
 Unprotected Li-Ion cells (18650s, coin cells) don't have overdischarge protection. If they go lower than 2.5V, it causes permanent damage to the cell. Even worse, if you don't realize you severely overdischarged a cell and try to recharge it, there's a significant chance of thermal runaway (explosion). They need a special charger with overdischarge protection, e.g. 03962A.
 
-### 301230
+#### 301230
 
 I'm using 301230 (301230 means 3.0 x 12 x 30 mm) Li-Po batteries, they sit flush and fit snugly between two 4.5mm tall machine pin sockets (read the [[Sockets]] article about the hotswap headers).
 
@@ -46,7 +46,7 @@ Latest batches come blank without printing but with 80 mAh sticker on the bag. I
 ![301230](https://user-images.githubusercontent.com/852547/136074757-dc7befac-e79b-49ec-b36c-2e28cc2efb6d.jpg)
 <br>_301230 batteries (3.0 x 12 x 30 mm), fit under the socketed Pro Micro (see the [[Sockets]] article about the sockets)._
 
-### 18650
+#### 18650
 
 If you're planning to use 18650 batteries (18x65mm), mind that nRFMicro/nicenano/bluemicro/whatever don't have discharge protection (Li-Po packs have it, but most 18650s don't). Typical capacity is 2500-3500 mAh.
 
@@ -58,11 +58,11 @@ There are 18650s with discharge protection but they are a little bit larger and 
 
 You can control discharge in firmware though, and discharge rate in BLE is pretty low. You can also try using 3-rd party charger boards with discharge protection like 03962A and solder the to the USB power lines but that wouldn't be easy to solder and route. See https://www.aliexpress.com/wholesale?SearchText=03962A (search for 03962A chargers on Aliexpress)
 
-### 14500
+#### 14500
 
 Li-Po cells with the same size as AA-batteries (14x50mm). may be useful for replacing controllers on keyboards that have AA compartment. Search for 14500 3.7V Li-Po cells in the online stores. May also lack overdischarge protection, check for the "PROTECTED" keyword before buying. Typical capacity is 800-1500 mAh (internal volume is 0.5x of 18650).
 
-### LIR2032
+#### LIR2032
 
 Those coin cells don't have overdischarge protection either, this is the main concern with the coin cell batteries. Mind that nominal capacity is just 40 mAh, while regular non-chargeable CR2032 cells offer 250 mAh. Max charging current is 35 mA, so you need to replace the PROG resistor to 33K (1000/33 ~ 30 mA) for safety.
 
@@ -72,7 +72,7 @@ The battery pack is open-source, see https://github.com/jpconstantineau/NRF52-Bo
 
 ![lir2032](https://user-images.githubusercontent.com/852547/136074046-940e47d6-83c0-4f02-a26a-fc3992da75ee.jpg)
 
-### Cellphone Batteries
+#### Cellphone Batteries
 
 You can use Li-Po/Li-Ion batteries from the old phones, they have about the same chemistry as Li-Po packs and the same protection circuit. Just solder to + and - terminals, ignore the third one (either a thermistor or a 1-wire interface for the battery info). You can't use NiMh/NiCd batteries because they are not compatible with the Li-Po charger. All newer batteries (e.g. starting from Nokia BL 5C/6C) should work. 3-rd wire (usually thermistor) can be emulated via 10k resistor to ground (~25C).
 
