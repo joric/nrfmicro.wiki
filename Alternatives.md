@@ -73,7 +73,7 @@ Why the resistor leaks? Because (and only) when VCC-cutoff is enabled (POWER_PIN
 
 You can desolder resistor on the picture AND/OR replace it with 10M. It works fine without the resistor (it's there to pull VCC control pin up when it is uninitialized, so it mostly matters during boot time). Desoldering or replacing the resistor brings quiescent current from over 700uA to under 20uA. Later (post-April-2024) batches already have it replaced with 10M. 
 
-**Seller's description and pictures**
+#### Seller's description and pictures
 
 ![Sbd991c4c0fa24292818ae72e4d1f8cb6g](https://github-production-user-asset-6210df.s3.amazonaws.com/852547/295010700-fceee5d3-37af-42c8-9759-53afc24bb667.jpg)
 
@@ -82,7 +82,7 @@ High resolution photos of the board:
 * https://imgur.com/a/WVsA1NP
 * https://imgur.com/a/s3ZNuny
 
-**Non-essential issues and updates**
+#### Non-essential issues and updates
 
 * August 2024 revision has a new LDO. It's either RT9013-33GB or TP2028-3.3YN5G.
 
@@ -107,7 +107,9 @@ Got my 2 boards November 30, 2023 ([image](https://github-production-user-asset-
 
 Also colors are messed up. Rapid blinking is charger LED (supposed to be red), slow blinking is user LED (supposed to be blue [video](https://github.com/joric/nrfmicro/assets/852547/4e38f0fe-e59a-4019-854e-fe07597272c2)). You could swap the LEDs using a hotplate or a soldering iron, preserving the polarity.
 
-**You can try reballing and re-soldering dead MCUs with 0.2 mm balls and a soldering fan**
+#### Reballing
+
+You can try reballing and re-soldering dead MCUs with 0.2 mm balls and a soldering fan
 
 ![photo_2025-07-16_23-23-17 (2)](https://github.com/user-attachments/assets/f0018bfa-7cf3-4b0a-86de-aa67d7dd9d87)
 
