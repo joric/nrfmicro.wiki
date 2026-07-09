@@ -7,7 +7,7 @@ This article covers DIY-friendly Pro Micro and non-Pro Micro-compatible controll
 
 ### SuperMini NRF52840
 
-New! There's a reverse-engineered open-source SuperMini here: https://github.com/sasodoma/nrf52840-promicro ([#80](https://github.com/joric/nrfmicro/issues/80))
+* **New!** There's a reverse-engineered open-source SuperMini here: https://github.com/sasodoma/nrf52840-promicro ([#80](https://github.com/joric/nrfmicro/issues/80))
 
 Do not ignore the link above, it's the biggest news up to date. I'll also add that to the [[PCBA]] section.
 
