@@ -4,7 +4,7 @@ Converting nRFMicro to a PCBA-frienly board will need some effort from your side
 * It needs quite a few iterations and months of time. Each iteration costed me around $50 (it's closer to $100 now).
 * The great starting points would be [Mikoto](https://github.com/zhiayang/mikoto) (4-layer nRF52840-based), [IF-Nano](https://github.com/joric/if-nano) (2-layer) and [Osprey Keyboard](https://github.com/ebastler/osprey) (2-layer).
 * (2025-03-23) https://nick.winans.io/blog/nice-nano/ I Made a Million Dollar Product from My Dorm Room ([Hackernews](https://news.ycombinator.com/item?id=48314951)).
-* **New!** There's a reverse-engineered open-source SuperMini: https://github.com/sasodoma/nrf52840-promicro ([#80](https://github.com/joric/nrfmicro/issues/80))
+* **New!** There's a reverse-engineered open-source SuperMini: https://github.com/sasodoma/nrf52840-promicro ([#80](https://github.com/joric/nrfmicro/issues/80)).
 
 ## TL;DR
 
