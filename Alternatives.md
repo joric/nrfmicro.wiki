@@ -7,7 +7,7 @@ This article covers DIY-friendly Pro Micro and non-Pro Micro-compatible controll
 
 ### SuperMini NRF52840
 
-**New!** Check the [[PCBA]] section for open-source alternatives, there's a new [reverse-engineered SuperMini](https://github.com/sasodoma/nrf52840-promicro) there.
+**New!** There's a new [reverse-engineered SuperMini](https://github.com/sasodoma/nrf52840-promicro) (also see [#80](https://github.com/joric/nrfmicro/issues/80)).
 
 * **This is the best nRFMicro replacement, has ESD decoupling, and costs only $3. I strongly recommend buying it.**
 * You may prefer [[nice!nano v2|Alternatives#nicenano-v2]] (similar schematics), but it's not cheap ($25): https://nicekeyboards.com/nice-nano
