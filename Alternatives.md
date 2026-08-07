@@ -34,6 +34,9 @@ AKA "ProMicro NRF52840" ([since 28 Sep 2023](https://www.nologo.tech/product/oth
 
 * Wiki: http://wiki.icbbuy.com/doku.php?id=developmentboard:nrf52840
 * Also from this manufacturer: [[SuperMini NRF52840 Zero|Alternatives#supermini-nrf52840-zero]], [[nRF52840 Core Board|Alternatives#nrf52840-core-board]]
+
+#### SuperMini Stores
+
 * Stores: [Taobao](https://item.taobao.com/item.htm?spm=a21dvs.23580594.0.0.1d293d0dUkJbBi&ft=t&id=729260528560) |  [Aliexpress (official)](https://www.aliexpress.us/item/1005006035267231.html?gatewayAdapt=glo2usa) | [Aliexpress (TENSTAR) (red boards recommended)](https://aliexpress.com/wholesale?SearchText=tenstar+nrf52840) | [Aliexpress (search)](https://aliexpress.com/wholesale?SearchText=supermini+nrf52840)
 * Blacklisted stores: [WCMCU](https://aliexpress.com/item/1005006343285322.html) and [A+A+A](https://aliexpress.com/item/1005007383270623.html) - sell wrong (1.2mm PCB) connectors - [[1](https://t.me/klavaorgwork/716705)] (30 pcs batch), [[2](https://t.me/klavaorgwork/712443)], [[3](https://discord.com/channels/719497620560543766/1157825408130101349/1344675564857983090)].
 
