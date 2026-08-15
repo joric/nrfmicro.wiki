@@ -1,4 +1,4 @@
-Converting nRFMicro to a PCBA-frienly board will need some effort from your side, it's currently DIY handsoldering only. PCBA (Printed Circuit Board Assembly), or SMT (Surface Mount Technology) assembly is required for mass production. PCBA can be done by many fabs, the easiest to deal with are JLCPCB, Elecrow and PCBWay. This article covers a few PCBA issues.
+Converting nRFMicro to a PCBA-frienly board will need some effort from your side, it's currently DIY handsoldering only. You will need PCBA (Printed Circuit Board Assembly), or SMT (Surface Mount Technology) assembly for mass production. PCBA can be done by many fabs, the easiest to deal with are JLCPCB, Elecrow and PCBWay. This article covers a few PCBA issues.
 
 * **New!** There's a reverse-engineered open-source SuperMini: https://github.com/sasodoma/nrf52840-promicro ([#80](https://github.com/joric/nrfmicro/issues/80)).
 * (2025-03-23) https://nick.winans.io/blog/nice-nano/ I Made a Million Dollar Product from My Dorm Room ([Hackernews](https://news.ycombinator.com/item?id=48314951)).
