@@ -636,6 +636,16 @@ $6 a piece including shipping/fees from 3 different vendors. Not bad._
 
 You could also try [STM32F030F4P6](https://www.aliexpress.com/item/1005001394707028.html), [CKS32F030F4P6](https://www.aliexpress.com/item/4001111127571.html), [CS32F103RBT6](https://www.aliexpress.com/item/32995168104.html) and related MCUs, they cost about $0.4 a pcs.
 
+#### Nuvoton m252sd2ae
+
+Theres a QMK/VIA port for witmod keyboards based on the Nuvoton M252SD2AE chip. Specifically for the FL.Esports CMK87-SA and Dark Project KD87A.
+
+* repo - https://github.com/Belonit/qmk_firmware
+* flasher - https://github.com/Belonit/m252-witmod-flasher
+* script for downloading the stock firmware - https://github.com/Belonit/k223fetch
+
+Upstreaming to QMK isn't happening anytime soon, because ChibiOS-Contrib hasn't been accepting contributions lately.
+
 ## Partially Pro-Micro Compatible
 
 ### BlueDuino Rev2
