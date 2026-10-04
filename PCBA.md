@@ -385,9 +385,7 @@ Sourcing from LCSC and assembly in small batches would cost about $23 per board 
 
 Not checked, it could be $100 at small batches but it scales maybe down to $15 (can't really compete with PCBWay until getting into the 1000s). From June 1st 2020, they offer a 20%-50% discount for the PCB assembly cost.
 
-
-
-## Antenna design
+## PCB design
 
 If you're designing a PCB antenna this is your bible (please read):
 
