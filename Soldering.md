@@ -152,7 +152,7 @@ New notable soldering irons worth checking will be added here.
 * 2026-01-23 - Alientek T90A/B/C (210/245/T65 tips, CH571F, color HD display, 140W): [YouTube](https://youtu.be/fKYVZ8fmlXY?t=805), [Ozon](https://www.ozon.ru/product/alientek-payalnik-140-vt-3225430031/), GitHub: [T90](https://github.com/Ralim/IronOS/issues/2195), [T80](https://github.com/Ralim/IronOS/issues/1945).
 * 2026-08-08 - Alientek TB1 (28W, C210, MH2213CSU6 32-bit ARM Cortex-M3, 216 MHz, 2x850mAh Li-Po, silicone cap)
 
-Also see https://github.com/Ralim/IronOS/issues/2195
+Also see https://github.com/Ralim/IronOS/issues/2195 about newest Alientek models.
 
 ### Tip Cleaner
 
